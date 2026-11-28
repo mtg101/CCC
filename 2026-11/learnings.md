@@ -96,7 +96,7 @@ Basically you just need 6 good tutorials (fast feedback, lots of ways to explore
 
 
 # Rant
-I saw an instagram post recently that said something like:
+I saw an Instagram post recently that said something like:
 
     "Kids are experts at learning, they do it all the time, 
     from walking to talking to playing to exploring... 
