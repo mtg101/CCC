@@ -98,7 +98,10 @@ Basically you just need 6 good tutorials (fast feedback, lots of ways to explore
 # Rant
 I saw an instagram post recently that said something like:
 
-    "Kids are experts at learning, they do it all the time, from walking to talking to playing to exploring... then we send them to school and tell them they aren't doing well because they don't learn the way we try to teach them." 
+    "Kids are experts at learning, they do it all the time, 
+    from walking to talking to playing to exploring... 
+    then we send them to school and tell them they aren't doing well 
+    because they don't learn the way we try to teach them." 
 
 The joke of course is...
 
