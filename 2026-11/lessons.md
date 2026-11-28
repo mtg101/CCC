@@ -163,7 +163,7 @@ If you get stuck ask for help - and when you ask it helps if you tell us what yo
     - or would this just be one section of a larger game with a full story?
 
 
-## Class 5 - December 5th
+## Class 5 - December 12th (no class Dec 5th)
 
 ### Makecode Micro:bits not Scratch
 Today we'll be getting the kids to write code for the cool little Micro_bit devices, and downloading and running their code n real devices.
@@ -177,13 +177,14 @@ While Scratch does have plugins for the Micro:bit devices, it's much easier to c
 
 But most fun... they can talk to each other! We can send messages to each other... but also sounds! And if we can send one sound... we can make songs!
 
+(give demo of Techno;bit - start showing one track, then another, then conducting)
+
 We're going to try a number of simple projects, starting with just getting a simple app downloaded to the devices. Then we'll see what else they can do...
 
 If you get stuck, ask for help. And remember to try and ask good questions so you get the best answers!" 
 
 
 ### Course: https://makecode.microbit.org/
-- plus techno: https://github.com/mtg101/Techno-bit/blob/main/README.md
 
 ### Goals: 
 No single goal for this class. Depending on how it goes with using Makecode not Scratch, connecting devices with wires... let's see how far we get. Ideally we can end the class with the Techno:bit demo running on multiple devices, which should be fun to show to families picking up the students. 
@@ -191,30 +192,33 @@ No single goal for this class. Depending on how it goes with using Makecode not 
 - try the Dice app
     - https://makecode.microbit.org/#tutorial:/projects/dice 
     - try it in the simulator on the website
-    - then download to your Micro:bit and try it for real!    
+    - then download to your Micro:bit and try it for real!
 - show an emoji on your Micro:bit
     - https://makecode.microbit.org/#tutorial:/projects/smiley-buttons
 - send a message to someone else
     - https://makecode.microbit.org/#tutorial:/projects/micro-chat
-    - remember to agree which Radio Channel your Micro:bits will be sharing! They have to agree, and you don't want to affect other Micro:bits in the class so your groups need their own channel    
+    - remember to agree which Radio Channel your Micro:bits will be sharing! They have to agree, and you don't want to affect other Micro:bits in the class so your groups need their own channel
 - make a sound when you receive a message
     - think how to do to this yourself, or by talking to someone else in the class
-- play Techno:bit demo to see where this can go!
-    - https://github.com/mtg101/Techno-bit/blob/main/README.md
 
-### Stretch Goals: 
-- use the Makecode Micro:bit simulator to send messages to another microbit
-- copy the Techno:bit code and use it to make your own tracks and songs
-    - https://makecode.microbit.org/S26000-11508-29408-02742 
-    - https://github.com/mtg101/Techno-bit/blob/main/README.md
+### Stretch Goals: more things you can do with this project, in class or later at home
+- find other tutorials to try!
+    - https://makecode.microbit.org/#
+- you don't need your own Microbit
+    - you can use the simulator in Makecode
+- try Techno:bit yourself and use it to make your own tracks and songs
+    - https://github.com/mtg101/Techno-bit
+- if you want your own Microbit...
+    - https://kitronik.co.uk/collections/coding/microbit-and-accessories/bbc-microbit
+    - https://thepihut.com/collections/micro-bit-kits-bundles 
 - think about how you could connect a Micro:bit to other sensors, or even to control a robot!
-    = https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit 
+    - https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit 
     - https://thepihut.com/collections/bbc-micro-bit-robotics
 
 
 
 
-## Class 6 - December 12th
+## Class 6 - December 19th
 
 ### Title: Happy Holidays!
 "Most people around the world have a celbration in the middle of winter. It's a dark cold time when we all need a good party to cheer us up!
