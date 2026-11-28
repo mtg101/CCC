@@ -1,3 +1,9 @@
+# Science Ninja Team Gatchaman
+I needed a name for this concept and well - I'm an old nerd so [Battle of the Planets](https://en.wikipedia.org/wiki/Science_Ninja_Team_Gatchaman) it is!
+
+    I mostly communicate using obscure sci-fi references.
+    Mostly.
+
 # The Kids Are Alright
 This week a gang of kids in class were hugely disruptive and loud. 
 
@@ -16,9 +22,7 @@ Then you've got the quiet ones. While the googolplexers are screaming the house 
 # "There go the kids. I must follow them, for I am their teacher."
 - Alexandre Auguste Ledru-Rollin (maybe - if he'd been a teacher not a lawyer)
 
-I don't think the basic classes are suitable for either of these groups of kids. (todo: bit harsh?)
-
-I think they all would be better off if we let them find something they want to do, and we just facilitate.
+Both these groups of kids might do better if we let them come up what they think would be fun to do in class, and we support them. 
 
 I'm confident that left to their own devices (with enabling adults) something interesting will happen. 
 
@@ -64,7 +68,8 @@ The amount of sensors, gadgets and screens you can but for £100 is amazing!
 - hardware and robotics
   - make a weather sensor (winds, humidity, temp, etc)
   - make a robot that can navigate mazes or just a room
-  - and I'm struggling to have any creative ideas (that's what we need the students for!)
+  - make LED matrix badges for all the class helpers (like my one but without needing to hand over all your phone's permissions to set the name!)
+  - andyeah  I'm struggling to have any creative ideas (that's what we need the students for!)
   - but... check out all the things you can get to play with
     - sensors
       - https://thepihut.com/collections/adafruit-sensors
@@ -91,22 +96,13 @@ The amount of sensors, gadgets and screens you can but for £100 is amazing!
   - or we can go full Unreal or Unity
   - from a simple 2D game to a full 3D game, it's all pretty easy these days
 - music / video / animation
-  - this doesn't even have to be coding
+  - this doesn't even have to be coding - just how to use free software to do cool stuff 
   - learn how to green-screen, or track moving objects and blur them, add rain to a video? that's all pretty easy these days...
   - how to make music? mix music? yep we got free DAWs for this
   - and we can mix with coding: make music for a game in a DAW - make a cut-scene video for a game...
 - I'm just listing apps and technologies...
-  - if the kids can think of it, we can do something in that area
+  - if the kids can think of it, we can do something like it
   - eg fart drones (see The Fantasy... below :)
-
-
-# Science Ninja Team Gatchaman
-I needed a name for this concept and well - I'm an old nerd so Battle of the Planets it is!
-
-    I mostly communicate using obscure sci-fi references.
-    Mostly.
-
-
 
 
 
@@ -115,13 +111,14 @@ I needed a name for this concept and well - I'm an old nerd so Battle of the Pla
 - A parent picks one of of the loud ones up and is trying to quiet them down, apologizing "Oh I'm so sorry they get all excited like this - I hope they didn't disrupt the class"
 - We respond: "Well their fart drone plan was rather distracting..."
 - Parent: "Fart dro... (kid's name)! If you're not careful they won't let you come back to these classes!"
-- Us: "Actually next week we're going to put that little gang in a separate class if we have enough helpers"
-- Parent: "Oh no I'm so sorry - thank you - they do love coming here and doing their code but... I know they're a handful"
+- Us: "Actually we are going to pull them and a couple of the others out of the main class next week because..."
+- Parent: "Oh no - but thank you for not just... and at least it won't just be them... I'm so sorry... I..."
 - Us: "Yeah we'll probably just do the basic recognising of a face next week"
 - Parent: "Hm?"
 - Us: "Recognising a face should be pretty easy, it's doing age and expressions on a local model that will be hard"
-- Parent: "Sorry you've lost me...?"
+- Parent: "What? Sorry you've lost me...?"
 - Us: "Well the drone is only supposed to make a fart noise when the person is both old and grumpy"
+- Parent: :surprised Pikachu face:
 - 6 weeks later...
   - 'fart drones' on a CV gets someone a job
   - Parents email us asking how to stop their laptops farting at them every time they log in

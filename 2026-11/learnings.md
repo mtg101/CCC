@@ -63,6 +63,16 @@ So we need to plan around this. ANd I think we kinda worked it out:
 - advanced class
   - Claude can create us checkpoints for each stage so kids don't have to start afresh each week
 
+## They are all of indeterminate age with families
+I don't have kids and I have no idea how old the students, or for that matter the helpers are. I knew this.
+
+But turns out I have no idea about genders either. No complicated 23-gender non-binary trans issues. Just back in my day: short hair boy, long hair girl. I've got genders wrong for 3 kids so far - only once out loud.
+
+**So it's just easier if everyone is they.** Only [redacted]s will object and they can [redacted] themselves. 
+
+Also I found myself stumbling when I say "when your parent**s** pick you up" or "you can show it to your parent**s**". FFS I'm from a single parent family myself. 
+
+**Just say 'your family' rather than stumbling over plural parents.** It works for parent, aunts, grandparents, siblings, guardians...
 
 
 # Changes
@@ -76,6 +86,9 @@ Beginner in beginner class, advances in beginner, beginner in advanced, advanced
 Doing a whole handout per class... not really worth it.
 
 Basically you just need 6 good tutorials (fast feedback, lots of ways to explore after, etc) and you can run the same system each week. For advanced maybe 2-3 tutorials split over the weeks. But it all works the same way. And there's not point planning a 3min intro if the kids are trickling in...
+
+
+## Project Groups
 
 
 
