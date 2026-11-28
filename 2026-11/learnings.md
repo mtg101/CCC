@@ -14,7 +14,7 @@ So: here's the things I've learned from this year, and ideas how we can improve.
 # Observations
 
 ## Beginner or Advanced Scratch? Always a Mix
-Kids and parents don't really know if they're beginners or advanced. Plus we get some Dunning–Kruger effect where someone who's done a couple of Scratch things at school things they don't need the beginners class, and kids who spend a lot of time on Scratch look at the 3D rendering engines on there and go "I am such a noob!".
+Kids and parents don't really know if they're beginners or advanced. Plus we get some Dunning–Kruger effect where someone who's done a couple of Scratch things at school things they don't need the beginners class, and kids who spend a lot of time on Scratch look at the 3D rendering engines on there and go "I am such a noob!". Add in "we've for swimming class at 10 so... you'll be OK in the advanced class at 11.15" and it's always going to be a mix. 
 
 So we need to structure all classes so it works for all levels. A simple thing everyone can do, but more for those who find that too easy. (This will be a recurring theme.)
 

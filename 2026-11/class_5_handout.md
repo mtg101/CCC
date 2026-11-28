@@ -7,7 +7,7 @@ All classes: https://github.com/mtg101/CCC/tree/main/2026-11
 No class on Dec 5th.
 
 ### Title: Tiny Tunes
-Laptops aren't the only thing that Block Code can control. Today we're going to play with Micro:bits https://microbit.org/ - tiny little computers with lots of sensors, some LEDs and a speaker.
+Laptops aren't the only thing that Block Code can control. Today we're going to play with Micro:bits https://microbit.org/ - tiny little computers with lots of sensors (temp, light level, tilt, acceleration, buttons, touch sensors... etc), some LEDs and a speaker.
 
 We're not using Scratch for this, but MakeCode works just like Scratch with nice blocks, plus it knows how to work with these Micro:bits.
 

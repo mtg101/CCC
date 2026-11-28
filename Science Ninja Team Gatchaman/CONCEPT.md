@@ -40,7 +40,7 @@ I think us old timers would be much more useful helping the kids work out how we
 - Gang of about 5 kids
   - Some of the noisy disruptive ones whose neurospice could do with a target
   - Some of the quite ones not getting any benefit from being at a class rather than home on their tablet
-  - They're all bored by the simple main class
+  - They're all going to get more out of a project like this
 
 
 # We have fun kit to play with...
@@ -60,12 +60,55 @@ The amount of sensors, gadgets and screens you can but for £100 is amazing!
 - Make music? DAWs are free software with cheap USB decks
 - Displays: do you want a bunch of small OLED I2C ones? Or strips of LEDs? 
 
+## Example Projects
+- hardware and robotics
+  - make a weather sensor (winds, humidity, temp, etc)
+  - make a robot that can navigate mazes or just a room
+  - and I'm struggling to have any creative ideas (that's what we need the students for!)
+  - but... check out all the things you can get to play with
+    - sensors
+      - https://thepihut.com/collections/adafruit-sensors
+      - https://kitronik.co.uk/collections/components/switches-sensors
+    - robots
+      - https://thepihut.com/collections/adafruit-robotics-cnc
+      - https://thepihut.com/collections/bbc-micro-bit-robotics
+      - https://kitronik.co.uk/collections/robotics
+    - gaming
+      - https://thepihut.com/collections/raspberry-pi-arcade 
+      - https://kitronik.co.uk/collections/coding/gaming
+    - and anything else from those websites...
+- AI
+  - how to vibecode a game
+  - how to use LLM chat to teach you how to code something specific (not just vibing it)
+  - running your own AI
+    - would require decent laptop with decent GFX card...
+    - but then you can run a local LLM like your own personal ChatGPT
+    - plus you can make images, recognise objects in images
+    - or text-to-voice, and voice-to-text
+    - and lots more
+- making a game
+  - Godot does simple scripted games: many Steam indy games use this
+  - or we can go full Unreal or Unity
+  - from a simple 2D game to a full 3D game, it's all pretty easy these days
+- music / video / animation
+  - this doesn't even have to be coding
+  - learn how to green-screen, or track moving objects and blur them, add rain to a video? that's all pretty easy these days...
+  - how to make music? mix music? yep we got free DAWs for this
+  - and we can mix with coding: make music for a game in a DAW - make a cut-scene video for a game...
+- I'm just listing apps and technologies...
+  - if the kids can think of it, we can do something in that area
+  - eg fart drones (see The Fantasy... below :)
+
 
 # Science Ninja Team Gatchaman
 I needed a name for this concept and well - I'm an old nerd so Battle of the Planets it is!
 
     I mostly communicate using obscure sci-fi references.
     Mostly.
+
+
+
+
 
 # The fantasy...
 - A gang of kids are hugely disruptive in class shouting about how you could make an AI drone that would make fart noises when it saw old people being grumpy. A quiet kid hears and adds a fart joke to the game their making, and when the loud ones notice... all hell breaks loose!
@@ -85,5 +128,5 @@ I needed a name for this concept and well - I'm an old nerd so Battle of the Pla
   - One parent makes the mistake of saying "Well at least they didn't..." in front of the kids
     - and we have our next project! *hwaiting!*
    
-Farts this maybe: [but it's a doable project for under £100](https://github.com/mtg101/CCC/blob/main/Science%20Ninja%20Team%20Gatchaman/FARTDRONE.md). 
+Farts this may be: [but it's a doable project for under £100](https://github.com/mtg101/CCC/blob/main/Science%20Ninja%20Team%20Gatchaman/FARTDRONE.md). 
 
