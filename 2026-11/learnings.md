@@ -1,0 +1,108 @@
+# 2026 Class Learnings
+So the new class of 2026 is coming to an end - and by new class I mean all the teachers and assistants!
+
+Despite technical issues with the school WiFi not working until the last few classes of the year (phone and tablet and 5G boxes got us through, despite the classroom being a little Faraday Cagey...), none of the teachers knowing Scratch in any useful way beyond "well I get what an IF block does" (thank the gods for our Duke of Edinburgh assistants who actually know the ins-and-outs of Scratch!), and nobody in thr group having any pedagogic training... 
+
+The kids seem to enjoy it. The parents all say their love the classes. Kids we thought were just going through the motions then want to get Scratch accounts so they can continue at home. Parents are asking us about what sort of laptop to get for their kid so they stop hogging the main family laptop! 
+
+But we know we're not doing the best for all the kids. Some turn up, do the lesson in silence on their own without ever asking a question to talking to anyone else. May as well have done the tutorial at home. Others look at the tutorial and it looks too easy. Other slog through the steps, get things working, but when you ask them "so what could you make it do differently?" only ever talk about different sounds or images - not the code.
+
+We can do better.
+
+So: here's the things I've learned from this year, and ideas how we can improve.
+
+# Observations
+
+## Beginner or Advanced Scratch? Always a Mix
+Kids and parents don't really know if they're beginners or advanced. Plus we get some Dunning–Kruger effect where someone who's done a couple of Scratch things at school things they don't need the beginners class, and kids who spend a lot of time on Scratch look at the 3D rendering engines on there and go "I am such a noob!".
+
+So we need to structure all classes so it works for all levels. A simple thing everyone can do, but more for those who find that too easy. (This will be a recurring theme.)
+
+## Fast Feedback
+Many of the Raspberry Pi courses take a lot of set up before you can see what your code is doing.
+
+The classic is that making a scrolling background requires making a background, then editing ato copy/pasta it into a sprite that you then use broadcasts to... It's a whole bunch of dragging in code blocks to set things up for some future clever result. 
+
+But it results in us just saying "yeah keep following the instructions, and then you'll see later..."
+
+I'm no pedagog but I've heard kids are worse with delayed gratification than us adults so...
+
+**So we need to make sure that all the tutorials we pick are quick to get something the kids can see working.**
+
+I saw this in [Class 4](class_4_handout.md) where you have to mess about centering sprites, broadcasting things, and all sorts before you see your sprite jump. The best students only got as far as basic jumping :(
+
+Even in the advanced class, with kids who should be in the advance class: messing about with all that setup for Nature Rover before you can see you code do anything?
+
+Well the kids plough through it, but it leads to the next problem...
+
+## Understanding What Code Lets Them Do: not just following instructions...
+So we get the kids to drag lots of blocks around to eventually get to something working. Lots of the kids can follow instructions for no good reason very well (see Rant below...) but...
+
+But you ask them "so what do you want to make it do now?" and... they don't seem to get that they can change the code to make it do different things. They just followed the instructions, it worked, so they did good. (see Rant below!)
+
+**We need to make sure the kids understand that they are in control, and these blocks are how they make computers do what they want.**
+
+Fast feedback helps here. If you can add just a few blocks and make something happen, we can then say "so how could you change it? Make them move faster? Make them go the other way?" so they understand the code let's them be in charge.
+
+## Tardiness
+You aren't going to have the whole class there spot on at 10am. Or by 10.10am...
+
+Can't do much about it: we have to structure classes to work if we have a trickle of students coming in. 
+
+Big 3min speeches to kick of the class don't work. Need to be able to say "hey come on in, grab a seat, here's what we're doing this week" in like 30s.
+
+
+## Scratch Accounts
+Nobody wants them... until they do.
+
+At the beginning of the course most kids don't have them, parents don't get it so even if we email them they don't do it. But then a kids gets it - and they want to continue their project at home.
+
+So we need to plan around this. ANd I think we kinda worked it out:
+- beginner classes are a new tutorial each week
+  - you only need an account if you want to keep doing it
+- advanced class
+  - Claude can create us checkpoints for each stage so kids don't have to start afresh each week
+
+
+
+# Changes
+
+## Fast Feedback, Understand It, Get Creative
+Beginner in beginner class, advances in beginner, beginner in advanced, advanced in advanced... it works for everyone.
+
+
+
+## Class Templates
+Doing a whole handout per class... not really worth it.
+
+Basically you just need 6 good tutorials (fast feedback, lots of ways to explore after, etc) and you can run the same system each week. For advanced maybe 2-3 tutorials split over the weeks. But it all works the same way. And there's not point planning a 3min intro if the kids are trickling in...
+
+
+
+
+
+
+# Rant
+I saw an instagram post recently that said something like:
+
+    "Kids are experts at learning, they do it all the time, from walking to talking to playing to exploring... then we send them to school and tell them they aren't doing well because they don't learn the way we try to teach them." 
+
+The joke of course is...
+
+![No, it's the children who are wrong.](noits.png)
+
+But it's not funny when you see it for yourself. (I don't have kids myself, so this is all new to me starting to help out this year.)
+
+When the smartest kids in the classes we run are all 'struggling at school' according to their parents - I flip between tearing up and feeling rising anger. 
+
+Now let's be clear: I'm not blaming teachers. I'm blaming systems.
+
+    "All organizations are perfectly designed to get the results they get!"
+    W. Edwards Deming
+
+When schools are rated on attendance and GCSE results and not much else... that's what they produce: good attendance and GCSEs for most pupils. (while the numbers of excluded and those with SEND who drop out keep growing...)
+
+Well there's not much we can do about school systems (well - voting helps!) but hopefully we can provide something where these kids can learn without pressure. Learn for the sake of it being fun to learn stuff. 
+
+
+
