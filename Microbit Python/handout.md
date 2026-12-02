@@ -1,5 +1,5 @@
-# Micro:bit: From Blocks to Python
-A 6-week course where we go from blocks to typing real code.
+# Microbit Blocks to Python
+You already know Blocks. Now we use MakeCode's Blocks / Python switch to turn what you know into typing real Python code.
 
 Quick top link: https://github.com/mtg101/CCC
 

@@ -1,4 +1,4 @@
-# Micro:bit: From Blocks to Python, session plans
+# Microbit Blocks to Python, session plans
 For helpers. Students use [handout.md](handout.md). Course overview and the weekly routine are in [README.md](README.md).
 
 Every session follows the same shape: **Goal** (fast feedback, everyone), **Change It** (understand it, find the line and change it), **Stretch** (get creative). Intros are one or two sentences, because people arrive in a trickle.

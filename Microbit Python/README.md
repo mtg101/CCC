@@ -1,5 +1,5 @@
-# Micro:bit: From Blocks to Python
-A 6-week follow-on course for students who've done the [micro:bit MakeCode intro course](../Microbit%20Intro/README.md) (or lots of Scratch) and are ready to start typing real code.
+# Microbit Blocks to Python
+A 6-week follow-on course that builds on what students already know from Blocks. They've done the [micro:bit MakeCode intro course](../Microbit%20Intro/README.md) (or lots of Scratch), and now MakeCode's ability to flip any program between Blocks and Python helps them step from dragging blocks to typing real code.
 
 Quick top link: https://github.com/mtg101/CCC
 
