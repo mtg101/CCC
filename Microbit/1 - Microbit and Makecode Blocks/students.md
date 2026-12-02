@@ -75,7 +75,7 @@ Tell us what you're trying to do, and what isn't working, like "I pressed A but 
 ---
 
 ## Peek at the code
-Every MakeCode project can switch from **Blocks** to **Python** or **JavaScript** with the buttons at the top. It's the same program, just written as text. Have a look at your own projects! That's what our next micro:bit course is all about.
+Every MakeCode project can switch from **Blocks** to **Python** or **JavaScript** with the buttons at the top. It's the same program, just written as text. Have a look at your own projects! That's what our next course, Microbit Blocks to Python, is all about.
 
 ## Want to keep going at home?
 - You don't need your own micro:bit: everything works in the **simulator** on https://makecode.microbit.org/

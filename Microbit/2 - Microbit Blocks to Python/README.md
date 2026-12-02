@@ -1,5 +1,5 @@
-# Micro:bit: From Blocks to Python
-A 6-week follow-on course for students who've done the [micro:bit MakeCode intro course](../Microbit%20Intro/README.md) (or lots of Scratch) and are ready to start typing real code.
+# Microbit Blocks to Python
+A 6-week follow-on course that builds on the MakeCode Blocks students already know. MakeCode can flip any project between Blocks and Python, so students start by looking at their own block programs as Python, then gradually start typing it themselves. For students who've done [Microbit and MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (or lots of Scratch).
 
 Quick top link: https://github.com/mtg101/CCC
 
@@ -17,7 +17,7 @@ MakeCode lets you flip the same program between **Blocks**, **Python** and **Jav
 And JavaScript? We show it once or twice to make the point that **it's all just code**. Blocks, Python and JavaScript are different ways of writing the same instructions. Once you get one, the others are much less scary.
 
 ## Why this suits us
-From [the 2026-11 learnings](../2026-11/learnings.md): our Duke of Edinburgh helpers are the Scratch experts, and the rest of us are "just" experienced developers. Well, this course is where the old timers get to shine. Indentation errors, typos, reading an error message: that's our day job!
+From [the 2026-11 learnings](../../2026-11/learnings.md): our Duke of Edinburgh helpers are the Scratch experts, and the rest of us are "just" experienced developers. Well, this course is where the old timers get to shine. Indentation errors, typos, reading an error message: that's our day job!
 
 ## How every session works
 Same shape every week, as suggested in learnings.md. No big speeches, no handout per class.

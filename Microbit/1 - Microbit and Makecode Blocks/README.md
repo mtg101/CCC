@@ -7,7 +7,7 @@ A 6-week course where students make a tiny real computer do what they tell it: p
 - MakeCode: https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
 
-This page is for us helpers. It's built on the lessons in [2026-11/learnings.md](../2026-11/learnings.md):
+This page is for us helpers. It's built on the lessons in [2026-11/learnings.md](../../2026-11/learnings.md):
 - **Fast feedback**: something on the micro:bit lights up, moves or beeps within 5 minutes of sitting down. Every week.
 - **Understand it, get creative**: every week has "change it" questions about the *code*, not just which picture to show.
 - **Works for every level**: a quick win everyone can do, then a menu of tutorials from easy to hard, then build-your-own challenges.
@@ -18,7 +18,7 @@ This page is for us helpers. It's built on the lessons in [2026-11/learnings.md]
 ## Why micro:bit?
 The students already know blocks from Scratch, and a few will have met the micro:bit in Class 5 of the November course. MakeCode blocks look and feel like Scratch, but the code runs on a real device you can hold, shake, wire up and carry across the room. That's instant "I made a thing" magic.
 
-MakeCode also lets you flip any project between **Blocks**, **Python** and **JavaScript**. We don't teach text code in this course, but each week ends with a 1-minute "peek at the Python" so the follow-on course (micro:bit Blocks to Python) feels like a small step, not a cliff.
+MakeCode also lets you flip any project between **Blocks**, **Python** and **JavaScript**. We don't teach text code in this course, but each week ends with a 1-minute "peek at the Python" so the follow-on course (Microbit Blocks to Python) feels like a small step, not a cliff.
 
 # The class template (every week)
 
@@ -132,5 +132,5 @@ MakeCode runs in the browser and keeps working once the page has loaded, so open
 - **Helper notes:** students work in pairs this week to share kit. Put LEDs and resistors in small pots per pair so nothing ends up on the floor. Families picking up love a room full of blinking traffic lights, so leave them running at the end.
 
 # After this course
-- **micro:bit Blocks to Python** (follow-on course, planned separately): the same kinds of projects, but students flip from Blocks to Python in MakeCode and slowly start typing instead of dragging. Every "peek at the Python" in this course is a preview of that.
+- **[Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md)** (the follow-on course): the same kinds of projects, but students flip from Blocks to Python in MakeCode and slowly start typing instead of dragging. Every "peek at the Python" in this course is a preview of that.
 - Students who want their own micro:bit: links on the [student page](students.md#want-to-keep-going-at-home). They can carry on in the simulator for free without one.

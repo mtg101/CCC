@@ -5,8 +5,8 @@ None of these are fully planned. Each one is a sketch: who it's for, what kit we
 
 Courses already being planned elsewhere:
 - **Generic Scratch** - the reusable intro course from [learnings](../2026-11/learnings.md), see [Generic Scratch](../Generic%20Scratch/)
-- **micro:bit MakeCode intro** - blocks, sensors, screen, speaker, radio, breadboard traffic lights, see [Microbit Intro](../Microbit%20Intro/README.md)
-- **micro:bit Blocks to Python** - the follow-on, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code)
+- **Microbit and MakeCode Blocks** - blocks, sensors, screen, speaker, radio, breadboard traffic lights, see [Microbit and MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
+- **Microbit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), see [Microbit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](../Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
 - **Butlerian Jihad** - off-grid mesh networks, see [CONCEPT](../Butlerian%20Jihad/CONCEPT.md)
 
@@ -23,13 +23,20 @@ From [learnings.md](../2026-11/learnings.md), any course on this list needs:
 
 # At a glance
 
+**My ideas**
+
 | Course | Ages (rough) | Kit | Needs installs? | Good after |
 |---|---|---|---|---|
 | [Vibe Coding](#vibe-coding-making-things-with-ai) | 11+ | Laptops, AI tool (see age note) | No, browser | Scratch |
 | [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
+
+**Other suggestions**
+
+| Course | Ages (rough) | Kit | Needs installs? | Good after |
+|---|---|---|---|---|
 | [Make Music with Code](#make-music-with-code) | 9+ | Laptops, headphones | No, browser | Nothing needed |
 | [Make Your Own Website](#make-your-own-website) | 10+ | Laptops | No, browser | Scratch |
-| [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or micro:bit Python |
+| [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or Microbit Blocks to Python |
 | [How Does AI Learn?](#how-does-ai-learn) | 8+ | Laptops with webcams | No, browser | Nothing needed |
 | [Codebreakers](#codebreakers-secret-messages) | 9+ | Paper, laptops | No | Scratch |
 | [Pico Electronics](#raspberry-pi-pico-electronics) | 11+ | Picos, breadboards, sensors (in the cupboard) | Yes | micro:bit courses |
@@ -38,7 +45,11 @@ From [learnings.md](../2026-11/learnings.md), any course on this list needs:
 Ages are a guess. As we learned: kids (and families) don't really know their level, so treat these as "who it's aimed at" rather than a door policy.
 
 
-# Vibe Coding: making things with AI
+# My ideas
+The ones I actually want to run.
+
+
+## Vibe Coding: making things with AI
 Everyone's talking about AI writing code. Let's show kids how to use it well, and more importantly, how to stay in charge of it.
 
 The point isn't "type a wish, get a game". It's the same lesson as Scratch: **you are in control, the code is how you make the computer do what you want**. AI just means the code shows up faster, so the skill becomes knowing what to ask for, reading what comes back, and spotting when it's wrong.
@@ -67,7 +78,7 @@ Safeguarding sign-off needed before running this one.
 **Why it fits us:** fast feedback is built in, and it hits the "following instructions vs understanding" problem head on. Also it's what the Gatchaman project groups will be using anyway.
 
 
-# 8-Bit Retro Coding: ZX Spectrum & C64
+## 8-Bit Retro Coding: ZX Spectrum & C64
 The computers I learned on. 48K of memory, and you could make them do anything if you knew where to `POKE`.
 
 Old machines are actually great for learning how computers really work: there's no operating system in the way, the screen is just memory, and you can change the border colour with one instruction. Instant feedback, 1982 style.
@@ -91,7 +102,11 @@ Old machines are actually great for learning how computers really work: there's 
 **Why it fits us:** surprisingly fast feedback, and it really shows kids there's no magic, just numbers in memory. Good for the "already did the Scratch in 5 minutes" kids.
 
 
-# Make Music with Code
+# Other suggestions
+Other ideas that came up while brainstorming. Good options, but not ones I've picked myself yet.
+
+
+## Make Music with Code
 Code that makes music, live, while you change it. No sprites, no setup, just sound.
 
 **Ages:** 9+
@@ -111,7 +126,7 @@ Code that makes music, live, while you change it. No sprites, no setup, just sou
 **Why it fits us:** the fastest feedback of anything on this list, and it grabs the kids who don't care about games. Ties in nicely with the micro:bit Techno:bit stuff.
 
 
-# Make Your Own Website
+## Make Your Own Website
 HTML, CSS and a bit of JavaScript. Every kid uses websites, few know they can just... make one.
 
 **Ages:** 10+
@@ -131,7 +146,7 @@ HTML, CSS and a bit of JavaScript. Every kid uses websites, few know they can ju
 **Why it fits us:** fast feedback (edit, refresh), real-world skill, and the "choose your own adventure" from the Scratch course carries straight over.
 
 
-# Python Games with Pygame Zero
+## Python Games with Pygame Zero
 The step from blocks to text, aimed at kids who've done Scratch. [Pygame Zero](https://pygame-zero.readthedocs.io/) is designed for exactly this: a game in a handful of lines, no boilerplate.
 
 **Ages:** 10+
@@ -148,10 +163,10 @@ The step from blocks to text, aimed at kids who've done Scratch. [Pygame Zero](h
 
 **Stretch goals:** high score table; two-player mode; rewrite one of your old Scratch games in Python.
 
-**Why it fits us:** natural next step after Scratch or the micro:bit Python course. Text coding with fast feedback is rare, Pygame Zero gets it.
+**Why it fits us:** natural next step after Scratch or the Microbit Blocks to Python course. Text coding with fast feedback is rare, Pygame Zero gets it.
 
 
-# How Does AI Learn?
+## How Does AI Learn?
 Train your own AI to recognise things, in the browser, in minutes. No coding needed to start, so it works for the youngest kids too, and then you plug it into Scratch.
 
 **Ages:** 8+
@@ -173,7 +188,7 @@ Train your own AI to recognise things, in the browser, in minutes. No coding nee
 **Note:** webcams and kids' faces - check with safeguarding. Teachable Machine runs in the browser and doesn't need to upload images, but we should make sure families know what we're doing.
 
 
-# Codebreakers: Secret Messages
+## Codebreakers: Secret Messages
 Ciphers, codes and code breaking. Starts on paper, ends with code. Links nicely to Bletchley Park and why the Butlerian Jihad worries about AI breaking encryption.
 
 **Ages:** 9+
@@ -193,7 +208,7 @@ Ciphers, codes and code breaking. Starts on paper, ends with code. Links nicely 
 **Why it fits us:** half unplugged, so it survives WiFi failure. Great for kids who love puzzles (and googolplexes).
 
 
-# Raspberry Pi Pico Electronics
+## Raspberry Pi Pico Electronics
 For after the micro:bit courses: real electronics with a real microcontroller, coded in MicroPython. We already have Picos in the cupboard.
 
 **Ages:** 11+
@@ -213,7 +228,7 @@ For after the micro:bit courses: real electronics with a real microcontroller, c
 **Why it fits us:** natural next step from micro:bit, uses kit we already have, and feeds straight into the Gatchaman project groups.
 
 
-# Make a Real Game in Godot
+## Make a Real Game in Godot
 The engine plenty of indie games on Steam are made with. Free, runs on most laptops, and has its own simple scripting language (GDScript, which looks a lot like Python).
 
 **Ages:** 12+
