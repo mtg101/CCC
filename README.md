@@ -12,6 +12,9 @@ Cool little devices with lots of sensors you can program. Plus the MakeCode way 
 
 - [Microbit Intro](Microbit%20Intro/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, breadboard traffic lights). [Student page](Microbit%20Intro/students.md) · [Kit list](Microbit%20Intro/KIT.md)
 
+# Other Courses
+Ideas for courses beyond Scratch and micro:bit: vibe coding with AI, 8-bit retro coding on the ZX Spectrum and C64, music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).
+
 # Science Ninja Team Gatchaman
 The basic lessons don't work for all the kids. A group project assisted by us (and AI) might be a better way to engage them. 
 
