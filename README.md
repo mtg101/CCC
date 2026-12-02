@@ -10,6 +10,9 @@ Having learned from trying to script all the classes, we know generic classes li
 # Microbit
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python (and JS), so it's a cool way to transition from blocks to text coding. 
 
+# Other Courses
+Ideas for courses beyond Scratch and micro:bit: vibe coding with AI, 8-bit retro coding on the ZX Spectrum and C64, music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).
+
 # Science Ninja Team Gatchaman
 The basic lessons don't work for all the kids. A group project assisted by us (and AI) might be a better way to engage them. 
 

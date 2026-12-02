@@ -1,0 +1,237 @@
+# Other Course Ideas
+Scratch is a great start, but some kids have already outgrown it, and some will never get excited about cats and sprites. So here's a menu of other 6-week courses we could run.
+
+None of these are fully planned. Each one is a sketch: who it's for, what kit we need, and a rough shape for the 6 weeks. If one gets picked, it gets its own folder with a proper plan.
+
+Courses already being planned elsewhere:
+- **Generic Scratch** - the reusable intro course from [learnings](../2026-11/learnings.md), see [Generic Scratch](../Generic%20Scratch/)
+- **micro:bit MakeCode intro** - blocks, sensors, screen, speaker, radio, breadboard traffic lights
+- **micro:bit Blocks to Python** - the follow-on, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code)
+- **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](../Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
+- **Butlerian Jihad** - off-grid mesh networks, see [CONCEPT](../Butlerian%20Jihad/CONCEPT.md)
+
+
+# Rules every course has to follow
+From [learnings.md](../2026-11/learnings.md), any course on this list needs:
+- **Fast feedback** - something visibly working in the first 10 minutes of every class. No "keep following the instructions, you'll see later..."
+- **A goal and stretch goals** - a simple thing everyone can do, then more for those who find it too easy. Every class is a mixed-ability class, whatever it says on the label.
+- **Kids in charge of the code** - every class ends with "so what could you change?" and the answer should be about the code, not just the pictures.
+- **Works with a trickle of arrivals** - 30-second intro, not a 3-minute speech. Same class template every week.
+- **Doesn't need accounts or saving between weeks** - or if it does, we have checkpoints ready so nobody starts from scratch (lowercase).
+- **Works when the school WiFi doesn't** - or at least has a plan B.
+
+
+# At a glance
+
+| Course | Ages (rough) | Kit | Needs installs? | Good after |
+|---|---|---|---|---|
+| [Vibe Coding](#vibe-coding-making-things-with-ai) | 11+ | Laptops, AI tool (see age note) | No, browser | Scratch |
+| [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
+| [Make Music with Code](#make-music-with-code) | 9+ | Laptops, headphones | No, browser | Nothing needed |
+| [Make Your Own Website](#make-your-own-website) | 10+ | Laptops | No, browser | Scratch |
+| [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or micro:bit Python |
+| [How Does AI Learn?](#how-does-ai-learn) | 8+ | Laptops with webcams | No, browser | Nothing needed |
+| [Codebreakers](#codebreakers-secret-messages) | 9+ | Paper, laptops | No | Scratch |
+| [Pico Electronics](#raspberry-pi-pico-electronics) | 11+ | Picos, breadboards, sensors (in the cupboard) | Yes | micro:bit courses |
+| [Make a Real Game in Godot](#make-a-real-game-in-godot) | 12+ | Decent laptops | Yes | Python Games |
+
+Ages are a guess. As we learned: kids (and families) don't really know their level, so treat these as "who it's aimed at" rather than a door policy.
+
+
+# Vibe Coding: making things with AI
+Everyone's talking about AI writing code. Let's show kids how to use it well, and more importantly, how to stay in charge of it.
+
+The point isn't "type a wish, get a game". It's the same lesson as Scratch: **you are in control, the code is how you make the computer do what you want**. AI just means the code shows up faster, so the skill becomes knowing what to ask for, reading what comes back, and spotting when it's wrong.
+
+**Ages:** 11+
+
+**Kit:** Laptops with a browser. An AI coding tool that makes single-page web apps.
+
+**Big caveat - age limits:** most AI chat tools have minimum ages (often 13+, some 18+) and need accounts. Options:
+- a helper drives the AI on the big screen and the kids tell them what to ask for (works at any age, and is honestly a good format)
+- kids work in pairs with a helper's laptop
+- check if there's a kids/education tool that's appropriate at the time we run it
+
+Safeguarding sign-off needed before running this one.
+
+**Shape:**
+1. **Wish it into existence** - describe a simple game (click the thing, get a point), get it working in 10 minutes. Fast feedback!
+2. **Read the code** - find the number that controls speed, change it by hand, see what happens. Then the colours. Then the score.
+3. **The AI is wrong sometimes** - ask for something tricky, find the bug together. How do you describe a bug well? (Same as asking us for help: "it's broken!" vs "the score goes up twice when I click".)
+4. **Say exactly what you mean** - writing a clear spec. Pair up: one writes the instructions, the other builds exactly what's written. Hilarity.
+5. **Own project** - plan it, build it, test it.
+6. **Show and tell** - demo to the class (and families at pick-up).
+
+**Stretch goals:** ask the AI to explain a line you don't understand; rebuild a small bit in Scratch to prove you get it; make it work on a phone.
+
+**Why it fits us:** fast feedback is built in, and it hits the "following instructions vs understanding" problem head on. Also it's what the Gatchaman project groups will be using anyway.
+
+
+# 8-Bit Retro Coding: ZX Spectrum & C64
+The computers I learned on. 48K of memory, and you could make them do anything if you knew where to `POKE`.
+
+Old machines are actually great for learning how computers really work: there's no operating system in the way, the screen is just memory, and you can change the border colour with one instruction. Instant feedback, 1982 style.
+
+**Ages:** 11+ (the assembler part is properly hard, but it's tiny steps, and the BASIC part works for younger)
+
+**Kit:** Laptops with a browser-based emulator (e.g. [8bitworkshop](https://8bitworkshop.com/) has C64 and assembler support built in, check current platform list). Optional: Fuse (Spectrum) and VICE (C64) desktop emulators. Bonus: if anyone has a real Spectrum or C64 in their loft, bring it in for show and tell!
+
+**Recommendation:** pick **one** machine per course. Two different CPUs (Z80 vs 6502) in 6 weeks is too much. C64 probably has the better tooling and sprites; the Spectrum has the better nostalgia for UK families. Maybe run one, then the other next term.
+
+**Shape:**
+1. **BASIC** - `10 PRINT "HELLO"` / `20 GOTO 10`. Fill the screen in 30 seconds. Then make it ask your name. Fast feedback.
+2. **POKE and PEEK** - the screen and border are just memory. `POKE 53280,2` (C64) / `BORDER 2` and `OUT 254,2` (Spectrum) - change the colour by writing a number to the right place.
+3. **First assembler** - the same border change, but in machine code. Three instructions. Then make it flash. Notice how *fast* it is compared to BASIC.
+4. **Loops and keys** - a loop in assembler, read the keyboard, move a character around the screen.
+5. **Sprites / graphics** - C64 hardware sprites, or Spectrum user-defined graphics. Draw your own 8x8 character on graph paper first.
+6. **Make a tiny demo** - border stripes, a scrolling message, some beeps. Demoscene style. Show and tell.
+
+**Stretch goals:** make a sound effect; count how many bytes your program is; find out how much memory a phone has compared to a Spectrum (and how much a Scratch project uses).
+
+**Why it fits us:** surprisingly fast feedback, and it really shows kids there's no magic, just numbers in memory. Good for the "already did the Scratch in 5 minutes" kids.
+
+
+# Make Music with Code
+Code that makes music, live, while you change it. No sprites, no setup, just sound.
+
+**Ages:** 9+
+
+**Kit:** Laptops and headphones (lots of headphones, or this will be the loudest class ever). Browser-based: [Strudel](https://strudel.cc/) runs in a browser with nothing to install. [Sonic Pi](https://sonic-pi.net/) is the classic (needs installing, has a great built-in tutorial, and Raspberry Pi has [projects for it](https://projects.raspberrypi.org/en/projects?software%5B%5D=sonic-pi)).
+
+**Shape:**
+1. **Make a beep** - one line plays a note. Change the number, change the note. Then a drum loop.
+2. **Loops and patterns** - repeat a beat, layer a bass line on top.
+3. **Melody** - play a tune you know (start with something simple everyone knows).
+4. **Randomness** - let the computer improvise. Random notes from a scale.
+5. **Build a track** - intro, verse, drop. Work in pairs or small groups.
+6. **Live gig** - perform your track live to the class, changing the code as it plays.
+
+**Stretch goals:** make the music for a Scratch game; sample your own voice; work out what makes something sound "happy" vs "spooky".
+
+**Why it fits us:** the fastest feedback of anything on this list, and it grabs the kids who don't care about games. Ties in nicely with the micro:bit Techno:bit stuff.
+
+
+# Make Your Own Website
+HTML, CSS and a bit of JavaScript. Every kid uses websites, few know they can just... make one.
+
+**Ages:** 10+
+
+**Kit:** Laptops with a browser. An online editor like [CodePen](https://codepen.io/) (live preview as you type, no install), or just a text editor and a browser. Free hosting at the end via something like GitHub Pages if families want it online.
+
+**Shape:**
+1. **Hello web** - a page about you. Heading, paragraph, picture. Save, refresh, see it.
+2. **Make it pretty** - CSS colours, fonts, borders. Change one line, the whole page changes.
+3. **Links and pages** - a mini site about something you're into (a game, a band, a football team, a pet).
+4. **Make it do things** - a button that changes something. First JavaScript.
+5. **A tiny game or quiz** - click counter, quiz, or "choose your own adventure" (like Class 3's book, but on the web).
+6. **Publish and show** - get it online (with family permission) and show the class.
+
+**Stretch goals:** make it look good on a phone; animate something with CSS; view source on a real website and find something you recognise.
+
+**Why it fits us:** fast feedback (edit, refresh), real-world skill, and the "choose your own adventure" from the Scratch course carries straight over.
+
+
+# Python Games with Pygame Zero
+The step from blocks to text, aimed at kids who've done Scratch. [Pygame Zero](https://pygame-zero.readthedocs.io/) is designed for exactly this: a game in a handful of lines, no boilerplate.
+
+**Ages:** 10+
+
+**Kit:** Laptops with Python and Pygame Zero installed (e.g. via [Thonny](https://thonny.org/), which is beginner friendly and also works with the Pico). Needs a setup session on the laptops before the course starts.
+
+**Shape:**
+1. **A character on the screen** - draw an actor, move it with the arrow keys. Same idea as Scratch, now in text.
+2. **Collect things** - collisions and a score. (Compare with the Scratch version: same logic, different words.)
+3. **Enemies** - things that chase you, lives, game over.
+4. **Make it yours** - your own graphics and sounds.
+5. **Levels** - make it get harder.
+6. **Arcade day** - everyone plays everyone else's games.
+
+**Stretch goals:** high score table; two-player mode; rewrite one of your old Scratch games in Python.
+
+**Why it fits us:** natural next step after Scratch or the micro:bit Python course. Text coding with fast feedback is rare, Pygame Zero gets it.
+
+
+# How Does AI Learn?
+Train your own AI to recognise things, in the browser, in minutes. No coding needed to start, so it works for the youngest kids too, and then you plug it into Scratch.
+
+**Ages:** 8+
+
+**Kit:** Laptops with webcams. [Teachable Machine](https://teachablemachine.withgoogle.com/) (browser, no account needed to try). [Machine Learning for Kids](https://machinelearningforkids.co.uk/) connects models to Scratch.
+
+**Shape:**
+1. **Teach it to see** - train a model to tell thumbs up from thumbs down. Fast feedback: it works in 5 minutes.
+2. **Fool it** - what makes it get things wrong? Bad lighting, different people, hats... What does that tell us about the data?
+3. **Sounds and poses** - train on sounds (clap vs click) or body poses.
+4. **Plug it into Scratch** - a Scratch game you control with gestures.
+5. **Build something** - rock paper scissors against the computer, a sorting game, a sign language spotter.
+6. **Show and tell** - and a chat about where AI gets used, and when it gets things wrong (fairness, bias, who's in the training data).
+
+**Stretch goals:** train a model on your own drawings; find something it's really bad at and explain why.
+
+**Why it fits us:** fast feedback, works for any age, and it's the gentle first step towards the fart drone's "is this person old and grumpy?" model.
+
+**Note:** webcams and kids' faces - check with safeguarding. Teachable Machine runs in the browser and doesn't need to upload images, but we should make sure families know what we're doing.
+
+
+# Codebreakers: Secret Messages
+Ciphers, codes and code breaking. Starts on paper, ends with code. Links nicely to Bletchley Park and why the Butlerian Jihad worries about AI breaking encryption.
+
+**Ages:** 9+
+
+**Kit:** Paper and pencils, cipher wheels (print and cut out), laptops with Scratch or Python.
+
+**Shape:**
+1. **Caesar cipher** - on paper with a cipher wheel. Send a secret message to a friend. Then crack someone else's.
+2. **Make the computer do it** - a Caesar encoder in Scratch (or Python for the keen ones).
+3. **Breaking codes** - letter frequency. Why is 'E' a giveaway? Make the computer count letters.
+4. **Better codes** - keyword ciphers, Vigenère. Harder to crack.
+5. **Passwords** - why "password123" is bad, how long a computer takes to guess passwords.
+6. **Code challenge** - teams set and solve each other's puzzles.
+
+**Stretch goals:** research Enigma and Alan Turing; make a cipher nobody in the class can crack; find out what the padlock in your browser means.
+
+**Why it fits us:** half unplugged, so it survives WiFi failure. Great for kids who love puzzles (and googolplexes).
+
+
+# Raspberry Pi Pico Electronics
+For after the micro:bit courses: real electronics with a real microcontroller, coded in MicroPython. We already have Picos in the cupboard.
+
+**Ages:** 11+
+
+**Kit:** Raspberry Pi Picos (W if we want WiFi), breadboards, LEDs, resistors, buttons, buzzers, a few sensors. Laptops with [Thonny](https://thonny.org/). Raspberry Pi have [Pico projects](https://projects.raspberrypi.org/en/pathways/pico-intro) to follow.
+
+**Shape:**
+1. **Blink** - the on-board LED, then one on a breadboard. Change the speed.
+2. **Traffic lights** - three LEDs and a button (familiar from the micro:bit course, now with more wiring).
+3. **Make noise** - buzzer tunes, a reaction game.
+4. **Sensors** - temperature, light, motion. Print readings, react to them.
+5. **Build a gadget** - a burglar alarm, a plant watering reminder, a night light.
+6. **Show and tell** - families test the gadgets at pick-up.
+
+**Stretch goals:** a Pico W that shows readings on your phone; an OLED screen; a weather station (hello, Gatchaman project list).
+
+**Why it fits us:** natural next step from micro:bit, uses kit we already have, and feeds straight into the Gatchaman project groups.
+
+
+# Make a Real Game in Godot
+The engine plenty of indie games on Steam are made with. Free, runs on most laptops, and has its own simple scripting language (GDScript, which looks a lot like Python).
+
+**Ages:** 12+
+
+**Kit:** Laptops that can run [Godot](https://godotengine.org/) (most can for 2D, but check the school ones). Needs installing. Probably best with saved projects between weeks, so checkpoints are a must.
+
+**Shape:**
+1. **Something on screen** - a character you can move. Godot's editor is a lot to take in, so keep it to just this.
+2. **Physics** - jump, fall, land on platforms.
+3. **Collect and score** - coins, a score on screen.
+4. **Enemies and danger** - things that hurt you, restarting.
+5. **Make it yours** - art, sound, level design.
+6. **Play day** - everyone plays everyone's games.
+
+**Stretch goals:** a second level; a title screen; export it to play in a browser.
+
+**Why it fits us:** a big "this is what real game devs use" moment. But it's the least fast-feedback course here (lots of editor to learn), so probably only for kids who've done Python Games or similar. Maybe better as a Gatchaman project than a whole-class course.
+
+
+# What next?
+Pick one or two to plan properly. Suggestion: **Make Music with Code** (fast feedback, no installs, works for any age, different crowd from the game kids) and **8-Bit Retro Coding** (because, well, obviously) would be the most fun to try first, with **Vibe Coding** once we've worked out the age limits and safeguarding.
