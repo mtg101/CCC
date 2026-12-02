@@ -1,5 +1,5 @@
 # Micro:bit: From Blocks to Python
-A 6-week follow-on course for students who've done the micro:bit MakeCode intro course (or lots of Scratch) and are ready to start typing real code.
+A 6-week follow-on course for students who've done the [micro:bit MakeCode intro course](../Microbit%20Intro/README.md) (or lots of Scratch) and are ready to start typing real code.
 
 Quick top link: https://github.com/mtg101/CCC
 
