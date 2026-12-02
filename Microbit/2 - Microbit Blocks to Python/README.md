@@ -5,6 +5,8 @@ Quick top link: https://github.com/mtg101/CCC
 
 Student start page: [handout.md](handout.md)
 
+Planning status and to-dos (code samples still to test): [PLAN.md](../../PLAN.md)
+
 ## The big idea
 MakeCode lets you flip the same program between **Blocks**, **Python** and **JavaScript**. Nothing changes except how it looks. That's the whole trick of this course:
 

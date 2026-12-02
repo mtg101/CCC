@@ -5,6 +5,7 @@ Instead of a scripted plan and handout per class, it's **one class template we r
 
 - [lessons.md](lessons.md): for helpers. The weekly template, plus the 6 weeks with "change it" questions and stretch goals.
 - [handout.md](handout.md): for students (and families). One start page for the whole course, with all the links.
+- [PLAN.md](../PLAN.md): what's still to do before running it.
 
 # What we learned, and what this course does about it
 

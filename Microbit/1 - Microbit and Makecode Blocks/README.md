@@ -2,7 +2,8 @@
 A 6-week course where students make a tiny real computer do what they tell it: pictures on the LED screen, buttons, shaking and tilting, light and temperature sensors, sound, radio messages to each other, and finally wiring up their own traffic lights on a breadboard.
 
 - Student page (share this one): [students.md](students.md)
-- Kit list: [KIT.md](KIT.md)
+- Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
+- Planning status and to-dos: [PLAN.md](../../PLAN.md)
 - Week 6 wiring guide: [traffic_lights.md](traffic_lights.md)
 - Optional at-home project: [christmas_lights.md](christmas_lights.md), NeoPixel tree lights for students who get a micro:bit as a present
 - MakeCode: https://makecode.microbit.org/

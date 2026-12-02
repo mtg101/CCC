@@ -1,6 +1,8 @@
 # Coding Club Resources
 I needed somewhere to plan things for our coding club, and share with others, and turns out markdown on GitHub is a really easy was to do it. 
 
+Where each course's planning has got to, and what's still to do: [PLAN.md](PLAN.md).
+
 # 2026-11
 The first classes I ran at the club.
 
@@ -10,7 +12,7 @@ Having learned from trying to script all the classes, we know generic classes li
 # Microbit
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python (and JS), so it's a cool way to transition from blocks to text coding. 
 
-- [1 - Microbit and MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, breadboard traffic lights). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md)
+- [1 - Microbit and MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, breadboard traffic lights). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) · [Shopping list (draft)](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)
 - [2 - Microbit Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): 6-week follow-on that builds on the Blocks students already know, using MakeCode's Blocks/Python flip to move them gradually into typing Python, ending in real MicroPython.
 
 # Other Courses

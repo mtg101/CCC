@@ -1,6 +1,8 @@
 # Other Course Ideas
 Scratch is a great start, but some kids have already outgrown it, and some will never get excited about cats and sprites. So here's a menu of other 6-week courses we could run.
 
+Where planning has got to across all courses: [PLAN.md](../PLAN.md).
+
 None of these are fully planned. Each one is a sketch: who it's for, what kit we need, and a rough shape for the 6 weeks. If one gets picked, it gets its own folder with a proper plan.
 
 Courses already being planned elsewhere:
