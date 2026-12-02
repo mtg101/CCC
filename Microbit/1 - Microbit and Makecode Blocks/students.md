@@ -80,6 +80,7 @@ Every MakeCode project can switch from **Blocks** to **Python** or **JavaScript*
 ## Want to keep going at home?
 - You don't need your own micro:bit: everything works in the **simulator** on https://makecode.microbit.org/
 - More tutorials: the MakeCode home page has loads more projects and games.
+- Got a micro:bit as a present? Make your own Christmas tree (or other celebration) lights: [christmas_lights.md](christmas_lights.md)
 - Music fans: try [Techno:bit](https://github.com/mtg101/Techno-bit) to make your own tracks.
 - If your family wants to get a micro:bit (look for a **V2** with a speaker on the back):
   - https://kitronik.co.uk/collections/coding/microbit-and-accessories/bbc-microbit

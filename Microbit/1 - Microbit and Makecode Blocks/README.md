@@ -4,6 +4,7 @@ A 6-week course where students make a tiny real computer do what they tell it: p
 - Student page (share this one): [students.md](students.md)
 - Kit list: [KIT.md](KIT.md)
 - Week 6 wiring guide: [traffic_lights.md](traffic_lights.md)
+- Optional at-home project: [christmas_lights.md](christmas_lights.md), NeoPixel tree lights for students who get a micro:bit as a present
 - MakeCode: https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
 
@@ -134,3 +135,4 @@ MakeCode runs in the browser and keeps working once the page has loaded, so open
 # After this course
 - **[Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md)** (the follow-on course): the same kinds of projects, but students flip from Blocks to Python in MakeCode and slowly start typing instead of dragging. Every "peek at the Python" in this course is a preview of that.
 - Students who want their own micro:bit: links on the [student page](students.md#want-to-keep-going-at-home). They can carry on in the simulator for free without one.
+- Students getting a micro:bit for Christmas (or another winter celebration): point them at [christmas_lights.md](christmas_lights.md). It builds on Weeks 3, 5 and 6 (sensors, radio, wiring), works in the simulator without a strip, and flips to Python as a taster for the follow-on course. Worth a mention in the last week before the holidays.
