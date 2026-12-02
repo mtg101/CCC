@@ -5,7 +5,7 @@ None of these are fully planned. Each one is a sketch: who it's for, what kit we
 
 Courses already being planned elsewhere:
 - **Generic Scratch** - the reusable intro course from [learnings](../2026-11/learnings.md), see [Generic Scratch](../Generic%20Scratch/)
-- **micro:bit MakeCode intro** - blocks, sensors, screen, speaker, radio, breadboard traffic lights
+- **micro:bit MakeCode intro** - blocks, sensors, screen, speaker, radio, breadboard traffic lights, see [Microbit Intro](../Microbit%20Intro/README.md)
 - **micro:bit Blocks to Python** - the follow-on, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code)
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](../Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
 - **Butlerian Jihad** - off-grid mesh networks, see [CONCEPT](../Butlerian%20Jihad/CONCEPT.md)
