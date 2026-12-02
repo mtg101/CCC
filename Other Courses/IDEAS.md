@@ -28,6 +28,7 @@ From [learnings.md](../2026-11/learnings.md), any course on this list needs:
 | Course | Ages (rough) | Kit | Needs installs? | Good after |
 |---|---|---|---|---|
 | [Vibe Coding](#vibe-coding-making-things-with-ai) | 11+ | Laptops, AI tool (see age note) | No, browser | Scratch |
+| [Proper Development](#proper-development-tests-source-control-and-friends) | 11+ | Laptops, source control tool | No, browser | Vibe Coding (or part of it) |
 | [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
 
 **Other suggestions**
@@ -76,6 +77,32 @@ Safeguarding sign-off needed before running this one.
 **Stretch goals:** ask the AI to explain a line you don't understand; rebuild a small bit in Scratch to prove you get it; make it work on a phone.
 
 **Why it fits us:** fast feedback is built in, and it hits the "following instructions vs understanding" problem head on. Also it's what the Gatchaman project groups will be using anyway.
+
+**Note:** this and [Proper Development](#proper-development-tests-source-control-and-friends) may well end up as a single course. When the AI is writing code fast, tests and source control are what stop it breaking the thing that worked yesterday.
+
+
+## Proper Development: tests, source control and friends
+The stuff real developers do that isn't writing code: tests, source control, undoing mistakes, working on the same project as someone else without wrecking it.
+
+Scratch and MakeCode aren't good for this (you can copy and paste bits around, but that's not really version control or testing), and even Python on its own doesn't make it feel necessary. It needs projects big enough, and changing fast enough, that things break. Which is exactly what vibe coding gives you.
+
+**Ages:** 11+
+
+**Kit:** Laptops with a browser. Some kind of source control kids can use without a command line (e.g. a web-based Git tool, or whatever the AI coding tool has built in). Same age limit and account caveats as Vibe Coding.
+
+**Shape:**
+1. **It worked yesterday!** - make a working game, then make a change that breaks it. How do you get back? Save points / commits as "game save before the boss fight".
+2. **What changed?** - look at a diff. Spot the one line that broke it.
+3. **Prove it works** - write a test ("when I click, the score goes up by exactly 1"). Watch it fail, fix it, watch it pass.
+4. **Tests catch the AI** - ask the AI for a new feature, run the tests, see what it broke without telling you.
+5. **Working together** - two people changing the same project. Branches, merging, and what happens when you both change the same line.
+6. **Show and tell** - show your project and its history: "here's where it broke, here's how we found it".
+
+**Stretch goals:** write the test first, then ask the AI to make it pass; read someone else's history and explain what they did; make a bug on purpose and see if your partner can find it from the history.
+
+**Why it fits us:** it's the "you are in control" message again, at a bigger scale. Not very fast feedback on its own, which is why it probably works best folded into Vibe Coding.
+
+**Note:** this and [Vibe Coding](#vibe-coding-making-things-with-ai) may well end up as a single course.
 
 
 ## 8-Bit Retro Coding: ZX Spectrum & C64
