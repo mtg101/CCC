@@ -1,0 +1,54 @@
+# Intro to Scratch: Assistant's Guide
+For everyone **helping** in a Scratch class. The teacher runs the room; you're the one walking round, getting kids unstuck, and getting them thinking about their code.
+
+You don't need to be a Scratch expert. Half the job is asking good questions.
+
+Why the course works this way: [CONCEPT.md](CONCEPT.md). What the teacher is doing: [Teacher's guide](teacher_guide.md).
+
+# Before each class
+- **Know this week's lesson.** The teacher will tell you which one; it's on the course handout. Each lesson in the [library](library.md) has the tutorial link, **Change it** questions, **Stretch** goals and a **Too easy?** option.
+- **Try the tutorial yourself** if you can, even just the first few steps. It's much easier to help when you know where kids get stuck.
+
+# As kids arrive
+- Help them settle: "Hi, grab a seat, here's the link, start from step 1."
+- **No waiting for everyone.** Each kid starts as soon as they sit down.
+- In week 1, show each new kid the loop: read the instruction, find the block, drag it in, click to test it.
+
+# Helping a kid who's stuck
+- **Let them drive.** Try to keep your hands off their mouse and keyboard. Point at the screen and ask questions; it sticks much better when they do it themselves.
+- **Ask what they're trying to do, and what isn't working.** Teach them to say it the same way when they ask for help:
+
+> Tell us what you're trying to do, and what isn't working. "I'm clicking the drum but it doesn't make a noise" helps us much more than "it's broken!"
+
+Knowing how to ask a good question is a skill in itself.
+
+- **Look at the step before.** Most problems are a block in the wrong place, the wrong sprite selected, or a missed step.
+- **Can't fix it?** Get the teacher. No shame in it.
+
+# The three questions
+Walk round and ask these as kids get things working. This is the most important part of the job.
+1. **What does this block do?** (point at one)
+2. **What happens if you change the number?** (then get them to try it)
+3. **What could you make it do instead?**
+
+If the answer to 3 is "a different sound" or "a different picture", that's fine, but follow up with "and how could you change the code?". The point is they're in charge, not the instructions.
+
+Each lesson in the [library](library.md) has some **Change it** challenges to prompt with.
+
+# Every kid, every class
+- **The quiet ones.** Some kids work silently on their own and never ask anything. They may be fine, but go over and ask them the three questions anyway.
+- **Finished the tutorial?** Change it first, then the **Stretch** goals.
+- **Finding it too easy?** Point them at the lesson's **Too easy?** option, and tell the teacher.
+
+# Show and tell (last 5-10 minutes)
+- Encourage kids to show what they made, especially anything they changed themselves.
+- Help shy kids by showing it with them.
+
+# Tell the teacher if
+- A tutorial link is broken, or the tutorial has changed.
+- The WiFi or a laptop isn't working.
+- A kid is upset, or you're worried about anything.
+
+# Language
+- Everyone is **they**. We can't tell, and we don't need to.
+- Say **"your family"**, not "your parents".

@@ -1,0 +1,64 @@
+# Intro to Scratch: Teacher's Guide
+For whoever is **running** a Scratch course: choosing the lessons, setting up, and leading each class. Assistants have their own [Assistant's guide](assistant_guide.md), which is worth reading too, because it's what they'll be doing in the room.
+
+Why the course works this way: [CONCEPT.md](CONCEPT.md)
+
+# How the course works
+- **One class template, every week** (below). Only the tutorial changes.
+- **One tutorial per week**, each standalone, so nobody needs a Scratch account and a missed week doesn't matter.
+- **You choose the tutorials.** Use the [example course](example_course.md) as it is, swap some weeks, or pick all 6 yourself from the [lesson library](library.md).
+
+# Choosing your 6 lessons
+1. **Start from the [example course](example_course.md).** It's built so each week adds one new idea. Swapping a week or two for something your class will like is fine.
+2. **Pick from the [library](library.md).** Every lesson there fits our template and has Change it, Stretch and Too easy? ready to go.
+3. **Keep a build-up.** Something gentle in week 1 (a "First week" lesson in the library), and [Make Your Own](library.md#make-your-own) makes a good finish in week 6.
+4. **Found a great tutorial that isn't in the library?** Check it against [what makes a good lesson](library.md#what-makes-a-good-lesson), then add it to the library so the next teacher can use it too.
+5. **Write your course down.** Make a folder named for when it runs (like `2027-01/`). Copy the [handout](handout.md) into it and change the 6 links and stretch goals to match your lessons. That's your students' start page.
+
+**Advanced class?** Use 2 or 3 bigger tutorials spread over the 6 weeks instead, with a checkpoint project saved at the end of each class so kids without accounts can carry on.
+
+# Before the course
+- **Send families the handout link** for your course. Say a Scratch account is **optional** (only needed to keep projects to carry on at home).
+- **Click through all 6 tutorials** on the club laptops and the school WiFi. The Raspberry Pi site sometimes renames or moves projects. If one has gone, pick another from the [library](library.md) with a similar idea, and update the library's **Last checked** column.
+- **Have a backup internet plan** (phone hotspot / 5G box). The classroom WiFi let us down before.
+- **Brief your assistants:** send them the [Assistant's guide](assistant_guide.md) and your course's handout. Ask them to try each week's tutorial themselves if they can.
+
+# Each week
+Same shape every week. Your job is **the whole room**: keep an eye on time, on who's stuck, and on who's bored. The assistants do most of the one-to-one help.
+
+## Before kids arrive
+- Put the week's tutorial link up on the big screen, plus the handout link (or just https://github.com/mtg101/CCC).
+- Laptops open on https://scratch.mit.edu/ if possible.
+- Quick word with the assistants: what we're making, and this week's **Change it** questions (they're in the library entry).
+
+## As each kid arrives (30 seconds, not 3 minutes)
+- Use the lesson's **arrival line**: "Hi, come in, grab a seat! This week we're making [the thing]. Here's the link, start from step 1, shout if you get stuck."
+- **No big intro, no waiting for everyone.** Latecomers just start where everyone else started.
+- In week 1, show each new kid the first step or two: read the instruction, find the block, drag it in, click to test it. That's the whole loop.
+
+## First 10 minutes: fast feedback
+- Make sure everyone reaches the first "it works!" moment.
+- If someone's still on setup after 10 minutes, send an assistant (or go yourself).
+- **Spot the "too easy" kids early**, especially in week 1, and point them at the lesson's **Too easy?** option rather than leaving them bored.
+
+## Most of the hour: understand it, then get creative
+- The assistants walk round asking the **three questions** (see their guide). Do the same whenever you're free.
+- Watch for kids working silently on their own. They may be fine, but make sure someone goes over and asks them about their code.
+- Kids who reach the goal move on to **Change it**, then **Stretch**.
+
+## Last 5-10 minutes: show and tell
+- A couple of kids show what they made, especially anything they changed themselves.
+- Encourage kids to show their family at pickup.
+- Remind them: no account needed, next week is a brand new project.
+
+## Last week of the course
+- Leave extra time for show and tell, families included if they're there for pickup.
+- Tell kids how to keep going at home: get a Scratch account (with their family's help), and the handout has links to more tutorials.
+
+# After the course
+- **Write down what worked and what didn't** in a `learnings.md` in your course folder, like the [2026 learnings](../2026-11/learnings.md).
+- **Update the [library](library.md):** links that moved, lessons that went really well or badly, new Change it or Stretch ideas the kids came up with.
+
+# Language
+- Everyone is **they**. We can't tell, and we don't need to.
+- Say **"your family"**, not "your parents".

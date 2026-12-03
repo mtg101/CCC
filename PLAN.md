@@ -6,7 +6,7 @@ Update this when something moves on. Tick things off rather than deleting them, 
 ## Focus: done by the end of 2026
 These two have to be ready to run by **31 December 2026**. Everything else is on hold until they are.
 
-1. **[Generic Scratch](#generic-scratch)** (the intro Scratch course): written, so it's mostly checking. Test the Chatbot link, click through all 6 tutorials on the club laptops and school WiFi, and sort a backup internet plan.
+1. **[Generic Scratch](#generic-scratch)** (the intro Scratch course): guides and an example course written. Next: find more lessons for the library and polish the example course, then click through the tutorials on the club laptops and school WiFi, and sort a backup internet plan.
 2. **[Microbit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**. Order early: Christmas post is slow.
 
 Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
@@ -15,7 +15,7 @@ Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Oth
 | Course | Status | Next step |
 |---|---|---|
 | [2026-11 Scratch](2026-11/learnings.md) | Ran in November 2026 | Done. Its [learnings](2026-11/learnings.md) feed every other course. |
-| [Generic Scratch](Generic%20Scratch/CONCEPT.md) | Written, ready to run | Click through all 6 tutorials (Chatbot link especially) |
+| [Generic Scratch](Generic%20Scratch/CONCEPT.md) | Guides, library and example course written | Find more lessons for the library, then click through the tutorials |
 | [Microbit 1: MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) | Draft 6 weeks written, kit not bought | Agree the 6-week plan, then finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md) |
 | [Festive lights](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md) | Written as an at-home project | Test on a real strip, decide if it's also an in-class session |
 | [Microbit 2: Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) | Written | Test all the code samples |
@@ -24,11 +24,20 @@ Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Oth
 | [Butlerian Jihad](Butlerian%20Jihad/CONCEPT.md) | Concept | - |
 
 ## Generic Scratch
-Written: [CONCEPT.md](Generic%20Scratch/CONCEPT.md), [lessons.md](Generic%20Scratch/lessons.md) (helper guide) and [handout.md](Generic%20Scratch/handout.md) (students).
+Written: [CONCEPT.md](Generic%20Scratch/CONCEPT.md), [teacher_guide.md](Generic%20Scratch/teacher_guide.md), [assistant_guide.md](Generic%20Scratch/assistant_guide.md), the [lesson library](Generic%20Scratch/library.md), the [example course](Generic%20Scratch/example_course.md) and [handout.md](Generic%20Scratch/handout.md) (students, example course).
+
+Different teachers will run this, so teachers can pick any 6 lessons from the library, or use the example course.
 
 To do:
-- [ ] Check the Week 5 Chatbot link still works: https://projects.raspberrypi.org/en/projects/chatbot. If it's moved or gone, swap in something with the same idea and update both lessons.md and handout.md.
-- [ ] Click through all 6 tutorials on the club laptops and the school WiFi (see "Before the course" in lessons.md).
+- [x] Split the old helper guide into a teacher's guide, an assistant's guide, a lesson library and an example course.
+- [ ] **Find more lessons for the library** (Russell + Claude together):
+  - [ ] Go through the Raspberry Pi Scratch projects (https://projects.raspberrypi.org/en/technology/scratch) against [what makes a good lesson](Generic%20Scratch/library.md#what-makes-a-good-lesson). Shortlist the best.
+  - [ ] Look for good tutorials elsewhere (Scratch's own tutorials at https://scratch.mit.edu/ideas, and others).
+  - [ ] Write the good ones up in the library, with Change it, Stretch and Too easy?.
+  - [ ] Aim for at least 2 options for each week's idea, so teachers have a real choice.
+- [ ] **Make the example course great:** review the 6 weeks once the library has more in it, and swap in better lessons if we find them. Update example_course.md and handout.md together.
+- [ ] Check the Week 5 Chatbot link still works: https://projects.raspberrypi.org/en/projects/chatbot. If it's moved or gone, swap in something from the library with the same idea.
+- [ ] Click through all 6 tutorials on the club laptops and the school WiFi, and fill in **Last checked** in the library.
 - [ ] Sort a backup internet plan (hotspot / 5G box).
 
 ## Microbit 1: MakeCode Blocks

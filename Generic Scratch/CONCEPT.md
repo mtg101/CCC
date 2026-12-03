@@ -3,8 +3,13 @@ A reusable 6-week Intro to Scratch course, built from what we learned running th
 
 Instead of a scripted plan and handout per class, it's **one class template we run every week** plus **6 good tutorials** to plug into it. No dates, no per-class handouts: just pick up the course and run it whenever.
 
-- [lessons.md](lessons.md): for helpers. The weekly template, plus the 6 weeks with "change it" questions and stretch goals.
-- [handout.md](handout.md): for students (and families). One start page for the whole course, with all the links.
+Different teachers will run it, so the tutorials aren't fixed: there's an example course, and a library of lessons to pick your own 6 from.
+
+- [teacher_guide.md](teacher_guide.md): for whoever runs the course. Choosing lessons, setting up, and leading each class.
+- [assistant_guide.md](assistant_guide.md): for helpers in the room. Getting kids unstuck and asking the three questions.
+- [library.md](library.md): the lessons to choose from, each with "change it" questions, stretch goals and a "too easy?" option.
+- [example_course.md](example_course.md): a ready-made 6 weeks from the library.
+- [handout.md](handout.md): for students (and families) on the example course. One start page with all the links. Copy it for your own course.
 - [PLAN.md](../PLAN.md): what's still to do before running it.
 
 # What we learned, and what this course does about it
@@ -20,7 +25,7 @@ So every week has the same layers:
 Every tutorial was picked because you see something working within the first few minutes: a drum plays, a rocket moves, a boat follows your mouse. No 20 minutes of setting up before anything happens.
 
 ## Understand it: the kids are in charge, not the instructions
-Helpers walk round asking the same three questions every week (see [lessons.md](lessons.md)):
+Helpers walk round asking the same three questions every week (see the [Assistant's guide](assistant_guide.md#the-three-questions)):
 1. What does this block do?
 2. What happens if you change the number?
 3. What could you make it do instead?

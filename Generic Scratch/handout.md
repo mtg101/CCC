@@ -1,6 +1,8 @@
 # Intro to Scratch
 A 6-week course for students new to making computers do what they're told.
 
+<!-- Teachers: this is the student page for the example course. If you pick your own lessons, copy this into your course folder and change the table and stretch goals to match (see the Teacher's guide). -->
+
 # Quick top link: https://github.com/mtg101/CCC
 
 This page: https://github.com/mtg101/CCC/blob/main/Generic%20Scratch/handout.md
