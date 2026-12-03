@@ -9,7 +9,7 @@ A 6-week course where students make a tiny real computer do what they tell it: p
 - MakeCode: https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
 
-This page is for us helpers. It's built on the lessons in [2026-11/learnings.md](../../2026-11/learnings.md):
+This page is for us helpers. It's built on the lessons in [Scratch 2026-11/learnings.md](../../Scratch%202026-11/learnings.md):
 - **Fast feedback**: something on the micro:bit lights up, moves or beeps within 5 minutes of sitting down. Every week.
 - **Understand it, get creative**: every week has "change it" questions about the *code*, not just which picture to show.
 - **Works for every level**: a quick win everyone can do, then a menu of tutorials from easy to hard, then build-your-own challenges.

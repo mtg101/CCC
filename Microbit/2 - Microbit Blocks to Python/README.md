@@ -19,7 +19,7 @@ MakeCode lets you flip the same program between **Blocks**, **Python** and **Jav
 And JavaScript? We show it once or twice to make the point that **it's all just code**. Blocks, Python and JavaScript are different ways of writing the same instructions. Once you get one, the others are much less scary.
 
 ## Why this suits us
-From [the 2026-11 learnings](../../2026-11/learnings.md): our Duke of Edinburgh helpers are the Scratch experts, and the rest of us are "just" experienced developers. Well, this course is where the old timers get to shine. Indentation errors, typos, reading an error message: that's our day job!
+From [the Scratch 2026-11 learnings](../../Scratch%202026-11/learnings.md): our Duke of Edinburgh helpers are the Scratch experts, and the rest of us are "just" experienced developers. Well, this course is where the old timers get to shine. Indentation errors, typos, reading an error message: that's our day job!
 
 ## How every session works
 Same shape every week, as suggested in learnings.md. No big speeches, no handout per class.

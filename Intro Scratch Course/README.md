@@ -1,5 +1,5 @@
 # Intro Scratch Course
-A reusable 6-week Intro to Scratch course, built from what we learned running the [first course in 2026-11](../2026-11/learnings.md).
+A reusable 6-week Intro to Scratch course, built from what we learned running the [first course, Scratch 2026-11](../Scratch%202026-11/learnings.md).
 
 Instead of a scripted plan and handout per class, it's **one class template we run every week** plus **6 good tutorials** to plug into it. No dates, no per-class handouts: just pick up the course and run it whenever.
 

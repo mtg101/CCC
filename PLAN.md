@@ -14,7 +14,7 @@ Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Oth
 ## At a glance
 | Course | Status | Next step |
 |---|---|---|
-| [2026-11 Scratch](2026-11/learnings.md) | Ran in November 2026 | Done. Its [learnings](2026-11/learnings.md) feed every other course. |
+| [Scratch 2026-11](Scratch%202026-11/learnings.md) | Ran in November 2026 | Done. Its [learnings](Scratch%202026-11/learnings.md) feed every other course. |
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Guides, 19-lesson library and example course written | Play the example course's tutorials on the club laptops |
 | [Microbit 1: MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) | Draft 6 weeks written, kit not bought | Agree the 6-week plan, then finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md) |
 | [Festive lights](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md) | Written as an at-home project | Test on a real strip, decide if it's also an in-class session |

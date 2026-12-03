@@ -6,7 +6,7 @@ Each lesson has everything a teacher and assistants need on the day: the tutoria
 Back to: [Teacher's guide](teacher_guide.md) · [Assistant's guide](assistant_guide.md) · [README](README.md)
 
 # What makes a good intro lesson
-Why the lessons here were picked, and how to judge a new one if you want to pick your own. It all comes from the [2026 learnings](../2026-11/learnings.md).
+Why the lessons here were picked, and how to judge a new one if you want to pick your own. It all comes from the [2026 learnings](../Scratch%202026-11/learnings.md).
 
 ## Must have
 A tutorial goes in the library only if it has all of these:
@@ -33,7 +33,7 @@ Other good signs:
 
 ## Warning signs
 Why some tutorials don't make it:
-- **Lots of setup before anything moves:** drawing backgrounds, centring sprites, copying scripts between sprites, broadcasts that only pay off later. This is the "keep following the instructions, you'll see later..." problem we had with the jumping game in [our first course](../2026-11/learnings.md) and with Nature Rover.
+- **Lots of setup before anything moves:** drawing backgrounds, centring sprites, copying scripts between sprites, broadcasts that only pay off later. This is the "keep following the instructions, you'll see later..." problem we had with the jumping game in [our first course](../Scratch%202026-11/learnings.md) and with Nature Rover.
 - **Part of a series** that relies on the previous project.
 - **Mostly drawing or picking costumes**, with not much code.
 - **Needs an account** to save partway through.

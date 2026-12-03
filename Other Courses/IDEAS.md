@@ -6,7 +6,7 @@ Where planning has got to across all courses: [PLAN.md](../PLAN.md).
 None of these are fully planned. Each one is a sketch: who it's for, what kit we need, and a rough shape for the 6 weeks. If one gets picked, it gets its own folder with a proper plan.
 
 Courses already being planned elsewhere:
-- **Intro Scratch Course** - the reusable intro course from [learnings](../2026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
+- **Intro Scratch Course** - the reusable intro course from [learnings](../Scratch%202026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
 - **Microbit and MakeCode Blocks** - blocks, sensors, screen, speaker, radio, breadboard traffic lights, see [Microbit and MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
 - **Microbit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), see [Microbit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](../Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
@@ -14,7 +14,7 @@ Courses already being planned elsewhere:
 
 
 # Rules every course has to follow
-From [learnings.md](../2026-11/learnings.md), any course on this list needs:
+From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list needs:
 - **Fast feedback** - something visibly working in the first 10 minutes of every class. No "keep following the instructions, you'll see later..."
 - **A goal and stretch goals** - a simple thing everyone can do, then more for those who find it too easy. Every class is a mixed-ability class, whatever it says on the label.
 - **Kids in charge of the code** - every class ends with "so what could you change?" and the answer should be about the code, not just the pictures.
@@ -83,7 +83,7 @@ Safeguarding sign-off needed before running this one.
 
 **Why it fits us:** fast feedback is built in, and it hits the "following instructions vs understanding" problem head on. Also it's what the Gatchaman project groups will be using anyway.
 
-**Will it fit in an hour? Waiting for the AI.** On a big project, one AI fix can take 15-20 minutes. That kills a 1-hour class: after late arrivals (~10 min) and show and tell (~10 min) there are about 40 minutes of making. At ~1 minute per change that's 15-20 goes at ask, check, ask again. At 15 minutes it's 2 goes, which is the "keep going, you'll see it later" problem from the [2026 learnings](../2026-11/learnings.md), only worse.
+**Will it fit in an hour? Waiting for the AI.** On a big project, one AI fix can take 15-20 minutes. That kills a 1-hour class: after late arrivals (~10 min) and show and tell (~10 min) there are about 40 minutes of making. At ~1 minute per change that's 15-20 goes at ask, check, ask again. At 15 minutes it's 2 goes, which is the "keep going, you'll see it later" problem from the [2026 learnings](../Scratch%202026-11/learnings.md), only worse.
 
 How long the AI takes depends on how big the project is and how much the AI does each time. So:
 - **Rule of thumb: if one change takes more than ~2 minutes, the project or the tool is wrong for class.**

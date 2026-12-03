@@ -1,5 +1,5 @@
 # Introduction to Block Code
-All classes: https://github.com/mtg101/CCC/tree/main/2026-11
+All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
 # Quick top link: https://github.com/mtg101/CCC
 

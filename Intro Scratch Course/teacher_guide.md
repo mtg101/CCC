@@ -14,7 +14,7 @@ Why the course works this way: [README](README.md)
 3. **Prefer instructions and Scratch on one screen.** Raspberry Pi's newer `editor-` projects show the instructions next to Scratch, so students don't have to keep switching tabs on the club laptops. Pick these when there's a choice (see [Good signs](library.md#good-signs)).
 4. **Keep a build-up.** Something gentle in week 1 (a "First week" lesson in the library), and [Make Your Own](library.md#make-your-own) makes a good finish in week 6.
 5. **Want to use a tutorial that isn't in the library?** That's fine, as long as it's a good intro lesson. Read [what makes a good intro lesson](library.md#what-makes-a-good-intro-lesson) first: it's why the library's lessons were picked, and has a checklist for trying a new one. If it passes, add it to the library so the next teacher can use it too.
-6. **Write your course down.** Make a folder named for when it runs (like `2027-01/`). Copy the [handout](handout.md) into it and change the 6 links and stretch goals to match your lessons. That's your students' start page.
+6. **Write your course down.** Make a folder named for when it runs (like `Scratch 2027-01/`). Copy the [handout](handout.md) into it and change the 6 links and stretch goals to match your lessons. That's your students' start page.
 
 **Advanced class?** Use 2 or 3 bigger tutorials spread over the 6 weeks instead, with a checkpoint project saved at the end of each class so students without accounts can carry on.
 
@@ -70,7 +70,7 @@ We don't do show and tell to the class. Everyone has made the same project, so i
 - Tell students how to keep going at home: get a Scratch account (with their family's help), and the handout has links to more tutorials.
 
 # After the course
-- **Write down what worked and what didn't** in a `learnings.md` in your course folder, like the [2026 learnings](../2026-11/learnings.md).
+- **Write down what worked and what didn't** in a `learnings.md` in your course folder, like the [2026 learnings](../Scratch%202026-11/learnings.md).
 - **Update the [library](library.md):** links that moved, lessons that went really well or badly, new Change it or Stretch ideas the students came up with.
 
 # A note on words
