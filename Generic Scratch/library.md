@@ -64,13 +64,35 @@ Kids open the file with **File > Load from your computer**, no account needed. P
 
 ### With Claude Code (optional shortcut)
 *Only if you use [Claude Code](https://claude.com/claude-code).* This repo has a skill, **scratch-checkpoints** (in [.claude/skills/scratch-checkpoints](../.claude/skills/scratch-checkpoints/README.md)), that does the above for you. Give it a Raspberry Pi Foundation Scratch tutorial and it builds one .sb3 for each step, and tests every file by playing it in the real Scratch engine.
-1. Open this repo in Claude Code. The first time, set the skill up: you need Python 3 and Node 18 or later, then run `npm install` and `npx playwright-core install chromium` in the skill's folder (or ask Claude to).
+1. Open this repo in Claude Code. The first time, set the skill up: install Python and Node (see [Installing Python and Node](#installing-python-and-node) below), then run `npm install` and `npx playwright-core install chromium` in the skill's folder (or ask Claude to).
 2. Ask Claude something like: *"Make checkpoint files for https://projects.raspberrypi.org/en/projects/nature-rover"*.
 3. Claude tells you where the files are, and anything in the tutorial that doesn't match its starter project.
 
 **Example: [Nature Rover](https://projects.raspberrypi.org/en/projects/nature-rover).** A classic scrolling background and broadcasts tutorial: kids set up broadcasts for the arrow keys and do the scrolling maths before they get to the fun part, collecting samples. The skill builds a file for every step, so you can start the class from the file just after the scrolling steps, with the rover already driving and the scenery already scrolling.
 
 It only works for Raspberry Pi Foundation tutorials (projects.raspberrypi.org).
+
+#### Installing Python and Node
+The skill needs two free programs on your computer. You only do this once.
+- **Python** (version 3) runs the part that builds the Scratch files.
+- **Node** (version 18 or later) runs the part that tests them in the real Scratch engine. Node is a way of running JavaScript outside a web browser.
+
+**Windows**
+1. **Python:** go to https://www.python.org/downloads/ and click the big "Download Python" button. Run the installer, and **tick "Add python.exe to PATH"** at the bottom of the first screen before clicking Install.
+2. **Node:** go to https://nodejs.org/ and download the **LTS** version (LTS means "long-term support": the steady one). Run the installer and accept the defaults.
+
+**Mac**
+1. **Python:** go to https://www.python.org/downloads/ and download the macOS installer. Run it.
+2. **Node:** go to https://nodejs.org/ and download the **LTS** version. Run the installer.
+
+**Check it worked:** close and reopen your terminal (or VS Code), then type:
+```
+python --version
+node --version
+```
+(on a Mac, use `python3 --version`). You should see something like `Python 3.13.1` and `v22.11.0`. Any Python 3 is fine; Node needs to start with v18 or higher.
+
+**Stuck?** Ask Claude Code: *"Check whether Python and Node are installed, and help me install them if not."*
 
 **Either way, play each file in the real Scratch editor for a couple of minutes** before giving it to kids.
 
