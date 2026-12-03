@@ -22,6 +22,19 @@ In Claude Code, ask for example:
 
 It downloads the course, builds one file per step, tests each one, and tells you where they are and where the course text and starter project disagree. Open each file in the Scratch editor and play it for a minute before giving it to pupils.
 
+## Check it works
+After setting it up, or if fetching a course fails, run:
+```
+python3 tests/test_fetch.py
+```
+It downloads two real courses (Nature Rover, and the one-screen Boat Race) and checks the steps and starter projects arrive. It ends with `OK` or a list of what's missing. It only needs Python and an internet connection.
+
+In the CCC repo this test also runs on GitHub (see [.github/workflows/scratch-checkpoints.yml](../../../.github/workflows/scratch-checkpoints.yml)):
+- **once a week**, on Monday mornings, so we notice if Raspberry Pi changes where their courses live;
+- **whenever a push changes this skill**, so we notice if we broke it.
+
+If it fails, GitHub emails you (for a push, whoever pushed; for the weekly run, whoever last changed the workflow file), and the Actions tab shows what went wrong. You can also run it any time from the Actions tab: pick "scratch-checkpoints download test", then **Run workflow**.
+
 ## Changes
 
 - **December 2026: tutorials now come from GitHub.** Raspberry Pi's old content API (`learning-admin.raspberrypi.org/api/v1`), which `lib/fetch_course.py` used, started returning "not found" for every course, so fetching failed. The script now reads each course's public GitHub repository instead. Raspberry Pi keeps every course's source on GitHub, at [github.com/raspberrypilearning](https://github.com/raspberrypilearning), one repository per course, named after the course's slug. For example, [Nature Rover](https://projects.raspberrypi.org/en/projects/nature-rover) is [github.com/raspberrypilearning/nature-rover](https://github.com/raspberrypilearning/nature-rover). So:
@@ -44,5 +57,6 @@ Create a `LOCAL.md` file next to `SKILL.md` to change the defaults, for example:
 - `REFERENCE.md`: the build DSL and test harness
 - `lib/`: the tools
 - `examples/`: build and test scripts for two courses, used as templates
+- `tests/`: a check that downloading courses still works
 
 Course work is not stored here: each course gets a `<slug>/` folder (course material, build and test scripts, finished files, screenshots) in whatever folder you run Claude Code from.

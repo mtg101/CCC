@@ -41,8 +41,12 @@ def get_raw(path):
 
 # List the repository's files (GitHub API). If that fails (rate limit: 60 an hour without a token),
 # fall back to the step list in meta.yml and skip the .sb3 files.
+# A GITHUB_TOKEN in the environment (set automatically in GitHub Actions) raises the limit.
 try:
-    tree = json.loads(get(f'https://api.github.com/repos/raspberrypilearning/{slug}/git/trees/HEAD?recursive=1'))
+    req = urllib.request.Request(f'https://api.github.com/repos/raspberrypilearning/{slug}/git/trees/HEAD?recursive=1')
+    if os.environ.get('GITHUB_TOKEN'):
+        req.add_header('Authorization', f'Bearer {os.environ["GITHUB_TOKEN"]}')
+    tree = json.loads(get(req))
     paths = [t['path'] for t in tree['tree'] if t['type'] == 'blob']
 except Exception as e:  # noqa: BLE001
     print(f'file list: not available ({e}); using meta.yml only')

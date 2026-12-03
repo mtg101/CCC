@@ -1,0 +1,31 @@
+# Checks the scratch-checkpoints skill can still download Raspberry Pi Scratch courses.
+# The courses are Raspberry Pi's, so they can change without us pushing anything:
+# this runs once a week (Monday 6am UTC). It also runs when a push changes the skill
+# (or this file), and can be run by hand from the Actions tab on GitHub.
+name: scratch-checkpoints download test
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  push:
+    paths:
+      - '.claude/skills/scratch-checkpoints/**'
+      - '.github/workflows/scratch-checkpoints.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Download two courses and check them
+        run: python3 .claude/skills/scratch-checkpoints/tests/test_fetch.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
