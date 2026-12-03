@@ -22,6 +22,13 @@ In Claude Code, ask for example:
 
 It downloads the course, builds one file per step, tests each one, and tells you where they are and where the course text and starter project disagree. Open each file in the Scratch editor and play it for a minute before giving it to pupils.
 
+## Changes
+
+- **December 2026: tutorials now come from GitHub.** Raspberry Pi's old content API (`learning-admin.raspberrypi.org/api/v1`), which `lib/fetch_course.py` used, started returning "not found" for every course, so fetching failed. The script now reads each course's public GitHub repository instead. Raspberry Pi keeps every course's source on GitHub, at [github.com/raspberrypilearning](https://github.com/raspberrypilearning), one repository per course, named after the course's slug. For example, [Nature Rover](https://projects.raspberrypi.org/en/projects/nature-rover) is [github.com/raspberrypilearning/nature-rover](https://github.com/raspberrypilearning/nature-rover). So:
+  - The steps (`ref/stepN.txt`) are the course's Markdown, not text taken from the web page. They're numbered as on the website, and the Scratch blocks are still in scratchblocks text.
+  - It also downloads every .sb3 in the repository to `ref/repo/`. The newer one-screen courses (names starting `editor-`) keep their starter and complete projects there, so these work too.
+  - It needs no login. Listing a repository's files uses GitHub's API, which allows 60 requests an hour without one: plenty for a few courses. If that limit is hit, it still fetches the steps but skips the .sb3 files.
+
 ## Your own preferences
 
 Create a `LOCAL.md` file next to `SKILL.md` to change the defaults, for example:

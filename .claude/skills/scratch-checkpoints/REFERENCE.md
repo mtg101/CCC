@@ -4,7 +4,7 @@
 
 | File | Use |
 |---|---|
-| `fetch_course.py SLUG [DIR]` | course API → `ref/stepN.txt`, `links.txt`, every linked Scratch project + assets, offline starter |
+| `fetch_course.py SLUG [DIR]` | course's GitHub repo → `ref/meta.yml`, `ref/stepN.txt`, `links.txt`, every linked Scratch project + assets, every .sb3 in the repo (`ref/repo/`), offline starter |
 | `fetch_scratch.py ID OUT ASSETS` | one public Scratch project + md5-checked assets |
 | `summ.py project.json` | per-target summary: layer, position, costumes, sounds, vars, broadcasts, block counts |
 | `dump.py project.json [sprite...]` | scripts as indented text; use to compare starter/complete and check output |

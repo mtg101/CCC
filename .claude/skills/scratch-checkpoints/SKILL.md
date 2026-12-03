@@ -28,12 +28,12 @@ Needs Python 3 (standard library only) and Node 18+. If either install fails, st
 
 ## Workflow
 
-1. **Fetch the course.** The course site is a JavaScript app, so ordinary web fetching returns nothing useful; the script uses the site's API.
+1. **Fetch the course.** The course site is a JavaScript app, so ordinary web fetching returns nothing useful. The script reads the course's public GitHub repository instead (`github.com/raspberrypilearning/<slug>`).
    ```
    python3 $SKILL/lib/fetch_course.py <slug> <slug>
    ```
-   The slug is the last part of the course URL, e.g. `projects.raspberrypi.org/en/projects/nature-rover` → `nature-rover`. Read every `ref/stepN.txt` in full. Scratch blocks are written in scratchblocks text; `+` marks lines added at that step.
-2. **Pick the base.** Compare `ref/starter`, `ref/offline` and any file the user supplies with `lib/summ.py` and `lib/dump.py`. Use the official online starter unless told otherwise. A user's own file may be a worked copy with code already in it, and offline starters can be an older version of the course. Say which you used and why.
+   The slug is the last part of the course URL, e.g. `projects.raspberrypi.org/en/projects/nature-rover` → `nature-rover`. Read every `ref/stepN.txt` in full. Steps are numbered as on the website. They are the course's Markdown: Scratch blocks are in ```` ```blocks3 ```` sections, in scratchblocks text, and `+` marks lines added at that step. `--- task ---` marks what pupils do; detail is often hidden in `--- collapse ---` and `--- hints ---` sections, so read those too.
+2. **Pick the base.** Compare `ref/starter`, `ref/repo/*` (every .sb3 in the course's repository: one-screen `editor-` courses keep their starter and complete projects only here), `ref/offline` and any file the user supplies with `lib/summ.py` and `lib/dump.py`. Use the official online starter unless told otherwise. A user's own file may be a worked copy with code already in it, and offline starters can be an older version of the course. Say which you used and why.
 3. **Find where the course and starter disagree** before building. Seen so far:
    - sprites the text says exist but the starter lacks (Puzzle Room arrows)
    - colours in `touching color` that don't match the costume (Nature Rover #FFA500 vs the real #ff951c)
