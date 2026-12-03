@@ -7,6 +7,8 @@ A Claude Code skill that builds catch-up checkpoint files for Raspberry Pi Found
 1. Put this folder in your Claude Code skills folder:
    - for you only: `~/.claude/skills/scratch-checkpoints/`
    - or for one project: `<project>/.claude/skills/scratch-checkpoints/`
+
+   Browsing this on GitHub? GitHub can't download one folder, so either ask Claude Code to *"install the Claude Code skill at https://github.com/mtg101/CCC/tree/main/.claude/skills/scratch-checkpoints into my personal skills folder"*, or download the whole repo (green **Code** button, **Download ZIP**) and copy this folder out of it. Step by step: [Getting the skill](../../../Intro%20Scratch%20Course/starter_projects.md#getting-the-skill).
 2. If any files end in `.js.txt`, rename them to `.js` (or ask Claude to). Then, in that folder, run once:
    ```
    npm install

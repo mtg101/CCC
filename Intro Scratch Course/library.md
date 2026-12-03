@@ -5,150 +5,9 @@ Each lesson has everything a teacher and assistants need on the day: the tutoria
 
 Back to: [Teacher's guide](teacher_guide.md) · [Assistant's guide](assistant_guide.md) · [README](README.md)
 
-# What makes a good intro lesson
-Why the lessons here were picked, and how to judge a new one if you want to pick your own. It all comes from the [2026 learnings](../Scratch%202026-11/learnings.md).
-
-## Must have
-A tutorial goes in the library only if it has all of these:
-- **Fast feedback:** something visibly works within the first few steps (about 5 minutes). No 20 minutes of setting up before anything happens.
-- **Fits in an hour:** most students can reach the goal in about 40 minutes, leaving time for late arrivals and showing their family at the end.
-- **Standalone:** doesn't need last week's project, an earlier tutorial in a series, or a Scratch account.
-- **Room to change it:** there are numbers and blocks students can change to make it do something different, not just swap the pictures and sounds.
-- **More for those who want it:** we can think of Change it questions, Stretch goals and a Too easy? version.
-- **Runs on the club laptops:** in the browser, with no installs and no extra kit (webcam, micro:bit, etc.) unless we've planned for it.
-- **Still online:** links move. Each lesson says when it was last checked.
-
-## Good signs
-> ⭐ **Strongly preferred: instructions and Scratch on one screen.**
-> - **What it is:** Raspberry Pi's newer projects (their names start with `editor-`) open in their own built-in Scratch editor, with the instructions alongside and the starter project already loaded.
-> - **Why it matters:** on the club laptops, tabbing back and forth between the instructions and Scratch is a real pain for students.
-> - **Example:** [Boat Race, new style](https://projects.raspberrypi.org/en/projects/editor-boat-race). Compare the [old style](https://projects.raspberrypi.org/en/projects/boat-race), with the instructions on their own page and Scratch in another tab (it's gone from Raspberry Pi's project list, so that link may stop working).
-> - **Pick these** over the older style whenever there's a choice.
-
-Other good signs:
-- **One new idea**, and it's obvious which one (see [the ideas](#the-ideas-a-course-covers) below).
-- **Short, clear steps** a beginner can read, with pictures of the blocks.
-- **A theme lots of students will enjoy** (games, music, animals, space, sport), not just one group.
-- **Something to show their family** at the end.
-
-## Warning signs
-Why some tutorials don't make it:
-- **Lots of setup before anything moves:** drawing backgrounds, centring sprites, copying scripts between sprites, broadcasts that only pay off later. This is the "keep following the instructions, you'll see later..." problem we had with the jumping game in [our first course](../Scratch%202026-11/learnings.md) and with Nature Rover.
-- **Part of a series** that relies on the previous project.
-- **Mostly drawing or picking costumes**, with not much code.
-- **Needs an account** to save partway through.
-
-## Gotchas: looks simple, isn't
-Some projects sound easy ("walk through a forest") but need something Scratch can't do simply, so they turn into lots of fiddly, easy-to-get-wrong steps before the student sees anything. Watch for these when you check a tutorial:
-- **Scrolling backgrounds.** The classic. In Scratch, backdrops can't move. So to scroll you have to:
-  1. make a backdrop and edit it;
-  2. copy it and paste it into a new **sprite**;
-  3. make the main sprite **broadcast** "left" and "right" when keys are pressed;
-  4. make the background sprite receive those messages and work out how far to move;
-  5. do more maths so it **wraps round** when it reaches the edge.
-
-  That's a lot of steps, any of which can go wrong, before anything scrolls.
-- **Jumping and gravity.** Getting a sprite to jump and land needs centring sprites, broadcasts and a fair bit of setup first. In our first course, even the best students only got as far as a basic jump.
-
-A tutorial with a gotcha can still work if the **starter project already has the tricky bit built in**, so students start from the fun part. You can make one yourself (see [Making your own starter projects](#making-your-own-starter-projects) below). Otherwise, leave it out, or keep it for an advanced class.
-
-Found another one? Add it here.
-
-## Making your own starter projects
-A starter project is a Scratch project that's partway through a tutorial. Two ways to use them:
-- **A starter project that skips a gotcha.** Start the class from just after the fiddly step (for example, after "scroll the background"), so students start on the fun part.
-- **Catch-up projects.** A student who missed a class or got stuck can open the project for the step they're on and carry on from there.
-
-You'll need a Scratch account to share projects (Scratch asks you to confirm your email address before you can share).
-
-### Sharing with students
-Share each starter project on Scratch and give students the link (on the big screen, or in your course's handout). When they open it:
-- **See inside** opens it in the editor. This works **without an account**, so every student can use it.
-- **Remix** saves their own copy to their account, if they have one and are logged in.
-
-Shared projects are public on Scratch, so give them a clear title (like "Boat Race: start from step 4") and nothing personal.
-
-### By hand
-1. Log in to Scratch and open the tutorial's starter project.
-2. Follow the tutorial yourself, up to the end of the step you want to start from.
-3. Play it and check it works.
-4. Give it a clear title, click **Share**, and copy the link.
-5. Want one for another step? **File > Save as a copy**, carry on to the end of the next step, and share that one too.
-
-### With Claude Code (optional shortcut)
-*Only if you use [Claude Code](https://claude.com/claude-code).* This repo has a skill, **scratch-checkpoints** (in [.claude/skills/scratch-checkpoints](../.claude/skills/scratch-checkpoints/README.md)), that does the above for you. Give it a Raspberry Pi Foundation Scratch tutorial and it builds one Scratch file (a **.sb3**) for each step, and tests every file by playing it in the real Scratch engine.
-1. Open this repo in Claude Code. The first time, set the skill up: install Python and Node (see [Installing Python and Node](#installing-python-and-node) below), then run `npm install` and `npx playwright-core install chromium` in the skill's folder (or ask Claude to).
-2. Ask Claude something like: *"Make checkpoint files for https://projects.raspberrypi.org/en/projects/nature-rover"*.
-3. Claude tells you where the files are, and anything in the tutorial that doesn't match its starter project.
-4. Put the files you want on Scratch and share them (below).
-
-#### Putting Claude's .sb3 files on Scratch
-A .sb3 file is a whole Scratch project saved as one file on your computer. For each one:
-1. Log in to Scratch and click **Create** to open the editor.
-2. **File > Load from your computer**, and pick the .sb3 file.
-3. Play it for a couple of minutes to check it works.
-4. Give it a clear title, click **Share**, and copy the link for students (see [Sharing with students](#sharing-with-students)).
-
-**Example: [Nature Rover](https://projects.raspberrypi.org/en/projects/nature-rover).** A classic scrolling background and broadcasts tutorial: students set up broadcasts for the arrow keys and do the scrolling maths before they get to the fun part, collecting samples. The skill builds a file for every step, so you can start the class from the project just after the scrolling steps, with the rover already driving and the scenery already scrolling.
-
-It only works for Raspberry Pi Foundation tutorials (projects.raspberrypi.org).
-
-#### Installing Python and Node
-The skill needs two free programs on your computer. You only do this once.
-- **Python** (version 3) runs the part that builds the Scratch files.
-- **Node** (version 18 or later) runs the part that tests them in the real Scratch engine. Node is a way of running JavaScript outside a web browser.
-
-**Windows**
-1. **Python:** go to https://www.python.org/downloads/ and click the big "Download Python" button. Run the installer, and **tick "Add python.exe to PATH"** at the bottom of the first screen before clicking Install.
-2. **Node:** go to https://nodejs.org/ and download the **LTS** version (LTS means "long-term support": the steady one). Run the installer and accept the defaults.
-
-**Mac**
-1. **Python:** go to https://www.python.org/downloads/ and download the macOS installer. Run it.
-2. **Node:** go to https://nodejs.org/ and download the **LTS** version. Run the installer.
-
-**Linux** (Ubuntu, Debian, Raspberry Pi OS)
-1. **Python:** usually already installed. If not: `sudo apt install python3`
-2. **Node:** the version in `apt` is often too old, so use **nvm** (Node Version Manager) instead. In a terminal:
-   ```
-   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
-   ```
-   Close and reopen the terminal, then: `nvm install --lts`
-3. **Chromium** (for testing) may need extra system libraries on Linux. If the tests won't start, run `npx playwright-core install-deps chromium` in the skill's folder.
-
-**Check it worked:** close and reopen your terminal (or VS Code), then type:
-```
-python --version
-node --version
-```
-(on a Mac or Linux, use `python3 --version`). You should see something like `Python 3.13.1` and `v22.11.0`. Any Python 3 is fine; Node needs to start with v18 or higher.
-
-**Stuck?** Ask Claude Code: *"Check whether Python and Node are installed, and help me install them if not."*
-
-**However you make them, play each starter project for a couple of minutes** before giving it to students.
-
-## The ideas a course covers
-Each lesson in a course should bring one new idea, building up over the 6 weeks. We want **at least 2 lessons for each idea** in the library, so teachers have a real choice.
-
-| Idea | Scratch blocks | Lessons in the library |
-|---|---|---|
-| Click something and it happens | Events ("when this sprite clicked"), sounds, looks | [Ghostbusters](#ghostbusters), [Rock Band](#rock-band), [Space Talk](#space-talk), [Balloons](#balloons), [Stress Ball](#stress-ball), [Ada's Poetry Generator](#adas-poetry-generator) |
-| Things move on their own, and keep going | Motion, "forever" and "repeat" loops | [Lost in Space](#lost-in-space), [Butterfly Garden](#butterfly-garden) |
-| Follow the mouse, notice what you bump into | "point towards", "touching" | [Boat Race](#boat-race), [Paint Box](#paint-box) |
-| Keyboard controls, scores and game rules | "when key pressed", variables | [Beat the Goalie](#beat-the-goalie), [Archery](#archery), [Scratch Cat Goes Skiing](#scratch-cat-goes-skiing), [Synchronised Swimming](#synchronised-swimming), [Create Your Own World](#create-your-own-world) |
-| Ask a question, do different things depending on the answer | "ask and wait", "if... else" | [Chatbot](#chatbot), [Brain Game](#brain-game) |
-| Your own project | Anything so far | [Make Your Own](#make-your-own) |
-
-**Later ideas**, for Too easy? options or an advanced class: clones (lots of copies of a sprite), broadcasts (sprites sending each other messages), the pen (drawing), lists, and making your own blocks. [Broadcasting Spells](#broadcasting-spells) is the friendliest way in to broadcasts. [Drum Star](#drum-star) (a clicker game with scores and unlocks) suits a later week, once students know variables.
-
-## Checking a candidate
-When you try a tutorial, write down:
-- **Minutes until something works** (time yourself from a blank screen).
-- **The one new idea** it brings, from the table above.
-- **Any warning signs or gotchas.**
-- **Any essential instructions hidden behind a "+"**, and any mistakes in the tutorial itself.
-- **One Change it, one Stretch and one Too easy?** idea. If you can't think of these, it probably isn't a good lesson for us.
-
-If it passes, write it up in [the lessons](#the-lessons) below and add it to the ideas table. If it doesn't, add it to [Checked, not in the library](#checked-not-in-the-library) with the reason, so nobody checks it again.
+Also:
+- **[Choosing lessons](choosing_lessons.md):** why these lessons were picked, gotchas to look out for, and how to check a tutorial that isn't here yet.
+- **[Starter projects](starter_projects.md):** sharing a project partway through a tutorial, to skip a fiddly step or help students catch up.
 
 # The lessons
 
@@ -177,46 +36,27 @@ If it passes, write it up in [the lessons](#the-lessons) below and add it to the
 
 - The table is sorted by idea, in the order a course covers them (see [the ideas](#the-ideas-a-course-covers)), then by level, then by name.
 - **Level** is a rough guide. "First week" means it's gentle enough for students who have never used Scratch. "Later week" means it builds on earlier ideas.
-- **Instructions:** "One screen" means the instructions sit next to Scratch (see [Good signs](#good-signs)); "Separate tab" means students switch between the tutorial and Scratch.
+- **Instructions:** "One screen" means the instructions sit next to Scratch (see [Good signs](choosing_lessons.md#good-signs)); "Separate tab" means students switch between the tutorial and Scratch.
 - **Last checked:** "Dec 2026 (read)" means we read the whole tutorial in December 2026 but haven't played it through on the club laptops yet. Change it to the month you play it.
 - None of these need a Scratch account.
 
-To add a lesson: copy an entry below, fill in every heading, and add it to both tables.
+To add a lesson: check it first (see [Choosing lessons](choosing_lessons.md#checking-a-candidate)), then copy an entry below, fill in every heading, and add it to both tables.
 
-# Checked, not in the library
-Tutorials we read through in December 2026 that didn't make it, and why. Links are all `https://projects.raspberrypi.org/en/projects/` plus the name in brackets.
+# The ideas a course covers
+Each lesson in a course should bring one new idea, building up over the 6 weeks. We want **at least 2 lessons for each idea** in the library, so teachers have a real choice.
 
-**Maybe: could work with changes, or later in a course**
-- **Neil the Seal** (`editor-neil-the-seal`, one screen): 21 steps, 2+ sessions, with costume drawing, clones and broadcasts. Steps 1-3 on their own (moving Neil with the arrow keys) are a great 15-minute keyboard warm-up.
-- **Dino Jump** (`editor-dino-jump`, one screen): empty starter (students pick sprites first), and clones are the main idea. The jump is two glides, not real gravity, so it's fine. Only just fits 40 minutes; better as a later week.
-- **Flappy Parrot** (`flappy-parrot`): the gravity is simple, but students draw the pipes before anything moves, and clones are central. Good with a starter project that has the pipes already drawn.
-- **Silly Eyes** (`silly-eyes`): 10-15 minutes of drawing and centring an eyeball before any code, and the key code is hidden behind a "+". Good if assistants give out a ready-made eyeball.
-- **Flower Generator** (`flower-generator`): the petal has to be centred exactly, and custom blocks with inputs are too much for a first lesson. A cut-down version (stamp loop, then 100 random flowers) would be good.
-- **Serene Scene** (`serene-scene`): sliders are a nice first look at variables, but the slider-range dialog trips beginners and everything starts at 0. A middle week, not week 1.
-- **Snowball Fight** (`snowball-fight`): the hold-to-throw logic and one long script are harder than they look.
-- **Save the Shark** (`save-the-shark`): clones are central, the code listings miss the ends of blocks, and step 5 has a broken "Rename this" instruction.
-- **Sprint!** (`sprint`): the first real play is about 15 minutes in, and `repeat until distance = 100` never ends if students change the step size (a natural Change it). Better as a second keyboard lesson.
-- **Catch the Dots** (`catch-the-dots`): clones, a list and "touching color" all arrive in one step.
-- **Username Generator** (`username-generator`): nothing happens until one long nested block is built, and there's little to change. A quick add-on rather than a lesson.
-- **Next Customer Please** (`next-customer-please`): lots of choosing and designing before any code, and step 4 uses a `name` variable that's never created.
-- **Clone Wars** (`clone-wars`): great keyboard start, but clones and broadcasts arrive in step 3 and the full game is 2 sessions. Kept as a Too easy? option.
+| Idea | Scratch blocks | Lessons in the library |
+|---|---|---|
+| Click something and it happens | Events ("when this sprite clicked"), sounds, looks | [Ghostbusters](#ghostbusters), [Rock Band](#rock-band), [Space Talk](#space-talk), [Balloons](#balloons), [Stress Ball](#stress-ball), [Ada's Poetry Generator](#adas-poetry-generator) |
+| Things move on their own, and keep going | Motion, "forever" and "repeat" loops | [Lost in Space](#lost-in-space), [Butterfly Garden](#butterfly-garden) |
+| Follow the mouse, notice what you bump into | "point towards", "touching" | [Boat Race](#boat-race), [Paint Box](#paint-box) |
+| Keyboard controls, scores and game rules | "when key pressed", variables | [Beat the Goalie](#beat-the-goalie), [Archery](#archery), [Scratch Cat Goes Skiing](#scratch-cat-goes-skiing), [Synchronised Swimming](#synchronised-swimming), [Create Your Own World](#create-your-own-world) |
+| Ask a question, do different things depending on the answer | "ask and wait", "if... else" | [Chatbot](#chatbot), [Brain Game](#brain-game) |
+| Your own project | Anything so far | [Make Your Own](#make-your-own) |
 
-**No**
-- **Boat Race, old style** (`boat-race`): retired by Raspberry Pi. Use the new [Boat Race](#boat-race).
-- **Dishwasher Simulator** (`editor-dishwasher-sim`): 29 steps, 2-3 sessions, with variables, a list and broadcasts set up before anything moves.
-- **Dodgeball** (`dodgeball`): the jumping gotcha. Platforms and ladders rely on "touching color", the character gets stuck, and it takes 60+ minutes.
-- **Swarms, Schools, and Flocks** (`swarms-schools-flocks`): starts with a scrolling background, hides nearly all its code behind "+" sections, and has a bug in step 4.
-- **Memory** (`memory`): drawing first, then lists, broadcasts and the Music extension, a bug in step 6, and too long.
-- **Nature Rover** (`nature-rover`): the scrolling gotcha (see [Gotchas](#gotchas-looks-simple-isnt)). Fine with a starter project from after the scrolling steps.
+**Later ideas**, for Too easy? options or an advanced class: clones (lots of copies of a sprite), broadcasts (sprites sending each other messages), the pen (drawing), lists, and making your own blocks. [Broadcasting Spells](#broadcasting-spells) is the friendliest way in to broadcasts. [Drum Star](#drum-star) (a clicker game with scores and unlocks) suits a later week, once students know variables.
 
-**Left out without reading:** projects needing a Raspberry Pi and electronics, a webcam (Chomp the cheese, Grow a tree, Count the creatures), a microphone (Fish food), or machine learning (Doodle detector, Did you like it?).
-
-# Still to check
-- [ ] The other Raspberry Pi Scratch projects we didn't shortlist: https://projects.raspberrypi.org/en/technology/scratch. Look out for new **one screen** (`editor-`) projects: Raspberry Pi seems to be converting projects to that style.
-- [ ] Scratch's own tutorials: https://scratch.mit.edu/ideas
-- [ ] Other sources (to find)
-
----
+# Lesson details
 
 ## Ghostbusters
 **Making things happen when you click them.**
@@ -798,3 +638,38 @@ Same three questions, but now they're all yours. Ask "which bit of code did you 
 
 ### Too easy?
 - Make a proper game with a score, a timer and a "game over".
+
+---
+
+# Checked, not in the library
+Tutorials we read through in December 2026 that didn't make it, and why. Links are all `https://projects.raspberrypi.org/en/projects/` plus the name in brackets.
+
+**Maybe: could work with changes, or later in a course**
+- **Neil the Seal** (`editor-neil-the-seal`, one screen): 21 steps, 2+ sessions, with costume drawing, clones and broadcasts. Steps 1-3 on their own (moving Neil with the arrow keys) are a great 15-minute keyboard warm-up.
+- **Dino Jump** (`editor-dino-jump`, one screen): empty starter (students pick sprites first), and clones are the main idea. The jump is two glides, not real gravity, so it's fine. Only just fits 40 minutes; better as a later week.
+- **Flappy Parrot** (`flappy-parrot`): the gravity is simple, but students draw the pipes before anything moves, and clones are central. Good with a starter project that has the pipes already drawn.
+- **Silly Eyes** (`silly-eyes`): 10-15 minutes of drawing and centring an eyeball before any code, and the key code is hidden behind a "+". Good if assistants give out a ready-made eyeball.
+- **Flower Generator** (`flower-generator`): the petal has to be centred exactly, and custom blocks with inputs are too much for a first lesson. A cut-down version (stamp loop, then 100 random flowers) would be good.
+- **Serene Scene** (`serene-scene`): sliders are a nice first look at variables, but the slider-range dialog trips beginners and everything starts at 0. A middle week, not week 1.
+- **Snowball Fight** (`snowball-fight`): the hold-to-throw logic and one long script are harder than they look.
+- **Save the Shark** (`save-the-shark`): clones are central, the code listings miss the ends of blocks, and step 5 has a broken "Rename this" instruction.
+- **Sprint!** (`sprint`): the first real play is about 15 minutes in, and `repeat until distance = 100` never ends if students change the step size (a natural Change it). Better as a second keyboard lesson.
+- **Catch the Dots** (`catch-the-dots`): clones, a list and "touching color" all arrive in one step.
+- **Username Generator** (`username-generator`): nothing happens until one long nested block is built, and there's little to change. A quick add-on rather than a lesson.
+- **Next Customer Please** (`next-customer-please`): lots of choosing and designing before any code, and step 4 uses a `name` variable that's never created.
+- **Clone Wars** (`clone-wars`): great keyboard start, but clones and broadcasts arrive in step 3 and the full game is 2 sessions. Kept as a Too easy? option.
+
+**No**
+- **Boat Race, old style** (`boat-race`): retired by Raspberry Pi. Use the new [Boat Race](#boat-race).
+- **Dishwasher Simulator** (`editor-dishwasher-sim`): 29 steps, 2-3 sessions, with variables, a list and broadcasts set up before anything moves.
+- **Dodgeball** (`dodgeball`): the jumping gotcha. Platforms and ladders rely on "touching color", the character gets stuck, and it takes 60+ minutes.
+- **Swarms, Schools, and Flocks** (`swarms-schools-flocks`): starts with a scrolling background, hides nearly all its code behind "+" sections, and has a bug in step 4.
+- **Memory** (`memory`): drawing first, then lists, broadcasts and the Music extension, a bug in step 6, and too long.
+- **Nature Rover** (`nature-rover`): the scrolling gotcha (see [Gotchas](choosing_lessons.md#gotchas-looks-simple-isnt)). Fine with a starter project from after the scrolling steps.
+
+**Left out without reading:** projects needing a Raspberry Pi and electronics, a webcam (Chomp the cheese, Grow a tree, Count the creatures), a microphone (Fish food), or machine learning (Doodle detector, Did you like it?).
+
+# Still to check
+- [ ] The other Raspberry Pi Scratch projects we didn't shortlist: https://projects.raspberrypi.org/en/technology/scratch. Look out for new **one screen** (`editor-`) projects: Raspberry Pi seems to be converting projects to that style.
+- [ ] Scratch's own tutorials: https://scratch.mit.edu/ideas
+- [ ] Other sources (to find)
