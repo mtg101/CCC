@@ -6,7 +6,7 @@ Where each course's planning has got to, and what's still to do: [PLAN.md](PLAN.
 # Scratch 2026-11
 The first classes I ran at the club.
 
-- [Scratch 2026-11](Scratch%202026-11/lessons.md): the 6 classes as they ran, and [what we learned](Scratch%202026-11/learnings.md).
+- [Scratch 2026-11](Scratch%202026-11/README.md): the 6 classes as they ran, and [what we learned](Scratch%202026-11/learnings.md).
 
 # Intro Scratch Course
 Having learned from trying to script all the classes, we know generic classes like this work better.

@@ -10,7 +10,7 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 ## Folder layout
 - `README.md`: top-level index of courses and ideas, with links. Update it when a course or idea is added.
 - `PLAN.md`: planning status and open to-dos for every course. Update it when a course moves on.
-- `Scratch 2026-11/`: the first Scratch course (November 2026). Class handouts and links, `lessons.md`, and **`learnings.md`**: what worked and what didn't. New courses should follow its lessons (mixed abilities in every class, fast visible feedback, more for those who find it too easy).
+- `Scratch 2026-11/`: the first Scratch course (November 2026). `README.md` (start here), class handouts and links, `lessons.md`, and **`learnings.md`**: what worked and what didn't. New courses should follow its lessons (mixed abilities in every class, fast visible feedback, more for those who find it too easy).
 - `Intro Scratch Course/`: the reusable intro-to-Scratch course built from those learnings. Different teachers run it and pick their own lessons: `teacher_guide.md`, `assistant_guide.md`, `library.md` (lessons to choose from; the full details of each lesson live here only), `example_course.md` (a ready-made 6 weeks linking to the library), `handout.md` (students, for the example course), and `README.md` (start here: what the course is and why it works this way).
 - `Microbit/`: BBC micro:bit courses, one numbered folder per course:
   - `1 - Microbit and Makecode Blocks/`: MakeCode Blocks intro (README, student page, kit list, draft BOM shopping list, traffic lights, festive lights project).
