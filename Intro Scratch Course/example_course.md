@@ -1,4 +1,4 @@
-# Intro to Scratch: Example 6-Week Course
+# Intro Scratch Course: Example 6-Week Course
 A ready-to-run course for students new to making computers do what they're told. Six classes, an hour each. Use it as it is, or swap any week for another lesson from the [library](library.md).
 
 - Running it? Read the [Teacher's guide](teacher_guide.md) or the [Assistant's guide](assistant_guide.md).
@@ -26,4 +26,4 @@ Each week adds one new idea on top of the last:
 5. The computer **asks a question** and does different things depending on the answer.
 6. **Your own project**, using any of the above.
 
-Every lesson still stands on its own, so a kid who missed a week can join in. If you swap a week, try to keep a similar build-up: start with something gentle in week 1 and finish with Make Your Own.
+Every lesson still stands on its own, so a student who missed a week can join in. If you swap a week, try to keep a similar build-up: start with something gentle in week 1 and finish with Make Your Own.

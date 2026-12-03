@@ -1,7 +1,7 @@
-# Scratch Lesson Library
+# Intro Scratch Course: Lesson Library
 Lessons that fit our [weekly template](teacher_guide.md#each-week). Pick any 6 to make your own course, or use the [example course](example_course.md).
 
-Each lesson has everything a teacher and assistants need on the day: the tutorial link, an arrival line, **Change it** questions, **Stretch** goals and a **Too easy?** option for kids who've done lots of Scratch.
+Each lesson has everything a teacher and assistants need on the day: the tutorial link, an arrival line, **Change it** questions, **Stretch** goals and a **Too easy?** option for students who've done lots of Scratch.
 
 Back to: [Teacher's guide](teacher_guide.md) · [Assistant's guide](assistant_guide.md) · [README](README.md)
 
@@ -11,32 +11,35 @@ Why the lessons here were picked, and how to judge a new one if you want to pick
 ## Must have
 A tutorial goes in the library only if it has all of these:
 - **Fast feedback:** something visibly works within the first few steps (about 5 minutes). No 20 minutes of setting up before anything happens.
-- **Fits in an hour:** most kids can reach the goal in about 40 minutes, leaving time for late arrivals and showing their family at the end.
+- **Fits in an hour:** most students can reach the goal in about 40 minutes, leaving time for late arrivals and showing their family at the end.
 - **Standalone:** doesn't need last week's project, an earlier tutorial in a series, or a Scratch account.
-- **Room to change it:** there are numbers and blocks kids can change to make it do something different, not just swap the pictures and sounds.
+- **Room to change it:** there are numbers and blocks students can change to make it do something different, not just swap the pictures and sounds.
 - **More for those who want it:** we can think of Change it questions, Stretch goals and a Too easy? version.
 - **Runs on the club laptops:** in the browser, with no installs and no extra kit (webcam, micro:bit, etc.) unless we've planned for it.
 - **Still online:** links move. Each lesson says when it was last checked.
 
 ## Good signs
-- **Instructions and Scratch on the same screen. Strongly preferred.** Raspberry Pi's newer projects (their names start with `editor-`, like `editor-boat-race`) open in their own built-in Scratch editor, with the instructions alongside and the starter project already loaded. On the club laptops, tabbing back and forth between the instructions and Scratch is a real pain for students, so pick these over the older style whenever there's a choice.
+> ⭐ **Strongly preferred: instructions and Scratch on one screen.**
+> - **What it is:** Raspberry Pi's newer projects (their names start with `editor-`) open in their own built-in Scratch editor, with the instructions alongside and the starter project already loaded.
+> - **Why it matters:** on the club laptops, tabbing back and forth between the instructions and Scratch is a real pain for students.
+> - **Example:** [Boat Race, new style](https://projects.raspberrypi.org/en/projects/editor-boat-race). Compare the [old style](https://projects.raspberrypi.org/en/projects/boat-race), with the instructions on their own page and Scratch in another tab (it's gone from Raspberry Pi's project list, so that link may stop working).
+> - **Pick these** over the older style whenever there's a choice.
 
-  See the difference with Boat Race: the [old style](https://projects.raspberrypi.org/en/projects/boat-race) (instructions on their own page, Scratch in another tab) and the [new style](https://projects.raspberrypi.org/en/projects/editor-boat-race) (both on one screen). The old one has gone from Raspberry Pi's project list, so that link may stop working.
+Other good signs:
 - **One new idea**, and it's obvious which one (see [the ideas](#the-ideas-a-course-covers) below).
 - **Short, clear steps** a beginner can read, with pictures of the blocks.
-- **The starter project opens straight in the browser** from a link, rather than download-then-upload.
-- **A theme lots of kids will enjoy** (games, music, animals, space, sport), not just one group.
+- **A theme lots of students will enjoy** (games, music, animals, space, sport), not just one group.
 - **Something to show their family** at the end.
 
 ## Warning signs
 Why some tutorials don't make it:
-- **Lots of setup before anything moves:** drawing backgrounds, centring sprites, copying scripts between sprites, broadcasts that only pay off later. This is the "keep following the instructions, you'll see later..." problem we had with the jumping game in Class 4 and with Nature Rover.
+- **Lots of setup before anything moves:** drawing backgrounds, centring sprites, copying scripts between sprites, broadcasts that only pay off later. This is the "keep following the instructions, you'll see later..." problem we had with the jumping game in [our first course](../2026-11/learnings.md) and with Nature Rover.
 - **Part of a series** that relies on the previous project.
 - **Mostly drawing or picking costumes**, with not much code.
 - **Needs an account** to save partway through.
 
 ## Gotchas: looks simple, isn't
-Some projects sound easy ("walk through a forest") but hit a corner of how Scratch works, and turn into lots of fiddly, easy-to-get-wrong steps before the student sees anything. Watch for these when you check a tutorial:
+Some projects sound easy ("walk through a forest") but need something Scratch can't do simply, so they turn into lots of fiddly, easy-to-get-wrong steps before the student sees anything. Watch for these when you check a tutorial:
 - **Scrolling backgrounds.** The classic. In Scratch, backdrops can't move. So to scroll you have to:
   1. make a backdrop and edit it;
   2. copy it and paste it into a new **sprite**;
@@ -45,33 +48,48 @@ Some projects sound easy ("walk through a forest") but hit a corner of how Scrat
   5. do more maths so it **wraps round** when it reaches the edge.
 
   That's a lot of steps, any of which can go wrong, before anything scrolls.
-- **Jumping and gravity.** Getting a sprite to jump and land needs centring sprites, broadcasts and a fair bit of setup first. In Class 4 even the best students only got as far as a basic jump.
+- **Jumping and gravity.** Getting a sprite to jump and land needs centring sprites, broadcasts and a fair bit of setup first. In our first course, even the best students only got as far as a basic jump.
 
-A tutorial with a gotcha can still work if the **starter project already has the tricky bit built in**, so kids start from the fun part. You can make one yourself (see [Making your own starter projects](#making-your-own-starter-projects) below). Otherwise, leave it out, or keep it for an advanced class.
+A tutorial with a gotcha can still work if the **starter project already has the tricky bit built in**, so students start from the fun part. You can make one yourself (see [Making your own starter projects](#making-your-own-starter-projects) below). Otherwise, leave it out, or keep it for an advanced class.
 
 Found another one? Add it here.
 
 ## Making your own starter projects
-A starter project is a Scratch file that's partway through a tutorial. Two ways to use them:
-- **A starter project that skips a gotcha.** Start the class from just after the fiddly step (for example, after "scroll the background"), so kids start on the fun part.
-- **Catch-up files.** A kid who missed a class or got stuck can open the file for the step they're on and carry on from there, with no account needed.
+A starter project is a Scratch project that's partway through a tutorial. Two ways to use them:
+- **A starter project that skips a gotcha.** Start the class from just after the fiddly step (for example, after "scroll the background"), so students start on the fun part.
+- **Catch-up projects.** A student who missed a class or got stuck can open the project for the step they're on and carry on from there.
+
+You'll need a Scratch account to share projects (Scratch asks you to confirm your email address before you can share).
+
+### Sharing with students
+Share each starter project on Scratch and give students the link (on the big screen, or in your course's handout). When they open it:
+- **See inside** opens it in the editor. This works **without an account**, so every student can use it.
+- **Remix** saves their own copy to their account, if they have one and are logged in.
+
+Shared projects are public on Scratch, so give them a clear title (like "Boat Race: start from step 4") and nothing personal.
 
 ### By hand
-1. Open the tutorial's own starter project in the Scratch editor.
+1. Log in to Scratch and open the tutorial's starter project.
 2. Follow the tutorial yourself, up to the end of the step you want to start from.
 3. Play it and check it works.
-4. **File > Save to your computer.** That gives you a .sb3 file.
-5. Repeat for each step you want a file for (just keep going, saving a new file at the end of each step).
-
-Kids open the file with **File > Load from your computer**, no account needed. Put the files somewhere they can download them (a shared drive, a USB stick, or in your course folder here).
+4. Give it a clear title, click **Share**, and copy the link.
+5. Want one for another step? **File > Save as a copy**, carry on to the end of the next step, and share that one too.
 
 ### With Claude Code (optional shortcut)
-*Only if you use [Claude Code](https://claude.com/claude-code).* This repo has a skill, **scratch-checkpoints** (in [.claude/skills/scratch-checkpoints](../.claude/skills/scratch-checkpoints/README.md)), that does the above for you. Give it a Raspberry Pi Foundation Scratch tutorial and it builds one .sb3 for each step, and tests every file by playing it in the real Scratch engine.
+*Only if you use [Claude Code](https://claude.com/claude-code).* This repo has a skill, **scratch-checkpoints** (in [.claude/skills/scratch-checkpoints](../.claude/skills/scratch-checkpoints/README.md)), that does the above for you. Give it a Raspberry Pi Foundation Scratch tutorial and it builds one Scratch file (a **.sb3**) for each step, and tests every file by playing it in the real Scratch engine.
 1. Open this repo in Claude Code. The first time, set the skill up: install Python and Node (see [Installing Python and Node](#installing-python-and-node) below), then run `npm install` and `npx playwright-core install chromium` in the skill's folder (or ask Claude to).
 2. Ask Claude something like: *"Make checkpoint files for https://projects.raspberrypi.org/en/projects/nature-rover"*.
 3. Claude tells you where the files are, and anything in the tutorial that doesn't match its starter project.
+4. Put the files you want on Scratch and share them (below).
 
-**Example: [Nature Rover](https://projects.raspberrypi.org/en/projects/nature-rover).** A classic scrolling background and broadcasts tutorial: kids set up broadcasts for the arrow keys and do the scrolling maths before they get to the fun part, collecting samples. The skill builds a file for every step, so you can start the class from the file just after the scrolling steps, with the rover already driving and the scenery already scrolling.
+#### Putting Claude's .sb3 files on Scratch
+A .sb3 file is a whole Scratch project saved as one file on your computer. For each one:
+1. Log in to Scratch and click **Create** to open the editor.
+2. **File > Load from your computer**, and pick the .sb3 file.
+3. Play it for a couple of minutes to check it works.
+4. Give it a clear title, click **Share**, and copy the link for students (see [Sharing with students](#sharing-with-students)).
+
+**Example: [Nature Rover](https://projects.raspberrypi.org/en/projects/nature-rover).** A classic scrolling background and broadcasts tutorial: students set up broadcasts for the arrow keys and do the scrolling maths before they get to the fun part, collecting samples. The skill builds a file for every step, so you can start the class from the project just after the scrolling steps, with the rover already driving and the scenery already scrolling.
 
 It only works for Raspberry Pi Foundation tutorials (projects.raspberrypi.org).
 
@@ -88,16 +106,25 @@ The skill needs two free programs on your computer. You only do this once.
 1. **Python:** go to https://www.python.org/downloads/ and download the macOS installer. Run it.
 2. **Node:** go to https://nodejs.org/ and download the **LTS** version. Run the installer.
 
+**Linux** (Ubuntu, Debian, Raspberry Pi OS)
+1. **Python:** usually already installed. If not: `sudo apt install python3`
+2. **Node:** the version in `apt` is often too old, so use **nvm** (Node Version Manager) instead. In a terminal:
+   ```
+   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+   ```
+   Close and reopen the terminal, then: `nvm install --lts`
+3. **Chromium** (for testing) may need extra system libraries on Linux. If the tests won't start, run `npx playwright-core install-deps chromium` in the skill's folder.
+
 **Check it worked:** close and reopen your terminal (or VS Code), then type:
 ```
 python --version
 node --version
 ```
-(on a Mac, use `python3 --version`). You should see something like `Python 3.13.1` and `v22.11.0`. Any Python 3 is fine; Node needs to start with v18 or higher.
+(on a Mac or Linux, use `python3 --version`). You should see something like `Python 3.13.1` and `v22.11.0`. Any Python 3 is fine; Node needs to start with v18 or higher.
 
 **Stuck?** Ask Claude Code: *"Check whether Python and Node are installed, and help me install them if not."*
 
-**Either way, play each file in the real Scratch editor for a couple of minutes** before giving it to kids.
+**However you make them, play each starter project for a couple of minutes** before giving it to students.
 
 ## The ideas a course covers
 Each lesson in a course should bring one new idea, building up over the 6 weeks. We want **at least 2 lessons for each idea** in the library, so teachers have a real choice.
@@ -107,11 +134,11 @@ Each lesson in a course should bring one new idea, building up over the 6 weeks.
 | Click something and it happens | Events ("when this sprite clicked"), sounds, looks | [Ghostbusters](#ghostbusters), [Rock Band](#rock-band), [Space Talk](#space-talk), [Balloons](#balloons), [Stress Ball](#stress-ball), [Ada's Poetry Generator](#adas-poetry-generator) |
 | Things move on their own, and keep going | Motion, "forever" and "repeat" loops | [Lost in Space](#lost-in-space), [Butterfly Garden](#butterfly-garden) |
 | Follow the mouse, notice what you bump into | "point towards", "touching" | [Boat Race](#boat-race), [Paint Box](#paint-box) |
-| Keyboard controls, scores and game rules | "when key pressed", variables | [Beat the Goalie](#beat-the-goalie), [Archery](#archery), [Scratch Cat Goes Skiing](#scratch-cat-goes-skiing), [Synchronised Swimming](#synchronised-swimming), [Create Your Own World](#create-your-own-world), [Drum Star](#drum-star) |
+| Keyboard controls, scores and game rules | "when key pressed", variables | [Beat the Goalie](#beat-the-goalie), [Archery](#archery), [Scratch Cat Goes Skiing](#scratch-cat-goes-skiing), [Synchronised Swimming](#synchronised-swimming), [Create Your Own World](#create-your-own-world) |
 | Ask a question, do different things depending on the answer | "ask and wait", "if... else" | [Chatbot](#chatbot), [Brain Game](#brain-game) |
 | Your own project | Anything so far | [Make Your Own](#make-your-own) |
 
-**Later ideas**, for Too easy? options or an advanced class: clones (lots of copies of a sprite), broadcasts (sprites sending each other messages), the pen (drawing), lists, and making your own blocks. [Broadcasting Spells](#broadcasting-spells) is the friendliest way in to broadcasts.
+**Later ideas**, for Too easy? options or an advanced class: clones (lots of copies of a sprite), broadcasts (sprites sending each other messages), the pen (drawing), lists, and making your own blocks. [Broadcasting Spells](#broadcasting-spells) is the friendliest way in to broadcasts. [Drum Star](#drum-star) (a clicker game with scores and unlocks) suits a later week, once students know variables.
 
 ## Checking a candidate
 When you try a tutorial, write down:
@@ -142,15 +169,15 @@ If it passes, write it up in [the lessons](#the-lessons) below and add it to the
 | [Create Your Own World](#create-your-own-world) | Keyboard, game rules | Beginner | Separate tab | Dec 2026 (read) |
 | [Scratch Cat Goes Skiing](#scratch-cat-goes-skiing) | Keyboard, scores, rules | Beginner | Separate tab | Dec 2026 (read) |
 | [Synchronised Swimming](#synchronised-swimming) | Keyboard, loops | Beginner | Separate tab | Dec 2026 (read) |
-| [Drum Star](#drum-star) | Scores, game rules | Later week | Separate tab | Dec 2026 (read) |
 | [Chatbot](#chatbot) | Ask, if/else | Beginner | Separate tab | Dec 2026 (read) |
 | [Brain Game](#brain-game) | Ask, if/else, timer | Later week | Separate tab | Dec 2026 (read) |
 | [Make Your Own](#make-your-own) | Everything | Last week | n/a | n/a |
 | [Broadcasting Spells](#broadcasting-spells) | Later idea: broadcasts | Later week | Separate tab | Dec 2026 (read) |
+| [Drum Star](#drum-star) | Later idea: variables, scores, unlocks | Later week | Separate tab | Dec 2026 (read) |
 
 - The table is sorted by idea, in the order a course covers them (see [the ideas](#the-ideas-a-course-covers)), then by level, then by name.
-- **Level** is a rough guide. "First week" means it's gentle enough for kids who have never used Scratch. "Later week" means it builds on earlier ideas.
-- **Instructions:** "One screen" means the instructions sit next to Scratch (see [Good signs](#good-signs)); "Separate tab" means kids switch between the tutorial and Scratch.
+- **Level** is a rough guide. "First week" means it's gentle enough for students who have never used Scratch. "Later week" means it builds on earlier ideas.
+- **Instructions:** "One screen" means the instructions sit next to Scratch (see [Good signs](#good-signs)); "Separate tab" means students switch between the tutorial and Scratch.
 - **Last checked:** "Dec 2026 (read)" means we read the whole tutorial in December 2026 but haven't played it through on the club laptops yet. Change it to the month you play it.
 - None of these need a Scratch account.
 
@@ -161,14 +188,14 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 
 **Maybe: could work with changes, or later in a course**
 - **Neil the Seal** (`editor-neil-the-seal`, one screen): 21 steps, 2+ sessions, with costume drawing, clones and broadcasts. Steps 1-3 on their own (moving Neil with the arrow keys) are a great 15-minute keyboard warm-up.
-- **Dino Jump** (`editor-dino-jump`, one screen): empty starter (kids pick sprites first), and clones are the main idea. The jump is two glides, not real gravity, so it's fine. Only just fits 40 minutes; better as a later week.
-- **Flappy Parrot** (`flappy-parrot`): the gravity is simple, but kids draw the pipes before anything moves, and clones are central. Good with a starter project that has the pipes already drawn.
-- **Silly Eyes** (`silly-eyes`): 10-15 minutes of drawing and centring an eyeball before any code, and the key code is hidden behind a "+". Good if helpers give out a ready-made eyeball.
+- **Dino Jump** (`editor-dino-jump`, one screen): empty starter (students pick sprites first), and clones are the main idea. The jump is two glides, not real gravity, so it's fine. Only just fits 40 minutes; better as a later week.
+- **Flappy Parrot** (`flappy-parrot`): the gravity is simple, but students draw the pipes before anything moves, and clones are central. Good with a starter project that has the pipes already drawn.
+- **Silly Eyes** (`silly-eyes`): 10-15 minutes of drawing and centring an eyeball before any code, and the key code is hidden behind a "+". Good if assistants give out a ready-made eyeball.
 - **Flower Generator** (`flower-generator`): the petal has to be centred exactly, and custom blocks with inputs are too much for a first lesson. A cut-down version (stamp loop, then 100 random flowers) would be good.
 - **Serene Scene** (`serene-scene`): sliders are a nice first look at variables, but the slider-range dialog trips beginners and everything starts at 0. A middle week, not week 1.
 - **Snowball Fight** (`snowball-fight`): the hold-to-throw logic and one long script are harder than they look.
 - **Save the Shark** (`save-the-shark`): clones are central, the code listings miss the ends of blocks, and step 5 has a broken "Rename this" instruction.
-- **Sprint!** (`sprint`): the first real play is about 15 minutes in, and `repeat until distance = 100` never ends if kids change the step size (a natural Change it). Better as a second keyboard lesson.
+- **Sprint!** (`sprint`): the first real play is about 15 minutes in, and `repeat until distance = 100` never ends if students change the step size (a natural Change it). Better as a second keyboard lesson.
 - **Catch the Dots** (`catch-the-dots`): clones, a list and "touching color" all arrive in one step.
 - **Username Generator** (`username-generator`): nothing happens until one long nested block is built, and there's little to change. A quick add-on rather than a lesson.
 - **Next Customer Please** (`next-customer-please`): lots of choosing and designing before any code, and step 4 uses a `name` variable that's never created.
@@ -216,7 +243,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Make the ghost wait a random time (pick random 0.3 to 1.5) and get faster as your score goes up. Finish with "Game over, you scored X".
 
 ### Watch out
-- The timer script goes on the **Stage**, not the ghost. Show kids how to select the Stage.
+- The timer script goes on the **Stage**, not the ghost. Show students how to select the Stage.
 - It's short: fast finishers will need the Stretch and Too easy? ideas.
 - The ghost can be hard to click on a small stage. Try full-screen mode.
 
@@ -246,7 +273,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Build a whole band: each sprite plays a different note ("set instrument", "play note"). Can you play a tune?
 
 ### Watch out
-- Uses the **Music** extension: kids add it from the button at the bottom left.
+- Uses the **Music** extension: students add it from the button at the bottom left.
 - Step 6 has a little drawing ("singing" lines on a costume). Keep it quick.
 - Skip the webcam and microphone ideas in the Challenge.
 
@@ -276,7 +303,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 
 ### Watch out
 - Step 6 has a little paint-editor work (rotating Nano's arm). It has Undo.
-- The "save" task assumes a Scratch account: kids without one can skip it.
+- The "save" task assumes a Scratch account: students without one can skip it.
 
 ---
 
@@ -304,9 +331,9 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Add a "bad" object, like a bat, that takes points away.
 
 ### Watch out
-- Step 5 asks kids to paint a "burst" costume. Keep it to a quick scribble.
-- Step 5's code assumes kids did the step 3 hint and the step 4 challenge (random colour and direction).
-- If kids do the clones, the score must be "for all sprites".
+- Step 5 asks students to paint a "burst" costume. Keep it to a quick scribble.
+- Step 5's code assumes students did the step 3 hint and the step 4 challenge (random colour and direction).
+- If students do the clones, the score must be "for all sprites".
 
 ---
 
@@ -332,7 +359,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Add a different stress toy (not a ball) with its own effect and sound.
 
 ### Watch out
-- Step 2 is **drawing a face** before any code. Tell kids to do the code first (step 3) and draw the face at the end, or keep the face very quick.
+- Step 2 is **drawing a face** before any code. Tell students to do the code first (step 3) and draw the face at the end, or keep the face very quick.
 - The code itself is small: lean on Change it and Stretch.
 
 ---
@@ -360,7 +387,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Make a different kind of generator with new lists: jokes, superhero names, dinner menus. Or ask how many poems to make and repeat that many times.
 
 ### Watch out
-- Kids type the words into 4 lists by hand, and the words are only shown in pictures. Slow typists will drag, so let them use fewer words.
+- Students type the words into 4 lists by hand, and the words are only shown in pictures. Slow typists will drag, so let them use fewer words.
 - The same "item (pick random) of list" block is built 4 times: show them how to duplicate it.
 
 ---
@@ -390,7 +417,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Make an asteroid field where the asteroids bounce off the edges and off each other.
 
 ### Watch out
-- Kids rotate the rocket costume in the paint editor before the first code.
+- Students rotate the rocket costume in the paint editor before the first code.
 - Drawing the monkey's helmet (step 4) is fiddly: it can be skipped.
 - Step 5 sets the rotation style with the direction dial. A "set rotation style" block is easier.
 - The rocket keeps shrinking until "set size to 100%" is added. That's on purpose, and a good thing to ask about.
@@ -420,7 +447,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 
 ### Watch out
 - Decorating the wings (step 4) is fiddly paint-editor work and can be skipped.
-- Kids must select the right sprite before adding code to it.
+- Students must select the right sprite before adding code to it.
 
 ---
 
@@ -443,12 +470,13 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 ### Stretch
 - Add a timer, and try to beat your best time (step 8).
 - Add slime that slows the boat down, or sounds when you crash and win.
+- Design a harder course, or a second level.
 
 ### Too easy?
 - Make it a two-player race: one boat with the mouse, one with the arrow keys.
 
 ### Watch out
-- Crashing and winning use **"touching color"**: kids must pick the colours with the eyedropper (see the [common bugs](assistant_guide.md#common-bugs-to-check-first)).
+- Crashing and winning use **"touching color"**: students must pick the colours with the eyedropper (see the [common bugs](assistant_guide.md#common-bugs-to-check-first)).
 - Step 3 is painting a crashed-boat costume: keep it quick.
 - The spinning gate (step 11) needs painting, centring and an exact colour match. Treat it as optional.
 - The boat freezes for 2 seconds after a crash. That's the "say" block, not a bug.
@@ -478,7 +506,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 
 ### Watch out
 - Uses the **Pen** extension.
-- Setting the pen colour needs the eyedropper on the coloured square. Fiddly: helpers may need to show this.
+- Setting the pen colour needs the eyedropper on the coloured square. Fiddly: assistants may need to show this.
 - Uses broadcasts (simple ones that work straight away).
 - The eraser only works on a white backdrop.
 
@@ -501,14 +529,15 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Change which keys do what.
 
 ### Stretch
-- Add a score that goes up with each goal (step 6).
+- Make the goalie harder to beat.
+- Add a cheer when you score a goal.
 - Change the sport! Basketball? Hockey? Throwing snowballs?
 
 ### Too easy?
 - Make it two-player: one person shoots, the other controls the goalie. Or control the ball with the keys instead of letting it bounce.
 
 ### Watch out
-- **Essential code is hidden behind "+" hints**, especially the whole "Goal!" part in step 4. Helpers should know where it is.
+- **Essential code is hidden behind "+" hints**, especially the whole "Goal!" part in step 4. Assistants should know where it is.
 - The goalie can't move until step 7, so the game is easy until then.
 - Step 6 (score) gives the blocks but not where to put them.
 
@@ -537,7 +566,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 
 ### Watch out
 - It's short (about 20-25 minutes to the goal), so the Stretch and Too easy? ideas fill the rest of the hour.
-- Scoring uses **"touching color"**: kids must pick the exact yellow with the eyedropper.
+- Scoring uses **"touching color"**: students must pick the exact yellow with the eyedropper.
 - The tutorial calls the sprite an "arrow", but it's a crosshair.
 - Uses a broadcast in the very first script (it works straight away).
 
@@ -565,8 +594,8 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Make the obstacles speed up as the score goes up, or give the skier 3 lives.
 
 ### Watch out
-- Kids paint a snowy backdrop first. Keep it quick.
-- "Crashing" uses "touching Tree2": kids must pick **their own obstacle's name** in the dropdown.
+- Students paint a snowy backdrop first. Keep it quick.
+- "Crashing" uses "touching Tree2": students must pick **their own obstacle's name** in the dropdown.
 - "Adding a score" says to make a separate script, then shows it inside the forever loop. Either works.
 
 ---
@@ -620,7 +649,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Add an enemy, coins, or a key that opens a locked door. There are lots of steps to keep going with.
 
 ### Watch out
-- Walls and doors use **"touching color"**: kids must pick the exact colours with the eyedropper.
+- Walls and doors use **"touching color"**: students must pick the exact colours with the eyedropper.
 - **Essential code is in "+" hints**, especially the reset code in step 4.
 - The room variable must be "for all sprites".
 - It's flip-screen rooms, not scrolling, so no scrolling gotcha.
@@ -628,7 +657,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 ---
 
 ## Drum Star
-**Scores and game rules: a clicker game.** Not a first week any more: start with [Ghostbusters](#ghostbusters) or [Rock Band](#rock-band) instead.
+**A clicker game with scores and unlocks.** Not a good first week: the first sound takes 10-15 minutes. For week 1, start with [Ghostbusters](#ghostbusters) or [Rock Band](#rock-band) instead.
 
 - **Tutorial:** https://projects.raspberrypi.org/en/projects/drum-star
 - **Level:** Later week
@@ -652,7 +681,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Uses variables, if/else and broadcasts, plus the **Music** extension.
 - Lots of paint-editor chores: copying costumes onto the "Get" buttons, editing the price text.
 - Step 2's name question is taken off again and put back in step 6.
-- Duplicating "Get snare" copies its "show" script. Kids can end up with both show and hide.
+- Duplicating "Get snare" copies its "show" script. Students can end up with both show and hide.
 
 ---
 
@@ -681,7 +710,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - [Brain Game](#brain-game), or Clone Wars: https://projects.raspberrypi.org/en/projects/clone-wars
 
 ### Watch out
-- The code uses the costume names of the "Nano" character. Kids who pick a different character need to use their own character's costume names.
+- The code uses the costume names of the "Nano" character. Students who pick a different character need to use their own character's costume names.
 - Only an exact "yes" counts as yes ("yeah" goes to the "no" answer). That's a good Change it question.
 
 ---
@@ -700,7 +729,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 ### Change it
 - Change "pick random 2 to 12" to 1 to 5. Easier?
 - Change the 30 seconds to 10.
-- Use + instead of x for kids who don't know their tables yet.
+- Use + instead of x for students who don't know their tables yet.
 
 ### Stretch
 - Add a score that goes up for right answers.
@@ -711,7 +740,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 ### Watch out
 - **The whole timer script is hidden in a "+" hint** in step 3.
 - The question block is a "join" inside a "join": fiddly to build.
-- **Mistake in the tutorial:** step 5's code is missing the "forever" loop, so only one question gets asked. Tell kids to keep the forever.
+- **Mistake in the tutorial:** step 5's code is missing the "forever" loop, so only one question gets asked. Tell students to keep the forever.
 
 ---
 
@@ -737,8 +766,8 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 - Make a second character that reacts to every spell.
 
 ### Watch out
-- Step 2 has several paint-editor tasks for the wand. If the wand's costume covers the mouse pointer, **clicks land on the wand and the spell buttons don't work**. Check every kid's wand, or give out a ready-made starter.
-- Kids switch between three sprites a lot.
+- Step 2 has several paint-editor tasks for the wand. If the wand's costume covers the mouse pointer, **clicks land on the wand and the spell buttons don't work**. Check every student's wand, or give out a ready-made starter.
+- Students switch between three sprites a lot.
 
 ---
 
@@ -754,7 +783,7 @@ Tutorials we read through in December 2026 that didn't make it, and why. Links a
 "Last week! Today there's no tutorial. You decide what to make, and you can show your family at the end."
 
 ### Pick a theme
-Give the class one theme so kids aren't staring at a blank screen. Some ideas:
+Give the class one theme so students aren't staring at a blank screen. Some ideas:
 - **Winter celebrations** (if it's December): how do you and your family celebrate? Lights, food, presents, music.
 - **A game for your family to play**
 - **An animated scene of your favourite place**
@@ -765,7 +794,7 @@ Same three questions, but now they're all yours. Ask "which bit of code did you 
 ### Stretch
 - Make your scene interactive: click things to make them change, talk, or play sounds.
 - Add music.
-- Look at other kids' projects. How did they make that work?
+- Look at other students' projects. How did they make that work?
 
 ### Too easy?
 - Make a proper game with a score, a timer and a "game over".

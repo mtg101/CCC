@@ -11,17 +11,18 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 - `README.md`: top-level index of courses and ideas, with links. Update it when a course or idea is added.
 - `PLAN.md`: planning status and open to-dos for every course. Update it when a course moves on.
 - `2026-11/`: the first Scratch course (November 2026). Class handouts and links, `lessons.md`, and **`learnings.md`**: what worked and what didn't. New courses should follow its lessons (mixed abilities in every class, fast visible feedback, more for those who find it too easy).
-- `Intro Scratch/`: the reusable intro-to-Scratch course built from those learnings. Different teachers run it and pick their own lessons: `teacher_guide.md`, `assistant_guide.md`, `library.md` (lessons to choose from; the full details of each lesson live here only), `example_course.md` (a ready-made 6 weeks linking to the library), `handout.md` (students, for the example course), and `README.md` (start here: what the course is and why it works this way).
+- `Intro Scratch Course/`: the reusable intro-to-Scratch course built from those learnings. Different teachers run it and pick their own lessons: `teacher_guide.md`, `assistant_guide.md`, `library.md` (lessons to choose from; the full details of each lesson live here only), `example_course.md` (a ready-made 6 weeks linking to the library), `handout.md` (students, for the example course), and `README.md` (start here: what the course is and why it works this way).
 - `Microbit/`: BBC micro:bit courses, one numbered folder per course:
   - `1 - Microbit and Makecode Blocks/`: MakeCode Blocks intro (README, student page, kit list, draft BOM shopping list, traffic lights, festive lights project).
   - `2 - Microbit Blocks to Python/`: follow-on using MakeCode's Blocks/Python flip, ending in MicroPython.
-- `.claude/skills/scratch-checkpoints/`: Claude Code skill that builds tested per-step .sb3 checkpoint files for Raspberry Pi Foundation Scratch tutorials (starter projects that skip a gotcha, catch-up files). Shared here so other teachers can use it; documented for them in `Intro Scratch/library.md`. `node_modules` is not committed: run `npm install` and `npx playwright-core install chromium` in the folder first.
+- `.claude/skills/scratch-checkpoints/`: Claude Code skill that builds tested per-step .sb3 checkpoint files for Raspberry Pi Foundation Scratch tutorials (starter projects that skip a gotcha, catch-up files). Shared here so other teachers can use it; documented for them in `Intro Scratch Course/library.md`. `node_modules` is not committed: run `npm install` and `npx playwright-core install chromium` in the folder first.
 - `Other Courses/IDEAS.md`: ideas for future courses, split into Russell's own ideas and other suggestions.
 - `Science Ninja Team Gatchaman/`, `Butlerian Jihad/`: concept notes for group-project and offline/mesh-network sessions.
 
 ## Conventions
 - **Safeguarding: only the Club Manager contacts families.** Teachers and helpers never email families themselves: guides should say "ask the Club Manager to send...".
-- **No show and tell to the class** when everyone has made the same project (it leaves kids who are behind feeling bad, and the projects look alike). Instead, encourage kids to show their family what they made at pickup.
+- **No show and tell to the class** when everyone has made the same project (it leaves students who are behind feeling bad, and the projects look alike). Instead, encourage students to show their family what they made at pickup.
+- **Say "students", not "kids"**, in course material.
 - Date-named folders (like `2026-11`) are courses that actually ran.
 - Russell pre-creates folders with the course names he wants, sometimes empty (so they won't show up on GitHub until they hold a file). Put new course material **inside** his existing folder rather than making a new one.
 
