@@ -56,7 +56,8 @@ To do:
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
 
-- **Vibe Coding + Proper Development:** likely to become **one course**. Vibe coding gives the fast feedback; tests and source control are what stop the AI breaking yesterday's working game. Before planning:
+- **Vibe Coding, Proper Development, and Vibe Coding for Proper Development:** now three separate ideas. Vibe Coding is a game each; Proper Development is no AI, changing a ready-made game by hand; the combined one is a shared class game with pull requests, branches between classes and teacher-only merge. Before planning:
+  - [ ] Pick which of the three to run first.
   - [ ] Find an AI coding tool that's OK for the age group (most need accounts and are 13+), or settle on the "helper drives the AI on the big screen" format.
   - [ ] Safeguarding sign-off.
   - [ ] Pick a source control option kids can use without a command line.

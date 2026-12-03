@@ -30,7 +30,8 @@ From [learnings.md](../2026-11/learnings.md), any course on this list needs:
 | Course | Ages (rough) | Kit | Needs installs? | Good after |
 |---|---|---|---|---|
 | [Vibe Coding](#vibe-coding-making-things-with-ai) | 11+ | Laptops, AI tool (see age note) | No, browser | Scratch |
-| [Proper Development](#proper-development-tests-source-control-and-friends) | 11+ | Laptops, source control tool | No, browser | Vibe Coding (or part of it) |
+| [Proper Development](#proper-development-tests-source-control-and-friends) | 11+ | Laptops, source control tool | No, browser | Scratch, any text coding |
+| [Vibe Coding for Proper Development](#vibe-coding-for-proper-development-one-shared-project) | 11+ | Laptops, AI tool, GitHub (see age notes) | No, browser | Vibe Coding |
 | [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
 
 **Other suggestions**
@@ -57,6 +58,8 @@ Everyone's talking about AI writing code. Let's show kids how to use it well, an
 
 The point isn't "type a wish, get a game". It's the same lesson as Scratch: **you are in control, the code is how you make the computer do what you want**. AI just means the code shows up faster, so the skill becomes knowing what to ask for, reading what comes back, and spotting when it's wrong.
 
+Each kid (or pair) makes **their own game**. For a version where the whole class builds one game together and practises pull requests, see [Vibe Coding for Proper Development](#vibe-coding-for-proper-development-one-shared-project).
+
 **Ages:** 11+
 
 **Kit:** Laptops with a browser. An AI coding tool that makes single-page web apps.
@@ -80,15 +83,13 @@ Safeguarding sign-off needed before running this one.
 
 **Why it fits us:** fast feedback is built in, and it hits the "following instructions vs understanding" problem head on. Also it's what the Gatchaman project groups will be using anyway.
 
-**Note:** this and [Proper Development](#proper-development-tests-source-control-and-friends) may well end up as a single course. When the AI is writing code fast, tests and source control are what stop it breaking the thing that worked yesterday.
-
 **Will it fit in an hour? Waiting for the AI.** On a big project, one AI fix can take 15-20 minutes. That kills a 1-hour class: after late arrivals (~10 min) and show and tell (~10 min) there are about 40 minutes of making. At ~1 minute per change that's 15-20 goes at ask, check, ask again. At 15 minutes it's 2 goes, which is the "keep going, you'll see it later" problem from the [2026 learnings](../2026-11/learnings.md), only worse.
 
 How long the AI takes depends on how big the project is and how much the AI does each time. So:
 - **Rule of thumb: if one change takes more than ~2 minutes, the project or the tool is wrong for class.**
 - **Keep each week's project tiny.** One HTML page, a few hundred lines.
 - **A ready-made starter for each week**, prepared by helpers. Week 3 doesn't depend on week 2 having worked, and latecomers and kids who missed a week can still join in.
-- **"Proper" testing means a test checklist the kids write**, not an automated test suite the AI runs every time. Before asking for a change, kids write what they'll check ("click the target, score goes up by exactly 1"), then work through it when the change comes back. Maybe one week shows a real automated test that helpers set up in advance.
+- **Testing means a checklist the kids write**, not an automated test suite the AI runs every time. Before asking for a change, kids write what they'll check ("click the target, score goes up by exactly 1"), then work through it when the change comes back.
 - **Give kids something to do while the AI works.** Before pressing go, write down what you expect to change. While it runs, write the next request, or your partner reads the code that came back last time. Pairs swap roles: one types the request, the other checks the result.
 - **Pick fast over clever.** A chat tool that makes single-page apps, a fast model, short requests. Not agent tools that run whole test suites.
 - **Watch out for a queue.** If one helper drives the AI for the whole class, kids wait for each other's changes as well as for the AI. Aim for one helper per table (or per 2-3 pairs).
@@ -99,25 +100,79 @@ How long the AI takes depends on how big the project is and how much the AI does
 ## Proper Development: tests, source control and friends
 The stuff real developers do that isn't writing code: tests, source control, undoing mistakes, working on the same project as someone else without wrecking it.
 
-Scratch and MakeCode aren't good for this (you can copy and paste bits around, but that's not really version control or testing), and even Python on its own doesn't make it feel necessary. It needs projects big enough, and changing fast enough, that things break. Which is exactly what vibe coding gives you.
+Scratch and MakeCode aren't good for this (you can copy and paste bits around, but that's not really version control or testing), and even Python on its own doesn't make it feel necessary. It needs projects big enough, and changing fast enough, that things break. So we start from a **ready-made game** (written by us) that's big enough to break, and the kids change it by hand.
+
+No AI in this one. For the version where AI writes the changes, see [Vibe Coding for Proper Development](#vibe-coding-for-proper-development-one-shared-project).
 
 **Ages:** 11+
 
-**Kit:** Laptops with a browser. Some kind of source control kids can use without a command line (e.g. a web-based Git tool, or whatever the AI coding tool has built in). Same age limit and account caveats as Vibe Coding.
+**Kit:** Laptops with a browser. Some kind of source control kids can use without a command line (e.g. a web-based Git tool, or VS Code's built-in Git buttons). GitHub accounts are 13+, so the same kind of age caveats as Vibe Coding: helpers' accounts, or a shared class account.
 
 **Shape:**
-1. **It worked yesterday!** - make a working game, then make a change that breaks it. How do you get back? Save points / commits as "game save before the boss fight".
+1. **It worked yesterday!** - make a change to the game that breaks it. How do you get back? Save points / commits as "game save before the boss fight".
 2. **What changed?** - look at a diff. Spot the one line that broke it.
 3. **Prove it works** - write a test ("when I click, the score goes up by exactly 1"). Watch it fail, fix it, watch it pass.
-4. **Tests catch the AI** - ask the AI for a new feature, run the tests, see what it broke without telling you.
+4. **Tests catch mistakes** - your partner adds a feature, run the tests, see what it broke without anyone noticing.
 5. **Working together** - two people changing the same project. Branches, merging, and what happens when you both change the same line.
 6. **Show and tell** - show your project and its history: "here's where it broke, here's how we found it".
 
-**Stretch goals:** write the test first, then ask the AI to make it pass; read someone else's history and explain what they did; make a bug on purpose and see if your partner can find it from the history.
+**Stretch goals:** write the test first, then write the code to make it pass; read someone else's history and explain what they did; make a bug on purpose and see if your partner can find it from the history.
 
-**Why it fits us:** it's the "you are in control" message again, at a bigger scale. Not very fast feedback on its own, which is why it probably works best folded into Vibe Coding.
+**Why it fits us:** it's the "you are in control" message again, at a bigger scale. Not very fast feedback on its own, which is why the [combined course](#vibe-coding-for-proper-development-one-shared-project) might be the better way to run it.
 
-**Note:** this and [Vibe Coding](#vibe-coding-making-things-with-ai) may well end up as a single course.
+**Tools and tech stack:** the tools real developers use every day. Pick a few rather than all of them; each one should solve a problem the kids have just hit.
+- **An IDE (e.g. VS Code):** a proper editor instead of a text box. Colours that show what's code and what's text, red squiggles that spot mistakes before you run anything, find-and-replace across the project.
+- **Version control with Git and GitHub:** the big one, and what most of the Shape above is really about.
+  - **The basics:** commits as save points with a message saying what changed and why; the history as a list of every save; going back to one that worked.
+  - **Diffs:** what exactly changed between two saves, line by line. The fastest way to check what someone (or something) changed.
+  - **GitHub:** a copy of the project online, so it's backed up and you can work on it from home. Push to send your saves up, pull to get everyone else's.
+  - **Working together:** branches so two people can work at once without treading on each other, then merging them back. Two ways teams do it: **trunk-based** (everyone makes small changes straight onto the main version, often) and **Gitflow-style** (bigger features built on their own branches, merged when finished). Try both in pairs and see which causes fewer clashes.
+  - **Clashes (merge conflicts):** what happens when you both change the same line, and how to sort it out. Do one on purpose so it isn't scary when it happens for real.
+- **Docker containers to run websites locally:** "it works on my machine" and how to stop saying it. The whole website (server, database, the lot) runs the same on every laptop.
+- **Browser developer tools (F12):** probably the best one to start with. No install needed, and instant feedback: inspect any page (even a real website), change the colours and text live, see errors in the console. Great for "why doesn't my game work?"
+- **A debugger:** pause the game mid-run, look at what the score actually is, step through one line at a time.
+- **Live reload:** save the file and the page updates by itself. Small thing, big boost to fast feedback.
+- **Publishing it (e.g. GitHub Pages):** put the game on the real internet so families can play it on their phones at pick-up. Turns show and tell into "here's my link".
+- **Code review / pull requests:** your partner checks your change before it goes in. The same as reading a diff, but with a person saying "are you sure?"
+- **Tests that run by themselves (CI):** every time you save to GitHub, the tests run and you get a green tick or a red cross. Stretch goal, and probably a helper demo.
+- **Issue tracker or to-do board:** write down bugs and ideas as tickets, then tick them off. Good for planning the own-project week.
+- **Linting and formatting:** tools that tidy up the code and nag about likely mistakes. Handy for reading code someone else wrote.
+
+**Kit catch:** VS Code and Docker need installing, but this course is meant to need only a browser. Options: helpers set the laptops up before the course; use browser versions instead (vscode.dev, or GitHub Codespaces, which gives VS Code and a container in the browser with nothing to install, but needs a GitHub account, so 13+); or show Docker as a helper demo on the big screen rather than having every kid run it.
+
+
+## Vibe Coding for Proper Development: one shared project
+The two ideas above, together. When AI writes code fast, tests and source control are what stop it breaking the thing that worked yesterday, so the AI gives Proper Development the fast-changing, easy-to-break project it needs.
+
+The difference from Vibe Coding: there's **one shared project** for the whole class, not a game each. That's what makes pull requests, review and merge conflicts real rather than made-up exercises. It's how real open-source projects work.
+
+**Ages:** 11+
+
+**Kit:** Laptops with a browser, an AI coding tool, and a GitHub repo for the class game. Same age limit and safeguarding caveats as [Vibe Coding](#vibe-coding-making-things-with-ai), plus GitHub accounts (13+).
+
+**How it works:**
+- **In class:** we vibe code the shared game together for the hour. Pairs each take one small change, made on their own branch.
+- **Between classes:** students vibe code (or write by hand) their own additions, each on their **own branch**.
+- **Next class:** we review the changes together as pull requests, and **only the teacher can merge**. GitHub can enforce that: protect the main branch so changes need the teacher's approval, and nobody can break the class game by accident.
+
+**Shape (rough):**
+1. **Start the game** - the class decides what to build and the teacher drives the AI on the big screen. Commit it. Look at the history: there's our first save.
+2. **First pull requests** - each pair asks the AI for one small feature on its own branch. Review a few on the big screen: read the diff, try it, merge it.
+3. **Prove it works** - write a test checklist for the game (or one real automated test, set up by helpers). A pull request that breaks a test gets "not yet, because...".
+4. **Clashes** - two pull requests change the same thing. Sort the merge conflict out together.
+5. **Tickets** - put the ideas and bugs on a to-do board, and each pair picks one.
+6. **Show and tell** - publish the game (e.g. GitHub Pages) and show the history: who added what, what broke, how we fixed it.
+
+**Why it's good:**
+- **Fixes the waiting problem:** the long AI runs happen at home, where 20 minutes doesn't matter. Class time goes on reviewing, deciding and merging, which is the "you are in control" part anyway. In-class changes still need to be small and quick (see "Will it fit in an hour?" under Vibe Coding).
+- **Covers Proper Development properly:** branches, diffs, pull requests, code review and merge conflicts all come up because they're needed.
+- **Review is the lesson:** on the big screen, look at the diff, try the change, ask "does it do what it says? did it break anything?" Kids explain their own change, and saying "not yet, because..." is fine.
+
+**Things to watch:**
+- **Not everyone will do homework,** or has a laptop at home (see the family-laptop hogging in the learnings). The class session has to work for kids who did nothing between weeks. Homework branches are the extra for those who want more, which fits "more for those who find it too easy".
+- **Review takes time.** Ten pull requests is too many for one hour. Keep them small (one feature each), and maybe review a few on the big screen, with helpers reviewing the rest at tables.
+- **Clashes:** several branches changing the same code will conflict. That's a good lesson, but the teacher needs time to sort them out, or should ask the kid to update their branch.
+- **Accounts and safeguarding:** GitHub and most AI tools are 13+, and home use means parents have to be on board. Use a private repo (or GitHub Classroom), and don't put kids' real names in public.
 
 
 ## 8-Bit Retro Coding: ZX Spectrum & C64
