@@ -21,7 +21,8 @@ Why the course works this way: [README](README.md)
 **Starter projects:** you can save a Scratch file partway through a tutorial, as a starter project that skips a fiddly step, or as catch-up files for kids who missed a class or got stuck. Make them by hand in the Scratch editor, or (if you use Claude Code) with the skill in this repo. See [Making your own starter projects](library.md#making-your-own-starter-projects).
 
 # Before the course
-- **Send families the handout link** for your course. Say a Scratch account is **optional** (only needed to keep projects to carry on at home).
+- **Ask the Club Manager to send families the handout link** for your course. Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that a Scratch account isn't needed for class, but is great for carrying on with projects at home: families can help kids make one at https://scratch.mit.edu/join
+  - If they make one, ask families to **write the username and password on a card** that the kid brings every week. Kids forget them, and a whole class can go by trying to log in. Ask the Club Manager to explain that this is a deliberate exception: normally you never write a password down or show it to anyone. It's OK here because it's **a password just for Scratch**, used nowhere else, kept in the kid's bag, and only shown to a club helper to help them log in. It's a good chance to teach the real rule too (see [Passwords](assistant_guide.md#passwords) in the Assistant's guide).
 - **Click through all 6 tutorials** on the club laptops and the school WiFi. The Raspberry Pi site sometimes renames or moves projects. If one has gone, pick another from the [library](library.md) with a similar idea, and update the library's **Last checked** column.
 - **Have a backup internet plan** (phone hotspot / 5G box). The classroom WiFi let us down before.
 - **Brief your assistants:** send them the [Assistant's guide](assistant_guide.md) and your course's handout. Ask them to try each week's tutorial themselves if they can.
@@ -59,13 +60,13 @@ The same few things catch kids out in any project. Know them, and make sure your
 - **"For all sprites" vs "For this sprite only"** variables, and **clones hearing broadcasts** too.
 - **New sprite vs new costume** buttons mixed up.
 
-## Last 5-10 minutes: show and tell
-- A couple of kids show what they made, especially anything they changed themselves.
-- Encourage kids to show their family at pickup.
+## Last 5 minutes: show your family
+We don't do show and tell to the class. Everyone has made the same project, so it can leave kids who are behind feeling bad, and the projects all look much the same anyway. Instead:
+- **Encourage kids to show their family** what they made at pickup, especially anything they changed themselves.
 - Remind them: no account needed, next week is a brand new project.
 
 ## Last week of the course
-- Leave extra time for show and tell, families included if they're there for pickup.
+- Leave a few extra minutes at the end so kids can show their families what they made. In Make Your Own week everyone's project is different, so it's the best one to show off.
 - Tell kids how to keep going at home: get a Scratch account (with their family's help), and the handout has links to more tutorials.
 
 # After the course

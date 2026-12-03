@@ -14,6 +14,12 @@ Why the course works this way: [README](README.md). What the teacher is doing: [
 - **No waiting for everyone.** Each kid starts as soon as they sit down.
 - In week 1, show each new kid the loop: read the instruction, find the block, drag it in, click to test it.
 
+## Passwords
+Kids with a Scratch account may bring a card with their username and password on it. Families have been asked to do this, so kids don't spend the class trying to remember them.
+- **Let them type it themselves.** Read the card with them if they're stuck, but don't type it for them or say it out loud.
+- **Use it to teach the real rule:** "Normally you never write a password down or show it to anyone. This one's OK because it's only for Scratch, you don't use it anywhere else, and the card stays in your bag. Never do this with any other password."
+- **Forgotten and no card?** Don't spend the class on it. They can do the tutorial without logging in, and their family can reset the password at home.
+
 # Helping a kid who's stuck
 - **Let them drive.** Try to keep your hands off their mouse and keyboard. Point at the screen and ask questions; it sticks much better when they do it themselves.
 - **Ask what they're trying to do, and what isn't working.** Teach them to say it the same way when they ask for help:
@@ -53,8 +59,9 @@ Each lesson in the [library](library.md) has some **Change it** challenges to pr
 - **Finished the tutorial?** Change it first, then the **Stretch** goals.
 - **Finding it too easy?** Point them at the lesson's **Too easy?** option, and tell the teacher.
 
-# Show and tell (last 5-10 minutes)
-- Encourage kids to show what they made, especially anything they changed themselves.
+# Show your family (last 5 minutes)
+We don't do show and tell to the class (everyone's made the same project, so it can leave kids feeling behind). Instead:
+- Encourage kids to show their family what they made at pickup, especially anything they changed themselves.
 - Help shy kids by showing it with them.
 
 # Tell the teacher if

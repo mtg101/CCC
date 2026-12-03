@@ -62,5 +62,6 @@ If you get stuck, ask! It helps if you tell us what you're trying to do, and wha
 
 ## Keep going at home
 - You don't need an account to use Scratch, but you need one to **save** your projects and come back to them. Ask your family to help you make one at https://scratch.mit.edu/join
+- Got an account? **Write your username and password on a card and bring it every week**, so you can log in at club. Normally you should *never* write a password down or show it to anyone. This is the one exception: use a password that's **only for Scratch** (nothing else), keep the card in your bag, and only show it to your family or a club helper.
 - Lots more Scratch tutorials: https://projects.raspberrypi.org/en/technology/scratch
 - See what other people have made (and look inside to see how they did it!): https://scratch.mit.edu/explore/projects/all

@@ -20,6 +20,8 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 - `Science Ninja Team Gatchaman/`, `Butlerian Jihad/`: concept notes for group-project and offline/mesh-network sessions.
 
 ## Conventions
+- **Safeguarding: only the Club Manager contacts families.** Teachers and helpers never email families themselves: guides should say "ask the Club Manager to send...".
+- **No show and tell to the class** when everyone has made the same project (it leaves kids who are behind feeling bad, and the projects look alike). Instead, encourage kids to show their family what they made at pickup.
 - Date-named folders (like `2026-11`) are courses that actually ran.
 - Russell pre-creates folders with the course names he wants, sometimes empty (so they won't show up on GitHub until they hold a file). Put new course material **inside** his existing folder rather than making a new one.
 

@@ -11,7 +11,7 @@ Why the lessons here were picked, and how to judge a new one if you want to pick
 ## Must have
 A tutorial goes in the library only if it has all of these:
 - **Fast feedback:** something visibly works within the first few steps (about 5 minutes). No 20 minutes of setting up before anything happens.
-- **Fits in an hour:** most kids can reach the goal in about 40 minutes, leaving time for late arrivals and show and tell.
+- **Fits in an hour:** most kids can reach the goal in about 40 minutes, leaving time for late arrivals and showing their family at the end.
 - **Standalone:** doesn't need last week's project, an earlier tutorial in a series, or a Scratch account.
 - **Room to change it:** there are numbers and blocks kids can change to make it do something different, not just swap the pictures and sounds.
 - **More for those who want it:** we can think of Change it questions, Stretch goals and a Too easy? version.
