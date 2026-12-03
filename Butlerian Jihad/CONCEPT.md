@@ -1,5 +1,5 @@
 # Butlerian Jihad
-Just this week (and Nov 2026) the DWP is under cyberattack with all websites down. The US Airforce cloud got hacked. Claude claims to have solved the Riemann hypothesis, and now there are rumours that frontier models have worked out factorizing number in polynomial time...
+Just this week (end Nov 2026) the DWP is under cyberattack with all websites down. The US Airforce cloud got hacked. Claude claims to have solved the Riemann hypothesis, and now there are rumours that frontier models have worked out factorizing number in polynomial time... (update: don't worry, it was just a way to break post-quantum encryption...)
 
 Tech gibberish aside: AIs could break the encryption systems that the internet replies on to let us do safe banking, shopping, and generally keeping anything private, or working...
 
