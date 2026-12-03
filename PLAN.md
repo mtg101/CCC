@@ -60,6 +60,7 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
   - [ ] Find an AI coding tool that's OK for the age group (most need accounts and are 13+), or settle on the "helper drives the AI on the big screen" format.
   - [ ] Safeguarding sign-off.
   - [ ] Pick a source control option kids can use without a command line.
+  - [ ] **Timed dry run:** build the six weeks' games at home with the actual tool and model, and time each change. Most need to come back in under ~2 minutes to fit a 1-hour class (see "Will it fit in an hour?" in [IDEAS.md](Other%20Courses/IDEAS.md#vibe-coding-making-things-with-ai)).
 - **8-Bit Retro Coding:** pick one machine (Spectrum or C64) when it's planned.
 - [ ] Pick one or two ideas to plan properly. IDEAS.md suggests Make Music with Code and 8-Bit Retro first.
 

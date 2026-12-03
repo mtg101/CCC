@@ -82,6 +82,19 @@ Safeguarding sign-off needed before running this one.
 
 **Note:** this and [Proper Development](#proper-development-tests-source-control-and-friends) may well end up as a single course. When the AI is writing code fast, tests and source control are what stop it breaking the thing that worked yesterday.
 
+**Will it fit in an hour? Waiting for the AI.** On a big project, one AI fix can take 15-20 minutes. That kills a 1-hour class: after late arrivals (~10 min) and show and tell (~10 min) there are about 40 minutes of making. At ~1 minute per change that's 15-20 goes at ask, check, ask again. At 15 minutes it's 2 goes, which is the "keep going, you'll see it later" problem from the [2026 learnings](../2026-11/learnings.md), only worse.
+
+How long the AI takes depends on how big the project is and how much the AI does each time. So:
+- **Rule of thumb: if one change takes more than ~2 minutes, the project or the tool is wrong for class.**
+- **Keep each week's project tiny.** One HTML page, a few hundred lines.
+- **A ready-made starter for each week**, prepared by helpers. Week 3 doesn't depend on week 2 having worked, and latecomers and kids who missed a week can still join in.
+- **"Proper" testing means a test checklist the kids write**, not an automated test suite the AI runs every time. Before asking for a change, kids write what they'll check ("click the target, score goes up by exactly 1"), then work through it when the change comes back. Maybe one week shows a real automated test that helpers set up in advance.
+- **Give kids something to do while the AI works.** Before pressing go, write down what you expect to change. While it runs, write the next request, or your partner reads the code that came back last time. Pairs swap roles: one types the request, the other checks the result.
+- **Pick fast over clever.** A chat tool that makes single-page apps, a fast model, short requests. Not agent tools that run whole test suites.
+- **Watch out for a queue.** If one helper drives the AI for the whole class, kids wait for each other's changes as well as for the AI. Aim for one helper per table (or per 2-3 pairs).
+
+**Before committing:** do a timed dry run at home. Build the six weeks' games with the actual tool and model we'd use in class, and time each change. If most come back in under 2 minutes, it works in an hour. If not, the fix is smaller projects or a faster tool, not longer classes.
+
 
 ## Proper Development: tests, source control and friends
 The stuff real developers do that isn't writing code: tests, source control, undoing mistakes, working on the same project as someone else without wrecking it.
