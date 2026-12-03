@@ -3,6 +3,8 @@ I needed somewhere to plan things for our coding club, and share with others, an
 
 Where each course's planning has got to, and what's still to do: [PLAN.md](PLAN.md).
 
+Checks GitHub runs for us automatically, and what to do if one fails: [TESTS.md](TESTS.md).
+
 # Scratch 2026-11
 The first classes I ran at the club.
 

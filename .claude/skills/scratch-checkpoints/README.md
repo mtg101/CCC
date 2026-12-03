@@ -33,7 +33,7 @@ In the CCC repo this test also runs on GitHub (see [.github/workflows/scratch-ch
 - **once a week**, on Monday mornings, so we notice if Raspberry Pi changes where their courses live;
 - **whenever a push changes this skill**, so we notice if we broke it.
 
-If it fails, GitHub emails you (for a push, whoever pushed; for the weekly run, whoever last changed the workflow file), and the Actions tab shows what went wrong. You can also run it any time from the Actions tab: pick "scratch-checkpoints download test", then **Run workflow**.
+How it runs on GitHub, seeing the results, and what to do if it fails: [TESTS.md](../../../TESTS.md).
 
 ## Changes
 
