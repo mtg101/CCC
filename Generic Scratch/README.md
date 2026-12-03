@@ -22,7 +22,7 @@ So every week has the same layers:
 - **Too easy?**: a harder tutorial on the same idea, for kids who've done lots of Scratch already.
 
 ## Fast feedback
-Every tutorial was picked because you see something working within the first few minutes: a drum plays, a rocket moves, a boat follows your mouse. No 20 minutes of setting up before anything happens.
+Every tutorial was picked because you see something working within the first few minutes: a ghost blinks, a rocket moves, a boat follows your mouse. No 20 minutes of setting up before anything happens.
 
 ## Understand it: the kids are in charge, not the instructions
 Helpers walk round asking the same three questions every week (see the [Assistant's guide](assistant_guide.md#the-three-questions)):
@@ -30,7 +30,7 @@ Helpers walk round asking the same three questions every week (see the [Assistan
 2. What happens if you change the number?
 3. What could you make it do instead?
 
-We're aiming for "I changed the code and it did a different thing", not just "I swapped the drum sound".
+We're aiming for "I changed the code and it did a different thing", not just "I swapped the ghost picture".
 
 ## Kids trickle in
 No big intro. The tutorial link is up on the screen before anyone arrives, and each kid gets a 30 second "come in, grab a seat, here's what we're doing this week" as they turn up.

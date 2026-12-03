@@ -17,9 +17,9 @@ Every week is a brand new project. If you miss a week, no problem, you just star
 ## The courses
 | Week | What we're making | Tutorial |
 | --- | --- | --- |
-| 1 | Drum Star: click the drums, score points | https://projects.raspberrypi.org/en/projects/drum-star |
+| 1 | Ghostbusters: catch the ghosts before time runs out | https://projects.raspberrypi.org/en/projects/ghostbusters |
 | 2 | Lost in Space: animate a space scene | https://projects.raspberrypi.org/en/projects/lost-in-space |
-| 3 | Boat Race: steer with the mouse, don't crash | https://projects.raspberrypi.org/en/projects/boat-race |
+| 3 | Boat Race: steer with the mouse, don't crash | https://projects.raspberrypi.org/en/projects/editor-boat-race |
 | 4 | Beat the Goalie: a football game | https://projects.raspberrypi.org/en/projects/beat-the-goalie |
 | 5 | Chatbot: a character that talks to you | https://projects.raspberrypi.org/en/projects/chatbot |
 | 6 | Make Your Own: your own project, your own idea | https://scratch.mit.edu/ |
@@ -27,14 +27,14 @@ Every week is a brand new project. If you miss a week, no problem, you just star
 Done a lot of Scratch already? Ask a helper for the **Too easy?** challenge for the week.
 
 ## How to ask for help
-If you get stuck, ask! It helps if you tell us what you're trying to do, and what isn't working, like "I'm clicking the drum but it doesn't make a noise", rather than just shouting "it's broken, it's broken!"
+If you get stuck, ask! It helps if you tell us what you're trying to do, and what isn't working, like "I'm clicking the ghost but my score doesn't go up", rather than just shouting "it's broken, it's broken!"
 
 ## Stretch goals: more things to try, in class or at home
 
-### Week 1 - Drum Star
-- Add another instrument. What sound does it make? How much does it cost?
-- Show your rockstar when you click their name.
-- Animate the background. Do the balloons move? Can you pop them?
+### Week 1 - Ghostbusters
+- Add a second sprite worth more points, or one that loses you points.
+- Add a sound when you catch a ghost.
+- Make the ghost a random size each time it appears.
 
 ### Week 2 - Lost in Space
 - Add another space object. How would it move?
@@ -42,8 +42,8 @@ If you get stuck, ask! It helps if you tell us what you're trying to do, and wha
 - Steer the rocket with the keyboard or mouse. What happens if it hits something?
 
 ### Week 3 - Boat Race
-- Add things that speed you up or slow you down.
 - Add a timer and beat your best time.
+- Add slime that slows the boat down, or sounds when you crash and win.
 - Design a harder course, or a second level.
 
 ### Week 4 - Beat the Goalie

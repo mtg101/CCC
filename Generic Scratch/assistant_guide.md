@@ -3,7 +3,7 @@ For everyone **helping** in a Scratch class. The teacher runs the room; you're t
 
 You don't need to be a Scratch expert. Half the job is asking good questions.
 
-Why the course works this way: [CONCEPT.md](CONCEPT.md). What the teacher is doing: [Teacher's guide](teacher_guide.md).
+Why the course works this way: [README](README.md). What the teacher is doing: [Teacher's guide](teacher_guide.md).
 
 # Before each class
 - **Know this week's lesson.** The teacher will tell you which one; it's on the course handout. Each lesson in the [library](library.md) has the tutorial link, **Change it** questions, **Stretch** goals and a **Too easy?** option.
@@ -18,7 +18,7 @@ Why the course works this way: [CONCEPT.md](CONCEPT.md). What the teacher is doi
 - **Let them drive.** Try to keep your hands off their mouse and keyboard. Point at the screen and ask questions; it sticks much better when they do it themselves.
 - **Ask what they're trying to do, and what isn't working.** Teach them to say it the same way when they ask for help:
 
-> Tell us what you're trying to do, and what isn't working. "I'm clicking the drum but it doesn't make a noise" helps us much more than "it's broken!"
+> Tell us what you're trying to do, and what isn't working. "I'm clicking the ghost but my score doesn't go up" helps us much more than "it's broken!"
 
 Knowing how to ask a good question is a skill in itself.
 

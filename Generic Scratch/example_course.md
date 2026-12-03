@@ -3,16 +3,16 @@ A ready-to-run course for students new to making computers do what they're told.
 
 - Running it? Read the [Teacher's guide](teacher_guide.md) or the [Assistant's guide](assistant_guide.md).
 - Student start page for this course: [handout.md](handout.md)
-- Why it's built this way: [CONCEPT.md](CONCEPT.md)
+- Why it's built this way: [README](README.md)
 
 # The 6 weeks
 Each lesson's page in the library has the tutorial link, arrival line, Change it questions, Stretch goals and Too easy? option.
 
 | Week | Lesson | What's new this week |
 |---|---|---|
-| 1 | [Drum Star](library.md#drum-star) | Clicking things to make them happen, a score |
+| 1 | [Ghostbusters](library.md#ghostbusters) | Clicking things to make them happen, a score and a timer |
 | 2 | [Lost in Space](library.md#lost-in-space) | Making sprites move on their own, loops |
-| 3 | [Boat Race](library.md#boat-race) | Following the mouse, checking what you've hit |
+| 3 | [Boat Race](library.md#boat-race) | Following the mouse, checking what you've hit (instructions and Scratch on one screen) |
 | 4 | [Beat the Goalie](library.md#beat-the-goalie) | Keyboard controls, scores, game rules |
 | 5 | [Chatbot](library.md#chatbot) | Asking questions, doing different things depending on the answer |
 | 6 | [Make Your Own](library.md#make-your-own) | Using everything so far on your own idea |

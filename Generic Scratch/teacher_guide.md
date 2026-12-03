@@ -1,7 +1,7 @@
 # Intro to Scratch: Teacher's Guide
 For whoever is **running** a Scratch course: choosing the lessons, setting up, and leading each class. Assistants have their own [Assistant's guide](assistant_guide.md), which is worth reading too, because it's what they'll be doing in the room.
 
-Why the course works this way: [CONCEPT.md](CONCEPT.md)
+Why the course works this way: [README](README.md)
 
 # How the course works
 - **One class template, every week** (below). Only the tutorial changes.
@@ -11,9 +11,10 @@ Why the course works this way: [CONCEPT.md](CONCEPT.md)
 # Choosing your 6 lessons
 1. **Start from the [example course](example_course.md).** It's built so each week adds one new idea. Swapping a week or two for something your class will like is fine.
 2. **Pick from the [library](library.md).** Every lesson there fits our template and has Change it, Stretch and Too easy? ready to go.
-3. **Keep a build-up.** Something gentle in week 1 (a "First week" lesson in the library), and [Make Your Own](library.md#make-your-own) makes a good finish in week 6.
-4. **Want to use a tutorial that isn't in the library?** That's fine, as long as it's a good intro lesson. Read [what makes a good intro lesson](library.md#what-makes-a-good-intro-lesson) first: it's why the library's lessons were picked, and has a checklist for trying a new one. If it passes, add it to the library so the next teacher can use it too.
-5. **Write your course down.** Make a folder named for when it runs (like `2027-01/`). Copy the [handout](handout.md) into it and change the 6 links and stretch goals to match your lessons. That's your students' start page.
+3. **Prefer instructions and Scratch on one screen.** Raspberry Pi's newer `editor-` projects show the instructions next to Scratch, so students don't have to keep switching tabs on the club laptops. Pick these when there's a choice (see [Good signs](library.md#good-signs)).
+4. **Keep a build-up.** Something gentle in week 1 (a "First week" lesson in the library), and [Make Your Own](library.md#make-your-own) makes a good finish in week 6.
+5. **Want to use a tutorial that isn't in the library?** That's fine, as long as it's a good intro lesson. Read [what makes a good intro lesson](library.md#what-makes-a-good-intro-lesson) first: it's why the library's lessons were picked, and has a checklist for trying a new one. If it passes, add it to the library so the next teacher can use it too.
+6. **Write your course down.** Make a folder named for when it runs (like `2027-01/`). Copy the [handout](handout.md) into it and change the 6 links and stretch goals to match your lessons. That's your students' start page.
 
 **Advanced class?** Use 2 or 3 bigger tutorials spread over the 6 weeks instead, with a checkpoint project saved at the end of each class so kids without accounts can carry on.
 
