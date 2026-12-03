@@ -9,8 +9,10 @@ Courses already being planned elsewhere:
 - **Intro Scratch Course** - the reusable intro course from [learnings](../Scratch%202026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
 - **Microbit and MakeCode Blocks** - blocks, sensors, screen, speaker, radio, breadboard traffic lights, see [Microbit and MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
 - **Microbit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), see [Microbit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
-- **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](../Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
-- **Butlerian Jihad** - off-grid mesh networks, see [CONCEPT](../Butlerian%20Jihad/CONCEPT.md)
+
+Concepts: bigger ideas with their own notes, not yet courses:
+- **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
+- **Butlerian Jihad** - off-grid mesh networks, see [CONCEPT](Butlerian%20Jihad/CONCEPT.md)
 
 
 # Rules every course has to follow

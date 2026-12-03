@@ -24,12 +24,8 @@ Cool little devices with lots of sensors you can program. Plus the MakeCode way 
 # Other Courses
 Ideas for courses beyond Scratch and micro:bit. My own picks are vibe coding with AI and 8-bit retro coding on the ZX Spectrum and C64, plus other suggestions: music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).
 
-# Science Ninja Team Gatchaman
-The basic lessons don't work for all the kids. A group project assisted by us (and AI) might be a better way to engage them. 
-
-# Butlerian Jihad
-What if AIs take down the internet, and the power grid is unstable?
-
-Don't worry - we can still have class. And lunch.
+Plus two concepts that aren't courses yet:
+- [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md): the basic lessons don't work for all the kids. A group project assisted by us (and AI) might be a better way to engage them.
+- [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md): what if AIs take down the internet, and the power grid is unstable? Don't worry - we can still have class. And lunch.
 
 

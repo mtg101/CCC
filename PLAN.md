@@ -21,8 +21,6 @@ Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Oth
 | [Festive lights](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md) | Written as an at-home project | Test on a real strip, decide if it's also an in-class session |
 | [Microbit 2: Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) | Written | Test all the code samples |
 | [Other Courses](Other%20Courses/IDEAS.md) | Ideas only | Pick one or two to plan properly |
-| [Science Ninja Team Gatchaman](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) | Concept | - |
-| [Butlerian Jihad](Butlerian%20Jihad/CONCEPT.md) | Concept | - |
 
 ## Intro Scratch Course
 Written: [README.md](Intro%20Scratch%20Course/README.md) (start here), [teacher_guide.md](Intro%20Scratch%20Course/teacher_guide.md), [assistant_guide.md](Intro%20Scratch%20Course/assistant_guide.md), the [lesson library](Intro%20Scratch%20Course/library.md), the [example course](Intro%20Scratch%20Course/example_course.md) and [handout.md](Intro%20Scratch%20Course/handout.md) (student handout for the example course).
@@ -75,7 +73,4 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
   - [ ] **Timed dry run:** build the six weeks' games at home with the actual tool and model, and time each change. Most need to come back in under ~2 minutes to fit a 1-hour class (see "Will it fit in an hour?" in [IDEAS.md](Other%20Courses/IDEAS.md#vibe-coding-making-things-with-ai)).
 - **8-Bit Retro Coding:** pick one machine (Spectrum or C64) when it's planned.
 - [ ] Pick one or two ideas to plan properly. IDEAS.md suggests Make Music with Code and 8-Bit Retro first.
-
-## Concepts
-- [Science Ninja Team Gatchaman](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md): group projects for kids the standard lessons don't grab.
-- [Butlerian Jihad](Butlerian%20Jihad/CONCEPT.md): offline / mesh-network sessions.
+- **Concepts**, not yet courses: [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) (group projects for kids the standard lessons don't grab) and [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md) (offline / mesh-network sessions).
