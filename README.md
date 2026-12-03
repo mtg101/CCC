@@ -6,8 +6,10 @@ Where each course's planning has got to, and what's still to do: [PLAN.md](PLAN.
 # 2026-11
 The first classes I ran at the club.
 
-# Generic Scratch
+# Intro Scratch
 Having learned from trying to script all the classes, we know generic classes like this work better.
+
+- [Intro Scratch](Intro%20Scratch/README.md): 6-week intro to Scratch. Teachers pick their own lessons from a [library](Intro%20Scratch/library.md), or use the [example course](Intro%20Scratch/example_course.md). [Teacher's guide](Intro%20Scratch/teacher_guide.md) · [Assistant's guide](Intro%20Scratch/assistant_guide.md) · [Student page](Intro%20Scratch/handout.md)
 
 # Microbit
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python (and JS), so it's a cool way to transition from blocks to text coding. 

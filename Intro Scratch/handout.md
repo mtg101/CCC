@@ -5,7 +5,7 @@ A 6-week course for students new to making computers do what they're told.
 
 # Quick top link: https://github.com/mtg101/CCC
 
-This page: https://github.com/mtg101/CCC/blob/main/Generic%20Scratch/handout.md
+This page: https://github.com/mtg101/CCC/blob/main/Intro%20Scratch/handout.md
 
 ## How each class works
 Every week is a brand new project. If you miss a week, no problem, you just start the next one.

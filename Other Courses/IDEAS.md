@@ -6,7 +6,7 @@ Where planning has got to across all courses: [PLAN.md](../PLAN.md).
 None of these are fully planned. Each one is a sketch: who it's for, what kit we need, and a rough shape for the 6 weeks. If one gets picked, it gets its own folder with a proper plan.
 
 Courses already being planned elsewhere:
-- **Generic Scratch** - the reusable intro course from [learnings](../2026-11/learnings.md), see [Generic Scratch](../Generic%20Scratch/)
+- **Intro Scratch** - the reusable intro course from [learnings](../2026-11/learnings.md), see [Intro Scratch](../Intro%20Scratch/)
 - **Microbit and MakeCode Blocks** - blocks, sensors, screen, speaker, radio, breadboard traffic lights, see [Microbit and MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
 - **Microbit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), see [Microbit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](../Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)

@@ -6,7 +6,7 @@ Update this when something moves on. Tick things off rather than deleting them, 
 ## Focus: done by the end of 2026
 These two have to be ready to run by **31 December 2026**. Everything else is on hold until they are.
 
-1. **[Generic Scratch](#generic-scratch)** (the intro Scratch course): guides, a library of 19 lessons and an example course written. Next: play the example course's tutorials on the club laptops and school WiFi, and sort a backup internet plan.
+1. **[Intro Scratch](#intro-scratch)** (the intro Scratch course): guides, a library of 19 lessons and an example course written. Next: play the example course's tutorials on the club laptops and school WiFi, and sort a backup internet plan.
 2. **[Microbit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**. Order early: Christmas post is slow.
 
 Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
@@ -15,7 +15,7 @@ Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Oth
 | Course | Status | Next step |
 |---|---|---|
 | [2026-11 Scratch](2026-11/learnings.md) | Ran in November 2026 | Done. Its [learnings](2026-11/learnings.md) feed every other course. |
-| [Generic Scratch](Generic%20Scratch/README.md) | Guides, 19-lesson library and example course written | Play the example course's tutorials on the club laptops |
+| [Intro Scratch](Intro%20Scratch/README.md) | Guides, 19-lesson library and example course written | Play the example course's tutorials on the club laptops |
 | [Microbit 1: MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) | Draft 6 weeks written, kit not bought | Agree the 6-week plan, then finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md) |
 | [Festive lights](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md) | Written as an at-home project | Test on a real strip, decide if it's also an in-class session |
 | [Microbit 2: Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) | Written | Test all the code samples |
@@ -23,16 +23,16 @@ Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Oth
 | [Science Ninja Team Gatchaman](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) | Concept | - |
 | [Butlerian Jihad](Butlerian%20Jihad/CONCEPT.md) | Concept | - |
 
-## Generic Scratch
-Written: [README.md](Generic%20Scratch/README.md) (start here), [teacher_guide.md](Generic%20Scratch/teacher_guide.md), [assistant_guide.md](Generic%20Scratch/assistant_guide.md), the [lesson library](Generic%20Scratch/library.md), the [example course](Generic%20Scratch/example_course.md) and [handout.md](Generic%20Scratch/handout.md) (students, example course).
+## Intro Scratch
+Written: [README.md](Intro%20Scratch/README.md) (start here), [teacher_guide.md](Intro%20Scratch/teacher_guide.md), [assistant_guide.md](Intro%20Scratch/assistant_guide.md), the [lesson library](Intro%20Scratch/library.md), the [example course](Intro%20Scratch/example_course.md) and [handout.md](Intro%20Scratch/handout.md) (students, example course).
 
 Different teachers will run this, so teachers can pick any 6 lessons from the library, or use the example course.
 
 To do:
 - [x] Split the old helper guide into a teacher's guide, an assistant's guide, a lesson library and an example course.
 - [ ] **Find more lessons for the library** (Russell + Claude together):
-  - [x] Go through the Raspberry Pi Scratch projects (https://projects.raspberrypi.org/en/technology/scratch) against [what makes a good intro lesson](Generic%20Scratch/library.md#what-makes-a-good-intro-lesson). Shortlist the best. (December 2026: 96 projects in the catalogue, 36 shortlisted.)
-  - [x] Read the shortlisted tutorials all the way through: time to first "it works", warning signs, gotchas, hidden "+" sections, mistakes in the tutorial. (December 2026: 19 lessons now in the library, the rest listed with reasons under [Checked, not in the library](Generic%20Scratch/library.md#checked-not-in-the-library).)
+  - [x] Go through the Raspberry Pi Scratch projects (https://projects.raspberrypi.org/en/technology/scratch) against [what makes a good intro lesson](Intro%20Scratch/library.md#what-makes-a-good-intro-lesson). Shortlist the best. (December 2026: 96 projects in the catalogue, 36 shortlisted.)
+  - [x] Read the shortlisted tutorials all the way through: time to first "it works", warning signs, gotchas, hidden "+" sections, mistakes in the tutorial. (December 2026: 19 lessons now in the library, the rest listed with reasons under [Checked, not in the library](Intro%20Scratch/library.md#checked-not-in-the-library).)
   - [x] Write the good ones up in the library, with Change it, Stretch, Too easy? and Watch out.
   - [x] Aim for at least 2 options for each week's idea, so teachers have a real choice. (Done. "Ask a question" is the thinnest, with 2.)
   - [ ] Look for good tutorials elsewhere (Scratch's own tutorials at https://scratch.mit.edu/ideas, and others), and recheck the Raspberry Pi catalogue for new **one screen** (`editor-`) projects.
