@@ -1,0 +1,19 @@
+{
+  "name": "scratch-checkpoints",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "playwright-core": "^1.59.1",
+    "scratch-parser": "^6.0.1",
+    "scratch-render": "^2.2.84",
+    "scratch-storage": "^6.2.1",
+    "scratch-vm": "^5.0.300"
+  }
+}

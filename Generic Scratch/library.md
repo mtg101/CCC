@@ -5,14 +5,97 @@ Each lesson has everything a teacher and assistants need on the day: the tutoria
 
 Back to: [Teacher's guide](teacher_guide.md) · [Assistant's guide](assistant_guide.md) · [CONCEPT](CONCEPT.md)
 
-# What makes a good lesson
-From the [2026 learnings](../2026-11/learnings.md). A tutorial goes in the library only if:
-- **Fast feedback:** something visibly works within the first few minutes. No 20 minutes of setting up before anything happens.
-- **Fits in an hour:** most kids can reach the goal in about 40 minutes.
-- **Standalone:** doesn't need last week's project or a Scratch account.
-- **Room to change it:** there are numbers and blocks kids can change to make it do something different, not just swap the pictures.
-- **Has more for those who want it:** we can think of stretch goals and a "too easy?" version.
+# What makes a good intro lesson
+Why the lessons here were picked, and how to judge a new one if you want to pick your own. It all comes from the [2026 learnings](../2026-11/learnings.md).
+
+## Must have
+A tutorial goes in the library only if it has all of these:
+- **Fast feedback:** something visibly works within the first few steps (about 5 minutes). No 20 minutes of setting up before anything happens.
+- **Fits in an hour:** most kids can reach the goal in about 40 minutes, leaving time for late arrivals and show and tell.
+- **Standalone:** doesn't need last week's project, an earlier tutorial in a series, or a Scratch account.
+- **Room to change it:** there are numbers and blocks kids can change to make it do something different, not just swap the pictures and sounds.
+- **More for those who want it:** we can think of Change it questions, Stretch goals and a Too easy? version.
+- **Runs on the club laptops:** in the browser, with no installs and no extra kit (webcam, micro:bit, etc.) unless we've planned for it.
 - **Still online:** links move. Each lesson says when it was last checked.
+
+## Good signs
+- **One new idea**, and it's obvious which one (see [the ideas](#the-ideas-a-course-covers) below).
+- **Short, clear steps** a beginner can read, with pictures of the blocks.
+- **The starter project opens straight in the browser** from a link, rather than download-then-upload.
+- **A theme lots of kids will enjoy** (games, music, animals, space, sport), not just one group.
+- **Something to show their family** at the end.
+
+## Warning signs
+Why some tutorials don't make it:
+- **Lots of setup before anything moves:** drawing backgrounds, centring sprites, copying scripts between sprites, broadcasts that only pay off later. This is the "keep following the instructions, you'll see later..." problem we had with the jumping game in Class 4 and with Nature Rover.
+- **Part of a series** that relies on the previous project.
+- **Mostly drawing or picking costumes**, with not much code.
+- **Needs an account** to save partway through.
+
+## Gotchas: looks simple, isn't
+Some projects sound easy ("walk through a forest") but hit a corner of how Scratch works, and turn into lots of fiddly, easy-to-get-wrong steps before the student sees anything. Watch for these when you check a tutorial:
+- **Scrolling backgrounds.** The classic. In Scratch, backdrops can't move. So to scroll you have to:
+  1. make a backdrop and edit it;
+  2. copy it and paste it into a new **sprite**;
+  3. make the main sprite **broadcast** "left" and "right" when keys are pressed;
+  4. make the background sprite receive those messages and work out how far to move;
+  5. do more maths so it **wraps round** when it reaches the edge.
+
+  That's a lot of steps, any of which can go wrong, before anything scrolls.
+- **Jumping and gravity.** Getting a sprite to jump and land needs centring sprites, broadcasts and a fair bit of setup first. In Class 4 even the best students only got as far as a basic jump.
+
+A tutorial with a gotcha can still work if the **starter project already has the tricky bit built in**, so kids start from the fun part. You can make one yourself (see [Making your own starter projects](#making-your-own-starter-projects) below). Otherwise, leave it out, or keep it for an advanced class.
+
+Found another one? Add it here.
+
+## Making your own starter projects
+A starter project is a Scratch file that's partway through a tutorial. Two ways to use them:
+- **A starter project that skips a gotcha.** Start the class from just after the fiddly step (for example, after "scroll the background"), so kids start on the fun part.
+- **Catch-up files.** A kid who missed a class or got stuck can open the file for the step they're on and carry on from there, with no account needed.
+
+### By hand
+1. Open the tutorial's own starter project in the Scratch editor.
+2. Follow the tutorial yourself, up to the end of the step you want to start from.
+3. Play it and check it works.
+4. **File > Save to your computer.** That gives you a .sb3 file.
+5. Repeat for each step you want a file for (just keep going, saving a new file at the end of each step).
+
+Kids open the file with **File > Load from your computer**, no account needed. Put the files somewhere they can download them (a shared drive, a USB stick, or in your course folder here).
+
+### With Claude Code (optional shortcut)
+*Only if you use [Claude Code](https://claude.com/claude-code).* This repo has a skill, **scratch-checkpoints** (in [.claude/skills/scratch-checkpoints](../.claude/skills/scratch-checkpoints/README.md)), that does the above for you. Give it a Raspberry Pi Foundation Scratch tutorial and it builds one .sb3 for each step, and tests every file by playing it in the real Scratch engine.
+1. Open this repo in Claude Code. The first time, set the skill up: you need Python 3 and Node 18 or later, then run `npm install` and `npx playwright-core install chromium` in the skill's folder (or ask Claude to).
+2. Ask Claude something like: *"Make checkpoint files for https://projects.raspberrypi.org/en/projects/nature-rover"*.
+3. Claude tells you where the files are, and anything in the tutorial that doesn't match its starter project.
+
+**Example: [Nature Rover](https://projects.raspberrypi.org/en/projects/nature-rover).** A classic scrolling background and broadcasts tutorial: kids set up broadcasts for the arrow keys and do the scrolling maths before they get to the fun part, collecting samples. The skill builds a file for every step, so you can start the class from the file just after the scrolling steps, with the rover already driving and the scenery already scrolling.
+
+It only works for Raspberry Pi Foundation tutorials (projects.raspberrypi.org).
+
+**Either way, play each file in the real Scratch editor for a couple of minutes** before giving it to kids.
+
+## The ideas a course covers
+Each lesson in a course should bring one new idea, building up over the 6 weeks. We want **at least 2 lessons for each idea** in the library, so teachers have a real choice.
+
+| Idea | Scratch blocks | Lessons in the library |
+|---|---|---|
+| Click something and it happens | Events ("when this sprite clicked"), sounds, looks | [Drum Star](#drum-star) |
+| Things move on their own, and keep going | Motion, "forever" and "repeat" loops | [Lost in Space](#lost-in-space) |
+| Follow the mouse, notice what you bump into | "point towards", "touching" | [Boat Race](#boat-race) |
+| Keyboard controls, scores and game rules | "when key pressed", variables | [Beat the Goalie](#beat-the-goalie) |
+| Ask a question, do different things depending on the answer | "ask and wait", "if... else" | [Chatbot](#chatbot) |
+| Your own project | Anything so far | [Make Your Own](#make-your-own) |
+
+**Later ideas**, for Too easy? options or an advanced class: clones (lots of copies of a sprite), broadcasts (sprites sending each other messages), the pen (drawing), lists, and making your own blocks.
+
+## Checking a candidate
+When you try a tutorial, write down:
+- **Minutes until something works** (time yourself from a blank screen).
+- **The one new idea** it brings, from the table above.
+- **Any warning signs or gotchas.**
+- **One Change it, one Stretch and one Too easy?** idea. If you can't think of these, it probably isn't a good lesson for us.
+
+If it passes, write it up in [the lessons](#the-lessons) below and add it to the ideas table.
 
 # The lessons
 

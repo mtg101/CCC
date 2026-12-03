@@ -23,7 +23,20 @@ Why the course works this way: [CONCEPT.md](CONCEPT.md). What the teacher is doi
 Knowing how to ask a good question is a skill in itself.
 
 - **Look at the step before.** Most problems are a block in the wrong place, the wrong sprite selected, or a missed step.
+- **Check the common bugs** below.
 - **Can't fix it?** Get the teacher. No shame in it.
+
+# Common bugs to check first
+The things that catch kids out again and again, in any project.
+- **Hidden instructions.** Some tutorials hide the detailed instructions, or the blocks to use, in a section you have to click open (a **"+"** or an arrow). This happens a lot in the **More Scratch** and **Further Scratch** projects. Kids skip past it and get stuck. Look for anything on the step they haven't opened.
+- **Script on the wrong sprite.** The code is fine, but it's on the wrong sprite (or the Stage). Check which sprite is selected.
+- **Copied wrong.** A block is slightly different from the tutorial's: a different number, a different dropdown, or put in the wrong place. Compare it with the tutorial block by block.
+- **Nothing resets.** The score, position or costume carries on from the last go. Add "set score to 0", "go to x: y" or "switch costume to" under "when green flag clicked".
+- **"Touching color" doesn't work.** The colour has to match exactly. Use the eyedropper to pick the colour straight off the sprite or backdrop. It can also miss if another sprite is on top of the colour.
+- **Works only after clicking the flag twice.** Several "when green flag clicked" scripts start in no particular order. Fix: one green flag script that broadcasts "start", and the other scripts start "when I receive start".
+- **"For all sprites" vs "For this sprite only".** When making a variable, kids pick the wrong one (it matters most with clones). You can't change it afterwards: delete the variable and make it again (this removes it from every block that used it, so they'll need to put those back).
+- **Clones hear broadcasts too.** One message can set off every copy of a sprite, not just the original.
+- **New sprite vs new costume.** The two buttons look alike, so kids add a whole new sprite when they meant a costume, or the other way round.
 
 # The three questions
 Walk round and ask these as kids get things working. This is the most important part of the job.

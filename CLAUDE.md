@@ -15,6 +15,7 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 - `Microbit/`: BBC micro:bit courses, one numbered folder per course:
   - `1 - Microbit and Makecode Blocks/`: MakeCode Blocks intro (README, student page, kit list, draft BOM shopping list, traffic lights, festive lights project).
   - `2 - Microbit Blocks to Python/`: follow-on using MakeCode's Blocks/Python flip, ending in MicroPython.
+- `.claude/skills/scratch-checkpoints/`: Claude Code skill that builds tested per-step .sb3 checkpoint files for Raspberry Pi Foundation Scratch tutorials (starter projects that skip a gotcha, catch-up files). Shared here so other teachers can use it; documented for them in `Generic Scratch/library.md`. `node_modules` is not committed: run `npm install` and `npx playwright-core install chromium` in the folder first.
 - `Other Courses/IDEAS.md`: ideas for future courses, split into Russell's own ideas and other suggestions.
 - `Science Ninja Team Gatchaman/`, `Butlerian Jihad/`: concept notes for group-project and offline/mesh-network sessions.
 

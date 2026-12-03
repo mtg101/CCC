@@ -31,7 +31,7 @@ Different teachers will run this, so teachers can pick any 6 lessons from the li
 To do:
 - [x] Split the old helper guide into a teacher's guide, an assistant's guide, a lesson library and an example course.
 - [ ] **Find more lessons for the library** (Russell + Claude together):
-  - [ ] Go through the Raspberry Pi Scratch projects (https://projects.raspberrypi.org/en/technology/scratch) against [what makes a good lesson](Generic%20Scratch/library.md#what-makes-a-good-lesson). Shortlist the best.
+  - [ ] Go through the Raspberry Pi Scratch projects (https://projects.raspberrypi.org/en/technology/scratch) against [what makes a good intro lesson](Generic%20Scratch/library.md#what-makes-a-good-intro-lesson). Shortlist the best.
   - [ ] Look for good tutorials elsewhere (Scratch's own tutorials at https://scratch.mit.edu/ideas, and others).
   - [ ] Write the good ones up in the library, with Change it, Stretch and Too easy?.
   - [ ] Aim for at least 2 options for each week's idea, so teachers have a real choice.
