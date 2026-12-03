@@ -15,7 +15,7 @@ Having learned from trying to script all the classes, we know generic classes li
 
 - [Intro Scratch Course](Intro%20Scratch%20Course/README.md): 6-week intro to Scratch. Teachers pick their own lessons from a [library](Intro%20Scratch%20Course/library.md), or use the [example course](Intro%20Scratch%20Course/example_course.md). [Teacher's guide](Intro%20Scratch%20Course/teacher_guide.md) · [Assistant's guide](Intro%20Scratch%20Course/assistant_guide.md) · [Student page](Intro%20Scratch%20Course/handout.md)
 
-# Microbit
+# [Microbit](Microbit/README.md)
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python (and JS), so it's a cool way to transition from blocks to text coding. 
 
 **Work in progress:** both courses are first drafts, not yet refined or tried in class. Where they've got to: [PLAN.md](PLAN.md).
