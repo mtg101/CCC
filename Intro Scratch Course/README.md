@@ -38,8 +38,5 @@ No big intro. The tutorial link is up on the screen before anyone arrives, and e
 ## Nobody needs a Scratch account
 Each week is a new, standalone tutorial, so there's nothing to save between weeks. Students who want to keep going at home can get an account (or ask their family to help them make one), and the handout tells them how.
 
-## Words we use
-We say "they" when talking about a student, and "your family" rather than "your mum and dad". Why, and how relaxed to be about it: [A note on words](teacher_guide.md#a-note-on-words).
-
 # Advanced classes
 This course is aimed at beginner and mixed classes. For an advanced class the same weekly template works, but with 2 or 3 bigger tutorials spread over the 6 weeks, and a checkpoint project saved for each stage so students without accounts can carry on where they left off.
