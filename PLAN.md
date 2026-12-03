@@ -3,6 +3,14 @@ Where each course's planning has got to, and what's still to do. Back to the [RE
 
 Update this when something moves on. Tick things off rather than deleting them, so we can see what's been done.
 
+## Focus: done by the end of 2026
+These two have to be ready to run by **31 December 2026**. Everything else is on hold until they are.
+
+1. **[Generic Scratch](#generic-scratch)** (the intro Scratch course): written, so it's mostly checking. Test the Chatbot link, click through all 6 tutorials on the club laptops and school WiFi, and sort a backup internet plan.
+2. **[Microbit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**. Order early: Christmas post is slow.
+
+Parked until then: Festive lights, Microbit 2, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
+
 ## At a glance
 | Course | Status | Next step |
 |---|---|---|
