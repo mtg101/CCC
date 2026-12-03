@@ -1,4 +1,8 @@
 # Microbit Blocks to Python
+![Under construction](../under_construction.svg)
+
+> **Work in progress.** A first draft, not yet refined or tried in class, and the code samples haven't been tested yet (see [PLAN.md](../../PLAN.md)).
+
 A 6-week follow-on course that builds on the MakeCode Blocks students already know. MakeCode can flip any project between Blocks and Python, so students start by looking at their own block programs as Python, then gradually start typing it themselves. For students who've done [Microbit and MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (or lots of Scratch).
 
 Quick top link: https://github.com/mtg101/CCC

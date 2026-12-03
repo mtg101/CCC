@@ -1,4 +1,8 @@
 # Intro to micro:bit with MakeCode Blocks
+![Under construction](../under_construction.svg)
+
+> **Work in progress.** A first draft, not yet refined or tried in class. The 6-week plan isn't agreed and the kit isn't bought yet (see [PLAN.md](../../PLAN.md)).
+
 A 6-week course where students make a tiny real computer do what they tell it: pictures on the LED screen, buttons, shaking and tilting, light and temperature sensors, sound, radio messages to each other, and finally wiring up their own traffic lights on a breadboard.
 
 - Student page (share this one): [students.md](students.md)

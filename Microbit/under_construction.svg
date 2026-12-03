@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="60" viewBox="0 0 468 60" role="img" aria-label="Under construction">
+  <title>Under construction</title>
+  <defs>
+    <pattern id="hazard" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="16" height="16" fill="#ffcc00"/>
+      <rect width="8" height="16" fill="#111"/>
+    </pattern>
+  </defs>
+
+  <!-- yellow sign with hazard stripes, classic 468x60 web banner size -->
+  <rect width="468" height="60" fill="#ffcc00"/>
+  <rect width="468" height="8" fill="url(#hazard)"/>
+  <rect y="52" width="468" height="8" fill="url(#hazard)"/>
+  <rect x="1.5" y="1.5" width="465" height="57" fill="none" stroke="#111" stroke-width="3"/>
+
+  <!-- stick figure, digging -->
+  <g stroke="#111" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <circle cx="30" cy="17" r="5" fill="#111"/>
+    <line x1="30" y1="22" x2="30" y2="37"/>
+    <line x1="30" y1="37" x2="24" y2="48"/>
+    <line x1="30" y1="37" x2="36" y2="48"/>
+    <g>
+      <line x1="30" y1="26" x2="40" y2="31"/>
+      <line x1="36" y1="22" x2="50" y2="45"/>
+      <path d="M46 42 L55 44 L51 50 Z" fill="#111"/>
+      <animateTransform attributeName="transform" type="rotate" values="-12 30 26; 12 30 26; -12 30 26" dur="0.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <!-- pile of dirt -->
+  <path d="M52 52 Q62 40 72 52 Z" fill="#8b5a2b"/>
+
+  <!-- the words -->
+  <text x="246" y="38" text-anchor="middle" font-family="'Arial Black', Impact, Arial, sans-serif" font-weight="900" font-size="22" fill="#111" letter-spacing="1">UNDER CONSTRUCTION</text>
+
+  <!-- flashing warning lamps -->
+  <g>
+    <circle cx="438" cy="30" r="9" fill="#ff5500" stroke="#111" stroke-width="2"/>
+    <animate attributeName="opacity" values="1;1;0.15;0.15" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle cx="456" cy="30" r="5" fill="#ff5500" stroke="#111" stroke-width="1.5"/>
+    <animate attributeName="opacity" values="0.15;0.15;1;1" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </g>
+</svg>

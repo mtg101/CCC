@@ -1,4 +1,6 @@
 # Kit list: Intro to micro:bit
+> **Work in progress.** This follows the draft 6-week plan, so it may change when the plan is agreed (see [PLAN.md](../../PLAN.md)).
+
 Back to the [course plan](README.md). What we still need to buy, with costs: [BOM.md](BOM.md) (draft until the 6-week plan is agreed).
 
 Numbers assume a class of about **12 students**. Weeks 1–5 work best with one micro:bit each. Week 6 is in pairs. Check the club cupboard first: we already have micro:bits from the November course.
