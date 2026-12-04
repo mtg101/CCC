@@ -85,6 +85,22 @@ Safeguarding sign-off needed before running this one.
 
 **Why it fits us:** fast feedback is built in, and it hits the "following instructions vs understanding" problem head on. Also it's what the Gatchaman project groups will be using anyway.
 
+**The three amigos: when you vibe code, you're the whole team.** In real development teams, before anyone builds a new feature, three people talk it through. They're known as the "three amigos", and each one asks a different question:
+- **Product** (the business person, or the customer): *what* should it do, and why? What problem does it solve?
+- **Developer:** *how* will we build it? And the things nobody else thinks to ask: what if lots of people use it at once? Is it safe from people trying to break in or cheat? When it crashes, how will we find out why? Can we go back if a change breaks it?
+- **Tester:** what could go wrong, and *how will we know it works*?
+
+Each one spots things the other two miss. When you vibe code there's no one else in the room. The AI can write the code, but writing code is only a small part of any of the three jobs: deciding what to build, working out how it should be built, and checking it really works are still yours. So you have to be all three, or at least know what each one does, so you can ask the AI to play that role:
+- **Product:** say clearly what you want (week 4 is all about this). Or get the AI to help: *"Before you write any code, ask me questions about what I want this game to do."*
+- **Developer:** the AI types the code, but the developer's thinking is yours. Decide how it should be built, and make sure you understand what you get: *"How does this work? Explain the bit that moves the ball."* If you can't follow the answer, the next bug will be hard to fix. And ask the developer's questions, because the AI won't raise them unless asked:
+  - **Scale:** *"What happens if 1,000 people play this at once?"*
+  - **Security:** *"How could someone cheat at this, or break it on purpose?"*
+  - **Logs:** *"When it crashes, how will I know what went wrong? Add some logging."*
+  - **Version control:** save a copy that works before every change, so you can go back. (The [Proper Development](#proper-development-tests-source-control-and-friends) course does this properly.)
+- **Tester:** ask *"What could go wrong with this? Give me a checklist to test it."* Then **try it yourself**: an AI checking its own work tends to say it's fine.
+
+In class this can be a game: in threes, each kid wears one hat for a change (asks the product, developer or tester questions), then the hats move round. Week 3 is the tester's week, week 4 the product's.
+
 **Will it fit in an hour? Waiting for the AI.** On a big project, one AI fix can take 15-20 minutes. That kills a 1-hour class: after late arrivals (~10 min) and show and tell (~10 min) there are about 40 minutes of making. At ~1 minute per change that's 15-20 goes at ask, check, ask again. At 15 minutes it's 2 goes, which is the "keep going, you'll see it later" problem from the [2026 learnings](../Scratch%202026-11/learnings.md), only worse.
 
 How long the AI takes depends on how big the project is and how much the AI does each time. So:
