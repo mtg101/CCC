@@ -19,7 +19,7 @@ Numbers assume a class of about **12 students**. Weeks 1–5 work best with one 
 Everything works except the V2-only tutorials (Clap Lights, Pet Hamster, Countdown, Morse Chat). For sound on a V1:
 | Item | How many | Notes |
 |---|---|---|
-| Wired headphones or a small piezo buzzer | 1 per student | Connect to pin 0 and GND. |
+| Wired headphones or a small piezo buzzer | 1 per student | Connect to pin 0 and GND. Without them, play sounds in the MakeCode simulator: it uses the laptop's speakers. |
 | Crocodile clip leads | 2 per student | Already needed for week 6. |
 
 ## Week 5: Radio
@@ -29,6 +29,8 @@ Everything works except the V2-only tutorials (Clap Lights, Pet Hamster, Countdo
 | 1 helper micro:bit | 1 | For the whole-class "now!" game at the end. |
 
 ## Week 6: Traffic lights (per pair, so 6 sets for 12 students)
+No kit, or not enough? The [backup class](traffic_lights.md#no-kit-today-traffic-lights-without-wires) needs only the every-week items above.
+
 | Item | Per pair | For 6 pairs | Notes |
 |---|---|---|---|
 | Crocodile clip leads | 2 | 12 | For Step 1 (blink one LED). |

@@ -71,6 +71,7 @@ Tell us what you're trying to do, and what isn't working, like "I pressed A but 
 - **Quick win:** blink one LED with crocodile clips (Step 1).
 - **Main build:** red, amber and green lights in the real traffic light order.
 - **Challenge:** a pedestrian crossing, or traffic lights you control by radio!
+- **No kit today?** Build [traffic lights without wires](traffic_lights.md#no-kit-today-traffic-lights-without-wires) on the micro:bit's screen.
 
 ---
 

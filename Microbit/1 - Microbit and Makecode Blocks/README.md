@@ -110,7 +110,7 @@ MakeCode runs in the browser and keeps working once the page has loaded, so open
   - [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights), if they didn't do it last week (V2)
 - **Change it:** write your own tune with **play tone** blocks. Play the start of a song everyone knows and see if the class can guess it.
 - **Build your own:** a light theremin. In a **forever** loop, play a tone where the pitch comes from **light level** (try multiplying it by 4). Wave your hand over it. Or use tilt for pitch instead!
-- **Helper notes:** 15 micro:bits beeping at once is loud. Agree a "hands off, silence" signal at the start of class. V1 micro:bits need headphones or a buzzer on pin 0 for sound (see [KIT.md](KIT.md)). For the music fans: [Techno:bit](https://github.com/mtg101/Techno-bit) is the demo to finish on.
+- **Helper notes:** 15 micro:bits beeping at once is loud. Agree a "hands off, silence" signal at the start of class. V1 micro:bits need headphones or a buzzer on pin 0 for sound (see [KIT.md](KIT.md)). **No headphones?** Students play their tunes in the MakeCode simulator instead: it plays through the laptop's speakers. For the music fans: [Techno:bit](https://github.com/mtg101/Techno-bit) is the demo to finish on.
 
 ## Week 5: Radio (talk to each other)
 **Big idea:** micro:bits can send messages to each other without wires, and the *group number* decides who's listening.
@@ -135,6 +135,7 @@ MakeCode runs in the browser and keeps working once the page has loaded, so open
   - A pedestrian crossing: press A to cross, the lights change, a beep plays and a walking person shows on the screen.
   - Move it onto a breadboard with an edge-connector breakout (Step 4).
   - Radio traffic lights: one micro:bit is the "control room" and changes another table's lights by radio (Week 5 + Week 6!).
+- **Backup class: no kit needed.** If the breadboard kit hasn't arrived, isn't enough to go round, or goes missing, run [Traffic lights without wires](traffic_lights.md#no-kit-today-traffic-lights-without-wires) instead. It's the same sequence on the micro:bit's screen (top row red, middle amber, bottom green), plus touching the pins as a "car waiting" sensor. It needs only laptops, micro:bits and cables, so it also works for anyone left without a set.
 - **Helper notes:** students work in pairs this week to share kit. Put LEDs and resistors in small pots per pair so nothing ends up on the floor. Families picking up love a room full of blinking traffic lights, so leave them running at the end.
 
 # After this course

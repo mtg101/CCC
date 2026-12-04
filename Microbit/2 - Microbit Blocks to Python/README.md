@@ -63,7 +63,7 @@ Full plans, helper notes and common bugs are in [sessions.md](sessions.md).
 - Laptops with Chrome or Edge (so WebUSB downloads work, no drag-and-drop needed)
 - micro:bits and USB cables, ideally one per student, or at least one per pair
 - Battery packs if you want micro:bits to go home with families for the showcase
-- Week 4 stretch (traffic lights) uses the breadboard kit from the intro course: LEDs, resistors, jumper wires, edge connector
+- Week 4 stretch (traffic lights) uses the breadboard kit from the intro course: LEDs, resistors, jumper wires, edge connector. It's only a stretch: every main session needs just laptops, micro:bits and cables
 
 ## Saving work (no accounts needed)
 - MakeCode saves projects in the browser on that laptop. That's fine if the laptops aren't wiped, but don't rely on it.

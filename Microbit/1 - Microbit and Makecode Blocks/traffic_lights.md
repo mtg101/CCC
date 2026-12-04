@@ -5,6 +5,19 @@ The micro:bit has big gold **pins** along the bottom: **0**, **1**, **2**, **3V*
 
 Work in pairs. Find the **Pins** blocks in MakeCode under **Advanced → Pins**.
 
+## No kit today? Traffic lights without wires
+No breadboards, LEDs or crocodile clips? You can still build traffic lights, using just your micro:bit.
+
+**The screen is the traffic light.** The lights on the screen are all the same colour, so use *where* they are, like a real traffic light: **top row = red**, **middle row = amber**, **bottom row = green**.
+
+1. **Quick win:** use **show leds** to light up just the top row. That's red!
+2. **The real sequence:** in a **forever** loop, show each stage with **show leds**, then **pause**. Same order and timings as the table in Step 3 below (red, red + amber, green, amber).
+3. **Pins without wires:** the gold pins can also be *inputs*. Find **on pin P0 pressed** under **Input**. Hold **GND** with one hand and touch **P0** with the other: your body completes the circuit. Use it as a "car waiting" sensor: when a car is waiting, the lights change to green.
+
+**Change it:** make the green light last longer. Add a beep when the lights change.
+
+**Challenges:** the pedestrian crossing and radio traffic lights in Step 4 work without any kit too: just use the screen instead of LEDs.
+
 ## LED tips (read this first!)
 - An LED only works **one way round**. The **long leg** goes towards the micro:bit pin. The **short leg** goes towards **GND**.
 - The **resistor** stops too much electricity going through the LED. It doesn't matter which way round the resistor goes.
