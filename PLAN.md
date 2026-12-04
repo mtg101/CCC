@@ -6,6 +6,7 @@ Update this when something moves on. Take things off once they're done (git hist
 ## Focus: done by the end of 2026
 This has to be ready to run by **31 December 2026**. Everything else is on hold until it is.
 
+- **Skills Test:** I do need to actually generate s3bs and see they uplaod and work
 - **[Microbit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**. Order early: Christmas post is slow.
 
 Done: the first pass of the [Intro Scratch Course](#intro-scratch-course) (December 2026).
