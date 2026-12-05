@@ -48,14 +48,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 'lts/*'
+      # Uses the Google Chrome GitHub's runner already has, not Playwright's own Chromium:
+      # downloading that one hung for 20 minutes on GitHub (December 2026).
       - name: Set up the skill
+        timeout-minutes: 5
         run: |
           npm ci --no-audit --no-fund
-          npx playwright-core install --with-deps chromium
+          which google-chrome && google-chrome --version
       - name: Build two courses' checkpoint files and play every one
+        timeout-minutes: 12
         run: python3 tests/test_build.py "$RUNNER_TEMP/scratch-checkpoints-test"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHROME_PATH: /usr/bin/google-chrome
       - name: Keep the screenshots
         if: always()
         uses: actions/upload-artifact@v4

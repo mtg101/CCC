@@ -52,7 +52,11 @@ const PAGE_SETUP = async (b64) => {
 };
 
 async function open(sb3) {
-  const browser = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-webgl', '--ignore-gpu-blocklist'] });
+  // CHROME_PATH: use a Chrome that's already installed instead of Playwright's own (the GitHub test does this).
+  const browser = await chromium.launch({
+    executablePath: process.env.CHROME_PATH || undefined,
+    args: ['--use-gl=swiftshader', '--enable-webgl', '--ignore-gpu-blocklist'],
+  });
   const page = await browser.newPage({ viewport: { width: 480, height: 360 } });
   const errors = [];
   page.on('pageerror', e => errors.push(String(e)));
