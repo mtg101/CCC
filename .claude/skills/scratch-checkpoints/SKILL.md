@@ -8,7 +8,7 @@ description: Build catch-up checkpoint .sb3 files for a Raspberry Pi Foundation 
 This skill folder (the directory this SKILL.md is in, written `$SKILL` below) holds the toolkit only. Course work goes in the user's current working directory, never in this folder: run every command below from the working directory, with `SKILL=<this folder>` set first.
 
 - `$SKILL/lib/`: shared tools (fetch a course, build DSL, browser test harness, checker)
-- `$SKILL/examples/nature-rover/` and `$SKILL/examples/puzzle-room/`: a finished `build.py` and `tests.js` for two courses. For a new course, copy whichever is closer into `<slug>/` and adapt it. They were written against older `ref/` folder names, so fix the paths to match what `fetch_course.py` creates, and point the `lib` import at `$SKILL/lib` (see step 4).
+- `$SKILL/examples/nature-rover/` and `$SKILL/examples/puzzle-room/`: a finished `build.py` and `tests.js` for two courses. For a new course, copy whichever is closer into `<slug>/` and adapt it, pointing the `lib` import at `$SKILL/lib` (see step 4). Each runs as `python3 build.py <COURSE_DIR>` against the `ref/` that `fetch_course.py` creates. `tests/test_build.py` builds and plays both, so if it passes the toolkit works end to end.
 - `<slug>/` in the working directory: created per course, holding `build.py`, `tests.js`, `ref/` (downloaded course material), `out/` (built .sb3), `screenshots/`
 - DSL and harness details: [REFERENCE.md](REFERENCE.md)
 

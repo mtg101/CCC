@@ -2,19 +2,32 @@
 
 Base: online course starter (rpf.io/nature-rover-starter -> scratch.mit.edu/projects/551064475).
 New assets (tree, soil) come from the RPF complete project (scratch.mit.edu/projects/536887721).
+
+usage: python3 build.py [COURSE_DIR]
+  COURSE_DIR holds ref/ from `fetch_course.py nature-rover COURSE_DIR`; the .sb3 files go in COURSE_DIR/out/.
+  Default: this folder.
 """
 import copy, json, os, zipfile, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REF = os.path.join(HERE, 'ref')
-OUT = os.path.join(HERE, 'out')
+COURSE = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else HERE
+REF = os.path.join(COURSE, 'ref')
+OUT = os.path.join(COURSE, 'out')
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'lib'))
 from sb3dsl import Target, uid  # noqa: E402
 
 
+def ref_dir(*names):
+    """The first of these ref/ folders that exists (names changed when fetch_course.py moved to GitHub)."""
+    for n in names:
+        if os.path.exists(os.path.join(REF, n, 'project.json')):
+            return os.path.join(REF, n)
+    raise SystemExit(f'none of ref/{"|".join(names)} found in {COURSE}: run fetch_course.py first')
+
+
 # ------------------------------------------------------------------ project
 def load_base():
-    p = json.load(open(os.path.join(REF, 'online-starter', 'project.json')))
+    p = json.load(open(os.path.join(ref_dir('starter', 'online-starter'), 'project.json')))
     return p
 
 
@@ -36,7 +49,7 @@ def T(p, name):
 
 
 def complete_target(name):
-    c = json.load(open(os.path.join(REF, 'complete', 'project.json')))
+    c = json.load(open(os.path.join(ref_dir('nature-rover-complete', 'complete'), 'project.json')))
     return copy.deepcopy(tgt(c, name))
 
 

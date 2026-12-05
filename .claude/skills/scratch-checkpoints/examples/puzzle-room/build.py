@@ -3,6 +3,10 @@
 Base: official starter (scratch.mit.edu/projects/531567946, same as rpf.io/p/en/puzzle-room-go).
 New sprites (Monet, arrows, crosshair, Rocks) are copied from the RPF complete project
 (scratch.mit.edu/projects/536877672) because the course has pupils add them from the library / paint them.
+
+usage: python3 build.py [COURSE_DIR]
+  COURSE_DIR holds ref/ from `fetch_course.py puzzle-room COURSE_DIR`; the .sb3 files go in COURSE_DIR/out/.
+  Default: this folder.
 """
 import copy, json, os, sys
 
@@ -10,9 +14,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'lib'))
 from sb3dsl import T, tgt, add_broadcast, add_var, copy_sprite, write_sb3  # noqa: E402
 
-REF = os.path.join(HERE, 'ref')
-OUT = os.path.join(HERE, 'out')
-COMPLETE = json.load(open(os.path.join(REF, 'complete', 'project.json')))
+COURSE = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else HERE
+REF = os.path.join(COURSE, 'ref')
+OUT = os.path.join(COURSE, 'out')
+
+
+def ref_dir(*names):
+    """The first of these ref/ folders that exists (names changed when fetch_course.py moved to GitHub)."""
+    for n in names:
+        if os.path.exists(os.path.join(REF, n, 'project.json')):
+            return os.path.join(REF, n)
+    raise SystemExit(f'none of ref/{"|".join(names)} found in {COURSE}: run fetch_course.py first')
+
+
+COMPLETE = json.load(open(os.path.join(ref_dir('puzzle-room-complete', 'complete'), 'project.json')))
 PORT_EDGE = '#69b486'  # course value; backdrop is #69b284, same within Scratch's colour tolerance
 
 
@@ -116,7 +131,7 @@ STEPS = [('1 character', step1), ('2 button puzzle', step2), ('3 handwheel puzzl
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    p = json.load(open(os.path.join(REF, 'starter', 'project.json')))
+    p = json.load(open(os.path.join(ref_dir('starter'), 'project.json')))
     p['meta']['agent'] = 'scratch-checkpoints builder'
     for label, fn in STEPS:
         fn(p)

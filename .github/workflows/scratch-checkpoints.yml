@@ -1,8 +1,9 @@
-# Checks the scratch-checkpoints skill can still download Raspberry Pi Scratch courses.
+# Checks the scratch-checkpoints skill still works: it can download Raspberry Pi Scratch courses (test-fetch),
+# and build checkpoint files that play correctly (test-build).
 # The courses are Raspberry Pi's, so they can change without us pushing anything:
 # this runs once a week (Monday 6am UTC). It also runs when a push changes the skill
 # (or this file), and can be run by hand from the Actions tab on GitHub.
-name: scratch-checkpoints download test
+name: scratch-checkpoints tests
 
 on:
   schedule:
@@ -29,3 +30,36 @@ jobs:
         run: python3 .claude/skills/scratch-checkpoints/tests/test_fetch.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Builds real checkpoint files and plays every one in a hidden browser (a few minutes).
+  test-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: .claude/skills/scratch-checkpoints
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+      - name: Set up the skill
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright-core install --with-deps chromium
+      - name: Build two courses' checkpoint files and play every one
+        run: python3 tests/test_build.py "$RUNNER_TEMP/scratch-checkpoints-test"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Keep the screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint-screenshots
+          path: |
+            ${{ runner.temp }}/scratch-checkpoints-test/gallery.html
+            ${{ runner.temp }}/scratch-checkpoints-test/*/screenshots/*.png
+          if-no-files-found: ignore
