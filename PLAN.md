@@ -37,12 +37,13 @@ To do:
 Written: [README.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (helper plan), [students.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md), [KIT.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) (what each week uses), [traffic_lights.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md), and a draft shopping list in [BOM.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md).
 
 To do, in this order:
+- [ ] **Use what we learn from Class 5 of [Scratch 2026-11](Scratch%202026-11/lessons.md#class-5---december-12th-no-class-dec-5th)** (12 December): a one-off micro:bit taster that runs emoji, name badge, buttons and sounds, dice, a pick-and-choose of sensors (light, clap, touch), then radio. Write down how far students got, which sensors they picked and what they got stuck on, in its [learnings](Scratch%202026-11/learnings.md), and use that to set the pace of the 6 weeks.
 - [ ] **Agree the 6-week plan.** The README has a draft. Decide whether it changes before buying anything:
   - Do breadboards / breakouts come in earlier than Week 6 (e.g. a button or LED week)?
   - Do NeoPixel strips become an in-class week?
   - One kit per student, or per pair? This roughly halves the bill.
 - [ ] **Finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)** to match, then update KIT.md so the two agree.
-- [ ] Check the cupboard: count micro:bits (V1 vs V2), battery packs, USB cables, croc clips.
+- [ ] Check the cupboard: count micro:bits, battery packs, USB cables, croc clips. (Done: the micro:bits are all V2, so the V2-only tutorials and the speaker, microphone and touch logo can all be used.)
 - [ ] Test every USB cable is a **data** cable and label the good ones.
 - [ ] Order the kit.
 - [ ] Helper prep: solder headers on the breakouts (if we go with the Bit:170), pre-resistor LEDs for Week 6 Step 1, build one demo set.
@@ -51,7 +52,7 @@ To do, in this order:
 Written: [christmas_lights.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md), an optional at-home project for students who get a micro:bit as a present.
 
 To do:
-- [ ] Test the blocks and the Python / MicroPython samples on a real WS2812 strip (V1 and V2 if we can).
+- [ ] Test the blocks and the Python / MicroPython samples on a real WS2812 strip (our micro:bits are all V2).
 - [ ] Decide if it's also an in-class session (if so, the strips in the BOM are for this).
 - [ ] Mention it to students in the last class before the holidays.
 
