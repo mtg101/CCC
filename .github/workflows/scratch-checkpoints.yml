@@ -22,8 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
       - name: Download two courses and check them
@@ -33,19 +33,19 @@ jobs:
 
   # Builds real checkpoint files and plays every one in a hidden browser (a few minutes).
   test-build:
-    # Not ubuntu-latest: Playwright only installs its browser on Ubuntu versions it supports,
-    # and ubuntu-latest moved to 26.04 before Playwright 1.59 supported it.
+    # Not ubuntu-latest: that moved to 26.04 before Playwright 1.59 supported it.
+    # 24.04 is a version we know works with Playwright and the runner's Chrome.
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     defaults:
       run:
         working-directory: .claude/skills/scratch-checkpoints
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 'lts/*'
       # Uses the Google Chrome GitHub's runner already has, not Playwright's own Chromium:
@@ -63,7 +63,7 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
       - name: Keep the screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: checkpoint-screenshots
           path: |
