@@ -7,7 +7,7 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 
 ## Assumptions
 - A class of **12**, plus **2 spare kits** (things break, go missing, or a 13th kid turns up). So **14 kits** if it's one each, or **7** (6 pairs + 1 spare) if it's pairs.
-- **Already in the cupboard, not on this list:** micro:bits, battery packs, USB cables. (Still to do: count them, check V1 vs V2, and test the cables are data cables. See KIT.md.)
+- **Already in the cupboard, not on this list:** micro:bits, battery packs, USB cables. The micro:bits are all V2 (checked). (Still to do: count them, and test the cables are data cables. See KIT.md.)
 - Budget matters. Prices are from The Pi Hut where we know them, otherwise a rough guess marked **~**. Check before ordering.
 
 ## Candidate kit
@@ -36,7 +36,7 @@ We already have one. Use it as the **helper demo board** on the projector, and t
 
 ## Check before ordering
 - [ ] 6-week plan agreed: each or pairs? breakouts? NeoPixels in class? button week?
-- [ ] Cupboard count done (micro:bits V1/V2, battery packs, cables, croc clips, any leftover LEDs and resistors).
+- [ ] Cupboard count done (micro:bits, battery packs, cables, croc clips, any leftover LEDs and resistors).
 - [ ] Buy **one** Bit:170 and **one** strip first: check the headers, check a 10-LED piece runs from the micro:bit's own power at low brightness (brightness 40 or less, like christmas_lights.md), and check the clip wires fit the breadboard.
 - [ ] Prices still right, and postage included.
 - [ ] Then update KIT.md to match this list.
