@@ -33,7 +33,9 @@ jobs:
 
   # Builds real checkpoint files and plays every one in a hidden browser (a few minutes).
   test-build:
-    runs-on: ubuntu-latest
+    # Not ubuntu-latest: Playwright only installs its browser on Ubuntu versions it supports,
+    # and ubuntu-latest moved to 26.04 before Playwright 1.59 supported it.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     defaults:
       run:
