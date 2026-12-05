@@ -170,7 +170,7 @@ Today we'll be getting the kids to write code for the cool little Micro_bit devi
 
 While Scratch does have plugins for the Micro:bit devices, it's much easier to connect and transfer using Makecode, so we'll be using that for this class.
 
-### Title: Tiny Tunes
+### Title: Hello, Micro:bit!
 
 ### Introduction
 "Scratch has been great for letting us make lapotop screens do things for us. But the same sort of blocks can let us control any sort of computer! Today we're going to play with these Micro:bit devices - they have some LEDs, can play sound, have buttons, even have light and temperature sensors!
