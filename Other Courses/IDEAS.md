@@ -85,6 +85,21 @@ Safeguarding sign-off needed before running this one.
 
 **Why it fits us:** fast feedback is built in, and it hits the "following instructions vs understanding" problem head on. Also it's what the Gatchaman project groups will be using anyway.
 
+**Show them what one person can do.** Start the course with real examples made by an ordinary person (me!) vibe coding in my spare time, not a tech company. Show them as **short videos**: both run their AIs on a gaming PC's graphics card, so they won't run on the club laptops.
+- **[KTBT: Korean Tent Bar Tropes](https://github.com/mtg101/KTBT)**: a game made in a week off work, vibe coding with Claude, with AIs running on my own PC. You play the TV producer filming a night in a Korean street bar.
+  - **Be open about how it's made.** Almost all of it is AI: Claude wrote the code, a local AI invents and voices every character and writes what they say, and a local image AI draws their faces. Say so up front, and talk about it: what did the person do, and what did the AIs do? (Deciding what the game is, what makes it fun, and checking every change: the three amigos below.)
+  - **Content warning: it's set in a bar.** Characters drink soju, get tipsy (their voices wobble), and talk about grown-up things like break-ups and quitting jobs. And because an AI writes the conversations live, nobody knows exactly what it'll say. So pick the video clips carefully, watch them all the way through first, and say up front that it's a bar, it's for grown-ups, and the AI wrote the words.
+- **[WAISAD: When All Is Said and Done](https://github.com/mtg101/WAISAD)**: you describe a journey ("the road winds down to a river") and a 3D world builds itself round the next corner.
+
+The point isn't "look how clever"; it's "one person, no team, no budget: you could do this too".
+
+**It's not just games: get it to build you tools.** Some of the most useful things you can vibe code are little helpers for your own projects, made in a minute and thrown away after:
+- *"Make me a webpage with the different versions of the sounds on it, so I can compare them."*
+- *"Show me graphs comparing how gravity works on different planets."* Then use them to make your game's jump feel right on the Moon or on Jupiter.
+- *"Make me a page with sliders for jump height and speed, so I can try them out before I change my game."*
+
+Good in any week: when a kid is stuck choosing between two things, the answer is often "get the AI to build you something to compare them".
+
 **The three amigos: when you vibe code, you're the whole team.** In real development teams, before anyone builds a new feature, three people talk it through. They're known as the "three amigos", and each one asks a different question:
 - **Product** (the business person, or the customer): *what* should it do, and why? What problem does it solve?
 - **Developer:** *how* will we build it? And the things nobody else thinks to ask: what if lots of people use it at once? Is it safe from people trying to break in or cheat? When it crashes, how will we find out why? Can we go back if a change breaks it?
