@@ -175,11 +175,13 @@ While Scratch does have plugins for the Micro:bit devices, it's much easier to c
 ### Introduction
 "Scratch has been great for letting us make lapotop screens do things for us. But the same sort of blocks can let us control any sort of computer! Today we're going to play with these Micro:bit devices - they have some LEDs, can play sound, have buttons, even have light and temperature sensors!
 
-But most fun... they can talk to each other! We can send messages to each other... but also sounds! And if we can send one sound... we can make songs!
+Here're some things I've done with them. (show Techno;bit and breadbord LED and LED strip or whatever else I've got lying around)
 
-(give demo of Techno;bit - start showing one track, then another, then conducting)
+We've got a few diferent tutorials you can try starting with showing an emoji, then scrolling your name (like my teacher's badge!), plus we can tell when it's shaken to roll a dice, clap to change the screen, check if it's dark or light, all sorts of cool stuff!
 
-We're going to try a number of simple projects, starting with just getting a simple app downloaded to the devices. Then we'll see what else they can do...
+Start with the emoji tutorial, then names.
+
+There's a simulator in the Makecode blocks, and the tutorials will walk you through the blocks. And when you've got it working on the simulator you can download to the real Micro:bit!
 
 If you get stuck, ask for help. And remember to try and ask good questions so you get the best answers!" 
 
@@ -189,17 +191,42 @@ If you get stuck, ask for help. And remember to try and ask good questions so yo
 ### Goals: 
 No single goal for this class. Depending on how it goes with using Makecode not Scratch, connecting devices with wires... let's see how far we get. Ideally we can end the class with the Techno:bit demo running on multiple devices, which should be fun to show to families picking up the students. 
 
-- try the Dice app
-    - https://makecode.microbit.org/#tutorial:/projects/dice 
+1. draw your own emoji on your Micro:bit
+    - https://makecode.microbit.org/#tutorial:/projects/flashing-heart
     - try it in the simulator on the website
     - then download to your Micro:bit and try it for real!
-- show an emoji on your Micro:bit
+    - draw your own emoji instead of a heart: happy, sad, surprised, a cat...
+2. scroll your name across your Micro:bit, like a name badge
+    - https://makecode.microbit.org/#tutorial:/projects/name-tag
+3. buttons and sounds: show a different face for each button
     - https://makecode.microbit.org/#tutorial:/projects/smiley-buttons
-- send a message to someone else
+    - then add a `play sound` or `play melody` block (in Music) so each button makes a noise too
+4. sensors: shake your Micro:bit to roll a dice
+    - https://makecode.microbit.org/#tutorial:/projects/dice
+    - shaking is spotted by a sensor called the accelerometer: it feels movement
+5. more sensors: pick any you like, in any order. You don't need to do them all!
+    - **light:** a light meter
+        - https://makecode.microbit.org/#tutorial:/projects/light-level-meter
+        - cover the Micro:bit with your hand, or shine a torch on it, and watch the bars change
+    - **sound:** clap to change the screen, using the microphone
+        - from Input, drag an `on loud sound` block onto the screen, and put a `show icon` block inside it
+        - clap! The face changes. Can you make a quiet sound show a different face?
+        - in the simulator, drag the sound slider up to make a "clap"
+        - want more? Clap Lights switches the lights on and off with each clap: https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights
+    - **touch:** touch the gold logo
+        - from Input, drag an `on logo pressed` block onto the screen, and put a `show icon` or `play sound` block inside it
+        - touch the gold logo on the front of your Micro:bit. What happens?
+        - in the simulator, click the gold logo
+        - want more? Pet Hamster is a pet that giggles when you tickle its logo: https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster
+6. radio: send a message to someone else
     - https://makecode.microbit.org/#tutorial:/projects/micro-chat
     - remember to agree which Radio Channel your Micro:bits will be sharing! They have to agree, and you don't want to affect other Micro:bits in the class so your groups need their own channel
-- make a sound when you receive a message
+7. make a sound when you receive a message
     - think how to do to this yourself, or by talking to someone else in the class
+
+Pick and choose: we've no idea how far students will get. Everyone starts at 1, and steps 1 to 4 are worth doing in order. After that students can try whichever sensors they like in step 5, and move on to the radio whenever they're ready (it's more fun once a few people are on it).
+
+Make a note of how far students got, which sensors they picked, and what they got stuck on, and add it to [learnings.md](learnings.md). It's useful for the full micro:bit course next year.
 
 ### Stretch Goals: more things you can do with this project, in class or later at home
 - find other tutorials to try!
@@ -221,13 +248,13 @@ No single goal for this class. Depending on how it goes with using Makecode not 
 ## Class 6 - December 19th
 
 ### Title: Happy Holidays!
-"Most people around the world have a celbration in the middle of winter. It's a dark cold time when we all need a good party to cheer us up!
+"Most people around the world have a celebration in the middle of winter. It's a dark cold time when we all need a good party to cheer us up!
 
-We all know Christmas, but there's Africa's Kwanzaa, Jewish Hanukkah, Hindi Diwali... and they all have one thing in common: getting together with friends and family and local communities to celebrate with light in the dark winter times: lights on Christmas trees, the candles on Jewish Minoras, and Diwali is literally the festival of lights!
+We all know Christmas, but there's also Hanukkah, Kwanzaa, Diwali... and they all have something in common: getting together with friends, family and the local community, and bringing light to the dark winter: lights on Christmas trees, the candles on a Hanukkah menorah or a Kwanzaa kinara, and Diwali is literally the festival of lights!
 
-So today let's use all we've learned in Scratch to make an animated, and maybe even interactive, winter celebration scene! Make something to show everyone else in the class how you and your friends and family celebrate winter together!
+So today let's use all we've learned in Scratch to make an animated, and maybe even interactive, winter celebration scene! Make something that shows how you and your friends and family celebrate winter together, and show it to your family when they pick you up!
 
-It could be a Christmas tree with animated lights. Or it it presents you can open? What about food...
+It could be a Christmas tree with animated lights. Or is it presents you can open? What about food...
 
 If you get stuck, ask for help. And remember to try and ask good questions so you get the best answers!"
 
@@ -235,17 +262,24 @@ If you get stuck, ask for help. And remember to try and ask good questions so yo
 
 ### Goal: Make an animated winter celebration scene
 - start with a blank new project and create a winter celebration scene
-- start with a background, then add sprites for people and objects
+- start with a background, then add sprites for people and objects, probably some food :)
+- not sure what to make? Pick one of these:
+    - **a digital Christmas card:** a winter backdrop, snowflakes that `glide` down the screen, and a message that pops up with `say`
+    - **an animated menorah:** draw candles that each have an unlit and a lit costume, and `switch costume` to light one each time you click
+    - **Diwali lights:** a row of diya lamps that twinkle by changing colour with `change color effect`
+    - **a Christmas tree:** lights that flash in different colours, and presents that open when you click them
+    - **a winter feast:** a table of your family's favourite food, where each dish says what it is when you click it
+    - **a snowy day:** a snowman, people in hats and scarves, and snow falling from the sky
 
-### Stretch Goals: 
+### Stretch Goals: more things you can do with this project, in class or later at home
 - make the scene interactive
     - can you change the colour of lights by clicking them?
     - can people in the scene say things when you click on them?
 - play a winter tune
     - what tune makes you think of winter?
     - how can you play that tune?
-- check out other students scenes and learn about how they celebrate winter
-    - and talk to your own family about the ways that other people celebrate
+- show your scene to your family when they pick you up
+    - and talk to them about the ways that other people celebrate
     - do you have any special family celebrations that have been passed down?
 
 

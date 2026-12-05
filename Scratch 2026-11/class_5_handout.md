@@ -12,21 +12,42 @@ Laptops aren't the only thing that Block Code can control. Today we're going to 
 We're not using Scratch for this, but MakeCode works just like Scratch with nice blocks, plus it knows how to work with these Micro:bits.
 
 ### Course: https://makecode.microbit.org/
-- here you can find the Dice example to edit and download to the Micro:bit
+- here you can find all of today's tutorials to edit and download to the Micro:bit
 
 ### Goals: 
 Let's work as a class to try some fun things with the Micro:bit devices...
 
-- try the Dice app
-    - https://makecode.microbit.org/#tutorial:/projects/dice 
+1. draw your own emoji on your Micro:bit
+    - https://makecode.microbit.org/#tutorial:/projects/flashing-heart
     - try it in the simulator on the website
     - then download to your Micro:bit and try it for real!
-- show an emoji on your Micro:bit
+    - draw your own emoji instead of a heart: happy, sad, surprised, a cat...
+2. scroll your name across your Micro:bit, like a name badge
+    - https://makecode.microbit.org/#tutorial:/projects/name-tag
+3. buttons and sounds: show a different face for each button
     - https://makecode.microbit.org/#tutorial:/projects/smiley-buttons
-- send a message to someone else
+    - then add a `play sound` or `play melody` block (in Music) so each button makes a noise too
+4. sensors: shake your Micro:bit to roll a dice
+    - https://makecode.microbit.org/#tutorial:/projects/dice
+    - shaking is spotted by a sensor called the accelerometer: it feels movement
+5. more sensors: pick any you like, in any order. You don't need to do them all!
+    - **light:** a light meter
+        - https://makecode.microbit.org/#tutorial:/projects/light-level-meter
+        - cover the Micro:bit with your hand, or shine a torch on it, and watch the bars change
+    - **sound:** clap to change the screen, using the microphone
+        - from Input, drag an `on loud sound` block onto the screen, and put a `show icon` block inside it
+        - clap! The face changes. Can you make a quiet sound show a different face?
+        - in the simulator, drag the sound slider up to make a "clap"
+        - want more? Clap Lights switches the lights on and off with each clap: https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights
+    - **touch:** touch the gold logo
+        - from Input, drag an `on logo pressed` block onto the screen, and put a `show icon` or `play sound` block inside it
+        - touch the gold logo on the front of your Micro:bit. What happens?
+        - in the simulator, click the gold logo
+        - want more? Pet Hamster is a pet that giggles when you tickle its logo: https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster
+6. radio: send a message to someone else
     - https://makecode.microbit.org/#tutorial:/projects/micro-chat
     - remember to agree which Radio Channel your Micro:bits will be sharing! They have to agree, and you don't want to affect other Micro:bits in the class so your groups need their own channel
-- make a sound when you receive a message
+7. make a sound when you receive a message
     - think how to do to this yourself, or by talking to someone else in the class
 
 ### Stretch Goals: more things you can do with this project, in class or later at home
