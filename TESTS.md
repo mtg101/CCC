@@ -45,16 +45,18 @@ Pushes that only change course pages don't run them.
 
 ## What happens in a run
 1. GitHub starts two fresh Linux computers, one for each test.
-2. It copies this repo onto them and installs Python. For the build test it also installs Node, the skill's packages and a browser.
+2. It copies this repo onto them and installs Python. For the build test it also installs Node and the skill's packages, and uses the Google Chrome those computers already have.
 3. They run the tests, downloading from Raspberry Pi, GitHub and Scratch.
-4. The computers are thrown away. Nothing in the repo is changed (the jobs can only read it). The build test's screenshots are kept for 90 days (see below).
+4. The computers are thrown away. Nothing in the repo is changed (the jobs can only read it). The build test's screenshots and checkpoint files are kept for 90 days (see below).
 
 GitHub gives each run a temporary pass so its downloads from GitHub don't hit the limit GitHub puts on anonymous use.
 
 ## Seeing the results
 On the [Actions tab](https://github.com/mtg101/CCC/actions), each run shows a **green tick** (passed) or a **red cross** (failed). Click a run to see the two tests (**test-fetch** and **test-build**). Click one, then its main step, to see everything it printed.
 
-**The screenshots:** on the run's page, scroll down to **Artifacts** and download **checkpoint-screenshots**. Unzip it and open `gallery.html`.
+**The screenshots and checkpoint files:** on the run's page, scroll down to **Artifacts** and download **checkpoints** (about 2 MB; you need to be signed in to GitHub). Unzip it and:
+- open `gallery.html` to see a screenshot of every checkpoint;
+- to try a checkpoint yourself, find its .sb3 file in `nature-rover/out` or `puzzle-room/out`, then in [Scratch](https://scratch.mit.edu/projects/editor/) use **File > Load from your computer**. Each run builds them fresh from that week's Raspberry Pi course.
 
 ## If one fails
 GitHub emails you: for a push, whoever pushed; for the weekly run, whoever last changed the workflow file. Then:

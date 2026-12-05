@@ -61,12 +61,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CHROME_PATH: /usr/bin/google-chrome
-      - name: Keep the screenshots
+      - name: Keep the screenshots and checkpoint files
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: checkpoint-screenshots
+          name: checkpoints
           path: |
             ${{ runner.temp }}/scratch-checkpoints-test/gallery.html
             ${{ runner.temp }}/scratch-checkpoints-test/*/screenshots/*.png
+            ${{ runner.temp }}/scratch-checkpoints-test/*/out/*.sb3
           if-no-files-found: ignore
