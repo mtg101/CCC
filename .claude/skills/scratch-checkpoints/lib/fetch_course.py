@@ -80,7 +80,7 @@ ids = {}
 with open(os.path.join(ref, 'links.txt'), 'w', encoding='utf-8') as f:
     for pos, u in links:
         final = u
-        if 'rpf.io' in u:
+        if urllib.parse.urlsplit(u).hostname == 'rpf.io':
             try:
                 final = urllib.request.urlopen(urllib.request.Request(u, method='HEAD')).geturl()
             except Exception as e:  # noqa: BLE001
