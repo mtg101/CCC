@@ -167,9 +167,9 @@ That loop is the whole course: **build it, try it in the simulator, download it,
 **Big idea:** the pins let code control things *outside* the micro:bit. This is how robots, lights and gadgets work.
 
 - **Getting started:** the top of [traffic_lights.md](traffic_lights.md) explains the pins, the breakout, how a breadboard's holes are joined, and that a circuit is a loop. Students trickle in, so go through it with each pair as they sit down (two minutes, with the real board in front of them), not as a talk to the room.
-- **What it really looks like:** the diagrams are tidy, but a real breadboard soon isn't. This is a test board with LEDs, a button and a NeoPixel strip on the 5609, all working: there's also a [video of it running](leds_breadboard.mp4). Worth showing students, so a tangle of wires doesn't feel like they've done it wrong. What matters is that each wire goes to the right hole.
+- **What it really looks like:** the diagrams are tidy, but a real breadboard soon isn't. This is a test board with LEDs, a button and a NeoPixel strip on the 5609, all working (there's also the [video with sound](leds_breadboard.mp4) and a [sharper photo](leds_breadboard.jpg)). Worth showing students, so a tangle of wires doesn't feel like they've done it wrong. What matters is that each wire goes to the right hole.
 
-  <img src="leds_breadboard.jpg" alt="A real Kitronik 5609 board: the micro:bit in the breakout, a breadboard with LEDs, resistors and a button, a tangle of coloured jumper wires, and a NeoPixel strip glowing red across the desk." width="400">
+  <a href="leds_breadboard.mp4"><img src="leds_breadboard.gif" alt="A real Kitronik 5609 board running: the micro:bit in the breakout, a breadboard with blinking LEDs, resistors and a button, a tangle of coloured jumper wires, and a NeoPixel strip glowing red across the desk." width="240"></a>
 
 - **Quick win:** blink one LED on the breadboard. Follow Step 1 of [traffic_lights.md](traffic_lights.md): one LED, one resistor and two wires, so it works in a few minutes.
 - **Main build:** red, yellow and green LEDs running the real UK traffic light sequence (red, red+amber, green, amber, red). Steps 2 and 3 of [traffic_lights.md](traffic_lights.md).
