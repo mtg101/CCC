@@ -100,6 +100,16 @@ The point isn't "look how clever"; it's "one person, no team, no budget: you cou
 
 Good in any week: when a kid is stuck choosing between two things, the answer is often "get the AI to build you something to compare them".
 
+**This club's courses were vibe coded too, but not with "make me a coding club, no mistakes".** The courses on this site (the [Intro Scratch Course](../Intro%20Scratch%20Course/README.md) and the [micro:bit courses](../Microbit/README.md)) were planned with Claude. How they were made is a good example of a person staying in charge, and it's not a game, so it shows students that vibe coding is for more than games:
+1. **Do it for real first.** I ran the first Scratch course myself, with no AI planning, and wrote notes after every class. Those became the [learnings](../Scratch%202026-11/learnings.md): every class is a mix of levels, students need to see something working fast, and there needs to be more for those who find it too easy. That's experience the AI can't have: it wasn't in the room.
+2. **Then plan with the AI.** I gave Claude the learnings and asked it to help plan new courses. Once I'd worked out what makes a good tutorial (see [choosing lessons](../Intro%20Scratch%20Course/choosing_lessons.md)), Claude did the busy work: going through lots of tutorials, checking each one against those rules, and writing up the guides.
+3. **Use what other people made.** The Claude skill that builds Scratch starter and catch-up projects was first made by Tom (another vibe coder) and his Claude. I took it and used it for our courses, and got Claude to test it: it builds the projects and plays them in a real Scratch, and GitHub now re-checks it every week (see [TESTS.md](../TESTS.md)).
+4. **Check everything, then make it better.** I read through every course, spotted what was wrong or wouldn't work in our club, and refined it with Claude, over and over. You can see it in [the history](https://github.com/mtg101/CCC/commits/main/): over 130 changes so far.
+
+Using the AI saved me a lot of time, and let me spend my time where my experience counts (what actually happens in a classroom, and what our students need) while Claude did the busy work. It's the three amigos (below) again: I was product and tester, and checked the developer's work; Claude did most of the typing.
+
+In class: open the [learnings](../Scratch%202026-11/learnings.md) next to the [lesson library](../Intro%20Scratch%20Course/library.md) and ask the same question as for KTBT: *what did the person do, and what did the AI do?*
+
 **The three amigos: when you vibe code, you're the whole team.** In real development teams, before anyone builds a new feature, three people talk it through. They're known as the "three amigos", and each one asks a different question:
 - **Product** (the business person, or the customer): *what* should it do, and why? What problem does it solve?
 - **Developer:** *how* will we build it? And the things nobody else thinks to ask: what if lots of people use it at once? Is it safe from people trying to break in or cheat? When it crashes, how will we find out why? Can we go back if a change breaks it?

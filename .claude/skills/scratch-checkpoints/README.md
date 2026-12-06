@@ -2,6 +2,8 @@
 
 A Claude Code skill that builds catch-up checkpoint files for Raspberry Pi Foundation Scratch courses: one `.sb3` per course step, so a pupil who missed a session or got stuck can open the project as it should be at that step. Each file is tested by playing it in the real Scratch engine before you get it.
 
+The original skill was made by Tom and his Claude. Thanks, Tom! It's been adapted and tested here for Catford Coding Club.
+
 ## Install
 
 1. Put this folder in your Claude Code skills folder:

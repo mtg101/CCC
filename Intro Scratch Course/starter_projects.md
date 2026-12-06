@@ -22,7 +22,7 @@ Shared projects are public on Scratch, so give them a clear title (like "Boat Ra
 5. Want one for another step? **File > Save as a copy**, carry on to the end of the next step, and share that one too.
 
 ## With Claude Code (optional shortcut)
-*Only if you use [Claude Code](https://claude.com/claude-code).* This repo has a skill, **scratch-checkpoints** (in [.claude/skills/scratch-checkpoints](../.claude/skills/scratch-checkpoints/README.md)), that does the above for you. Give it a Raspberry Pi Foundation Scratch tutorial and it builds one Scratch file (a **.sb3**) for each step, and tests every file by playing it in the real Scratch engine.
+*Only if you use [Claude Code](https://claude.com/claude-code).* This repo has a skill, **scratch-checkpoints** (in [.claude/skills/scratch-checkpoints](../.claude/skills/scratch-checkpoints/README.md)), that does the above for you. Give it a Raspberry Pi Foundation Scratch tutorial and it builds one Scratch file (a **.sb3**) for each step, and tests every file by playing it in the real Scratch engine. (The original skill was made by Tom and his Claude: thanks, Tom!)
 1. **Get the skill** onto your computer (once: see [Getting the skill](#getting-the-skill) below).
 2. **Set it up** (once): install Python and Node (see [Installing Python and Node](#installing-python-and-node) below), then ask Claude Code to *"set up the scratch-checkpoints skill"*.
 3. Ask Claude something like: *"Make checkpoint files for https://projects.raspberrypi.org/en/projects/nature-rover"*.
