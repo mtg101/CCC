@@ -100,6 +100,44 @@ The point isn't "look how clever"; it's "one person, no team, no budget: you cou
 
 Good in any week: when a kid is stuck choosing between two things, the answer is often "get the AI to build you something to compare them".
 
+**The art of asking what to ask.** When you're stuck on how to ask the AI for something complicated, ask the AI. If you're happy to trust it on Python, or on Raspberry Pi Picos, remember it's also an expert on something else: using AIs. It knows what a good request looks like, what it needs to be told, and how to break a big job into steps. So you don't need the perfect request; you need to say what you want and what you don't know:
+- *"I want to make this OLED screen on my Pico go as fast as possible for animations, but I don't know how to check how fast it's going. How should I ask you to write me some Python that tries different ways of drawing, times each one, and gives me a slideshow of what you found?"*
+- Simpler, for class: *"I want my game to feel more fun, but I don't know what to change. What should I ask you?"*
+
+**"Make it more fun" doesn't work.** Nor does "make it look nicer". Say that to an AI, or to a team of game designers, and you get a guess: nobody knows what *you* mean by fun or nice until you say. So either say exactly what you mean (*"make the enemies a bit faster each level"*), or, if you don't know yet, step back and ask for help working it out: *"This game works, but it's missing a fun factor. Help me think of ways we could make it more fun, and how we could try each one."* Then pick the ideas you like and try them one at a time. Same for "nicer": *"Give me three different looks for this game, so I can pick one."*
+
+**Using the AI well: tips to teach.** Most people have typed a question into a chat AI, but never thought about how to get the best out of it. Teach these as the course goes, mostly in weeks 3 and 4 (see the end).
+
+*Give it what it can't see*
+- **Context first.** Say who you are and what you've got: *"I'm 12, new to Python, using a Pico with a 128x64 OLED screen."* You get a different, better answer than from the bare question.
+- **Paste, don't describe.** Give it the exact error message, the code, or a screenshot. "It says something about a bracket" wastes a go.
+- **It can't see your screen.** It doesn't know if the code ran, what the game looks like, or what you changed by hand. When it says "that should work", it hasn't tried it. You're its eyes.
+
+*Stay in charge of the change*
+- **One thing at a time.** Small requests, check each one. "Add levels, sound, a shop and a boss" comes back as a big mess you can't check.
+- **Say what not to touch.** *"Only change the jump. Leave everything else as it is."* AIs love tidying things you didn't ask about.
+- **Ask for options, not an answer.** *"Give me three ways to do this, and what's good and bad about each."* Then you're the one deciding.
+
+*Don't trust it too easily*
+- **It wants to agree with you.** *"Is this a bug?"* gets a yes. *"What's wrong with my idea?"* gets something useful. Ask it to argue against you.
+- **It's confidently wrong sometimes,** and can make up commands that don't exist. Ask *"How sure are you? How could we check?"*, then check.
+
+*When it's going round in circles*
+- **Work out the cause before fixing.** *"Don't change any code yet. Tell me what you think is causing this."* That breaks the fix, break, fix loop.
+- **Go back and start again.** Go back to the last copy that worked and describe the problem a different way. Fifteen failed fixes on top of each other only make it worse.
+- **Fresh chat.** Long chats get muddled. *"Write a summary of what we've built and decided, so I can start a new chat."* Then paste that into a new one.
+
+*Make it teach you*
+- **Hints, not answers.** *"Give me a hint, not the code."* Or *"Explain it like I'm 11."* The best way to actually learn, and it keeps the student in charge.
+- **Keep a prompt notebook.** When a request works really well, write it down and use it again: your own book of spells.
+
+*Stay safe*
+- **Never paste** passwords, your address, or anyone's personal details into an AI. Cover this in week 1, and include it in the safeguarding sign-off.
+
+Where they fit: week 3 (the AI is wrong sometimes) gets "it wants to agree with you", "how sure are you?", "work out the cause before fixing" and "go back and start again". Week 4 (say what you mean) gets context, paste don't describe, one thing at a time, and what not to touch. The prompt notebook runs all course: students leave with their own, as well as their game.
+
+The AI answers with a better request (or a few questions back), and you check it says what you meant before you send it. You're still in charge: you decide what you want and whether the answer makes sense. The AI just helps you put it into words. Good for week 4 (saying exactly what you mean), and any time a student says "I don't know what to ask".
+
 **This club's courses were vibe coded too, but not with "make me a coding club, no mistakes".** The courses on this site (the [Intro Scratch Course](../Intro%20Scratch%20Course/README.md) and the [micro:bit courses](../Microbit/README.md)) were planned with Claude. How they were made is a good example of a person staying in charge, and it's not a game, so it shows students that vibe coding is for more than games:
 1. **Do it for real first.** I ran the first Scratch course myself, with no AI planning, and wrote notes after every class. Those became the [learnings](../Scratch%202026-11/learnings.md): every class is a mix of levels, students need to see something working fast, and there needs to be more for those who find it too easy. That's experience the AI can't have: it wasn't in the room.
 2. **Then plan with the AI.** I gave Claude the learnings and asked it to help plan new courses. Once I'd worked out what makes a good tutorial (see [choosing lessons](../Intro%20Scratch%20Course/choosing_lessons.md)), Claude did the busy work: going through lots of tutorials, checking each one against those rules, and writing up the guides.
