@@ -65,6 +65,7 @@ Offline only works if you got it ready while everything was working. Free apps t
 - **First aid:** the British Red Cross First Aid app keeps its guides on your phone, so they work without signal. (St John Ambulance has one too.) A first aid kit is much more use when you know what to do with it.
 - **Offline maps:** Organic Maps or OsmAnd. Download the map of London first, and you get directions with no internet.
 - **Offline Wikipedia:** Kiwix. All of Wikipedia fits on a phone or an SD card.
+- **Meshtastic and MeshCore:** the apps for the two LoRa mesh networks. Even with no radio of your own, have them ready. If it all goes wrong, people who do mesh might hand out their spare or old radios, or open theirs up for anyone to use and stick the connection details on a lamppost. But that's only any use if the app's already on your phone: with no internet, you can't download it then.
 - **Mesh chat with no radios:** Briar (Android). Phones message each other directly over Bluetooth and Wi-Fi: you've already got a mesh network in your pocket.
 
 ## Family passwords and secret codes
