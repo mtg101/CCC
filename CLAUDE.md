@@ -19,7 +19,7 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 - `.claude/skills/scratch-checkpoints/`: Claude Code skill that builds tested per-step .sb3 checkpoint files for Raspberry Pi Foundation Scratch tutorials (starter projects that skip a gotcha, catch-up files). Shared here so other teachers can use it; documented for them in `Intro Scratch Course/starter_projects.md`. `node_modules` is not committed: run `npm install` and `npx playwright-core install chromium` in the folder first. Its `tests/test_fetch.py` checks courses still download, and `tests/test_build.py` builds and plays the two worked examples end to end. Both run on GitHub once a week and on any push that changes the skill (see `TESTS.md`).
 - `Other Courses/`: ideas, not yet courses.
   - `IDEAS.md`: ideas for future courses, split into Russell's own ideas and other suggestions.
-  - `Science Ninja Team Gatchaman/`, `Butlerian Jihad/`: concept notes for group-project and offline/mesh-network sessions. They move up to the top level if they become real courses.
+  - `Science Ninja Team Gatchaman/`, `Butlerian Jihad/`: concept notes for group-project and offline/mesh-network sessions. `Butlerian Jihad/classes.md` has two drop-in classes for when the internet's down. They move up to the top level if they become real courses.
 
 ## Conventions
 - **Safeguarding: only the Club Manager contacts families.** Teachers and helpers never email families themselves: guides should say "ask the Club Manager to send...".

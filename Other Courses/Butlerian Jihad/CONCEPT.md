@@ -1,6 +1,8 @@
 # Butlerian Jihad
 *What if AIs take down the internet? Don't worry: we can still have class. And lunch.*
 
+Ready to run: [two drop-in classes](classes.md) for the day it happens.
+
 # Why
 Just this week (end of November 2026):
 - the DWP is under cyberattack, with its online benefits and pensions services taken down ([timeline](https://www.cm-alliance.com/dwp-cyber-attack-timeline))

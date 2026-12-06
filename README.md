@@ -28,6 +28,6 @@ Ideas for courses beyond Scratch and micro:bit. My own picks are vibe coding wit
 
 Plus two concepts that aren't courses yet:
 - [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md): the basic lessons don't work for all the kids. A group project assisted by us (and AI) might be a better way to engage them.
-- [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md): what if AIs take down the internet, and the power grid is unstable? Don't worry - we can still have class. And lunch.
+- [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md): what if AIs take down the internet, and the power grid is unstable? Don't worry - we can still have class. And lunch. Two [drop-in classes](Other%20Courses/Butlerian%20Jihad/classes.md) for when it really happens.
 
 

@@ -85,3 +85,8 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
 - **8-Bit Retro Coding:** pick one machine (Spectrum or C64) when it's planned.
 - [ ] Pick one or two ideas to plan properly. IDEAS.md suggests Make Music with Code and 8-Bit Retro first.
 - **Concepts**, not yet courses: [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) (group projects for kids the standard lessons don't grab) and [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md) (offline / mesh-network sessions).
+- **Butlerian Jihad classes:** two drop-in classes for when the internet's down and class is still on, in [classes.md](Other%20Courses/Butlerian%20Jihad/classes.md). Get ready before it happens:
+  - [ ] Pack the kit box, and print the page, the register, the "next time" sheet, cipher wheels and a Morse chart.
+  - [ ] Ask the Club Manager to tell families class still runs when the internet's down, and to keep a printed list of emergency contacts and allergies.
+  - [ ] Agree with the school: the camp stove indoors, and what happens if the building's closed.
+  - [ ] Flash micro:bits with a radio messenger, and install MakeCode's offline app on the teacher's laptop.
