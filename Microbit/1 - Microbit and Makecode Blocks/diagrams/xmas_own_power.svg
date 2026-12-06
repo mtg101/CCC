@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="924" viewBox="0 0 900 924">
+<style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; }
+.title { font-size: 24px; font-weight: 600; fill: #222; }
+.mb { font-size: 16px; fill: #ddd; font-weight: 600; }
+.small { font-size: 13px; fill: #aaa; font-weight: 400; }
+.pin { font-size: 14px; fill: #ddd; font-weight: 600; }
+.pin2 { font-size: 11px; fill: #ddd; }
+.small2 { font-size: 13px; fill: #aaa; font-weight: 400; }
+.on { fill: #ffd43b; font-weight: 700; }
+.num { font-size: 10px; fill: #999; }
+.rail { font-size: 18px; font-weight: 700; }
+.label { font-size: 14px; fill: #222; font-weight: 600; }
+.tiny { font-size: 14px; fill: #222; font-weight: 700; }
+.tiny2 { font-size: 12px; fill: #444; font-weight: 600; }
+.head { font-size: 17px; font-weight: 600; fill: #222; }
+.note { font-size: 14px; fill: #333; }
+.warn { font-weight: 700; fill: #b00; }
+.oled { font-family: Consolas, monospace; font-size: 22px; fill: #8fd3ff; }
+.oledpin { font-size: 9px; fill: #fff; font-weight: 700; }
+.left { text-anchor: start; }
+.end { text-anchor: end; }
+</style>
+<rect width="900" height="924" fill="#fff"/>
+<text x="450.0" y="40" class="title">Tree lights: a strip with its own 5 V supply</text>
+<rect x="220.0" y="70" width="460" height="300" rx="14" fill="#1b1b1b"/>
+<polygon points="220.0,84 234.0,70 290.0,70 220.0,140" fill="#2bb5a0"/>
+<polygon points="300.0,70 340.0,70 300.0,110" fill="#2bb5a0"/>
+<rect x="424.0" y="88" width="52" height="26" rx="13" fill="none" stroke="#c8a24a" stroke-width="4"/>
+<rect x="383.0" y="126" width="6" height="12" fill="#d33"/>
+<rect x="415.0" y="126" width="6" height="12" fill="#d33"/>
+<rect x="447.0" y="126" width="6" height="12" fill="#d33"/>
+<rect x="479.0" y="126" width="6" height="12" fill="#d33"/>
+<rect x="511.0" y="126" width="6" height="12" fill="#d33"/>
+<rect x="383.0" y="154" width="6" height="12" fill="#d33"/>
+<rect x="415.0" y="154" width="6" height="12" fill="#d33"/>
+<rect x="447.0" y="154" width="6" height="12" fill="#d33"/>
+<rect x="479.0" y="154" width="6" height="12" fill="#d33"/>
+<rect x="511.0" y="154" width="6" height="12" fill="#d33"/>
+<rect x="383.0" y="182" width="6" height="12" fill="#d33"/>
+<rect x="415.0" y="182" width="6" height="12" fill="#d33"/>
+<rect x="447.0" y="182" width="6" height="12" fill="#d33"/>
+<rect x="479.0" y="182" width="6" height="12" fill="#d33"/>
+<rect x="511.0" y="182" width="6" height="12" fill="#d33"/>
+<rect x="383.0" y="210" width="6" height="12" fill="#d33"/>
+<rect x="415.0" y="210" width="6" height="12" fill="#d33"/>
+<rect x="447.0" y="210" width="6" height="12" fill="#d33"/>
+<rect x="479.0" y="210" width="6" height="12" fill="#d33"/>
+<rect x="511.0" y="210" width="6" height="12" fill="#d33"/>
+<rect x="383.0" y="238" width="6" height="12" fill="#d33"/>
+<rect x="415.0" y="238" width="6" height="12" fill="#d33"/>
+<rect x="447.0" y="238" width="6" height="12" fill="#d33"/>
+<rect x="479.0" y="238" width="6" height="12" fill="#d33"/>
+<rect x="511.0" y="238" width="6" height="12" fill="#d33"/>
+<rect x="257.0" y="170" width="36" height="36" fill="#999"/>
+<circle cx="275.0" cy="188" r="11" fill="#222"/>
+<text x="275.0" y="232" class="mb">A</text>
+<rect x="607.0" y="170" width="36" height="36" fill="#999"/>
+<circle cx="625.0" cy="188" r="11" fill="#222"/>
+<text x="625.0" y="232" class="mb">B</text>
+<rect x="228.0" y="322" width="444" height="44" fill="#1b1b1b"/>
+<rect x="235.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="244.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="253.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="262.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="271.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="280.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="289.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="298.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="307.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="316.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="325.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="334.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="343.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="352.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="361.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="370.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="379.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="388.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="397.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="406.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="415.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="424.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="433.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="442.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="451.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="460.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="469.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="478.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="487.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="496.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="505.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="514.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="523.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="532.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="541.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="550.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="559.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="568.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="577.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="586.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="595.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="604.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="613.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="622.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="631.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="640.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="649.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="236.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="266.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="242.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="266.0" y="311" class="pin on">0</text>
+<rect x="328.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="358.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="334.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="358.0" y="311" class="pin">1</text>
+<rect x="420.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="450.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="426.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="450.0" y="311" class="pin">2</text>
+<rect x="512.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="542.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="518.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="542.0" y="311" class="pin">3V</text>
+<rect x="604.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="634.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="610.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="634.0" y="311" class="pin on">GND</text>
+<text x="668.0" y="96" class="small end">micro:bit</text>
+<text x="232.0" y="258" class="small left">power: USB cable</text>
+<text x="232.0" y="274" class="small left">or battery pack</text>
+<rect x="360" y="550" width="536" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" stroke-width="1.5"/>
+<rect x="390" y="546" width="20" height="16" fill="#d9a441"/>
+<text x="400" y="580" class="tiny2">5V</text>
+<rect x="470" y="546" width="20" height="16" fill="#d9a441"/>
+<text x="480" y="580" class="tiny2">DIN</text>
+<rect x="550" y="546" width="20" height="16" fill="#d9a441"/>
+<text x="560" y="580" class="tiny2">GND</text>
+<circle cx="400" cy="622" r="20" fill="#d93030" opacity="0.25"/>
+<rect x="388" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="400" cy="622" r="7" fill="#d93030"/>
+<polygon points="426.0,616 436.0,622 426.0,628" fill="#777"/>
+<circle cx="462" cy="622" r="20" fill="#2f9e44" opacity="0.25"/>
+<rect x="450" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="462" cy="622" r="7" fill="#2f9e44"/>
+<polygon points="488.0,616 498.0,622 488.0,628" fill="#777"/>
+<circle cx="524" cy="622" r="20" fill="#f2c600" opacity="0.25"/>
+<rect x="512" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="524" cy="622" r="7" fill="#f2c600"/>
+<polygon points="550.0,616 560.0,622 550.0,628" fill="#777"/>
+<circle cx="586" cy="622" r="20" fill="#2f6fd9" opacity="0.25"/>
+<rect x="574" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="586" cy="622" r="7" fill="#2f6fd9"/>
+<polygon points="612.0,616 622.0,622 612.0,628" fill="#777"/>
+<circle cx="648" cy="622" r="20" fill="#f08c00" opacity="0.25"/>
+<rect x="636" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="648" cy="622" r="7" fill="#f08c00"/>
+<polygon points="674.0,616 684.0,622 674.0,628" fill="#777"/>
+<circle cx="710" cy="622" r="20" fill="#d93030" opacity="0.25"/>
+<rect x="698" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="710" cy="622" r="7" fill="#d93030"/>
+<polygon points="736.0,616 746.0,622 736.0,628" fill="#777"/>
+<circle cx="772" cy="622" r="20" fill="#2f9e44" opacity="0.25"/>
+<rect x="760" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="772" cy="622" r="7" fill="#2f9e44"/>
+<polygon points="798.0,616 808.0,622 798.0,628" fill="#777"/>
+<circle cx="834" cy="622" r="20" fill="#f2c600" opacity="0.25"/>
+<rect x="822" y="610" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="834" cy="622" r="7" fill="#f2c600"/>
+<rect x="400.35" y="662" width="455.3" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="628.0" y="676" class="label">LED strip (NeoPixel / WS2812): the arrows point away from DIN</text>
+<rect x="30" y="400" width="160" height="80" rx="10" fill="#eee" stroke="#999"/>
+<text x="110" y="426" class="label">5 V supply</text>
+<text x="110" y="444" class="tiny2">USB, 2 A or more</text>
+<rect x="61" y="471" width="18" height="18" fill="#d9a441"/>
+<text x="70" y="464" class="tiny2">5V</text>
+<rect x="141" y="471" width="18" height="18" fill="#d9a441"/>
+<text x="150" y="464" class="tiny2">GND</text>
+<path d="M266.0,348 C266.0,449.0 480,449.0 480,550" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M266.0,348 C266.0,449.0 480,449.0 480,550" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<path d="M257.0,382 L259.0,342 L266.0,336 L273.0,342 L275.0,382 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
+<line x1="266.0" y1="338" x2="266.0" y2="378" stroke="#222" stroke-width="1.5"/>
+<path d="M471,516 L473,556 L480,562 L487,556 L489,516 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
+<line x1="480" y1="560" x2="480" y2="520" stroke="#222" stroke-width="1.5"/>
+<path d="M634.0,348 C634.0,449.0 560,449.0 560,550" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M634.0,348 C634.0,449.0 560,449.0 560,550" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<path d="M625.0,382 L627.0,342 L634.0,336 L641.0,342 L643.0,382 Z" fill="#222222" stroke="#222" stroke-width="2"/>
+<line x1="634.0" y1="338" x2="634.0" y2="378" stroke="#222" stroke-width="1.5"/>
+<path d="M551,516 L553,556 L560,562 L567,556 L569,516 Z" fill="#222222" stroke="#222" stroke-width="2"/>
+<line x1="560" y1="560" x2="560" y2="520" stroke="#222" stroke-width="1.5"/>
+<path d="M70,480 C70,515.0 400,515.0 400,550" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M70,480 C70,515.0 400,515.0 400,550" fill="none" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
+<rect x="64" y="474" width="12" height="12" rx="2" fill="#222"/>
+<rect x="394" y="544" width="12" height="12" rx="2" fill="#222"/>
+<path d="M150,480 C150,515.0 560,515.0 560,550" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M150,480 C150,515.0 560,515.0 560,550" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<rect x="144" y="474" width="12" height="12" rx="2" fill="#222"/>
+<rect x="554" y="544" width="12" height="12" rx="2" fill="#222"/>
+<text x="72" y="740" class="head left">The wires</text>
+<line x1="72" y1="761" x2="106" y2="761" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="761" x2="106" y2="761" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="766" class="note left">Pin 0 to the strip's DIN (data in).</text>
+<line x1="72" y1="787" x2="106" y2="787" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="787" x2="106" y2="787" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="792" class="note left">GND: the micro:bit's GND and the power supply's GND both go to the strip's GND.</text>
+<line x1="72" y1="813" x2="106" y2="813" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="813" x2="106" y2="813" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="818" class="note left">The power supply's 5 V to the strip's 5 V. Only the strip: never the micro:bit!</text>
+<text x="122" y="838" class="note left">A 5 V USB supply only (a phone charger, 2 A or more, or a power bank). Not 9 V, not 12 V.</text>
+<text x="122" y="858" class="note left">Read the labels printed on your strip, not the wire colours: they change between makers.</text>
+<polygon points="89,864 106,888 72,888" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
+<text x="89" y="885" class="tiny">!</text>
+<text x="122" y="884" class="note left warn">Never connect a 5 V supply to the micro:bit: 5 V will break it.</text>
+</svg>

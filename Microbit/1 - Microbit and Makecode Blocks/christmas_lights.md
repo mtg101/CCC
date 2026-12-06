@@ -1,17 +1,17 @@
-# At-home project: micro:bit tree lights
+# Week 6 and at home: micro:bit tree lights
 Back to the [student page](students.md) · MakeCode: https://makecode.microbit.org/
 
-Got a micro:bit as a present? Use it to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
+In Week 6 you try this at club, on a short piece of strip connected with crocodile clips. Got a micro:bit as a present? Use it at home to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
 
 The lights are a **NeoPixel strip** (the chip on each light is called a **WS2812**). Unlike the LEDs in Week 6, every light on the strip has its own tiny chip, so **one pin** can control the colour of **every light separately**. Light 0 is the one nearest the wire, then 1, 2, 3...
 
 You can do all of this in the **simulator** first, with no strip at all. MakeCode draws the strip for you.
 
 ## Ask a grown-up to read this bit with you
-This project uses a proper power supply for the lights, so do the wiring together.
+A short piece of strip can run from the micro:bit itself. A longer strip needs its own power supply, so do the wiring together.
 
 - **Never plug the strip into the mains directly.** Only use a **5 V** USB plug or USB power bank. Not 9 V, not 12 V.
-- **Never connect the strip's 5 V wire to the micro:bit.** The micro:bit runs on 3 V and 5 V will break it. The micro:bit gets its own power from its USB cable or battery pack.
+- **Never connect a 5 V supply to the micro:bit**, or the 5 V wire of a strip that has its own power. The micro:bit runs on 3 V and 5 V will break it. The micro:bit gets its own power from its USB cable or battery pack.
 - Do all the wiring with the power **unplugged**. Plug in last.
 - LED strips stay cool, but still **switch them off** when you go to bed or leave the house, keep wires off the floor where people (and pets) trip on them, and keep everything away from the water in a real tree's stand.
 - **Flashing lights:** some people are affected by fast flashing. Keep whole-strip flashes slower than about 3 a second (a **pause** of 300 ms or more), and warn people before you show off a strobe mode.
@@ -22,24 +22,37 @@ This project uses a proper power supply for the lights, so do the wiring togethe
 |---|---|
 | A micro:bit + USB cable or battery pack | V1 or V2 both work. See [V1 or V2?](#v1-or-v2-and-long-strips) |
 | A **WS2812B / NeoPixel strip**, **5 V** | 30 to 60 lights is a good size for a small tree. Strips that come with a USB plug for power are the easiest. Make sure it says **5 V** and **WS2812** (or WS2812B / NeoPixel / ZIP LEDs). 12 V strips won't work. |
-| A **5 V** power supply | A USB phone charger (2 A or more) or a USB power bank. |
+| A **5 V** power supply, for more than about 10 lights | A USB phone charger (2 A or more) or a USB power bank. A short piece (up to about 10 lights) can run from the micro:bit instead. |
 | 3 crocodile clip leads, or an **edge-connector breakout** | Croc clips are fine to start. A breakout board is neater for something that stays up for weeks. |
 | Optional: a 330 Ω resistor | In the data wire, it protects the first light. Many strips work without one. |
 
 Kitronik and The Pi Hut sell strips and breakouts made for the micro:bit (links on the [student page](students.md#want-to-keep-going-at-home)). Tiny boards like a Kitronik **ZIP Stick** (5 lights) are made to run straight off the micro:bit with no extra power: a great way to try the code before you buy a long strip.
 
 ## Wiring it up
-A strip has three wires or pads. **Read the labels printed on the strip**, not the wire colours, because colours change between makers:
+A strip has three wires or pads: **5V** (or +, VCC: power), **DIN** (or DI, Data In: where your code talks to the lights) and **GND** (or −). **Read the labels printed on the strip**, not the wire colours, because colours change between makers.
 
-| Strip label | Goes to | Why |
-|---|---|---|
-| **5V** (or +, VCC) | The **5 V power supply** | Power for the lights. Never the micro:bit! |
-| **GND** (or −) | The power supply's GND **and** the micro:bit's **GND** pin | Both need to share a "ground" or the data won't make sense. This is the step people forget. |
-| **DIN** (or DI, Data In) | micro:bit pin **0** | This is where your code talks to the lights. |
+- **DIN always goes to micro:bit pin 0.**
+- **The strip's GND always goes to the micro:bit's GND**, so they share a "ground". This is the step people forget.
+- The strip has little **arrows** printed on it. Connect to the end where the arrows point **away** from you (the **DIN** end). If you wire the wrong end, nothing lights.
 
-The strip has little **arrows** printed on it. Connect to the end where the arrows point **away** from you (the **DIN** end). If you wire the wrong end, nothing lights.
+Where the power comes from depends on how many lights you have.
 
-If your strip has a USB plug for power, the 5 V and GND are already sorted: you only need two croc clips, **DIN → pin 0** and the strip's **GND → micro:bit GND**.
+### A short piece (up to about 10 lights): power from the micro:bit
+The easiest and safest way, and what we do at club. The micro:bit's **3V** pin powers the lights, so there's no extra power supply. The lights run fine on 3 V, just a little dimmer. Keep the **brightness at 40 or less**, and use a **micro:bit V2** (a V1 gives less power: keep to about 5 lights).
+
+![Wiring diagram: crocodile clips from micro:bit pin 0 to the strip's DIN, from 3V to the strip's 5V, and from GND to the strip's GND.](diagrams/xmas_microbit_power.png)
+
+If the micro:bit keeps restarting, or acts strangely when the lights come on, the lights want more power than it can give: fewer lights, lower brightness, or a 5 V supply.
+
+### A strip with a USB plug
+The 5 V and GND are already sorted by the plug: you only need two croc clips, **DIN → pin 0** and the strip's **GND → micro:bit GND**.
+
+![Wiring diagram: a strip with its own USB plug. Crocodile clips from micro:bit pin 0 to the strip's DIN and from GND to the strip's GND.](diagrams/xmas_usb_strip.png)
+
+### A strip with its own 5 V supply
+The supply's **5 V** goes to the strip's 5V, and **only** the strip. Its **GND** goes to the strip's GND, which is also clipped to the micro:bit's GND.
+
+![Wiring diagram: crocodile clips from micro:bit pin 0 to the strip's DIN and from GND to the strip's GND. A 5 V supply's 5V and GND go to the strip's 5V and GND.](diagrams/xmas_own_power.png)
 
 ## Step 1: Light it up
 1. In MakeCode, click **Extensions** (under the blocks list, or in the ⚙ menu) and search **neopixel**. Add it. A new **Neopixel** drawer appears.
@@ -147,14 +160,15 @@ while True:
 (Brightness is done by keeping the numbers small: 60 out of 255 is plenty.)
 
 ## V1 or V2, and long strips
-- **Both work.** The micro:bit only sends the data. The lights get their power from the 5 V supply, so a long strip doesn't drain the micro:bit.
+- **Both work.** With a 5 V supply, the micro:bit only sends the data, so a long strip doesn't drain it.
+- **Powered from the micro:bit's 3V pin:** a V2 can give enough power for about 10 lights at brightness 40, a V1 only about 5. That's fine on USB or the battery pack, but batteries run down faster.
 - **Memory:** your program keeps 3 numbers (red, green, blue) for every light. A V1 has much less memory than a V2, so on a V1 keep strips to about **150 lights** or fewer, especially in MicroPython, which needs more memory for itself. A V2 happily runs several hundred.
 - **Speed:** the more lights, the longer each **strip show** takes, so patterns on very long strips go slower. Shorten your **pause** to make up for it.
 - **Power:** each light can use up to 60 mA at full white. 60 lights at full brightness could need over 3 A, more than most USB plugs give. At brightness 40 it's a small fraction of that. If the far end of a long strip looks orange or dim, turn the brightness down.
 - **V2 and sound:** a V2 also sends sound out of pin 0. If you add music and the lights go crazy, add **set audio pin enabled false** in **on start**, or move the strip to pin 1 or 2.
 
 ## Not working?
-- Nothing lights at all: is the croc clip on the **DIN** end (arrows pointing away)? Is the micro:bit **GND** joined to the strip **GND**? Is the power plugged in?
+- Nothing lights at all: is the croc clip on the **DIN** end (arrows pointing away)? Is the micro:bit **GND** joined to the strip **GND**? Is the power plugged in (or, for a short piece, is the micro:bit's **3V** clipped to the strip's 5V)?
 - Only the first light works, or random flickering: check the GND connection again, then try a 330 Ω resistor between pin 0 and DIN, and keep the data wire short.
 - Wrong colours: try a different format in the **set strip** block (RGB (GRB format), RGB (RGB format), RGB+W).
 - Works in the simulator but not for real: did you actually **download** it? And is the number of lights in **set strip** the same as on your strip?

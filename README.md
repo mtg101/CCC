@@ -18,9 +18,9 @@ Having learned from trying to script all the classes, we know generic classes li
 # [Microbit](Microbit/README.md)
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python (and JS), so it's a cool way to transition from blocks to text coding. 
 
-**Work in progress:** both courses are first drafts, not yet refined or tried in class. Where they've got to: [PLAN.md](PLAN.md).
+**Blocks to Python is still a work in progress:** a first draft, not yet tried in class. Where both courses have got to: [PLAN.md](PLAN.md).
 
-- [1 - Microbit and MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, breadboard traffic lights). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) · [Shopping list (draft)](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)
+- [1 - Microbit and MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, breadboard traffic lights and NeoPixel tree lights). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) · [Shopping list (draft)](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)
 - [2 - Microbit Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): 6-week follow-on that builds on the Blocks students already know, using MakeCode's Blocks/Python flip to move them gradually into typing Python, ending in real MicroPython.
 
 # Other Courses

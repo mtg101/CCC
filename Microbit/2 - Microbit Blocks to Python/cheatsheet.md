@@ -50,6 +50,20 @@ Changing a variable inside a Python `def`? Put `global score` as the first line 
 | play tone 262 Hz for 300 ms | `music.play_tone(262, 300)` | `music.playTone(262, 300)` |
 | digital write pin P0 to 1 | `pins.digital_write_pin(DigitalPin.P0, 1)` | `pins.digitalWritePin(DigitalPin.P0, 1)` |
 
+## The OLED screen (kit track)
+Add the **SSD1306_OLED** extension first (**Extensions**, search **oled**).
+
+| Block | Python | JavaScript |
+|---|---|---|
+| initialize OLED with width 128 height 64 | `OLED.init(128, 64)` | `OLED.init(128, 64)` |
+| show string "Hi" | `OLED.write_string_new_line("Hi")` | `OLED.writeStringNewLine("Hi")` |
+| show number 5 | `OLED.write_num_new_line(5)` | `OLED.writeNumNewLine(5)` |
+| clear OLED display | `OLED.clear()` | `OLED.clear()` |
+| draw circle at x 64 y 32 radius 20 | `OLED.draw_circle(64, 32, 20)` | `OLED.drawCircle(64, 32, 20)` |
+| draw rectangle | `OLED.draw_rectangle(10, 10, 50, 40)` | `OLED.drawRectangle(10, 10, 50, 40)` |
+
+The screen is 128 dots across (x 0 to 127) and 64 down (y 0 to 63).
+
 ## Radio
 | Block | Python | JavaScript |
 |---|---|---|
@@ -84,5 +98,7 @@ Same ideas, different names. Always start with `from microbit import *`.
 | tune | `music.play_tone(262, 300)` | `import music` then `music.pitch(262, 300)` |
 | pin on | `pins.digital_write_pin(DigitalPin.P0, 1)` | `pin0.write_digital(1)` |
 | radio | `radio.set_group(7)`, `radio.send_string("hi")` | `import radio`, `radio.on()`, `radio.config(group=7)`, `radio.send("hi")`, `radio.receive()` |
+
+**The OLED screen in MicroPython:** add Kitronik's `ssd1306.py` and `ssd1306_text.py` to your project, then `from ssd1306 import initialize, clear_oled`, `from ssd1306_text import add_text`, and `add_text(0, 0, "Hi")` (12 columns, 5 rows).
 
 More: https://microbit-micropython.readthedocs.io/

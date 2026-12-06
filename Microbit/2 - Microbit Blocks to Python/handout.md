@@ -23,10 +23,12 @@ Two handy tricks:
 3. **Stretch**: more ideas, in class or at home
 
 ## The weeks
+If your class has the breadboard kit, you'll also wire up a small **OLED screen** in Week 1 and use it every week: it shows whole words, numbers and drawings. No kit? Everything works on the micro:bit's own screen too.
+
 1. **Same Code, Three Languages**: a shake dice in blocks, then see it in Python and JavaScript
 2. **Typing Is Coding**: a name badge written in Python, and a bug hunt
 3. **Keeping Score**: a step counter and a thermometer with opinions
-4. **Loops Save Typing**: LED animations, tunes, and maybe traffic lights
+4. **Loops Save Typing**: animations and drawings, tunes, and traffic lights
 5. **Talking Micro:bits**: send radio messages to a partner
 6. **Real Python**: the dice again, in the same Python grown-up programmers use
 
@@ -35,7 +37,8 @@ Tell us what you're trying to do and what's happening instead, like "I pressed A
 
 ## Keep going at home
 You don't need an account for either editor.
-- In MakeCode, click **Share** for a link, or **Download** to save the file. Email it to your family so you can open it at home.
+- In MakeCode, click **Share** for a short link, and copy it onto a piece of paper to take home. Open it at home to carry on.
+- Week 6's Python is short: copy it onto paper, or ask your family to take a photo of the screen when they pick you up.
 - You don't need your own micro:bit: both editors have a simulator.
 - Want one? https://kitronik.co.uk/collections/coding/microbit-and-accessories/bbc-microbit or https://thepihut.com/collections/micro-bit-kits-bundles
 - More projects: https://makecode.microbit.org/ and https://microbit.org/projects/make-it-code-it/

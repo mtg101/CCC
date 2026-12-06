@@ -1,42 +1,55 @@
 # Shopping list (BOM): Intro to micro:bit
-> **DRAFT.** Don't order yet. Finalise this once the 6-week plan is agreed (see [PLAN.md](../../PLAN.md)). The plan decides whether we need breakouts and NeoPixel strips at all, and whether it's one kit per student or per pair.
+> **DRAFT.** Don't order yet. Finalise this once the 6-week plan is agreed (see [PLAN.md](../../PLAN.md)). The plan decides whether it's one kit per student or per pair.
 
 Back to the [course plan](README.md) · What each week uses in class: [KIT.md](KIT.md)
 
 **How this fits with KIT.md:** KIT.md says what goes on the tables each week. This page is only what we still need to **buy**, with quantities and costs. When the plan is agreed, update both so they match.
 
 ## Assumptions
-- A class of **12**, plus **2 spare kits** (things break, go missing, or a 13th kid turns up). So **14 kits** if it's one each, or **7** (6 pairs + 1 spare) if it's pairs.
-- **Already in the cupboard, not on this list:** micro:bits, battery packs, USB cables. The micro:bits are all V2 (checked). (Still to do: count them, and test the cables are data cables. See KIT.md.)
-- Budget matters. Prices are from The Pi Hut where we know them, otherwise a rough guess marked **~**. Check before ordering.
+- **Reusable with the club's Raspberry Pi Picos:** apart from the micro:bit breakouts, everything here (breadboards, LEDs, resistors, buttons, jumper wires, crocodile clips, LED strips) works with a Pico too. Like the micro:bit, the Pico runs at 3.3 V, so the same resistors are right.
+- A class of **12**, plus **2 spare kits** (things break, go missing, or a 13th student turns up). So **14 kits** if it's one each, or **7** (6 pairs + 1 spare) if it's pairs.
+- **Already in the cupboard, not on this list:** micro:bits, battery packs, USB cables, and storage boxes like the ones the micro:bits are kept in (for the kits too, with small pots or bags for the loose parts). The micro:bits are all V2 (checked). (Still to do: count them, and test the cables are data cables. See KIT.md.)
+- Budget matters. Prices are **inc VAT**, from Kitronik where we've picked a product (so it can all be one order), otherwise a rough guess marked **~**. Check before ordering.
 
 ## Candidate kit
 | Item | Per kit | 14 kits (each) | 7 kits (pairs) | Price | Notes |
 |---|---|---|---|---|---|
-| **4tronix Bit:170** breadboard + breakout | 1 | 14 = **£88.20** | 7 = **£44.10** | £6.30 each (The Pi Hut) | Plug the micro:bit straight in: unlocks more pins and replaces croc-to-pin leads. **Headers need soldering**, so that's helper prep (check they're included). |
-| Male pin headers | - | if not included | if not included | ~£2–3 a pack | Only if the Bit:170 doesn't come with them. |
-| Male-to-male jumper wires | ~8 | 1–2 packs | 1 pack | ~£3–5 a pack | |
-| 5 mm LEDs: red, yellow/amber, green | 2 of each | 1 mixed pack | 1 mixed pack | ~£3–5 for 100+ | They go missing and get bent. Buy plenty. |
-| Resistors: 220 Ω (LEDs) and 470 Ω (strip data line) | 6 × 220 Ω, 1 × 470 Ω | 1 mixed pack | 1 mixed pack | ~£3–5 | A mixed pack covers both values (and 100–330 Ω all work for LEDs at 3 V). |
-| Push buttons (6 mm tactile, breadboard-friendly) | 2 | 1 pack | 1 pack | ~£2–4 a pack | Only if the plan has a button week. |
-| **WS2812 strip**, 1 m, 30 LEDs | ⅓ or ½ a strip | 5 strips = **£37.50** (cut in 3) | 3 strips = **£22.50** (cut in 3) | ~£7.50 each (The Pi Hut) | Cut each strip into 2–3 pieces (10–15 LEDs). Cut on the marked copper pads. Only if NeoPixels are in the plan. |
-| **3-pin LED strip-to-wire clips, 10 mm** | 1 | 15 | 9 | check | [The Pi Hut](https://thepihut.com/products/3-pin-led-strip-connectors-strip-to-wire-10mm). Gives each cut piece wires without soldering. Check the wire ends push into the breadboard; if not, add jumpers. |
-| 470 Ω resistor in the strip data line | 1 | (in mixed pack) | (in mixed pack) | - | Protects the first LED. Goes between the micro:bit pin and DIN. |
-| Small pots or bags | 1 | 14 | 7 | ~£0 (reuse) | Keeps the small bits off the floor. |
+| [**Kitronik 5609 prototyping system**](https://kitronik.co.uk/products/5609-prototyping-system-for-the-bbc-microbit) | 1 | 14 = **£193.20** | 7 = **£107.10** | £15.30 each, £13.80 each for 10+, £12.60 for 50+ (Kitronik, inc VAT) | The preferred breadboard: an edge-connector breakout and a half-size breadboard on one base, so the micro:bit lies flat. Nothing to solder. Replaces separate breadboards. **Comes with 10 male-to-male and 10 male-to-female jumper wires.** Pins 19 and 20 have no header (not needed for traffic lights). |
+| Spare jumper wires, Kitronik 20 cm: [male-to-male](https://kitronik.co.uk/products/jumper-wires-premium-mm) and [male-to-female](https://kitronik.co.uk/products/jumper-wires-premium-mf) | - | 2 packs of 40 of each = **£12** | 2 packs of 40 of each = **£12** | £3 a pack of 40 | Spares: each 5609 already comes with 10 of each, and the traffic lights use 4. They're cheap and always useful, so 160 extra. 20 cm is Kitronik's only length. |
+| 5 mm diffused LEDs, Kitronik [red 3504](https://kitronik.co.uk/products/3504-red-5mm-diffused-led-275mcd), [yellow 3506](https://kitronik.co.uk/products/3506-yellow-5mm-diffused-led-125mcd), [green 3505](https://kitronik.co.uk/products/3505-green-5mm-diffused-led-35mcd) | 2 of each | 100 of each = **£18** | 50 of each = **£10.50** | Sold singly: 7p each for 10+, 6p for 100+ | They go missing and get bent: buy plenty. No built-in resistor. **The green is much dimmer** (35 mCd, against 275 red and 125 yellow): try one before ordering 100. |
+| [**Kitronik 2302 resistor kit**](https://kitronik.co.uk/products/2302-resistor-kit): 220 Ω (LEDs) and 470 Ω (strip data line) | 6 × 220 Ω, 1 × 470 Ω | 1 kit = **£22.80** | 1 kit = **£22.80** | £22.80 | 31 values from 10 Ω to 1 MΩ (the E6 series: 10, 15, 22, 33, 47, 68 in each tenfold range), 50 of each. Far more than we need, but it covers every value and lasts for later courses. 100–330 Ω all work for LEDs at 3 V. |
+| [Kitronik 3414 tactile switches](https://kitronik.co.uk/products/3414-6mm-pcb-mount-tactile-switch-95mm-height), 6 mm, 9.5 mm tall, pack of 25 | 2 | 2 packs = **£5.40** | 1 pack = **£2.70** | £2.70 a pack | Tall, so easy to press. 4 legs: they sit across the breadboard's middle gap (the page doesn't say so: check one, the legs may need straightening). |
+| [**WS2812 strip**, 1 m, 30 LEDs](https://thepihut.com/products/flexible-rgb-led-strip-neopixel-ws2812-sk6812-compatible-30-led-metre?variant=40999911096515) | ⅓ or ½ a strip | 5 strips = **£37.50** (cut in 3) | 3 strips = **£22.50** (cut in 3) | £7.50 each (The Pi Hut) | Cut each strip into 2–3 pieces (10–15 LEDs). Cut on the marked copper pads. For Week 6's tree lights. |
+| [**3-pin LED strip-to-wire clips, 10 mm**](https://thepihut.com/products/3-pin-led-strip-connectors-strip-to-wire-10mm?variant=41767691223235), pack of 5 | 1 | 15 = 3 packs = **£9** | 9 = 2 packs = **£6** | £3 a pack (The Pi Hut) | Gives each cut piece wires without soldering. Check the crocodile clips grip the wire ends. |
+| [Kitronik 2484 crocodile leads](https://kitronik.co.uk/products/2484-crocodile-leads-10pk-alligator-clips-with-100mm-leads), 100 mm, pack of 10 in 5 colours | 4 | 6 packs = **£19.44** | 3 packs = **£9.72** | £3.24 a pack (£3.00 for 10+) | Short, so they don't tangle on the table. If 100 mm is too short to reach the strip, the [150 mm pack (2485)](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads) is £3.60. 3 for a strip piece (data, GND, power), so no breadboard needed for it, plus one spare. Generally useful kit for later courses too. Check the cupboard first. |
 
-**Rough total:** about **£150–170** for 14 kits (each) or **£90–110** for 7 kits (pairs), if we buy everything above. Drop the strips and clips and it's about £45 less (14 kits) or £30 less (7 kits). The clip price isn't known yet, so these are guesses.
+**Rough total:** about **£320** for 14 kits (each) or **£200** for 7 kits (pairs), including about £5 postage for The Pi Hut. Kitronik delivers free on orders of £60 or more (inc VAT), and this order is well over that.
 
 ## Things that would come off the list
-- If we use the Bit:170: KIT.md's **croc-to-male jumper leads** (24) and **half-size breadboards** (6) aren't needed. Keep a few croc clips for Week 6 Step 1 (the quick win).
-- If NeoPixels stay an at-home project ([christmas_lights.md](christmas_lights.md)) rather than a class session: drop the strips, clips and 470 Ω resistors. Maybe buy one strip for a helper demo.
-- If there's no button week: drop the buttons (the micro:bit's own A and B do a lot).
+- With the 5609 we don't need separate breadboards: the traffic lights, Step 1 included, go on its breadboard.
+
+## OLED screens for the Blocks to Python kit track
+For the [Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md) course's kit track, which uses a small screen on each kit's breadboard from Week 1. Not part of the order above: a separate order, before that course starts. Wiring diagram: [diagrams/oled.png](diagrams/oled.png).
+
+| Item | Per kit | 14 kits (each) | 7 kits (pairs) | Price | Notes |
+|---|---|---|---|---|---|
+| [**0.96" OLED display, 128×64, I2C**](https://thepihut.com/products/0-96-oled-display-module-128x64) (SSD1306) | 1 | 14 = **£56** | 7 = **£28** | £4 each (The Pi Hut: check, the site blocked our search, so the price and stock aren't confirmed) | Pins come soldered on, so it pushes straight into the breadboard. 4 pins: VCC (to the breakout's 3V), GND (0V), SCL (pin 19), SDA (pin 20). **The pin order varies between makers: read the labels on the ones that arrive.** Swapping VCC and GND can break the screen. |
+| [Break-away male pin headers, 0.1", 36 pins, pack of 10](https://thepihut.com/products/break-away-0-1-36-pin-strip-male-header-black-10-pack) | 2 pins | 1 pack = **£3.50** | 1 pack = **£3.50** | £3.50 (The Pi Hut: check) | The 5609's breakout has no header on pins 19 and 20 (the I2C pins the screen needs), just solder pads with holes. Break off 2 pins for each breakout and solder them on: helper prep, 2 joints a board. One strip does 18 boards. |
+| Jumper wires | 4 | (in the kits) | (in the kits) | - | Male-to-female, from the breakout's 3V, 0V, 19 and 20 to the screen's line of holes. Each 5609 comes with 10. |
+
+**Rough total:** about **£65** for 14 kits or **£37** for 7 kits, with about £5 postage for the one Pi Hut order.
+
+- **Software:** in MakeCode, the **SSD1306_OLED** extension (https://makecode.microbit.org/pkg/tinkertanker/pxt-oled-ssd1306); Kitronik's own OLED extension should also work. MakeCode's Python view shows extension blocks as Python too (not tested yet). For real MicroPython on https://python.microbit.org/, add Kitronik's `ssd1306.py` files to the project (https://github.com/KitronikLtd/micropython-microbit-kitronik-oled).
+- **No-kit version:** the course's micro:bit only track.
+- **The no-soldering alternative**, which isn't a breadboard project: Kitronik's [:VIEW Graphics128](https://kitronik.co.uk/products/56115-kitronik-view-graphics128-oled-display-128x64-for-bbc-micro-bit), a screen with its own edge connector the micro:bit plugs into instead of the breakout. £13.80 each for 10+ (£15 for fewer), so about £195 for 14.
+- **Check before ordering:** buy one screen first, solder pins 19 and 20 on Russell's 5609, and run through the checks in [PLAN.md](../../PLAN.md#microbit-2-blocks-to-python).
 
 ## Russell's Kitronik 5609 prototyping system
-We already have one. Use it as the **helper demo board** on the projector, and to try the Week 6 build (and a strip piece) before ordering the rest. If it turns out much easier for kids than the Bit:170 in that test, compare prices before ordering 14 Bit:170s.
+We already have one. Use it as the **helper demo board**, and to try the Week 6 build (and a strip piece) before ordering the rest. If budget is tight, the 4tronix Bit:170 (about £6.30, The Pi Hut) is the cheaper option, but its headers need soldering and the micro:bit stands up rather than lying flat.
 
 ## Check before ordering
-- [ ] 6-week plan agreed: each or pairs? breakouts? NeoPixels in class? button week?
-- [ ] Cupboard count done (micro:bits, battery packs, cables, croc clips, any leftover LEDs and resistors).
-- [ ] Buy **one** Bit:170 and **one** strip first: check the headers, check a 10-LED piece runs from the micro:bit's own power at low brightness (brightness 40 or less, like christmas_lights.md), and check the clip wires fit the breadboard.
+- [ ] 6-week plan agreed: each or pairs? What the buttons are used for?
+- [ ] Cupboard count done (micro:bits, battery packs, cables, crocodile clips, any leftover LEDs, resistors, buttons and jumper wires).
+- [ ] Buy **one** strip first: check a 10-LED piece runs from the micro:bit's own power at low brightness (brightness 40 or less, like christmas_lights.md), and check the clip wires fit the 5609's breadboard.
 - [ ] Prices still right, and postage included.
 - [ ] Then update KIT.md to match this list.

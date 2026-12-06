@@ -1,0 +1,803 @@
+"""Draw the wiring diagrams for the micro:bit course: an SVG, plus a PNG made from it, for each one.
+
+    python tools/draw_wiring.py
+
+writes, in diagrams/:
+    traffic_1_one_led       Week 6 Step 1: one LED on the breakout's breadboard
+    traffic_2_breadboard    Week 6 Step 2: red, amber and green LEDs on a breadboard
+    xmas_usb_strip          Tree lights: a strip with its own USB plug (two clips)
+    xmas_own_power          Tree lights: a strip with a separate 5 V supply
+    oled                    Blocks to Python, kit track: an I2C OLED screen on the breadboard
+
+Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
+few lines, and git shows exactly what changed. Based on tools/draw_breadboard.py in the first_microbit_breadboard
+project. The traffic lights use the Kitronik 5609 breakout and breadboard; the tree lights (an at-home project)
+clip straight onto the micro:bit's big pins (0, 1, 2, 3V, GND), with no breakout board.
+
+How to say where things go:
+    "j12"        breadboard hole: row letter (a-j) then column number (1-30)
+    "top-12"     the top power rail's minus row, under column 12 ("top+12" the plus row; "bot-" / "bot+" the
+                 bottom rail). Rail holes come in groups of five, so columns 6, 12, 18, 24 and 30 have none.
+    "0", "GND"   one of the micro:bit's big pins: "0", "1", "2", "3V", "GND"
+    (x, y)       a point in the picture, for parts that aren't on a breadboard
+
+The PNG is made by Edge or Chrome in headless mode (no window). Plain Python 3, nothing to install.
+"""
+
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+# ---------------------------------------------------------------------------------------------------------------
+# The circuits. Change these to change the pictures.
+# ---------------------------------------------------------------------------------------------------------------
+
+# Week 6 Step 1: just the red LED, in the same holes it has in Step 2, so Step 2 only adds amber and green.
+TRAFFIC_1 = {
+    "title": "Step 1: blink one LED",
+    "breadboard": True,
+    "breakout": True,
+    "leds": [
+        # anode = the long leg (+), cathode = the short leg (-), on the flat side of the LED.
+        {"anode": "h3", "cathode": "h4", "colour": "red", "label": "red"},
+    ],
+    "resistors": [
+        {"from": "i4", "to": "top-4"},
+    ],
+    "wires": [
+        {"from": "P0", "to": "j3", "colour": "red", "clip": "none"},
+        {"from": "0V", "to": "top-22", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("red", "Pin 0 to j3. The red LED's long leg (+) is in h3, in the same line of holes."),
+        ("black", "0V (the breakout's name for GND) to the blue − line at the top."),
+        (None, "A resistor from i4 (the LED's short leg's line of holes) up to that − line."),
+        ("LED", "Long leg (+) on the left, towards the pin. Short leg (−), on the flat side, on the right."),
+        (None, "The LED only works one way round. Not lighting? Flip it round."),
+    ],
+    "shaded_note": True,
+}
+
+# Week 6 Step 2: the Kitronik 5609 prototyping system: the micro:bit plugs into its edge connector breakout,
+# with a half-size breadboard beside it. Jumper wires from the breakout's pins to the breadboard.
+TRAFFIC_2 = {
+    "title": "Step 2: three LEDs on the breadboard",
+    "breadboard": True,
+    "breakout": True,
+    "leds": [
+        # anode = the long leg (+), cathode = the short leg (-), on the flat side of the LED.
+        {"anode": "h3", "cathode": "h4", "colour": "red", "label": "red"},
+        {"anode": "h10", "cathode": "h11", "colour": "amber", "label": "amber"},
+        {"anode": "h16", "cathode": "h17", "colour": "green", "label": "green"},
+    ],
+    "resistors": [
+        {"from": "i4", "to": "top-4"},
+        {"from": "i11", "to": "top-11"},
+        {"from": "i17", "to": "top-17"},
+    ],
+    "wires": [
+        {"from": "P0", "to": "j3", "colour": "red", "clip": "none"},
+        {"from": "P1", "to": "j10", "colour": "yellow", "clip": "none"},
+        {"from": "P2", "to": "j16", "colour": "green", "clip": "none"},
+        {"from": "0V", "to": "top-22", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("red", "Pin 0 to j3. The red LED's long leg (+) is in h3, in the same line of holes."),
+        ("yellow", "Pin 1 to j10, for the amber LED (long leg in h10)."),
+        ("green", "Pin 2 to j16, for the green LED (long leg in h16)."),
+        ("black", "0V (the breakout's name for GND) to the blue − line at the top. Each LED's short leg (−)"),
+        (None, "has a resistor from its line of holes up to that − line."),
+        ("LED", "Long leg (+) on the left, towards the pin. Short leg (−), on the flat side, on the right."),
+        (None, "The micro:bit plugs into the Kitronik breakout: short jumper wires, no crocodile clips."),
+    ],
+    "shaded_note": True,
+}
+
+STRIP_LEDS = 8
+
+# Tree lights, a short piece powered by the micro:bit itself, from its 3V pin. No extra power supply.
+XMAS_3V = {
+    "title": "Tree lights: a short strip powered by the micro:bit",
+    "breadboard": False,
+    "strip": {"x": 360, "y": 600, "leds": STRIP_LEDS, "usb": False,
+              "label": "A short piece of LED strip: up to about 10 lights"},
+    "wires": [
+        {"from": "0", "to": "STRIP_DIN", "colour": "green", "clip": "both"},
+        {"from": "3V", "to": "STRIP_5V", "colour": "red", "clip": "both"},
+        {"from": "GND", "to": "STRIP_GND", "colour": "black", "clip": "both"},
+    ],
+    "notes": [
+        ("green", "Pin 0 to the strip's DIN (data in)."),
+        ("red", "The micro:bit's 3V to the strip's 5V (or +). The lights run happily on 3 V, just a bit dimmer."),
+        ("black", "The micro:bit's GND to the strip's GND."),
+        (None, "No extra power supply: the micro:bit's USB cable or battery pack powers the lights too."),
+        (None, "Only for a short piece: up to about 10 lights, at brightness 40 or less."),
+        ("warn", "More lights, or brighter? Use a 5 V supply for the strip instead (the other diagrams)."),
+    ],
+}
+
+# Tree lights, a strip with its own USB plug: power is sorted, so only data and GND come from the micro:bit.
+XMAS_USB = {
+    "title": "Tree lights: a strip with a USB plug",
+    "breadboard": False,
+    "strip": {"x": 360, "y": 600, "leds": STRIP_LEDS, "usb": True},
+    "wires": [
+        {"from": "0", "to": "STRIP_DIN", "colour": "green", "clip": "both"},
+        {"from": "GND", "to": "STRIP_GND", "colour": "black", "clip": "both"},
+    ],
+    "notes": [
+        ("green", "Pin 0 to the strip's DIN (data in). This is where your code talks to the lights."),
+        ("black", "The micro:bit's GND to the strip's GND, so they share a ground. Easy to forget!"),
+        (None, "The strip gets its power from its own USB plug: a phone charger or power bank."),
+        (None, "Read the labels printed on your strip, not the wire colours: they change between makers."),
+        (None, "Use the end where the arrows point away from you (the DIN end)."),
+        ("warn", "Never connect a 5 V supply to the micro:bit: 5 V will break it."),
+    ],
+}
+
+# Tree lights, a strip with three bare wires and a separate 5 V supply.
+XMAS_OWN = {
+    "title": "Tree lights: a strip with its own 5 V supply",
+    "breadboard": False,
+    "strip": {"x": 360, "y": 600, "leds": STRIP_LEDS, "usb": False},
+    "supply": {"x": 30, "y": 400},
+    "wires": [
+        {"from": "0", "to": "STRIP_DIN", "colour": "green", "clip": "both"},
+        {"from": "GND", "to": "STRIP_GND", "colour": "black", "clip": "both"},
+        {"from": "SUPPLY_5V", "to": "STRIP_5V", "colour": "red", "clip": "none"},
+        {"from": "SUPPLY_GND", "to": "STRIP_GND", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("green", "Pin 0 to the strip's DIN (data in)."),
+        ("black", "GND: the micro:bit's GND and the power supply's GND both go to the strip's GND."),
+        ("red", "The power supply's 5 V to the strip's 5 V. Only the strip: never the micro:bit!"),
+        (None, "A 5 V USB supply only (a phone charger, 2 A or more, or a power bank). Not 9 V, not 12 V."),
+        (None, "Read the labels printed on your strip, not the wire colours: they change between makers."),
+        ("warn", "Never connect a 5 V supply to the micro:bit: 5 V will break it."),
+    ],
+}
+
+# Inside a breadboard: no micro:bit, no parts, just which holes are joined.
+BREADBOARD_INSIDE = {
+    "title": "Inside a breadboard: which holes are joined",
+    "microbit": False,
+    "breadboard": True,
+    "demo": True,
+    "wires": [],
+    "notes_head": "How the holes are joined",
+    "notes": [
+        (None, "Every numbered line of five holes is joined inside: f–j in the top half, a–e in the bottom half."),
+        (None, "Two legs in the same line of five are connected, so an LED's two legs go in different lines."),
+        (None, "The long + and − lines along the edges are joined all the way along. We use the − line for GND (0V)."),
+        (None, "Every hole has a name: its letter and its number, like d18."),
+    ],
+}
+
+# Blocks to Python, kit track: a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen
+# lies over the bottom half. Pins 19 (SCL) and 20 (SDA) need headers soldered onto the breakout first.
+OLED = {
+    "title": "The OLED screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": {"pins": ["f24", "f25", "f26", "f27"], "names": ["GND", "VCC", "SCL", "SDA"]},
+    "wires": [
+        {"from": "0V", "to": "j24", "colour": "black", "clip": "none"},
+        {"from": "3V", "to": "j25", "colour": "red", "clip": "none"},
+        {"from": "P19", "to": "j26", "colour": "yellow", "clip": "none"},
+        {"from": "P20", "to": "j27", "colour": "blue", "clip": "none"},
+    ],
+    "notes": [
+        ("black", "0V (the breakout's name for GND) to j24, the screen's GND."),
+        ("red", "3V to j25, the screen's VCC (power)."),
+        ("yellow", "Pin 19 to j26, the screen's SCL (the clock)."),
+        ("blue", "Pin 20 to j27, the screen's SDA (the data)."),
+        ("warn", "Read the labels on your screen: the pin order varies. GND and VCC swapped can break it."),
+        (None, "Pins 19 and 20 need a header soldered onto the breakout first (helper job)."),
+    ],
+    "shaded_note": True,
+}
+
+DIAGRAMS = {
+    "oled": OLED,
+    "breadboard_inside": BREADBOARD_INSIDE,
+    "xmas_microbit_power": XMAS_3V,
+    "traffic_1_one_led": TRAFFIC_1,
+    "traffic_2_breadboard": TRAFFIC_2,
+    "xmas_usb_strip": XMAS_USB,
+    "xmas_own_power": XMAS_OWN,
+}
+
+OUT_DIR = Path(__file__).resolve().parent.parent / "diagrams"
+
+# ---------------------------------------------------------------------------------------------------------------
+# Drawing. You shouldn't need to change anything below to change a circuit.
+# ---------------------------------------------------------------------------------------------------------------
+
+P = 24                      # breadboard hole spacing (0.1 inch) in picture units
+WIDTH = 900
+
+# The micro:bit, front view, edge connector at the bottom.
+MB_W, MB_H = 460, 300
+MB_X = WIDTH / 2 - MB_W / 2
+MB_Y = 70
+MB_BOTTOM = MB_Y + MB_H
+BIG_PINS = ["0", "1", "2", "3V", "GND"]
+PIN_X = {name: WIDTH / 2 + (i - 2) * 92 for i, name in enumerate(BIG_PINS)}
+PIN_Y = MB_BOTTOM - 22      # the hole in each big pin, where a clip bites
+
+BB_X, BB_Y = 72, 540        # breadboard's top-left corner
+COLS = 30
+BB_W = 30 + (COLS - 1) * P + 30
+
+ROW_Y = {}
+_y = BB_Y + 22
+ROW_Y["top-"], ROW_Y["top+"] = _y, _y + P
+_y += P + 46
+for _r in "jihgf":
+    ROW_Y[_r] = _y
+    _y += P
+_y += P                     # the middle gap
+for _r in "edcba":
+    ROW_Y[_r] = _y
+    _y += P
+_y += 46 - P
+ROW_Y["bot-"], ROW_Y["bot+"] = _y, _y + P
+BB_H = ROW_Y["bot+"] + 22 - BB_Y
+
+# The Kitronik breakout's pins, left to right, as printed on the board (the 5609 has the v1.2 breakout).
+# None = a gap. Pins 19 and 20 have no header fitted on the 5609.
+HEADER = ["3", "0", "4", "5", "6", "7", "1", "8", "9", "10", "11", "12", "2", "13", "14", "15", "16",
+          "3V", "0V", "0V", None, None, "19", "20"]
+HDR_X0 = BB_X + BB_W / 2 - (len(HEADER) - 1) * P / 2
+HDR_Y = BB_Y - 120
+
+COLOURS = {
+    "purple": "#7b4fc9", "white": "#f4f4f4", "grey": "#a9a9a9", "black": "#222222", "red": "#d93030",
+    "green": "#2f9e44", "blue": "#2f6fd9", "yellow": "#f2c600", "orange": "#f08c00", "amber": "#f59f00",
+}
+LED_DARK = {"red": "#8a1010", "amber": "#a86400", "green": "#1d6b2c"}
+
+# A resistor: 220 Ω (red red brown gold) is what the starter packs have most of.
+BANDS = ["#d02020", "#d02020", "#7a4a21", "#c9a227"]
+
+STRIP_PITCH = 62            # between lights on the strip
+STRIP_PADS = [("5V", "STRIP_5V"), ("DIN", "STRIP_DIN"), ("GND", "STRIP_GND")]   # along the top edge, from the end
+PAD_GAP = 80
+
+
+def col_x(col):
+    return BB_X + 30 + (col - 1) * P
+
+
+def has_rail_hole(col):
+    return col % 6 != 0
+
+
+def where(spot, circuit):
+    """Turn a spot ("j12", "top-5", "GND", "LED0+", "STRIP_DIN", (x, y)...) into (x, y)."""
+    if isinstance(spot, tuple):
+        return spot
+    hdr = spot[1:] if spot.startswith("P") and spot[1:].isdigit() else spot
+    if circuit.get("breakout") and hdr in HEADER:
+        return HDR_X0 + HEADER.index(hdr) * P, HDR_Y     # with a breakout, "3V" means its header pin
+    if spot in PIN_X:
+        return PIN_X[spot], PIN_Y
+    if hdr in HEADER:
+        return HDR_X0 + HEADER.index(hdr) * P, HDR_Y
+    if spot[:4] in ("top-", "top+", "bot-", "bot+"):
+        col = int(spot[4:])
+        if not has_rail_hole(col):
+            sys.exit(f"{spot}: there's no rail hole under column {col}")
+        return col_x(col), ROW_Y[spot[:4]]
+    if spot[0] in "abcdefghij" and spot[1:].isdigit():
+        return col_x(int(spot[1:])), ROW_Y[spot[0]]
+    if spot.startswith("LED"):
+        led = circuit["free_leds"][int(spot[3])]
+        x, y = led["at"]
+        if spot.endswith("+"):
+            return x - 10, y + 120         # the bottom of the long leg
+        return x + 10, y + 190             # the far end of the resistor
+    if spot.startswith("STRIP_"):
+        st = circuit["strip"]
+        for k, (_, key) in enumerate(STRIP_PADS):
+            if key == spot:
+                return st["x"] + 40 + k * PAD_GAP, st["y"] - 50
+    if spot.startswith("SUPPLY_"):
+        sx, sy = circuit["supply"]["x"], circuit["supply"]["y"]
+        return (sx + 40, sy + 80) if spot == "SUPPLY_5V" else (sx + 120, sy + 80)
+    sys.exit(f"{spot}: don't know where that is")
+
+
+def label(x, y, text, cls="label", anchor="middle"):
+    """Text on a pale patch, so it reads clearly over the breadboard's holes."""
+    w = len(text) * 7.3 + 10
+    left = {"middle": x - w / 2, "start": x - 4, "end": x - w + 4}[anchor]
+    extra = {"middle": "", "start": " left", "end": " end"}[anchor]
+    return (f'<rect x="{left}" y="{y - 14}" width="{w}" height="19" rx="4" fill="#fff" opacity="0.9"/>'
+            f'<text x="{x}" y="{y}" class="{cls}{extra}">{text}</text>')
+
+
+def svg_microbit(out, circuit):
+    x, y, w, h = MB_X, MB_Y, MB_W, MB_H
+    out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="#1b1b1b"/>')
+    out.append(f'<polygon points="{x},{y + 14} {x + 14},{y} {x + 70},{y} {x},{y + 70}" fill="#2bb5a0"/>')
+    out.append(f'<polygon points="{x + 80},{y} {x + 120},{y} {x + 80},{y + 40}" fill="#2bb5a0"/>')
+    cx = x + w / 2
+    out.append(f'<rect x="{cx - 26}" y="{y + 18}" width="52" height="26" rx="13" fill="none" '
+               f'stroke="#c8a24a" stroke-width="4"/>')
+    for r in range(5):
+        for c in range(5):
+            out.append(f'<rect x="{cx - 64 + c * 32 - 3}" y="{y + 62 + r * 28 - 6}" width="6" height="12" '
+                       f'fill="#d33"/>')
+    for bx, name in ((x + 55, "A"), (x + w - 55, "B")):
+        out.append(f'<rect x="{bx - 18}" y="{y + 100}" width="36" height="36" fill="#999"/>')
+        out.append(f'<circle cx="{bx}" cy="{y + 118}" r="11" fill="#222"/>')
+        out.append(f'<text x="{bx}" y="{y + 162}" class="mb">{name}</text>')
+    # the edge connector: small gold teeth, with the five big pins on top
+    out.append(f'<rect x="{x + 8}" y="{MB_BOTTOM - 48}" width="{w - 16}" height="44" fill="#1b1b1b"/>')
+    for k in range(int((w - 30) / 9)):
+        tx = x + 15 + k * 9
+        out.append(f'<rect x="{tx}" y="{MB_BOTTOM - 16}" width="5" height="16" fill="#c9a227"/>')
+    used = {spot for wire in circuit["wires"] for spot in (wire["from"], wire["to"]) if spot in PIN_X}
+    for name in BIG_PINS:
+        px = PIN_X[name]
+        out.append(f'<rect x="{px - 30}" y="{MB_BOTTOM - 48}" width="60" height="48" rx="4" fill="#d9ac3a" '
+                   f'stroke="#9c7a1e"/>')
+        out.append(f'<circle cx="{px}" cy="{PIN_Y}" r="9" fill="#1b1b1b"/>')
+        out.append(f'<rect x="{px - 24}" y="{MB_BOTTOM - 76}" width="48" height="22" rx="4" fill="#1b1b1b"/>')
+        out.append(f'<text x="{px}" y="{MB_BOTTOM - 59}" class="pin{" on" if name in used else ""}">{name}</text>')
+    out.append(f'<text x="{x + w - 12}" y="{y + 26}" class="small end">micro:bit</text>')
+    out.append(f'<text x="{x + 12}" y="{y + h - 112}" class="small left">power: USB cable</text>')
+    out.append(f'<text x="{x + 12}" y="{y + h - 96}" class="small left">or battery pack</text>')
+
+
+def svg_microbit_plugged(out):
+    """The micro:bit plugged into the breakout's slot, so its pins are hidden."""
+    w, h = 420, 250
+    x = BB_X + BB_W / 2 - w / 2
+    y = HDR_Y - 70 - h
+    out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h + 20}" rx="14" fill="#1b1b1b"/>')
+    out.append(f'<polygon points="{x},{y + 14} {x + 14},{y} {x + 70},{y} {x},{y + 70}" fill="#2bb5a0"/>')
+    out.append(f'<polygon points="{x + 80},{y} {x + 120},{y} {x + 80},{y + 40}" fill="#2bb5a0"/>')
+    cx = x + w / 2
+    out.append(f'<rect x="{cx - 26}" y="{y + 22}" width="52" height="26" rx="13" fill="none" '
+               f'stroke="#c8a24a" stroke-width="4"/>')
+    for r in range(5):
+        for c in range(5):
+            out.append(f'<rect x="{cx - 64 + c * 32 - 3}" y="{y + 70 + r * 30 - 6}" width="6" height="12" '
+                       f'fill="#d33"/>')
+    for bx, name in ((x + 50, "A"), (x + w - 50, "B")):
+        out.append(f'<rect x="{bx - 18}" y="{y + 115}" width="36" height="36" fill="#999"/>')
+        out.append(f'<circle cx="{bx}" cy="{y + 133}" r="11" fill="#222"/>')
+        out.append(f'<text x="{bx}" y="{y + 180}" class="mb">{name}</text>')
+    out.append(f'<text x="{cx}" y="{y + h + 2}" class="mb small2">micro:bit, plugged in</text>')
+
+
+def svg_breakout(out, circuit):
+    x0 = HDR_X0 - 40
+    x1 = HDR_X0 + (len(HEADER) - 1) * P + 40
+    y0 = HDR_Y - 70
+    out.append(f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="140" rx="6" fill="#151515"/>')
+    out.append(f'<rect x="{x0 + 30}" y="{y0 + 2}" width="{x1 - x0 - 60}" height="30" fill="#000"/>')
+    for i, name in enumerate(HEADER):
+        if name is None or (name in ("19", "20") and not circuit.get("headers_19_20")):
+            continue
+        hx = HDR_X0 + i * P
+        out.append(f'<rect x="{hx - 7}" y="{HDR_Y - 7}" width="14" height="14" fill="#555"/>')
+        out.append(f'<circle cx="{hx}" cy="{HDR_Y}" r="3.5" fill="#bbb"/>')
+    # the board's name, in the corner the wires don't pass through
+    tx, cls = (x0 + 12, "pin2 left") if circuit.get("headers_19_20") else (x1 - 12, "pin2 end")
+    out.append(f'<text x="{tx}" y="{y0 + 112}" class="{cls}">Kitronik breakout</text>')
+    out.append(f'<text x="{tx}" y="{y0 + 128}" class="{cls}">(5609 prototyping system)</text>')
+
+
+def svg_pin_labels(out, circuit):
+    """The breakout's pin names, drawn over the wires so none is hidden. Pins in use are picked out."""
+    used = {where(w[k], circuit)[0] for w in circuit["wires"] for k in ("from", "to")
+            if where(w[k], circuit)[1] == HDR_Y}
+    for i, name in enumerate(HEADER):
+        if name is None or (name in ("19", "20") and not circuit.get("headers_19_20")):
+            continue
+        hx = HDR_X0 + i * P
+        out.append(f'<rect x="{hx - 11}" y="{HDR_Y + 18}" width="22" height="16" rx="3" fill="#151515"/>')
+        out.append(f'<text x="{hx}" y="{HDR_Y + 30}" class="pin2{" on" if hx in used else ""}">{name}</text>')
+
+
+def svg_breadboard(out, circuit):
+    out.append(f'<rect x="{BB_X}" y="{BB_Y}" width="{BB_W}" height="{BB_H}" rx="8" fill="#f2f2ef" '
+               f'stroke="#cfcfcf"/>')
+    gy = ROW_Y["f"] + P / 2
+    out.append(f'<rect x="{BB_X}" y="{gy}" width="{BB_W}" height="{P}" fill="#dcdcd8"/>')
+    for rail in ("top", "bot"):
+        ym, yp = ROW_Y[rail + "-"], ROW_Y[rail + "+"]
+        out.append(f'<line x1="{BB_X + 20}" x2="{BB_X + BB_W - 20}" y1="{ym - 14}" y2="{ym - 14}" '
+                   f'stroke="#3b6fd6" stroke-width="2"/>')
+        out.append(f'<line x1="{BB_X + 20}" x2="{BB_X + BB_W - 20}" y1="{yp + 14}" y2="{yp + 14}" '
+                   f'stroke="#d63b3b" stroke-width="2"/>')
+        for xx in (BB_X + 12, BB_X + BB_W - 12):
+            out.append(f'<text x="{xx}" y="{ym + 5}" class="rail" fill="#3b6fd6">−</text>')
+            out.append(f'<text x="{xx}" y="{yp + 6}" class="rail" fill="#d63b3b">+</text>')
+    # the holes in use, and the strips of five they're in: shaded, because they're joined inside
+    spots = []
+    for l in circuit.get("leds", []):
+        spots += [l["anode"], l["cathode"]]
+    for r in circuit.get("resistors", []):
+        spots += [r["from"], r["to"]]
+    for w in circuit["wires"]:
+        spots += [w["from"], w["to"]]
+    if circuit.get("oled"):
+        spots += circuit["oled"]["pins"]
+    used = {s for s in spots if isinstance(s, str)}
+    strips = set()
+    for s in used:
+        if s[0] in "abcdefghij" and s[1:].isdigit():
+            strips.add(("top" if s[0] in "fghij" else "bottom", int(s[1:])))
+    if circuit.get("demo"):
+        strips |= {("top", 4), ("bottom", 4)}
+        for rail, fill in (("top-", "#cfe0ff"), ("top+", "#ffd6d6"), ("bot-", "#cfe0ff"), ("bot+", "#ffd6d6")):
+            out.append(f'<rect x="{BB_X + 24}" y="{ROW_Y[rail] - 9}" width="{BB_W - 48}" height="18" rx="9" '
+                       f'fill="{fill}"/>')
+    for half, col in sorted(strips):
+        rows = "jf" if half == "top" else "ea"
+        y0, y1 = ROW_Y[rows[0]], ROW_Y[rows[1]]
+        out.append(f'<rect x="{col_x(col) - 9}" y="{y0 - 9}" width="18" height="{y1 - y0 + 18}" rx="9" '
+                   f'fill="#cdeccf"/>')
+    for col in range(1, COLS + 1):
+        x = col_x(col)
+        for r in "jihgfedcba":
+            out.append(hole(x, ROW_Y[r], f"{r}{col}" in used))
+        if has_rail_hole(col):
+            for rail in ("top-", "top+", "bot-", "bot+"):
+                out.append(hole(x, ROW_Y[rail], f"{rail}{col}" in used))
+        if col == 1 or col % 5 == 0:
+            out.append(f'<text x="{x}" y="{ROW_Y["j"] - 16}" class="num">{col}</text>')
+            out.append(f'<text x="{x}" y="{ROW_Y["a"] + 24}" class="num">{col}</text>')
+    for r in "jihgfedcba":
+        out.append(f'<text x="{BB_X + 14}" y="{ROW_Y[r] + 4}" class="num">{r}</text>')
+        out.append(f'<text x="{BB_X + BB_W - 14}" y="{ROW_Y[r] + 4}" class="num">{r}</text>')
+    if circuit.get("demo"):
+        out.append(label(col_x(16), ROW_Y["top-"] + 5, "− line: every hole joined, all the way along"))
+        out.append(label(col_x(16), ROW_Y["top+"] + 5, "+ line: joined all the way along too"))
+        out.append(label(col_x(5) + 6, ROW_Y["h"] + 5, "f4 to j4: these five holes are joined", anchor="start"))
+        out.append(label(col_x(5) + 6, ROW_Y["c"] + 5, "a4 to e4: joined to each other, not to f4–j4", anchor="start"))
+        out.append(label(col_x(22), ROW_Y["f"] + P + 5, "the gap: the two halves aren't joined"))
+        hx, hy = col_x(18), ROW_Y["d"]
+        out.append(f'<circle cx="{hx}" cy="{hy}" r="10" fill="none" stroke="#d93030" stroke-width="3"/>')
+        out.append(label(hx + 18, hy + 5, "this hole is d18", anchor="start"))
+
+
+def hole(x, y, in_use):
+    if in_use:
+        return f'<rect x="{x - 4}" y="{y - 4}" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>'
+    return f'<rect x="{x - 3.5}" y="{y - 3.5}" width="7" height="7" fill="#6a6a6a"/>'
+
+
+def resistor(out, x0, y0, x1, y1, text="resistor", text_side=1):
+    """A resistor between two points, at any angle, with its leads."""
+    out.append(f'<line x1="{x0}" y1="{y0}" x2="{x1}" y2="{y1}" stroke="#9a9a9a" stroke-width="3"/>')
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+    length = ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5
+    bw = min(length * 0.6, 56)
+    import math
+    angle = math.degrees(math.atan2(y1 - y0, x1 - x0))
+    out.append(f'<g transform="rotate({angle:.1f} {mx} {my})">')
+    out.append(f'<rect x="{mx - bw / 2}" y="{my - 8}" width="{bw}" height="16" rx="7" fill="#e6d3a3" '
+               f'stroke="#a8956a"/>')
+    for i, band in enumerate(BANDS):
+        bx = mx - bw / 2 + bw * (0.18 + 0.64 * i / (len(BANDS) - 1))
+        out.append(f'<rect x="{bx - 2.5}" y="{my - 8}" width="5" height="16" fill="{band}"/>')
+    out.append('</g>')
+    if text:
+        if abs(x1 - x0) < abs(y1 - y0):         # upright: label beside it
+            out.append(label(mx + text_side * 16, my + 5, text, anchor="start" if text_side > 0 else "end"))
+        else:
+            out.append(label(mx, my - 16, text))
+
+
+def led_body(out, mx, cy, colour, side=1):
+    """The LED's coloured dome, seen from above, with the rim's flat edge on the short (-) leg's side."""
+    fill = COLOURS[colour]
+    dark = LED_DARK.get(colour, "#555")
+    r, d = 17, 12
+    h = (r * r - d * d) ** 0.5
+    fx = mx + side * d
+    sweep = 0 if side > 0 else 1
+    out.append(f'<path d="M{fx},{cy - h} A{r},{r} 0 1 {sweep} {fx},{cy + h} Z" fill="{fill}" '
+               f'stroke="{dark}" stroke-width="2"/>')
+    out.append(f'<line x1="{fx}" y1="{cy - h}" x2="{fx}" y2="{cy + h}" stroke="{dark}" stroke-width="3"/>')
+    out.append(f'<circle cx="{mx - side * 2}" cy="{cy}" r="11" fill="{fill}" stroke="{dark}" stroke-width="1"/>')
+    out.append(f'<circle cx="{mx - side * 6}" cy="{cy - 5}" r="3.5" fill="#fff" opacity="0.6"/>')
+
+
+def svg_leds(out, circuit):
+    """LEDs on the breadboard: legs in two holes, the body hanging just below them."""
+    for l in circuit.get("leds", []):
+        (ax, ay), (kx, ky) = where(l["anode"], circuit), where(l["cathode"], circuit)
+        mx = (ax + kx) / 2
+        by = ay + P * 1.25
+        cy = by + 6
+        side = 1 if kx > ax else -1
+        out.append(f'<path d="M{ax},{ay} L{ax},{ay + 8} L{ax - side * 5},{ay + 13} L{ax},{ay + 18} L{ax},{by}" '
+                   f'fill="none" stroke="#9a9a9a" stroke-width="3"/>')
+        out.append(f'<line x1="{kx}" y1="{ky}" x2="{kx}" y2="{by}" stroke="#9a9a9a" stroke-width="3"/>')
+        led_body(out, mx, cy, l["colour"], side)
+        out.append(label(mx, cy + 40, f'{l["label"]} LED'))
+
+
+OLED_SIZE = 256             # the screen's board, about 27 mm square
+
+
+def svg_oled(out, circuit):
+    """A 0.96" OLED screen module: its row of pins in the breadboard, the board lying over the holes below."""
+    o = circuit.get("oled")
+    if not o:
+        return
+    xs = [where(p, circuit)[0] for p in o["pins"]]
+    py = where(o["pins"][0], circuit)[1]
+    cx = (xs[0] + xs[-1]) / 2
+    x0, y0 = cx - OLED_SIZE / 2, py - 16
+    out.append(f'<rect x="{x0}" y="{y0}" width="{OLED_SIZE}" height="{OLED_SIZE}" rx="8" fill="#1f4f9a" '
+               f'stroke="#163a72" stroke-width="2"/>')
+    for hx in (x0 + 14, x0 + OLED_SIZE - 14):
+        for hy in (y0 + 14, y0 + OLED_SIZE - 14):
+            out.append(f'<circle cx="{hx}" cy="{hy}" r="7" fill="#f2f2ef" stroke="#163a72"/>')
+    sx, sy = x0 + 14, y0 + 64
+    out.append(f'<rect x="{sx}" y="{sy}" width="{OLED_SIZE - 28}" height="{OLED_SIZE - 110}" fill="#0b0b0b"/>')
+    out.append(f'<text x="{sx + 14}" y="{sy + 34}" class="oled left">Hello!</text>')
+    out.append(f'<text x="{sx + 14}" y="{sy + 62}" class="oled left">score: 12</text>')
+    for x, name in zip(xs, o["names"]):
+        out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#c9a227"/>')
+        out.append(f'<text x="{x}" y="{py + 30}" class="oledpin">{name}</text>')
+    out.append(label(cx, y0 + OLED_SIZE + 22, "OLED screen, 128 × 64 (I2C)"))
+
+
+def svg_resistors(out, circuit):
+    for r in circuit.get("resistors", []):
+        (x0, y0), (x1, y1) = where(r["from"], circuit), where(r["to"], circuit)
+        resistor(out, x0, y0, x1, y1, text=None)
+
+
+def svg_free_leds(out, circuit):
+    """An LED on its own (no breadboard): long leg (+) on the left, short leg (-) on the right, with a resistor
+    twisted onto the short leg."""
+    for l in circuit.get("free_leds", []):
+        x, y = l["at"]
+        ax, kx = x - 10, x + 10
+        # long leg with a kink, short leg
+        out.append(f'<path d="M{ax},{y + 12} L{ax},{y + 50} L{ax - 6},{y + 58} L{ax},{y + 66} L{ax},{y + 120}" '
+                   f'fill="none" stroke="#9a9a9a" stroke-width="3"/>')
+        out.append(f'<line x1="{kx}" y1="{y + 12}" x2="{kx}" y2="{y + 80}" stroke="#9a9a9a" stroke-width="3"/>')
+        # the twist where the resistor joins the short leg
+        out.append(f'<path d="M{kx - 4},{y + 76} L{kx + 4},{y + 80} L{kx - 4},{y + 84} L{kx + 4},{y + 88}" '
+                   f'fill="none" stroke="#777" stroke-width="2"/>')
+        if l.get("resistor"):
+            resistor(out, kx, y + 84, kx, y + 190, text="resistor")
+        # the LED drawn bigger, side on: dome on top, rim with a flat on the right
+        fill = COLOURS[l["colour"]]
+        dark = LED_DARK.get(l["colour"], "#555")
+        out.append(f'<path d="M{x - 20},{y + 12} L{x - 20},{y - 18} A20,20 0 0 1 {x + 20},{y - 18} L{x + 20},{y + 12} Z" '
+                   f'fill="{fill}" stroke="{dark}" stroke-width="2"/>')
+        out.append(f'<rect x="{x - 25}" y="{y + 6}" width="46" height="8" rx="2" fill="{fill}" stroke="{dark}" '
+                   f'stroke-width="2"/>')
+        out.append(f'<circle cx="{x - 8}" cy="{y - 22}" r="5" fill="#fff" opacity="0.5"/>')
+        out.append(label(ax - 14, y + 100, "+ long leg", anchor="end"))
+        out.append(label(kx + 14, y + 40, "− short leg", anchor="start"))
+
+
+def svg_strip(out, circuit):
+    st = circuit.get("strip")
+    if not st:
+        return
+    x, y = st["x"], st["y"]
+    length = 40 + st["leds"] * STRIP_PITCH
+    out.append(f'<rect x="{x}" y="{y - 50}" width="{length}" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" '
+               f'stroke-width="1.5"/>')
+    for name, key in STRIP_PADS:
+        px, py = where(key, circuit)
+        out.append(f'<rect x="{px - 10}" y="{py - 4}" width="20" height="16" fill="#d9a441"/>')
+        out.append(f'<text x="{px}" y="{py + 30}" class="tiny2">{name}</text>')
+    colours = ["#d93030", "#2f9e44", "#f2c600", "#2f6fd9", "#f08c00"]
+    ly = y + 22
+    for i in range(st["leds"]):
+        cx = x + 40 + i * STRIP_PITCH
+        lit = colours[i % len(colours)]
+        out.append(f'<circle cx="{cx}" cy="{ly}" r="20" fill="{lit}" opacity="0.25"/>')
+        out.append(f'<rect x="{cx - 12}" y="{ly - 12}" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>')
+        out.append(f'<circle cx="{cx}" cy="{ly}" r="7" fill="{lit}"/>')
+        ax = cx + STRIP_PITCH / 2
+        if i < st["leds"] - 1:
+            out.append(f'<polygon points="{ax - 5},{ly - 6} {ax + 5},{ly} {ax - 5},{ly + 6}" fill="#777"/>')
+    out.append(label(x + length / 2, y + 76, st.get("label", "LED strip (NeoPixel / WS2812): the arrows point away from DIN")))
+    if st.get("usb"):
+        # the strip's own USB lead, from its end to a charger
+        ux, uy = x, y + 10
+        out.append(f'<path d="M{ux},{uy} C{ux - 90},{uy} {ux - 60},{uy + 150} {ux - 150},{uy + 150}" fill="none" '
+                   f'stroke="#555" stroke-width="7" stroke-linecap="round"/>')
+        out.append(f'<rect x="{ux - 190}" y="{uy + 139}" width="40" height="22" rx="3" fill="#bbb" stroke="#777"/>')
+        out.append(f'<rect x="{ux - 300}" y="{uy + 127}" width="110" height="46" rx="8" fill="#eee" stroke="#999"/>')
+        out.append(f'<text x="{ux - 245}" y="{uy + 147}" class="tiny2">USB charger</text>')
+        out.append(f'<text x="{ux - 245}" y="{uy + 163}" class="tiny2">or power bank</text>')
+        out.append(label(ux - 60, uy + 200, "the strip's own USB plug gives it 5 V and GND"))
+
+
+def svg_supply(out, circuit):
+    s = circuit.get("supply")
+    if not s:
+        return
+    x, y = s["x"], s["y"]
+    out.append(f'<rect x="{x}" y="{y}" width="160" height="80" rx="10" fill="#eee" stroke="#999"/>')
+    out.append(f'<text x="{x + 80}" y="{y + 26}" class="label">5 V supply</text>')
+    out.append(f'<text x="{x + 80}" y="{y + 44}" class="tiny2">USB, 2 A or more</text>')
+    for name, key, colour in (("5V", "SUPPLY_5V", "#d63b3b"), ("GND", "SUPPLY_GND", "#222")):
+        px, py = where(key, circuit)
+        out.append(f'<rect x="{px - 9}" y="{py - 9}" width="18" height="18" fill="#d9a441"/>')
+        out.append(f'<text x="{px}" y="{py - 16}" class="tiny2">{name}</text>')
+
+
+def clip(out, x, y, colour, up):
+    """A crocodile clip's jaws, biting at (x, y). up: the clip comes from below (True) or above."""
+    c = COLOURS[colour]
+    d = 1 if up else -1
+    out.append(f'<path d="M{x - 9},{y + d * 34} L{x - 7},{y - d * 6} L{x},{y - d * 12} L{x + 7},{y - d * 6} '
+               f'L{x + 9},{y + d * 34} Z" fill="{c}" stroke="#222" stroke-width="2"/>')
+    out.append(f'<line x1="{x}" y1="{y - d * 10}" x2="{x}" y2="{y + d * 30}" stroke="#222" stroke-width="1.5"/>')
+
+
+def svg_wires(out, circuit):
+    for w in circuit["wires"]:
+        (x0, y0), (x1, y1) = where(w["from"], circuit), where(w["to"], circuit)
+        if "controls" in w:
+            (c0x, c0y), (c1x, c1y) = w["controls"]
+        else:
+            dy = y1 - y0
+            bend = max(abs(dy) * 0.5, 30) * (1 if dy >= 0 else -1)
+            c0x, c0y, c1x, c1y = x0, y0 + bend, x1, y1 - bend
+        d = f"M{x0},{y0} C{c0x},{c0y} {c1x},{c1y} {x1},{y1}"
+        colour = COLOURS[w["colour"]]
+        out.append(f'<path d="{d}" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" '
+                   f'opacity="0.85"/>')
+        out.append(f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="6" stroke-linecap="round"/>')
+        ends = {"both": (True, True), "from": (True, False), "none": (False, False)}[w["clip"]]
+        for (x, y), has_clip, toward in (((x0, y0), ends[0], c0y), ((x1, y1), ends[1], c1y)):
+            if has_clip:
+                clip(out, x, y, w["colour"], up=toward > y)
+            else:
+                out.append(f'<rect x="{x - 6}" y="{y - 6}" width="12" height="12" rx="2" fill="#222"/>')
+
+
+def svg_notes(out, circuit, y):
+    out.append(f'<text x="{BB_X}" y="{y}" class="head left">{circuit.get("notes_head", "The wires")}</text>')
+    for colour, text in circuit["notes"]:
+        y += 26
+        if colour == "LED":
+            cx, cy = BB_X + 17, y - 12
+            out.append(f'<line x1="{cx - 5}" y1="{cy}" x2="{cx - 5}" y2="{cy + 30}" stroke="#9a9a9a" stroke-width="2.5"/>')
+            out.append(f'<line x1="{cx + 5}" y1="{cy}" x2="{cx + 5}" y2="{cy + 20}" stroke="#9a9a9a" stroke-width="2.5"/>')
+            out.append(f'<path d="M{cx + 7},{cy - 7.1} A10,10 0 1 0 {cx + 7},{cy + 7.1} Z" fill="#d93030" '
+                       f'stroke="#8a1010" stroke-width="2"/>')
+            out.append(f'<text x="{cx - 13}" y="{cy + 30}" class="tiny">+</text>')
+            out.append(f'<text x="{cx + 14}" y="{cy + 24}" class="tiny">−</text>')
+        elif colour == "warn":
+            out.append(f'<polygon points="{BB_X + 17},{y - 20} {BB_X + 34},{y + 4} {BB_X},{y + 4}" fill="#f2c600" '
+                       f'stroke="#222" stroke-width="1.5"/>')
+            out.append(f'<text x="{BB_X + 17}" y="{y + 1}" class="tiny">!</text>')
+            out.append(f'<text x="{BB_X + 50}" y="{y}" class="note left warn">{text}</text>')
+            continue
+        elif colour:
+            out.append(f'<line x1="{BB_X}" y1="{y - 5}" x2="{BB_X + 34}" y2="{y - 5}" stroke="#333" '
+                       f'stroke-width="9" stroke-linecap="round"/>')
+            out.append(f'<line x1="{BB_X}" y1="{y - 5}" x2="{BB_X + 34}" y2="{y - 5}" '
+                       f'stroke="{COLOURS[colour]}" stroke-width="6" stroke-linecap="round"/>')
+        else:
+            y -= 6
+        out.append(f'<text x="{BB_X + 50}" y="{y}" class="note left">{text}</text>')
+    if circuit.get("shaded_note"):
+        y += 34
+        out.append(f'<text x="{BB_X}" y="{y}" class="note left">Shaded: each numbered line of five holes '
+                   f'(a–e, or f–j) is joined inside the breadboard.</text>')
+    return y
+
+
+STYLE = """
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; }
+.title { font-size: 24px; font-weight: 600; fill: #222; }
+.mb { font-size: 16px; fill: #ddd; font-weight: 600; }
+.small { font-size: 13px; fill: #aaa; font-weight: 400; }
+.pin { font-size: 14px; fill: #ddd; font-weight: 600; }
+.pin2 { font-size: 11px; fill: #ddd; }
+.small2 { font-size: 13px; fill: #aaa; font-weight: 400; }
+.on { fill: #ffd43b; font-weight: 700; }
+.num { font-size: 10px; fill: #999; }
+.rail { font-size: 18px; font-weight: 700; }
+.label { font-size: 14px; fill: #222; font-weight: 600; }
+.tiny { font-size: 14px; fill: #222; font-weight: 700; }
+.tiny2 { font-size: 12px; fill: #444; font-weight: 600; }
+.head { font-size: 17px; font-weight: 600; fill: #222; }
+.note { font-size: 14px; fill: #333; }
+.warn { font-weight: 700; fill: #b00; }
+.oled { font-family: Consolas, monospace; font-size: 22px; fill: #8fd3ff; }
+.oledpin { font-size: 9px; fill: #fff; font-weight: 700; }
+.left { text-anchor: start; }
+.end { text-anchor: end; }
+"""
+
+
+def build_svg(circuit):
+    """The whole picture, as SVG text, and its height."""
+    out = [f"<style>{STYLE}</style>", "BACKGROUND",
+           f'<text x="{WIDTH / 2}" y="40" class="title">{circuit["title"]}</text>']
+    shift = 0
+    if circuit.get("microbit") is False:
+        shift = BB_Y - 80                  # nothing above the breadboard, so move it all up
+        out.append(f'<g transform="translate(0 {-shift})">')
+    elif circuit.get("breakout"):
+        svg_breakout(out, circuit)
+        svg_microbit_plugged(out)
+    else:
+        svg_microbit(out, circuit)
+    bottom = MB_BOTTOM
+    if circuit.get("breadboard"):
+        svg_breadboard(out, circuit)
+        bottom = BB_Y + BB_H
+    svg_resistors(out, circuit)
+    svg_leds(out, circuit)
+    svg_oled(out, circuit)
+    if circuit.get("oled"):
+        bottom = max(bottom, where(circuit["oled"]["pins"][0], circuit)[1] - 16 + OLED_SIZE + 40)
+    svg_free_leds(out, circuit)
+    if circuit.get("free_leds"):
+        bottom = max(bottom, max(l["at"][1] for l in circuit["free_leds"]) + 250)
+    svg_strip(out, circuit)
+    svg_supply(out, circuit)
+    if circuit.get("strip"):
+        bottom = max(bottom, circuit["strip"]["y"] + (230 if circuit["strip"].get("usb") else 90))
+    svg_wires(out, circuit)
+    if circuit.get("breakout"):
+        svg_pin_labels(out, circuit)
+    height = round(svg_notes(out, circuit, bottom + 50) + 40) - shift
+    if shift:
+        out.append('</g>')
+    out[1] = f'<rect width="{WIDTH}" height="{height}" fill="#fff"/>'
+    out.insert(0, f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" '
+                  f'viewBox="0 0 {WIDTH} {height}">')
+    out.append("</svg>")
+    return "\n".join(out), height
+
+
+def find_browser():
+    for path in (r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+                 r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+                 r"C:\Program Files\Google\Chrome\Application\chrome.exe"):
+        if Path(path).exists():
+            return path
+    for name in ("msedge", "google-chrome", "chromium", "chrome"):
+        if shutil.which(name):
+            return shutil.which(name)
+    return None
+
+
+def make_png(svg_path, png_path, height):
+    browser = find_browser()
+    if not browser:
+        print("no Edge or Chrome found, so no PNG (the SVG is fine on its own)")
+        return
+    subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
+                    f"--window-size={WIDTH},{height}", f"--screenshot={png_path}", svg_path.as_uri()],
+                   check=True, capture_output=True)
+    print(f"wrote {png_path}")
+
+
+def main():
+    OUT_DIR.mkdir(exist_ok=True)
+    for name, circuit in DIAGRAMS.items():
+        svg, height = build_svg(circuit)
+        svg_path = OUT_DIR / f"{name}.svg"
+        svg_path.write_text(svg, encoding="utf-8", newline="\n")
+        print(f"wrote {svg_path}")
+        make_png(svg_path, OUT_DIR / f"{name}.png", height)
+
+
+if __name__ == "__main__":
+    main()
