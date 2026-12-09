@@ -3,6 +3,9 @@ A 6-week course for students new to making computers do what they're told.
 
 All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
+- # Short link to this page: https://tinyurl.com/ccc-nov26-5
+
+
 ## Class 5 - December 12th
 No class on Dec 5th.
 
@@ -10,6 +13,7 @@ No class on Dec 5th.
 Laptops aren't the only thing that Block Code can control. Today we're going to play with Micro:bits https://microbit.org/ - tiny little computers with lots of sensors (temp, light level, tilt, acceleration, buttons, touch sensors... etc), some LEDs and a speaker.
 
 We're not using Scratch for this, but MakeCode works just like Scratch with nice blocks, plus it knows how to work with these Micro:bits.
+
 
 ### Course: https://makecode.microbit.org/
 - here you can find all of today's tutorials to edit and download to the Micro:bit
