@@ -7,8 +7,8 @@ None of these are fully planned. Each one is a sketch: who it's for, what kit we
 
 Courses already being planned elsewhere:
 - **Intro Scratch Course** - the reusable intro course from [learnings](../Scratch%202026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
-- **Microbit and MakeCode Blocks** - blocks, sensors, screen, speaker, radio, light strips on crocodile clips, see [Microbit and MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
-- **Microbit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), with no kit beyond micro:bits, see [Microbit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
+- **Intro to micro:bit with MakeCode Blocks** - blocks, sensors, screen, speaker, radio, light strips on crocodile clips, see [Intro to micro:bit with MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
+- **micro:bit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), with no kit beyond micro:bits, see [micro:bit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
 - **micro:bit Inventors** - the other way on from Blocks: real circuits on a breadboard, coded in Blocks, only run if we buy all its kit, see [micro:bit Inventors](../Microbit/3%20-%20Microbit%20Inventors/README.md)
 
 Concepts: bigger ideas with their own notes, not yet courses:
@@ -45,7 +45,7 @@ From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list 
 |---|---|---|---|---|
 | [Make Music with Code](#make-music-with-code) | 9+ | Laptops, headphones | No, browser | Nothing needed |
 | [Make Your Own Website](#make-your-own-website) | 10+ | Laptops | No, browser | Scratch |
-| [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or Microbit Blocks to Python |
+| [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or micro:bit Blocks to Python |
 | [How Does AI Learn?](#how-does-ai-learn) | 8+ | Laptops with webcams | No, browser | Nothing needed |
 | [Codebreakers](#codebreakers-secret-messages) | 9+ | Paper, laptops | No | Scratch |
 | [Pico Electronics](#raspberry-pi-pico-electronics) | 11+ | Picos, breadboards, sensors (in the cupboard) | Yes | micro:bit courses |
@@ -284,7 +284,7 @@ Old machines are actually great for learning how computers really work: there's 
 
 
 ## Python Inventors: Python on the breadboard
-Where the two follow-on courses meet. After the Blocks course, students go one of two ways: [Microbit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) (Python, no kit) or [micro:bit Inventors](../Microbit/3%20-%20Microbit%20Inventors/README.md) (the breadboard, in Blocks). This course is for students who've done either one: Python **and** the breadboard. One language in the class (Python), so students can help each other and helpers aren't switching between Blocks and Python.
+Where the two follow-on courses meet. After the Blocks course, students go one of two ways: [micro:bit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) (Python, no kit) or [micro:bit Inventors](../Microbit/3%20-%20Microbit%20Inventors/README.md) (the breadboard, in Blocks). This course is for students who've done either one: Python **and** the breadboard. One language in the class (Python), so students can help each other and helpers aren't switching between Blocks and Python.
 
 **Ages:** 10+
 
@@ -374,7 +374,7 @@ The step from blocks to text, aimed at kids who've done Scratch. [Pygame Zero](h
 
 **Stretch goals:** high score table; two-player mode; rewrite one of your old Scratch games in Python.
 
-**Why it fits us:** natural next step after Scratch or the Microbit Blocks to Python course. Text coding with fast feedback is rare, Pygame Zero gets it.
+**Why it fits us:** natural next step after Scratch or the micro:bit Blocks to Python course. Text coding with fast feedback is rare, Pygame Zero gets it.
 
 
 ## How Does AI Learn?

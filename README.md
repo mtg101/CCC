@@ -17,13 +17,13 @@ Having learned from trying to script all the classes, we know generic classes li
 
 - [Intro Scratch Course](Intro%20Scratch%20Course/README.md): 6-week intro to Scratch. Teachers pick their own lessons from a [library](Intro%20Scratch%20Course/library.md), or use the [example course](Intro%20Scratch%20Course/example_course.md). [Teacher's guide](Intro%20Scratch%20Course/teacher_guide.md) · [Assistant's guide](Intro%20Scratch%20Course/assistant_guide.md) · [Student page](Intro%20Scratch%20Course/handout.md)
 
-# [Microbit](Microbit/README.md)
+# [micro:bit](Microbit/README.md)
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python (and JS), so it's a cool way to transition from blocks to text coding. 
 
 **Blocks to Python and micro:bit Inventors are still works in progress:** first drafts, not yet tried in class. Where every course has got to: [PLAN.md](PLAN.md).
 
-- [1 - Microbit and MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, and colour-changing light strips). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) · [Shopping list (draft)](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)
-- [2 - Microbit Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): 6-week follow-on that builds on the Blocks students already know, using MakeCode's Blocks/Python flip to move them gradually into typing Python, ending in real MicroPython. No kit beyond micro:bits.
+- [1 - Intro to micro:bit with MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, and colour-changing light strips). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) · [Shopping list (draft)](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)
+- [2 - micro:bit Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): 6-week follow-on that builds on the Blocks students already know, using MakeCode's Blocks/Python flip to move them gradually into typing Python, ending in real MicroPython. No kit beyond micro:bits.
 - [3 - micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md): 6-week follow-on where students build real circuits on a breadboard (LEDs, buttons, a knob, a distance sensor, a screen) and code them in Blocks. Only runs if we buy all its kit. [Student page](Microbit/3%20-%20Microbit%20Inventors/students.md) · [Kit list](Microbit/3%20-%20Microbit%20Inventors/KIT.md) · [Shopping list (draft)](Microbit/3%20-%20Microbit%20Inventors/BOM.md)
 
 # Other Courses

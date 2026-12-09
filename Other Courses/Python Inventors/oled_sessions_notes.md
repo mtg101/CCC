@@ -1,5 +1,5 @@
 # Notes: OLED screen session plans, for a later Python Inventors course
-> **Notes, not a course.** This was the "kit track" of Microbit Blocks to Python, written in December 2026: the same six weeks with an OLED screen on the breadboard. We dropped it there (Blocks to Python never uses kit, and the lessons never really used the screen). It's kept as a starting point for **Python Inventors**, the later course that adds Python to the breadboard (see [IDEAS.md](../IDEAS.md#python-inventors-python-on-the-breadboard)). Nothing here is tested: the code, the screen, the wiring or the timings.
+> **Notes, not a course.** This was the "kit track" of micro:bit Blocks to Python, written in December 2026: the same six weeks with an OLED screen on the breadboard. We dropped it there (Blocks to Python never uses kit, and the lessons never really used the screen). It's kept as a starting point for **Python Inventors**, the later course that adds Python to the breadboard (see [IDEAS.md](../IDEAS.md#python-inventors-python-on-the-breadboard)). Nothing here is tested: the code, the screen, the wiring or the timings.
 
 What it assumed: the [micro:bit Inventors](../../Microbit/3%20-%20Microbit%20Inventors/README.md) breadboard kit (Kitronik 5609 breakout and breadboard), plus an OLED screen per kit, with pins 19 and 20 fitted onto each breakout without soldering (hammer headers: see its [BOM](../../Microbit/3%20-%20Microbit%20Inventors/BOM.md)). The micro:bit only version became [Blocks to Python's session plans](../../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions.md).
 
@@ -329,7 +329,7 @@ basic.forever(on_forever)
 
 ---
 
-## Week 5: Talking Micro:bits
+## Week 5: Talking micro:bits
 
 ### Say this as people arrive
 "Find a partner and pick a radio group number between 1 and 255 that no one else is using. Today your micro:bits send each other messages, and they show up on your screen."

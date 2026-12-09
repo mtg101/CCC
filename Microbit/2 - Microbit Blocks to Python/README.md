@@ -1,9 +1,9 @@
-# Microbit Blocks to Python
+# micro:bit Blocks to Python
 ![Under construction](../under_construction.svg)
 
 > **Work in progress.** A first draft, not yet refined or tried in class, and the code samples haven't been tested yet (see [PLAN.md](../../PLAN.md)).
 
-A 6-week follow-on course that builds on the MakeCode Blocks students already know. MakeCode can flip any project between Blocks and Python, so students start by looking at their own block programs as Python, then gradually start typing it themselves. For students who've done [Microbit and MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (or lots of Scratch).
+A 6-week follow-on course that builds on the MakeCode Blocks students already know. MakeCode can flip any project between Blocks and Python, so students start by looking at their own block programs as Python, then gradually start typing it themselves. For students who've done [Intro to micro:bit with MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (or lots of Scratch).
 
 It needs **no kit** beyond micro:bits: no breadboards or screens. It's one of two ways on from the Blocks course: this one for students who want to type code, and [micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md) for students who'd rather build things on a breadboard, staying in Blocks. Each class sticks to one language, so students can help each other. Python on the breadboard comes later, in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard), where the two meet.
 
@@ -65,7 +65,7 @@ Full plans, helper notes and common bugs: [sessions.md](sessions.md).
 | [2](week_2.md) | [Typing Is Coding](week_2.md) | Write Python yourself, and learn to fix your own bugs | Events, `def`, indentation, error messages |
 | [3](week_3.md) | [Keeping Score](week_3.md) | Variables and decisions with the micro:bit's sensors | Variables, `if` / `elif` / `else`, `global` |
 | [4](week_4.md) | [Loops Save Typing](week_4.md) | Loops and lists make text quicker than blocks | `for`, `range`, lists |
-| [5](week_5.md) | [Talking Micro:bits](week_5.md) | Radio messages, written in Python first | Radio, sending numbers and strings, functions |
+| [5](week_5.md) | [Talking micro:bits](week_5.md) | Radio messages, written in Python first | Radio, sending numbers and strings, functions |
 | [6](week_6.md) | [Real Python](week_6.md) | No blocks to fall back on: the micro:bit Python editor | `from microbit import *`, `while True`, `import random` |
 
 ## What you need

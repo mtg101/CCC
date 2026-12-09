@@ -1,4 +1,4 @@
-# Microbit Blocks to Python
+# micro:bit Blocks to Python
 ## Week 3: Keeping Score
 Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 

@@ -1,4 +1,4 @@
-# Microbit Blocks to Python
+# micro:bit Blocks to Python
 ## Week 4: Loops Save Typing
 Week 4 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 

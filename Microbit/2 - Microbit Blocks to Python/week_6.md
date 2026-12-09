@@ -1,4 +1,4 @@
-# Microbit Blocks to Python
+# micro:bit Blocks to Python
 ## Week 6: Real Python
 Week 6 of 6. No blocks today! The micro:bit Python editor: https://python.microbit.org/
 

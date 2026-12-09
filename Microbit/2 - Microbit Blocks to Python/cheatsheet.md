@@ -1,4 +1,4 @@
-# Micro:bit Cheat Sheet
+# micro:bit Cheat Sheet
 The same instructions written as blocks, MakeCode Python and JavaScript. If something here looks different from your editor, trust the editor!
 
 Can't remember something? Drag the block into your code and see what it writes.

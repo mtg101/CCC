@@ -41,4 +41,4 @@ Each week has its own page. Open this week's one in class (a helper will show th
 - Want your own kit? Look for a micro:bit **V2**, a breakout board and a starter pack of LEDs, resistors and buttons:
   - https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit
   - https://thepihut.com/collections/micro-bit-kits-bundles
-- Want to type code instead of blocks? Our [Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/students.md) course does that.
+- Want to type code instead of blocks? Our [micro:bit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/students.md) course does that.

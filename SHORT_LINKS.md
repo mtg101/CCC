@@ -36,12 +36,12 @@ Never change or reuse a short name once it's been used in class: someone might h
 | mb1-6 | Microbit/1 - Microbit and Makecode Blocks/week_6.md | Intro to micro:bit with MakeCode Blocks | Week 6: Wire Up Real Lights, or Game Arcade | With the light strips, we control real lights. Without them, we make real games. Your helper will tell you which page to open. |
 | mb1-6-kit | Microbit/1 - Microbit and Makecode Blocks/week_6_kit.md | Intro to micro:bit with MakeCode Blocks | Week 6: Wire Up Real Lights | Your micro:bit can control real things! Clip a strip of colour-changing lights to it and make rainbows, chases and your own traffic lights. |
 | mb1-6-nokit | Microbit/1 - Microbit and Makecode Blocks/week_6_nokit.md | Intro to micro:bit with MakeCode Blocks | Week 6: Game Arcade | Make real games with everything you've learned: scores, sounds, sensors and radio. |
-| mb2-1 | Microbit/2 - Microbit Blocks to Python/week_1.md | Microbit Blocks to Python | Week 1: Same Code, Three Languages | A shake dice in blocks, then flip it to see the same program in Python and JavaScript. The blocks were writing code for you all along! |
-| mb2-2 | Microbit/2 - Microbit Blocks to Python/week_2.md | Microbit Blocks to Python | Week 2: Typing Is Coding | Write a name badge in Python, then go on a bug hunt. |
-| mb2-3 | Microbit/2 - Microbit Blocks to Python/week_3.md | Microbit Blocks to Python | Week 3: Keeping Score | A step counter, and a thermometer with opinions. |
-| mb2-4 | Microbit/2 - Microbit Blocks to Python/week_4.md | Microbit Blocks to Python | Week 4: Loops Save Typing | Animations, tunes and traffic lights on the screen, with loops doing the hard work. |
-| mb2-5 | Microbit/2 - Microbit Blocks to Python/week_5.md | Microbit Blocks to Python | Week 5: Talking Micro:bits | Send radio messages to a partner, in Python. |
-| mb2-6 | Microbit/2 - Microbit Blocks to Python/week_6.md | Microbit Blocks to Python | Week 6: Real Python | The dice again, in the same Python grown-up programmers use. |
+| mb2-1 | Microbit/2 - Microbit Blocks to Python/week_1.md | micro:bit Blocks to Python | Week 1: Same Code, Three Languages | A shake dice in blocks, then flip it to see the same program in Python and JavaScript. The blocks were writing code for you all along! |
+| mb2-2 | Microbit/2 - Microbit Blocks to Python/week_2.md | micro:bit Blocks to Python | Week 2: Typing Is Coding | Write a name badge in Python, then go on a bug hunt. |
+| mb2-3 | Microbit/2 - Microbit Blocks to Python/week_3.md | micro:bit Blocks to Python | Week 3: Keeping Score | A step counter, and a thermometer with opinions. |
+| mb2-4 | Microbit/2 - Microbit Blocks to Python/week_4.md | micro:bit Blocks to Python | Week 4: Loops Save Typing | Animations, tunes and traffic lights on the screen, with loops doing the hard work. |
+| mb2-5 | Microbit/2 - Microbit Blocks to Python/week_5.md | micro:bit Blocks to Python | Week 5: Talking micro:bits | Send radio messages to a partner, in Python. |
+| mb2-6 | Microbit/2 - Microbit Blocks to Python/week_6.md | micro:bit Blocks to Python | Week 6: Real Python | The dice again, in the same Python grown-up programmers use. |
 | mb3-1 | Microbit/3 - Microbit Inventors/week_1.md | micro:bit Inventors | Week 1: Your Own Buttons | Your first circuit on a breadboard: blink a real LED, then switch it with your own button. |
 | mb3-2 | Microbit/3 - Microbit Inventors/week_2.md | micro:bit Inventors | Week 2: Pedestrian Crossing | Red, amber and green LEDs in the real UK order, then a crossing with a button and a beeping green man. |
 | mb3-3 | Microbit/3 - Microbit Inventors/week_3.md | micro:bit Inventors | Week 3: Dimmers and Knobs | Fade an LED in and out, then turn a knob to make a dimmer switch. |

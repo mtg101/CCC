@@ -51,13 +51,13 @@ I think us old timers would be much more useful helping the kids work out how we
 We hand out laptops for scratch but we have a cupboard of toys going unused!
 - We've got Raspberry Pi Linux boxes
 - We've got Pico Pi micro controllers
-- We've got Micro:bit boards with all their sensors and radios
+- We've got micro:bit boards with all their sensors and radios
 - We've got podcast levels of microphones and headsets
 - There's even a 3D printer!
 
 ## And imagine if we gave them a £100 budget!
 The amount of sensors, gadgets and screens you can but for £100 is amazing!
-- Wheeled robot with camera for your Micro:bit? Sure
+- Wheeled robot with camera for your micro:bit? Sure
 - Set of environment sensors and battery pack for a Pico Pi weather station? Still got £70 left...
 - Pair of LoRA mesh network for off-grid communications? Pricey: £70 for both
 - Flying drones? Well yeah... but only like a couple of them - no drone light shows :( 

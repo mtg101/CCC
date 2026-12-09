@@ -1,4 +1,4 @@
-# Microbit Blocks to Python
+# micro:bit Blocks to Python
 ## Week 1: Same Code, Three Languages
 Week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 

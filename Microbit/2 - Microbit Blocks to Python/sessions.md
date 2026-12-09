@@ -1,4 +1,4 @@
-# Microbit Blocks to Python: session plans
+# micro:bit Blocks to Python: session plans
 > **Work in progress.** A first draft: the code samples haven't been tested yet (see [PLAN.md](../../PLAN.md)).
 
 For helpers. The course needs just laptops, micro:bits and cables: no breadboards, screens or other kit.
@@ -244,7 +244,7 @@ basic.forever(on_forever)
 
 ---
 
-## Week 5: Talking Micro:bits
+## Week 5: Talking micro:bits
 
 ### Say this as people arrive
 "Find a partner and pick a radio group number between 1 and 255 that no one else is using. Today your micro:bits send each other messages."

@@ -12,9 +12,9 @@ A 6-week course where students build real circuits on a breadboard and control t
 - Planning status and to-dos: [PLAN.md](../../PLAN.md#microbit-3-microbit-inventors)
 
 ## Who it's for, and where it fits
-For students who've done [Microbit and MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md). Its Week 6, clipping a light strip on with crocodile clips, is the taster; this course is the whole meal.
+For students who've done [Intro to micro:bit with MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md). Its Week 6, clipping a light strip on with crocodile clips, is the taster; this course is the whole meal.
 
-After the Blocks course, students go one of two ways: **this course** (the breadboard, staying in Blocks) or [Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md) (typing code, no kit). One language per class, so students can help each other. The two meet later in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard) (still an idea).
+After the Blocks course, students go one of two ways: **this course** (the breadboard, staying in Blocks) or [micro:bit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md) (typing code, no kit). One language per class, so students can help each other. The two meet later in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard) (still an idea).
 
 **We only run it with all the kit** (about £235 for a class in pairs: see [BOM.md](BOM.md)). So there are no no-kit versions of the lessons.
 
@@ -73,5 +73,5 @@ The same as the other courses (see the [Intro Scratch Course](../../Intro%20Scra
 - Do the helper prep in [KIT.md](KIT.md#helper-prep): hammer headers, then check every part.
 
 ## After this course
-- **[Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard)** (still an idea): the same breadboard parts, coded in Python. Best after [Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md) too.
+- **[Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard)** (still an idea): the same breadboard parts, coded in Python. Best after [micro:bit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md) too.
 - **[micro:bit Robotics](../../Other%20Courses/IDEAS.md#microbit-robotics-robots-that-see-and-move)** (still an idea): motors and servos, with the distance sensor as the robot's eyes.

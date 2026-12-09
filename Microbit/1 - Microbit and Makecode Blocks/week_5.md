@@ -20,7 +20,7 @@ How every class works, and how to ask for help: [the course page](students.md).
   - [Morse Chat](https://makecode.microbit.org/#tutorial:/projects/v2-morse-chat)
 - **Change it:** send a picture instead of words. Make it beep when a message arrives.
 - **Challenge:** a voting machine: everyone votes with A or B, and one micro:bit counts the votes.
-- **Peek at the code:** at the end, click the **Python** button at the top of MakeCode. It's the same radio program, written as text! That's what our next course, Microbit Blocks to Python, is all about.
+- **Peek at the code:** at the end, click the **Python** button at the top of MakeCode. It's the same radio program, written as text! That's what our next course, micro:bit Blocks to Python, is all about.
 - **Next week:** your micro:bit controls a strip of real colour-changing lights!
 
 ### Download it to your micro:bit

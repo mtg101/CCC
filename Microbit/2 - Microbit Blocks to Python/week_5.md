@@ -1,5 +1,5 @@
-# Microbit Blocks to Python
-## Week 5: Talking Micro:bits
+# micro:bit Blocks to Python
+## Week 5: Talking micro:bits
 Week 5 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb2-5](https://mtg101.github.io/CCC/mb2-5)** ([TV version](https://mtg101.github.io/CCC/mb2-5/tv))

@@ -1,4 +1,4 @@
-# Microbit Blocks to Python
+# micro:bit Blocks to Python
 A 6-week course that takes the Blocks you already know and turns them into Python, one flip at a time.
 
 Quick top link: https://github.com/mtg101/CCC
@@ -27,7 +27,7 @@ Each week has its own page, with the code to type. Open this week's one in class
 2. [Typing Is Coding](week_2.md): a name badge written in Python, and a bug hunt. **mtg101.github.io/CCC/mb2-2**
 3. [Keeping Score](week_3.md): a step counter and a thermometer with opinions. **mtg101.github.io/CCC/mb2-3**
 4. [Loops Save Typing](week_4.md): animations, tunes, and traffic lights on the screen. **mtg101.github.io/CCC/mb2-4**
-5. [Talking Micro:bits](week_5.md): send radio messages to a partner. **mtg101.github.io/CCC/mb2-5**
+5. [Talking micro:bits](week_5.md): send radio messages to a partner. **mtg101.github.io/CCC/mb2-5**
 6. [Real Python](week_6.md): the dice again, in the same Python grown-up programmers use. **mtg101.github.io/CCC/mb2-6**
 
 ## How to ask for help
