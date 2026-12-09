@@ -2,7 +2,7 @@
 A 6-week course where students make a tiny real computer do what they tell it: pictures on the LED screen, buttons, shaking and tilting, light and temperature sensors, sound, radio messages to each other, and finally wiring up their own traffic lights and a strip of colour-changing Christmas lights on a breadboard.
 
 - Student page (share this one): [students.md](students.md)
-- Each week's handout: [1](week_1.md) · [2](week_2.md) · [3](week_3.md) · [4](week_4.md) · [5](week_5.md) · [6](week_6.md). Short links mtg101.github.io/CCC/mb1-1 to mb1-6, and add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+- Each week's handout: [1](week_1.md) · [2](week_2.md) · [3](week_3.md) · [4](week_4.md) · [5](week_5.md) · [6](week_6.md) (which points to [with the kit](week_6_kit.md) or [without](week_6_nokit.md)). Short links mtg101.github.io/CCC/mb1-1 to mb1-6, plus mb1-6-kit and mb1-6-nokit, and add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 - Week 6 guides: [traffic_lights.md](traffic_lights.md), then [christmas_lights.md](christmas_lights.md)
@@ -180,7 +180,7 @@ That loop is the whole course: **build it, try it in the simulator, download it,
   - A pedestrian crossing: press A to cross, the lights change, a beep plays and a walking person shows on the screen.
   - More pins: move the lights to pins 8, 12 and 16 on the breakout, or add a second set (Step 4).
   - Radio traffic lights: one micro:bit is the "control room" and changes another table's lights by radio (Week 5 + Week 6!).
-- **No kit?** If the breadboard kit hasn't arrived, isn't enough to go round, or goes missing, run the [Game Arcade](#week-6-backup-game-arcade-no-kit-needed) instead: a different lesson that needs only laptops, micro:bits and cables.
+- **No kit?** If the breadboard kit hasn't arrived, isn't enough to go round, or goes missing, run the [Game Arcade](#week-6-backup-game-arcade-no-kit-needed) instead: a different lesson that needs only laptops, micro:bits and cables. Students open [week_6_nokit.md](week_6_nokit.md) (short link mb1-6-nokit) instead of [week_6_kit.md](week_6_kit.md) (mb1-6-kit), so put that one's TV page up.
 - **Helper notes:** it's a full hour, so keep the traffic lights to Steps 1 to 3 before the strip, and save their stretch challenges for pairs who finish the strip. Pairs who don't reach the strip can do it in the simulator at home. Students work in pairs this week to share kit. Put LEDs and resistors in small pots per pair so nothing ends up on the floor. Families picking up love a room full of blinking traffic lights, so leave them running at the end.
 
 ## Week 6 backup: Game Arcade (no kit needed)

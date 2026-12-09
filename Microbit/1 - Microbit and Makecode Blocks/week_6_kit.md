@@ -1,0 +1,28 @@
+# Intro to micro:bit with MakeCode Blocks
+## Week 6: Traffic lights and tree lights
+Week 6 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+
+**Short link to this page: [mtg101.github.io/CCC/mb1-6-kit](https://mtg101.github.io/CCC/mb1-6-kit)** ([TV version](https://mtg101.github.io/CCC/mb1-6-kit/tv))
+
+How every class works, and how to ask for help: [the course page](students.md).
+
+No breadboard kit today? Then it's the [Game Arcade](week_6_nokit.md) instead.
+
+### This week
+- **Follow the guides:** [traffic_lights.md](traffic_lights.md), then [christmas_lights.md](christmas_lights.md)
+- **Start with:** [Getting started](traffic_lights.md#getting-started-connecting-the-microbit-to-other-things): what the breakout and breadboard are, and how the holes are joined.
+- **Quick win:** blink one LED on the breadboard (Step 1).
+- **Main build:** red, amber and green lights in the real traffic light order.
+- **Then:** connect a strip of colour-changing lights with crocodile clips and make a rainbow chase.
+- **Challenge:** a pedestrian crossing, or traffic lights you control by radio!
+
+### Download it to your micro:bit
+Try your code in the simulator first, then:
+1. Plug your micro:bit into the laptop with the USB cable.
+2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your micro:bit. After that, just click **Download**.
+3. Watch the light on the back flash. Now your code is on the real micro:bit!
+4. Changed your code? Download it again.
+
+---
+
+[← Week 5](week_5.md) · [Week 6](week_6.md) · [All weeks](students.md)

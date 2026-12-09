@@ -17,7 +17,7 @@ Add a row to the table below and push. GitHub makes the link within a couple of 
 
 Never change or reuse a short name once it's been used in class: someone might have it written down.
 
-**Every real course has them.** Each week's student handout gets a short link, a TV page and a row here (with the week's title and summary), and the link at the top of the handout. A course with one handout for the whole course (like the Intro Scratch Course) gets one short link for the course, with the course's name and summary. Ideas in [Other Courses](Other%20Courses/IDEAS.md) don't need them until they become real courses.
+**Every real course has them.** Each week's student handout gets a short link, a TV page and a row here (with the week's title and summary), and the link at the top of the handout. A course with one handout for the whole course (like the Intro Scratch Course) gets one short link for the course, with the course's name and summary. A lesson that may or may not have its kit gets three: a general page for the week that just points to the two versions, plus one for each version (like `mb1-6`, `mb1-6-kit` and `mb1-6-nokit`). Ideas in [Other Courses](Other%20Courses/IDEAS.md) don't need them until they become real courses.
 
 | Short name | Page | Course | Title | Summary |
 |---|---|---|---|---|
@@ -33,7 +33,9 @@ Never change or reuse a short name once it's been used in class: someone might h
 | mb1-3 | Microbit/1 - Microbit and Makecode Blocks/week_3.md | Intro to micro:bit with MakeCode Blocks | Week 3: Sensors | Temperature, light, a compass, even a microphone: make your micro:bit sense the world around it. |
 | mb1-4 | Microbit/1 - Microbit and Makecode Blocks/week_4.md | Intro to micro:bit with MakeCode Blocks | Week 4: Make some noise | Melodies, sound effects and your own tunes from the micro:bit's speaker. |
 | mb1-5 | Microbit/1 - Microbit and Makecode Blocks/week_5.md | Intro to micro:bit with MakeCode Blocks | Week 5: Radio | Send messages, pictures and votes between micro:bits by radio. |
-| mb1-6 | Microbit/1 - Microbit and Makecode Blocks/week_6.md | Intro to micro:bit with MakeCode Blocks | Week 6: Traffic lights and tree lights | Plug your micro:bit into a breadboard and control real lights: traffic lights, then a rainbow of colour-changing lights. |
+| mb1-6 | Microbit/1 - Microbit and Makecode Blocks/week_6.md | Intro to micro:bit with MakeCode Blocks | Week 6: Traffic lights, or Game Arcade | With the breadboard kit, we control real lights. Without it, we make real games. Your helper will tell you which page to open. |
+| mb1-6-kit | Microbit/1 - Microbit and Makecode Blocks/week_6_kit.md | Intro to micro:bit with MakeCode Blocks | Week 6: Traffic lights and tree lights | Plug your micro:bit into a breadboard and control real lights: traffic lights, then a rainbow of colour-changing lights. |
+| mb1-6-nokit | Microbit/1 - Microbit and Makecode Blocks/week_6_nokit.md | Intro to micro:bit with MakeCode Blocks | Week 6: Game Arcade | Make real games with everything you've learned: scores, sounds, sensors and radio. |
 | mb2-1 | Microbit/2 - Microbit Blocks to Python/handout.md | Microbit Blocks to Python | Week 1: Same Code, Three Languages | A shake dice in blocks, then flip it to see the same program in Python and JavaScript. The blocks were writing code for you all along! |
 | mb2-2 | Microbit/2 - Microbit Blocks to Python/handout.md | Microbit Blocks to Python | Week 2: Typing Is Coding | Write a name badge in Python, then go on a bug hunt. |
 | mb2-3 | Microbit/2 - Microbit Blocks to Python/handout.md | Microbit Blocks to Python | Week 3: Keeping Score | A step counter, and a thermometer with opinions. |

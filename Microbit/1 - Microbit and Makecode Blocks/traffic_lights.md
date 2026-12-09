@@ -1,5 +1,5 @@
 # Week 6: Traffic Lights
-Back to [Week 6](week_6.md) · MakeCode: https://makecode.microbit.org/
+Back to [Week 6](week_6_kit.md) · MakeCode: https://makecode.microbit.org/
 
 ## Getting started: connecting the micro:bit to other things
 So far everything has happened on the micro:bit itself: its screen, buttons, speaker and sensors. But a micro:bit can also control **other things**: lights, buzzers, motors, even robots. Today you'll wire up your own traffic lights.
@@ -22,7 +22,7 @@ So far everything has happened on the micro:bit itself: its screen, buttons, spe
 
 Work in pairs. Find the **Pins** blocks in MakeCode under **Advanced → Pins**.
 
-No kit today? Then it's the [Game Arcade](week_6.md#week-6-backup-game-arcade) instead.
+No kit today? Then it's the [Game Arcade](week_6_nokit.md) instead.
 
 ## LED tips (read this first!)
 - An LED only works **one way round**. The **long leg** goes towards the micro:bit pin. The **short leg** goes towards **GND** (called **0V** on the breakout board).
