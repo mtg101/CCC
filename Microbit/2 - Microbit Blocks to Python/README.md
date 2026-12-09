@@ -5,7 +5,7 @@
 
 A 6-week follow-on course that builds on the MakeCode Blocks students already know. MakeCode can flip any project between Blocks and Python, so students start by looking at their own block programs as Python, then gradually start typing it themselves. For students who've done [Intro to micro:bit with MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (or lots of Scratch).
 
-It needs **no kit** beyond micro:bits: no breadboards or screens. It's one of two ways on from the Blocks course: this one for students who want to type code, and [micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md) for students who'd rather build things on a breadboard, staying in Blocks. Each class sticks to one language, so students can help each other. Python on the breadboard comes later, in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard), where the two meet.
+It needs **no kit** beyond micro:bits: no breadboards or screens. It's one of two ways on from the Blocks course: this one for students who want to type code, and [micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md) for students who'd rather build things on a breadboard, staying in Blocks. Each class sticks to one language, so students can help each other. Python on the breadboard comes later, in [Python Inventors](../4%20-%20Python%20Inventors/README.md), where the two meet.
 
 Quick top link: https://github.com/mtg101/CCC
 
@@ -72,7 +72,7 @@ Full plans, helper notes and common bugs: [sessions.md](sessions.md).
 - Laptops with Chrome or Edge (so WebUSB downloads work, no drag-and-drop needed)
 - micro:bits and USB cables, ideally one per student, or at least one per pair
 - Battery packs if you want micro:bits to go home with families for the showcase
-- That's all: no breadboards, screens or other kit. Breadboard lessons belong in micro:bit Inventors (Blocks) or, later, Python Inventors, so the Python and the wiring aren't both new at once
+- That's all: no breadboards, screens or other kit. Breadboard lessons belong in micro:bit Inventors (Blocks) or Python Inventors, so the Python and the wiring aren't both new at once
 
 ## Before the course
 - **Ask the Club Manager to send families the [start page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
@@ -96,7 +96,8 @@ Two small habits that save awkward moments (the same as in the [Intro Scratch Co
 These are habits, not rules to get told off about. If "ask your mum" slips out, don't worry, just carry on.
 
 ## After this course
-- **[Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard)** (still an idea): the breadboard parts from micro:bit Inventors, coded in Python. Students who've done both courses are ready for it.
+- **[Python Inventors](../4%20-%20Python%20Inventors/README.md)** (a first draft): the breadboard parts from micro:bit Inventors, coded in Python. Students from this course are ready for it: they're paired with students from micro:bit Inventors, who know the wiring.
+- **[micro:bit Robotics](../5%20-%20Microbit%20Robotics/README.md)** (a placeholder, still an idea): robots that drive and see, in Blocks or Python.
 - **[micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md)**: if they want to try real circuits, it's in Blocks, so it's easy going for a Python student.
 - At home: [MakeCode](https://makecode.microbit.org/) and the [micro:bit Python editor](https://python.microbit.org/) both run in the simulator for free, no micro:bit needed.
 

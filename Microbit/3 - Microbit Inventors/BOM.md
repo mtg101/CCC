@@ -31,7 +31,7 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 **Rough total:** about **£403** for 14 kits (each) or **£230** for 7 kits (pairs), with the screens, plus about **£9** of hammer headers: a starter pack and a pack of extra males (spares for mishaps when tapping them in). So about **£413** or **£240**, plus Amazon for the wire kit.
 
 - With the 5609 we don't need separate breadboards: everything goes on its breadboard.
-- **No servos:** a servo can draw enough power to make the micro:bit restart, so they're left for the [micro:bit Robotics](../../Other%20Courses/IDEAS.md#microbit-robotics-robots-that-see-and-move) idea.
+- **No servos:** a servo can draw enough power to make the micro:bit restart, so they're left for the [micro:bit Robotics](../5%20-%20Microbit%20Robotics/README.md) idea.
 - The screens' wiring diagram: [diagrams/oled.png](diagrams/oled.png).
 - **Software:** in MakeCode, the **SSD1306_OLED** extension (https://makecode.microbit.org/pkg/tinkertanker/pxt-oled-ssd1306); Kitronik's own OLED extension should also work. MakeCode's Python view shows extension blocks as Python too (not tested yet). For real MicroPython on https://python.microbit.org/, add Kitronik's `ssd1306.py` files to the project (https://github.com/KitronikLtd/micropython-microbit-kitronik-oled).
 - **The plug-in screen**, which isn't a breadboard project: Kitronik's [:VIEW Graphics128](https://kitronik.co.uk/products/56115-kitronik-view-graphics128-oled-display-128x64-for-bbc-micro-bit), a screen with its own edge connector the micro:bit plugs into instead of the breakout. £13.80 each for 10+ (£15 for fewer), so about £195 for 14.

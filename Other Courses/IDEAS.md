@@ -10,6 +10,8 @@ Courses already being planned elsewhere:
 - **Intro to micro:bit with MakeCode Blocks** - blocks, sensors, screen, speaker, radio, light strips on crocodile clips, see [Intro to micro:bit with MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
 - **micro:bit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), with no kit beyond micro:bits, see [micro:bit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
 - **micro:bit Inventors** - the other way on from Blocks: real circuits on a breadboard, coded in Blocks, only run if we buy all its kit, see [micro:bit Inventors](../Microbit/3%20-%20Microbit%20Inventors/README.md)
+- **Python Inventors** - where those two meet: the Inventors breadboard kit, coded in Python, ending in MicroPython, see [Python Inventors](../Microbit/4%20-%20Python%20Inventors/README.md)
+- **micro:bit Robotics** - a placeholder: robot buggies on floor mats, waiting on the cost, see [micro:bit Robotics](../Microbit/5%20-%20Microbit%20Robotics/README.md)
 
 Concepts: bigger ideas with their own notes, not yet courses:
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
@@ -36,8 +38,6 @@ From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list 
 | [Proper Development](#proper-development-tests-source-control-and-friends) | 11+ | Laptops, source control tool | No, browser | Scratch, any text coding |
 | [Vibe Coding for Proper Development](#vibe-coding-for-proper-development-one-shared-project) | 11+ | Laptops, AI tool, GitHub (see age notes) | No, browser | Vibe Coding |
 | [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
-| [Python Inventors](#python-inventors-python-on-the-breadboard) | 10+ | micro:bits, the Inventors breadboard kit | No, browser | micro:bit Inventors or Blocks to Python |
-| [micro:bit Robotics](#microbit-robotics-robots-that-see-and-move) | 10+ | micro:bit robot buggies, floor mats (pricey per student) | No, browser | Any micro:bit course |
 
 **Other suggestions**
 
@@ -281,36 +281,6 @@ Old machines are actually great for learning how computers really work: there's 
 **Stretch goals:** make a sound effect; count how many bytes your program is; find out how much memory a phone has compared to a Spectrum (and how much a Scratch project uses).
 
 **Why it fits us:** surprisingly fast feedback, and it really shows kids there's no magic, just numbers in memory. Good for the "already did the Scratch in 5 minutes" kids.
-
-
-## Python Inventors: Python on the breadboard
-Where the two follow-on courses meet. After the Blocks course, students go one of two ways: [micro:bit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) (Python, no kit) or [micro:bit Inventors](../Microbit/3%20-%20Microbit%20Inventors/README.md) (the breadboard, in Blocks). This course is for students who've done either one: Python **and** the breadboard. One language in the class (Python), so students can help each other and helpers aren't switching between Blocks and Python.
-
-**Ages:** 10+
-
-**Kit:** the Inventors breadboard kit, if we've bought it: nothing new. The OLED screens get proper use here, since whole words and numbers on a screen make programs look like "real" programs.
-
-**A head start:** Blocks to Python first had a "kit track" with an OLED screen every week. We dropped it (that course is now micro:bit only), but its session plans are kept as [notes](Python%20Inventors/oled_sessions_notes.md): untested, with the questions to answer on a real screen first.
-
-**Rough shape:** each week, one circuit from Inventors (screen, buttons, knob, distance sensor, LEDs), coded in Python. Students who did Inventors know the wiring and learn the code; students who did Blocks to Python know the code and learn the wiring. Ends in MicroPython on python.microbit.org, which is where text code and electronics really meet.
-
-**Following our rules:** wiring diagrams from `Microbit/tools/draw_wiring.py`. Like Inventors, it only runs if we have all the kit, so no no-kit versions.
-
-**To decide:** whether it's MakeCode Python (the simulator still helps) or straight to MicroPython; and how to start a class where half know the wiring and half know the Python (pairs, one of each?).
-
-
-## micro:bit Robotics: robots that see and move
-Robots that drive around a floor mat, follow lines, see obstacles and do what you've coded. Very cool, and the most "wow" of any micro:bit course. The catch is the kit.
-
-**Ages:** 10+
-
-**Kit:** a robot buggy that the micro:bit plugs into (several makers do one: Kitronik, DFRobot and others), with line-following and distance sensors, plus printed floor mats (tracks, mazes, a city). Fancier ones add a small camera that recognises colours, faces or tags. **The cost is the problem:** a buggy is tens of pounds each (to check), a camera more, and a class needs a fair few even in pairs or threes. Not one per student. Spare batteries matter too: flat buggies end a class. **Servos** belong here too (an arm, a gripper, a turning head): we kept them out of micro:bit Inventors because a servo can draw enough power to make the micro:bit restart, so robots need their own battery pack powering the motors.
-
-**Rough shape:** drive in a square, follow a line, stop before the wall, find your way round a maze, race or play robot football, then a final challenge on the big mat. Everything in Blocks first, with a Python option for students who've done Blocks to Python.
-
-**Before planning:** price a class set properly (per robot, per pair, and the mats), see if the club, the school or a sponsor might fund it, or if anyone lends robots to clubs. And test one buggy: how robust is it, and how long do the batteries last?
-
-**Why it fits us:** very visible, physical feedback, and group work for free (one robot per small team). It suits the [Science Ninja Team Gatchaman](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) idea of project groups.
 
 
 # Other suggestions

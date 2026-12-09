@@ -10,7 +10,7 @@ This has to be ready to run by **31 December 2026**. Everything else is on hold 
 
 Done: the first pass of the [Intro Scratch Course](#intro-scratch-course) (December 2026).
 
-Parked until then: micro:bit 2, micro:bit 3, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
+Parked until then: micro:bit 2 to 5, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
 
 ## At a glance
 | Course | Status | Next step |
@@ -21,7 +21,9 @@ Parked until then: micro:bit 2, micro:bit 3, everything in [Other Courses](Other
 | [Festive lights](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md) | Written as an at-home project; now also the whole of Week 6 | Buy one strip and test a short piece clipped to a micro:bit |
 | [micro:bit 2: Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) | Reworked as micro:bit only (no kit), with a handout and short link per week. Code not yet tested | Test the code samples (see its to-dos) |
 | [micro:bit 3: micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md) | First draft: 6 weeks of breadboard circuits in Blocks, with a handout and short link per week. Only runs if we buy all its kit (about £240) | Build each week's circuit on Russell's 5609 (see its to-dos) |
-| [Other Courses](Other%20Courses/IDEAS.md) | Ideas only, now including Python Inventors and micro:bit Robotics | Pick one or two to plan properly |
+| [micro:bit 4: Python Inventors](Microbit/4%20-%20Python%20Inventors/README.md) | First draft (9 December 2026): the Inventors circuits in Python, ending in MicroPython, with a handout and short link per week. Needs the Inventors kit | Test the code, once the Inventors test kit is here |
+| [micro:bit 5: micro:bit Robotics](Microbit/5%20-%20Microbit%20Robotics/README.md) | Placeholder only | Compare robot buggies and their prices |
+| [Other Courses](Other%20Courses/IDEAS.md) | Ideas only | Pick one or two to plan properly |
 
 ## Intro Scratch Course
 Written: [README.md](Intro%20Scratch%20Course/README.md) (start here), [teacher_guide.md](Intro%20Scratch%20Course/teacher_guide.md), [assistant_guide.md](Intro%20Scratch%20Course/assistant_guide.md), the [lesson library](Intro%20Scratch%20Course/library.md), the [example course](Intro%20Scratch%20Course/example_course.md) and [handout.md](Intro%20Scratch%20Course/handout.md) (student handout for the example course).
@@ -59,7 +61,7 @@ To do:
 ## micro:bit 2: Blocks to Python
 Written: [README.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md), helpers' [session plans](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions.md), the student [course page](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/students.md) with one handout a week ([week_1.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/week_1.md) to [week_6.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/week_6.md), short links `mb2-1` to `mb2-6`), and the [cheat sheet](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/cheatsheet.md).
 
-**No kit, ever (decided 9 December 2026).** Just micro:bits. The OLED "kit track" is dropped (its lessons never really used the screen), and kept as [notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md) for the later Python Inventors idea. After the Blocks course, students go on to this course (Python) or micro:bit Inventors (the breadboard, in Blocks): one language per class. Runs after micro:bit 1.
+**No kit, ever (decided 9 December 2026).** Just micro:bits. The OLED "kit track" is dropped (its lessons never really used the screen), and kept as [notes](Microbit/4%20-%20Python%20Inventors/oled_sessions_notes.md) for Python Inventors. After the Blocks course, students go on to this course (Python) or micro:bit Inventors (the breadboard, in Blocks): one language per class. Runs after micro:bit 1.
 
 To do:
 - [ ] Test every code sample: the MakeCode Python ones in MakeCode (and flip each to Blocks to check it converts), the Week 6 ones in https://python.microbit.org/. Then on a real micro:bit. Fix the weekly handouts and sessions.md together.
@@ -80,10 +82,28 @@ To do:
   - Week 3: the knob's leg spacing (the diagram has f19, f21, f23), and analog write on pin 0. The RGB LED: its leg order (the diagram has red, −, green, blue), analog write on pins 13, 14 and 15 all at once, and whether the white looks white with three 220 Ω resistors.
   - Week 4: the distance sensor. Buy one Adafruit RCWL-1601 (The Pi Hut, only 8 left on 9 December 2026; DigiKey UK has plenty): does it work at the micro:bit's 3 V, from USB **and** on batteries? Do its pins come fitted? Do its size and pin order match the diagram? Does the **sonar** extension read it on pins 1 and 2?
   - Week 6: connecting a light strip to the breakout's pins: crocodile leads on the header pins, or jumper wires?
-- [ ] **Check one OLED screen** before ordering (Week 5), with hammer headers on pins 19 and 20: does the **SSD1306_OLED** extension work with it (and are the block names as on the handout)? Does the simulator show anything? How long does wiring take? The screen's pin order. Questions also in the [Python Inventors notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md). If the screen doesn't work out, Week 5 becomes a light-strip scoreboard.
+- [ ] **Check one OLED screen** before ordering (Week 5), with hammer headers on pins 19 and 20: does the **SSD1306_OLED** extension work with it (and are the block names as on the handout)? Does the simulator show anything? How long does wiring take? The screen's pin order. Questions also in the [Python Inventors notes](Microbit/4%20-%20Python%20Inventors/oled_sessions_notes.md). If the screen doesn't work out, Week 5 becomes a light-strip scoreboard.
 - [ ] Check the hammer headers fit the 5609's pin 19 and 20 holes, and how many boards one header does.
 - [ ] Time each week: is the quick win really about 10 minutes for a pair new to breadboards?
 - [ ] Then finalise the BOM and decide whether to run it.
+
+## micro:bit 4: Python Inventors
+Written (first draft, 9 December 2026): [README.md](Microbit/4%20-%20Python%20Inventors/README.md) (for helpers), the [student page](Microbit/4%20-%20Python%20Inventors/students.md) with one handout a week ([week_1.md](Microbit/4%20-%20Python%20Inventors/week_1.md) to [week_6.md](Microbit/4%20-%20Python%20Inventors/week_6.md), short links `mb4-1` to `mb4-6`), and the [OLED notes](Microbit/4%20-%20Python%20Inventors/oled_sessions_notes.md) it grew from. It reuses micro:bit Inventors' wiring diagrams.
+
+Where Blocks to Python and micro:bit Inventors meet: the Inventors kit, coded in **MakeCode Python** for Weeks 1 to 5 (the simulator, and the sonar and OLED extensions), then **MicroPython** on python.microbit.org in Week 6, with no screen or distance sensor that week. Pairs mix one student from each course. Only runs once the Inventors kit is bought; nothing extra to buy.
+
+To do:
+- [ ] Test every code sample in MakeCode (and flip each to Blocks), then on the Inventors test kit. Check the names: `AnalogPin` for pins 13 to 15, `pins.set_audio_pin_enabled`, `sonar.ping`, the `OLED` names, `//` and `str()`. Fix the handouts to match.
+- [ ] Week 6: check python.microbit.org on the club's laptops (it opens, and **Send to micro:bit** works in their browser), and that `pin13.write_analog` and friends drive the RGB LED.
+- [ ] Week 5: try two teams' radios in one room, and the simulator's two micro:bits.
+- [ ] Time each week: Week 1 has blink, traffic lights and a crossing; is that too much?
+
+## micro:bit 5: micro:bit Robotics
+A placeholder ([README.md](Microbit/5%20-%20Microbit%20Robotics/README.md)), so every micro:bit idea is listed. Nothing's written until we've picked a robot.
+
+To do (not before the Blocks course is done):
+- [ ] Compare robot buggies (Kitronik :MOVE Motor, 4tronix Bit:Bot, DFRobot Maqueen, Elecfreaks Cutebot): price per robot and per class, sensors, batteries, toughness, Python support.
+- [ ] Take the numbers to the Club Manager about funding.
 
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
@@ -95,7 +115,6 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
   - [ ] Pick a source control option kids can use without a command line.
   - [ ] **Timed dry run:** build the six weeks' games at home with the actual tool and model, and time each change. Most need to come back in under ~2 minutes to fit a 1-hour class (see "Will it fit in an hour?" in [IDEAS.md](Other%20Courses/IDEAS.md#vibe-coding-making-things-with-ai)).
 - **8-Bit Retro Coding:** pick one machine (Spectrum or C64) when it's planned.
-- **Python Inventors** (Python on the breadboard, after Blocks to Python or Inventors) and **micro:bit Robotics** (robots on floor mats; the cost per student is the problem): ideas for after Inventors. Both only run with all their kit. Python Inventors has a head start in the [OLED notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md).
 - [ ] Pick one or two ideas to plan properly. IDEAS.md suggests Make Music with Code and 8-Bit Retro first.
 - **Concepts**, not yet courses: [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) (group projects for kids the standard lessons don't grab) and [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md) (offline / mesh-network sessions).
 - **Butlerian Jihad classes:** two drop-in classes for when the internet's down and class is still on, in [classes.md](Other%20Courses/Butlerian%20Jihad/classes.md). Get ready before it happens:

@@ -48,3 +48,9 @@ Never change or reuse a short name once it's been used in class: someone might h
 | mb3-4 | Microbit/3 - Microbit Inventors/week_4.md | micro:bit Inventors | Week 4: How Far Away? | Give your micro:bit a new sense: a distance sensor, for a parking sensor and an intruder alarm. |
 | mb3-5 | Microbit/3 - Microbit Inventors/week_5.md | micro:bit Inventors | Week 5: Words on a Screen | Wire up a real screen, and show words, numbers and sensor readings on it. |
 | mb3-6 | Microbit/3 - Microbit Inventors/week_6.md | micro:bit Inventors | Week 6: Invent a Gadget | Put it all together: invent and build a gadget of your own. |
+| mb4-1 | Microbit/4 - Python Inventors/week_1.md | Python Inventors | Week 1: Traffic Lights in Python | Your first breadboard code in Python: blink an LED, then traffic lights with your own function, and a crossing button. |
+| mb4-2 | Microbit/4 - Python Inventors/week_2.md | Python Inventors | Week 2: Knobs and Colours | Turn a knob to dim a light, then mix any colour on one LED with a little maths. |
+| mb4-3 | Microbit/4 - Python Inventors/week_3.md | Python Inventors | Week 3: How Far, on Average? | A distance sensor that beeps like a parking sensor, and averages to smooth out jumpy readings. |
+| mb4-4 | Microbit/4 - Python Inventors/week_4.md | Python Inventors | Week 4: A Screen Full of Words | A real screen: a dashboard of the knob, temperature and light, with words and numbers together. |
+| mb4-5 | Microbit/4 - Python Inventors/week_5.md | Python Inventors | Week 5: Remote Sensing | Team up: one micro:bit measures distance, and sends it by radio to another's screen. |
+| mb4-6 | Microbit/4 - Python Inventors/week_6.md | Python Inventors | Week 6: Real MicroPython | The same Python real programmers use: rebuild a gadget in MicroPython, no blocks to fall back on. |
