@@ -1,0 +1,43 @@
+# Publishes the short links in SHORT_LINKS.md on GitHub Pages, e.g. mtg101.github.io/CCC/nov26-5.
+# Runs when a push changes the list (or the script, or this file), and can be run by hand
+# from the Actions tab on GitHub. Goes red if a link points at a file that doesn't exist.
+name: short links
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'SHORT_LINKS.md'
+      - '.github/scripts/build_short_links.py'
+      - '.github/workflows/short-links.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+      - name: Build the short-link pages
+        run: python3 .github/scripts/build_short_links.py _site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5

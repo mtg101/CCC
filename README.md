@@ -5,6 +5,8 @@ Where each course's planning has got to, and what's still to do: [PLAN.md](PLAN.
 
 Checks GitHub runs for us automatically, and what to do if one fails: [TESTS.md](TESTS.md).
 
+Short links for class, like mtg101.github.io/CCC/nov26-5, so assistants don't have to type long GitHub addresses: [SHORT_LINKS.md](SHORT_LINKS.md).
+
 # Scratch 2026-11
 The first classes I ran at the club.
 

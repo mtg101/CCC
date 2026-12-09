@@ -82,6 +82,15 @@ python3 .claude/skills/scratch-checkpoints/tests/test_build.py
 ## If the weekly runs stop
 GitHub pauses scheduled runs in a public repo after **60 days with no commits**, and emails a warning first. To turn them back on, go to the Actions tab, pick the workflow, and click **Enable workflow**.
 
+# Short links
+Publishes the short links in [SHORT_LINKS.md](SHORT_LINKS.md) (like mtg101.github.io/CCC/nov26-5) on GitHub Pages. Not really a test, but it does check every link: it goes red if a link points at a file that doesn't exist (moved or renamed), or a short name is used twice.
+
+The workflow is [.github/workflows/short-links.yml](.github/workflows/short-links.yml), and it runs [.github/scripts/build_short_links.py](.github/scripts/build_short_links.py).
+
+**When it runs:** when a push changes SHORT_LINKS.md (or the script, or the workflow). It can also be run by hand from the Actions tab.
+
+**If it fails:** the log says which row is wrong. Fix the path in SHORT_LINKS.md (if a page was moved, point the short name at its new place, don't make a new name) and push. Until then, the links already published keep working as they were.
+
 # Adding another test
 1. Write a script that checks something and **exits with an error** if the check fails (Python: `sys.exit(1)`).
 2. Copy [scratch-checkpoints.yml](.github/workflows/scratch-checkpoints.yml) to a new file in `.github/workflows/`. Change its `name`, the `paths` it watches, and the `run` line to run your script.

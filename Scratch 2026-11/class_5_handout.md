@@ -3,10 +3,9 @@ A 6-week course for students new to making computers do what they're told.
 
 All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
-- # Short link to this page: https://tinyurl.com/ccc-nov26-5
-
-
 ## Class 5 - December 12th
+**Short link to this page: [mtg101.github.io/CCC/nov26-5](https://mtg101.github.io/CCC/nov26-5)**
+
 No class on Dec 5th.
 
 ### Title: Hello, Micro:bit!
