@@ -1,7 +1,9 @@
 # Intro Scratch Course: Student Handout
 For students and their families. A 6-week course for students new to making computers do what they're told.
 
-<!-- Teachers: this is the student page for the example course. If you pick your own lessons, copy this into your course folder and change the table and stretch goals to match (see the Teacher's guide). -->
+**Short link to this page: [mtg101.github.io/CCC/scratch](https://mtg101.github.io/CCC/scratch)** ([TV version](https://mtg101.github.io/CCC/scratch/tv))
+
+<!-- Teachers: this is the student page for the example course. If you pick your own lessons, copy this into your course folder and change the table and stretch goals to match (see the Teacher's guide), and give your copy its own short link in SHORT_LINKS.md. -->
 
 ## What is Scratch?
 [Scratch](https://scratch.mit.edu/) is a free way to learn coding, made by MIT (a university in the USA) and used in schools all over the world. Instead of typing code, you snap together blocks, a bit like Lego, to make games, animations and stories.

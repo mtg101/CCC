@@ -4,6 +4,8 @@ A 6-week course for students new to making computers do what they're told.
 All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
 ## Class 4 - November 28th
+**Short link to this page: [mtg101.github.io/CCC/nov26-4](https://mtg101.github.io/CCC/nov26-4)** ([TV version](https://mtg101.github.io/CCC/nov26-4/tv))
+
 
 ### Title: Time for you own platform jumper game!
 Let's put together the interactive sprites, animates sprites and design we've learned to make our own platform jumping game!

@@ -6,6 +6,8 @@ A 6-week course for students new to making computers do what they're told.
 All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
 ## Class 1 - November 7th
+**Short link to this page: [mtg101.github.io/CCC/nov26-1](https://mtg101.github.io/CCC/nov26-1)** ([TV version](https://mtg101.github.io/CCC/nov26-1/tv))
+
 
 ### Title: We're going to learn how to make computers do what we want them to really do!
 We're going to follow the instructions in this course to make a clicker game about playing drums!

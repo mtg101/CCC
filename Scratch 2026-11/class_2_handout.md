@@ -4,6 +4,8 @@ A 6-week course for students new to making computers do what they're told.
 All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
 ## Class 2 - November 14th
+**Short link to this page: [mtg101.github.io/CCC/nov26-2](https://mtg101.github.io/CCC/nov26-2)** ([TV version](https://mtg101.github.io/CCC/nov26-2/tv))
+
 
 ### Title: Animations
 Last class we made Sprites react to things. Now we're going to make them move on their own!

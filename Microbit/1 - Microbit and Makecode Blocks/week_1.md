@@ -1,0 +1,31 @@
+# Week 1: Hello micro:bit
+Intro to micro:bit, week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+
+**Short link to this page: [mtg101.github.io/CCC/mb1-1](https://mtg101.github.io/CCC/mb1-1)** ([TV version](https://mtg101.github.io/CCC/mb1-1/tv))
+
+How every class works, and how to ask for help: [the course page](students.md).
+
+## Getting started (a helper will show you)
+- **MakeCode** is where you write the code. It works like Scratch: find a block, drag it in. The instructions are at the top: click **Next** to go on.
+- **The simulator** is the pretend micro:bit on the left. It runs your code straight away. Click its **A** and **B** buttons to try them. Always try your code here first!
+- **Download it to a real micro:bit:**
+  1. Plug your micro:bit into the laptop with the USB cable.
+  2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your micro:bit. After that, just click **Download**.
+  3. Watch the light on the back flash. Now your code is on the real micro:bit!
+  4. Plug in the battery pack, unplug the cable, and take it for a walk.
+  5. Changed your code? Download it again.
+
+## This week
+- **Quick win:** [Flashing Heart](https://makecode.microbit.org/#tutorial:/projects/flashing-heart)
+- **Menu:**
+  - [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag)
+  - [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons)
+  - [Tug-of-LED](https://makecode.microbit.org/#tutorial:/projects/tug-of-led)
+  - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds)
+  - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot)
+- **Change it:** make the heart beat faster. Draw your own picture. What should button B do?
+- **Challenge:** make an animation that plays when you press A.
+
+---
+
+[All weeks](students.md) · [Week 2 →](week_2.md)

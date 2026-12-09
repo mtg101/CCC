@@ -4,6 +4,8 @@ A 6-week course for students new to making computers do what they're told.
 All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
 ## Class 3 - November 21st
+**Short link to this page: [mtg101.github.io/CCC/nov26-3](https://mtg101.github.io/CCC/nov26-3)** ([TV version](https://mtg101.github.io/CCC/nov26-3/tv))
+
 
 ### Title: Pair Programming a Book
 This is a harder project, so we're going to work in pairs. Together you'll write a story and turn it into an interactive book in Scratch!

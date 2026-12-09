@@ -33,7 +33,7 @@ To do:
 - [ ] **Find more lessons for the library:** look for good tutorials elsewhere (Scratch's own tutorials at https://scratch.mit.edu/ideas, and others), and recheck the Raspberry Pi catalogue for new **one screen** (`editor-`) projects.
 
 ## Microbit 1: MakeCode Blocks
-Written: [README.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (helper plan), [students.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md), [KIT.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) (what each week uses), [traffic_lights.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md), and a draft shopping list in [BOM.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md).
+Written: [README.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (helper plan), [students.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) and a handout per week ([week_1.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/week_1.md) to week_6.md, short links mb1-1 to mb1-6), [KIT.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) (what each week uses), [traffic_lights.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md), and a draft shopping list in [BOM.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md).
 
 To do, in this order:
 - [ ] **Use what we learn from Class 5 of [Scratch 2026-11](Scratch%202026-11/lessons.md#class-5---december-12th-no-class-dec-5th)** (12 December): a one-off micro:bit taster that runs emoji, name badge, buttons and sounds, dice, a pick-and-choose of sensors (light, clap, touch), then radio. Write down how far students got, which sensors they picked and what they got stuck on, in its [learnings](Scratch%202026-11/learnings.md), and use that to set the pace of the 6 weeks.
@@ -60,6 +60,7 @@ To do:
 Written: [README.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md), session plans [with the breadboard kit](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions_kit.md) and [micro:bit only](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions_microbit_only.md), [handout.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/handout.md), [cheatsheet.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/cheatsheet.md).
 
 To do:
+- [ ] **Sort out the two tracks first: the lessons never actually use the OLED screens.** The kit track is meant to use a screen every week, but the weekly lessons don't really. Rework the session plans (and handout) so the kit track really uses the screen, or rethink the two tracks. Then give the course one student handout per week, like Microbit 1, with short links mb2-1 to mb2-6 (already live, pointing at handout.md for now).
 - [ ] Test every code sample: the MakeCode Python ones in MakeCode (and flip each to Blocks to check it converts), the Week 6 ones in https://python.microbit.org/. Then on a real micro:bit.
 - [ ] Check the cheatsheet matches what the sessions actually use.
 - [ ] Runs after Microbit 1. The micro:bit only track needs no extra kit; the kit track reuses the intro course's kit and adds the OLED screens.

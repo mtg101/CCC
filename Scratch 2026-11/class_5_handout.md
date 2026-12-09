@@ -17,6 +17,14 @@ We're not using Scratch for this, but MakeCode works just like Scratch with nice
 ### Course: https://makecode.microbit.org/
 - here you can find all of today's tutorials to edit and download to the Micro:bit
 
+### Download it to your Micro:bit
+Try your code in the simulator (the pretend Micro:bit on the left) first, then:
+1. Plug your Micro:bit into the laptop with the USB cable.
+2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your Micro:bit. After that, just click **Download**.
+3. Watch the light on the back flash. Now your code is on the real Micro:bit!
+4. Got a battery pack? Plug it in, unplug the cable, and take it for a walk.
+5. Changed your code? Download it again.
+
 ### Goals: 
 Let's work as a class to try some fun things with the Micro:bit devices...
 

@@ -2,6 +2,7 @@
 A 6-week course where students make a tiny real computer do what they tell it: pictures on the LED screen, buttons, shaking and tilting, light and temperature sensors, sound, radio messages to each other, and finally wiring up their own traffic lights and a strip of colour-changing Christmas lights on a breadboard.
 
 - Student page (share this one): [students.md](students.md)
+- Each week's handout: [1](week_1.md) · [2](week_2.md) · [3](week_3.md) · [4](week_4.md) · [5](week_5.md) · [6](week_6.md). Short links mtg101.github.io/CCC/mb1-1 to mb1-6, and add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 - Week 6 guides: [traffic_lights.md](traffic_lights.md), then [christmas_lights.md](christmas_lights.md)

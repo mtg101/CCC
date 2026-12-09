@@ -17,15 +17,23 @@ Add a row to the table below and push. GitHub makes the link within a couple of 
 
 Never change or reuse a short name once it's been used in class: someone might have it written down.
 
+**Every real course has them.** Each week's student handout gets a short link, a TV page and a row here (with the week's title and summary), and the link at the top of the handout. A course with one handout for the whole course (like the Intro Scratch Course) gets one short link for the course, with the course's title and summary. Ideas in [Other Courses](Other%20Courses/IDEAS.md) don't need them until they become real courses.
+
 | Short name | Page | Title | Summary |
 |---|---|---|---|
+| nov26-1 | Scratch 2026-11/class_1_handout.md | Class 1: Drum Star | Make a clicker game about playing drums, and learn how to make computers do what we really want them to do! |
+| nov26-2 | Scratch 2026-11/class_2_handout.md | Class 2: Animations | Last class we made sprites react to things. Now we make them move on their own, in Lost in Space. |
+| nov26-3 | Scratch 2026-11/class_3_handout.md | Class 3: Pair Programming a Book | Work in pairs: write a short story together, then turn it into an interactive book in Scratch. |
+| nov26-4 | Scratch 2026-11/class_4_handout.md | Class 4: Your Own Platform Jumper Game | Put together everything we've learned to make your own platform jumping game, with your own designs. |
 | nov26-5 | Scratch 2026-11/class_5_handout.md | Class 5: Hello, Micro:bit! | Today we play with micro:bits: tiny computers with lights, buttons, sensors and a speaker. We program them in MakeCode, with blocks just like Scratch. |
-| mb1-1 | Microbit/1 - Microbit and Makecode Blocks/students.md | Week 1: Hello micro:bit | Make a tiny real computer do what you tell it! Draw pictures on its lights and program its buttons, in MakeCode: blocks just like Scratch. |
-| mb1-2 | Microbit/1 - Microbit and Makecode Blocks/students.md | Week 2: Shake it, tilt it | Shake it to roll a dice, tilt it, flip a coin, play rock paper scissors: your micro:bit can feel how it moves. |
-| mb1-3 | Microbit/1 - Microbit and Makecode Blocks/students.md | Week 3: Sensors | Temperature, light, a compass, even a microphone: make your micro:bit sense the world around it. |
-| mb1-4 | Microbit/1 - Microbit and Makecode Blocks/students.md | Week 4: Make some noise | Melodies, sound effects and your own tunes from the micro:bit's speaker. |
-| mb1-5 | Microbit/1 - Microbit and Makecode Blocks/students.md | Week 5: Radio | Send messages, pictures and votes between micro:bits by radio. |
-| mb1-6 | Microbit/1 - Microbit and Makecode Blocks/students.md | Week 6: Traffic lights and tree lights | Plug your micro:bit into a breadboard and control real lights: traffic lights, then a rainbow of colour-changing lights. |
+| nov26-6 | Scratch 2026-11/class_6_handout.md | Class 6: Happy Holidays! | Make an animated scene in Scratch showing how you celebrate winter, then show it to your family at pickup. |
+| scratch | Intro Scratch Course/handout.md | Intro to Scratch | A 6-week course for students new to making computers do what they're told: games, animations and stories, made by snapping blocks together. |
+| mb1-1 | Microbit/1 - Microbit and Makecode Blocks/week_1.md | Week 1: Hello micro:bit | Make a tiny real computer do what you tell it! Draw pictures on its lights and program its buttons, in MakeCode: blocks just like Scratch. |
+| mb1-2 | Microbit/1 - Microbit and Makecode Blocks/week_2.md | Week 2: Shake it, tilt it | Shake it to roll a dice, tilt it, flip a coin, play rock paper scissors: your micro:bit can feel how it moves. |
+| mb1-3 | Microbit/1 - Microbit and Makecode Blocks/week_3.md | Week 3: Sensors | Temperature, light, a compass, even a microphone: make your micro:bit sense the world around it. |
+| mb1-4 | Microbit/1 - Microbit and Makecode Blocks/week_4.md | Week 4: Make some noise | Melodies, sound effects and your own tunes from the micro:bit's speaker. |
+| mb1-5 | Microbit/1 - Microbit and Makecode Blocks/week_5.md | Week 5: Radio | Send messages, pictures and votes between micro:bits by radio. |
+| mb1-6 | Microbit/1 - Microbit and Makecode Blocks/week_6.md | Week 6: Traffic lights and tree lights | Plug your micro:bit into a breadboard and control real lights: traffic lights, then a rainbow of colour-changing lights. |
 | mb2-1 | Microbit/2 - Microbit Blocks to Python/handout.md | Week 1: Same Code, Three Languages | A shake dice in blocks, then flip it to see the same program in Python and JavaScript. The blocks were writing code for you all along! |
 | mb2-2 | Microbit/2 - Microbit Blocks to Python/handout.md | Week 2: Typing Is Coding | Write a name badge in Python, then go on a bug hunt. |
 | mb2-3 | Microbit/2 - Microbit Blocks to Python/handout.md | Week 3: Keeping Score | A step counter, and a thermometer with opinions. |

@@ -4,6 +4,8 @@ A 6-week course for students new to making computers do what they're told.
 All classes: https://github.com/mtg101/CCC/tree/main/Scratch%202026-11
 
 ## Class 6 - December 19th
+**Short link to this page: [mtg101.github.io/CCC/nov26-6](https://mtg101.github.io/CCC/nov26-6)** ([TV version](https://mtg101.github.io/CCC/nov26-6/tv))
+
 
 ### Title: Happy Holidays!
 Let's make our own animated scenes in Scratch showing how we all celebrate winter in different ways, and then show them to our families when they pick us up. 
