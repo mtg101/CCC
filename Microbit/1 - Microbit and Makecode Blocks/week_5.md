@@ -1,11 +1,12 @@
-# Week 5: Radio
-Intro to micro:bit, week 5 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+# Intro to micro:bit with MakeCode Blocks
+## Week 5: Radio
+Week 5 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb1-5](https://mtg101.github.io/CCC/mb1-5)** ([TV version](https://mtg101.github.io/CCC/mb1-5/tv))
 
 How every class works, and how to ask for help: [the course page](students.md).
 
-## This week
+### This week
 - **First:** get your group's **radio group number** from a helper. Only use your number!
 - **Quick win:** build it yourself!
   - **on start** → **radio set group** (your number)
@@ -22,7 +23,7 @@ How every class works, and how to ask for help: [the course page](students.md).
 - **Peek at the code:** at the end, click the **Python** button at the top of MakeCode. It's the same radio program, written as text! That's what our next course, Microbit Blocks to Python, is all about.
 - **Next week:** your micro:bit plugs into a breadboard and controls real lights!
 
-## Download it to your micro:bit
+### Download it to your micro:bit
 Try your code in the simulator first, then:
 1. Plug your micro:bit into the laptop with the USB cable.
 2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your micro:bit. After that, just click **Download**.

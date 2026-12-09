@@ -1,11 +1,12 @@
-# Week 2: Shake it, tilt it
-Intro to micro:bit, week 2 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+# Intro to micro:bit with MakeCode Blocks
+## Week 2: Shake it, tilt it
+Week 2 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb1-2](https://mtg101.github.io/CCC/mb1-2)** ([TV version](https://mtg101.github.io/CCC/mb1-2/tv))
 
 How every class works, and how to ask for help: [the course page](students.md).
 
-## This week
+### This week
 - **Quick win:** [Dice](https://makecode.microbit.org/#tutorial:/projects/dice)
 - **Menu:**
   - [Coin Flipper](https://makecode.microbit.org/#tutorial:/projects/coin-flipper)
@@ -17,7 +18,7 @@ How every class works, and how to ask for help: [the course page](students.md).
 - **Change it:** make a 12-sided dice. Add lizard and Spock to rock paper scissors.
 - **Challenge:** a magic 8-ball that gives a random answer when you shake it.
 
-## Download it to your micro:bit
+### Download it to your micro:bit
 Try your code in the simulator first, then:
 1. Plug your micro:bit into the laptop with the USB cable.
 2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your micro:bit. After that, just click **Download**.

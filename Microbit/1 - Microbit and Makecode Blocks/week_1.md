@@ -1,11 +1,12 @@
-# Week 1: Hello micro:bit
-Intro to micro:bit, week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+# Intro to micro:bit with MakeCode Blocks
+## Week 1: Hello micro:bit
+Week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb1-1](https://mtg101.github.io/CCC/mb1-1)** ([TV version](https://mtg101.github.io/CCC/mb1-1/tv))
 
 How every class works, and how to ask for help: [the course page](students.md).
 
-## Getting started (a helper will show you)
+### Getting started (a helper will show you)
 - **MakeCode** is where you write the code. It works like Scratch: find a block, drag it in. The instructions are at the top: click **Next** to go on.
 - **The simulator** is the pretend micro:bit on the left. It runs your code straight away. Click its **A** and **B** buttons to try them. Always try your code here first!
 - **Download it to a real micro:bit:**
@@ -15,7 +16,7 @@ How every class works, and how to ask for help: [the course page](students.md).
   4. Plug in the battery pack, unplug the cable, and take it for a walk.
   5. Changed your code? Download it again.
 
-## This week
+### This week
 - **Quick win:** [Flashing Heart](https://makecode.microbit.org/#tutorial:/projects/flashing-heart)
 - **Menu:**
   - [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag)

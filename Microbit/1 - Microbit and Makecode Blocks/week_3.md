@@ -1,11 +1,12 @@
-# Week 3: Sensors
-Intro to micro:bit, week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+# Intro to micro:bit with MakeCode Blocks
+## Week 3: Sensors
+Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb1-3](https://mtg101.github.io/CCC/mb1-3)** ([TV version](https://mtg101.github.io/CCC/mb1-3/tv))
 
 How every class works, and how to ask for help: [the course page](students.md).
 
-## This week
+### This week
 - **Quick win:** build it yourself! **on button A pressed** → **show number** → **temperature**. Then make button B show the **light level**. Cover the micro:bit with your hand and press B again.
 - **Menu:**
   - [Light Level Meter](https://makecode.microbit.org/#tutorial:/projects/light-level-meter)
@@ -18,7 +19,7 @@ How every class works, and how to ask for help: [the course page](students.md).
 - **Change it:** make a night light: **if** it's dark, light up the screen, **else** clear it.
 - **Challenge:** a thermometer that says too hot, too cold, or just right. Or an alarm for a dark box!
 
-## Download it to your micro:bit
+### Download it to your micro:bit
 Try your code in the simulator first, then:
 1. Plug your micro:bit into the laptop with the USB cable.
 2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your micro:bit. After that, just click **Download**.

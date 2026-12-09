@@ -2,11 +2,11 @@
 
 Each row of the table becomes <out>/<name>/index.html, a tiny page that jumps
 straight to the file on GitHub, and <out>/<name>/tv/index.html for the
-classroom TV: the row's title and summary (what we're doing this week), and the
-short link in giant letters for assistants to copy.
+classroom TV: the row's course, title and summary (what we're doing this week),
+and the short link in giant letters for assistants to copy.
 
-Table rows: | short name | page | title | summary |. Title and summary can be
-left empty. Fails (so the workflow goes red) if a row's
+Table rows: | short name | page | course | title | summary |. Course, title and
+summary can be left empty. Fails (so the workflow goes red) if a row's
 file doesn't exist, a name is used twice, or a name has odd characters.
 
 Usage: python build_short_links.py [out_dir]   (default: _site)
@@ -51,6 +51,7 @@ TV_PAGE = """<!DOCTYPE html>
 html, body {{ height: 100%; margin: 0; background: #fff; color: #000; }}
 body {{ display: flex; flex-direction: column; align-items: center; justify-content: center;
        font-family: sans-serif; text-align: center; }}
+#course {{ font-size: 3vw; color: #555; margin: 0 4vw 1vh; }}
 #title {{ font-weight: bold; font-size: 5vw; margin: 0 4vw; }}
 #summary {{ font-size: 2.6vw; color: #333; max-width: 85vw; margin: 2vh 0 0; line-height: 1.3; }}
 #link {{ font-family: "DejaVu Sans Mono", Consolas, Menlo, monospace; font-weight: bold;
@@ -79,10 +80,10 @@ def read_links():
     text = (REPO / "SHORT_LINKS.md").read_text(encoding="utf-8")
     for line in text.splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if not line.strip().startswith("|") or len(cells) not in (2, 4):
+        if not line.strip().startswith("|") or len(cells) not in (2, 5):
             continue
         name, page = cells[:2]
-        title, summary = cells[2:] if len(cells) == 4 else ("", "")
+        course, title, summary = cells[2:] if len(cells) == 5 else ("", "", "")
         if name.lower() == "short name" or set(name) <= set("-: "):
             continue  # header and divider rows
         if not NAME_OK.match(name):
@@ -92,7 +93,7 @@ def read_links():
         elif not (REPO / page).is_file():
             errors.append(f"{name!r}: no such file {page!r}")
         else:
-            links[name] = (page, title, summary)
+            links[name] = (page, course, title, summary)
     return links, errors
 
 
@@ -101,8 +102,9 @@ def page(title, url):
                        js_url=repr(url))
 
 
-def tv_top(title, summary):
-    top = f'<div id="title">{html.escape(title)}</div>\n' if title else ""
+def tv_top(course, title, summary):
+    top = f'<div id="course">{html.escape(course)}</div>\n' if course else ""
+    top += f'<div id="title">{html.escape(title)}</div>\n' if title else ""
     return top + (f'<p id="summary">{html.escape(summary)}</p>\n' if summary else "")
 
 
@@ -115,13 +117,13 @@ def main():
         sys.exit("SHORT_LINKS.md has no links in its table")
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page("Catford Coding Club", HOME), encoding="utf-8")
-    for name, (path, title, summary) in links.items():
+    for name, (path, course, title, summary) in links.items():
         (out / name).mkdir(exist_ok=True)
         url = BLOB + quote(path)
         (out / name / "index.html").write_text(page(title or path, url), encoding="utf-8")
         (out / name / "tv").mkdir(exist_ok=True)
         (out / name / "tv" / "index.html").write_text(
-            TV_PAGE.format(link=html.escape(SHORT + name), top=tv_top(title, summary)),
+            TV_PAGE.format(link=html.escape(SHORT + name), top=tv_top(course, title, summary)),
             encoding="utf-8")
         print(f"{name} -> {url}")
 
