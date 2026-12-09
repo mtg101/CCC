@@ -1,7 +1,8 @@
 """Build the short-link site from SHORT_LINKS.md.
 
 Each row of the table becomes <out>/<name>/index.html, a tiny page that jumps
-straight to the file on GitHub. Fails (so the workflow goes red) if a row's
+straight to the file on GitHub, and <out>/<name>/tv/index.html, the short link
+in giant letters for the classroom TV. Fails (so the workflow goes red) if a row's
 file doesn't exist, a name is used twice, or a name has odd characters.
 
 Usage: python build_short_links.py [out_dir]   (default: _site)
@@ -15,6 +16,7 @@ from urllib.parse import quote
 REPO = Path(__file__).resolve().parents[2]
 BLOB = "https://github.com/mtg101/CCC/blob/main/"
 HOME = "https://github.com/mtg101/CCC"
+SHORT = "mtg101.github.io/CCC/"
 NAME_OK = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 PAGE = """<!DOCTYPE html>
@@ -28,6 +30,40 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
 <p>Going to <a href="{url}">{title}</a>...</p>
+</body>
+</html>
+"""
+
+
+# Monospace so 1 and l, 0 and O look different. The script sizes the text to
+# fill the screen's width; the CSS size is the fallback if scripts are off.
+TV_PAGE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{link}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+html, body {{ height: 100%; margin: 0; background: #fff; color: #000; }}
+body {{ display: flex; flex-direction: column; align-items: center; justify-content: center;
+       font-family: "DejaVu Sans Mono", Consolas, Menlo, monospace; }}
+#link {{ font-weight: bold; font-size: 5.5vw; white-space: nowrap; }}
+#page {{ font-family: sans-serif; font-size: 2.5vw; color: #555; margin-top: 4vh; }}
+</style>
+</head>
+<body>
+<div id="link">{link}</div>
+<div id="page">{title}</div>
+<script>
+function fit() {{
+  var el = document.getElementById('link');
+  el.style.fontSize = '100px';
+  el.style.fontSize = Math.min(100 * window.innerWidth * 0.94 / el.scrollWidth,
+                               window.innerHeight * 0.4) + 'px';
+}}
+window.addEventListener('resize', fit);
+fit();
+</script>
 </body>
 </html>
 """
@@ -72,6 +108,10 @@ def main():
         (out / name).mkdir(exist_ok=True)
         url = BLOB + quote(path)
         (out / name / "index.html").write_text(page(path, url), encoding="utf-8")
+        (out / name / "tv").mkdir(exist_ok=True)
+        (out / name / "tv" / "index.html").write_text(
+            TV_PAGE.format(link=html.escape(SHORT + name), title=html.escape(path)),
+            encoding="utf-8")
         print(f"{name} -> {url}")
 
 

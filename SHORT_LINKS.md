@@ -5,11 +5,14 @@ GitHub page addresses are long, and assistants have to type them into every lapt
 
 Each one jumps straight to the page on GitHub. They're ours (on GitHub Pages), so they never expire and have no adverts.
 
+**For the big TV:** add **/tv** to any short link, e.g. **mtg101.github.io/CCC/nov26-5/tv**. It shows the short link in giant letters, filling the screen, so assistants can copy it onto every laptop.
+
 ## Adding one
 Add a row to the table below and push. GitHub makes the link within a couple of minutes (see [TESTS.md](TESTS.md#short-links)).
 - **Short name:** lower-case letters, numbers and dashes only. Keep it short, it's for typing.
 - **Page:** the file's path in this repo, exactly as it is, spaces and all.
-- Put the short link at the top of the page too, so it's on the projector.
+- Put the short link at the top of the page too, with its TV version next to it:
+  `**Short link to this page: [mtg101.github.io/CCC/nov26-5](https://mtg101.github.io/CCC/nov26-5)** ([TV version](https://mtg101.github.io/CCC/nov26-5/tv))`
 
 Never change or reuse a short name once it's been used in class: someone might have it written down.
 
