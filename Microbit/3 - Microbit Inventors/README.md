@@ -3,7 +3,7 @@
 
 > **Work in progress.** A first draft, not yet tried in class or built for real: the circuits and code haven't been tested (see [PLAN.md](../../PLAN.md#microbit-3-microbit-inventors)).
 
-A 6-week course where students build real circuits on a breadboard and control them with their micro:bit: LEDs, buttons, a knob, a distance sensor and a screen, ending with a gadget of their own. Everything they wire up is something the micro:bit doesn't already have: no light or temperature sensors on the breadboard, when the micro:bit has its own. Everything is coded in **MakeCode Blocks**, which they already know: the new thing each week is the electronics, not the code.
+A 6-week course where students build real circuits on a breadboard and control them with their micro:bit: LEDs, buttons, a knob, a colour-mixing LED, a distance sensor and a screen, ending with a gadget of their own. Everything they wire up is something the micro:bit doesn't already have: no light or temperature sensors on the breadboard, when the micro:bit has its own. Everything is coded in **MakeCode Blocks**, which they already know: the new thing each week is the electronics, not the code.
 
 - Student page (share this one): [students.md](students.md)
 - Each week's handout: [1: Your Own Buttons](week_1.md) · [2: Pedestrian Crossing](week_2.md) · [3: Dimmers and Knobs](week_3.md) · [4: How Far Away?](week_4.md) · [5: Words on a Screen](week_5.md) · [6: Invent a Gadget](week_6.md). Short links mtg101.github.io/CCC/mb3-1 to mb3-6; add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
@@ -16,14 +16,14 @@ For students who've done [Intro to micro:bit with MakeCode Blocks](../1%20-%20Mi
 
 After the Blocks course, students go one of two ways: **this course** (the breadboard, staying in Blocks) or [micro:bit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md) (typing code, no kit). One language per class, so students can help each other. The two meet later in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard) (still an idea).
 
-**We only run it with all the kit** (about £235 for a class in pairs: see [BOM.md](BOM.md)). So there are no no-kit versions of the lessons.
+**We only run it with all the kit** (about £240 for a class in pairs: see [BOM.md](BOM.md)). So there are no no-kit versions of the lessons.
 
 ## The six weeks
 | Week | Title | Quick win | Main build | New parts |
 |---|---|---|---|---|
 | [1](week_1.md) | [Your Own Buttons](week_1.md) | Blink one LED | An LED you switch with your own button | Breakout, breadboard, LED, resistor, button |
 | [2](week_2.md) | [Pedestrian Crossing](week_2.md) | Three LEDs | UK traffic lights, then a crossing with a button and a beeping green man | Amber and green LEDs |
-| [3](week_3.md) | [Dimmers and Knobs](week_3.md) | Fade an LED | A knob that drives a bar graph, then a dimmer switch | Potentiometer |
+| [3](week_3.md) | [Dimmers and Knobs](week_3.md) | Fade an LED | A knob that drives a bar graph, a dimmer switch, then mixing any colour | Potentiometer, RGB LED |
 | [4](week_4.md) | [How Far Away?](week_4.md) | How far is your hand? | A parking sensor, then an intruder alarm | Ultrasonic distance sensor |
 | [5](week_5.md) | [Words on a Screen](week_5.md) | "Hello!" on the screen | A labelled sensor reading | OLED screen |
 | [6](week_6.md) | [Invent a Gadget](week_6.md) | Pick a gadget | Build it, one bit at a time | Anything from the box |
@@ -60,7 +60,7 @@ Let them drive: point at the hole, don't move the wire for them.
 ## Week by week, for helpers
 - **Week 1:** the "Out of the screen" and "Your kit" sections on the page are the intro. Don't read them out: go round and show each pair the breadboard picture as they start. **Pull up** on pin 8 is the tricky idea: the button reads 0 when pressed.
 - **Week 2:** the beeping can make the red LED flicker (sound also goes out of pin 0); the page has the fix. The crossing is a big step: help pairs plan the order on paper first.
-- **Week 3:** analog write (0 to 1023) is new. Knobs vary: check the leg spacing of the ones we buy, and redraw the diagram if it's different.
+- **Week 3:** analog write (0 to 1023) is new. Knobs vary: check the leg spacing of the ones we buy, and redraw the diagram if it's different. The RGB LED is the "wow": point out that every screen in the room works the same way, and bring a magnifying glass if you have one, to look at the TV. Check its legs: the longest is −, and ours go red, −, green, blue.
 - **Week 4:** the **sonar** extension, and the sensor's pin labels: check them before it's wired. The simulator can't show a distance, so download often. If a sensor gives 0 or nonsense, check it's getting power (3V to VCC) and that TRIG and ECHO aren't swapped.
 - **Week 5:** the screen needs hammer headers on pins 19 and 20 (fitted by helpers before Week 1) and the **SSD1306_OLED** extension. Check each screen's pin labels before it's wired. No simulator this week, so download often.
 - **Week 6:** the gadgets are a menu, not a test. No "press as fast as you can" games: excited students bash the buttons and break them. Pairs who finish early add a sound, a score or radio. Some pairs will want the light strip: it needs pin 0, so other parts come off it.

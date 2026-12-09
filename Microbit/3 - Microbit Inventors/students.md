@@ -1,5 +1,5 @@
 # micro:bit Inventors
-Make real things with your micro:bit: lights, buttons, a knob, a distance sensor and a screen, built on a breadboard.
+Make real things with your micro:bit: lights, buttons, a knob, a colour-mixing light, a distance sensor and a screen, built on a breadboard.
 
 - MakeCode (where we write the code): https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC

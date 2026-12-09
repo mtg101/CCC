@@ -25,6 +25,7 @@ Numbers assume a class of about **12 students in pairs**, so 6 kits on the table
 | 220 Ω resistors (red, red, brown) | 6 | Week 1 |
 | Tall buttons (tactile switches) | 2 | Weeks 1 and 2 |
 | Knob (10K potentiometer) | 1 | Week 3 |
+| RGB LED (common cathode, diffused) | 1 | Week 3 |
 | Ultrasonic distance sensor (3 V) | 1 | Week 4 |
 | OLED screen, 128 × 64, I2C | 1 | Week 5 |
 

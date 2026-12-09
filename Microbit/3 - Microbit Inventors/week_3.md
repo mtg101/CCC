@@ -36,14 +36,41 @@ A **potentiometer** is a knob that turns. Its middle leg gives a number that cha
 ### Then: a dimmer switch
 Add **analog write pin P0 to (analog read pin P1)** inside your **forever**. Now the knob sets the LED's brightness, like a real dimmer switch.
 
+### Then: mix any colour
+Last week you had three LEDs, one colour each. An **RGB LED** has three tiny LEDs inside one bulb: **r**ed, **g**reen and **b**lue. Turn on more than one and they mix.
+
+1. Take out the red LED, its resistor and the pin 0 wire. Leave the knob where it is.
+2. Wire up the RGB LED. Its **longest leg is −**. Each colour leg gets its own resistor, which jumps the gap in the middle of the breadboard.
+
+![Wiring diagram: an RGB LED with its four legs in d8 to d11, in the order red, minus (the longest), green, blue. Pin 13 to j8, pin 14 to j10 and pin 15 to j11, each with a resistor jumping the gap to the colour's leg. A short wire from a9 to the bottom minus line, and a long one joining the bottom minus line to the top one. The knob is still on pin 1.](diagrams/rgb_knob.png)
+
+3. Build: **on button A pressed** → **digital write pin P13 to 1**. Download it and press **A**: red!
+4. Now try pin 14 (green) and pin 15 (blue). Then turn on two at once, then all three:
+
+| Turn on | You get |
+|---|---|
+| red + green | yellow |
+| red + blue | purple |
+| green + blue | sky blue (cyan) |
+| red + green + blue | white! |
+
+5. Now use **analog write** for each colour, so you choose *how much* of each: **analog write P13 to 1023**, **P14 to 200**, **P15 to 0**. What colour is that? Try your own numbers.
+
+**This is how every colour screen works.** Your phone, a laptop, the TV on the wall: every dot on the screen is three tiny lights, red, green and blue, side by side. Each dot sets how much of each it shows, and that's how they make every colour you've ever seen on a screen. If a helper has a magnifying glass, look at the TV through it: you'll see the tiny red, green and blue lights.
+
+Remember the light strip from the Blocks course? Every light on it is an RGB LED with a little chip inside, so it needs one wire instead of three.
+
 ### Change it
 - Make the knob set how fast the LED **blinks** instead.
 - Show the knob's number on the screen when you press **A**.
 - Turn it the other way round: knob up, LED dimmer (hint: **1023 −** the reading).
+- Find your favourite colour. Write down its three numbers.
 
 ### Challenge
 - A **theremin**: **play tone** with the knob's reading as the frequency. Turn to change the note!
 - A **safe**: the knob has to be in the right place, then you press **A**. Right number? Show a tick. Wrong? A cross and a buzz.
+- A **colour knob**: in a **forever**, analog write the knob's reading to red and **1023 −** the reading to blue. Turn it: red fades to purple, then blue.
+- A **mood light**: press **A** to pick a new random colour (**pick random 0 to 1023** for each of the three).
 - Put your traffic lights back, and make the knob choose which light is on.
 
 ### Download it to your micro:bit

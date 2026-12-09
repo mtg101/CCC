@@ -20,7 +20,7 @@ Parked until then: micro:bit 2, micro:bit 3, everything in [Other Courses](Other
 | [micro:bit 1: MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) | 6 weeks written, with a handout and short link per week. Week 6 is light strips on crocodile clips (no breadboards). Kit not bought | Feedback from the one-off micro:bit class (12 December), agree the 6-week plan, then finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md) |
 | [Festive lights](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md) | Written as an at-home project; now also the whole of Week 6 | Buy one strip and test a short piece clipped to a micro:bit |
 | [micro:bit 2: Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) | Reworked as micro:bit only (no kit), with a handout and short link per week. Code not yet tested | Test the code samples (see its to-dos) |
-| [micro:bit 3: micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md) | First draft: 6 weeks of breadboard circuits in Blocks, with a handout and short link per week. Only runs if we buy all its kit (about £235) | Build each week's circuit on Russell's 5609 (see its to-dos) |
+| [micro:bit 3: micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md) | First draft: 6 weeks of breadboard circuits in Blocks, with a handout and short link per week. Only runs if we buy all its kit (about £240) | Build each week's circuit on Russell's 5609 (see its to-dos) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Ideas only, now including Python Inventors and micro:bit Robotics | Pick one or two to plan properly |
 
 ## Intro Scratch Course
@@ -69,14 +69,14 @@ To do:
 ## micro:bit 3: micro:bit Inventors
 Written (first draft, 9 December 2026): [README.md](Microbit/3%20-%20Microbit%20Inventors/README.md) (for helpers), the [student page](Microbit/3%20-%20Microbit%20Inventors/students.md) with one handout a week ([week_1.md](Microbit/3%20-%20Microbit%20Inventors/week_1.md) to [week_6.md](Microbit/3%20-%20Microbit%20Inventors/week_6.md), short links `mb3-1` to `mb3-6`), [KIT.md](Microbit/3%20-%20Microbit%20Inventors/KIT.md), the draft [BOM.md](Microbit/3%20-%20Microbit%20Inventors/BOM.md) (the breadboard kit, moved from micro:bit 1's) and the wiring diagrams, drawn by the shared [micro:bit/tools/draw_wiring.py](Microbit/tools/draw_wiring.py).
 
-**Only runs if we buy all the kit** (decided 9 December 2026): about £235 for a class in pairs. So no no-kit versions of the lessons. Every part is something the micro:bit doesn't already have, and no "press as fast as you can" games (decided 9 December 2026). The other way on from the Blocks course, beside Blocks to Python: one language per class (Blocks here).
+**Only runs if we buy all the kit** (decided 9 December 2026): about £240 for a class in pairs. So no no-kit versions of the lessons. Every part is something the micro:bit doesn't already have, and no "press as fast as you can" games (decided 9 December 2026). The other way on from the Blocks course, beside Blocks to Python: one language per class (Blocks here).
 
 To do:
 - [ ] **Build every week's circuit on Russell's 5609 and run its code,** in the simulator and for real. Russell has most of the parts from starter packs. Fix the handouts and diagrams to match what really works:
   - Week 1: does **set pull pin P8 to up** and a button to 0V read 0 when pressed? Does the simulator let you press pin 8?
   - Week 1: does the tall button fit across the gap (e20, f20, e22, f22), or do its legs need straightening?
   - Week 2: does **set audio pin enabled false** stop the red LED flickering when it beeps?
-  - Week 3: the knob's leg spacing (the diagram has f19, f21, f23), and analog write on pin 0.
+  - Week 3: the knob's leg spacing (the diagram has f19, f21, f23), and analog write on pin 0. The RGB LED: its leg order (the diagram has red, −, green, blue), analog write on pins 13, 14 and 15 all at once, and whether the white looks white with three 220 Ω resistors.
   - Week 4: the distance sensor. Buy one Adafruit RCWL-1601 (The Pi Hut, only 8 left on 9 December 2026; DigiKey UK has plenty): does it work at the micro:bit's 3 V, from USB **and** on batteries? Do its pins come fitted? Do its size and pin order match the diagram? Does the **sonar** extension read it on pins 1 and 2?
   - Week 6: connecting a light strip to the breakout's pins: crocodile leads on the header pins, or jumper wires?
 - [ ] **Check one OLED screen** before ordering (Week 5), with hammer headers on pins 19 and 20: does the **SSD1306_OLED** extension work with it (and are the block names as on the handout)? Does the simulator show anything? How long does wiring take? The screen's pin order. Questions also in the [Python Inventors notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md). If the screen doesn't work out, Week 5 becomes a light-strip scoreboard.

@@ -4,7 +4,7 @@
 
 Each diagram goes in its own course's diagrams/ folder:
 
-Microbit 1 (MakeCode Blocks), 1 - Microbit and Makecode Blocks/diagrams/:
+Intro to micro:bit with MakeCode Blocks, 1 - Microbit and Makecode Blocks/diagrams/:
     xmas_microbit_power     Tree lights: a short strip powered by the micro:bit (Week 6)
     xmas_usb_strip          Tree lights: a strip with its own USB plug (two clips)
     xmas_own_power          Tree lights: a strip with a separate 5 V supply
@@ -16,6 +16,7 @@ micro:bit Inventors, 3 - Microbit Inventors/diagrams/:
     traffic_lights          Week 2: red, amber and green LEDs
     crossing                Week 2: the traffic lights, plus a crossing button
     knob                    Week 3: an LED and a knob (potentiometer)
+    rgb_knob                Week 3: an RGB (colour-mixing) LED, plus the knob
     distance                Week 4: an LED and an ultrasonic distance sensor
     oled                    Week 5: an I2C OLED screen
 
@@ -175,6 +176,44 @@ KNOB = {
     "shaded_note": True,
 }
 
+# Inventors Week 3, colour mixing: the single red LED comes out, and an RGB LED goes in. It's common cathode:
+# four legs, in the order red, − (the longest), green, blue. Its legs sit in the bottom half (d8 to d11), and each
+# colour's resistor jumps the middle gap from that colour's pin wire, so all three have their own resistor. The
+# common leg goes to the bottom − line, joined to the top one at the left-hand end. The knob stays from earlier.
+RGB_KNOB = {
+    "title": "Mix any colour: an RGB LED and the knob",
+    "breadboard": True,
+    "breakout": True,
+    "rgb": {"legs": ["d8", "d9", "d10", "d11"]},
+    "resistors": [
+        {"from": "h8", "to": "e8"},
+        {"from": "h10", "to": "e10"},
+        {"from": "h11", "to": "e11"},
+    ],
+    "knob": KNOB["knob"],
+    "wires": [
+        {"from": "P13", "to": "j8", "colour": "red", "clip": "none"},
+        {"from": "P14", "to": "j10", "colour": "green", "clip": "none"},
+        {"from": "P15", "to": "j11", "colour": "blue", "clip": "none"},
+        {"from": "a9", "to": "bot-9", "colour": "black", "clip": "none"},
+        {"from": "top-2", "to": "bot-2", "colour": "black", "clip": "none"},
+        ONE_LED_0V,
+        {"from": "3V", "to": "j19", "colour": "orange", "clip": "none"},
+        {"from": "P1", "to": "j21", "colour": "purple", "clip": "none"},
+        {"from": "j23", "to": "top-23", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("red", "Pin 13 to j8. A resistor jumps the gap from h8 to e8, in line with the LED's red leg (d8)."),
+        ("green", "Pin 14 to j10, and a resistor from h10 to e10, for the green leg (d10)."),
+        ("blue", "Pin 15 to j11, and a resistor from h11 to e11, for the blue leg (d11)."),
+        ("black", "The LED's longest leg (d9) is −: a short wire from a9 to the bottom − line. A long one on"),
+        (None, "the left joins the bottom − line to the top one, and 0V goes to the top − line as before."),
+        ("purple", "The knob as before: 3V to j19, pin 1 to j21 (the middle leg), j23 to the − line."),
+        ("warn", "Check your LED's legs: the longest is −. Ours go red, −, green, blue. Is yours different?"),
+    ],
+    "shaded_note": True,
+}
+
 # Inventors Week 4: the LED from Week 1, plus an ultrasonic distance sensor (a 3 V one: Adafruit's RCWL-1601).
 # Its four pins sit in row f, and the sensor stands up, facing out over the bottom half of the breadboard.
 DISTANCE = {
@@ -321,6 +360,7 @@ DIAGRAMS = {
     "traffic_lights": (INVENTORS, TRAFFIC_LIGHTS),
     "crossing": (INVENTORS, CROSSING),
     "knob": (INVENTORS, KNOB),
+    "rgb_knob": (INVENTORS, RGB_KNOB),
     "distance": (INVENTORS, DISTANCE),
     "oled": (INVENTORS, OLED),
 }
@@ -537,7 +577,7 @@ def svg_breadboard(out, circuit):
             out.append(f'<text x="{xx}" y="{ym + 5}" class="rail" fill="#3b6fd6">−</text>')
             out.append(f'<text x="{xx}" y="{yp + 6}" class="rail" fill="#d63b3b">+</text>')
     # the holes in use, and the strips of five they're in: shaded, because they're joined inside
-    spots = []
+    spots = list(circuit["rgb"]["legs"]) if circuit.get("rgb") else []
     for l in circuit.get("leds", []):
         spots += [l["anode"], l["cathode"]]
     for r in circuit.get("resistors", []):
@@ -714,6 +754,28 @@ def svg_knob(out, circuit):
     out.append(f'<line x1="{cx}" y1="{ky}" x2="{cx}" y2="{ky - r + 4}" stroke="#333" stroke-width="4" '
                f'stroke-linecap="round"/>')
     out.append(label(cx + w / 2 + 12, ky + 5, "knob (potentiometer)", anchor="start"))
+
+
+def svg_rgb(out, circuit):
+    """An RGB LED from above: four legs in a row, and a cloudy white dome with red, green and blue overlapping
+    inside it, because that's what it does: mixes the three."""
+    rg = circuit.get("rgb")
+    if not rg:
+        return
+    pts = [where(l, circuit) for l in rg["legs"]]
+    xs = [x for x, _ in pts]
+    py = pts[0][1]
+    cx, cy, r = (xs[0] + xs[-1]) / 2, py + 44, 26
+    for x, _ in pts:
+        out.append(f'<line x1="{x}" y1="{py}" x2="{cx + (x - cx) * 0.5}" y2="{cy - r + 6}" stroke="#9a9a9a" '
+                   f'stroke-width="3"/>')
+        out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#9a9a9a"/>')
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#f7f7f7" stroke="#999" stroke-width="2"/>')
+    for colour, (dx, dy) in (("red", (-7, -5)), ("green", (7, -5)), ("blue", (0, 7))):
+        out.append(f'<circle cx="{cx + dx}" cy="{cy + dy}" r="10" fill="{COLOURS[colour]}" opacity="0.45"/>')
+    for x, name in zip(xs, ("R", "−", "G", "B")):
+        out.append(f'<text x="{x}" y="{py - 10}" class="tiny2">{name}</text>')
+    out.append(label(xs[0] - 22, cy + 5, "RGB LED", anchor="end"))
 
 
 def svg_sonar(out, circuit):
@@ -930,6 +992,7 @@ def build_svg(circuit):
         bottom = BB_Y + BB_H
     svg_resistors(out, circuit)
     svg_leds(out, circuit)
+    svg_rgb(out, circuit)
     svg_oled(out, circuit)
     svg_button(out, circuit)
     svg_knob(out, circuit)
