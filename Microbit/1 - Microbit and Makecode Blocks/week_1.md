@@ -21,7 +21,6 @@ How every class works, and how to ask for help: [the course page](students.md).
 - **Menu:**
   - [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag)
   - [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons)
-  - [Tug-of-LED](https://makecode.microbit.org/#tutorial:/projects/tug-of-led)
   - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds)
   - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot)
 - **Change it:** make the heart beat faster. Draw your own picture. What should button B do?

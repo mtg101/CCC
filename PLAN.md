@@ -6,11 +6,11 @@ Update this when something moves on. Take things off once they're done (git hist
 ## Focus: done by the end of 2026
 This has to be ready to run by **31 December 2026**. Everything else is on hold until it is.
 
-- **[Microbit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**: now only Week 6's light strips and crocodile leads, about £40–70. Order early: Christmas post is slow.
+- **[Microbit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**: now only Week 6's light strips and crocodile leads, about £45–75. Order early: Christmas post is slow.
 
 Done: the first pass of the [Intro Scratch Course](#intro-scratch-course) (December 2026).
 
-Parked until then: Microbit 2, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
+Parked until then: Microbit 2, Microbit 3, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
 
 ## At a glance
 | Course | Status | Next step |
@@ -20,7 +20,8 @@ Parked until then: Microbit 2, everything in [Other Courses](Other%20Courses/IDE
 | [Microbit 1: MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) | 6 weeks written, with a handout and short link per week. Week 6 is light strips on crocodile clips (no breadboards). Kit not bought | Feedback from the one-off micro:bit class (12 December), agree the 6-week plan, then finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md) |
 | [Festive lights](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/christmas_lights.md) | Written as an at-home project; now also the whole of Week 6 | Buy one strip and test a short piece clipped to a micro:bit |
 | [Microbit 2: Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md) | Reworked as micro:bit only (no kit), with a handout and short link per week. Code not yet tested | Test the code samples (see its to-dos) |
-| [Other Courses](Other%20Courses/IDEAS.md) | Ideas only, now including [micro:bit Inventors](Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) (the breadboard course: its kit, about £205, only bought if we run it) | Pick one or two to plan properly |
+| [Microbit 3: micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md) | First draft: 6 weeks of breadboard circuits in Blocks, with a handout and short link per week. Only runs if we buy all its kit (about £235) | Build each week's circuit on Russell's 5609 (see its to-dos) |
+| [Other Courses](Other%20Courses/IDEAS.md) | Ideas only, now including Python Inventors and micro:bit Robotics | Pick one or two to plan properly |
 
 ## Intro Scratch Course
 Written: [README.md](Intro%20Scratch%20Course/README.md) (start here), [teacher_guide.md](Intro%20Scratch%20Course/teacher_guide.md), [assistant_guide.md](Intro%20Scratch%20Course/assistant_guide.md), the [lesson library](Intro%20Scratch%20Course/library.md), the [example course](Intro%20Scratch%20Course/example_course.md) and [handout.md](Intro%20Scratch%20Course/handout.md) (student handout for the example course).
@@ -38,7 +39,7 @@ Written: [README.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.
 To do, in this order:
 - [ ] **Use what we learn from Class 5 of [Scratch 2026-11](Scratch%202026-11/lessons.md#class-5---december-12th-no-class-dec-5th)** (12 December): a one-off micro:bit taster that runs emoji, name badge, buttons and sounds, dice, a pick-and-choose of sensors (light, clap, touch), then radio. Write down how far students got, which sensors they picked and what they got stuck on, in its [learnings](Scratch%202026-11/learnings.md), and use that to set the pace of the 6 weeks.
 - [ ] **Agree the 6-week plan.** The README has the plan. Decide whether it changes before buying anything:
-  - Decided (9 December 2026): **Week 6 is light strips on crocodile clips, no breadboards.** About £40 for the class instead of about £190. The breadboards, LEDs, buttons, traffic lights and screens only get bought if we run [micro:bit Inventors](Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard), which uses them every week. Both lists are in the BOM.
+  - Decided (9 December 2026): **Week 6 is light strips on crocodile clips, no breadboards.** About £40 for the class instead of about £190. The breadboards, LEDs, buttons, traffic lights and screens only get bought if we run [micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md), which uses them every week. Its kit is in its own [BOM](Microbit/3%20-%20Microbit%20Inventors/BOM.md).
   - One kit per student, or per pair? This roughly halves the bill.
 - [ ] **Finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)** to match, then update KIT.md so the two agree.
 - [ ] Check the cupboard: count micro:bits, battery packs, USB cables, crocodile clips, any leftover LEDs, resistors and buttons. (Done: the micro:bits are all V2, so the V2-only tutorials and the speaker, microphone and touch logo can all be used.)
@@ -56,7 +57,7 @@ To do:
 - [ ] Mention it to students in the last class before the holidays.
 
 ## Microbit 2: Blocks to Python
-Written: [README.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md), helpers' [session plans](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions.md), the student [course page](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/handout.md) with one handout a week ([week_1.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/week_1.md) to [week_6.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/week_6.md), short links `mb2-1` to `mb2-6`), and the [cheat sheet](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/cheatsheet.md).
+Written: [README.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md), helpers' [session plans](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions.md), the student [course page](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/students.md) with one handout a week ([week_1.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/week_1.md) to [week_6.md](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/week_6.md), short links `mb2-1` to `mb2-6`), and the [cheat sheet](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/cheatsheet.md).
 
 **No kit, ever (decided 9 December 2026).** Just micro:bits. The OLED "kit track" is dropped (its lessons never really used the screen), and kept as [notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md) for the later Python Inventors idea. After the Blocks course, students go on to this course (Python) or micro:bit Inventors (the breadboard, in Blocks): one language per class. Runs after Microbit 1.
 
@@ -64,6 +65,24 @@ To do:
 - [ ] Test every code sample: the MakeCode Python ones in MakeCode (and flip each to Blocks to check it converts), the Week 6 ones in https://python.microbit.org/. Then on a real micro:bit. Fix the weekly handouts and sessions.md together.
 - [ ] Check the cheatsheet matches what the sessions actually use.
 - [ ] Time each week: is there enough for the fast ones, and is the Goal short enough for everyone?
+
+## Microbit 3: micro:bit Inventors
+Written (first draft, 9 December 2026): [README.md](Microbit/3%20-%20Microbit%20Inventors/README.md) (for helpers), the [student page](Microbit/3%20-%20Microbit%20Inventors/students.md) with one handout a week ([week_1.md](Microbit/3%20-%20Microbit%20Inventors/week_1.md) to [week_6.md](Microbit/3%20-%20Microbit%20Inventors/week_6.md), short links `mb3-1` to `mb3-6`), [KIT.md](Microbit/3%20-%20Microbit%20Inventors/KIT.md), the draft [BOM.md](Microbit/3%20-%20Microbit%20Inventors/BOM.md) (the breadboard kit, moved from Microbit 1's) and the wiring diagrams, drawn by the shared [Microbit/tools/draw_wiring.py](Microbit/tools/draw_wiring.py).
+
+**Only runs if we buy all the kit** (decided 9 December 2026): about £235 for a class in pairs. So no no-kit versions of the lessons. Every part is something the micro:bit doesn't already have, and no "press as fast as you can" games (decided 9 December 2026). The other way on from the Blocks course, beside Blocks to Python: one language per class (Blocks here).
+
+To do:
+- [ ] **Build every week's circuit on Russell's 5609 and run its code,** in the simulator and for real. Russell has most of the parts from starter packs. Fix the handouts and diagrams to match what really works:
+  - Week 1: does **set pull pin P8 to up** and a button to 0V read 0 when pressed? Does the simulator let you press pin 8?
+  - Week 1: does the tall button fit across the gap (e20, f20, e22, f22), or do its legs need straightening?
+  - Week 2: does **set audio pin enabled false** stop the red LED flickering when it beeps?
+  - Week 3: the knob's leg spacing (the diagram has f19, f21, f23), and analog write on pin 0.
+  - Week 4: the distance sensor. Buy one Adafruit RCWL-1601 (The Pi Hut, only 8 left on 9 December 2026; DigiKey UK has plenty): does it work at the micro:bit's 3 V, from USB **and** on batteries? Do its pins come fitted? Do its size and pin order match the diagram? Does the **sonar** extension read it on pins 1 and 2?
+  - Week 6: connecting a light strip to the breakout's pins: crocodile leads on the header pins, or jumper wires?
+- [ ] **Check one OLED screen** before ordering (Week 5), with hammer headers on pins 19 and 20: does the **SSD1306_OLED** extension work with it (and are the block names as on the handout)? Does the simulator show anything? How long does wiring take? The screen's pin order. Questions also in the [Python Inventors notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md). If the screen doesn't work out, Week 5 becomes a light-strip scoreboard.
+- [ ] Check the hammer headers fit the 5609's pin 19 and 20 holes, and how many boards one header does.
+- [ ] Time each week: is the quick win really about 10 minutes for a pair new to breadboards?
+- [ ] Then finalise the BOM and decide whether to run it.
 
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
@@ -75,10 +94,7 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
   - [ ] Pick a source control option kids can use without a command line.
   - [ ] **Timed dry run:** build the six weeks' games at home with the actual tool and model, and time each change. Most need to come back in under ~2 minutes to fit a 1-hour class (see "Will it fit in an hour?" in [IDEAS.md](Other%20Courses/IDEAS.md#vibe-coding-making-things-with-ai)).
 - **8-Bit Retro Coding:** pick one machine (Spectrum or C64) when it's planned.
-- **Python Inventors** (Python on the breadboard, after Blocks to Python or Inventors) and **micro:bit Robotics** (robots on floor mats; the cost per student is the problem): ideas for after Inventors. Python Inventors has a head start in the [OLED notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md).
-- **micro:bit Inventors:** a whole micro:bit course on the breadboard, so the kit we're buying gets used for more than one week a course. In MakeCode Blocks, after the intro course. Next to plan (agreed 9 December 2026), in `Microbit/3 - Microbit Inventors`. Before planning: decide whether to buy the cheap extras (light sensors, potentiometers, servos) along with the main kit order.
-  - [ ] Check one OLED screen with the MakeCode Blocks extension before ordering (does the simulator show it? how long does wiring take?), with pins 19 and 20 fitted by hammer headers. The questions are listed in the [Python Inventors notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md).
-  - [ ] **When we plan it, move the breadboard material out of Microbit 1's folder into it:** [traffic_lights.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md), the breadboard diagrams in `diagrams/` (`breadboard_inside`, `traffic_1_one_led`, `traffic_2_breadboard`, `oled`, each SVG and PNG), the real-board photo, GIF and video (`leds_breadboard.jpg`, `.gif`, `.mp4`), and the BOM's Inventors section. Fix every link to them, and decide where `tools/draw_wiring.py` lives (it draws the diagrams for every course). (Blocks to Python has none now.)
+- **Python Inventors** (Python on the breadboard, after Blocks to Python or Inventors) and **micro:bit Robotics** (robots on floor mats; the cost per student is the problem): ideas for after Inventors. Both only run with all their kit. Python Inventors has a head start in the [OLED notes](Other%20Courses/Python%20Inventors/oled_sessions_notes.md).
 - [ ] Pick one or two ideas to plan properly. IDEAS.md suggests Make Music with Code and 8-Bit Retro first.
 - **Concepts**, not yet courses: [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) (group projects for kids the standard lessons don't grab) and [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md) (offline / mesh-network sessions).
 - **Butlerian Jihad classes:** two drop-in classes for when the internet's down and class is still on, in [classes.md](Other%20Courses/Butlerian%20Jihad/classes.md). Get ready before it happens:
@@ -88,4 +104,5 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
   - [ ] Flash micro:bits with a radio messenger, and install MakeCode's offline app on the teacher's laptop.
 
 ## All courses
+- [ ] **Russell reviews every course Claude helped write, before it runs:** read each page as a student and as a helper, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: Microbit 2 (Blocks to Python), Microbit 3 (micro:bit Inventors), and each new course as it's written.
 - **Handouts as real web pages? Not for now (decided 9 December 2026).** The short links and TV pages already run on GitHub Pages (`mtg101.github.io/CCC`), so handouts could be real web pages too: nicer looking, and they could be interactive. But Markdown on GitHub is good enough, easy to keep up by hand, and students seeing GitHub itself is a good thing. Think again if we ever need handouts that are more interactive or complex than Markdown can do.

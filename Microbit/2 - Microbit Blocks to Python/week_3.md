@@ -4,11 +4,11 @@ Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb2-3](https://mtg101.github.io/CCC/mb2-3)** ([TV version](https://mtg101.github.io/CCC/mb2-3/tv))
 
-How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](handout.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
+How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
 
 Today the micro:bit remembers things and makes decisions.
 
-### Goal: a step counter
+### Quick win: a step counter
 Write it in Python (drag blocks in if you need help):
 
 ```python
@@ -49,7 +49,7 @@ In the simulator, drag the thermometer slider to test each one. Flip to Blocks: 
 
 ### Challenge
 - A night light: use `input.light_level()` (0 to 255) to light up all the LEDs when it's dark
-- A reaction game: show an icon after a random pause, and time how fast someone presses A (`input.running_time()` gives milliseconds)
+- A countdown timer: press A, and the screen counts down from 10 seconds, then plays a tune (`input.running_time()` gives milliseconds)
 - Flip your thermometer to JavaScript. Where did `elif` go?
 
 ### Download it to your micro:bit
@@ -62,4 +62,4 @@ Try your code in the simulator first, then:
 
 ---
 
-[← Week 2](week_2.md) · [All weeks](handout.md) · [Week 4 →](week_4.md)
+[← Week 2](week_2.md) · [All weeks](students.md) · [Week 4 →](week_4.md)

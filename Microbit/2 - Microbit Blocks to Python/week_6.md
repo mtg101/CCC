@@ -4,11 +4,11 @@ Week 6 of 6. No blocks today! The micro:bit Python editor: https://python.microb
 
 **Short link to this page: [mtg101.github.io/CCC/mb2-6](https://mtg101.github.io/CCC/mb2-6)** ([TV version](https://mtg101.github.io/CCC/mb2-6/tv))
 
-How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](handout.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
+How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
 
 Today you use the same Python that grown-up programmers use on the micro:bit, with no blocks to fall back on.
 
-### Goal: your shake dice again, in MicroPython
+### Quick win: your shake dice again, in MicroPython
 Open https://python.microbit.org/ and type:
 
 ```python
@@ -54,4 +54,4 @@ Try your code in the editor's simulator first, then:
 
 ---
 
-[← Week 5](week_5.md) · [All weeks](handout.md)
+[← Week 5](week_5.md) · [All weeks](students.md)

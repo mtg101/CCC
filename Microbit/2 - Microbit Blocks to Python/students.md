@@ -16,9 +16,9 @@ Two handy tricks:
 - Stuck? Drag a block from the toolbox into your Python code and it writes the code for you
 
 ## Every week
-1. **Goal**: make the thing for this week, test it in the simulator, then download it to a real micro:bit
-2. **Change It**: find the line of code that does something, and change it to do something else
-3. **Stretch**: more ideas, in class or at home
+1. **Quick win**: make the thing for this week, test it in the simulator, then download it to a real micro:bit
+2. **Change it**: find the line of code that does something, and change it to do something else
+3. **Challenge**: more ideas, in class or at home
 
 ## The weeks
 Each week has its own page, with the code to type. Open this week's one in class (a helper will show the short link on the TV).

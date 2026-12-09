@@ -8,15 +8,14 @@ How every class works, and how to ask for help: [the course page](students.md).
 
 ### This week
 No light strips today, so we're making real games with everything you've learned!
-- **Quick win:** build it yourself! **on start** → **set score to 0**. **on button A pressed** → **change score by 1** → **show number score**. **on shake** → **set score to 0**. How high can you get in 10 seconds?
+- **Quick win:** build it yourself! A race to 20, taking turns with a friend. **on start** → **set score to 0**. **on button A pressed** → **change score by (pick random 1 to 6)** → **show number score**. **on button B pressed** → **set score to 0**. Each press is a dice roll: whoever's press gets to 20 first wins!
 - **Menu:**
-  - [Tug-of-LED](https://makecode.microbit.org/#tutorial:/projects/tug-of-led)
   - [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato)
   - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds)
   - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot)
   - [Crashy Bird](https://makecode.microbit.org/#tutorial:/projects/crashy-bird)
 - **Change it:** make it get faster the longer you play. Add a winning sound and a losing sound. Show a high score.
-- **Challenge:** invent your own game with a sensor or the radio: a reaction duel, a game where any noise loses, or a maze you steer by tilting.
+- **Challenge:** invent your own game with a sensor or the radio: a radio rock, paper, scissors, a game where any noise loses, or a maze you steer by tilting.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

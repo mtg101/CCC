@@ -2,11 +2,11 @@
 A 6-week course where students make a tiny real computer do what they tell it: pictures on the LED screen, buttons, shaking and tilting, light and temperature sensors, sound, radio messages to each other, and finally clipping a strip of colour-changing lights to the micro:bit and making them dance.
 
 - Student page (share this one): [students.md](students.md)
-- Each week's handout: [1](week_1.md) · [2](week_2.md) · [3](week_3.md) · [4](week_4.md) · [5](week_5.md) · [6](week_6.md) (which points to [with the kit](week_6_kit.md) or [without](week_6_nokit.md)). Short links mtg101.github.io/CCC/mb1-1 to mb1-6, plus mb1-6-kit and mb1-6-nokit, and add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+- Each week's handout: [1: Hello micro:bit](week_1.md) · [2: Shake it, tilt it](week_2.md) · [3: Sensors](week_3.md) · [4: Make some noise](week_4.md) · [5: Radio](week_5.md) · [6: Wire Up Real Lights, or Game Arcade](week_6.md) (which points to [with the kit](week_6_kit.md) or [without](week_6_nokit.md)). Short links mtg101.github.io/CCC/mb1-1 to mb1-6, plus mb1-6-kit and mb1-6-nokit, and add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
-- Week 6 guide: [christmas_lights.md](christmas_lights.md) (light strips on crocodile clips), plus traffic lights on the strip (on [week_6_kit.md](week_6_kit.md#traffic-lights-on-the-strip)). The breadboard traffic lights ([traffic_lights.md](traffic_lights.md)) have moved to the planned [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) course.
-- Wiring diagrams: [diagrams/](diagrams/), drawn by [tools/draw_wiring.py](tools/draw_wiring.py) (change a circuit in the script, then run `python tools/draw_wiring.py`)
+- Week 6 guide: [christmas_lights.md](christmas_lights.md) (light strips on crocodile clips), plus traffic lights on the strip (on [week_6_kit.md](week_6_kit.md#traffic-lights-on-the-strip)). The breadboard traffic lights have moved to [micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md).
+- Wiring diagrams: [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py), shared by the micro:bit courses (change a circuit in the script, then run `python Microbit/tools/draw_wiring.py` from the top folder)
 - The tree lights page is also an at-home project, for students who get a micro:bit as a present
 - MakeCode: https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
@@ -75,128 +75,25 @@ Everyone should try their code in the **simulator** on the left first. It's fast
 - Brief the helpers: send them this page and the student page.
 
 # The six weeks
+Each week's handout has its quick win, tutorial menu, "change it" ideas and challenges, so students (and helpers) work from that. This page only has what helpers need on top.
 
-## Week 1: Hello micro:bit (LED screen + buttons)
-**Big idea:** code makes a real thing do what you say, and you're in charge of when.
+| Week | Title | Big idea | Quick win |
+|---|---|---|---|
+| [1](week_1.md) | [Hello micro:bit](week_1.md) | Code makes a real thing do what you say | Flashing Heart, then download it to a real micro:bit |
+| [2](week_2.md) | [Shake it, tilt it](week_2.md) | The micro:bit feels movement; random numbers make games | Dice: shake to roll |
+| [3](week_3.md) | [Sensors](week_3.md) | It measures the world, and **if** blocks decide what to do | Temperature on A, light level on B |
+| [4](week_4.md) | [Make some noise](week_4.md) | Sound is numbers too: notes, beats, lengths | A melody on A, another on B |
+| [5](week_5.md) | [Radio](week_5.md) | micro:bits talk without wires; the group number decides who listens | Send "hi" to a partner |
+| [6](week_6.md) | [Wire Up Real Lights](week_6_kit.md), or the [Game Arcade](week_6_nokit.md) | The pins let code control things outside the micro:bit | The whole light strip red |
 
-**First: MakeCode, the simulator, and downloading.** This week everything is new, so as each student arrives, a helper sits with them and walks them through it on the Flashing Heart (one to one, not a demo to the room, because students trickle in). Show, then let them drive:
-1. **MakeCode:** open the Flashing Heart link. The instructions are at the top (click **Next** to go on); in the middle are the block categories (Basic, Input, Music...); on the right is where you build your code. Same idea as Scratch: find a block, drag it in.
-2. **The simulator:** the micro:bit picture on the left. It's a pretend micro:bit that runs your code straight away, every time you change it. Click its **A** and **B** buttons with the mouse. Always try it here first: it's the quickest way to see if it works.
-3. **Download to a real micro:bit:**
-   - Plug the micro:bit into the laptop with the USB cable.
-   - The first time: click the **...** next to **Download**, choose **Connect device**, follow the steps and pick the micro:bit in the pop-up. After that, **Download** sends straight to the micro:bit.
-   - Watch the light on the back flash while it copies. Then the heart is on the real micro:bit!
-   - Plug in the battery pack, unplug the USB cable, and it still works. It's a real computer on its own.
-   - Changed the code? Download again. The simulator updates by itself; the real micro:bit doesn't.
-   - If Connect device won't work, see [Downloading to the micro:bit](#downloading-to-the-microbit-the-bit-that-goes-wrong).
-
-That loop is the whole course: **build it, try it in the simulator, download it, try it for real.** Every student should do it at least once today.
-
-- **Quick win:** [Flashing Heart](https://makecode.microbit.org/#tutorial:/projects/flashing-heart). Try it in the simulator, then download it to a real micro:bit.
-- **Tutorial menu:**
-  - [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag): scroll your name
-  - [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons): different faces on A, B and A+B
-  - [Tug-of-LED](https://makecode.microbit.org/#tutorial:/projects/tug-of-led): a two-player button game
-  - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds) (harder: press a button after *exactly* 7 seconds)
-  - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot) (harder: a timing game with a moving dot)
-- **Change it:** make the heart beat faster. Draw your *own* picture with **show leds**. Make button B show something only *you* would think of.
-- **Build your own:** a 3-frame animation (a waving stick person? a blinking eye?) that plays when you press A.
-- **Helper notes:** this is the week to sort out downloading. Get every student to download *something* to a real micro:bit, even if it's just the heart.
-
-## Week 2: Shake it, tilt it (accelerometer + random)
-**Big idea:** the micro:bit can feel movement, and random numbers make games fun.
-
-- **Quick win:** [Dice](https://makecode.microbit.org/#tutorial:/projects/dice). Shake to roll. Battery packs on, so it can be shaken properly!
-- **Tutorial menu:**
-  - [Coin Flipper](https://makecode.microbit.org/#tutorial:/projects/coin-flipper)
-  - [Level](https://makecode.microbit.org/#tutorial:/projects/level): is the table flat?
-  - [Step Counter](https://makecode.microbit.org/#tutorial:/projects/step-counter)
-  - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors)
-  - [Rock Paper Scissors V2](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors-v2): the same game with sound effects
-  - [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess) (harder: uses tilt and a word list)
-- **Change it:** make a 12-sided dice. Make the dice show dots instead of numbers. Make rock-paper-scissors-lizard-Spock.
-- **Build your own:** a "magic 8-ball" that shows a random answer (Yes / No / Ask again) when shaken.
-- **Helper notes:** students who did Dice in the November course can go straight to the menu. Variables appear here for the first time (Step Counter, Rock Paper Scissors): ask "what's stored in that box, and when does it change?"
-
-## Week 3: Sensors (light, temperature, compass, touch)
-**Big idea:** the micro:bit can measure the world, and **if** blocks let it decide what to do about it.
-
-- **Quick win (build it, no tutorial):** two blocks. **on button A pressed** → **show number (temperature)**. Then do the same on B with **light level**. Cover the screen with your hand and press B again.
-- **Tutorial menu:**
-  - [Light Level Meter](https://makecode.microbit.org/#tutorial:/projects/light-level-meter): a bar graph of how bright it is
-  - [Love Meter](https://makecode.microbit.org/#tutorial:/projects/love-meter): touch the pins
-  - [Compass](https://makecode.microbit.org/#tutorial:/projects/compass)
-  - [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights): uses the microphone (V2 only)
-  - [Blow Away](https://makecode.microbit.org/#tutorial:/projects/v2-blow-away): blow on the microphone to scare off a ghost (V2)
-  - [Magic Button Trick](https://makecode.microbit.org/#tutorial:/projects/magic-button-trick): uses the compass sensor and a magnet (put a couple of fridge magnets in the kit box)
-  - [Cat Napping](https://makecode.microbit.org/#tutorial:/projects/v2-cat-napping) (harder: logs light levels to find a sunny spot, V2)
-- **Change it:** turn the light-level number into a night light: **if** it's dark, show a sun, **else** clear the screen. What number counts as "dark"? Test it!
-- **Build your own:** a "too hot / too cold / just right" thermometer, or a burglar alarm that goes off when someone opens a dark drawer or box.
-- **Helper notes:** the temperature sensor reads the *chip* temperature, so it's a couple of degrees off. That's a good conversation, not a problem. Holding it warms it up.
-
-## Week 4: Make some noise (speaker + music)
-**Big idea:** sound is just numbers too: notes, beats and how long they last.
-
-- **Quick win (build it, no tutorial):** **on button A pressed** → **play melody** (pick one). Then make B play a *different* one.
-- **Tutorial menu:**
-  - [Pet Hamster](https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster): a pet that reacts to you (V2)
-  - [Countdown](https://makecode.microbit.org/#tutorial:/projects/v2-countdown) (V2)
-  - [Dance to the Beat](https://makecode.microbit.org/#tutorial:/projects/v2-play-sound): tilt the micro:bit to change the beat (V2)
-  - [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights), if they didn't do it last week (V2)
-- **Change it:** write your own tune with **play tone** blocks. Play the start of a song everyone knows and see if a friend can guess it.
-- **Build your own:** a light theremin. In a **forever** loop, play a tone where the pitch comes from **light level** (try multiplying it by 4). Wave your hand over it. Or use tilt for pitch instead!
-- **Helper notes:** 15 micro:bits beeping at once is loud. Agree a "hands off, silence" signal at the start of class. V1 micro:bits need headphones or a buzzer on pin 0 for sound (see [KIT.md](KIT.md)). **No headphones?** Students play their tunes in the MakeCode simulator instead: it plays through the laptop's speakers. For the music fans: [Techno:bit](https://github.com/mtg101/Techno-bit) is the demo to finish on.
-
-## Week 5: Radio (talk to each other)
-**Big idea:** micro:bits can send messages to each other without wires, and the *group number* decides who's listening.
-
-- **First, set up groups:** each table gets a radio group number on a sticky note (1, 2, 3...). Nobody uses a number that isn't theirs.
-- **Quick win (build it, no tutorial):** **on start** → **radio set group** (your number). **On button A pressed** → **radio send string "hi"**. **On radio received string** → **show string**. Download to two micro:bits and press A.
-- **Tutorial menu:**
-  - [Mood Radio](https://makecode.microbit.org/projects/mood-radio): send a happy or sad face to a friend (a step-by-step page rather than a tutorial: build it in a new project)
-  - [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat)
-  - [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato): a game for a group
-  - [Morse Chat](https://makecode.microbit.org/#tutorial:/projects/v2-morse-chat): send Morse code (V2)
-- **Change it:** send a *picture* instead of words (send a number, and the receiver chooses a picture for each number). Make it beep when a message arrives.
-- **Build your own:** a class voting machine. Everyone presses A for yes or B for no, and one "counter" micro:bit adds up the votes.
-- **Helper notes:** if messages go missing or strangers' messages appear, it's always the group number. Finish with a whole-class game: one helper micro:bit sends "now!" and everyone's micro:bit reacts.
-- **Last 5 minutes: what's next (this week only).** Two teasers, to each student or table:
-  - **Peek at the Python:** get them to click the **Python** tab on their own radio project: "Same program, written as text. That's our next course." No explanation needed. It's a preview of [Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md).
-  - **Next week, real lights:** "Next week your micro:bit controls a strip of real colour-changing lights."
-
-## Week 6: Wire Up Real Lights (a light strip on crocodile clips)
-**Big idea:** the pins let code control things *outside* the micro:bit. This is how robots, lights and gadgets work.
-
-Why light strips and not a breadboard: the strip needs only three crocodile clips, so this week's kit costs about £40 for the class instead of about £190 with breadboards. The breadboards, LEDs and traffic lights wait for the [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) course, which would use them for six weeks, not one.
-
-- **Getting started:** as each pair sits down (students trickle in, so not a talk to the room), show them the strip piece and the three clips: **pin 0** to the strip's **DIN**, **3V** to its **5V**, **GND** to its **GND**. Point out the arrows on the strip: clip the end they point away from. Same as "A short piece" in [christmas_lights.md](christmas_lights.md#a-short-piece-up-to-about-10-lights-power-from-the-microbit).
-- **Quick win:** the whole strip red (Step 1 of [christmas_lights.md](christmas_lights.md)). Try it in the simulator first: MakeCode draws the strip.
-- **Main build:** a rainbow chase (Step 2).
-- **Then: traffic lights on the strip.** Lights 0, 1 and 2 as red, amber and green, in the real UK sequence (red, red+amber, green, amber), with **set pixel color at**: the steps are on [week_6_kit.md](week_6_kit.md#traffic-lights-on-the-strip). It's the step where they control *one* light, not the whole strip.
-- **Then:** the other patterns, and buttons or shake to change between them (Step 3 on of christmas_lights.md).
-- **Change it:** speed, direction, colours. What does **show rainbow from 1 to 120** look like?
-- **Build your own (stretch):**
-  - A pedestrian crossing: press A to cross, the strip's traffic lights change, a beep plays and a walking person shows on the screen.
-  - Lights that react: brighter when it's dark (light level), a flash on a clap (microphone, V2), a colour for each tilt.
-  - Radio lights: one micro:bit is the "control room" and changes another table's strip by radio (Week 5 + Week 6!).
-- **No kit?** If the strips haven't arrived, aren't enough to go round, or go missing, run the [Game Arcade](#week-6-backup-game-arcade-no-kit-needed) instead: a different lesson that needs only laptops, micro:bits and cables. Students open [week_6_nokit.md](week_6_nokit.md) (short link mb1-6-nokit) instead of [week_6_kit.md](week_6_kit.md) (mb1-6-kit), so put that one's TV page up.
-- **Helper notes:** students work in pairs to share strips. Keep the brightness at 40 or less (it's powered by the micro:bit), and whole-strip flashes slower than about 3 a second (see the safety notes in christmas_lights.md). If a micro:bit keeps restarting when the lights come on, fewer lights or lower brightness. Families picking up love a room full of rainbow lights, so leave them running at the end, and mention christmas_lights.md for anyone getting a micro:bit as a present.
-
-## Week 6 backup: Game Arcade (no kit needed)
-For when the light strips aren't there. Not a watered-down light show: a different lesson, and a good finale in its own right.
-
-**Big idea:** everything from Weeks 1 to 5 (the screen, buttons, shaking, sensors, sound and radio) is enough to make real games. Games are where variables and loops really earn their keep.
-
-- **Quick win (build it, no tutorial):** a button-bashing game. **on start** → **set score to 0**. **on button A pressed** → **change score by 1** → **show number score**. **on shake** → **set score to 0**. How high can you get in 10 seconds while a friend counts?
-- **Tutorial menu:**
-  - [Tug-of-LED](https://makecode.microbit.org/#tutorial:/projects/tug-of-led): two players, one micro:bit
-  - [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato), if they didn't do it in Week 5
-  - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds): press a button after *exactly* 7 seconds
-  - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot): a timing game with a moving dot
-  - [Crashy Bird](https://makecode.microbit.org/#tutorial:/projects/crashy-bird) (harder: a whole game, with obstacles flying at you)
-- **Change it:** make the game get faster the longer you play. Add a sound when you win, and a different one when you lose. Show a high score.
-- **Build your own:** invent a game that uses a sensor or the radio. A two-player radio reaction duel (who presses first after "GO!"?). A "don't wake the hamster" game where any noise loses (the microphone). A maze you steer by tilting.
-- **Helper notes:** students who finish a tutorial: "what makes it harder?" and "where's the score kept?" are the questions. Games are easy to show off at pickup, so encourage everyone to show their family.
+## Week by week, for helpers
+- **Week 1:** everything is new, so as each student arrives, a helper sits with them on the Flashing Heart (one to one, not a demo to the room). Show, then let them drive: MakeCode's layout (instructions at the top, blocks in the middle, code on the right: like Scratch), the **simulator** on the left (click its A and B), then **downloading** (see [above](#downloading-to-the-microbit-the-bit-that-goes-wrong)), then the battery pack, so it works unplugged. That loop is the whole course: **build it, try it in the simulator, download it, try it for real.** Get every student to download *something* today, even if it's just the heart.
+- **Week 2:** battery packs on, so things can be shaken. Students who did Dice in the November course can go straight to the menu. Variables appear for the first time (Step Counter, Rock Paper Scissors): ask "what's stored in that box, and when does it change?"
+- **Week 3:** the temperature sensor reads the *chip's* temperature, so it's a couple of degrees off, and holding it warms it up: a good conversation, not a problem. Put a couple of fridge magnets in the kit box for the Magic Button Trick.
+- **Week 4:** 15 micro:bits beeping at once is loud: agree a "hands off, silence" signal at the start. V1 micro:bits need headphones or a buzzer on pin 0 (see [KIT.md](KIT.md)); no headphones, and students play their tunes in the simulator, through the laptop's speakers. For the music fans, finish with [Techno:bit](https://github.com/mtg101/Techno-bit).
+- **Week 5:** give each table a radio group number on a sticky note first. Messages going missing, or strangers' messages appearing, is always the group number. Finish with a whole-class game: one helper micro:bit sends "now!" and everyone's reacts. **Last 5 minutes, to each student or table:** click the **Python** tab on their radio project ("same program, written as text: that's our next course", a preview of [Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md)), and "next week your micro:bit controls a strip of real lights".
+- **Week 6, with the light strips** ([week_6_kit.md](week_6_kit.md), short link mb1-6-kit): as each pair sits down, show them the strip piece and the three clips: **pin 0** to the strip's **DIN**, **3V** to its **5V**, **GND** to its **GND**, on the end the arrows point away from (as in [christmas_lights.md](christmas_lights.md#a-short-piece-up-to-about-10-lights-power-from-the-microbit)). Students work in pairs. Keep the brightness at 40 or less (the micro:bit powers it), and whole-strip flashes slower than about 3 a second (see the safety notes in christmas_lights.md). A micro:bit that keeps restarting when the lights come on: fewer lights, or lower brightness. Leave the lights running at the end for families at pickup, and mention christmas_lights.md to anyone getting a micro:bit as a present. Why strips, not breadboards: three crocodile clips cost about £45 for the class, against about £190 with breadboards, which wait for [micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md).
+- **Week 6, no strips** ([week_6_nokit.md](week_6_nokit.md), short link mb1-6-nokit): if the strips haven't arrived, aren't enough to go round, or go missing, run the **Game Arcade** instead, and put that page's TV version up. Not a watered-down light show: games made from everything in Weeks 1 to 5, where variables and loops earn their keep. When a student finishes a tutorial, ask "what makes it harder?" and "where's the score kept?"
 
 # A note on words
 Two small habits that save awkward moments (the same as in the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)):
@@ -206,6 +103,8 @@ Two small habits that save awkward moments (the same as in the [Intro Scratch Co
 These are habits, not rules to get told off about. If "ask your mum" slips out, don't worry, just carry on.
 
 # After this course
-- **[Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md)** (the follow-on course): the same kinds of projects, but students flip from Blocks to Python in MakeCode and slowly start typing instead of dragging. The "peek at the Python" at the end of Week 5 is a preview of that.
+- **Two follow-on courses**, one language per class:
+  - **[Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md)**: the same kinds of projects, but students flip from Blocks to Python in MakeCode and slowly start typing instead of dragging. The "peek at the Python" at the end of Week 5 is a preview of that.
+  - **[micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md)**: real circuits on a breadboard, still in Blocks. Week 6's light strips are its taster.
 - Students who want their own micro:bit: links on the [student page](students.md#want-to-keep-going-at-home). They can carry on in the simulator for free without one.
 - Students getting a micro:bit for Christmas (or another winter celebration): point them at [christmas_lights.md](christmas_lights.md): they'll have started it in Week 6. It builds on Weeks 3, 5 and 6 (sensors, radio, wiring), works in the simulator without a strip, and flips to Python as a taster for the follow-on course. Worth a mention in the last week before the holidays.

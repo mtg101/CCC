@@ -3,9 +3,9 @@
 
 For helpers. The course needs just laptops, micro:bits and cables: no breadboards, screens or other kit.
 
-Students start at [the course page](handout.md), with one handout a week ([Week 1](week_1.md) to [Week 6](week_6.md)) holding the code they type. Course overview and the weekly routine are in [README.md](README.md).
+Students start at [the course page](students.md), with one handout a week ([Week 1](week_1.md) to [Week 6](week_6.md)) holding the code they type. Course overview and the weekly routine are in [README.md](README.md).
 
-Every session follows the same shape: **Goal** (fast feedback, everyone), **Change It** (understand it, find the line and change it), **Stretch** (get creative). Intros are one or two sentences, because people arrive in a trickle.
+Every session follows the same shape: **Quick win** (fast feedback, everyone), **Change it** (understand it, find the line and change it), **Challenge** (get creative). Intros are one or two sentences, because people arrive in a trickle.
 
 Code here is MakeCode Python unless it says otherwise. If the editor writes something slightly different from what's here, trust the editor: MakeCode updates its Python now and then.
 
@@ -16,7 +16,7 @@ Code here is MakeCode Python unless it says otherwise. If the editor writes some
 ### Say this as people arrive
 "You've made things with blocks. Today we're going to find out that blocks have been secretly writing code for you the whole time."
 
-### Goal: build a shake dice in blocks, then flip it
+### Quick win: build a shake dice in blocks, then flip it
 1. New project in MakeCode. Build the dice: `on shake` → `show number (pick random 1 to 6)`. Test it in the simulator (click the SHAKE button on the simulated micro:bit).
 2. Click the **JavaScript** switch at the top, then use its little dropdown arrow to pick **Python**. You get:
 
@@ -28,7 +28,7 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 
 3. Download to a real micro:bit and shake it.
 
-### Change It
+### Change it
 - Change `6` to `20`. Flip back to **Blocks**. What happened to the blocks?
 - Change `SHAKE` to `LOGO_UP` (hint: delete `SHAKE` and type a dot after `Gesture` to see the choices). How do you roll the dice now?
 - Now flip to **JavaScript**. Which bits look the same as Python? Which bits are different?
@@ -44,7 +44,7 @@ This is the point to make to each student (or table) as they get here, rather th
 ### Spot the block game
 Pairs: one person builds 3 or 4 blocks without showing the other, flips to Python, and the other person has to say what the code does before flipping back to check.
 
-### Stretch
+### Challenge
 - Add `on button A pressed` → `show icon`. Flip to Python. Can you guess what the Python for button B would be *before* you build it?
 - Make the dice show a picture for each number instead of a digit (`show leds`). What does that look like in Python? (It's a picture made of `#` and `.` characters, which is quite fun.)
 - Peek at the JavaScript for everything you build. Same ideas, curly brackets instead of indents.
@@ -61,7 +61,7 @@ Pairs: one person builds 3 or 4 blocks without showing the other, flips to Pytho
 ### Say this as people arrive
 "Last week we read Python. This week we write it, and we're going to break it on purpose."
 
-### Goal: a name badge written in Python first
+### Quick win: a name badge written in Python first
 1. New project. Switch straight to **Python** before adding any blocks.
 2. Type this yourself (no copy and paste!):
 
@@ -86,7 +86,7 @@ Tips to show early:
 ### What's `def`?
 `def` means "define": "here's a set of instructions called `on_button_pressed_a`". The next line tells the micro:bit "when button A is pressed, run those instructions". The indented lines are what's *inside* the block. **In Python, the indent is the block.**
 
-### Bug hunt (Change It)
+### Bug hunt (Change it)
 Break the code one way at a time and see what happens. Read the red squiggle or error message, then fix it.
 - Delete the `:` at the end of a `def` line
 - Remove the spaces in front of `basic.show_icon(...)`
@@ -96,7 +96,7 @@ Break the code one way at a time and see what happens. Read the red squiggle or 
 
 Then: what happens if you try to flip to Blocks while there's an error? (It won't let you, until you fix it.)
 
-### Stretch
+### Challenge
 - Add `on button A+B pressed` (hint: `Button.AB`)
 - Make your badge animate: several `show_icon` lines with `basic.pause(500)` between them
 - Pair up: break each other's code with ONE bug, swap laptops, race to fix it
@@ -113,7 +113,7 @@ Then: what happens if you try to flip to Blocks while there's an error? (It won'
 ### Say this as people arrive
 "Today the micro:bit remembers things and makes decisions. We're making a step counter."
 
-### Goal: a step counter
+### Quick win: a step counter
 Write it in Python (drag blocks in to help if you need):
 
 ```python
@@ -131,7 +131,7 @@ Test in the simulator, then download, put the micro:bit in a pocket or sock, and
 ### What's `global`?
 `steps` lives outside the function. `global steps` says "I mean *that* steps, the one outside". Leave it out and see what happens! (MakeCode adds it for you when you go from blocks to Python, which is a clue it matters.)
 
-### Change It
+### Change it
 - Make button A reset `steps` to 0
 - Make it count down from 100 instead (a "steps left to go" challenge)
 - Show a trophy (`IconNames.YES`? something else?) when you reach 50
@@ -154,9 +154,9 @@ basic.forever(on_forever)
 
 In the simulator, drag the thermometer slider to test each branch. Flip to blocks: `if` / `elif` / `else` becomes `if` / `else if` / `else`.
 
-### Stretch
+### Challenge
 - Same idea with `input.light_level()` (0 to 255): a night light that turns on all the LEDs when it's dark
-- A reaction game: show an icon after a random pause, count how fast someone presses A (`input.running_time()` gives milliseconds)
+- A countdown timer: press A, count down from 10 seconds on the screen, then play a tune (`input.running_time()` gives milliseconds). No "press as fast as you can" games: students bash the buttons
 - Flip your thermometer to JavaScript. Where did `elif` go?
 
 ### Helper notes
@@ -171,7 +171,7 @@ In the simulator, drag the thermometer slider to test each branch. Flip to block
 ### Say this as people arrive
 "Today we find out why programmers like typing: one line of a loop can do the work of loads of blocks."
 
-### Goal: an LED animation with a loop
+### Quick win: an LED animation with a loop
 Light up the middle row one LED at a time:
 
 ```python
@@ -191,7 +191,7 @@ for y in range(5):
 
 Try building that in blocks from scratch and compare how long it takes!
 
-### Change It
+### Change it
 - Make it go right to left (hint: `led.plot(4 - x, 2)`)
 - Use `led.unplot` to make a single dot that moves across instead of a line
 - Put it inside `basic.forever` so it never stops
@@ -211,7 +211,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 
 Change the list to write your own tune. Want it backwards? `notes.reverse()`.
 
-### Stretch
+### Challenge
 - Traffic lights on the 5×5 screen: top row red, middle row amber, bottom row green. A loop lights a whole row (and `def` makes your own command: more on that in Week 5):
 
 ```python
@@ -251,7 +251,7 @@ basic.forever(on_forever)
 
 Have a sheet of paper (or the whiteboard) where pairs write their group number, so groups don't clash.
 
-### Goal: a two-way messenger, Python first
+### Quick win: a two-way messenger, Python first
 Both people in the pair write this (with their own group number):
 
 ```python
@@ -279,12 +279,12 @@ def show_and_beep(message):
 
 Then use `show_and_beep(receivedString)` instead of `basic.show_string(receivedString)`.
 
-### Change It
+### Change it
 - Button B sends a different message
 - Send a number instead with `radio.send_number` and `radio.on_received_number`. Turn it into a remote-control dice
 - Make the receiver show an icon instead of scrolling text
 
-### Stretch
+### Challenge
 - Rock, paper, scissors: shake to pick a random 0, 1 or 2, send it, show what *they* picked. Who won? (Each micro:bit needs to remember its own choice in a variable)
 - Hot potato: a number gets sent back and forth, going down by 1 each time. Whoever's holding it at 0 loses
 - Techno:bit (from the intro course) is all radio. Have a look at its code in Python: https://github.com/mtg101/Techno-bit
@@ -301,7 +301,7 @@ Then use `show_and_beep(receivedString)` instead of `basic.show_string(receivedS
 ### Say this as people arrive
 "No blocks today! We're using the same Python that grown-up programmers use on the micro:bit. Open python.microbit.org."
 
-### Goal: your shake dice again, in MicroPython
+### Quick win: your shake dice again, in MicroPython
 Same dice as week 1, but in the official micro:bit Python editor, https://python.microbit.org/:
 
 ```python
@@ -324,7 +324,7 @@ Put week 1's MakeCode Python next to this. What's the same? What's different?
 
 This is a really useful lesson: **every library names things its own way.** Programmers look things up all the time. The cheat sheet's MicroPython section and the editor's **Reference** tab are where to look.
 
-### Change It
+### Change it
 - Button A shows a heart (`if button_a.was_pressed():` and `display.show(Image.HEART)`)
 - Scroll your name with `display.scroll("...")`
 - Rebuild your step counter from week 3 (no `global` needed in a `while` loop!)
@@ -335,7 +335,7 @@ Last half hour: pick something from the course and rebuild it in MicroPython, or
 ### Showing off
 Last 5 minutes: families arrive, students show what they made. Hand the micro:bits over!
 
-### Stretch, and what's next
+### Challenge, and what's next
 - MicroPython on the micro:bit is very close to the Python you'd use on a laptop. Next steps at home: https://projects.raspberrypi.org/en/pathways (Python pathway) or https://microbit.org/projects/make-it-code-it/?filters=python
 - Have a peek at how the same thing looks in a "real" laptop Python program. `print("Hello")` instead of `display.scroll("Hello")`
 

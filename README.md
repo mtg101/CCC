@@ -20,10 +20,11 @@ Having learned from trying to script all the classes, we know generic classes li
 # [Microbit](Microbit/README.md)
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python (and JS), so it's a cool way to transition from blocks to text coding. 
 
-**Blocks to Python is still a work in progress:** a first draft, not yet tried in class. Where both courses have got to: [PLAN.md](PLAN.md).
+**Blocks to Python and micro:bit Inventors are still works in progress:** first drafts, not yet tried in class. Where every course has got to: [PLAN.md](PLAN.md).
 
 - [1 - Microbit and MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, and colour-changing light strips). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) · [Shopping list (draft)](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)
 - [2 - Microbit Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): 6-week follow-on that builds on the Blocks students already know, using MakeCode's Blocks/Python flip to move them gradually into typing Python, ending in real MicroPython. No kit beyond micro:bits.
+- [3 - micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md): 6-week follow-on where students build real circuits on a breadboard (LEDs, buttons, a knob, a distance sensor, a screen) and code them in Blocks. Only runs if we buy all its kit. [Student page](Microbit/3%20-%20Microbit%20Inventors/students.md) · [Kit list](Microbit/3%20-%20Microbit%20Inventors/KIT.md) · [Shopping list (draft)](Microbit/3%20-%20Microbit%20Inventors/BOM.md)
 
 # Other Courses
 Ideas for courses beyond Scratch and micro:bit. My own picks are vibe coding with AI, 8-bit retro coding on the ZX Spectrum and C64, and micro:bit Inventors (a whole course on the breadboard, and only then buying breadboards), plus other suggestions: music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).

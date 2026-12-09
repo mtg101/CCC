@@ -1,18 +1,28 @@
-"""Draw the wiring diagrams for the micro:bit course: an SVG, plus a PNG made from it, for each one.
+"""Draw the wiring diagrams for the micro:bit courses: an SVG, plus a PNG made from it, for each one.
 
-    python tools/draw_wiring.py
+    python Microbit/tools/draw_wiring.py
 
-writes, in diagrams/:
-    traffic_1_one_led       Week 6 Step 1: one LED on the breakout's breadboard
-    traffic_2_breadboard    Week 6 Step 2: red, amber and green LEDs on a breadboard
+Each diagram goes in its own course's diagrams/ folder:
+
+Microbit 1 (MakeCode Blocks), 1 - Microbit and Makecode Blocks/diagrams/:
+    xmas_microbit_power     Tree lights: a short strip powered by the micro:bit (Week 6)
     xmas_usb_strip          Tree lights: a strip with its own USB plug (two clips)
     xmas_own_power          Tree lights: a strip with a separate 5 V supply
-    oled                    micro:bit Inventors and Python Inventors (ideas): an I2C OLED screen on the breadboard
+
+micro:bit Inventors, 3 - Microbit Inventors/diagrams/:
+    breadboard_inside       Week 1: which holes are joined inside a breadboard
+    one_led                 Week 1: one LED on the breakout's breadboard
+    led_and_button          Week 1: the LED, plus your own button
+    traffic_lights          Week 2: red, amber and green LEDs
+    crossing                Week 2: the traffic lights, plus a crossing button
+    knob                    Week 3: an LED and a knob (potentiometer)
+    distance                Week 4: an LED and an ultrasonic distance sensor
+    oled                    Week 5: an I2C OLED screen
 
 Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
 few lines, and git shows exactly what changed. Based on tools/draw_breadboard.py in the first_microbit_breadboard
-project. The traffic lights use the Kitronik 5609 breakout and breadboard; the tree lights (an at-home project)
-clip straight onto the micro:bit's big pins (0, 1, 2, 3V, GND), with no breakout board.
+project. The breadboard circuits use the Kitronik 5609 breakout and breadboard; the tree lights clip straight onto
+the micro:bit's big pins (0, 1, 2, 3V, GND), with no breakout board.
 
 How to say where things go:
     "j12"        breadboard hole: row letter (a-j) then column number (1-30)
@@ -33,9 +43,9 @@ from pathlib import Path
 # The circuits. Change these to change the pictures.
 # ---------------------------------------------------------------------------------------------------------------
 
-# Week 6 Step 1: just the red LED, in the same holes it has in Step 2, so Step 2 only adds amber and green.
-TRAFFIC_1 = {
-    "title": "Step 1: blink one LED",
+# Inventors Week 1: just the red LED, in the same holes it has in Week 2, so Week 2 only adds amber and green.
+ONE_LED = {
+    "title": "Blink one LED",
     "breadboard": True,
     "breakout": True,
     "leds": [
@@ -59,10 +69,10 @@ TRAFFIC_1 = {
     "shaded_note": True,
 }
 
-# Week 6 Step 2: the Kitronik 5609 prototyping system: the micro:bit plugs into its edge connector breakout,
+# Inventors Week 2: the Kitronik 5609 prototyping system: the micro:bit plugs into its edge connector breakout,
 # with a half-size breadboard beside it. Jumper wires from the breakout's pins to the breadboard.
-TRAFFIC_2 = {
-    "title": "Step 2: three LEDs on the breadboard",
+TRAFFIC_LIGHTS = {
+    "title": "Traffic lights: three LEDs on the breadboard",
     "breadboard": True,
     "breakout": True,
     "leds": [
@@ -90,6 +100,104 @@ TRAFFIC_2 = {
         (None, "has a resistor from its line of holes up to that − line."),
         ("LED", "Long leg (+) on the left, towards the pin. Short leg (−), on the flat side, on the right."),
         (None, "The micro:bit plugs into the Kitronik breakout: short jumper wires, no crocodile clips."),
+    ],
+    "shaded_note": True,
+}
+
+
+# The button: a tall tactile switch across the middle gap. Its legs in e20 and f20 are always joined, and so are
+# e22 and f22; pressing it joins column 20 to column 22. Pin 8 has its pull set to up, so it reads 1, and pressing
+# the button joins it to 0V, so it reads 0.
+BUTTON = {"legs": ["f20", "f22", "e20", "e22"]}
+BUTTON_WIRES = [
+    {"from": "P8", "to": "j20", "colour": "blue", "clip": "none"},
+    {"from": "j22", "to": "top-22", "colour": "black", "clip": "none"},
+]
+BUTTON_NOTES = [
+    ("blue", "Pin 8 to j20, one side of the button."),
+    ("black", "A short wire from j22, the button's other side, to the − line (0V)."),
+    (None, "The button sits across the middle gap, with its legs in e20, f20, e22 and f22. Press it firmly in."),
+]
+
+ONE_LED_0V = {"from": "0V", "to": "top-14", "colour": "black", "clip": "none"}
+
+LED_AND_BUTTON = {
+    "title": "Your own button",
+    "breadboard": True,
+    "breakout": True,
+    "leds": ONE_LED["leds"],
+    "resistors": ONE_LED["resistors"],
+    "button": BUTTON,
+    "wires": [ONE_LED["wires"][0], ONE_LED_0V] + BUTTON_WIRES,
+    "notes": [
+        ("red", "Pin 0 to j3, the red LED's long leg (h3), as before. Its resistor goes from i4 to the − line."),
+        ("black", "0V (the breakout's name for GND) to the blue − line at the top."),
+    ] + BUTTON_NOTES,
+    "shaded_note": True,
+}
+
+CROSSING = {
+    "title": "Pedestrian crossing: traffic lights and a button",
+    "breadboard": True,
+    "breakout": True,
+    "leds": TRAFFIC_LIGHTS["leds"],
+    "resistors": TRAFFIC_LIGHTS["resistors"],
+    "button": BUTTON,
+    "wires": TRAFFIC_LIGHTS["wires"][:3] + [ONE_LED_0V] + BUTTON_WIRES,
+    "notes": [
+        (None, "The traffic lights stay as they were: pins 0, 1 and 2 to the red, amber and green LEDs."),
+        ("black", "0V (the breakout's name for GND) to the blue − line at the top."),
+    ] + BUTTON_NOTES,
+    "shaded_note": True,
+}
+
+# Inventors Week 3: the LED from Week 1, plus a knob (a 10K potentiometer, legs in a row) on pin 1.
+KNOB = {
+    "title": "A knob (potentiometer) and an LED",
+    "breadboard": True,
+    "breakout": True,
+    "leds": ONE_LED["leds"],
+    "resistors": ONE_LED["resistors"],
+    "knob": {"legs": ["f19", "f21", "f23"]},
+    "wires": [
+        ONE_LED["wires"][0], ONE_LED_0V,
+        {"from": "3V", "to": "j19", "colour": "orange", "clip": "none"},
+        {"from": "P1", "to": "j21", "colour": "green", "clip": "none"},
+        {"from": "j23", "to": "top-23", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("red", "Pin 0 to j3, the red LED's long leg (h3), as in Week 1. 0V to the − line."),
+        ("orange", "3V to j19, one outside leg of the knob."),
+        ("green", "Pin 1 to j21, the knob's middle leg. This is the one that changes as you turn it."),
+        ("black", "A short wire from j23, the knob's other outside leg, to the − line (0V)."),
+        (None, "The knob's three legs go in f19, f21 and f23. Check yours: some have legs closer together."),
+    ],
+    "shaded_note": True,
+}
+
+# Inventors Week 4: the LED from Week 1, plus an ultrasonic distance sensor (a 3 V one: Adafruit's RCWL-1601).
+# Its four pins sit in row f, and the sensor stands up, facing out over the bottom half of the breadboard.
+DISTANCE = {
+    "title": "A distance sensor and an LED",
+    "breadboard": True,
+    "breakout": True,
+    "leds": ONE_LED["leds"],
+    "resistors": ONE_LED["resistors"],
+    "sonar": {"pins": ["f20", "f21", "f22", "f23"], "names": ["VCC", "TRIG", "ECHO", "GND"]},
+    "wires": [
+        ONE_LED["wires"][0], ONE_LED_0V,
+        {"from": "3V", "to": "j20", "colour": "orange", "clip": "none"},
+        {"from": "P1", "to": "j21", "colour": "green", "clip": "none"},
+        {"from": "P2", "to": "j22", "colour": "blue", "clip": "none"},
+        {"from": "j23", "to": "top-23", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("red", "Pin 0 to j3, the red LED's long leg (h3), as in Week 1. 0V to the − line."),
+        ("orange", "3V to j20, the sensor's VCC (power)."),
+        ("green", "Pin 1 to j21, the sensor's TRIG: the micro:bit tells it to send a ping."),
+        ("blue", "Pin 2 to j22, the sensor's ECHO: the sensor tells the micro:bit when the ping comes back."),
+        ("black", "A short wire from j23, the sensor's GND, to the − line (0V)."),
+        ("warn", "Read the labels on your sensor's pins: if the order's different, follow the labels."),
     ],
     "shaded_note": True,
 }
@@ -174,8 +282,8 @@ BREADBOARD_INSIDE = {
     ],
 }
 
-# micro:bit Inventors and Python Inventors (ideas): a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen
-# lies over the bottom half. Pins 19 (SCL) and 20 (SDA) need headers soldered onto the breakout first.
+# Inventors Week 5: a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen lies over the
+# bottom half. Pins 19 (SCL) and 20 (SDA) need hammer headers tapped into the breakout first: no soldering, ever.
 OLED = {
     "title": "The OLED screen",
     "breadboard": True,
@@ -194,22 +302,30 @@ OLED = {
         ("yellow", "Pin 19 to j26, the screen's SCL (the clock)."),
         ("blue", "Pin 20 to j27, the screen's SDA (the data)."),
         ("warn", "Read the labels on your screen: the pin order varies. GND and VCC swapped can break it."),
-        (None, "Pins 19 and 20 need a header soldered onto the breakout first (helper job)."),
+        (None, "Pins 19 and 20 need hammer headers tapped into the breakout first (a helper job, no soldering)."),
     ],
     "shaded_note": True,
 }
 
+BLOCKS = "1 - Microbit and Makecode Blocks"
+INVENTORS = "3 - Microbit Inventors"
+
+# name: (course folder, circuit)
 DIAGRAMS = {
-    "oled": OLED,
-    "breadboard_inside": BREADBOARD_INSIDE,
-    "xmas_microbit_power": XMAS_3V,
-    "traffic_1_one_led": TRAFFIC_1,
-    "traffic_2_breadboard": TRAFFIC_2,
-    "xmas_usb_strip": XMAS_USB,
-    "xmas_own_power": XMAS_OWN,
+    "xmas_microbit_power": (BLOCKS, XMAS_3V),
+    "xmas_usb_strip": (BLOCKS, XMAS_USB),
+    "xmas_own_power": (BLOCKS, XMAS_OWN),
+    "breadboard_inside": (INVENTORS, BREADBOARD_INSIDE),
+    "one_led": (INVENTORS, ONE_LED),
+    "led_and_button": (INVENTORS, LED_AND_BUTTON),
+    "traffic_lights": (INVENTORS, TRAFFIC_LIGHTS),
+    "crossing": (INVENTORS, CROSSING),
+    "knob": (INVENTORS, KNOB),
+    "distance": (INVENTORS, DISTANCE),
+    "oled": (INVENTORS, OLED),
 }
 
-OUT_DIR = Path(__file__).resolve().parent.parent / "diagrams"
+MICROBIT_DIR = Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------------------------------------------------------
 # Drawing. You shouldn't need to change anything below to change a circuit.
@@ -259,8 +375,9 @@ COLOURS = {
 }
 LED_DARK = {"red": "#8a1010", "amber": "#a86400", "green": "#1d6b2c"}
 
-# A resistor: 220 Ω (red red brown gold) is what the starter packs have most of.
+# A resistor: 220 Ω (red red brown gold) is what the starter packs have most of. 10 kΩ is brown black orange gold.
 BANDS = ["#d02020", "#d02020", "#7a4a21", "#c9a227"]
+BANDS_BY_VALUE = {"220": BANDS, "10k": ["#7a4a21", "#222222", "#f08c00", "#c9a227"]}
 
 STRIP_PITCH = 62            # between lights on the strip
 STRIP_PADS = [("5V", "STRIP_5V"), ("DIN", "STRIP_DIN"), ("GND", "STRIP_GND")]   # along the top edge, from the end
@@ -429,6 +546,11 @@ def svg_breadboard(out, circuit):
         spots += [w["from"], w["to"]]
     if circuit.get("oled"):
         spots += circuit["oled"]["pins"]
+    for part in ("button", "knob"):
+        if circuit.get(part):
+            spots += circuit[part]["legs"]
+    if circuit.get("sonar"):
+        spots += circuit["sonar"]["pins"]
     used = {s for s in spots if isinstance(s, str)}
     strips = set()
     for s in used:
@@ -474,7 +596,7 @@ def hole(x, y, in_use):
     return f'<rect x="{x - 3.5}" y="{y - 3.5}" width="7" height="7" fill="#6a6a6a"/>'
 
 
-def resistor(out, x0, y0, x1, y1, text="resistor", text_side=1):
+def resistor(out, x0, y0, x1, y1, text="resistor", text_side=1, bands=BANDS):
     """A resistor between two points, at any angle, with its leads."""
     out.append(f'<line x1="{x0}" y1="{y0}" x2="{x1}" y2="{y1}" stroke="#9a9a9a" stroke-width="3"/>')
     mx, my = (x0 + x1) / 2, (y0 + y1) / 2
@@ -485,8 +607,8 @@ def resistor(out, x0, y0, x1, y1, text="resistor", text_side=1):
     out.append(f'<g transform="rotate({angle:.1f} {mx} {my})">')
     out.append(f'<rect x="{mx - bw / 2}" y="{my - 8}" width="{bw}" height="16" rx="7" fill="#e6d3a3" '
                f'stroke="#a8956a"/>')
-    for i, band in enumerate(BANDS):
-        bx = mx - bw / 2 + bw * (0.18 + 0.64 * i / (len(BANDS) - 1))
+    for i, band in enumerate(bands):
+        bx = mx - bw / 2 + bw * (0.18 + 0.64 * i / (len(bands) - 1))
         out.append(f'<rect x="{bx - 2.5}" y="{my - 8}" width="5" height="16" fill="{band}"/>')
     out.append('</g>')
     if text:
@@ -553,10 +675,75 @@ def svg_oled(out, circuit):
     out.append(label(cx, y0 + OLED_SIZE + 22, "OLED screen, 128 × 64 (I2C)"))
 
 
+def svg_button(out, circuit):
+    """A tall tactile switch across the middle gap, seen from above: a square body with a round cap."""
+    b = circuit.get("button")
+    if not b:
+        return
+    pts = [where(l, circuit) for l in b["legs"]]
+    xs, ys = [x for x, _ in pts], [y for _, y in pts]
+    for x, y in pts:
+        out.append(f'<rect x="{x - 4}" y="{y - 4}" width="8" height="8" fill="#9a9a9a"/>')
+    cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+    half = (max(ys) - min(ys)) / 2 - 2
+    out.append(f'<rect x="{cx - half}" y="{cy - half}" width="{2 * half}" height="{2 * half}" rx="3" '
+               f'fill="#3a3a3a" stroke="#111" stroke-width="2"/>')
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{half * 0.55}" fill="#222" stroke="#666" stroke-width="2"/>')
+    out.append(label(max(xs) + 22, cy + 5, "button", anchor="start"))
+
+
+def svg_knob(out, circuit):
+    """A potentiometer: three legs in a row, the body and its turning knob over the holes below them."""
+    k = circuit.get("knob")
+    if not k:
+        return
+    pts = [where(l, circuit) for l in k["legs"]]
+    xs = [x for x, _ in pts]
+    py = pts[0][1]
+    cx = (xs[0] + xs[-1]) / 2
+    w = xs[-1] - xs[0] + 40
+    top = py + 10
+    for x, _ in pts:
+        out.append(f'<line x1="{x}" y1="{py}" x2="{x}" y2="{top + 6}" stroke="#9a9a9a" stroke-width="3"/>')
+        out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#9a9a9a"/>')
+    out.append(f'<rect x="{cx - w / 2}" y="{top}" width="{w}" height="{w}" rx="6" fill="#2f6fd9" '
+               f'stroke="#1d4a99" stroke-width="2"/>')
+    r = w * 0.36
+    ky = top + w / 2
+    out.append(f'<circle cx="{cx}" cy="{ky}" r="{r}" fill="#e9e9e9" stroke="#777" stroke-width="2"/>')
+    out.append(f'<line x1="{cx}" y1="{ky}" x2="{cx}" y2="{ky - r + 4}" stroke="#333" stroke-width="4" '
+               f'stroke-linecap="round"/>')
+    out.append(label(cx + w / 2 + 12, ky + 5, "knob (potentiometer)", anchor="start"))
+
+
+def svg_sonar(out, circuit):
+    """An ultrasonic distance sensor standing in the breadboard, seen from the front: its board, two round
+    'eyes' (one sends the ping, one hears the echo), and its four pins in a row."""
+    so = circuit.get("sonar")
+    if not so:
+        return
+    xs = [where(p, circuit)[0] for p in so["pins"]]
+    py = where(so["pins"][0], circuit)[1]
+    cx = (xs[0] + xs[-1]) / 2
+    w, h = 300, 130
+    x0, y0 = cx - w / 2, py + 14
+    for x in xs:
+        out.append(f'<line x1="{x}" y1="{py}" x2="{x}" y2="{y0 + 4}" stroke="#9a9a9a" stroke-width="3"/>')
+        out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#c9a227"/>')
+    out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="6" fill="#1f4f9a" stroke="#163a72" '
+               f'stroke-width="2"/>')
+    for ex in (x0 + 70, x0 + w - 70):
+        out.append(f'<circle cx="{ex}" cy="{y0 + h / 2 + 8}" r="46" fill="#c8c8c8" stroke="#888" stroke-width="3"/>')
+        out.append(f'<circle cx="{ex}" cy="{y0 + h / 2 + 8}" r="34" fill="#3a3a3a"/>')
+    for x, name in zip(xs, so["names"]):
+        out.append(f'<text x="{x}" y="{y0 + 16}" class="oledpin">{name}</text>')
+    out.append(label(cx, y0 + h + 22, "distance sensor (ultrasonic), standing up, facing out"))
+
+
 def svg_resistors(out, circuit):
     for r in circuit.get("resistors", []):
         (x0, y0), (x1, y1) = where(r["from"], circuit), where(r["to"], circuit)
-        resistor(out, x0, y0, x1, y1, text=None)
+        resistor(out, x0, y0, x1, y1, text=None, bands=BANDS_BY_VALUE[r.get("bands", "220")])
 
 
 def svg_free_leds(out, circuit):
@@ -744,6 +931,13 @@ def build_svg(circuit):
     svg_resistors(out, circuit)
     svg_leds(out, circuit)
     svg_oled(out, circuit)
+    svg_button(out, circuit)
+    svg_knob(out, circuit)
+    svg_sonar(out, circuit)
+    if circuit.get("sonar"):
+        bottom = max(bottom, where(circuit["sonar"]["pins"][0], circuit)[1] + 14 + 130 + 40)
+    if circuit.get("knob"):
+        bottom = max(bottom, where(circuit["knob"]["legs"][0], circuit)[1] + 140)
     if circuit.get("oled"):
         bottom = max(bottom, where(circuit["oled"]["pins"][0], circuit)[1] - 16 + OLED_SIZE + 40)
     svg_free_leds(out, circuit)
@@ -790,13 +984,17 @@ def make_png(svg_path, png_path, height):
 
 
 def main():
-    OUT_DIR.mkdir(exist_ok=True)
-    for name, circuit in DIAGRAMS.items():
+    only = set(sys.argv[1:])
+    for name, (course, circuit) in DIAGRAMS.items():
+        if only and name not in only:
+            continue
+        out_dir = MICROBIT_DIR / course / "diagrams"
+        out_dir.mkdir(exist_ok=True)
         svg, height = build_svg(circuit)
-        svg_path = OUT_DIR / f"{name}.svg"
+        svg_path = out_dir / f"{name}.svg"
         svg_path.write_text(svg, encoding="utf-8", newline="\n")
         print(f"wrote {svg_path}")
-        make_png(svg_path, OUT_DIR / f"{name}.png", height)
+        make_png(svg_path, out_dir / f"{name}.png", height)
 
 
 if __name__ == "__main__":

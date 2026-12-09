@@ -5,11 +5,11 @@
 
 A 6-week follow-on course that builds on the MakeCode Blocks students already know. MakeCode can flip any project between Blocks and Python, so students start by looking at their own block programs as Python, then gradually start typing it themselves. For students who've done [Microbit and MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (or lots of Scratch).
 
-It needs **no kit** beyond micro:bits: no breadboards or screens. It's one of two ways on from the Blocks course: this one for students who want to type code, and [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) (still an idea) for students who'd rather build things on a breadboard, staying in Blocks. Each class sticks to one language, so students can help each other. Python on the breadboard comes later, in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard), where the two meet.
+It needs **no kit** beyond micro:bits: no breadboards or screens. It's one of two ways on from the Blocks course: this one for students who want to type code, and [micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md) for students who'd rather build things on a breadboard, staying in Blocks. Each class sticks to one language, so students can help each other. Python on the breadboard comes later, in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard), where the two meet.
 
 Quick top link: https://github.com/mtg101/CCC
 
-Student start page: [handout.md](handout.md), with one handout a week ([Week 1](week_1.md) to [Week 6](week_6.md)), each with its own short link (`mb2-1` to `mb2-6`) and TV page.
+Student start page: [students.md](students.md), with one handout a week ([Week 1](week_1.md) to [Week 6](week_6.md)), each with its own short link (`mb2-1` to `mb2-6`) and TV page.
 
 Planning status and to-dos (code samples still to test): [PLAN.md](../../PLAN.md)
 
@@ -32,25 +32,25 @@ Same shape every week, as suggested in learnings.md. No big speeches.
 
 **Arriving (people trickle in, that's fine)**
 - "Come in, grab a laptop and a micro:bit, open this week's page (short link on the TV). Today we're making X." That's the whole intro. About 30 seconds.
-- Each session's first goal works in the simulator, so nobody waits for a micro:bit or a USB cable to see something happen.
+- Each session's quick win works in the simulator, so nobody waits for a micro:bit or a USB cable to see something happen.
 
-**1. Fast feedback: Goal**
+**1. Fast feedback: Quick win**
 - A small thing everybody can get working in 10-15 minutes, built in blocks first and then flipped to Python (later in the course: Python first).
 - Test it in the simulator, then download it to a real micro:bit.
 
-**2. Understand it: Change It**
+**2. Understand it: Change it**
 - Every session has a few "change it" questions. The answer is always: find the line of Python, change it, test it.
 - This is the bit that matters most. We want students to realise *they* are in charge of what the code does, not just following instructions.
 - Helpers: walk round asking "what would you change?" and "which line do you think does that?"
 
-**3. Get creative: Stretch**
-- Ideas for students who finish early, or for at home. Mixed ability is normal, so stretch goals should keep the fast ones busy without the slower ones feeling behind.
+**3. Get creative: Challenge**
+- Ideas for students who finish early, or for at home. Mixed ability is normal, so challenges should keep the fast ones busy without the slower ones feeling behind.
 
 **Show your family (last 5 minutes)**
 - No show and tell to the class: it leaves students who are behind feeling bad. Instead, encourage students to show their family what they made at pickup. Real micro:bits are great for this because you can hand them over.
 
 **Arriving late or missing a week**
-- Each week is its own small project, so a missed week doesn't matter, and a latecomer starts on the same first goal as everyone else.
+- Each week is its own small project, so a missed week doesn't matter, and a latecomer starts on the same quick win as everyone else.
 - Week 5 is in pairs: a latecomer pairs with another latecomer, joins a pair as a three (same group number), or uses a helper's micro:bit as their partner.
 
 **Helping**
@@ -61,12 +61,12 @@ Full plans, helper notes and common bugs: [sessions.md](sessions.md).
 
 | Week | Title | Big idea | Python bits |
 |---|---|---|---|
-| [1](week_1.md) | Same Code, Three Languages | Blocks, Python and JavaScript are the same program | Flipping views, reading code |
-| [2](week_2.md) | Typing Is Coding | Write Python yourself, and learn to fix your own bugs | Events, `def`, indentation, error messages |
-| [3](week_3.md) | Keeping Score | Variables and decisions with the micro:bit's sensors | Variables, `if` / `elif` / `else`, `global` |
-| [4](week_4.md) | Loops Save Typing | Loops and lists make text quicker than blocks | `for`, `range`, lists |
-| [5](week_5.md) | Talking Micro:bits | Radio messages, written in Python first | Radio, sending numbers and strings, functions |
-| [6](week_6.md) | Real Python | No blocks to fall back on: the micro:bit Python editor | `from microbit import *`, `while True`, `import random` |
+| [1](week_1.md) | [Same Code, Three Languages](week_1.md) | Blocks, Python and JavaScript are the same program | Flipping views, reading code |
+| [2](week_2.md) | [Typing Is Coding](week_2.md) | Write Python yourself, and learn to fix your own bugs | Events, `def`, indentation, error messages |
+| [3](week_3.md) | [Keeping Score](week_3.md) | Variables and decisions with the micro:bit's sensors | Variables, `if` / `elif` / `else`, `global` |
+| [4](week_4.md) | [Loops Save Typing](week_4.md) | Loops and lists make text quicker than blocks | `for`, `range`, lists |
+| [5](week_5.md) | [Talking Micro:bits](week_5.md) | Radio messages, written in Python first | Radio, sending numbers and strings, functions |
+| [6](week_6.md) | [Real Python](week_6.md) | No blocks to fall back on: the micro:bit Python editor | `from microbit import *`, `while True`, `import random` |
 
 ## What you need
 - Laptops with Chrome or Edge (so WebUSB downloads work, no drag-and-drop needed)
@@ -75,7 +75,7 @@ Full plans, helper notes and common bugs: [sessions.md](sessions.md).
 - That's all: no breadboards, screens or other kit. Breadboard lessons belong in micro:bit Inventors (Blocks) or, later, Python Inventors, so the Python and the wiring aren't both new at once
 
 ## Before the course
-- **Ask the Club Manager to send families the [start page](handout.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
+- **Ask the Club Manager to send families the [start page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
 
 ## Saving work (no accounts needed)
 - MakeCode saves projects in the browser on that laptop. That's fine if the laptops aren't wiped, but don't rely on it.
@@ -94,6 +94,11 @@ Two small habits that save awkward moments (the same as in the [Intro Scratch Co
 - **Say "your family" rather than "your mum and dad"** or "your parents". Students get picked up by grandparents, one parent, carers, older brothers and sisters, or live in two homes. "Your family" fits all of them.
 
 These are habits, not rules to get told off about. If "ask your mum" slips out, don't worry, just carry on.
+
+## After this course
+- **[Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard)** (still an idea): the breadboard parts from micro:bit Inventors, coded in Python. Students who've done both courses are ready for it.
+- **[micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md)**: if they want to try real circuits, it's in Blocks, so it's easy going for a Python student.
+- At home: [MakeCode](https://makecode.microbit.org/) and the [micro:bit Python editor](https://python.microbit.org/) both run in the simulator for free, no micro:bit needed.
 
 ## Links
 - MakeCode for micro:bit: https://makecode.microbit.org/

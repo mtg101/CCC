@@ -42,3 +42,9 @@ Never change or reuse a short name once it's been used in class: someone might h
 | mb2-4 | Microbit/2 - Microbit Blocks to Python/week_4.md | Microbit Blocks to Python | Week 4: Loops Save Typing | Animations, tunes and traffic lights on the screen, with loops doing the hard work. |
 | mb2-5 | Microbit/2 - Microbit Blocks to Python/week_5.md | Microbit Blocks to Python | Week 5: Talking Micro:bits | Send radio messages to a partner, in Python. |
 | mb2-6 | Microbit/2 - Microbit Blocks to Python/week_6.md | Microbit Blocks to Python | Week 6: Real Python | The dice again, in the same Python grown-up programmers use. |
+| mb3-1 | Microbit/3 - Microbit Inventors/week_1.md | micro:bit Inventors | Week 1: Your Own Buttons | Your first circuit on a breadboard: blink a real LED, then switch it with your own button. |
+| mb3-2 | Microbit/3 - Microbit Inventors/week_2.md | micro:bit Inventors | Week 2: Pedestrian Crossing | Red, amber and green LEDs in the real UK order, then a crossing with a button and a beeping green man. |
+| mb3-3 | Microbit/3 - Microbit Inventors/week_3.md | micro:bit Inventors | Week 3: Dimmers and Knobs | Fade an LED in and out, then turn a knob to make a dimmer switch. |
+| mb3-4 | Microbit/3 - Microbit Inventors/week_4.md | micro:bit Inventors | Week 4: How Far Away? | Give your micro:bit a new sense: a distance sensor, for a parking sensor and an intruder alarm. |
+| mb3-5 | Microbit/3 - Microbit Inventors/week_5.md | micro:bit Inventors | Week 5: Words on a Screen | Wire up a real screen, and show words, numbers and sensor readings on it. |
+| mb3-6 | Microbit/3 - Microbit Inventors/week_6.md | micro:bit Inventors | Week 6: Invent a Gadget | Put it all together: invent and build a gadget of your own. |

@@ -1,7 +1,7 @@
 # Notes: OLED screen session plans, for a later Python Inventors course
 > **Notes, not a course.** This was the "kit track" of Microbit Blocks to Python, written in December 2026: the same six weeks with an OLED screen on the breadboard. We dropped it there (Blocks to Python never uses kit, and the lessons never really used the screen). It's kept as a starting point for **Python Inventors**, the later course that adds Python to the breadboard (see [IDEAS.md](../IDEAS.md#python-inventors-python-on-the-breadboard)). Nothing here is tested: the code, the screen, the wiring or the timings.
 
-What it assumed: the micro:bit Inventors breadboard kit (Kitronik 5609 breakout and breadboard), plus an OLED screen per kit, with pins 19 and 20 fitted onto each breakout without soldering (hammer headers: see the [BOM](../../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md#for-microbit-inventors-only-if-we-run-it-the-breadboard-kit)). The micro:bit only version became [Blocks to Python's session plans](../../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions.md).
+What it assumed: the [micro:bit Inventors](../../Microbit/3%20-%20Microbit%20Inventors/README.md) breadboard kit (Kitronik 5609 breakout and breadboard), plus an OLED screen per kit, with pins 19 and 20 fitted onto each breakout without soldering (hammer headers: see its [BOM](../../Microbit/3%20-%20Microbit%20Inventors/BOM.md)). The micro:bit only version became [Blocks to Python's session plans](../../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/sessions.md).
 
 Questions to answer with one real screen before using any of this (moved from PLAN.md):
 - Does the MakeCode **simulator** show the OLED? Probably not, so "see it in the simulator first" fast feedback is lost.
@@ -22,7 +22,7 @@ Code here is MakeCode Python unless it says otherwise. If the editor writes some
 ## Setting up the screen
 Wire the screen to the breakout with 4 jumper wires (male-to-female, from the breakout's pins to the breadboard):
 
-![Wiring diagram: the micro:bit in the Kitronik breakout. 0V to j24 (the screen's GND), 3V to j25 (VCC), pin 19 to j26 (SCL) and pin 20 to j27 (SDA). The screen's pins are in f24 to f27, with the screen lying over the bottom half of the breadboard.](../../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/diagrams/oled.png)
+![Wiring diagram: the micro:bit in the Kitronik breakout. 0V to j24 (the screen's GND), 3V to j25 (VCC), pin 19 to j26 (SCL) and pin 20 to j27 (SDA). The screen's pins are in f24 to f27, with the screen lying over the bottom half of the breadboard.](../../Microbit/3%20-%20Microbit%20Inventors/diagrams/oled.png)
 
 **Read the labels on your screen first:** the pin order varies between makers, and GND and VCC swapped can break it. Leave the screen wired up in the kit's box between weeks, so it's ready next time.
 
@@ -219,7 +219,7 @@ Flip to blocks: `if` / `elif` / `else` becomes `if` / `else if` / `else`. To tes
 
 ### Stretch
 - Same idea with `input.light_level()` (0 to 255): show the light level as a number, and "Lights on!" when it's dark (cover the micro:bit with your hand)
-- A reaction game: show "Wait..." then "GO!" after a random pause, and show how fast someone presses A, in milliseconds (`input.running_time()`)
+- A countdown timer on the screen: press A, count down from 10 seconds in big numbers, then play a tune (`input.running_time()` gives milliseconds)
 - Flip your thermometer to JavaScript. Where did `elif` go?
 
 ### Helper notes
@@ -288,9 +288,9 @@ for i in range(len(heights)):
 Change the numbers in the list and the chart changes. Can you make a bar chart of your tune's notes?
 
 ### Stretch
-- Traffic lights on the breadboard from the intro course, in Python, with each stage's name on the screen. Put red, amber and green LEDs beside the screen, on pins P0, P1 and P2, wired like Step 2 of the intro course's [traffic lights](../../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md#step-2-three-leds-on-the-breadboard):
+- Traffic lights on the breadboard from the intro course, in Python, with each stage's name on the screen. Put red, amber and green LEDs beside the screen, on pins P0, P1 and P2, wired like micro:bit Inventors' [Week 2](../../Microbit/3%20-%20Microbit%20Inventors/week_2.md):
 
-  ![Wiring diagram: the micro:bit in the Kitronik breakout. Jumper wires from pins 0, 1 and 2 to the red, amber and green LEDs' long legs, and from 0V to the minus line. Each LED's short leg has a resistor up to the minus line.](../../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/diagrams/traffic_2_breadboard.png)
+  ![Wiring diagram: the micro:bit in the Kitronik breakout. Jumper wires from pins 0, 1 and 2 to the red, amber and green LEDs' long legs, and from 0V to the minus line. Each LED's short leg has a resistor up to the minus line.](../../Microbit/3%20-%20Microbit%20Inventors/diagrams/traffic_lights.png)
 
 ```python
 OLED.init(128, 64)

@@ -22,7 +22,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .end { text-anchor: end; }
 </style>
 <rect width="900" height="1206" fill="#fff"/>
-<text x="450.0" y="40" class="title">Step 1: blink one LED</text>
+<text x="450.0" y="40" class="title">Pedestrian crossing: traffic lights and a button</text>
 <rect x="134.0" y="350" width="632.0" height="140" rx="6" fill="#151515"/>
 <rect x="164.0" y="352" width="572.0" height="30" fill="#000"/>
 <rect x="167.0" y="413" width="14" height="14" fill="#555"/>
@@ -117,8 +117,16 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="84" y="948" class="rail" fill="#d63b3b">+</text>
 <text x="816" y="923" class="rail" fill="#3b6fd6">−</text>
 <text x="816" y="948" class="rail" fill="#d63b3b">+</text>
+<rect x="549" y="767" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="597" y="767" width="18" height="114" rx="9" fill="#cdeccf"/>
 <rect x="141" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
 <rect x="165" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="309" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="333" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="453" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="477" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="549" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="597" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
 <rect x="98.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="98.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="98.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
@@ -245,9 +253,9 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="290.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="290.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="290.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="314.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="314" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="314.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="314.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="314" y="676" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="314.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="314.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="314.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
@@ -262,8 +270,8 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="318" y="616" class="num">10</text>
 <text x="318" y="896" class="num">10</text>
 <rect x="338.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="338.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="338.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="338" y="652" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="338" y="676" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="338.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
@@ -271,7 +279,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="338.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="844.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="868.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="338.5" y="558.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="338" y="558" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="338.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
@@ -309,7 +317,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="410.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="410.5" y="844.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="410.5" y="868.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="410.5" y="558.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="410" y="558" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="410.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="410.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="410.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
@@ -329,9 +337,9 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="434.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
 <text x="438" y="616" class="num">15</text>
 <text x="438" y="896" class="num">15</text>
-<rect x="458.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="458" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="458.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="458.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="458" y="676" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="458.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
@@ -344,8 +352,8 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="458.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="482.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="482.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="482" y="652" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="482" y="676" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="482.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
@@ -353,7 +361,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="482.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="844.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="868.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="482.5" y="558.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="482" y="558" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="482.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
@@ -381,12 +389,12 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="530.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="530.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="530.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="554.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="554" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="554.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="554.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="554.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="554.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="554.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="554" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="554" y="772" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="554.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="554.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="554.5" y="844.5" width="7" height="7" fill="#6a6a6a"/>
@@ -411,12 +419,12 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="578.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="578.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="578.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="602.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="602" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="602.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="602.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="602.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="602.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="602.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="602" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="602" y="772" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="602.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="602.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="602.5" y="844.5" width="7" height="7" fill="#6a6a6a"/>
@@ -561,6 +569,22 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="177.47333333333333" y="601.0" width="5" height="16" fill="#7a4a21"/>
 <rect x="189.42000000000002" y="601.0" width="5" height="16" fill="#c9a227"/>
 </g>
+<line x1="342" y1="656" x2="342" y2="562" stroke="#9a9a9a" stroke-width="3"/>
+<g transform="rotate(-90.0 342.0 609.0)">
+<rect x="314.0" y="601.0" width="56" height="16" rx="7" fill="#e6d3a3" stroke="#a8956a"/>
+<rect x="321.58" y="601.0" width="5" height="16" fill="#d02020"/>
+<rect x="333.52666666666664" y="601.0" width="5" height="16" fill="#d02020"/>
+<rect x="345.47333333333336" y="601.0" width="5" height="16" fill="#7a4a21"/>
+<rect x="357.42" y="601.0" width="5" height="16" fill="#c9a227"/>
+</g>
+<line x1="486" y1="656" x2="486" y2="562" stroke="#9a9a9a" stroke-width="3"/>
+<g transform="rotate(-90.0 486.0 609.0)">
+<rect x="458.0" y="601.0" width="56" height="16" rx="7" fill="#e6d3a3" stroke="#a8956a"/>
+<rect x="465.58" y="601.0" width="5" height="16" fill="#d02020"/>
+<rect x="477.52666666666664" y="601.0" width="5" height="16" fill="#d02020"/>
+<rect x="489.47333333333336" y="601.0" width="5" height="16" fill="#7a4a21"/>
+<rect x="501.42" y="601.0" width="5" height="16" fill="#c9a227"/>
+</g>
 <path d="M150,680 L150,688 L145,693 L150,698 L150,710.0" fill="none" stroke="#9a9a9a" stroke-width="3"/>
 <line x1="174" y1="680" x2="174" y2="710.0" stroke="#9a9a9a" stroke-width="3"/>
 <path d="M174.0,703.9584054212077 A17,17 0 1 0 174.0,728.0415945787923 Z" fill="#d93030" stroke="#8a1010" stroke-width="2"/>
@@ -568,13 +592,50 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <circle cx="160.0" cy="716.0" r="11" fill="#d93030" stroke="#8a1010" stroke-width="1"/>
 <circle cx="156.0" cy="711.0" r="3.5" fill="#fff" opacity="0.6"/>
 <rect x="131.45" y="742.0" width="61.1" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="162.0" y="756.0" class="label">red LED</text>
+<path d="M318,680 L318,688 L313,693 L318,698 L318,710.0" fill="none" stroke="#9a9a9a" stroke-width="3"/>
+<line x1="342" y1="680" x2="342" y2="710.0" stroke="#9a9a9a" stroke-width="3"/>
+<path d="M342.0,703.9584054212077 A17,17 0 1 0 342.0,728.0415945787923 Z" fill="#f59f00" stroke="#a86400" stroke-width="2"/>
+<line x1="342.0" y1="703.9584054212077" x2="342.0" y2="728.0415945787923" stroke="#a86400" stroke-width="3"/>
+<circle cx="328.0" cy="716.0" r="11" fill="#f59f00" stroke="#a86400" stroke-width="1"/>
+<circle cx="324.0" cy="711.0" r="3.5" fill="#fff" opacity="0.6"/>
+<rect x="292.15" y="742.0" width="75.7" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="330.0" y="756.0" class="label">amber LED</text>
+<path d="M462,680 L462,688 L457,693 L462,698 L462,710.0" fill="none" stroke="#9a9a9a" stroke-width="3"/>
+<line x1="486" y1="680" x2="486" y2="710.0" stroke="#9a9a9a" stroke-width="3"/>
+<path d="M486.0,703.9584054212077 A17,17 0 1 0 486.0,728.0415945787923 Z" fill="#2f9e44" stroke="#1d6b2c" stroke-width="2"/>
+<line x1="486.0" y1="703.9584054212077" x2="486.0" y2="728.0415945787923" stroke="#1d6b2c" stroke-width="3"/>
+<circle cx="472.0" cy="716.0" r="11" fill="#2f9e44" stroke="#1d6b2c" stroke-width="1"/>
+<circle cx="468.0" cy="711.0" r="3.5" fill="#fff" opacity="0.6"/>
+<rect x="436.15" y="742.0" width="75.7" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="474.0" y="756.0" class="label">green LED</text>
+<rect x="554" y="724" width="8" height="8" fill="#9a9a9a"/>
+<rect x="602" y="724" width="8" height="8" fill="#9a9a9a"/>
+<rect x="554" y="772" width="8" height="8" fill="#9a9a9a"/>
+<rect x="602" y="772" width="8" height="8" fill="#9a9a9a"/>
+<rect x="560.0" y="730.0" width="44.0" height="44.0" rx="3" fill="#3a3a3a" stroke="#111" stroke-width="2"/>
+<circle cx="582.0" cy="752.0" r="12.100000000000001" fill="#222" stroke="#666" stroke-width="2"/>
+<rect x="624" y="743.0" width="53.8" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="628" y="757.0" class="label left">button</text>
 <path d="M198.0,420 C198.0,526.0 150,526.0 150,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
 <path d="M198.0,420 C198.0,526.0 150,526.0 150,632" fill="none" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
 <rect x="192.0" y="414" width="12" height="12" rx="2" fill="#222"/>
 <rect x="144" y="626" width="12" height="12" rx="2" fill="#222"/>
-<path d="M606.0,420 C606.0,491.0 606,491.0 606,562" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
-<path d="M606.0,420 C606.0,491.0 606,491.0 606,562" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<path d="M318.0,420 C318.0,526.0 318,526.0 318,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M318.0,420 C318.0,526.0 318,526.0 318,632" fill="none" stroke="#f2c600" stroke-width="6" stroke-linecap="round"/>
+<rect x="312.0" y="414" width="12" height="12" rx="2" fill="#222"/>
+<rect x="312" y="626" width="12" height="12" rx="2" fill="#222"/>
+<path d="M462.0,420 C462.0,526.0 462,526.0 462,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M462.0,420 C462.0,526.0 462,526.0 462,632" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<rect x="456.0" y="414" width="12" height="12" rx="2" fill="#222"/>
+<rect x="456" y="626" width="12" height="12" rx="2" fill="#222"/>
+<path d="M606.0,420 C606.0,491.0 414,491.0 414,562" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M606.0,420 C606.0,491.0 414,491.0 414,562" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
 <rect x="600.0" y="414" width="12" height="12" rx="2" fill="#222"/>
+<rect x="408" y="556" width="12" height="12" rx="2" fill="#222"/>
+<path d="M342.0,420 C342.0,526.0 558,526.0 558,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M342.0,420 C342.0,526.0 558,526.0 558,632" fill="none" stroke="#2f6fd9" stroke-width="6" stroke-linecap="round"/>
+<rect x="336.0" y="414" width="12" height="12" rx="2" fill="#222"/>
+<rect x="552" y="626" width="12" height="12" rx="2" fill="#222"/>
+<path d="M606,632 C606,597.0 606,597.0 606,562" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M606,632 C606,597.0 606,597.0 606,562" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<rect x="600" y="626" width="12" height="12" rx="2" fill="#222"/>
 <rect x="600" y="556" width="12" height="12" rx="2" fill="#222"/>
 <rect x="163.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
 <text x="174.0" y="450" class="pin2">3</text>
@@ -589,9 +650,9 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="283.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
 <text x="294.0" y="450" class="pin2">7</text>
 <rect x="307.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
-<text x="318.0" y="450" class="pin2">1</text>
+<text x="318.0" y="450" class="pin2 on">1</text>
 <rect x="331.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
-<text x="342.0" y="450" class="pin2">8</text>
+<text x="342.0" y="450" class="pin2 on">8</text>
 <rect x="355.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
 <text x="366.0" y="450" class="pin2">9</text>
 <rect x="379.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
@@ -601,7 +662,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="427.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
 <text x="438.0" y="450" class="pin2">12</text>
 <rect x="451.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
-<text x="462.0" y="450" class="pin2">2</text>
+<text x="462.0" y="450" class="pin2 on">2</text>
 <rect x="475.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
 <text x="486.0" y="450" class="pin2">13</text>
 <rect x="499.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
@@ -617,19 +678,16 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="619.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
 <text x="630.0" y="450" class="pin2">0V</text>
 <text x="72" y="1014" class="head left">The wires</text>
-<line x1="72" y1="1035" x2="106" y2="1035" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1035" x2="106" y2="1035" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1040" class="note left">Pin 0 to j3. The red LED's long leg (+) is in h3, in the same line of holes.</text>
-<line x1="72" y1="1061" x2="106" y2="1061" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1061" x2="106" y2="1061" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1066" class="note left">0V (the breakout's name for GND) to the blue − line at the top.</text>
-<text x="122" y="1086" class="note left">A resistor from i4 (the LED's short leg's line of holes) up to that − line.</text>
-<line x1="84" y1="1100" x2="84" y2="1130" stroke="#9a9a9a" stroke-width="2.5"/>
-<line x1="94" y1="1100" x2="94" y2="1120" stroke="#9a9a9a" stroke-width="2.5"/>
-<path d="M96,1092.9 A10,10 0 1 0 96,1107.1 Z" fill="#d93030" stroke="#8a1010" stroke-width="2"/>
-<text x="76" y="1130" class="tiny">+</text>
-<text x="103" y="1124" class="tiny">−</text>
-<text x="122" y="1112" class="note left">Long leg (+) on the left, towards the pin. Short leg (−), on the flat side, on the right.</text>
-<text x="122" y="1132" class="note left">The LED only works one way round. Not lighting? Flip it round.</text>
+<text x="122" y="1034" class="note left">The traffic lights stay as they were: pins 0, 1 and 2 to the red, amber and green LEDs.</text>
+<line x1="72" y1="1055" x2="106" y2="1055" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1055" x2="106" y2="1055" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1060" class="note left">0V (the breakout's name for GND) to the blue − line at the top.</text>
+<line x1="72" y1="1081" x2="106" y2="1081" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1081" x2="106" y2="1081" stroke="#2f6fd9" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1086" class="note left">Pin 8 to j20, one side of the button.</text>
+<line x1="72" y1="1107" x2="106" y2="1107" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1107" x2="106" y2="1107" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1112" class="note left">A short wire from j22, the button's other side, to the − line (0V).</text>
+<text x="122" y="1132" class="note left">The button sits across the middle gap, with its legs in e20, f20, e22 and f22. Press it firmly in.</text>
 <text x="72" y="1166" class="note left">Shaded: each numbered line of five holes (a–e, or f–j) is joined inside the breadboard.</text>
 </svg>

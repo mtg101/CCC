@@ -4,11 +4,11 @@ Week 5 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb2-5](https://mtg101.github.io/CCC/mb2-5)** ([TV version](https://mtg101.github.io/CCC/mb2-5/tv))
 
-How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](handout.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
+How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
 
 Find a partner, and pick a radio group number (1 to 255) that no one else is using. Write it on the board so nobody clashes.
 
-### Goal: a two-way messenger, in Python
+### Quick win: a two-way messenger, in Python
 You both type this, with your own group number instead of 7:
 
 ```python
@@ -55,4 +55,4 @@ Try your code in the simulator first, then:
 
 ---
 
-[← Week 4](week_4.md) · [All weeks](handout.md) · [Week 6 →](week_6.md)
+[← Week 4](week_4.md) · [All weeks](students.md) · [Week 6 →](week_6.md)

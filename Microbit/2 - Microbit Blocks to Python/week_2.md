@@ -4,11 +4,11 @@ Week 2 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb2-2](https://mtg101.github.io/CCC/mb2-2)** ([TV version](https://mtg101.github.io/CCC/mb2-2/tv))
 
-How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](handout.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
+How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
 
 Last week you read Python. This week you write it, and you break it on purpose.
 
-### Goal: a name badge, written in Python
+### Quick win: a name badge, written in Python
 1. Start a **New Project**, and switch to **Python** before adding any blocks.
 2. Type this yourself (no copy and paste!), with your own name:
 
@@ -57,4 +57,4 @@ Try your code in the simulator first, then:
 
 ---
 
-[← Week 1](week_1.md) · [All weeks](handout.md) · [Week 3 →](week_3.md)
+[← Week 1](week_1.md) · [All weeks](students.md) · [Week 3 →](week_3.md)

@@ -34,17 +34,17 @@ Everything works except the V2-only tutorials (Clap Lights, Pet Hamster, Countdo
 | 1 helper micro:bit | 1 | For the whole-class "now!" game at the end. |
 
 ## Week 6: Wire Up Real Lights (per pair, so 6 sets for 12 students)
-No kit, or not enough? The [Game Arcade backup class](README.md#week-6-backup-game-arcade-no-kit-needed) needs only the every-week items above.
+No kit, or not enough? The [Game Arcade backup class](week_6_nokit.md) needs only the every-week items above.
 
 | Item | Per pair | For 6 pairs | Notes |
 |---|---|---|---|
-| WS2812 (NeoPixel) strip piece, about 10 lights, with a 3-pin strip-to-wire clip | 1 | 6 | Cut from 1 m strips (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
+| WS2812 (NeoPixel) strip piece, about 10 lights, with a 3-pin strip-to-wire clip and 3 breadboard wires pushed into it | 1 | 6 | Cut from 1 m strips (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
 | Crocodile clip leads | 4 | 24 | 3 to connect the strip piece (pin 0 to DIN, 3V to 5V, GND to GND), plus a spare. |
 
-No breadboards this week: they belong to the planned [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) course, and are only bought if we run it.
+No breadboards this week: they belong to the planned [micro:bit Inventors](../3%20-%20Microbit%20Inventors/README.md) course, and are only bought if we run it.
 
 ### Helper prep before week 6
-- Cut the strips into pieces and fit their clips.
+- Cut the strips into pieces and fit their clips. Push 3 of the longest breadboard wires (straightened) into each clip, for the crocodile clips to grip.
 - Set up one strip piece running a rainbow, to show at the start.
 
 ## Where to buy

@@ -4,11 +4,11 @@ Week 4 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb2-4](https://mtg101.github.io/CCC/mb2-4)** ([TV version](https://mtg101.github.io/CCC/mb2-4/tv))
 
-How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](handout.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
+How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
 
 One line of a loop can do the work of loads of blocks.
 
-### Goal: light up a row, one LED at a time
+### Quick win: light up a row, one LED at a time
 
 ```python
 for x in range(5):
@@ -62,4 +62,4 @@ Try your code in the simulator first, then:
 
 ---
 
-[← Week 3](week_3.md) · [All weeks](handout.md) · [Week 5 →](week_5.md)
+[← Week 3](week_3.md) · [All weeks](students.md) · [Week 5 →](week_5.md)

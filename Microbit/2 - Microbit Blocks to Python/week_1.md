@@ -4,11 +4,11 @@ Week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb2-1](https://mtg101.github.io/CCC/mb2-1)** ([TV version](https://mtg101.github.io/CCC/mb2-1/tv))
 
-How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](handout.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
+How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
 
 You've made things with blocks. Today you find out the blocks were writing code for you the whole time.
 
-### Goal: a shake dice, then flip it
+### Quick win: a shake dice, then flip it
 1. Start a **New Project**. Build the dice in blocks: **on shake** → **show number**, with **pick random 1 to 6** inside it.
 2. Test it in the simulator: click **SHAKE** on the micro:bit on the left.
 3. Now click **JavaScript** at the top, then its little dropdown arrow, and pick **Python**. You should see:
@@ -43,4 +43,4 @@ Try your code in the simulator first, then:
 
 ---
 
-[All weeks](handout.md) · [Week 2 →](week_2.md)
+[All weeks](students.md) · [Week 2 →](week_2.md)
