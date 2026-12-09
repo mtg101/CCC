@@ -42,7 +42,6 @@ We already have one. Use it as the **helper demo board**, and to try the builds 
 
 ## Check before ordering
 - [ ] Cupboard count (micro:bits, battery packs, cables, crocodile clips, any leftover LEDs, resistors, buttons and jumper wires).
-- [ ] One screen and the hammer headers, tried on Russell's 5609 before ordering the rest (see [PLAN.md](../../PLAN.md#microbit-3-microbit-inventors)).
-- [ ] One of each other part on the breadboard: the button across the gap, the knob's leg spacing, and one distance sensor, on USB and on batteries.
+- [ ] **A test kit first:** one of each exact part on this list (not a near match from a starter pack), built into every week's circuit on Russell's 5609 (see [PLAN.md](../../PLAN.md#microbit-3-microbit-inventors)). Especially the screen and hammer headers; the button across the gap; the knob's leg spacing; the RGB LED's leg order; and the distance sensor, on USB and on batteries.
 - [ ] Prices still right, and postage included.
 - [ ] Then update KIT.md to match this list.

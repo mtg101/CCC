@@ -72,7 +72,8 @@ Written (first draft, 9 December 2026): [README.md](Microbit/3%20-%20Microbit%20
 **Only runs if we buy all the kit** (decided 9 December 2026): about £240 for a class in pairs. So no no-kit versions of the lessons. Every part is something the micro:bit doesn't already have, and no "press as fast as you can" games (decided 9 December 2026). The other way on from the Blocks course, beside Blocks to Python: one language per class (Blocks here).
 
 To do:
-- [ ] **Build every week's circuit on Russell's 5609 and run its code,** in the simulator and for real. Russell has most of the parts from starter packs. Fix the handouts and diagrams to match what really works:
+- [ ] **Buy one of each exact part on the [BOM](Microbit/3%20-%20Microbit%20Inventors/BOM.md)** (a test kit) before ordering for the class. Russell's starter-pack parts are close, but not the ones we'd buy: legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match what's in the students' boxes. That's the LEDs (red, yellow, green and the RGB LED), resistor kit, tall buttons, knob, distance sensor, screen, hammer headers and breadboard wire kit. The 5609 is Russell's own already. Run the build-and-test checks below on these parts.
+- [ ] **Build every week's circuit on Russell's 5609 and run its code,** in the simulator and for real, **with the test kit's parts**. Fix the handouts and diagrams to match what really works:
   - Week 1: does **set pull pin P8 to up** and a button to 0V read 0 when pressed? Does the simulator let you press pin 8?
   - Week 1: does the tall button fit across the gap (e20, f20, e22, f22), or do its legs need straightening?
   - Week 2: does **set audio pin enabled false** stop the red LED flickering when it beeps?
