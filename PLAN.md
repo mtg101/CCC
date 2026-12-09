@@ -91,3 +91,6 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
   - [ ] Ask the Club Manager to tell families class still runs when the internet's down, and to keep a printed list of emergency contacts and allergies.
   - [ ] Agree with the school: the camp stove indoors, and what happens if the building's closed.
   - [ ] Flash micro:bits with a radio messenger, and install MakeCode's offline app on the teacher's laptop.
+
+## All courses
+- **Handouts as real web pages? Not for now (decided 9 December 2026).** The short links and TV pages already run on GitHub Pages (`mtg101.github.io/CCC`), so handouts could be real web pages too: nicer looking, and they could be interactive. But Markdown on GitHub is good enough, easy to keep up by hand, and students seeing GitHub itself is a good thing. Think again if we ever need handouts that are more interactive or complex than Markdown can do.
