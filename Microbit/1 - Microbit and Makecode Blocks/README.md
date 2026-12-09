@@ -1,11 +1,11 @@
 # Intro to micro:bit with MakeCode Blocks
-A 6-week course where students make a tiny real computer do what they tell it: pictures on the LED screen, buttons, shaking and tilting, light and temperature sensors, sound, radio messages to each other, and finally wiring up their own traffic lights and a strip of colour-changing Christmas lights on a breadboard.
+A 6-week course where students make a tiny real computer do what they tell it: pictures on the LED screen, buttons, shaking and tilting, light and temperature sensors, sound, radio messages to each other, and finally clipping a strip of colour-changing lights to the micro:bit and making them dance.
 
 - Student page (share this one): [students.md](students.md)
 - Each week's handout: [1](week_1.md) · [2](week_2.md) · [3](week_3.md) · [4](week_4.md) · [5](week_5.md) · [6](week_6.md) (which points to [with the kit](week_6_kit.md) or [without](week_6_nokit.md)). Short links mtg101.github.io/CCC/mb1-1 to mb1-6, plus mb1-6-kit and mb1-6-nokit, and add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
-- Week 6 guides: [traffic_lights.md](traffic_lights.md), then [christmas_lights.md](christmas_lights.md)
+- Week 6 guide: [christmas_lights.md](christmas_lights.md) (light strips on crocodile clips), plus traffic lights on the strip (on [week_6_kit.md](week_6_kit.md#traffic-lights-on-the-strip)). The breadboard traffic lights ([traffic_lights.md](traffic_lights.md)) have moved to the planned [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) course.
 - Wiring diagrams: [diagrams/](diagrams/), drawn by [tools/draw_wiring.py](tools/draw_wiring.py) (change a circuit in the script, then run `python tools/draw_wiring.py`)
 - The tree lights page is also an at-home project, for students who get a micro:bit as a present
 - MakeCode: https://makecode.microbit.org/
@@ -32,7 +32,7 @@ MakeCode also lets you flip any project between **Blocks**, **Python** and **Jav
 | As each student arrives | **Welcome + quick win** | "Hi, grab a seat and a micro:bit, open the student page, start with this week's quick win. Shout if you get stuck." 30 seconds, max. No big intro and no waiting for everyone: late arrivals do exactly the same, whenever they get here. |
 | First 10 minutes for each student | **Everyone gets a win** | Helpers go round making sure each student gets the quick win working, first in the simulator, then on a real micro:bit. Ask the "change it" questions one to one. Spot students who find it too easy and point them at the harder end of the menu. |
 | Most of the hour | **Pick a tutorial** | Students choose from the week's menu, easiest first. Helpers circulate asking "what could you change?" whenever someone finishes a tutorial. |
-| Last 5 minutes | **Show your family** | Encourage students to show their family what they made at pickup. No show and tell to the class. (In Week 5 only, this is also when they hear what's next: a peek at the Python, and breadboards next week.) |
+| Last 5 minutes | **Show your family** | Encourage students to show their family what they made at pickup. No show and tell to the class. (In Week 5 only, this is also when they hear what's next: a peek at the Python, and real lights next week.) |
 
 ## Every week: the "change it" questions
 When a student says "I'm done", don't hand them the next tutorial straight away. Ask one of these first:
@@ -66,7 +66,7 @@ Everyone should try their code in the **simulator** on the left first. It's fast
 - Is the USB cable a *data* cable? Charge-only cables are the #1 time-waster. Swap it.
 - Battery pack switched on, batteries not flat?
 - Radio weeks: is everyone in the group on the **same radio group number**, and nobody else on it?
-- Week 6: is the LED the right way round (long leg towards the pin)? Is the black lead on **GND**?
+- Week 6: is the clip on the strip's **DIN** end (the arrows point away from it)? Is its GND clipped to the micro:bit's **GND**? Nothing lights: check the brightness isn't 0, then the clips.
 - micro:bit V1 or V2? Sound, microphone and touch-logo tutorials need a V2 (see [KIT.md](KIT.md)).
 
 ## Before the course
@@ -162,29 +162,28 @@ That loop is the whole course: **build it, try it in the simulator, download it,
 - **Helper notes:** if messages go missing or strangers' messages appear, it's always the group number. Finish with a whole-class game: one helper micro:bit sends "now!" and everyone's micro:bit reacts.
 - **Last 5 minutes: what's next (this week only).** Two teasers, to each student or table:
   - **Peek at the Python:** get them to click the **Python** tab on their own radio project: "Same program, written as text. That's our next course." No explanation needed. It's a preview of [Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md).
-  - **Next week, wires:** "Next week your micro:bit plugs into a breadboard and controls real lights."
+  - **Next week, real lights:** "Next week your micro:bit controls a strip of real colour-changing lights."
 
-## Week 6: Wire Up Real Lights (breadboard, LEDs and a light strip)
+## Week 6: Wire Up Real Lights (a light strip on crocodile clips)
 **Big idea:** the pins let code control things *outside* the micro:bit. This is how robots, lights and gadgets work.
 
-- **Getting started:** the top of [traffic_lights.md](traffic_lights.md) explains the pins, the breakout, how a breadboard's holes are joined, and that a circuit is a loop. Students trickle in, so go through it with each pair as they sit down (two minutes, with the real board in front of them), not as a talk to the room.
-- **What it really looks like:** the diagrams are tidy, but a real breadboard soon isn't. This is a test board with LEDs, a button and a NeoPixel strip on the 5609, all working (there's also the [video with sound](leds_breadboard.mp4) and a [sharper photo](leds_breadboard.jpg)). Worth showing students, so a tangle of wires doesn't feel like they've done it wrong. What matters is that each wire goes to the right hole.
+Why light strips and not a breadboard: the strip needs only three crocodile clips, so this week's kit costs about £40 for the class instead of about £190 with breadboards. The breadboards, LEDs and traffic lights wait for the [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) course, which would use them for six weeks, not one.
 
-  <a href="leds_breadboard.mp4"><img src="leds_breadboard.gif" alt="A real Kitronik 5609 board running: the micro:bit in the breakout, a breadboard with blinking LEDs, resistors and a button, a tangle of coloured jumper wires, and a NeoPixel strip glowing red across the desk." width="240"></a>
-
-- **Quick win:** blink one LED on the breadboard. Follow Step 1 of [traffic_lights.md](traffic_lights.md): one LED, one resistor and two wires, so it works in a few minutes.
-- **Main build:** red, yellow and green LEDs running the real UK traffic light sequence (red, red+amber, green, amber, red). Steps 2 and 3 of [traffic_lights.md](traffic_lights.md).
-- **Then the tree lights:** when a pair's traffic lights run, give them a short piece of NeoPixel strip to connect with crocodile clips: light it up, then a rainbow chase (Steps 1 and 2 of [christmas_lights.md](christmas_lights.md); the in-class wiring is still to be written, once a strip has been tested). Every light on the strip can be any colour, from one pin. The other patterns, buttons and shake are stretch, or for at home.
-- **Change it:** make the green light last longer. What's the UK sequence vs the one in other countries?
+- **Getting started:** as each pair sits down (students trickle in, so not a talk to the room), show them the strip piece and the three clips: **pin 0** to the strip's **DIN**, **3V** to its **5V**, **GND** to its **GND**. Point out the arrows on the strip: clip the end they point away from. Same as "A short piece" in [christmas_lights.md](christmas_lights.md#a-short-piece-up-to-about-10-lights-power-from-the-microbit).
+- **Quick win:** the whole strip red (Step 1 of [christmas_lights.md](christmas_lights.md)). Try it in the simulator first: MakeCode draws the strip.
+- **Main build:** a rainbow chase (Step 2).
+- **Then: traffic lights on the strip.** Lights 0, 1 and 2 as red, amber and green, in the real UK sequence (red, red+amber, green, amber), with **set pixel color at**: the steps are on [week_6_kit.md](week_6_kit.md#traffic-lights-on-the-strip). It's the step where they control *one* light, not the whole strip.
+- **Then:** the other patterns, and buttons or shake to change between them (Step 3 on of christmas_lights.md).
+- **Change it:** speed, direction, colours. What does **show rainbow from 1 to 120** look like?
 - **Build your own (stretch):**
-  - A pedestrian crossing: press A to cross, the lights change, a beep plays and a walking person shows on the screen.
-  - More pins: move the lights to pins 8, 12 and 16 on the breakout, or add a second set (Step 4).
-  - Radio traffic lights: one micro:bit is the "control room" and changes another table's lights by radio (Week 5 + Week 6!).
-- **No kit?** If the breadboard kit hasn't arrived, isn't enough to go round, or goes missing, run the [Game Arcade](#week-6-backup-game-arcade-no-kit-needed) instead: a different lesson that needs only laptops, micro:bits and cables. Students open [week_6_nokit.md](week_6_nokit.md) (short link mb1-6-nokit) instead of [week_6_kit.md](week_6_kit.md) (mb1-6-kit), so put that one's TV page up.
-- **Helper notes:** it's a full hour, so keep the traffic lights to Steps 1 to 3 before the strip, and save their stretch challenges for pairs who finish the strip. Pairs who don't reach the strip can do it in the simulator at home. Students work in pairs this week to share kit. Put LEDs and resistors in small pots per pair so nothing ends up on the floor. Families picking up love a room full of blinking traffic lights, so leave them running at the end.
+  - A pedestrian crossing: press A to cross, the strip's traffic lights change, a beep plays and a walking person shows on the screen.
+  - Lights that react: brighter when it's dark (light level), a flash on a clap (microphone, V2), a colour for each tilt.
+  - Radio lights: one micro:bit is the "control room" and changes another table's strip by radio (Week 5 + Week 6!).
+- **No kit?** If the strips haven't arrived, aren't enough to go round, or go missing, run the [Game Arcade](#week-6-backup-game-arcade-no-kit-needed) instead: a different lesson that needs only laptops, micro:bits and cables. Students open [week_6_nokit.md](week_6_nokit.md) (short link mb1-6-nokit) instead of [week_6_kit.md](week_6_kit.md) (mb1-6-kit), so put that one's TV page up.
+- **Helper notes:** students work in pairs to share strips. Keep the brightness at 40 or less (it's powered by the micro:bit), and whole-strip flashes slower than about 3 a second (see the safety notes in christmas_lights.md). If a micro:bit keeps restarting when the lights come on, fewer lights or lower brightness. Families picking up love a room full of rainbow lights, so leave them running at the end, and mention christmas_lights.md for anyone getting a micro:bit as a present.
 
 ## Week 6 backup: Game Arcade (no kit needed)
-For when the breadboard kit isn't there. Not a watered-down traffic lights: a different lesson, and a good finale in its own right.
+For when the light strips aren't there. Not a watered-down light show: a different lesson, and a good finale in its own right.
 
 **Big idea:** everything from Weeks 1 to 5 (the screen, buttons, shaking, sensors, sound and radio) is enough to make real games. Games are where variables and loops really earn their keep.
 

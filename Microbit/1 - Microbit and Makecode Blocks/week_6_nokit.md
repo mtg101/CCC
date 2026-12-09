@@ -7,7 +7,7 @@ Week 6 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 How every class works, and how to ask for help: [the course page](students.md).
 
 ### This week
-No breadboard kit today, so we're making real games with everything you've learned!
+No light strips today, so we're making real games with everything you've learned!
 - **Quick win:** build it yourself! **on start** → **set score to 0**. **on button A pressed** → **change score by 1** → **show number score**. **on shake** → **set score to 0**. How high can you get in 10 seconds?
 - **Menu:**
   - [Tug-of-LED](https://makecode.microbit.org/#tutorial:/projects/tug-of-led)

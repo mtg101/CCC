@@ -6,22 +6,34 @@ Week 6 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 How every class works, and how to ask for help: [the course page](students.md).
 
-No breadboard kit today? Then it's the [Game Arcade](week_6_nokit.md) instead.
+No light strips today? Then it's the [Game Arcade](week_6_nokit.md) instead.
 
 ### Out of the screen, into the real world
-So far everything has happened on the micro:bit itself: its lights, buttons, speaker and sensors. But a micro:bit can also **control other things**. Along its bottom edge are **pins**: your code switches a pin on or off, and whatever is wired to that pin switches on and off with it. Lights, buzzers, motors, robots, real traffic lights: they all work like this.
+So far everything has happened on the micro:bit itself: its lights, buttons, speaker and sensors. But a micro:bit can also **control other things**. Along its bottom edge are **pins**: your code sends signals out of a pin, and whatever is clipped to that pin does what they say. Lights, buzzers, motors, robots: they all work like this.
 
-To wire things up we use a **breadboard**: a board full of holes that you push parts and wires into, with no glue and no soldering. That makes it perfect for **prototyping**: trying an idea out, seeing if it works, and changing it, before building it for real. Real engineers do exactly this: try it on a breadboard first, then make the finished version.
-
-Today you'll prototype a set of traffic lights, then a strip of colour-changing lights.
+Today it's a **strip of colour-changing lights**. Every light on the strip has its own tiny chip, so **one pin** can set the colour of **every light separately**. And it's just three crocodile clips: no glue, no soldering, nothing to build first.
 
 ### This week
-- **Follow the guides:** [traffic_lights.md](traffic_lights.md), then [christmas_lights.md](christmas_lights.md)
-- **Start with:** [Getting started](traffic_lights.md#getting-started-connecting-the-microbit-to-other-things): what the breakout and breadboard are, and how the holes are joined.
-- **Quick win:** blink one LED on the breadboard (Step 1).
-- **Main build:** red, amber and green lights in the real traffic light order.
-- **Then:** connect a strip of colour-changing lights with crocodile clips and make a rainbow chase.
-- **Challenge:** a pedestrian crossing, or traffic lights you control by radio!
+- **Follow the guide:** [christmas_lights.md](christmas_lights.md). A helper will show you how to clip your strip to the micro:bit.
+- **Quick win:** light the whole strip up red (Step 1).
+- **Main build:** a rainbow chase that runs round and round the strip (Step 2).
+- **Then: traffic lights on the strip.** Lights 0, 1 and 2 are your red, amber and green (see below).
+- **Then:** more patterns: a twinkling tree, a chase, and buttons or a shake to change between them (Steps 3 and on).
+- **Change it:** make the rainbow faster, slower, or go the other way. Pick your own colours.
+- **Challenge:** a pedestrian crossing: press A, the lights change, and the micro:bit beeps while the green man shows on its screen. Or lights that react to the world: brighter when it's dark, a flash when you clap, or lights controlled by radio from another table!
+
+### Traffic lights on the strip
+So far you've set the whole strip at once. Now set **one light at a time**: light 0 is red, light 1 is amber, light 2 is green.
+
+In **on start**, keep **set strip to NeoPixel at pin P0** and **strip set brightness 40**. Then in **forever**, the real UK order:
+1. **strip clear** → **strip set pixel color at 0 to red** → **strip show** → **pause 3000 ms** (red)
+2. **strip set pixel color at 1 to orange** → **strip show** → **pause 1000 ms** (red and amber together)
+3. **strip clear** → **strip set pixel color at 2 to green** → **strip show** → **pause 3000 ms** (green)
+4. **strip clear** → **strip set pixel color at 1 to orange** → **strip show** → **pause 1000 ms** (amber)
+
+The **set pixel color** block is in the **Neopixel** drawer, under **more**. Nothing changes until **strip show**!
+
+**Change it:** make the green last longer. In many countries there's no red-and-amber step: try their order. Use lights further along the strip so the lights are spread out.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

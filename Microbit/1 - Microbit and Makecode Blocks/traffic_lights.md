@@ -1,5 +1,7 @@
-# Week 6: Traffic Lights
-Back to [Week 6](week_6_kit.md) · MakeCode: https://makecode.microbit.org/
+# Traffic Lights
+> **Not in the Blocks course any more.** Week 6 now does [light strips on crocodile clips](week_6_kit.md), which costs far less. This guide is kept for the planned [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) course, which would use breadboards every week.
+
+MakeCode: https://makecode.microbit.org/
 
 ## Getting started: connecting the micro:bit to other things
 So far everything has happened on the micro:bit itself: its screen, buttons, speaker and sensors. But a micro:bit can also control **other things**: lights, buzzers, motors, even robots. Today you'll wire up your own traffic lights.
@@ -21,8 +23,6 @@ So far everything has happened on the micro:bit itself: its screen, buttons, spe
 **A circuit is a loop.** Electricity flows out of a pin, through your LED, and back to **GND**. If there's a gap anywhere in the loop, nothing lights. That's why every LED needs two wires: one from a pin, and one back to GND.
 
 Work in pairs. Find the **Pins** blocks in MakeCode under **Advanced → Pins**.
-
-No kit today? Then it's the [Game Arcade](week_6_nokit.md) instead.
 
 ## LED tips (read this first!)
 - An LED only works **one way round**. The **long leg** goes towards the micro:bit pin. The **short leg** goes towards **GND** (called **0V** on the breakout board).

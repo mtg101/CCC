@@ -35,6 +35,7 @@ From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list 
 | [Proper Development](#proper-development-tests-source-control-and-friends) | 11+ | Laptops, source control tool | No, browser | Scratch, any text coding |
 | [Vibe Coding for Proper Development](#vibe-coding-for-proper-development-one-shared-project) | 11+ | Laptops, AI tool, GitHub (see age notes) | No, browser | Vibe Coding |
 | [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
+| [micro:bit Inventors](#microbit-inventors-a-whole-course-on-the-breadboard) | 9+ | micro:bits, breadboard kit (mostly already bought) | No, browser | Microbit and MakeCode Blocks |
 
 **Other suggestions**
 
@@ -280,6 +281,32 @@ Old machines are actually great for learning how computers really work: there's 
 **Why it fits us:** surprisingly fast feedback, and it really shows kids there's no magic, just numbers in memory. Good for the "already did the Scratch in 5 minutes" kids.
 
 
+## micro:bit Inventors: a whole course on the breadboard
+Breadboards, LEDs, resistors, buttons and OLED screens cost hundreds of pounds, too much for one week of one course. So the Blocks course's Week 6 previews real electronics cheaply (a light strip on crocodile clips, about £40 for the class), and the breadboard kit is **only bought if we run this course**, which uses it for all six weeks.
+
+Students stay in MakeCode **Blocks**, which they already know from [Microbit and MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md). The new thing each week is the electronics, not the code. It builds on that course's Week 6, where they first [wire up real lights](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/week_6_kit.md) with crocodile clips. Week 1 here brings in the breadboard, and that a breadboard is for **prototyping**: trying an idea out before building it for real.
+
+**Ages:** 9+ (whoever's done the Blocks course)
+
+**Kit:** costed in the Blocks course's [shopping list](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md#for-microbit-inventors-only-if-we-run-it-the-breadboard-kit), about £205 for a class in pairs: the Kitronik prototyping boards (breakout and breadboard), LEDs, resistors, the tall buttons (tactile switches), OLED screens, potentiometers (turning knobs), light sensors (LDRs) and a few servos. It reuses the Blocks course's light strips and crocodile clips. **No soldering**: pins 19 and 20 for the screens still need a no-solder fix.
+
+**Where it fits:** after the Blocks course, before or after [Microbit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): a choice for students who'd rather build things than type Python. [Pico Electronics](#raspberry-pi-pico-electronics) is the natural step after it.
+
+**Shape:**
+1. **Your own buttons** - what a breadboard is and why we prototype on one, then an LED and a button on it. Press your button, not the micro:bit's. ([traffic_lights.md](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md)'s "Getting started" and Step 1 are already written, from when this was in the Blocks course.)
+2. **Pedestrian crossing** - [traffic lights](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md) plus a button, and a beeping "green man" from the micro:bit's speaker.
+3. **Dimmers and knobs** - fade an LED smoothly, then turn a potentiometer to set the brightness.
+4. **Sensing the room** - a light sensor on the breadboard: a night light, then a "someone opened the box" alarm.
+5. **Words on a screen** - wire up the OLED screen and show a score, a message or a sensor reading.
+6. **Invent a gadget** - put the parts together: a reaction game with LEDs, buttons and the screen, a light-strip scoreboard, an alarm. Show your family at pickup.
+
+**Stretch goals:** a servo that waves when you press a button; radio between two breadboards (a doorbell for the next table); flip a working gadget to Python and see what it looks like.
+
+**Following our rules:** every circuit gets a wiring diagram from `tools/draw_wiring.py`, and every week has a no-kit version, with a general handout pointing to separate kit and no-kit handouts, each with its own short link.
+
+**Why it fits us:** fast, very visible feedback (a real light comes on), gets proper use out of kit we're paying for, and suits the students who'd rather make a thing than a game.
+
+
 # Other suggestions
 Other ideas that came up while brainstorming. Good options, but not ones I've picked myself yet.
 
@@ -403,7 +430,7 @@ For after the micro:bit courses: real electronics with a real microcontroller, c
 
 **Stretch goals:** a Pico W that shows readings on your phone; an OLED screen; a weather station (hello, Gatchaman project list).
 
-**Why it fits us:** natural next step from micro:bit, uses kit we already have, and feeds straight into the Gatchaman project groups.
+**Why it fits us:** natural next step from micro:bit (especially after [micro:bit Inventors](#microbit-inventors-a-whole-course-on-the-breadboard)), uses kit we already have, and feeds straight into the Gatchaman project groups.
 
 
 ## Make a Real Game in Godot

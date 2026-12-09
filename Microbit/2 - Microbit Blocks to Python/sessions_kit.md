@@ -1,7 +1,7 @@
 # Microbit Blocks to Python: session plans, with the breadboard kit
 > **Work in progress.** A first draft: the code samples haven't been tested yet, and the screen hasn't been tried with them (see [PLAN.md](../../PLAN.md#microbit-2-blocks-to-python)).
 
-For helpers. This is the **kit** version of the course: an OLED screen on the breadboard from Week 1, plus LEDs in Week 4. The screen shows whole words, numbers and drawings, so programs look more like "real" programs. It needs the breadboard kit from the intro course, with a screen per kit and pins 19 and 20 soldered onto each breakout (see the [BOM](../1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md#oled-screens-for-the-blocks-to-python-kit-track)).
+For helpers. This is the **kit** version of the course: an OLED screen on the breadboard from Week 1, plus LEDs in Week 4. The screen shows whole words, numbers and drawings, so programs look more like "real" programs. It needs the breadboard kit from the intro course, with a screen per kit and pins 19 and 20 fitted onto each breakout, without soldering (see the [BOM](../1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md#oled-screens-for-the-blocks-to-python-kit-track)).
 
 No kit, or not enough to go round? [sessions_microbit_only.md](sessions_microbit_only.md) is the same course, the same Python, on the micro:bit's own screen. Anyone whose kit won't work that day does that page's Goal instead: nothing lost.
 

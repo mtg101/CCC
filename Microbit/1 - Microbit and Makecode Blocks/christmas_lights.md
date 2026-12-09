@@ -1,9 +1,9 @@
 # Week 6 and at home: micro:bit tree lights
-Back to the [student page](students.md) · MakeCode: https://makecode.microbit.org/
+Back to [Week 6](week_6_kit.md) · [the student page](students.md) · MakeCode: https://makecode.microbit.org/
 
 In Week 6 you try this at club, on a short piece of strip connected with crocodile clips. Got a micro:bit as a present? Use it at home to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
 
-The lights are a **NeoPixel strip** (the chip on each light is called a **WS2812**). Unlike the LEDs in Week 6, every light on the strip has its own tiny chip, so **one pin** can control the colour of **every light separately**. Light 0 is the one nearest the wire, then 1, 2, 3...
+The lights are a **NeoPixel strip** (the chip on each light is called a **WS2812**). Unlike a single LED, every light on the strip has its own tiny chip, so **one pin** can control the colour of **every light separately**. Light 0 is the one nearest the wire, then 1, 2, 3...
 
 You can do all of this in the **simulator** first, with no strip at all. MakeCode draws the strip for you.
 
