@@ -23,9 +23,9 @@ Each week has its own page. Open this week's one in class (a helper will show th
 3. [Sensors](week_3.md): **mtg101.github.io/CCC/mb1-3**
 4. [Make some noise](week_4.md): **mtg101.github.io/CCC/mb1-4**
 5. [Radio](week_5.md): **mtg101.github.io/CCC/mb1-5**
-6. [Traffic lights and tree lights, or Game Arcade](week_6.md): **mtg101.github.io/CCC/mb1-6**
+6. [Wire Up Real Lights, or Game Arcade](week_6.md): **mtg101.github.io/CCC/mb1-6**
 
-Week 6 depends on the breadboard kit: with it, it's [traffic lights and tree lights](week_6_kit.md) (**mtg101.github.io/CCC/mb1-6-kit**); without it, the [Game Arcade](week_6_nokit.md) (**mtg101.github.io/CCC/mb1-6-nokit**).
+Week 6 depends on the breadboard kit: with it, we [wire up real lights](week_6_kit.md) (**mtg101.github.io/CCC/mb1-6-kit**); without it, the [Game Arcade](week_6_nokit.md) (**mtg101.github.io/CCC/mb1-6-nokit**).
 
 ---
 

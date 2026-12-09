@@ -1,5 +1,5 @@
 # Intro to micro:bit with MakeCode Blocks
-## Week 6: Traffic lights and tree lights
+## Week 6: Wire Up Real Lights
 Week 6 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb1-6-kit](https://mtg101.github.io/CCC/mb1-6-kit)** ([TV version](https://mtg101.github.io/CCC/mb1-6-kit/tv))
@@ -7,6 +7,13 @@ Week 6 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 How every class works, and how to ask for help: [the course page](students.md).
 
 No breadboard kit today? Then it's the [Game Arcade](week_6_nokit.md) instead.
+
+### Out of the screen, into the real world
+So far everything has happened on the micro:bit itself: its lights, buttons, speaker and sensors. But a micro:bit can also **control other things**. Along its bottom edge are **pins**: your code switches a pin on or off, and whatever is wired to that pin switches on and off with it. Lights, buzzers, motors, robots, real traffic lights: they all work like this.
+
+To wire things up we use a **breadboard**: a board full of holes that you push parts and wires into, with no glue and no soldering. That makes it perfect for **prototyping**: trying an idea out, seeing if it works, and changing it, before building it for real. Real engineers do exactly this: try it on a breadboard first, then make the finished version.
+
+Today you'll prototype a set of traffic lights, then a strip of colour-changing lights.
 
 ### This week
 - **Follow the guides:** [traffic_lights.md](traffic_lights.md), then [christmas_lights.md](christmas_lights.md)

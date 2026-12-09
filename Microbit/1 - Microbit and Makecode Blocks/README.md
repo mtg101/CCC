@@ -164,7 +164,7 @@ That loop is the whole course: **build it, try it in the simulator, download it,
   - **Peek at the Python:** get them to click the **Python** tab on their own radio project: "Same program, written as text. That's our next course." No explanation needed. It's a preview of [Microbit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md).
   - **Next week, wires:** "Next week your micro:bit plugs into a breadboard and controls real lights."
 
-## Week 6: Traffic lights and tree lights (breadboard, LEDs and a light strip)
+## Week 6: Wire Up Real Lights (breadboard, LEDs and a light strip)
 **Big idea:** the pins let code control things *outside* the micro:bit. This is how robots, lights and gadgets work.
 
 - **Getting started:** the top of [traffic_lights.md](traffic_lights.md) explains the pins, the breakout, how a breadboard's holes are joined, and that a circuit is a loop. Students trickle in, so go through it with each pair as they sit down (two minutes, with the real board in front of them), not as a talk to the room.

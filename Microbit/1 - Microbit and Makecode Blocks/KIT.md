@@ -33,7 +33,7 @@ Everything works except the V2-only tutorials (Clap Lights, Pet Hamster, Countdo
 | Sticky notes + marker | 1 pad | Write each table's radio group number. Stops the class flooding each other's micro:bits. |
 | 1 helper micro:bit | 1 | For the whole-class "now!" game at the end. |
 
-## Week 6: Traffic lights and tree lights (per pair, so 6 sets for 12 students)
+## Week 6: Wire Up Real Lights (per pair, so 6 sets for 12 students)
 No kit, or not enough? The [Game Arcade backup class](README.md#week-6-backup-game-arcade-no-kit-needed) needs only the every-week items above.
 
 | Item | Per pair | For 6 pairs | Notes |
