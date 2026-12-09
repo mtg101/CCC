@@ -7,7 +7,7 @@ writes, in diagrams/:
     traffic_2_breadboard    Week 6 Step 2: red, amber and green LEDs on a breadboard
     xmas_usb_strip          Tree lights: a strip with its own USB plug (two clips)
     xmas_own_power          Tree lights: a strip with a separate 5 V supply
-    oled                    Blocks to Python, kit track: an I2C OLED screen on the breadboard
+    oled                    micro:bit Inventors and Python Inventors (ideas): an I2C OLED screen on the breadboard
 
 Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
 few lines, and git shows exactly what changed. Based on tools/draw_breadboard.py in the first_microbit_breadboard
@@ -174,7 +174,7 @@ BREADBOARD_INSIDE = {
     ],
 }
 
-# Blocks to Python, kit track: a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen
+# micro:bit Inventors and Python Inventors (ideas): a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen
 # lies over the bottom half. Pins 19 (SCL) and 20 (SDA) need headers soldered onto the breakout first.
 OLED = {
     "title": "The OLED screen",

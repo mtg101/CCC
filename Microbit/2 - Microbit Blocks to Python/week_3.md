@@ -1,0 +1,65 @@
+# Microbit Blocks to Python
+## Week 3: Keeping Score
+Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+
+**Short link to this page: [mtg101.github.io/CCC/mb2-3](https://mtg101.github.io/CCC/mb2-3)** ([TV version](https://mtg101.github.io/CCC/mb2-3/tv))
+
+How every class works, how to flip between Blocks and Python, and how to ask for help: [the course page](handout.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks, Python and JavaScript side by side.
+
+Today the micro:bit remembers things and makes decisions.
+
+### Goal: a step counter
+Write it in Python (drag blocks in if you need help):
+
+```python
+steps = 0
+
+def on_gesture_shake():
+    global steps
+    steps += 1
+    basic.show_number(steps)
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+```
+
+Test it in the simulator, then download it, put the micro:bit in a pocket or sock, and walk round the room.
+
+**What's `global`?** `steps` lives outside the `def`. `global steps` says "I mean *that* steps". Take it out and see what happens!
+
+### Change it
+- Make button A reset `steps` to 0
+- Count down from 100 instead: "steps left to go"
+- Show a trophy icon when you reach 50
+
+### Then: a thermometer with opinions
+
+```python
+def on_forever():
+    temp = input.temperature()
+    if temp < 18:
+        basic.show_string("COLD")
+    elif temp < 24:
+        basic.show_icon(IconNames.HAPPY)
+    else:
+        basic.show_string("HOT")
+    basic.pause(1000)
+basic.forever(on_forever)
+```
+
+In the simulator, drag the thermometer slider to test each one. Flip to Blocks: what did `elif` turn into?
+
+### Challenge
+- A night light: use `input.light_level()` (0 to 255) to light up all the LEDs when it's dark
+- A reaction game: show an icon after a random pause, and time how fast someone presses A (`input.running_time()` gives milliseconds)
+- Flip your thermometer to JavaScript. Where did `elif` go?
+
+### Download it to your micro:bit
+Try your code in the simulator first, then:
+1. Plug your micro:bit into the laptop with the USB cable.
+2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your micro:bit. After that, just click **Download**.
+3. Watch the light on the back flash. Now your code is on the real micro:bit!
+4. Plug in the battery pack, unplug the cable, and take it for a walk.
+5. Changed your code? Download it again.
+
+---
+
+[← Week 2](week_2.md) · [All weeks](handout.md) · [Week 4 →](week_4.md)

@@ -3,8 +3,6 @@ A 6-week course that takes the Blocks you already know and turns them into Pytho
 
 Quick top link: https://github.com/mtg101/CCC
 
-This page: https://github.com/mtg101/CCC/blob/main/Microbit/2%20-%20Microbit%20Blocks%20to%20Python/handout.md
-
 ## Where we code
 - Weeks 1 to 5, MakeCode: https://makecode.microbit.org/
 - Week 6, the micro:bit Python editor: https://python.microbit.org/
@@ -23,14 +21,14 @@ Two handy tricks:
 3. **Stretch**: more ideas, in class or at home
 
 ## The weeks
-If your class has the breadboard kit, you'll also wire up a small **OLED screen** in Week 1 and use it every week: it shows whole words, numbers and drawings. No kit? Everything works on the micro:bit's own screen too.
+Each week has its own page, with the code to type. Open this week's one in class (a helper will show the short link on the TV).
 
-1. **Same Code, Three Languages**: a shake dice in blocks, then see it in Python and JavaScript
-2. **Typing Is Coding**: a name badge written in Python, and a bug hunt
-3. **Keeping Score**: a step counter and a thermometer with opinions
-4. **Loops Save Typing**: animations and drawings, tunes, and traffic lights
-5. **Talking Micro:bits**: send radio messages to a partner
-6. **Real Python**: the dice again, in the same Python grown-up programmers use
+1. [Same Code, Three Languages](week_1.md): a shake dice in blocks, then see it in Python and JavaScript. **mtg101.github.io/CCC/mb2-1**
+2. [Typing Is Coding](week_2.md): a name badge written in Python, and a bug hunt. **mtg101.github.io/CCC/mb2-2**
+3. [Keeping Score](week_3.md): a step counter and a thermometer with opinions. **mtg101.github.io/CCC/mb2-3**
+4. [Loops Save Typing](week_4.md): animations, tunes, and traffic lights on the screen. **mtg101.github.io/CCC/mb2-4**
+5. [Talking Micro:bits](week_5.md): send radio messages to a partner. **mtg101.github.io/CCC/mb2-5**
+6. [Real Python](week_6.md): the dice again, in the same Python grown-up programmers use. **mtg101.github.io/CCC/mb2-6**
 
 ## How to ask for help
 Tell us what you're trying to do and what's happening instead, like "I pressed A and it should show a heart but nothing happens". Even better: tell us what the error message says and which line it's on. That's exactly what programmers do when they ask each other for help.

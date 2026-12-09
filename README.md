@@ -23,7 +23,7 @@ Cool little devices with lots of sensors you can program. Plus the MakeCode way 
 **Blocks to Python is still a work in progress:** a first draft, not yet tried in class. Where both courses have got to: [PLAN.md](PLAN.md).
 
 - [1 - Microbit and MakeCode Blocks](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md): 6-week MakeCode Blocks course (LEDs, buttons, sensors, sound, radio, and colour-changing light strips). [Student page](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/students.md) · [Kit list](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/KIT.md) · [Shopping list (draft)](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)
-- [2 - Microbit Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): 6-week follow-on that builds on the Blocks students already know, using MakeCode's Blocks/Python flip to move them gradually into typing Python, ending in real MicroPython.
+- [2 - Microbit Blocks to Python](Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md): 6-week follow-on that builds on the Blocks students already know, using MakeCode's Blocks/Python flip to move them gradually into typing Python, ending in real MicroPython. No kit beyond micro:bits.
 
 # Other Courses
 Ideas for courses beyond Scratch and micro:bit. My own picks are vibe coding with AI, 8-bit retro coding on the ZX Spectrum and C64, and micro:bit Inventors (a whole course on the breadboard, and only then buying breadboards), plus other suggestions: music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).

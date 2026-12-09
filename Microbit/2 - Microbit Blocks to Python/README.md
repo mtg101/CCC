@@ -5,11 +5,11 @@
 
 A 6-week follow-on course that builds on the MakeCode Blocks students already know. MakeCode can flip any project between Blocks and Python, so students start by looking at their own block programs as Python, then gradually start typing it themselves. For students who've done [Microbit and MakeCode Blocks](../1%20-%20Microbit%20and%20Makecode%20Blocks/README.md) (or lots of Scratch).
 
-It comes in **two tracks**, the same Python either way: a **kit track**, with an OLED screen on a breadboard from Week 1 (and LEDs in Week 4), and a **micro:bit only** track that needs nothing but micro:bits. Each has its own session plans: [with the breadboard kit](sessions_kit.md) or [micro:bit only](sessions_microbit_only.md).
+It needs **no kit** beyond micro:bits: no breadboards or screens. It's one of two ways on from the Blocks course: this one for students who want to type code, and [micro:bit Inventors](../../Other%20Courses/IDEAS.md#microbit-inventors-a-whole-course-on-the-breadboard) (still an idea) for students who'd rather build things on a breadboard, staying in Blocks. Each class sticks to one language, so students can help each other. Python on the breadboard comes later, in [Python Inventors](../../Other%20Courses/IDEAS.md#python-inventors-python-on-the-breadboard), where the two meet.
 
 Quick top link: https://github.com/mtg101/CCC
 
-Student start page: [handout.md](handout.md)
+Student start page: [handout.md](handout.md), with one handout a week ([Week 1](week_1.md) to [Week 6](week_6.md)), each with its own short link (`mb2-1` to `mb2-6`) and TV page.
 
 Planning status and to-dos (code samples still to test): [PLAN.md](../../PLAN.md)
 
@@ -28,10 +28,10 @@ And JavaScript? We show it once or twice to make the point that **it's all just 
 From [the Scratch 2026-11 learnings](../../Scratch%202026-11/learnings.md): our Duke of Edinburgh helpers are the Scratch experts, and the rest of us are "just" experienced developers. Well, this course is where the old timers get to shine. Indentation errors, typos, reading an error message: that's our day job!
 
 ## How every session works
-Same shape every week, as suggested in learnings.md. No big speeches, no handout per class.
+Same shape every week, as suggested in learnings.md. No big speeches.
 
 **Arriving (people trickle in, that's fine)**
-- "Come in, grab a laptop and a micro:bit, open [the start page](handout.md). Today we're making X." That's the whole intro. About 30 seconds.
+- "Come in, grab a laptop and a micro:bit, open this week's page (short link on the TV). Today we're making X." That's the whole intro. About 30 seconds.
 - Each session's first goal works in the simulator, so nobody waits for a micro:bit or a USB cable to see something happen.
 
 **1. Fast feedback: Goal**
@@ -57,26 +57,22 @@ Same shape every week, as suggested in learnings.md. No big speeches, no handout
 - The [Assistant's guide](../../Intro%20Scratch%20Course/assistant_guide.md) for the Intro Scratch Course works here too: let them drive, ask what they're trying to do, and watch for the quiet ones.
 
 ## The six sessions
-Full plans, helper notes and common bugs: [sessions_kit.md](sessions_kit.md) (with the breadboard kit) or [sessions_microbit_only.md](sessions_microbit_only.md).
+Full plans, helper notes and common bugs: [sessions.md](sessions.md).
 
-| Week | Title | Big idea | Python bits | Kit track: the OLED screen |
-|---|---|---|---|---|
-| 1 | Same Code, Three Languages | Blocks, Python and JavaScript are the same program | Flipping views, reading code | Wire it up; the dice shows "You rolled" and the number |
-| 2 | Typing Is Coding | Write Python yourself, and learn to fix your own bugs | Events, `def`, indentation, error messages | A name badge where the whole name fits |
-| 3 | Keeping Score | Variables and decisions with the micro:bit's sensors | Variables, `if` / `elif` / `else`, `global` | Steps and temperature as labelled numbers |
-| 4 | Loops Save Typing | Loops and lists make text quicker than blocks | `for`, `range`, lists | Loops draw circles and grids, a list becomes a bar chart; traffic light LEDs |
-| 5 | Talking Micro:bits | Radio messages, written in Python first | Radio, sending numbers and strings, functions | A chat screen, kept tidy by a function |
-| 6 | Real Python | No blocks to fall back on: the micro:bit Python editor | `from microbit import *`, `while True`, `import random` | The screen from MicroPython, with Kitronik's driver files |
-
-The micro:bit only track does the same on the 5×5 screen.
+| Week | Title | Big idea | Python bits |
+|---|---|---|---|
+| [1](week_1.md) | Same Code, Three Languages | Blocks, Python and JavaScript are the same program | Flipping views, reading code |
+| [2](week_2.md) | Typing Is Coding | Write Python yourself, and learn to fix your own bugs | Events, `def`, indentation, error messages |
+| [3](week_3.md) | Keeping Score | Variables and decisions with the micro:bit's sensors | Variables, `if` / `elif` / `else`, `global` |
+| [4](week_4.md) | Loops Save Typing | Loops and lists make text quicker than blocks | `for`, `range`, lists |
+| [5](week_5.md) | Talking Micro:bits | Radio messages, written in Python first | Radio, sending numbers and strings, functions |
+| [6](week_6.md) | Real Python | No blocks to fall back on: the micro:bit Python editor | `from microbit import *`, `while True`, `import random` |
 
 ## What you need
 - Laptops with Chrome or Edge (so WebUSB downloads work, no drag-and-drop needed)
 - micro:bits and USB cables, ideally one per student, or at least one per pair
 - Battery packs if you want micro:bits to go home with families for the showcase
-- **Kit track:** the breadboard kit from the intro course (Kitronik 5609 breakout and breadboard, jumper wires, and LEDs and resistors for Week 4), plus an **OLED screen** per kit, with pins 19 and 20 fitted onto each breakout without soldering (hammer headers, or another way: see the BOM). Costed in the intro course's [BOM](../1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md#oled-screens-for-the-blocks-to-python-kit-track). Leave each screen wired up in its kit's box between weeks
-- **micro:bit only track:** nothing else. It's also the fallback for anyone whose kit won't work that day
-- **Anything on a breadboard has a wiring diagram** (drawn by the intro course's [tools/draw_wiring.py](../1%20-%20Microbit%20and%20Makecode%20Blocks/tools/draw_wiring.py)) **and a no-kit version too,** like the intro course's [traffic lights without wires](../1%20-%20Microbit%20and%20Makecode%20Blocks/traffic_lights.md#no-kit-today-traffic-lights-without-wires): for when the kit hasn't arrived, isn't enough to go round, or someone's left without a set. In this course, the micro:bit only track is the no-kit version of everything
+- That's all: no breadboards, screens or other kit. Breadboard lessons belong in micro:bit Inventors (Blocks) or, later, Python Inventors, so the Python and the wiring aren't both new at once
 
 ## Before the course
 - **Ask the Club Manager to send families the [start page](handout.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
