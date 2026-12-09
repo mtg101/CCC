@@ -1,5 +1,5 @@
 # micro:bit Inventors
-## Week 3: Dimmers and Knobs
+## Week 3: Dimmers, Knobs and Colours
 Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb3-3](https://mtg101.github.io/CCC/mb3-3)** ([TV version](https://mtg101.github.io/CCC/mb3-3/tv))

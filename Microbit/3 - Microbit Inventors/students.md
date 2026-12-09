@@ -29,7 +29,7 @@ Each week has its own page. Open this week's one in class (a helper will show th
 
 1. [Your Own Buttons](week_1.md): **mtg101.github.io/CCC/mb3-1**
 2. [Pedestrian Crossing](week_2.md): **mtg101.github.io/CCC/mb3-2**
-3. [Dimmers and Knobs](week_3.md): **mtg101.github.io/CCC/mb3-3**
+3. [Dimmers, Knobs and Colours](week_3.md): **mtg101.github.io/CCC/mb3-3**
 4. [How Far Away?](week_4.md): **mtg101.github.io/CCC/mb3-4**
 5. [Words on a Screen](week_5.md): **mtg101.github.io/CCC/mb3-5**
 6. [Invent a Gadget](week_6.md): **mtg101.github.io/CCC/mb3-6**

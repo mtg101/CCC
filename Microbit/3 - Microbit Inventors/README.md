@@ -6,7 +6,7 @@
 A 6-week course where students build real circuits on a breadboard and control them with their micro:bit: LEDs, buttons, a knob, a colour-mixing LED, a distance sensor and a screen, ending with a gadget of their own. Everything they wire up is something the micro:bit doesn't already have: no light or temperature sensors on the breadboard, when the micro:bit has its own. Everything is coded in **MakeCode Blocks**, which they already know: the new thing each week is the electronics, not the code.
 
 - Student page (share this one): [students.md](students.md)
-- Each week's handout: [1: Your Own Buttons](week_1.md) · [2: Pedestrian Crossing](week_2.md) · [3: Dimmers and Knobs](week_3.md) · [4: How Far Away?](week_4.md) · [5: Words on a Screen](week_5.md) · [6: Invent a Gadget](week_6.md). Short links mtg101.github.io/CCC/mb3-1 to mb3-6; add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+- Each week's handout: [1: Your Own Buttons](week_1.md) · [2: Pedestrian Crossing](week_2.md) · [3: Dimmers, Knobs and Colours](week_3.md) · [4: How Far Away?](week_4.md) · [5: Words on a Screen](week_5.md) · [6: Invent a Gadget](week_6.md). Short links mtg101.github.io/CCC/mb3-1 to mb3-6; add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Wiring diagrams: [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py). Change a circuit in the script, then run `python Microbit/tools/draw_wiring.py` from the top folder. Never edit the pictures by hand.
 - Planning status and to-dos: [PLAN.md](../../PLAN.md#microbit-3-microbit-inventors)
@@ -23,7 +23,7 @@ After the Blocks course, students go one of two ways: **this course** (the bread
 |---|---|---|---|---|
 | [1](week_1.md) | [Your Own Buttons](week_1.md) | Blink one LED | An LED you switch with your own button | Breakout, breadboard, LED, resistor, button |
 | [2](week_2.md) | [Pedestrian Crossing](week_2.md) | Three LEDs | UK traffic lights, then a crossing with a button and a beeping green man | Amber and green LEDs |
-| [3](week_3.md) | [Dimmers and Knobs](week_3.md) | Fade an LED | A knob that drives a bar graph, a dimmer switch, then mixing any colour | Potentiometer, RGB LED |
+| [3](week_3.md) | [Dimmers, Knobs and Colours](week_3.md) | Fade an LED | A knob that drives a bar graph, a dimmer switch, then mixing any colour | Potentiometer, RGB LED |
 | [4](week_4.md) | [How Far Away?](week_4.md) | How far is your hand? | A parking sensor, then an intruder alarm | Ultrasonic distance sensor |
 | [5](week_5.md) | [Words on a Screen](week_5.md) | "Hello!" on the screen | A labelled sensor reading | OLED screen |
 | [6](week_6.md) | [Invent a Gadget](week_6.md) | Pick a gadget | Build it, one bit at a time | Anything from the box |
