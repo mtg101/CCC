@@ -45,6 +45,15 @@ To do, in this order:
   - One kit per student, or per pair? This roughly halves the bill.
 - [ ] **Finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)** to match, then update KIT.md so the two agree.
 - [ ] Check the cupboard: count micro:bits, battery packs, USB cables, crocodile clips, any leftover LEDs, resistors and buttons. (Done: the micro:bits are all V2, so the V2-only tutorials and the speaker, microphone and touch logo can all be used.)
+- [ ] **Russell checks every tutorial on the weekly menus** (more added 10 December 2026, so each week has 5 to 9). For each: it opens from the handout link, it works in the simulator and on a real V2, it suits the week, and it's not too hard for its place in the list (easiest first). New ones still to check:
+  - Week 1: [Touch Emotion Badge](https://microbit.org/projects/make-it-code-it/touch-emotion-badge/), [Hey, micro:bit!](https://makecode.microbit.org/#tutorial:/tutorials/hour-of-code/hey-microbit), [Stopwatch](https://makecode.microbit.org/#tutorial:/projects/stopwatch)
+  - Week 2: [Plot Acceleration](https://makecode.microbit.org/#tutorial:/projects/plot-acceleration) (it may plot to a graph only in the simulator's console: is that clear enough for students?)
+  - Week 3: [Nightlight](https://microbit.org/projects/make-it-code-it/nightlight/), [Sound Meter](https://microbit.org/projects/make-it-code-it/sound-meter/)
+  - Week 4: [Shake and Sounds](https://microbit.org/projects/make-it-code-it/shake-and-sounds-3/), [Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/), [Metronome](https://microbit.org/projects/make-it-code-it/metronome/), [Funny Voice Recorder](https://microbit.org/projects/make-it-code-it/funny-voice-recorder/)
+  - Week 5: [Send a Smile](https://microbit.org/projects/make-it-code-it/send-a-smile/), [Teleporting Duck](https://microbit.org/projects/make-it-code-it/teleporting-duck/), [Multi Dice](https://makecode.microbit.org/#tutorial:/projects/multi-dice)
+  - The ones already on the menus have never been checked either: go through every link on week_1.md to week_6_nokit.md.
+  - Decide: Clap Lights is on both Week 3 and Week 4, and 7 Seconds, Snap the Dot and Hot Potato are on both Week 1 (or 5) and the Week 6 Game Arcade. Keep the repeats, or swap some out?
+  - Left out on purpose: Tug-of-LED and Reaction Time (button-mashing races), Railway Crossing (needs LEDs and a servo), Rock Paper Scissors Teams (arrays, too hard), Frère Jacques loops (its page asks for headphones on crocodile clips).
 - [ ] Test every USB cable is a **data** cable and label the good ones.
 - [ ] Order the kit.
 - [ ] Helper prep: cut the strips into pieces with their clips, and set one up running a rainbow to show at the start.

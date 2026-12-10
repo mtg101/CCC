@@ -21,8 +21,12 @@ How every class works, and how to ask for help: [the course page](students.md).
 - **Menu:**
   - [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag)
   - [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons)
+  - [Touch Emotion Badge](https://microbit.org/projects/make-it-code-it/touch-emotion-badge/) *(page)*: A, B and the gold logo show different faces
+  - [Hey, micro:bit!](https://makecode.microbit.org/#tutorial:/tutorials/hour-of-code/hey-microbit): a micro:bit with moods
   - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds)
   - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot)
+  - [Stopwatch](https://makecode.microbit.org/#tutorial:/projects/stopwatch)
+  - Marked *(page)*: not a step-by-step tutorial in MakeCode. Read the page, then build it yourself in a **New Project**. Stuck? The page's **Open in MakeCode** button shows the finished code.
 - **Change it:** make the heart beat faster. Draw your own picture. What should button B do?
 - **Challenge:** make an animation that plays when you press A.
 

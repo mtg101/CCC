@@ -9,10 +9,15 @@ How every class works, and how to ask for help: [the course page](students.md).
 ### This week
 - **Quick win:** build it yourself! **on button A pressed** → **play melody**. Make button B play a different one.
 - **Menu:**
+  - [Shake and Sounds](https://microbit.org/projects/make-it-code-it/shake-and-sounds-3/) *(page)*: shake it to play a tune
+  - [Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/) *(page)*: a different tune on each button
   - [Pet Hamster](https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster)
   - [Countdown](https://makecode.microbit.org/#tutorial:/projects/v2-countdown)
+  - [Metronome](https://microbit.org/projects/make-it-code-it/metronome/) *(page)*: a beat you can speed up and slow down
   - [Dance to the Beat](https://makecode.microbit.org/#tutorial:/projects/v2-play-sound)
   - [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights)
+  - [Funny Voice Recorder](https://microbit.org/projects/make-it-code-it/funny-voice-recorder/) *(page)*: record your voice and play it back like a chipmunk
+  - Marked *(page)*: not a step-by-step tutorial in MakeCode. Read the page, then build it yourself in a **New Project**. Stuck? The page's **Open in MakeCode** button shows the finished code.
 - **Change it:** write your own tune with **play tone**. Can a friend guess the song?
 - **Challenge:** a light theremin: in a **forever** loop, **play tone** where the note comes from the **light level**. Wave your hand over it!
 

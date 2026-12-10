@@ -31,7 +31,7 @@ MakeCode also lets you flip any project between **Blocks**, **Python** and **Jav
 |---|---|---|
 | As each student arrives | **Welcome + quick win** | "Hi, grab a seat and a micro:bit, open the student page, start with this week's quick win. Shout if you get stuck." 30 seconds, max. No big intro and no waiting for everyone: late arrivals do exactly the same, whenever they get here. |
 | First 10 minutes for each student | **Everyone gets a win** | Helpers go round making sure each student gets the quick win working, first in the simulator, then on a real micro:bit. Ask the "change it" questions one to one. Spot students who find it too easy and point them at the harder end of the menu. |
-| Most of the hour | **Pick a tutorial** | Students choose from the week's menu, easiest first. Helpers circulate asking "what could you change?" whenever someone finishes a tutorial. |
+| Most of the hour | **Pick a tutorial** | Students choose from the week's menu, easiest first. Helpers circulate asking "what could you change?" whenever someone finishes a tutorial. Most are MakeCode's own step-by-step tutorials. The ones marked *(page)* are projects on microbit.org (the micro:bit Educational Foundation's site): students read the page and build it in a new project, and only press **Open in MakeCode** to see the finished code if they're stuck. |
 | Last 5 minutes | **Show your family** | Encourage students to show their family what they made at pickup. No show and tell to the class. (In Week 5 only, this is also when they hear what's next: a peek at the Python, and real lights next week.) |
 
 ## Every week: the "change it" questions

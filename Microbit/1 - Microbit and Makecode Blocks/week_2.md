@@ -15,6 +15,7 @@ How every class works, and how to ask for help: [the course page](students.md).
   - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors)
   - [Rock Paper Scissors V2](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors-v2)
   - [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess)
+  - [Plot Acceleration](https://makecode.microbit.org/#tutorial:/projects/plot-acceleration): see how hard you're shaking, as a graph
 - **Change it:** make a 12-sided dice. Add lizard and Spock to rock paper scissors.
 - **Challenge:** a magic 8-ball that gives a random answer when you shake it.
 
