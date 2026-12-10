@@ -8,19 +8,20 @@ How every class works, and how to ask for help: [the course page](students.md).
 
 ### This week
 - **Quick win:** build it yourself! **on button A pressed** → **show number** → **temperature**. Then make button B show the **light level**. Cover the micro:bit with your hand and press B again.
+  - **Challenge:** a thermometer that says too hot, too cold, or just right. Or an alarm for a dark box!
 - **Menu:**
   - [Nightlight](https://microbit.org/projects/make-it-code-it/nightlight/) *(page)*: the screen lights up when it gets dark
+    - **Change it:** make it come on when it's only a bit dark, or only when it's very dark.
   - [Light Level Meter](https://makecode.microbit.org/#tutorial:/projects/light-level-meter)
   - [Love Meter](https://makecode.microbit.org/#tutorial:/projects/love-meter)
   - [Compass](https://makecode.microbit.org/#tutorial:/projects/compass)
   - [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights)
   - [Sound Meter](https://microbit.org/projects/make-it-code-it/sound-meter/) *(page)*: how loud is the room?
+    - **Change it:** show a sad face when it's too loud.
   - [Blow Away](https://makecode.microbit.org/#tutorial:/projects/v2-blow-away)
   - [Magic Button Trick](https://makecode.microbit.org/#tutorial:/projects/magic-button-trick) (ask a helper for a magnet)
   - [Cat Napping](https://makecode.microbit.org/#tutorial:/projects/v2-cat-napping)
   - Marked *(page)*: not a step-by-step tutorial in MakeCode. Read the page, then build it yourself in a **New Project**. Stuck? The page's **Open in MakeCode** button shows the finished code.
-- **Change it:** make the Nightlight come on when it's only a bit dark, or only when it's very dark. Make the Sound Meter show a sad face when it's too loud.
-- **Challenge:** a thermometer that says too hot, too cold, or just right. Or an alarm for a dark box!
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

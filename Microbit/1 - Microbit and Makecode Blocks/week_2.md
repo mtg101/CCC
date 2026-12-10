@@ -8,16 +8,17 @@ How every class works, and how to ask for help: [the course page](students.md).
 
 ### This week
 - **Quick win:** [Dice](https://makecode.microbit.org/#tutorial:/projects/dice)
+  - **Change it:** make a 12-sided dice.
+  - **Challenge:** a magic 8-ball that gives a random answer when you shake it.
 - **Menu:**
   - [Coin Flipper](https://makecode.microbit.org/#tutorial:/projects/coin-flipper)
   - [Level](https://makecode.microbit.org/#tutorial:/projects/level)
   - [Step Counter](https://makecode.microbit.org/#tutorial:/projects/step-counter)
   - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors)
+    - **Change it:** add lizard and Spock.
   - [Rock Paper Scissors V2](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors-v2)
   - [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess)
   - [Plot Acceleration](https://makecode.microbit.org/#tutorial:/projects/plot-acceleration): see how hard you're shaking, as a graph
-- **Change it:** make a 12-sided dice. Add lizard and Spock to rock paper scissors.
-- **Challenge:** a magic 8-ball that gives a random answer when you shake it.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

@@ -13,6 +13,8 @@ How every class works, and how to ask for help: [the course page](students.md).
   - **on button A pressed** → **radio send string** "hi"
   - **on radio received** string → **show string**
   - Download to two micro:bits and press A.
+  - **Change it:** send a picture instead of words. Make it beep when a message arrives.
+  - **Challenge:** a voting machine: everyone votes with A or B, and one micro:bit counts the votes.
 - **Menu:**
   - [Send a Smile](https://microbit.org/projects/make-it-code-it/send-a-smile/) *(page)*
   - [Teleporting Duck](https://microbit.org/projects/make-it-code-it/teleporting-duck/) *(page)*: shake, and the duck jumps to your partner's micro:bit
@@ -22,8 +24,6 @@ How every class works, and how to ask for help: [the course page](students.md).
   - [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato)
   - [Morse Chat](https://makecode.microbit.org/#tutorial:/projects/v2-morse-chat)
   - Marked *(page)*: not a step-by-step tutorial in MakeCode. Read the page, then build it yourself in a **New Project**. Stuck? The page's **Open in MakeCode** button shows the finished code.
-- **Change it:** send a picture instead of words. Make it beep when a message arrives.
-- **Challenge:** a voting machine: everyone votes with A or B, and one micro:bit counts the votes.
 - **Peek at the code:** at the end, click the **Python** button at the top of MakeCode. It's the same radio program, written as text! That's what our next course, micro:bit Blocks to Python, is all about.
 - **Next week:** your micro:bit controls a strip of real colour-changing lights!
 

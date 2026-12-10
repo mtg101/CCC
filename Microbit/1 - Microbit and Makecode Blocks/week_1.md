@@ -18,6 +18,8 @@ How every class works, and how to ask for help: [the course page](students.md).
 
 ### This week
 - **Quick win:** [Flashing Heart](https://makecode.microbit.org/#tutorial:/projects/flashing-heart)
+  - **Change it:** make the heart beat faster. Draw your own picture. What should button B do?
+  - **Challenge:** make an animation that plays when you press A.
 - **Menu:**
   - [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag)
   - [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons)
@@ -27,8 +29,6 @@ How every class works, and how to ask for help: [the course page](students.md).
   - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot)
   - [Stopwatch](https://makecode.microbit.org/#tutorial:/projects/stopwatch)
   - Marked *(page)*: not a step-by-step tutorial in MakeCode. Read the page, then build it yourself in a **New Project**. Stuck? The page's **Open in MakeCode** button shows the finished code.
-- **Change it:** make the heart beat faster. Draw your own picture. What should button B do?
-- **Challenge:** make an animation that plays when you press A.
 
 ---
 

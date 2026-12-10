@@ -17,9 +17,9 @@ Today it's a **strip of colour-changing lights**. Every light on the strip has i
 - **Follow the guide:** [christmas_lights.md](christmas_lights.md). A helper will show you how to clip your strip to the micro:bit.
 - **Quick win:** light the whole strip up red (Step 1).
 - **Main build:** a rainbow chase that runs round and round the strip (Step 2).
+  - **Change it:** make the rainbow faster, slower, or go the other way. Pick your own colours.
 - **Then: traffic lights on the strip.** Lights 0, 1 and 2 are your red, amber and green (see below).
 - **Then:** more patterns: a twinkling tree, a chase, and buttons or a shake to change between them (Steps 3 and on).
-- **Change it:** make the rainbow faster, slower, or go the other way. Pick your own colours.
 - **Challenge:** a pedestrian crossing: press A, the lights change, and the micro:bit beeps while the green man shows on its screen. Or lights that react to the world: brighter when it's dark, a flash when you clap, or lights controlled by radio from another table!
 
 ### Traffic lights on the strip
