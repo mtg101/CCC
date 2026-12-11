@@ -40,6 +40,8 @@ Written: [README.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.
 
 To do, in this order:
 - [ ] **Use what we learn from Class 5 of [Scratch 2026-11](Scratch%202026-11/lessons.md#class-5---december-12th-no-class-dec-5th)** (12 December): a one-off micro:bit taster that runs emoji, name badge, buttons and sounds, dice, a pick-and-choose of sensors (light, clap, touch), then radio. Write down how far students got, which sensors they picked and what they got stuck on, in its [learnings](Scratch%202026-11/learnings.md), and use that to set the pace of the 6 weeks.
+  - Also record the kit count from the day (micro:bits, battery packs, cables and so on) in the cupboard check below.
+  - **Review the variety and pace of the 6 weeks** (raised 11 December 2026). The one-off class offers lots of sensors to play with in one hour; the 6 weeks give a whole week each to one thing (shake, sensors, sound, radio), which may be too slow. If the one-off class shows students racing through, mix more features into each week's menu, or bring later weeks' features forward.
 - [ ] **Agree the 6-week plan.** The README has the plan. Decide whether it changes before buying anything:
   - Decided (9 December 2026): **Week 6 is light strips on crocodile clips, no breadboards.** About £40 for the class instead of about £190. The breadboards, LEDs, buttons, traffic lights and screens only get bought if we run [micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md), which uses them every week. Its kit is in its own [BOM](Microbit/3%20-%20Microbit%20Inventors/BOM.md).
   - One kit per student, or per pair? This roughly halves the bill.
