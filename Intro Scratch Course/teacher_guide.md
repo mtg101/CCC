@@ -21,6 +21,7 @@ Why the course works this way: [README](README.md)
 **Starter projects:** you can share a Scratch project partway through a tutorial, as a starter project that skips a fiddly step, or as catch-up projects for students who missed a class or got stuck. Students open the link and click **See inside** (no account needed). Make them by hand in Scratch, or (if you use Claude Code) with the skill in this repo. See [Starter projects](starter_projects.md).
 
 # Before the course
+- **At most 12 students in a class** (safeguarding rules).
 - **Ask the Club Manager to send families the handout link** for your course. Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that a Scratch account isn't needed for class, but is great for carrying on with projects at home: families can help students make one at https://scratch.mit.edu/join
   - If they make one, ask families to **write the username and password on a card** that the student brings every week. Students forget them, and a whole class can go by trying to log in. Ask the Club Manager to explain that this is a deliberate exception: normally you never write a password down or show it to anyone. It's OK here because it's **a password just for Scratch**, used nowhere else, kept in the student's bag, and only shown to a club assistant to help them log in. It's a good chance to teach the real rule too (see [Passwords](assistant_guide.md#passwords) in the Assistant's guide).
 - **Click through all 6 tutorials** on the club laptops and the school WiFi. The Raspberry Pi site sometimes renames or moves projects. If one has gone, pick another from the [library](library.md) with a similar idea, and update the library's **Last checked** column.
@@ -32,7 +33,7 @@ Same shape every week. Your job is **the whole room**: keep an eye on time, on w
 
 ## Before students arrive
 - Put the week's tutorial link up on the big screen, plus the handout link (or just https://github.com/mtg101/CCC).
-- Assistants set up the laptops: charged, logged in, and open on the week's tutorial link (see [Set up the laptops](assistant_guide.md#set-up-the-laptops)). Give them the laptop login.
+- Assistants set up the laptops: charged, logged in, open on the week's tutorial link, and the club's USB-C chargers out for any that run low (see [Set up the laptops](assistant_guide.md#set-up-the-laptops)). Give them the laptop login.
 - Quick word with the assistants: what we're making, and this week's **Change it** questions (they're in the library entry).
 
 ## As each student arrives (30 seconds, not 3 minutes)

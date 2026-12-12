@@ -55,10 +55,17 @@ The same template as micro:bit Inventors (see [its README](../3%20-%20Microbit%2
 The same as the other courses (see the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)): say **"they"** about a student, or use their name, and **"your family"** rather than "your mum and dad".
 
 ## Before the course
+- **At most 12 students in a class** (safeguarding rules). In pairs, that's 6 of micro:bit Inventors' kit boxes, plus a spare.
 - **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
 - Check the Inventors kit boxes are complete, with hammer headers still on pins 19 and 20 (see its [KIT.md](../3%20-%20Microbit%20Inventors/KIT.md)).
 - Check python.microbit.org on the club's laptops: it opens, and **Send to micro:bit** works.
 - Work out the pairs: one Inventors student and one Blocks to Python student each, where you can.
+
+## Before each class
+Set up the laptops before students arrive. They're the school's, and live in the charging trolley, which can't come to the tables, so a laptop that runs out in class can't go back in.
+1. **Check each laptop's battery.** If one is low, leave it in the trolley to charge and take another.
+2. **Log in** and open this week's page in Chrome or Edge.
+3. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
 
 ## After this course
 - **[micro:bit Robotics](../5%20-%20Microbit%20Robotics/README.md)** (still an idea): robots that drive, follow lines and see walls, with the same distance sensor as their eyes, in Blocks or Python.

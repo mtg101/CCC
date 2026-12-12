@@ -74,6 +74,13 @@ Also I found myself stumbling when I say "when your parent**s** pick you up" or 
 
 **Just say 'your family' rather than stumbling over plural parents.** It works for parent, aunts, grandparents, siblings, guardians...
 
+## micro:bits (Class 5, 12 December): downloading just worked
+We ran [Class 5](class_5_handout.md) twice: once for the beginner Scratch class, once for the further Scratch class. We expected trouble connecting the micro:bits and downloading code to them. There wasn't a single problem, in either class.
+
+The one fix: the handout's download steps need to show the two cases clearly. **The first time**, clicking **Download** makes MakeCode pair with the micro:bit (follow its steps, pick the micro:bit in the browser's list, click **Connect**). **Every time after that**, just click **Download**. Done in every micro:bit course's handouts.
+
+An assistant spotted that "buttons and sounds" (item 3) links to the **Smiley Buttons** tutorial, which has faces but **no sounds**: the sound was a separate step on our handout, easy to miss. Now noted wherever we link Smiley Buttons. When a handout's heading promises something, check the tutorial actually does it.
+
 
 # Changes
 

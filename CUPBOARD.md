@@ -1,0 +1,43 @@
+# What's in the cupboard
+Kit the club already owns, and what each lot is for, plus what we borrow from the school. Check here before buying anything, and update it after a count. What each course still needs to buy is in that course's BOM (for example [micro:bit 1's](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)).
+
+## micro:bits: 11 (counted 12 December 2026)
+All **V2** (speaker, microphone and touch logo). Each one comes with its own **USB cable**, **battery pack** and **batteries**.
+- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more are on micro:bit 1's [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md): update this count when they arrive.
+- Still to check: that every cable is a **data** cable, not charge-only.
+
+## Raspberry Pi Pico kits: 10 (counted 12 December 2026)
+**Keep these kits whole.** Don't take parts out of them for the micro:bit courses: they're kept as complete kits in case we run a Pico course (see the [Pico Electronics idea](Other%20Courses/IDEAS.md#raspberry-pi-pico-electronics)). So the micro:bit BOMs don't count any of their parts.
+
+Each kit, in its own clear plastic box with blue handles:
+- A **Raspberry Pi Pico** with its pins already fitted. It's the original Pico (the board says ©2020), not the Pico 2, and not the **W** (no wireless chip), so no WiFi.
+- A half-size breadboard.
+- Jumper wires: plenty, of several kinds.
+- A bag of small parts: LEDs (red, yellow, green), resistors and more.
+- Two small black round parts: they look like buzzers. (To check.)
+- A micro-USB cable, to plug the Pico into a laptop.
+
+(Listed from a photo of one kit. Still to check: exactly what's in the bag of small parts, and that all 10 kits match.)
+
+## Raspberry Pis: at least 8
+Raspberry Pi computers, each with its own screen, keyboard and mouse, running some sort of Linux. Still to check: how many exactly, which model, which Linux, and what's installed.
+
+## Headphones and microphones
+Cheap ones. Still to check: how many, and how they plug in (a headphone jack or USB).
+
+## Board games
+Including Settlers of Catan. Still to list the rest.
+
+## Still to check
+There's probably more in the cupboard: list it here as it turns up.
+
+## To buy for the club
+- **USB-C laptop chargers: 2 or 3.** The school's laptops charge in their trolley, which can't come to the tables, so a laptop that runs low in class has nowhere to plug in. We don't need one per student, just a couple per class. Before buying, check:
+  - what power the school's laptops need (it's on their own chargers' labels, in watts), so ours are strong enough;
+  - whether there's a wall socket near the tables, or we need an extension lead too.
+
+## Wish list
+- **Ticket to Ride** (Russell's view: the cupboard's missing it).
+
+## Borrowed from the school: touchscreen laptops
+Not ours: the school lets us use them. **Their screens are tiny**, so Scratch and MakeCode don't quite fit: students have to scroll to see things like the full instructions in a MakeCode tutorial, or Scratch's **Choose a Sprite** button (bottom right). Tips for helpers are in the [Scratch assistant's guide](Intro%20Scratch%20Course/assistant_guide.md#common-bugs-to-check-first) and the [micro:bit helpers' checklist](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md#its-not-working-checklist).

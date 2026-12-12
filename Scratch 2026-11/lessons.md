@@ -199,7 +199,7 @@ No single goal for this class. Depending on how it goes with using Makecode not 
 2. scroll your name across your Micro:bit, like a name badge
     - https://makecode.microbit.org/#tutorial:/projects/name-tag
 3. buttons and sounds: show a different face for each button
-    - https://makecode.microbit.org/#tutorial:/projects/smiley-buttons
+    - https://makecode.microbit.org/#tutorial:/projects/smiley-buttons (note: this tutorial only does the faces, with no sounds: the sounds are the next step)
     - then add a `play sound` or `play melody` block (in Music) so each button makes a noise too
 4. sensors: shake your Micro:bit to roll a dice
     - https://makecode.microbit.org/#tutorial:/projects/dice

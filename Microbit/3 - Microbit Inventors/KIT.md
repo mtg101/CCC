@@ -3,7 +3,7 @@ Back to the [course plan](README.md). What we still need to buy, with costs: [BO
 
 **We only run this course with all of this kit.** No kit, no course: there are no no-kit versions of the lessons.
 
-Numbers assume a class of about **12 students in pairs**, so 6 kits on the tables plus a spare. Each kit lives in its own box, with small pots or bags for the loose parts, and **everything goes back in the box at the end of every class**.
+Numbers assume a class of **12 students in pairs** (the most safeguarding allows), so 6 kits on the tables plus a spare. Each kit lives in its own box, with small pots or bags for the loose parts, and **everything goes back in the box at the end of every class**.
 
 ## Every week
 | Item | How many | Notes |

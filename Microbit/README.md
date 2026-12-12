@@ -14,6 +14,8 @@ Four 6-week courses, and one placeholder. The Blocks course first, then either o
 
 5. **[micro:bit Robotics](5%20-%20Microbit%20Robotics/README.md)**: a placeholder, not a course yet. Robot buggies that drive, follow lines and see walls. Waiting on the cost of the robots.
 
+Every course uses the same step-by-step guide to pairing a micro:bit and downloading code, with screenshots: [connecting.md](connecting.md).
+
 The breadboard courses share one wiring diagram tool, [tools/draw_wiring.py](tools/draw_wiring.py).
 
 Back to the [main README](../README.md).

@@ -48,7 +48,7 @@ From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list 
 | [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or micro:bit Blocks to Python |
 | [How Does AI Learn?](#how-does-ai-learn) | 8+ | Laptops with webcams | No, browser | Nothing needed |
 | [Codebreakers](#codebreakers-secret-messages) | 9+ | Paper, laptops | No | Scratch |
-| [Pico Electronics](#raspberry-pi-pico-electronics) | 11+ | Picos, breadboards, sensors (in the cupboard) | Yes | micro:bit courses |
+| [Pico Electronics](#raspberry-pi-pico-electronics) | 11+ | 10 Pico kits (in the cupboard) | Yes | micro:bit courses |
 | [Make a Real Game in Godot](#make-a-real-game-in-godot) | 12+ | Decent laptops | Yes | Python Games |
 
 Ages are a guess. As we learned: kids (and families) don't really know their level, so treat these as "who it's aimed at" rather than a door policy.
@@ -390,11 +390,11 @@ Ciphers, codes and code breaking. Starts on paper, ends with code. Links nicely 
 
 
 ## Raspberry Pi Pico Electronics
-For after the micro:bit courses: real electronics with a real microcontroller, coded in MicroPython. We already have Picos in the cupboard.
+For after the micro:bit courses: real electronics with a real microcontroller, coded in MicroPython. We already have **10 Pico kits** in the cupboard (Pico, breadboard, wires, LEDs, resistors: see [CUPBOARD.md](../CUPBOARD.md)).
 
 **Ages:** 11+
 
-**Kit:** Raspberry Pi Picos (W if we want WiFi), breadboards, LEDs, resistors, buttons, buzzers, a few sensors. Laptops with [Thonny](https://thonny.org/). Raspberry Pi have [Pico projects](https://projects.raspberrypi.org/en/pathways/pico-intro) to follow.
+**Kit:** Raspberry Pi Picos (ours aren't the W, so no WiFi: we'd buy Pico Ws for that), breadboards, LEDs, resistors, buttons, buzzers, a few sensors. Laptops with [Thonny](https://thonny.org/). Raspberry Pi have [Pico projects](https://projects.raspberrypi.org/en/pathways/pico-intro) to follow.
 
 **Shape:**
 1. **Blink** - the on-board LED, then one on a breadboard. Change the speed.

@@ -6,7 +6,7 @@ Update this when something moves on. Take things off once they're done (git hist
 ## Focus: done by the end of 2026
 This has to be ready to run by **31 December 2026**. Everything else is on hold until it is.
 
-- **[micro:bit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**: now only Week 6's light strips and crocodile leads, about £45–75. Order early: Christmas post is slow.
+- **[micro:bit 1: MakeCode Blocks](#microbit-1-makecode-blocks)**: agree the 6-week plan, finalise the BOM, check the cupboard, then **order the kit**: 3 more micro:bits (£54) and Week 6's light strips and crocodile leads, about £100–130 in all. Order early: Christmas post is slow.
 
 Done: the first pass of the [Intro Scratch Course](#intro-scratch-course) (December 2026).
 
@@ -40,13 +40,14 @@ Written: [README.md](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.
 
 To do, in this order:
 - [ ] **Use what we learn from Class 5 of [Scratch 2026-11](Scratch%202026-11/lessons.md#class-5---december-12th-no-class-dec-5th)** (12 December): a one-off micro:bit taster that runs emoji, name badge, buttons and sounds, dice, a pick-and-choose of sensors (light, clap, touch), then radio. Write down how far students got, which sensors they picked and what they got stuck on, in its [learnings](Scratch%202026-11/learnings.md), and use that to set the pace of the 6 weeks.
-  - Also record the kit count from the day (micro:bits, battery packs, cables and so on) in the cupboard check below.
+  - Also record the kit count from the day (micro:bits, battery packs, cables and so on) in [CUPBOARD.md](CUPBOARD.md), and tick off the cupboard check below.
   - **Review the variety and pace of the 6 weeks** (raised 11 December 2026). The one-off class offers lots of sensors to play with in one hour; the 6 weeks give a whole week each to one thing (shake, sensors, sound, radio), which may be too slow. If the one-off class shows students racing through, mix more features into each week's menu, or bring later weeks' features forward.
 - [ ] **Agree the 6-week plan.** The README has the plan. Decide whether it changes before buying anything:
   - Decided (9 December 2026): **Week 6 is light strips on crocodile clips, no breadboards.** About £40 for the class instead of about £190. The breadboards, LEDs, buttons, traffic lights and screens only get bought if we run [micro:bit Inventors](Microbit/3%20-%20Microbit%20Inventors/README.md), which uses them every week. Its kit is in its own [BOM](Microbit/3%20-%20Microbit%20Inventors/BOM.md).
   - One kit per student, or per pair? This roughly halves the bill.
 - [ ] **Finalise the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)** to match, then update KIT.md so the two agree.
-- [ ] Check the cupboard: count micro:bits, battery packs, USB cables, crocodile clips, any leftover LEDs, resistors and buttons. (Done: the micro:bits are all V2, so the V2-only tutorials and the speaker, microphone and touch logo can all be used.)
+- [ ] Check the cupboard (list in [CUPBOARD.md](CUPBOARD.md)). Done (12 December 2026): **11 micro:bits**, all V2, each with a USB cable, battery pack and batteries. Still to count: crocodile clips, and any loose LEDs, resistors and buttons (not the Pico kits, which stay whole).
+  - Decided (12 December 2026): **buy 3 more micro:bits.** Safeguarding allows at most 12 students in a class, and we keep 2 spares (a helper's demo, and cover for one broken or taken home by accident): 14 in all. Three micro:bit V2 Go packs, £54, are on the [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md).
 - [ ] **Russell checks every tutorial on the weekly menus** (more added 10 December 2026, so each week has 5 to 9). For each: it opens from the handout link, it works in the simulator and on a real V2, it suits the week, and it's not too hard for its place in the list (easiest first). New ones still to check:
   - Week 1: [Touch Emotion Badge](https://microbit.org/projects/make-it-code-it/touch-emotion-badge/), [Hey, micro:bit!](https://makecode.microbit.org/#tutorial:/tutorials/hour-of-code/hey-microbit), [Stopwatch](https://makecode.microbit.org/#tutorial:/projects/stopwatch)
   - Week 2: [Plot Acceleration](https://makecode.microbit.org/#tutorial:/projects/plot-acceleration) (it may plot to a graph only in the simulator's console: is that clear enough for students?)
@@ -96,6 +97,8 @@ To do:
 - [ ] **Check one OLED screen** before ordering (Week 5), with hammer headers on pins 19 and 20: does the **SSD1306_OLED** extension work with it (and are the block names as on the handout)? Does the simulator show anything? How long does wiring take? The screen's pin order. Questions also in the [Python Inventors notes](Microbit/4%20-%20Python%20Inventors/oled_sessions_notes.md). If the screen doesn't work out, Week 5 becomes a light-strip scoreboard.
 - [ ] Check the hammer headers fit the 5609's pin 19 and 20 holes, and how many boards one header does.
 - [ ] Time each week: is the quick win really about 10 minutes for a pair new to breadboards?
+- [ ] **Add a PIR motion sensor?** (Looked at MakeCode's extension list for more cheap parts, 12 December 2026.) A PIR spots people moving, which the micro:bit can't. It needs no extension: it's a plain **digital read** on one pin. It could go in Week 4's intruder alarm (beside the distance sensor), or be a Week 6 gadget part. Find one that runs at 3 V with its pins already fitted. The small AM312 runs at 3 V; the common HC-SR501 wants 5 V. Buy one to try on the 5609, then decide where it goes, add it to the BOM, and draw its wiring.
+  - Decided against (12 December 2026): **servos** (they can draw more power than the micro:bit gives, so it restarts) and **4-digit number displays** (the OLED screen already shows numbers).
 - [ ] Then finalise the BOM and decide whether to run it.
 
 ## micro:bit 4: Python Inventors
@@ -135,5 +138,6 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
   - [ ] Flash micro:bits with a radio messenger, and install MakeCode's offline app on the teacher's laptop.
 
 ## All courses
+- [ ] **Buy 2 or 3 USB-C laptop chargers** for the club (see [CUPBOARD.md](CUPBOARD.md#to-buy-for-the-club)): a laptop that runs low in class can't go back in the school's charging trolley. Every course's laptop set-up now says to check the batteries and put the chargers out.
 - [ ] **Russell reviews every course Claude helped write, before it runs:** read each page as a student and as a helper, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: micro:bit 2 (Blocks to Python), micro:bit 3 (micro:bit Inventors), and each new course as it's written.
 - **Handouts as real web pages? Not for now (decided 9 December 2026).** The short links and TV pages already run on GitHub Pages (`mtg101.github.io/CCC`), so handouts could be real web pages too: nicer looking, and they could be interactive. But Markdown on GitHub is good enough, easy to keep up by hand, and students seeing GitHub itself is a good thing. Think again if we ever need handouts that are more interactive or complex than Markdown can do.

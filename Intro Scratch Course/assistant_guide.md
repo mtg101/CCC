@@ -11,11 +11,12 @@ Why the course works this way: [README](README.md). What the teacher is doing: [
 
 ## Set up the laptops
 Do this before students arrive, so they can start as soon as they sit down:
-1. **Get the laptops out** and check each one has a good battery charge. If one is low, put it back in the rack, plug it in to charge, and take a different laptop.
+1. **Get the laptops out** and check each one has a good battery charge. If one is low, put it back in the rack, plug it in to charge, and take a different laptop. The rack can't come to the tables, so a laptop that runs out in class can't go back in: that's what step 6 is for.
 2. **Log in.** Ask the teacher for the laptop login.
 3. **Close any windows** that pop up after logging in.
 4. **Open the browser** (Edge on our laptops), go to this week's tutorial link, and check it loads.
 5. **Check nobody is logged in to Scratch:** open https://scratch.mit.edu/ in another tab. If someone's name is showing at the top right, sign them out. Then close that tab.
+6. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
 
 # As students arrive
 - Help them settle: "Hi, grab a seat, here's the link, start from step 1."
@@ -41,6 +42,7 @@ Students with a Scratch account may bring a card with their username and passwor
 
 # Common bugs to check first
 The things that catch students out again and again, in any project.
+- **Can't see it on the small screen.** The school's touchscreen laptops have tiny screens, so Scratch doesn't fit: buttons like **Choose a Sprite** (bottom right) end up off the edge, and students have to scroll to find them. Show them where it is, or zoom the browser out (**Ctrl** and **-**; **Ctrl** and **0** puts it back), or press **F11** for full screen. (Not yet tried on the school's laptops: check it helps.)
 - **Hidden instructions.** Some tutorials hide the detailed instructions, or the blocks to use, in a section you have to click open (a **"+"** or an arrow). This happens a lot in the **More Scratch** and **Further Scratch** projects. Students skip past it and get stuck. Look for anything on the step they haven't opened.
 - **Script on the wrong sprite.** The code is fine, but it's on the wrong sprite (or the Stage). Check which sprite is selected.
 - **Copied wrong.** A block is slightly different from the tutorial's: a different number, a different dropdown, or put in the wrong place. Compare it with the tutorial block by block.

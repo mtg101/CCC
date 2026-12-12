@@ -3,7 +3,7 @@ Back to the [course plan](README.md). What we still need to buy, with costs: [BO
 
 **Reusable with the club's Raspberry Pi Picos:** the crocodile clips and LED strips work with a Pico too.
 
-Numbers assume a class of about **12 students**. Weeks 1–5 work best with one micro:bit each. Week 6 is in pairs. Check the club cupboard first: we already have micro:bits from the November course.
+Numbers assume a class of **12 students** (the most safeguarding allows). Weeks 1–5 work best with one micro:bit each. Week 6 is in pairs. We have **11 micro:bits** (all V2, each with a USB cable, battery pack and batteries: see [CUPBOARD.md](../../CUPBOARD.md)), so we're buying 3 more to make 14: one each for 12 students, plus 2 spares (see [BOM.md](BOM.md)).
 
 ## Every week
 | Item | How many | Notes |
@@ -12,7 +12,7 @@ Numbers assume a class of about **12 students**. Weeks 1–5 work best with one 
 | Micro-USB **data** cable | 1 per micro:bit + spares | Charge-only cables look identical and won't download. Test them all before week 1 and label the good ones. |
 | Battery pack (2 × AAA, JST plug) | 1 per micro:bit | Needed from week 2 for shaking, step counting and radio games. Usually in micro:bit "Go" kits. |
 | AAA batteries | 2 per pack + a spare set | Rechargeables are fine. Switch packs off at the end of class! |
-| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode download straight to the micro:bit (WebUSB). Load https://makecode.microbit.org/ before class. |
+| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode download straight to the micro:bit (WebUSB). Load https://makecode.microbit.org/ before class. The school's touchscreen laptops have tiny screens: MakeCode needs scrolling (see the [README's checklist](README.md#its-not-working-checklist)). |
 | Projector or big screen | 1 | For the student page link and this week's quick win, so students can start as they arrive. |
 
 ## If we only have micro:bit V1s

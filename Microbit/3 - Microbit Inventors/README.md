@@ -69,8 +69,15 @@ Let them drive: point at the hole, don't move the wire for them.
 The same as the other courses (see the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)): say **"they"** about a student, or use their name, and **"your family"** rather than "your mum and dad".
 
 ## Before the course
+- **At most 12 students in a class** (safeguarding rules). In pairs, that's 6 kit boxes, plus a spare (see [KIT.md](KIT.md)).
 - **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
 - Do the helper prep in [KIT.md](KIT.md#helper-prep): hammer headers, then check every part.
+
+## Before each class
+Set up the laptops before students arrive. They're the school's, and live in the charging trolley, which can't come to the tables, so a laptop that runs out in class can't go back in.
+1. **Check each laptop's battery.** If one is low, leave it in the trolley to charge and take another.
+2. **Log in** and open this week's page in Chrome or Edge.
+3. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
 
 ## After this course
 - **[Python Inventors](../4%20-%20Python%20Inventors/README.md)** (a first draft): the same breadboard parts, coded in Python. Best after [micro:bit Blocks to Python](../2%20-%20Microbit%20Blocks%20to%20Python/README.md) too.

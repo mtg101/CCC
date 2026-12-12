@@ -56,23 +56,32 @@ The [Assistant's guide](../../Intro%20Scratch%20Course/assistant_guide.md) for t
 
 ## Downloading to the micro:bit (the bit that goes wrong)
 1. Plug the micro:bit into the laptop with the USB cable.
-2. In MakeCode, click the **...** next to **Download** and choose **Connect device** (Chrome or Edge). After that, **Download** sends straight to the micro:bit.
+2. **The first time** (and after swapping laptop or micro:bit), click **Download** in Chrome or Edge: MakeCode asks to pair, then the browser lists the micro:bit: pick it and click **Connect**. **After that**, **Download** sends straight to the micro:bit. If the pairing doesn't start, click the **...** next to **Download** and choose **Connect device**. The whole thing step by step, with screenshots: [connecting.md](../connecting.md).
 3. If that doesn't work: click **Download**, then drag the `.hex` file onto the **MICROBIT** drive.
 
 Everyone should try their code in the **simulator** on the left first. It's faster than downloading, and it's how students without a micro:bit can carry on at home.
 
 ### "It's not working" checklist
+- Laptop battery running out? Plug it into one of the club's USB-C chargers (see [Before each class](#before-each-class)).
 - Did they actually download the latest version? (The simulator updates by itself; the real micro:bit doesn't.)
 - Is the USB cable a *data* cable? Charge-only cables are the #1 time-waster. Swap it.
 - Battery pack switched on, batteries not flat?
 - Radio weeks: is everyone in the group on the **same radio group number**, and nobody else on it?
 - Week 6: is the clip on the strip's **DIN** end (the arrows point away from it)? Is its GND clipped to the micro:bit's **GND**? Nothing lights: check the brightness isn't 0, then the clips.
+- Can't see all of MakeCode? The school's touchscreen laptops have tiny screens, so a tutorial's full instructions (at the top) need scrolling to see. Show them how, or zoom the browser out (**Ctrl** and **-**; **Ctrl** and **0** puts it back), or press **F11** for full screen. (Not yet tried on the school's laptops: check it helps.)
 - micro:bit V1 or V2? Sound, microphone and touch-logo tutorials need a V2 (see [KIT.md](KIT.md)).
 
 ## Before the course
+- **At most 12 students in a class** (safeguarding rules). The kit is planned for 12, plus 2 spare micro:bits (see [KIT.md](KIT.md)).
 - **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that students don't need their own micro:bit: everything works in the simulator at home, with no account needed.
 - Click through every week's links on the club laptops. MakeCode sometimes renames or moves tutorials.
 - Brief the helpers: send them this page and the student page.
+
+## Before each class
+Set up the laptops before students arrive. They're the school's, and live in the charging trolley, which can't come to the tables, so a laptop that runs out in class can't go back in.
+1. **Check each laptop's battery.** If one is low, leave it in the trolley to charge and take another.
+2. **Log in** and open this week's page in Chrome or Edge.
+3. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
 
 # The six weeks
 Each week's handout has its quick win, tutorial menu, "change it" ideas and challenges, so students (and helpers) work from that. This page only has what helpers need on top.

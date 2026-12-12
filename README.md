@@ -3,6 +3,10 @@ I needed somewhere to plan things for our coding club, and share with others, an
 
 Where each course's planning has got to, and what's still to do: [PLAN.md](PLAN.md).
 
+Kit the club already owns: [CUPBOARD.md](CUPBOARD.md).
+
+**Every class: at most 12 students** (safeguarding rules).
+
 Checks GitHub runs for us automatically, and what to do if one fails: [TESTS.md](TESTS.md).
 
 Short links for class, like mtg101.github.io/CCC/nov26-5, so assistants don't have to type long GitHub addresses: [SHORT_LINKS.md](SHORT_LINKS.md).

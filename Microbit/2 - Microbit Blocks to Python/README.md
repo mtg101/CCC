@@ -75,7 +75,14 @@ Full plans, helper notes and common bugs: [sessions.md](sessions.md).
 - That's all: no breadboards, screens or other kit. Breadboard lessons belong in micro:bit Inventors (Blocks) or Python Inventors, so the Python and the wiring aren't both new at once
 
 ## Before the course
+- **At most 12 students in a class** (safeguarding rules). One micro:bit each, so 12 plus 2 spares (the club's micro:bits, see [CUPBOARD.md](../../CUPBOARD.md)).
 - **Ask the Club Manager to send families the [start page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
+
+## Before each class
+Set up the laptops before students arrive. They're the school's, and live in the charging trolley, which can't come to the tables, so a laptop that runs out in class can't go back in.
+1. **Check each laptop's battery.** If one is low, leave it in the trolley to charge and take another.
+2. **Log in** and open this week's page in Chrome or Edge.
+3. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
 
 ## Saving work (no accounts needed)
 - MakeCode saves projects in the browser on that laptop. That's fine if the laptops aren't wiped, but don't rely on it.

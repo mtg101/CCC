@@ -5,9 +5,10 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 
 ## Assumptions
 - **All or nothing:** this course only runs with the whole kit, so there are no no-kit versions of the lessons.
-- A class of **12** in **pairs**, plus a spare kit: **7 kits**. (14 if it's one each.)
+- A class of **12** (the most safeguarding allows) in **pairs**, plus a spare kit: **7 kits**. (14 if it's one each.)
 - **Already in the cupboard, not on this list:** micro:bits (all V2), battery packs, USB cables, storage boxes. **From the Blocks course:** the light strips and crocodile leads (Week 6), and whatever's left of its box of breadboard wires, as spares, see the [Blocks course's BOM](../1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md).
 - **Reusable with the club's Raspberry Pi Picos:** apart from the micro:bit breakouts, everything here works with a Pico too (3.3 V, the same resistors).
+- **Not counted: the club's 10 Pico kits.** They have breadboards, wires, resistors and LEDs, but they stay whole, in case we run a Pico course (see [CUPBOARD.md](../../CUPBOARD.md)). Nothing on this list is left off because of them.
 - Prices are **inc VAT**, from Kitronik where we've picked a product, otherwise a rough guess marked **~**. Check before ordering.
 
 ## The breadboard kit

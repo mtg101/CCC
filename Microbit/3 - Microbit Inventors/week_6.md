@@ -34,7 +34,9 @@ At pickup, show your family your gadget, and tell them how you built it.
 ### Download it to your micro:bit
 Try your code in the simulator first, then:
 1. Plug the USB cable into the micro:bit, in its slot on the breakout board.
-2. The first time, click the **...** next to **Download**, choose **Connect device**, and pick your micro:bit. After that, just click **Download**.
+2. Click **Download**.
+   - **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps. Your browser pops up a list with your micro:bit in it: click it, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
+   - **Every time after that,** it goes straight onto your micro:bit: nothing else to do.
 3. Watch the light on the back flash. Now your code is running on the real micro:bit, and your circuit!
 4. Changed your code? Download it again.
 
