@@ -83,13 +83,15 @@ python3 .claude/skills/scratch-checkpoints/tests/test_build.py
 GitHub pauses scheduled runs in a public repo after **60 days with no commits**, and emails a warning first. To turn them back on, go to the Actions tab, pick the workflow, and click **Enable workflow**.
 
 # Short links
-Publishes the short links in [SHORT_LINKS.md](SHORT_LINKS.md) (like mtg101.github.io/CCC/nov26-5) on GitHub Pages. Not really a test, but it does check every link: it goes red if a link points at a file that doesn't exist (moved or renamed), or a short name is used twice.
+Publishes the short links in [SHORT_LINKS.md](SHORT_LINKS.md) (like mtg101.github.io/CCC/nov26-5) on GitHub Pages: each handout as a web page, where every link opens in a new tab, plus its `/tv` page. Pages a handout links to (a course's student page, a guide) are built too, with their pictures. Not really a test, but it does check every link: it goes red if a short link points at a file that doesn't exist (moved or renamed), a short name is used twice, or a handout (or a page it links to) links to a file that doesn't exist.
 
 The workflow is [.github/workflows/short-links.yml](.github/workflows/short-links.yml), and it runs [.github/scripts/build_short_links.py](.github/scripts/build_short_links.py).
 
-**When it runs:** when a push changes SHORT_LINKS.md (or the script, or the workflow). It can also be run by hand from the Actions tab.
+**When it runs:** when a push changes any Markdown page or picture (or the script, its `requirements.txt`, or the workflow). It can also be run by hand from the Actions tab.
 
-**If it fails:** the log says which row is wrong. Fix the path in SHORT_LINKS.md (if a page was moved, point the short name at its new place, don't make a new name) and push. Until then, the links already published keep working as they were.
+**Running it yourself:** `pip install -r .github/scripts/requirements.txt`, then `python .github/scripts/build_short_links.py _site` from the top folder, and open `_site/<short name>/index.html` in a browser. (Don't commit `_site`.)
+
+**If it fails:** the log says which row or link is wrong. A broken link in a page: fix the link and push. A wrong row: fix the path in SHORT_LINKS.md (if a page was moved, point the short name at its new place, don't make a new name) and push. Until then, the links already published keep working as they were.
 
 # Adding another test
 1. Write a script that checks something and **exits with an error** if the check fails (Python: `sys.exit(1)`).

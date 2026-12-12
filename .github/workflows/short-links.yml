@@ -1,14 +1,20 @@
-# Publishes the short links in SHORT_LINKS.md on GitHub Pages, e.g. mtg101.github.io/CCC/nov26-5.
-# Runs when a push changes the list (or the script, or this file), and can be run by hand
-# from the Actions tab on GitHub. Goes red if a link points at a file that doesn't exist.
+# Publishes the short links in SHORT_LINKS.md on GitHub Pages, e.g. mtg101.github.io/CCC/nov26-5:
+# each handout as a web page (every link opens in a new tab), and its /tv page.
+# Runs when a push changes any page or picture (or the script, or this file), and can be run
+# by hand from the Actions tab on GitHub. Goes red if a short link or a handout's link points
+# at a file that doesn't exist.
 name: short links
 
 on:
   push:
     branches: [main]
     paths:
-      - 'SHORT_LINKS.md'
+      - '**.md'
+      - '**.png'
+      - '**.svg'
+      - '**.jpg'
       - '.github/scripts/build_short_links.py'
+      - '.github/scripts/requirements.txt'
       - '.github/workflows/short-links.yml'
   workflow_dispatch:
 
@@ -32,6 +38,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
+      - name: Install the Markdown library
+        run: pip install -r .github/scripts/requirements.txt
       - name: Build the short-link pages
         run: python3 .github/scripts/build_short_links.py _site
       - uses: actions/configure-pages@v6

@@ -1,29 +1,48 @@
 """Build the short-link site from SHORT_LINKS.md.
 
-Each row of the table becomes <out>/<name>/index.html, a tiny page that jumps
-straight to the file on GitHub, and <out>/<name>/tv/index.html for the
-classroom TV: the row's course, title and summary (what we're doing this week),
-and the short link in giant letters for assistants to copy.
+Each row of the table becomes:
+- <out>/<name>/index.html: the handout itself, turned from Markdown into a web
+  page. Every link opens in a new tab, so students never lose the handout by
+  clicking a tutorial, and leaving the page (back button, closing the tab) asks
+  "are you sure?" first.
+- <out>/<name>/tv/index.html: for the classroom TV: the row's course, title and
+  summary (what we're doing this week), and the short link in giant letters
+  for assistants to copy.
+
+Pages a handout links to that have no short link of their own (a course's
+student page, a guide) are built too, at <out>/p/<their path>.html, along with
+any pictures. Links from those go on to GitHub. Links between handouts go to
+each other's pages here.
 
 Table rows: | short name | page | course | title | summary |. Course, title and
-summary can be left empty. Fails (so the workflow goes red) if a row's
-file doesn't exist, a name is used twice, or a name has odd characters.
+summary can be left empty. Fails (so the workflow goes red) if a row's file
+doesn't exist, a name is used twice or has odd characters, or a page links to
+a file that doesn't exist.
 
+Needs markdown-it-py (see requirements.txt next to this file).
 Usage: python build_short_links.py [out_dir]   (default: _site)
 """
 import html
+import posixpath
 import re
+import shutil
 import sys
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit
+
+from markdown_it import MarkdownIt
+from mdit_py_plugins.anchors import anchors_plugin
 
 REPO = Path(__file__).resolve().parents[2]
 BLOB = "https://github.com/mtg101/CCC/blob/main/"
+TREE = "https://github.com/mtg101/CCC/tree/main/"
 HOME = "https://github.com/mtg101/CCC"
 SHORT = "mtg101.github.io/CCC/"
 NAME_OK = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+EXTRA = "p"  # folder for pages without a short link, so never a short name
+SERVED = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp"}  # copied onto the site
 
-PAGE = """<!DOCTYPE html>
+REDIRECT = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -38,6 +57,51 @@ PAGE = """<!DOCTYPE html>
 </html>
 """
 
+# A handout. Looks roughly like GitHub, readable on the school's small laptop screens.
+# The script asks "are you sure?" before leaving the page: browsers only show it once
+# the page has been clicked or tapped, and write their own message.
+HANDOUT = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{title}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {{ font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px;
+       line-height: 1.5; color: #1f2328; background: #fff; margin: 0; }}
+main {{ max-width: 900px; margin: 0 auto; padding: 16px 24px 40px; }}
+h1, h2 {{ border-bottom: 1px solid #d1d9e0; padding-bottom: .3em; }}
+h1 {{ font-size: 1.9em; }} h2 {{ font-size: 1.5em; }} h3 {{ font-size: 1.25em; }}
+h1, h2, h3, h4 {{ margin: 1.2em 0 .6em; line-height: 1.25; }}
+a {{ color: #0969da; }}
+code {{ font-family: Consolas, Menlo, monospace; font-size: 90%; background: #eff1f3;
+       padding: .15em .35em; border-radius: 5px; }}
+pre {{ background: #f6f8fa; padding: 12px 16px; border-radius: 6px; overflow: auto; }}
+pre code {{ background: none; padding: 0; font-size: 90%; }}
+table {{ border-collapse: collapse; margin: 1em 0; display: block; overflow: auto; }}
+th, td {{ border: 1px solid #d1d9e0; padding: 6px 12px; vertical-align: top; }}
+th {{ background: #f6f8fa; }}
+tr:nth-child(2n) td {{ background: #f6f8fa; }}
+img {{ max-width: 100%; }}
+blockquote {{ margin: 0; padding: 0 1em; color: #59636e; border-left: .25em solid #d1d9e0; }}
+hr {{ border: 0; border-top: 1px solid #d1d9e0; margin: 24px 0; }}
+footer {{ margin-top: 40px; font-size: 85%; color: #59636e; }}
+</style>
+</head>
+<body>
+<main>
+{body}
+<footer><a href="{github}" target="_blank" rel="noopener">This page on GitHub</a></footer>
+</main>
+<script>
+window.addEventListener('beforeunload', function (e) {{
+  e.preventDefault();
+  e.returnValue = '';
+}});
+</script>
+</body>
+</html>
+"""
 
 # Monospace link so 1 and l, 0 and O look different. The script sizes the link
 # to fill the screen's width; the CSS sizes are the fallback if scripts are off.
@@ -74,6 +138,8 @@ fit();
 </html>
 """
 
+MD = MarkdownIt("gfm-like", {"linkify": True, "html": True}).use(anchors_plugin, max_level=6)
+
 
 def read_links():
     links, errors = {}, []
@@ -86,8 +152,9 @@ def read_links():
         course, title, summary = cells[2:] if len(cells) == 5 else ("", "", "")
         if name.lower() == "short name" or set(name) <= set("-: "):
             continue  # header and divider rows
-        if not NAME_OK.match(name):
-            errors.append(f"{name!r}: use lower-case letters, numbers and dashes only")
+        if not NAME_OK.match(name) or name == EXTRA:
+            errors.append(f"{name!r}: use lower-case letters, numbers and dashes only "
+                          f"(and not {EXTRA!r}, which the site uses)")
         elif name in links:
             errors.append(f"{name!r} is in the table twice")
         elif not (REPO / page).is_file():
@@ -97,15 +164,102 @@ def read_links():
     return links, errors
 
 
-def page(title, url):
-    return PAGE.format(title=html.escape(title), url=html.escape(url, quote=True),
-                       js_url=repr(url))
+def redirect(title, url):
+    return REDIRECT.format(title=html.escape(title), url=html.escape(url, quote=True),
+                           js_url=repr(url))
 
 
 def tv_top(course, title, summary):
     top = f'<div id="course">{html.escape(course)}</div>\n' if course else ""
     top += f'<div id="title">{html.escape(title)}</div>\n' if title else ""
     return top + (f'<p id="summary">{html.escape(summary)}</p>\n' if summary else "")
+
+
+def walk(tokens):
+    for tok in tokens:
+        yield tok
+        if tok.children:
+            yield from walk(tok.children)
+
+
+def local_target(href, page):
+    """The repo path and #fragment a relative link points at, or None if it's not local."""
+    parts = urlsplit(href)
+    if parts.scheme or parts.netloc or not parts.path:
+        return None
+    path = posixpath.normpath(posixpath.join(posixpath.dirname(page), unquote(parts.path)))
+    return path, ("#" + parts.fragment if parts.fragment else "")
+
+
+class Site:
+    def __init__(self, out, links):
+        self.out = out
+        self.short = {page: name for name, (page, *_) in links.items()}
+        self.extra = set()  # pages without a short link that a handout links to
+        self.errors = []
+
+    def url_of(self, path):
+        """Where a repo file ends up on the site, from the site's top folder."""
+        if path in self.short:
+            return self.short[path] + "/"
+        if path in self.extra:
+            return f"{EXTRA}/{path[:-3]}.html"
+        return f"{EXTRA}/{path}"  # a picture
+
+    def linked_pages(self, page):
+        """The .md files a page links to."""
+        tokens = MD.parse((REPO / page).read_text(encoding="utf-8"))
+        for tok in walk(tokens):
+            target = tok.attrGet("href") if tok.type == "link_open" else None
+            local = target and local_target(target, page)
+            if local and local[0].endswith(".md") and (REPO / local[0]).is_file():
+                yield local[0]
+
+    def render(self, page, out_file, title=""):
+        here = posixpath.dirname(out_file.relative_to(self.out).as_posix())
+        tokens = MD.parse((REPO / page).read_text(encoding="utf-8"))
+        for tok in walk(tokens):
+            if tok.type == "link_open":
+                tok.attrSet("href", self.fix(tok.attrGet("href") or "", page, here))
+                if not tok.attrGet("href").startswith("#"):
+                    tok.attrSet("target", "_blank")
+                    tok.attrSet("rel", "noopener")
+            elif tok.type == "image":
+                tok.attrSet("src", self.fix(tok.attrGet("src") or "", page, here))
+        for i, tok in enumerate(tokens):  # no title given: the first heading, for the browser tab
+            if not title and tok.type == "heading_open":
+                title = tokens[i + 1].content
+        title = title or page
+        out_file.parent.mkdir(parents=True, exist_ok=True)
+        out_file.write_text(HANDOUT.format(title=html.escape(title), body=MD.renderer.render(
+            tokens, MD.options, {}), github=html.escape(BLOB + quote(page), quote=True)),
+            encoding="utf-8")
+
+    def fix(self, href, page, here):
+        """Point a link or picture somewhere that works on the site."""
+        if href.startswith("http://mtg101.github.io/"):
+            return "https://" + href[len("http://"):]  # a short link typed without https://
+        local = local_target(href, page)
+        if local is None:
+            return href  # another website, or a #heading on this page
+        path, fragment = local
+        file = REPO / path
+        if not file.exists():
+            self.errors.append(f"{page} links to {href!r}, which doesn't exist")
+            return href
+        if file.is_dir():
+            return TREE + quote(path)
+        if path in self.short or path in self.extra:
+            pass
+        elif file.suffix.lower() in SERVED:
+            copy = self.out / EXTRA / path
+            copy.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(file, copy)
+        else:
+            return BLOB + quote(path) + fragment  # helpers' pages, code: on GitHub
+        url = self.url_of(path)
+        rel = posixpath.relpath(url, here or ".") + ("/" if url.endswith("/") else "")
+        return quote(rel) + fragment
 
 
 def main():
@@ -116,16 +270,22 @@ def main():
     if not links:
         sys.exit("SHORT_LINKS.md has no links in its table")
     out.mkdir(parents=True, exist_ok=True)
-    (out / "index.html").write_text(page("Catford Coding Club", HOME), encoding="utf-8")
+    site = Site(out, links)
+    for page, *_ in links.values():
+        site.extra.update(p for p in site.linked_pages(page) if p not in site.short)
+    (out / "index.html").write_text(redirect("Catford Coding Club", HOME), encoding="utf-8")
     for name, (path, course, title, summary) in links.items():
-        (out / name).mkdir(exist_ok=True)
-        url = BLOB + quote(path)
-        (out / name / "index.html").write_text(page(title or path, url), encoding="utf-8")
+        site.render(path, out / name / "index.html", title)
         (out / name / "tv").mkdir(exist_ok=True)
         (out / name / "tv" / "index.html").write_text(
             TV_PAGE.format(link=html.escape(SHORT + name), top=tv_top(course, title, summary)),
             encoding="utf-8")
-        print(f"{name} -> {url}")
+        print(f"{name} -> {path}")
+    for path in sorted(site.extra):
+        site.render(path, out / EXTRA / (path[:-3] + ".html"))
+        print(f"{EXTRA}/{path[:-3]}.html (linked from a handout)")
+    if site.errors:
+        sys.exit("Broken links:\n- " + "\n- ".join(site.errors))
 
 
 if __name__ == "__main__":

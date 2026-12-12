@@ -1,0 +1,3 @@
+# For build_short_links.py: turning the handouts from Markdown into web pages.
+markdown-it-py[linkify]==4.3.0
+mdit-py-plugins==0.7.0
