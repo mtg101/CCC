@@ -5,7 +5,7 @@ The [BBC micro:bit](https://microbit.org/) is a tiny computer with an LED screen
 
 Three 6-week courses, one after the other:
 
-1. **[micro:bits: Blocks to Python](1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)**: the intro. Three weeks of Blocks (a tour of the sensors, games, radio between pairs, a fruit piano and a light strip on crocodile clips), then the switch to Python: blocks are Python too, why programmers type, and real MicroPython that makes the micro:bit talk and sing. Needs micro:bits, plus light strips and crocodile clips ([kit list](1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md), about £108 to buy).
+1. **[micro:bits: Blocks to Python](1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)**: the intro. Three weeks of Blocks (a tour of the sensors, games, radio between pairs, a fruit piano and a light strip on crocodile clips), then the switch to Python: blocks are Python too, why programmers type, and real MicroPython that makes the micro:bit talk and sing. Needs micro:bits, plus light strips and crocodile clips ([kit list](1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md), about £109 to buy, plus about £4 of fruit each run).
 2. **[micro:bits: Python Inventors](2%20-%20Microbits%20-%20Python%20Inventors/README.md)**: real circuits on a breadboard (LEDs, a button, a knob, a distance sensor, a screen), coded in Python, ending with an alarm and a gadget each pair invents. Its kit is about £240.
 3. **[micro:bits: Python Robotics](3%20-%20Microbits%20-%20Python%20Robotics/README.md)**: a placeholder, not a course yet. Robot buggies that drive, follow lines and see walls. Waiting on the cost of the robots.
 

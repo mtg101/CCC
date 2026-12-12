@@ -32,7 +32,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 ## From Blocks to Python's kit
 | Item | Per pair | Notes |
 |---|---|---|
-| Light strip piece (about 10 lights) with its strip-to-wire clip and 3 wires | 1 | Week 5's alarm, and Week 6's gadgets. The clip's wires push straight into the breadboard. See [Blocks to Python's KIT.md](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md). |
+| Light strip piece (about 10 lights) with its pre-wired strip clip and jumper wires | 1 | Week 5's alarm, and Week 6's gadgets. The jumper wires in the clip's sockets push straight into the breadboard (to test). See [Blocks to Python's KIT.md](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md). |
 
 ## Helper prep
 - **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Use the spare male headers. Check every LED lights, and every button clicks.

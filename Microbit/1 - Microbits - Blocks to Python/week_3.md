@@ -56,7 +56,7 @@ Try your code in the simulator first, then:
 3. Watch the light on the back flash. Now your code is on the real micro:bit!
 4. Changed your code? Download it again.
 
-At the end, unclip everything and put the strip, clips and fruit back where a helper says.
+At the end, unclip everything and put the strip, clips and fruit back where a helper says. Don't eat the fruit: it's had crocodile clips in it!
 
 ---
 

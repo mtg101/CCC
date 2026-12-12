@@ -6,7 +6,7 @@ Update this when something moves on. Take things off once they're done (git hist
 ## Focus: done by the end of 2026
 This has to be ready to run by **31 December 2026**. Everything else is on hold until it is.
 
-- **[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)**: Russell reviews the new plan and handouts, check the cupboard, then **order the kit**: 3 more micro:bits (£54), and the light strips and crocodile leads for Weeks 3 and 6 (about £54), about £108 in all. Order early: Christmas post is slow.
+- **[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)**: Russell reviews the new plan and handouts, check the cupboard, then **order the kit**: 3 more micro:bits (£54), and the light strips, pre-wired strip clips, jumper wires and crocodile leads for Weeks 3 and 6 (about £50), about £109 in all with postage, plus about £4 of fruit (see the [BOM's total](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md#total-cost)). Order early: Christmas post is slow.
 
 Done: the first pass of the [Intro Scratch Course](#intro-scratch-course) (December 2026).
 
@@ -65,7 +65,7 @@ Written: [christmas_lights.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Py
 
 To do:
 - [ ] Test the blocks and the Python / MicroPython samples on a real WS2812 strip (our micro:bits are all V2).
-- [ ] Test one ~10-light piece: does it run from the micro:bit's 3V at brightness 40 or less? How do the crocodile clips connect best: to the strip clip's wires, or straight to the strip's pads? Then check the in-class wiring in christmas_lights.md matches.
+- [ ] Test one ~10-light piece: does it run from the micro:bit's 3V at brightness 40 or less? Do the pre-wired strip clips snap on firmly, and do the crocodile clips grip the jumper pins in their sockets? Then check the in-class wiring in christmas_lights.md matches.
 - [ ] Does a short piece need a resistor in the data line? christmas_lights.md says it's optional (330 Ω). Blocks to Python doesn't buy the resistor kit, so test a piece without one.
 - [ ] Mention it to students in the last class before the holidays.
 
@@ -86,7 +86,7 @@ To do:
   - Week 4: **one OLED screen** with hammer headers on pins 19 and 20: does the **SSD1306_OLED** extension work with it, in Python? How long does wiring take? The screen's pin order. Questions also in the [OLED notes](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/oled_sessions_notes.md).
   - Check the names: `AnalogPin` for pins 13 to 15, `sonar.ping`, the `OLED` names, `//` and `str()`.
 - [ ] Check the hammer headers fit the 5609's pin 19 and 20 holes, and how many boards one header does.
-- [ ] **Week 5 (new, untested):** does the strip clip's wires grip in the breadboard holes, and does the wiring in [the diagram](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/diagrams/strip_distance.png) work (the strip and distance sensor both on 3V)? Do the **neopixel** and **sonar** extensions work together in Python? Does `sonar.ping` give 0 with no echo (the handout says so)? Does `range` with a negative number do nothing? `input.on_logo_event`, `global`, a function with `return` and nothing after it, and string `==` in MakeCode Python. Does the siren flicker the strip?
+- [ ] **Week 5 (new, untested):** do the jumper pins in the strip clip's sockets stay put in the breadboard, and does the wiring in [the diagram](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/diagrams/strip_distance.png) work (the strip and distance sensor both on 3V)? Do the **neopixel** and **sonar** extensions work together in Python? Does `sonar.ping` give 0 with no echo (the handout says so)? Does `range` with a negative number do nothing? `input.on_logo_event`, `global`, a function with `return` and nothing after it, and string `==` in MakeCode Python. Does the siren flicker the strip?
 - [ ] **Week 6 (new, untested):** the pin table, especially the distance sensor moved to pins 12 and 16, and all three extensions in one project. Try two or three of the gadget ideas end to end, to check they fit an hour.
 - [ ] Time each week: Week 1 has the breadboard intro, blink, traffic lights and a crossing; is that too much?
 - [ ] **Add a PIR motion sensor?** (Looked at MakeCode's extension list for more cheap parts, 12 December 2026.) A PIR spots people moving, which the micro:bit can't. It needs no extension: it's a plain digital read on one pin. Find one that runs at 3 V with its pins already fitted (the small AM312 runs at 3 V; the common HC-SR501 wants 5 V). Buy one to try on the 5609, then decide where it goes, add it to the BOM, and draw its wiring.

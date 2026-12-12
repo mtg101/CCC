@@ -6,7 +6,7 @@ A 6-week course. Students make a tiny real computer do what they tell it: its li
 - Student page (share this one): [students.md](students.md)
 - Each week's handout: [1: Hello micro:bit](week_1.md) · [2: Make a Game](week_2.md) · [3: Radio and Clips](week_3.md) · [4: Blocks Are Python Too](week_4.md) · [5: Why Type?](week_5.md) · [6: Real Python](week_6.md). Short links mtg101.github.io/CCC/mb-btp-1 to mb-btp-6; add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
-- Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
+- Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md), **about £109 in all**, plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 3 and 6, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 - MakeCode: https://makecode.microbit.org/ · MicroPython editor (Week 6): https://python.microbit.org/
