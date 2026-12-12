@@ -1,9 +1,9 @@
 # What's in the cupboard
-Kit the club already owns, and what each lot is for, plus what we borrow from the school. Check here before buying anything, and update it after a count. What each course still needs to buy is in that course's BOM (for example [micro:bit 1's](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)).
+Kit the club already owns, and what each lot is for, plus what we borrow from the school. Check here before buying anything, and update it after a count. What each course still needs to buy is in that course's BOM (for example [micro:bits: Blocks to Python's](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)).
 
 ## micro:bits: 11 (counted 12 December 2026)
 All **V2** (speaker, microphone and touch logo). Each one comes with its own **USB cable**, **battery pack** and **batteries**.
-- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more are on micro:bit 1's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md): update this count when they arrive.
+- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more are on Blocks to Python's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md): update this count when they arrive.
 - Still to check: that every cable is a **data** cable, not charge-only.
 
 ## Raspberry Pi Pico kits: 10 (counted 12 December 2026)
@@ -29,7 +29,7 @@ Cheap ones. Still to check: how many, and how they plug in (a headphone jack or 
 Including Settlers of Catan. Still to list the rest.
 
 ## Still to check
-There's probably more in the cupboard: list it here as it turns up.
+There's probably more in the cupboard: list it here as it turns up. Especially **crocodile clip leads**: Blocks to Python needs about 50 (see its [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)).
 
 ## To buy for the club
 - **USB-C laptop chargers: 2 or 3.** The school's laptops charge in their trolley, which can't come to the tables, so a laptop that runs low in class has nowhere to plug in. We don't need one per student, just a couple per class. Before buying, check:

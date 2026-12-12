@@ -1,71 +1,72 @@
 # micro:bit Cheat Sheet
-The same instructions written as blocks, MakeCode Python and JavaScript. If something here looks different from your editor, trust the editor!
+The same instructions as blocks and as MakeCode Python (Weeks 4 and 5), then MakeCode Python and MicroPython side by side (Week 6). If something here looks different from your editor, trust the editor!
 
 Can't remember something? Drag the block into your code and see what it writes.
 
 ## Showing things
-| Block | Python | JavaScript |
-|---|---|---|
-| show string "Hi" | `basic.show_string("Hi")` | `basic.showString("Hi")` |
-| show number 5 | `basic.show_number(5)` | `basic.showNumber(5)` |
-| show icon (heart) | `basic.show_icon(IconNames.HEART)` | `basic.showIcon(IconNames.Heart)` |
-| clear screen | `basic.clear_screen()` | `basic.clearScreen()` |
-| plot x 2 y 2 | `led.plot(2, 2)` | `led.plot(2, 2)` |
-| unplot x 2 y 2 | `led.unplot(2, 2)` | `led.unplot(2, 2)` |
-| pause 1000 ms | `basic.pause(1000)` | `basic.pause(1000)` |
+| Block | Python |
+|---|---|
+| show string "Hi" | `basic.show_string("Hi")` |
+| show number 5 | `basic.show_number(5)` |
+| show icon (heart) | `basic.show_icon(IconNames.HEART)` |
+| clear screen | `basic.clear_screen()` |
+| plot x 2 y 2 | `led.plot(2, 2)` |
+| unplot x 2 y 2 | `led.unplot(2, 2)` |
+| pause 1000 ms | `basic.pause(1000)` |
 
 ## Events (when something happens)
-| Block | Python | JavaScript |
-|---|---|---|
-| on start | just write it at the top, no indent | same as Python |
-| forever | `def on_forever():`<br>`    ...`<br>`basic.forever(on_forever)` | `basic.forever(function () {`<br>`    ...`<br>`})` |
-| on button A pressed | `def on_button_pressed_a():`<br>`    ...`<br>`input.on_button_pressed(Button.A, on_button_pressed_a)` | `input.onButtonPressed(Button.A, function () {`<br>`    ...`<br>`})` |
-| on shake | `def on_gesture_shake():`<br>`    ...`<br>`input.on_gesture(Gesture.SHAKE, on_gesture_shake)` | `input.onGesture(Gesture.Shake, function () {`<br>`    ...`<br>`})` |
+| Block | Python |
+|---|---|
+| on start | just write it at the top, no indent |
+| forever | `def on_forever():`<br>`    ...`<br>`basic.forever(on_forever)` |
+| on button A pressed | `def on_button_pressed_a():`<br>`    ...`<br>`input.on_button_pressed(Button.A, on_button_pressed_a)` |
+| on shake | `def on_gesture_shake():`<br>`    ...`<br>`input.on_gesture(Gesture.SHAKE, on_gesture_shake)` |
 
 ## Sensors and maths
-| Block | Python | JavaScript |
-|---|---|---|
-| pick random 1 to 6 | `randint(1, 6)` | `randint(1, 6)` |
-| temperature (°C) | `input.temperature()` | `input.temperature()` |
-| light level | `input.light_level()` | `input.lightLevel()` |
-| running time (ms) | `input.running_time()` | `input.runningTime()` |
+| Block | Python |
+|---|---|
+| pick random 1 to 6 | `randint(1, 6)` |
+| temperature (°C) | `input.temperature()` |
+| light level | `input.light_level()` |
+| running time (ms) | `input.running_time()` |
 
 ## Variables, decisions and loops
-| Block | Python | JavaScript |
-|---|---|---|
-| set score to 0 | `score = 0` | `let score = 0` |
-| change score by 1 | `score += 1` | `score += 1` |
-| if ... else | `if score > 5:`<br>`    ...`<br>`else:`<br>`    ...` | `if (score > 5) {`<br>`    ...`<br>`} else {`<br>`    ...`<br>`}` |
-| else if | `elif score > 2:` | `} else if (score > 2) {` |
-| = (compare) | `==` | `==` |
-| repeat 4 times | `for index in range(4):` | `for (let index = 0; index < 4; index++) {` |
-| list | `notes = [262, 294, 330]` | `let notes = [262, 294, 330]` |
-| for each value in list | `for note in notes:` | `for (let note of notes) {` |
+| Block | Python |
+|---|---|
+| set score to 0 | `score = 0` |
+| change score by 1 | `score += 1` |
+| if ... else | `if score > 5:`<br>`    ...`<br>`else:`<br>`    ...` |
+| else if | `elif score > 2:` |
+| = (compare) | `==` |
+| repeat 4 times | `for index in range(4):` |
+| list | `notes = [262, 294, 330]` |
+| for each value in list | `for note in notes:` |
 
 Changing a variable inside a Python `def`? Put `global score` as the first line inside it.
 
 ## Sound and pins
-| Block | Python | JavaScript |
-|---|---|---|
-| play tone 262 Hz for 300 ms | `music.play_tone(262, 300)` | `music.playTone(262, 300)` |
-| digital write pin P0 to 1 | `pins.digital_write_pin(DigitalPin.P0, 1)` | `pins.digitalWritePin(DigitalPin.P0, 1)` |
+| Block | Python |
+|---|---|
+| play tone 262 Hz for 300 ms | `music.play_tone(262, 300)` |
+| digital write pin P0 to 1 | `pins.digital_write_pin(DigitalPin.P0, 1)` |
+| on pin P1 pressed (the fruit piano) | `def on_pin_pressed_p1():`<br>`    ...`<br>`input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)` |
+| on logo pressed | `def on_logo_pressed():`<br>`    ...`<br>`input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)` |
 
 ## Radio
-| Block | Python | JavaScript |
-|---|---|---|
-| radio set group 7 | `radio.set_group(7)` | `radio.setGroup(7)` |
-| radio send string "hi" | `radio.send_string("hi")` | `radio.sendString("hi")` |
-| radio send number 3 | `radio.send_number(3)` | `radio.sendNumber(3)` |
-| on radio received receivedString | `def on_received_string(receivedString):`<br>`    ...`<br>`radio.on_received_string(on_received_string)` | `radio.onReceivedString(function (receivedString) {`<br>`    ...`<br>`})` |
+| Block | Python |
+|---|---|
+| radio set group 7 | `radio.set_group(7)` |
+| radio send string "hi" | `radio.send_string("hi")` |
+| radio send number 3 | `radio.send_number(3)` |
+| on radio received receivedString | `def on_received_string(receivedString):`<br>`    ...`<br>`radio.on_received_string(on_received_string)` |
 
 ## Spot the difference
 - **Python** uses `snake_case` names, a `:` at the end of lines that start a block, and **indenting** to show what's inside
-- **JavaScript** uses `camelCase` names and `{ curly brackets }` to show what's inside. Indenting is just to make it easy for humans to read
-- Both are case sensitive: `Button.A` works, `button.a` doesn't
+- Python is case sensitive: `Button.A` works, `button.a` doesn't
 
 ---
 
-# MicroPython (week 6, python.microbit.org)
+# MicroPython (Week 6, python.microbit.org)
 Same ideas, different names. Always start with `from microbit import *`.
 
 | What | MakeCode Python | MicroPython |

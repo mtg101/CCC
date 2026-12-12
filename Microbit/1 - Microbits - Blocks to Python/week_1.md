@@ -9,7 +9,7 @@ How every class works, and how to ask for help: [the course page](students.md).
 A micro:bit is a tiny real computer, with lights, buttons, sensors, a speaker and a radio. Today: a tour of everything it can do. Go at your own speed, and skip anything you've done before.
 
 ### Been here before?
-Done the micro:bit taster already? Skip to [Invent a machine](#invent-a-machine).
+Done a micro:bit class with us before? Skip to [Invent a machine](#invent-a-machine).
 
 ### Getting started (a helper will show you)
 - **MakeCode** is where you write the code. It works like Scratch: find a block, drag it in. A tutorial's instructions are at the top: click **Next** to go on.

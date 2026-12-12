@@ -31,7 +31,7 @@ For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-
 
 Every page has the full wiring diagram for its own circuits.
 
-**Why it's built like this:** Blocks to Python already did radio and MicroPython, so this course doesn't repeat them. Each week adds one new part and one new Python idea, and the class moves fast (students raced through the micro:bit taster). The last two weeks pull it together: Week 5 combines two parts into something real, and Week 6 is the students' own design.
+**Why it's built like this:** Blocks to Python already did radio and MicroPython, so this course doesn't repeat them. Each week adds one new part and one new Python idea, and the class moves fast (students raced through the tutorials in the one-off micro:bit class we ran in December 2026). The last two weeks pull it together: Week 5 combines two parts into something real, and Week 6 is the students' own design.
 
 ## Which Python
 - **MakeCode Python, all six weeks.** It has a simulator, and its extensions (**sonar** for the distance sensor, **SSD1306_OLED** for the screen, **neopixel** for the strip) work in Python. Anyone stuck can flip to **Blocks** to see their code as blocks.

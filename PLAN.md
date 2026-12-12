@@ -17,7 +17,7 @@ Parked until then: micro:bit 2 and 3, everything in [Other Courses](Other%20Cour
 |---|---|---|
 | [Scratch 2026-11](Scratch%202026-11/README.md) | Ran in November 2026 | Done. Its [learnings](Scratch%202026-11/learnings.md) feed every other course. |
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | First pass done (December 2026): guides, 19-lesson library, example course | Iterate when feedback comes in from the club |
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Restructured (12 December 2026) after the Class 5 taster: three weeks of Blocks, then three of Python, with a handout and short link per week. Code and tutorials not yet tested. Kit not bought | Russell reviews it, then order the [kit](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md) |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Restructured (12 December 2026) after the one-off micro:bit class (Class 5 of Scratch 2026-11): three weeks of Blocks, then three of Python, with a handout and short link per week. Code and tutorials not yet tested. Kit not bought | Russell reviews it, then order the [kit](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md) |
 | [Festive lights](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/christmas_lights.md) | Written as an at-home project; also the light strip in Weeks 3 and 6 | Buy one strip and test a short piece clipped to a micro:bit |
 | [micro:bit 2: Python Inventors](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md) | Replanned first draft (12 December 2026): 6 weeks of breadboard circuits in MakeCode Python, ending with an alarm and an invent-your-own gadget, with a handout and short link per week. Kit about £240 | Build each week's circuit on Russell's 5609 with a test kit (see its to-dos) |
 | [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Placeholder only | Compare robot buggies and their prices |
@@ -36,14 +36,14 @@ To do:
 ## micro:bit 1: Blocks to Python
 Written (12 December 2026): [README.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (for helpers), [students.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/students.md) and a handout per week ([week_1.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_1.md) to week_6.md, short links mb-btp-1 to mb-btp-6), the [cheat sheet](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/cheatsheet.md), [KIT.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md) and a draft [BOM.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md).
 
-**Restructured after the Class 5 taster (12 December 2026).** Students loved it and sailed through a whole handout of tutorials in an hour, beginners too, so the old 6 weeks of Blocks were far too slow (see [learnings.md](Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it)). Decided that day, with the helpers:
+**Restructured after the one-off micro:bit class (12 December 2026, Class 5 of Scratch 2026-11).** Students loved it and sailed through a whole handout of tutorials in an hour, beginners too, so the old 6 weeks of Blocks were far too slow (see [learnings.md](Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it)). Decided that day, with the helpers:
 - **The micro:bit courses are now three, all ending in Python:** 1. Blocks to Python (this one), 2. Python Inventors, 3. Python Robotics. The old Blocks course and old Blocks to Python are merged into this one; the old micro:bit Inventors (breadboard in Blocks) is gone, its kit and diagrams now Python Inventors'. Folders `N - Microbits - X`, titles "micro:bits: X". Short links `mb-btp-*` (this course) and `mb-inv-*` (Python Inventors); none of the old ones had been used in class.
 - **Weeks 1 to 3 in Blocks:** a tour of the sensors, games, then radio with a fruit piano and light strip on crocodile clips. **Weeks 4 to 6 move to Python:** blocks are Python too; "why type?" (the same jobs both ways); then real MicroPython (speech, music, the strips, radio). It doesn't go deep: the club's Python course (algorithms and data structures, another teacher's) does that.
 - **Kit, yes:** the Club Manager has agreed Russell can buy kit for the courses, so light strips and crocodile clips (and fruit) here, and the breadboard kit for Python Inventors. No no-kit versions of any lesson.
 - **Pairs** in Weeks 3 and 5 (and some of 6): the paired Scratch class worked well, and radio needs two.
-- **Week 1 demos:** the Techno:bit band and Russell's breadboard with the OLED and strips (they got students excited in the taster). Techno:bit also opens Week 4 and comes back in Week 6.
-- **Standalone:** many of the first class will have done the taster, but it must also run for new students. Week 1 has a "Been here before?" jump.
-- **No headphones**, ever: students get told to be quiet far too often.
+- **Week 1 demos:** the Techno:bit band and Russell's breadboard with the OLED and strips (they got students excited in the one-off class). Techno:bit also opens Week 4 and comes back in Week 6.
+- **Standalone:** many of the first class will have done the one-off class, but it must also run for new students. Week 1 has a "Been here before?" jump.
+- **No headphones** in this course's lessons: students get told to be quiet far too often.
 
 To do, in this order:
 - [ ] **Russell reviews the new course:** README, students page, all six handouts, KIT and BOM.
@@ -98,7 +98,7 @@ A placeholder ([README.md](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/RE
 
 To do (not before Blocks to Python is done):
 - [ ] Compare robot buggies (Kitronik :MOVE Motor, 4tronix Bit:Bot, DFRobot Maqueen, Elecfreaks Cutebot): price per robot and per class, sensors, batteries, toughness, Python support.
-- [ ] Take the numbers to the Club Manager about funding.
+- [ ] Take the numbers to the Club Manager about funding. Not discussed yet (12 December 2026): the kit agreement covers the first two micro:bit courses, not robots. One robot for a whole-class project might be an easy first ask.
 
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
@@ -121,4 +121,4 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
 ## All courses
 - [ ] **Buy 2 or 3 USB-C laptop chargers** for the club (see [CUPBOARD.md](CUPBOARD.md#to-buy-for-the-club)): a laptop that runs low in class can't go back in the school's charging trolley. Every course's laptop set-up now says to check the batteries and put the chargers out.
 - [ ] **Russell reviews every course Claude helped write, before it runs:** read each page as a student and as a helper, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: micro:bit 1 (Blocks to Python, restructured), micro:bit 2 (Python Inventors), and each new course as it's written.
-- **Handouts as real web pages: yes (decided 12 December 2026,** changing the "not for now" of 9 December). In the Class 5 micro:bit taster, clicking a tutorial on a handout's GitHub page took students away from their list of tutorials, and Markdown on GitHub can't open links in a new tab. So the short links now show each handout as a web page, built from the Markdown by the short-links workflow: every link opens in a new tab, and leaving the page asks "are you sure?". The Markdown is still what we edit (see [SHORT_LINKS.md](SHORT_LINKS.md)).
+- **Handouts as real web pages: yes (decided 12 December 2026,** changing the "not for now" of 9 December). In the one-off micro:bit class (Class 5 of Scratch 2026-11), clicking a tutorial on a handout's GitHub page took students away from their list of tutorials, and Markdown on GitHub can't open links in a new tab. So the short links now show each handout as a web page, built from the Markdown by the short-links workflow: every link opens in a new tab, and leaving the page asks "are you sure?". The Markdown is still what we edit (see [SHORT_LINKS.md](SHORT_LINKS.md)).
