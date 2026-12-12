@@ -4,7 +4,7 @@
 CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age kids in London, UK.
 
 - Each course is **6 weeks** of **1-hour sessions on Saturday mornings**.
-- This repo is Russell's planning ground, and it's also shared with helpers and students so they can find links, guides and handouts. Write with both audiences in mind.
+- This repo is Kuro's planning ground, and it's also shared with helpers and students so they can find links, guides and handouts. Write with both audiences in mind.
 - Everything is Markdown, read on GitHub.
 
 ## Folder layout
@@ -21,7 +21,7 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
   - `3 - Microbits - Python Robotics/`: a placeholder README for the robotics idea, waiting on the cost of robot buggies. No handouts or short links until it's planned (they'll be `mb-bot-*`).
 - `.claude/skills/scratch-checkpoints/`: Claude Code skill that builds tested per-step .sb3 checkpoint files for Raspberry Pi Foundation Scratch tutorials (starter projects that skip a gotcha, catch-up files). Shared here so other teachers can use it; documented for them in `Intro Scratch Course/starter_projects.md`. `node_modules` is not committed: run `npm install` and `npx playwright-core install chromium` in the folder first. Its `tests/test_fetch.py` checks courses still download, and `tests/test_build.py` builds and plays the two worked examples end to end. Both run on GitHub once a week and on any push that changes the skill (see `TESTS.md`).
 - `Other Courses/`: ideas, not yet courses.
-  - `IDEAS.md`: ideas for future courses, split into Russell's own ideas and other suggestions.
+  - `IDEAS.md`: ideas for future courses, split into Kuro's own ideas and other suggestions.
   - `Science Ninja Team Gatchaman/`, `Butlerian Jihad/`: concept notes for group-project and offline/mesh-network sessions. `Butlerian Jihad/classes.md` has two drop-in classes for when the internet's down. They move up to the top level if they become real courses.
 
 ## Conventions
@@ -35,12 +35,12 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 - **Kit gets bought (agreed with the Club Manager, December 2026):** each course's kit is on its BOM and bought before the course runs, so lessons assume the kit is there. No no-kit versions of lessons, and no courses held back waiting on kit.
 - **No "press as fast as you can" games** (reaction timers, who-presses-first buzzers): excited students bash the buttons and break them, on the micro:bit or the breadboard.
 - **Breadboard courses wire up something new:** don't add a part the micro:bit already has (a light or temperature sensor, a speaker). Distance sensors, knobs, screens and so on.
-- **No soldering, ever.** Russell can't solder, and students never use hot soldering irons. Every part must push in, clip on or plug in. Header pins must come already fitted, or be hammer headers (tapped in, no solder).
+- **No soldering, ever.** Kuro can't solder, and students never use hot soldering irons. Every part must push in, clip on or plug in. Header pins must come already fitted, or be hammer headers (tapped in, no solder).
 - Folders named with a date (like `Scratch 2026-11`) are courses that actually ran.
-- **New course folders:** create one once Russell has agreed the course and its name. If he's already made a folder for it (sometimes empty, so it won't show up on GitHub until it holds a file), put the material inside that rather than making another.
+- **New course folders:** create one once Kuro has agreed the course and its name. If he's already made a folder for it (sometimes empty, so it won't show up on GitHub until it holds a file), put the material inside that rather than making another.
 
-## How Russell works
-- Make changes as **local edits** in this folder. Russell reviews them in VS Code.
+## How Kuro works
+- Make changes as **local edits** in this folder. Kuro reviews them in VS Code.
 - **Commit and push only when he asks.** Don't open pull requests unless he asks.
 - **Keep the docs consistent as you go.** When something changes (a decision, a price, kit, a week's content), update every page that repeats it in the same change: the course's README, KIT, BOM and handouts, PLAN, CUPBOARD, SHORT_LINKS, the top-level README and this file. Search the repo for the old wording before calling it done. In PLAN, take things off once they're done.
 

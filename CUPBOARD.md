@@ -37,7 +37,7 @@ There's probably more in the cupboard: list it here as it turns up. Especially *
   - whether there's a wall socket near the tables, or we need an extension lead too.
 
 ## Wish list
-- **Ticket to Ride** (Russell's view: the cupboard's missing it).
+- **Ticket to Ride** (Kuro's view: the cupboard's missing it).
 
 ## Borrowed from the school: touchscreen laptops
 Not ours: the school lets us use them. **Their screens are tiny**, so Scratch and MakeCode don't quite fit: students have to scroll to see things like the full instructions in a MakeCode tutorial, or Scratch's **Choose a Sprite** button (bottom right). Tips for helpers are in the [Scratch assistant's guide](Intro%20Scratch%20Course/assistant_guide.md#common-bugs-to-check-first) and the [micro:bit helpers' checklist](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md#its-not-working-checklist).
