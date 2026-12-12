@@ -42,6 +42,8 @@ The easiest and safest way, and what we do at club. The micro:bit's **3V** pin p
 
 ![Wiring diagram: crocodile clips from micro:bit pin 0 to the strip's DIN, from 3V to the strip's 5V, and from GND to the strip's GND.](diagrams/xmas_microbit_power.png)
 
+**At club**, your piece has **8 lights** and a cable with coloured pins: **pin 0** to **yellow** (that's DIN), **3V** to **red** (5V), **GND** to **black** (GND). The white one isn't used.
+
 If the micro:bit keeps restarting, or acts strangely when the lights come on, the lights want more power than it can give: fewer lights, lower brightness, or a 5 V supply.
 
 ### A strip with a USB plug

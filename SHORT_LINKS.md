@@ -25,6 +25,8 @@ Never change or reuse a short name once it's been used in class: someone might h
 
 **Every real course has them.** Each week's student handout gets a short link, a TV page and a row here (with the week's title and summary), and the link at the top of the handout. A course with one handout for the whole course (like the Intro Scratch Course) gets one short link for the course, with the course's name and summary. Ideas in [Other Courses](Other%20Courses/IDEAS.md) don't need them until they become real courses.
 
+**Pages for helpers** can have one too, to send round (on WhatsApp, say): like **mb-btp** (Blocks to Python's README) and **mb-btp-bom** (its shopping list). Name them after the course's short links.
+
 | Short name | Page | Course | Title | Summary |
 |---|---|---|---|---|
 | nov26-1 | Scratch 2026-11/class_1_handout.md | Introduction to Block Code | Class 1: Drum Star | Make a clicker game about playing drums, and learn how to make computers do what we really want them to do! |
