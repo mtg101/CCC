@@ -1,6 +1,8 @@
 # micro:bits: Blocks to Python
 ![Under construction](../under_construction.svg)
 
+**Short link to this page: [mtg101.github.io/CCC/mb-btp](https://mtg101.github.io/CCC/mb-btp)** ([TV version](https://mtg101.github.io/CCC/mb-btp/tv))
+
 A 6-week course. Students make a tiny real computer do what they tell it: its lights, buttons and sensors, games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython, making the micro:bit talk and sing.
 
 ## The six weeks
@@ -19,7 +21,7 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
-- Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md), **about £125 in all**, plus about £4 of fruit each time it runs
+- Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £125 in all, ordered 13 December 2026**, plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 3 and 6, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 - MakeCode: https://makecode.microbit.org/ · MicroPython editor (Week 6): https://python.microbit.org/

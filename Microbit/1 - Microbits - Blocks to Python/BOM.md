@@ -1,10 +1,11 @@
 # Shopping list (BOM): micro:bits: Blocks to Python
-> **DRAFT.** Check prices and the cupboard before ordering (see [PLAN.md](../../PLAN.md)).
+
+**Short link to this page: [mtg101.github.io/CCC/mb-btp-bom](https://mtg101.github.io/CCC/mb-btp-bom)** ([TV version](https://mtg101.github.io/CCC/mb-btp-bom/tv))
+
+> **Ordered on 13 December 2026**, from Kitronik and The Pi Hut. This page is what we bought and why, for the next time we run the course.
 
 ## Total cost
-**About £125 to buy once, plus about £4 of fruit each time the course runs.**
-
-**Order The Pi Hut's part now:** only 11 of the strips were left on 13 December 2026, and their Christmas cut-off is Monday 21 December. **Order Kitronik's before 24 December:** Kitronik closes on the afternoon of 24 December and reopens on 4 January 2027.
+**About £125, bought once, plus about £4 of fruit each time the course runs.**
 
 | Where from | What | Cost |
 |---|---|---|
@@ -25,7 +26,7 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 - **Not counted: the club's 10 Pico kits.** They stay whole, in case we run a Pico course (see [CUPBOARD.md](../../CUPBOARD.md)). Nothing on this list is left off because of them.
 - A class of **12** (the most safeguarding allows). The strips, cables and fruit are for **pairs**: 6 pairs + 1 spare set = **7 sets**.
 - **Already in the cupboard, not on this list:** 11 micro:bits, all V2, each with a USB cable, battery pack and batteries (counted 12 December 2026, see [CUPBOARD.md](../../CUPBOARD.md)). All 11 cables are data cables (checked 13 December 2026).
-- Prices are **inc VAT**. Check before ordering.
+- Prices are **inc VAT**, as ordered on 13 December 2026.
 
 ## 3 more micro:bits
 One micro:bit per student, for 12 students, plus **2 spares**: one for a helper's demo, and one to cover a broken one or one that accidentally goes home with a student. That's 14, and we have 11.
@@ -54,12 +55,9 @@ Weeks 3 and 6 are **pair** weeks: each pair shares one light strip piece and one
 
 **Fruit:** buy it the day before Week 3, so it's fresh and firm. Students mustn't eat it afterwards: it's had crocodile clips in it, and been handled by the whole class (and ask the Club Manager about allergies first). Take it home, or compost it.
 
-## Check before ordering
-- [ ] Cupboard count done. micro:bits, battery packs and cables: done (11 of each). Still to count: crocodile clips.
-- [ ] When the strips arrive, test one before cutting all 7: which end is the **input** (the arrows on the strip point away from it), the Grove cable fits its plug, the wire colours (yellow data, red power, black GND), the crocodile clips grip the cable's pins, the cut marks show through the coating, and an 8-light piece runs from the micro:bit's own power at brightness 40 or less.
-- [ ] Prices still right, and postage included: done for both (13 December 2026).
-- [ ] **Order The Pi Hut's part now** (11 strips left; Christmas cut-off Monday 21 December).
-- [ ] **Order Kitronik's part before 24 December** (they close until 4 January 2027).
+## When it arrives
+- Test one strip before cutting all 7 (see [PLAN.md](../../PLAN.md)): which end is the **input** (the arrows on the strip point away from it), the Grove cable fits its plug, the wire colours (yellow data, red power, black GND), the crocodile clips grip the cable's pins, the cut marks show through the coating, and an 8-light piece runs from the micro:bit's own power at brightness 40 or less.
+- Update the micro:bit count in [CUPBOARD.md](../../CUPBOARD.md) (11 + 3 = 14), and add the strips, cables and crocodile leads.
 
 ## Grand total
 

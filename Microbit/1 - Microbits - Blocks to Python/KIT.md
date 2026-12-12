@@ -1,7 +1,7 @@
 # Kit list: micro:bits: Blocks to Python
-Back to the [course plan](README.md). What we still need to buy, with costs: [BOM.md](BOM.md) (draft).
+Back to the [course plan](README.md). What we bought, with costs: [BOM.md](BOM.md) (ordered 13 December 2026).
 
-Weeks 3 and 6 use the light strips and crocodile clips: buy them before the course starts ([BOM.md](BOM.md)).
+Weeks 3 and 6 use the light strips and crocodile clips (ordered 13 December 2026: see [BOM.md](BOM.md)).
 
 **Reusable with the club's Raspberry Pi Picos:** the crocodile clips and light strips work with a Pico too.
 
