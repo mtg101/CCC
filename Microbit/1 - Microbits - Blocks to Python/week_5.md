@@ -70,6 +70,9 @@ Try your code in the simulator first, then:
 4. Plug in the battery pack, unplug the cable, and take it for a walk.
 5. Changed your code? Download it again.
 
+### Before you go
+- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+
 ---
 
 [← Week 4](week_4.md) · [All weeks](students.md) · [Week 6 →](week_6.md)

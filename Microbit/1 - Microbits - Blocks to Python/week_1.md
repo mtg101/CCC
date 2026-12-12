@@ -44,6 +44,9 @@ Join **three** things together with an **if**. One class invented this: cover th
 ### Change it
 Whatever you made: what happens if you change *that number*? Can you make it happen on a *different* button, shake or touch? Twice? Forever? Only *sometimes*?
 
+### Before you go
+- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+
 ---
 
 [All weeks](students.md) · [Week 2 →](week_2.md)

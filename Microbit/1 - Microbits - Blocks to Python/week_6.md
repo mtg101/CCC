@@ -128,6 +128,9 @@ Try your code in the editor's simulator first, then:
 
 **Send to micro:bit** doesn't work? Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 
+### Before you go
+- python.microbit.org has no share links. Everything on this page is here to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
+
 ---
 
 [← Week 5](week_5.md) · [All weeks](students.md)

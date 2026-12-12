@@ -1,0 +1,22 @@
+# Keeping your micro:bit projects
+For students and families, in every micro:bit course. Back to the [micro:bit courses](README.md).
+
+**No logins:** we don't use accounts at club. You don't need one, and nobody signs in on the club's laptops. Every week starts a new project, so you never need last week's.
+
+## Where your project goes
+MakeCode (https://makecode.microbit.org/) saves your project in **that laptop's browser**. The club's laptops are the school's and are shared, so don't expect to find it there next week.
+
+## Carry on at home: Share it
+This is how you keep a project and carry on with it at home, with no account. Before you go:
+1. In MakeCode, click **Share** (next to the project name), then **Share Project**.
+2. MakeCode shows your project's **link** (like `makecode.com/_AbC123`) and a **QR code**. Take it home one of these ways:
+   - **Scan the QR code** with a phone (yours, or a grown-up's at pickup), and save the link.
+   - **Copy the link onto paper** (it's short).
+3. At home, open the link (or type it into a browser): your project opens in MakeCode, and you can carry on with it there. It works in the simulator, so you don't need a micro:bit.
+
+The link keeps working, so you can come back to it any time. Anyone with the link can see the project, so don't put your full name in it.
+
+## The micro:bit Python editor (python.microbit.org)
+It has no share links. Your code stays in that laptop's browser, and **Save** downloads a file to the laptop. To keep it:
+- Each week's page has all its code on it, so you can type it in again at home.
+- Your own changes: copy them onto paper before you go.

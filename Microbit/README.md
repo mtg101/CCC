@@ -11,7 +11,7 @@ Three 6-week courses, one after the other:
 
 After Blocks to Python, students can also go on to the club's Python course (algorithms and data structures, on a laptop), run by another teacher.
 
-Every course uses the same step-by-step guide to pairing a micro:bit and downloading code, with screenshots: [connecting.md](connecting.md).
+Every course uses the same step-by-step guide to pairing a micro:bit and downloading code, with screenshots: [connecting.md](connecting.md). And one guide to keeping projects (no logins: Share links, scanned as a QR code or copied onto paper, so students carry on at home), for students and families: [saving.md](saving.md).
 
 The wiring diagrams for every course are drawn by one tool, [tools/draw_wiring.py](tools/draw_wiring.py).
 

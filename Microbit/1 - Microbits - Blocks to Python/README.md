@@ -3,8 +3,9 @@
 
 A 6-week course. Students make a tiny real computer do what they tell it: its lights, buttons and sensors, games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython, making the micro:bit talk and sing.
 
+- **Handouts as web pages** (what students open in class; links open in new tabs): [1: Hello micro:bit](https://mtg101.github.io/CCC/mb-btp-1) · [2: Make a Game](https://mtg101.github.io/CCC/mb-btp-2) · [3: Radio and Clips](https://mtg101.github.io/CCC/mb-btp-3) · [4: Blocks Are Python Too](https://mtg101.github.io/CCC/mb-btp-4) · [5: Why Type?](https://mtg101.github.io/CCC/mb-btp-5) · [6: Real Python](https://mtg101.github.io/CCC/mb-btp-6). Add `/tv` for the classroom TV (like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)).
 - Student page (share this one): [students.md](students.md)
-- Each week's handout: [1: Hello micro:bit](week_1.md) · [2: Make a Game](week_2.md) · [3: Radio and Clips](week_3.md) · [4: Blocks Are Python Too](week_4.md) · [5: Why Type?](week_5.md) · [6: Real Python](week_6.md). Short links mtg101.github.io/CCC/mb-btp-1 to mb-btp-6; add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+- Each week's handout, as Markdown: [1: Hello micro:bit](week_1.md) · [2: Make a Game](week_2.md) · [3: Radio and Clips](week_3.md) · [4: Blocks Are Python Too](week_4.md) · [5: Why Type?](week_5.md) · [6: Real Python](week_6.md). The web pages above are built from these (see [SHORT_LINKS.md](../../SHORT_LINKS.md)): edit these.
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md), **about £109 in all**, plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 3 and 6, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
@@ -27,12 +28,12 @@ This page is for us helpers. It's built on the lessons in [Scratch 2026-11/learn
 ## The shape of the course
 | Week | Title | Big idea | Pairs? |
 |---|---|---|---|
-| [1](week_1.md) | Hello micro:bit | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
-| [2](week_2.md) | Make a Game | Random numbers, variables and scores make games | On your own |
-| [3](week_3.md) | Radio and Clips | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
-| [4](week_4.md) | Blocks Are Python Too | Flip to Python: every block is a line of text. Type your first program | On your own |
-| [5](week_5.md) | Why Type? | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
-| [6](week_6.md) | Real Python | MicroPython on python.microbit.org: make it talk and sing, the light strips with your own functions | Pairs for the strips and radio |
+| [1](week_1.md) | [Hello micro:bit](week_1.md) | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
+| [2](week_2.md) | [Make a Game](week_2.md) | Random numbers, variables and scores make games | On your own |
+| [3](week_3.md) | [Radio and Clips](week_3.md) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
+| [4](week_4.md) | [Blocks Are Python Too](week_4.md) | Flip to Python: every block is a line of text. Type your first program | On your own |
+| [5](week_5.md) | [Why Type?](week_5.md) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
+| [6](week_6.md) | [Real Python](week_6.md) | MicroPython on python.microbit.org: make it talk and sing, the light strips with your own functions | Pairs for the strips and radio |
 
 Weeks 1 to 3 are Blocks, and get everyone hooked on what the micro:bit can do. Week 4 shows that blocks *are* Python. Week 5 is the "why would you type?" lesson: students find out for themselves where text wins (long lists, repeating things, find and replace, sharing code) and where blocks are still nice. Week 6 is real Python, with no blocks to fall back on.
 
@@ -99,7 +100,7 @@ Everyone should try their code in the **simulator** first. It's faster than down
 ## Before the course
 - **At most 12 students in a class** (safeguarding rules). The kit is planned for 12, plus 2 spare micro:bits (see [KIT.md](KIT.md)).
 - **Buy the light strips and crocodile clips** ([BOM.md](BOM.md)), and prepare the strip pieces (see [KIT.md](KIT.md#helper-prep)).
-- **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that students don't need their own micro:bit: everything works in the simulator at home, with no account needed.
+- **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that students don't need their own micro:bit (everything works in the simulator at home), and that there are no logins: students carry on at home with a Share link, scanned as a QR code or copied onto paper ([Keeping your projects](../saving.md)).
 - Click through every week's links on the club laptops. MakeCode sometimes renames or moves tutorials.
 - Brief the helpers: send them this page and the student page.
 
@@ -120,10 +121,11 @@ Set up the laptops before students arrive. They're the school's, and live in the
 ## Two kinds of "Python", and why that's OK
 MakeCode's Python (Weeks 4 and 5) is a special version that maps exactly onto blocks (`basic.show_string("Hi")`). The official micro:bit Python editor (Week 6) uses MicroPython, which is closer to the Python you'd use on a laptop (`display.scroll("Hi")`). The shape is the same (indentation, `if`, `for`, variables, functions); only the names differ. That's a useful lesson in itself: **different libraries name things differently, and you can look them up.**
 
-## Saving work (no accounts needed)
-- MakeCode saves projects in the browser on that laptop. Don't rely on it: each week is its own small project, so nobody *needs* last week's work.
-- To keep going at home: click **Share** for a short link (like `makecode.com/_AbC123`), and copy it onto paper. It opens in MakeCode at home, no account needed.
-- python.microbit.org (Week 6) has no share link: **Save** downloads a file to that laptop. Week 6 programs are short, so students can copy them onto paper, or their family can take a photo of the screen at pickup.
+## Saving work: no logins
+**No accounts, no logins** (decided 13 December 2026): nobody signs in to MakeCode on the club's laptops, and we don't ask families to set up Microsoft or Google accounts. The full guide, for students and families: [Keeping your projects](../saving.md).
+- **Nobody needs last week's project:** each week is its own small project. MakeCode saves in that laptop's browser: don't rely on it.
+- **Share is how students carry on at home, so make time for it at the end of every class:** click **Share**, then **Share Project**. MakeCode shows a short link (like `makecode.com/_AbC123`) and a **QR code**: scan the QR code with a phone (a family's at pickup works too), or copy the link onto paper. It opens in MakeCode at home, no account needed. It's the "Before you go" step on every handout.
+- **python.microbit.org (Week 6)** has no share links: **Save** downloads a file to that laptop. Everything on the Week 6 page can be typed in again at home, so students only need to copy their own changes onto paper.
 
 # A note on words
 Two small habits that save awkward moments (the same as in the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)):

@@ -35,6 +35,7 @@ Each week has its own page. Open this week's one in class (a helper will show th
 ---
 
 ## Want to keep going at home?
+- **Carry on with your class projects:** before you go, click **Share** in MakeCode, then scan the **QR code** with a phone or copy the **link** onto paper. It opens at home, no account needed: [Keeping your projects](../saving.md).
 - You don't need your own micro:bit: everything works in the **simulator**, on https://makecode.microbit.org/ and https://python.microbit.org/
 - More tutorials: the MakeCode home page has loads more projects and games.
 - Got a micro:bit and a light strip as a present? Make your own tree (or other celebration) lights: [christmas_lights.md](christmas_lights.md)

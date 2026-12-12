@@ -5,8 +5,9 @@
 
 A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): real circuits on a breadboard, coded in **Python**. LEDs and a button, a knob and a colour-mixing LED, a distance sensor, a screen, then an alarm with a light strip, ending with a gadget each pair invents.
 
+- **Handouts as web pages** (what students open in class; links open in new tabs): [1: Traffic Lights in Python](https://mtg101.github.io/CCC/mb-inv-1) · [2: Knobs and Colours](https://mtg101.github.io/CCC/mb-inv-2) · [3: How Far, on Average?](https://mtg101.github.io/CCC/mb-inv-3) · [4: A Screen Full of Words](https://mtg101.github.io/CCC/mb-inv-4) · [5: Alarm!](https://mtg101.github.io/CCC/mb-inv-5) · [6: Invent a Gadget](https://mtg101.github.io/CCC/mb-inv-6). Add `/tv` for the classroom TV (like [mb-inv-1/tv](https://mtg101.github.io/CCC/mb-inv-1/tv)).
 - Student page (share this one): [students.md](students.md)
-- Each week's handout: [1: Traffic Lights in Python](week_1.md) · [2: Knobs and Colours](week_2.md) · [3: How Far, on Average?](week_3.md) · [4: A Screen Full of Words](week_4.md) · [5: Alarm!](week_5.md) · [6: Invent a Gadget](week_6.md). Short links mtg101.github.io/CCC/mb-inv-1 to mb-inv-6; add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+- Each week's handout, as Markdown: [1: Traffic Lights in Python](week_1.md) · [2: Knobs and Colours](week_2.md) · [3: How Far, on Average?](week_3.md) · [4: A Screen Full of Words](week_4.md) · [5: Alarm!](week_5.md) · [6: Invent a Gadget](week_6.md). The web pages above are built from these (see [SHORT_LINKS.md](../../SHORT_LINKS.md)): edit these.
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Wiring diagrams: [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py) (change a circuit in the script, then run `python Microbit/tools/draw_wiring.py` from the top folder)
 - More screen ideas, for Week 4 and the gadgets: [oled_sessions_notes.md](oled_sessions_notes.md), screen lessons first written for an earlier plan of the Python course, then dropped there.
@@ -81,7 +82,7 @@ The same as the other courses (see the [Intro Scratch Course](../../Intro%20Scra
 
 ## Before the course
 - **At most 12 students in a class** (safeguarding rules). In pairs, that's 6 kit boxes, plus a spare.
-- **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself.
+- **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Mention there are no logins: students carry on at home with a Share link, scanned as a QR code or copied onto paper ([Keeping your projects](../saving.md)).
 - **Buy the kit** ([BOM.md](BOM.md)) and check every kit box is complete, with hammer headers on pins 19 and 20 (see [KIT.md](KIT.md)).
 - Work out the pairs: students who'll get on, mixing confidence levels where you can.
 

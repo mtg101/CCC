@@ -56,7 +56,9 @@ Try your code in the simulator first, then:
 3. Watch the light on the back flash. Now your code is on the real micro:bit!
 4. Changed your code? Download it again.
 
-At the end, unclip everything and put the strip, clips and fruit back where a helper says. Don't eat the fruit: it's had crocodile clips in it!
+### Before you go
+- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- Unclip everything and put the strip, clips and fruit back where a helper says. Don't eat the fruit: it's had crocodile clips in it!
 
 ---
 
