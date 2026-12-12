@@ -7,11 +7,9 @@ None of these are fully planned. Each one is a sketch: who it's for, what kit we
 
 Courses already being planned elsewhere:
 - **Intro Scratch Course** - the reusable intro course from [learnings](../Scratch%202026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
-- **Intro to micro:bit with MakeCode Blocks** - blocks, sensors, screen, speaker, radio, light strips on crocodile clips, see [Intro to micro:bit with MakeCode Blocks](../Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md)
-- **micro:bit Blocks to Python** - the follow-on that builds on Blocks, flipping between Blocks, Python (and JavaScript, to make the point that it's all just code), with no kit beyond micro:bits, see [micro:bit Blocks to Python](../Microbit/2%20-%20Microbit%20Blocks%20to%20Python/README.md)
-- **micro:bit Inventors** - the other way on from Blocks: real circuits on a breadboard, coded in Blocks, only run if we buy all its kit, see [micro:bit Inventors](../Microbit/3%20-%20Microbit%20Inventors/README.md)
-- **Python Inventors** - where those two meet: the Inventors breadboard kit, coded in Python, ending in MicroPython, see [Python Inventors](../Microbit/4%20-%20Python%20Inventors/README.md)
-- **micro:bit Robotics** - a placeholder: robot buggies on floor mats, waiting on the cost, see [micro:bit Robotics](../Microbit/5%20-%20Microbit%20Robotics/README.md)
+- **micro:bits: Blocks to Python** - the intro: blocks, sensors, radio in pairs, a fruit piano and light strips on crocodile clips, then the move to Python, ending in MicroPython, see [micro:bits: Blocks to Python](../Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)
+- **micro:bits: Python Inventors** - real circuits on a breadboard, coded in Python, see [micro:bits: Python Inventors](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md)
+- **micro:bits: Python Robotics** - a placeholder: robot buggies on floor mats, waiting on the cost, see [micro:bits: Python Robotics](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)
 
 Concepts: bigger ideas with their own notes, not yet courses:
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
@@ -45,7 +43,7 @@ From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list 
 |---|---|---|---|---|
 | [Make Music with Code](#make-music-with-code) | 9+ | Laptops, headphones | No, browser | Nothing needed |
 | [Make Your Own Website](#make-your-own-website) | 10+ | Laptops | No, browser | Scratch |
-| [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or micro:bit Blocks to Python |
+| [Python Games](#python-games-with-pygame-zero) | 10+ | Laptops | Yes | Scratch or micro:bits: Blocks to Python |
 | [How Does AI Learn?](#how-does-ai-learn) | 8+ | Laptops with webcams | No, browser | Nothing needed |
 | [Codebreakers](#codebreakers-secret-messages) | 9+ | Paper, laptops | No | Scratch |
 | [Pico Electronics](#raspberry-pi-pico-electronics) | 11+ | 10 Pico kits (in the cupboard) | Yes | micro:bit courses |
@@ -344,7 +342,7 @@ The step from blocks to text, aimed at kids who've done Scratch. [Pygame Zero](h
 
 **Stretch goals:** high score table; two-player mode; rewrite one of your old Scratch games in Python.
 
-**Why it fits us:** natural next step after Scratch or the micro:bit Blocks to Python course. Text coding with fast feedback is rare, Pygame Zero gets it.
+**Why it fits us:** natural next step after Scratch or micro:bits: Blocks to Python. Text coding with fast feedback is rare, Pygame Zero gets it.
 
 
 ## How Does AI Learn?
@@ -406,7 +404,7 @@ For after the micro:bit courses: real electronics with a real microcontroller, c
 
 **Stretch goals:** a Pico W that shows readings on your phone; an OLED screen; a weather station (hello, Gatchaman project list).
 
-**Why it fits us:** natural next step from micro:bit (especially after [micro:bit Inventors](../Microbit/3%20-%20Microbit%20Inventors/README.md)), uses kit we already have, and feeds straight into the Gatchaman project groups.
+**Why it fits us:** natural next step from micro:bit (especially after [Python Inventors](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md)), uses kit we already have, and feeds straight into the Gatchaman project groups.
 
 
 ## Make a Real Game in Godot

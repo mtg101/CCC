@@ -1,0 +1,47 @@
+# Kit list: micro:bits: Blocks to Python
+Back to the [course plan](README.md). What we still need to buy, with costs: [BOM.md](BOM.md) (draft).
+
+Weeks 3 and 6 use the light strips and crocodile clips: buy them before the course starts ([BOM.md](BOM.md)).
+
+**Reusable with the club's Raspberry Pi Picos:** the crocodile clips and light strips work with a Pico too.
+
+Numbers assume a class of **12 students** (the most safeguarding allows). We have **11 micro:bits** (all V2, each with a USB cable, battery pack and batteries: see [CUPBOARD.md](../../CUPBOARD.md)), so we're buying 3 more to make 14: one each for 12 students, plus 2 spares (see [BOM.md](BOM.md)).
+
+## Every week
+| Item | How many | Notes |
+|---|---|---|
+| BBC micro:bit **V2** | 1 per student + 2 spare | Week 1's tour, Week 6's speech and the fruit piano's logo note need a V2's speaker, microphone and touch logo. All ours are V2. |
+| Micro-USB **data** cable | 1 per micro:bit + spares | Charge-only cables look identical and won't download. Test them all before Week 1 and label the good ones. |
+| Battery pack (2 × AAA, JST plug) | 1 per micro:bit | For shaking, step counting and radio games. |
+| AAA batteries | 2 per pack + a spare set | Rechargeables are fine. Switch packs off at the end of class! |
+| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [README's checklist](README.md#its-not-working-checklist)). |
+| Projector or big screen | 1 | For this week's short link (the TV page), so students can start as they arrive. |
+
+No headphones, in any week: the micro:bits beep out loud, and that's fine.
+
+## Week 1: demos
+| Item | How many | Notes |
+|---|---|---|
+| [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | Several micro:bits playing together. Russell's own, or run before the class micro:bits are handed out. |
+| Breadboard with OLED screen and light strips | 1 | Russell's, from [Python Inventors](../2%20-%20Microbits%20-%20Python%20Inventors/README.md). |
+
+## Week 3: Radio and Clips (per pair, so 6 sets for 12 students)
+| Item | Per pair | For 6 pairs | Notes |
+|---|---|---|---|
+| Sticky notes + marker | 1 note | 1 pad | Each pair's radio group number. Stops the class flooding each other's micro:bits. |
+| WS2812 (NeoPixel) strip piece, about 10 lights, with a 3-pin strip-to-wire clip and 3 breadboard wires pushed into it | 1 | 6 | Cut from 1 m strips (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
+| Crocodile clip leads | 7 | 42 | 3 for the strip (pin 0 to DIN, 3V to 5V, GND to GND), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
+| Fruit | 3 | About 18 | Bananas, oranges, anything juicy. Bought the day before. (Optional: a few spoons or bits of foil work too.) |
+
+## Week 6: Real Python (per pair)
+The same strip pieces and crocodile leads as Week 3, 4 leads per pair (strip plus a spare). No fruit.
+
+### Helper prep
+- Cut the strips into pieces and fit their clips. Push 3 of the longest breadboard wires (straightened) into each clip, for the crocodile clips to grip.
+- Bag each pair's set: a strip piece and 7 crocodile leads.
+- Set up one strip piece running a rainbow, to show at the start of Week 3.
+
+## Where to buy
+Check the cupboard first, then see [BOM.md](BOM.md), or:
+- Kitronik: https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit
+- The Pi Hut: https://thepihut.com/collections/micro-bit-kits-bundles

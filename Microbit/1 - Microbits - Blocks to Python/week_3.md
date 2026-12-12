@@ -1,0 +1,63 @@
+# micro:bits: Blocks to Python
+## Week 3: Radio and Clips
+Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+
+**Short link to this page: [mtg101.github.io/CCC/mb-btp-3](https://mtg101.github.io/CCC/mb-btp-3)** ([TV version](https://mtg101.github.io/CCC/mb-btp-3/tv))
+
+How every class works, and how to ask for help: [the course page](students.md).
+
+Today you work **in pairs**: two micro:bits talking by radio, and things clipped onto them with **crocodile clips**: a fruit piano and a strip of colour-changing lights. Then you join them together.
+
+### How to work in pairs
+1. **Agree the plan and the test.** "We'll make button A send a 1, and we'll test it by pressing A and seeing a 1 on the other micro:bit."
+2. **One of you builds it, the other tests it.** Then swap for the next thing.
+3. **Stuck?** Talk to each other first. Still stuck? Work out together what to ask a helper: "A sends, but nothing shows on the other one" gets a much better answer than "it's broken".
+
+### Quick win: send a message
+Ask a helper for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
+- **on start** → **radio set group** (your number)
+- **on button A pressed** → **radio send string** "hi"
+- **on radio received** receivedString → **show string** receivedString
+
+Put the same code on both micro:bits and press A. Then send pictures, or numbers, instead.
+
+### Then: a fruit piano
+Fruit conducts electricity, so it can be a button!
+1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
+2. Clip a lead from **pin 1** to a **banana**, and one from **pin 2** to another fruit.
+3. Code it: **on pin P1 pressed** → **play tone Middle C**. **On pin P2 pressed** → **play tone Middle E**. And for a third note, **on logo pressed** → **play tone Middle G**.
+4. Hold the orange and tap a banana. Music!
+
+**Change it:** play a short tune instead of one note. Make each fruit show a picture too.
+
+### Then: light up a strip
+Clip a strip of colour-changing lights to the micro:bit: **pin 0** to the strip's **DIN**, **3V** to its **5V**, **GND** to its **GND**, on the end its arrows point away from. A helper will show you. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
+
+Keep the **brightness at 40 or less**, and whole-strip flashes slower than 3 a second (see [the safety notes](christmas_lights.md#ask-a-grown-up-to-read-this-bit-with-you)).
+
+### Then: join them together
+Use the radio to connect one partner's micro:bit to the other's lights or fruit:
+- **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
+- **Lights that hear a message:** the strip flashes when a message arrives.
+- **A long-distance piano:** tapping your fruit sends the note number, and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
+- Your own idea!
+
+### Stretch: a double pair
+Join up with another pair on one radio group, so there are 4 micro:bits:
+- **A voting machine:** everyone votes with A or B, and one micro:bit counts the votes.
+- **A band:** each micro:bit plays a different note when its fruit is tapped, all at once.
+
+### Download it to your micro:bit
+Try your code in the simulator first, then:
+1. Plug your micro:bit into the laptop with the USB cable.
+2. Click **Download**.
+   - **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps. Your browser pops up a list with your micro:bit in it: click it, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
+   - **Every time after that,** it goes straight onto your micro:bit: nothing else to do.
+3. Watch the light on the back flash. Now your code is on the real micro:bit!
+4. Changed your code? Download it again.
+
+At the end, unclip everything and put the strip, clips and fruit back where a helper says.
+
+---
+
+[← Week 2](week_2.md) · [All weeks](students.md) · [Week 4 →](week_4.md)

@@ -4,21 +4,22 @@
 
 Each diagram goes in its own course's diagrams/ folder:
 
-Intro to micro:bit with MakeCode Blocks, 1 - Microbit and Makecode Blocks/diagrams/:
-    xmas_microbit_power     Tree lights: a short strip powered by the micro:bit (Week 6)
-    xmas_usb_strip          Tree lights: a strip with its own USB plug (two clips)
-    xmas_own_power          Tree lights: a strip with a separate 5 V supply
+micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
+    xmas_microbit_power     Light strip: a short strip powered by the micro:bit (Weeks 3 and 6)
+    xmas_usb_strip          Light strip: a strip with its own USB plug (two clips)
+    xmas_own_power          Light strip: a strip with a separate 5 V supply
 
-micro:bit Inventors, 3 - Microbit Inventors/diagrams/:
+micro:bits: Python Inventors, 2 - Microbits - Python Inventors/diagrams/:
     breadboard_inside       Week 1: which holes are joined inside a breadboard
     one_led                 Week 1: one LED on the breakout's breadboard
-    led_and_button          Week 1: the LED, plus your own button
-    traffic_lights          Week 2: red, amber and green LEDs
-    crossing                Week 2: the traffic lights, plus a crossing button
-    knob                    Week 3: an LED and a knob (potentiometer)
-    rgb_knob                Week 3: an RGB (colour-mixing) LED, plus the knob
-    distance                Week 4: an LED and an ultrasonic distance sensor
-    oled                    Week 5: an I2C OLED screen
+    led_and_button          The LED, plus your own button (from the old micro:bit Inventors course; not used now)
+    traffic_lights          Week 1: red, amber and green LEDs
+    crossing                Week 1: the traffic lights, plus a crossing button
+    knob                    Week 2: an LED and a knob (potentiometer)
+    rgb_knob                Week 2: an RGB (colour-mixing) LED, plus the knob
+    distance                Week 3: an LED and an ultrasonic distance sensor
+    oled                    Week 4: an I2C OLED screen
+    strip_distance          Week 5: the alarm: the distance sensor, plus a light strip on the breadboard
 
 Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
 few lines, and git shows exactly what changed. Based on tools/draw_breadboard.py in the first_microbit_breadboard
@@ -243,6 +244,45 @@ DISTANCE = {
 
 STRIP_LEDS = 8
 
+# Python Inventors Week 5, the alarm: the distance sensor from Week 3, plus a short light strip (from Blocks to
+# Python) on pin 0. The strip clip's three wires push straight into the breadboard: data into the bottom half, power
+# and GND into the bottom rails. A short wire jumps the middle gap to join pin 0 to the data line, and two long wires
+# at the left-hand end join the bottom rails to the top ones (3V on the top +, 0V on the top −).
+STRIP_DISTANCE = {
+    "title": "The alarm: a distance sensor and a light strip",
+    "breadboard": True,
+    "breakout": True,
+    "sonar": DISTANCE["sonar"],
+    "strip": {"x": 78, "y": 1080, "leds": STRIP_LEDS,
+              "label": "A short piece of light strip (about 10 lights), its clip's three wires pushed into the breadboard"},
+    "wires": [
+        {"from": "P0", "to": "j5", "colour": "green", "clip": "none"},
+        {"from": "f5", "to": "e5", "colour": "green", "clip": "none"},
+        {"from": "STRIP_DIN", "to": "a5", "colour": "green", "clip": "none"},
+        {"from": "3V", "to": "j20", "colour": "orange", "clip": "none"},
+        {"from": "i20", "to": "top+19", "colour": "red", "clip": "none"},
+        {"from": "top+2", "to": "bot+2", "colour": "red", "clip": "none"},
+        {"from": "STRIP_5V", "to": "bot+4", "colour": "red", "clip": "none"},
+        {"from": "0V", "to": "top-14", "colour": "black", "clip": "none"},
+        {"from": "top-1", "to": "bot-1", "colour": "black", "clip": "none"},
+        {"from": "STRIP_GND", "to": "bot-8", "colour": "black", "clip": "none"},
+        {"from": "P1", "to": "j21", "colour": "purple", "clip": "none"},
+        {"from": "P2", "to": "j22", "colour": "blue", "clip": "none"},
+        {"from": "j23", "to": "top-23", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("green", "Pin 0 to j5. A short wire jumps the middle gap from f5 to e5, and the strip's DIN wire goes in a5."),
+        ("orange", "3V to j20, the sensor's VCC, as in Week 3. A short red wire from i20 to the top + line."),
+        ("red", "A long wire joins the top + line to the bottom + line. The strip's 5V wire goes in the bottom + line."),
+        ("black", "0V to the top − line, and a long wire joins it to the bottom − line, where the strip's GND goes."),
+        ("purple", "Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line, as in Week 3."),
+        ("warn", "Read the labels on your strip's clip, not the wire colours: they change between makers."),
+        (None, "The strip runs from the micro:bit's 3V: keep its brightness at 40 or less."),
+    ],
+    "shaded_note": True,
+}
+
+
 # Tree lights, a short piece powered by the micro:bit itself, from its 3V pin. No extra power supply.
 XMAS_3V = {
     "title": "Tree lights: a short strip powered by the micro:bit",
@@ -346,8 +386,8 @@ OLED = {
     "shaded_note": True,
 }
 
-BLOCKS = "1 - Microbit and Makecode Blocks"
-INVENTORS = "3 - Microbit Inventors"
+BLOCKS = "1 - Microbits - Blocks to Python"
+INVENTORS = "2 - Microbits - Python Inventors"
 
 # name: (course folder, circuit)
 DIAGRAMS = {
@@ -363,6 +403,7 @@ DIAGRAMS = {
     "rgb_knob": (INVENTORS, RGB_KNOB),
     "distance": (INVENTORS, DISTANCE),
     "oled": (INVENTORS, OLED),
+    "strip_distance": (INVENTORS, STRIP_DISTANCE),
 }
 
 MICROBIT_DIR = Path(__file__).resolve().parent.parent

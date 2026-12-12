@@ -1,0 +1,140 @@
+# micro:bits: Blocks to Python
+![Under construction](../under_construction.svg)
+
+A 6-week course. Students make a tiny real computer do what they tell it: its lights, buttons and sensors, games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython, making the micro:bit talk and sing.
+
+- Student page (share this one): [students.md](students.md)
+- Each week's handout: [1: Hello micro:bit](week_1.md) · [2: Make a Game](week_2.md) · [3: Radio and Clips](week_3.md) · [4: Blocks Are Python Too](week_4.md) · [5: Why Type?](week_5.md) · [6: Real Python](week_6.md). Short links mtg101.github.io/CCC/mb-btp-1 to mb-btp-6; add `/tv` for the classroom TV (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+- Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
+- Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
+- The light strip guide (Weeks 3 and 6, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
+- Planning status and to-dos: [PLAN.md](../../PLAN.md)
+- MakeCode: https://makecode.microbit.org/ · MicroPython editor (Week 6): https://python.microbit.org/
+- Quick top link: https://github.com/mtg101/CCC
+
+**Kit:** Weeks 3 and 6 use light strips and crocodile clips (see [BOM.md](BOM.md)), bought before the course starts. Everything else is just micro:bits.
+
+This page is for us helpers. It's built on the lessons in [Scratch 2026-11/learnings.md](../../Scratch%202026-11/learnings.md), and above all on the [micro:bit taster in Class 5](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it): students loved it and raced through a whole page of tutorials in an hour, beginners included. So this course moves fast:
+- **Fast feedback**: something on the micro:bit lights up, moves or beeps within 5 minutes of sitting down. Every week.
+- **Lots to do, and more for those who find it easy**: every week has more than anyone can finish, with "invent your own" at the end.
+- **Understand it, get creative**: "change it" questions about the *code*, not just which picture to show.
+- **Trickle-in friendly**: students arrive over the first 10 minutes or more, so there's no big intro and no waiting for everyone. The quick win is on each week's page, so late arrivals can start without us.
+- **One template, not six scripts**: every class runs the same way.
+- **No show and tell to the class**: students show their family at pickup instead. Showing the class leaves students who are behind feeling bad.
+- **No headphones.** Students get told to be quiet far too often: the micro:bits beep, and that's fine. Agree a "hands off, silence" signal for when you need the room.
+- **Everyone is "they"**, and it's "show your family", not "show your parents" (see [A note on words](#a-note-on-words)).
+
+## The shape of the course
+| Week | Title | Big idea | Pairs? |
+|---|---|---|---|
+| [1](week_1.md) | Hello micro:bit | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
+| [2](week_2.md) | Make a Game | Random numbers, variables and scores make games | On your own |
+| [3](week_3.md) | Radio and Clips | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
+| [4](week_4.md) | Blocks Are Python Too | Flip to Python: every block is a line of text. Type your first program | On your own |
+| [5](week_5.md) | Why Type? | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
+| [6](week_6.md) | Real Python | MicroPython on python.microbit.org: make it talk and sing, the light strips with your own functions | Pairs for the strips and radio |
+
+Weeks 1 to 3 are Blocks, and get everyone hooked on what the micro:bit can do. Week 4 shows that blocks *are* Python. Week 5 is the "why would you type?" lesson: students find out for themselves where text wins (long lists, repeating things, find and replace, sharing code) and where blocks are still nice. Week 6 is real Python, with no blocks to fall back on.
+
+We don't go deep into Python: that's for the club's own Python course (algorithms and data structures, run by another teacher). Here the aim is "these blocks can be written like this, and look how much easier some things are in text".
+
+# The class template (every week)
+
+| Time | What | Notes |
+|---|---|---|
+| As each student arrives | **Welcome + quick win** | "Hi, grab a seat and a micro:bit, open this week's page, start with the quick win. Shout if you get stuck." 30 seconds, max. Late arrivals do exactly the same, whenever they get here. |
+| First 10 minutes for each student | **Everyone gets a win** | Helpers go round making sure each student gets the quick win working, first in the simulator, then on a real micro:bit. Spot students who find it too easy and point them further down the page. |
+| Most of the hour | **Work down the page** | Each page goes from easy to hard, then "invent your own". Ask "what could you change?" whenever someone finishes something. Tutorials link to MakeCode's own step-by-step tutorials; the ones marked *(page)* are projects on microbit.org: students build them in a new project, and only press **Open in MakeCode** if they're stuck. |
+| Last 5 minutes | **Show your family** | Leave something running on the micro:bit to show at pickup. No show and tell to the class. |
+
+## Every week: the "change it" questions
+When a student says "I'm done", don't hand them the next thing straight away. Ask one of these first:
+- What happens if you change *that number*? Guess first, then try it.
+- Can you make it happen on a *different* button / shake / tilt?
+- Can you make it do it *twice*? *Forever*? Only *sometimes*?
+- What would you add to make it a *game*? A score? A timer?
+- (Weeks 4 to 6) What does that line of Python do? What happens if you change it, then flip back to Blocks?
+
+## Pairs weeks (3 and 5, and some of 6)
+The paired class in the November course worked really well, and the helpers liked it. Each pair has two micro:bits and two laptops, and they work like this (it's on the handouts too):
+1. **Agree the plan and the test**: "we'll make A send a 1, and test it by pressing A and seeing 1 on the other micro:bit."
+2. **One builds, the other tests**, then they swap.
+3. **Stuck?** Talk to each other first, then work out together what to ask a helper.
+
+Pair students who'll get on, and mix confidence levels where you can. An odd number? A three works fine for radio, or a student pairs with a helper's micro:bit.
+
+## Helping in class
+The [Assistant's guide](../../Intro%20Scratch%20Course/assistant_guide.md) for the Intro Scratch Course works here too, apart from the Scratch bugs. The short version:
+- **Let them drive.** Keep your hands off their mouse. Point and ask questions.
+- **Ask what they're trying to do, and what isn't working.** Teach them to ask for help the same way.
+- **Watch for the quiet ones.** Some students work silently and never ask. Go over, ask what they're making, and ask the "change it" questions once it works.
+- **Can't fix it?** Ask another helper, then the teacher. No shame in either.
+
+## Arriving late or missing a week
+- **Every week stands alone.** Nobody needs last week's project, apart from Week 5's combo score (from Week 2), and the handout explains that again.
+- **Late?** Same welcome, same quick win. Don't hold anyone back to catch them up.
+- **Pairs weeks:** a latecomer joins a pair as a three, pairs with another latecomer, or uses a helper's micro:bit as their partner.
+
+## Downloading to the micro:bit (the bit that goes wrong)
+In the Class 5 taster this went smoothly, but here it is in full:
+1. Plug the micro:bit into the laptop with the USB cable.
+2. **The first time** (and after swapping laptop or micro:bit), click **Download** in Chrome or Edge: MakeCode asks to pair, then the browser lists the micro:bit: pick it and click **Connect**. **After that**, **Download** sends straight to the micro:bit. If the pairing doesn't start, click the **...** next to **Download** and choose **Connect device**. Step by step, with screenshots: [connecting.md](../connecting.md).
+3. If that doesn't work: click **Download**, then drag the `.hex` file onto the **MICROBIT** drive.
+4. **Week 6 (python.microbit.org):** **Send to micro:bit** pairs the same way. The first send is slow, because it puts MicroPython onto the micro:bit. If it won't work, **Save** and drag the file onto the **MICROBIT** drive.
+
+Everyone should try their code in the **simulator** first. It's faster than downloading, and it's how students carry on at home.
+
+### "It's not working" checklist
+- Laptop battery running out? Plug it into one of the club's USB-C chargers (see [Before each class](#before-each-class)).
+- Did they download the latest version? (The simulator updates by itself; the real micro:bit doesn't.)
+- Is the USB cable a *data* cable? Charge-only cables are the #1 time-waster. Swap it.
+- Battery pack switched on, batteries not flat?
+- Radio: is the pair on the **same radio group number**, and nobody else on it?
+- Light strip: is the clip on the strip's **DIN** end (the arrows point away from it)? Is its GND clipped to the micro:bit's **GND**? Nothing lights: check the brightness isn't 0, then the clips. A micro:bit that keeps restarting when the lights come on: fewer lights, or lower brightness.
+- Light strip flickers when there's sound (Week 6)? Sound goes out of pin 0 too: add `pin=None` to the sound (`music.play(music.NYAN, pin=None)`).
+- Fruit piano does nothing? The student must hold the GND fruit (or the GND clip) with one hand while tapping the others.
+- Python won't run? Look at the red underline: usually indentation (the spaces at the start of a line), a missing `:` or bracket, or a capital letter in the wrong place.
+- Can't see all of MakeCode? The school's touchscreen laptops have tiny screens: zoom the browser out (**Ctrl** and **-**; **Ctrl** and **0** puts it back), or press **F11** for full screen.
+
+## Before the course
+- **At most 12 students in a class** (safeguarding rules). The kit is planned for 12, plus 2 spare micro:bits (see [KIT.md](KIT.md)).
+- **Buy the light strips and crocodile clips** ([BOM.md](BOM.md)), and prepare the strip pieces (see [KIT.md](KIT.md#helper-prep)).
+- **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that students don't need their own micro:bit: everything works in the simulator at home, with no account needed.
+- Click through every week's links on the club laptops. MakeCode sometimes renames or moves tutorials.
+- Brief the helpers: send them this page and the student page.
+
+## Before each class
+Set up the laptops before students arrive. They're the school's, and live in the charging trolley, which can't come to the tables, so a laptop that runs out in class can't go back in.
+1. **Check each laptop's battery.** If one is low, leave it in the trolley to charge and take another.
+2. **Log in** and open this week's page in Chrome or Edge.
+3. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
+
+# Week by week, for helpers
+- **Week 1: demos as they arrive.** In the taster, showing off the Techno:bit band, the OLED screen and the light strips got students excited. So have them running as students come in, and give a 2-minute show once most have arrived: what micro:bits can do, and "by the end of this course you'll be able to do some of this". The [Techno:bit](https://github.com/mtg101/Techno-bit) band needs several micro:bits: run it from Russell's own, or before the class ones are handed out. The breadboard with the OLED and light strips is Russell's, from [Python Inventors](../2%20-%20Microbits%20-%20Python%20Inventors/README.md). Then everyone starts the tour. Students who came to the taster go straight to "Invent a machine" (the page's "Been here before?" line). Get every student to download *something* today.
+- **Week 2:** battery packs on, so things can be shaken. Variables appear properly: ask "what's stored in that box, and when does it change?" The combo score comes back in Week 5, so point it out to students who get there.
+- **Week 3 (pairs):** give each pair a radio group number on a sticky note first. Messages going missing, or strangers' messages appearing, is always the group number. As each pair gets to the strip, show them the three clips: **pin 0** to **DIN**, **3V** to **5V**, **GND** to **GND**, on the end the arrows point away from (as in [christmas_lights.md](christmas_lights.md#a-short-piece-up-to-about-10-lights-power-from-the-microbit)). Brightness 40 or less, and whole-strip flashes slower than about 3 a second. Fruit: bring a few bananas and oranges (or anything juicy); students hold the GND one.
+- **Week 4:** start by playing [Techno:bit](https://github.com/mtg101/Techno-bit) (written in Python, and you can't do it in blocks). Then it's flipping and typing. Typing is new and slow for some: that's fine. Expect lots of indentation errors, and treat them as the lesson: "Python uses the spaces to know what's inside what".
+- **Week 5 (pairs):** the point is for students to *feel* the difference, not to be told. Make sure each pair swaps who does Blocks and who does Python for each job. Finish with the "when would you still use Blocks?" chat, table by table: there's no wrong answer.
+- **Week 6:** python.microbit.org, no blocks. Speech is quiet and robotic: hold the micro:bit near your ear. Pairs clip their strips back on for the light strip and radio parts. Leave the lights running at the end for families at pickup, and mention [christmas_lights.md](christmas_lights.md) to anyone getting a micro:bit as a present.
+
+## Two kinds of "Python", and why that's OK
+MakeCode's Python (Weeks 4 and 5) is a special version that maps exactly onto blocks (`basic.show_string("Hi")`). The official micro:bit Python editor (Week 6) uses MicroPython, which is closer to the Python you'd use on a laptop (`display.scroll("Hi")`). The shape is the same (indentation, `if`, `for`, variables, functions); only the names differ. That's a useful lesson in itself: **different libraries name things differently, and you can look them up.**
+
+## Saving work (no accounts needed)
+- MakeCode saves projects in the browser on that laptop. Don't rely on it: each week is its own small project, so nobody *needs* last week's work.
+- To keep going at home: click **Share** for a short link (like `makecode.com/_AbC123`), and copy it onto paper. It opens in MakeCode at home, no account needed.
+- python.microbit.org (Week 6) has no share link: **Save** downloads a file to that laptop. Week 6 programs are short, so students can copy them onto paper, or their family can take a photo of the screen at pickup.
+
+# A note on words
+Two small habits that save awkward moments (the same as in the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)):
+- **Say "they" when talking about a student**, or just use their name. It's easy to guess wrong from hair or clothes, and "they" is never wrong.
+- **Say "your family" rather than "your mum and dad"** or "your parents". Students get picked up by grandparents, one parent, carers, older brothers and sisters, or live in two homes. "Your family" fits all of them.
+
+These are habits, not rules to get told off about. If "ask your mum" slips out, don't worry, just carry on.
+
+# After this course
+- **The club's Python course** (run by another teacher): algorithms and data structures, in Python on a laptop. Week 6's "the same Python runs everywhere" leads into it.
+- **[micro:bits: Python Inventors](../2%20-%20Microbits%20-%20Python%20Inventors/README.md)**: real circuits on a breadboard (distance sensors, knobs, screens), coded in Python.
+- **[micro:bits: Python Robotics](../3%20-%20Microbits%20-%20Python%20Robotics/README.md)** (a placeholder, still an idea): robots that drive and see.
+- Students who want their own micro:bit: links on the [student page](students.md#want-to-keep-going-at-home). They can carry on in the simulator for free without one.
+- Students getting a micro:bit as a present: point them at [christmas_lights.md](christmas_lights.md). They'll have started it in Weeks 3 and 6.

@@ -1,9 +1,9 @@
 # What's in the cupboard
-Kit the club already owns, and what each lot is for, plus what we borrow from the school. Check here before buying anything, and update it after a count. What each course still needs to buy is in that course's BOM (for example [micro:bit 1's](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md)).
+Kit the club already owns, and what each lot is for, plus what we borrow from the school. Check here before buying anything, and update it after a count. What each course still needs to buy is in that course's BOM (for example [micro:bit 1's](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)).
 
 ## micro:bits: 11 (counted 12 December 2026)
 All **V2** (speaker, microphone and touch logo). Each one comes with its own **USB cable**, **battery pack** and **batteries**.
-- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more are on micro:bit 1's [BOM](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/BOM.md): update this count when they arrive.
+- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more are on micro:bit 1's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md): update this count when they arrive.
 - Still to check: that every cable is a **data** cable, not charge-only.
 
 ## Raspberry Pi Pico kits: 10 (counted 12 December 2026)
@@ -40,4 +40,4 @@ There's probably more in the cupboard: list it here as it turns up.
 - **Ticket to Ride** (Russell's view: the cupboard's missing it).
 
 ## Borrowed from the school: touchscreen laptops
-Not ours: the school lets us use them. **Their screens are tiny**, so Scratch and MakeCode don't quite fit: students have to scroll to see things like the full instructions in a MakeCode tutorial, or Scratch's **Choose a Sprite** button (bottom right). Tips for helpers are in the [Scratch assistant's guide](Intro%20Scratch%20Course/assistant_guide.md#common-bugs-to-check-first) and the [micro:bit helpers' checklist](Microbit/1%20-%20Microbit%20and%20Makecode%20Blocks/README.md#its-not-working-checklist).
+Not ours: the school lets us use them. **Their screens are tiny**, so Scratch and MakeCode don't quite fit: students have to scroll to see things like the full instructions in a MakeCode tutorial, or Scratch's **Choose a Sprite** button (bottom right). Tips for helpers are in the [Scratch assistant's guide](Intro%20Scratch%20Course/assistant_guide.md#common-bugs-to-check-first) and the [micro:bit helpers' checklist](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md#its-not-working-checklist).

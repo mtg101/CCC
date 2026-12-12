@@ -74,8 +74,19 @@ Also I found myself stumbling when I say "when your parent**s** pick you up" or 
 
 **Just say 'your family' rather than stumbling over plural parents.** It works for parent, aunts, grandparents, siblings, guardians...
 
-## micro:bits (Class 5, 12 December): downloading just worked
-We ran [Class 5](class_5_handout.md) twice: once for the beginner Scratch class, once for the further Scratch class. We expected trouble connecting the micro:bits and downloading code to them. There wasn't a single problem, in either class.
+## micro:bits (Class 5, 12 December): they loved it, and raced through it
+We ran [Class 5](class_5_handout.md) twice: once for the beginner Scratch class, once for the further Scratch class.
+
+**The students loved it, and sailed through every tutorial on the page in the hour. Even the beginners.** That's emoji, name badge, buttons and sounds, shake to roll a dice, the light, clap and touch sensors, and radio chat. Those tutorials were meant to fill most of the planned 6-week micro:bit Blocks course: every week's quick win from Week 1 to Week 5. So that course, as planned, was far too slow.
+
+And it wasn't just following steps. Some worked out item 7 (a sound when a radio message arrives) themselves. Some in the beginners class invented their own strange game: cover the light sensor, then shout at it, then it rolls a dice, and if you get a 6 it plays a tune. That's three sensors and an **if**, chained together, made up by beginners in their first hour with a micro:bit.
+
+At the team meeting after class, the idea of moving on to Python sooner (micro:bit Blocks to Python) was really favoured.
+
+**What we changed (12 December 2026):** the Blocks course and Blocks to Python became one course, [micro:bits: Blocks to Python](../Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): three fast weeks of Blocks (much of this taster in Week 1, with more to invent), then three moving to Python. It opens with demos (the Techno:bit band, the OLED and light strips got students excited), and has paired weeks. See [PLAN.md](../PLAN.md#microbit-1-blocks-to-python).
+
+### Downloading just worked
+We expected trouble connecting the micro:bits and downloading code to them. There wasn't a single problem, in either class.
 
 The one fix: the handout's download steps need to show the two cases clearly. **The first time**, clicking **Download** makes MakeCode pair with the micro:bit (follow its steps, pick the micro:bit in the browser's list, click **Connect**). **Every time after that**, just click **Download**. Done in every micro:bit course's handouts.
 
