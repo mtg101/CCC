@@ -3,9 +3,21 @@
 
 A 6-week course. Students make a tiny real computer do what they tell it: its lights, buttons and sensors, games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython, making the micro:bit talk and sing.
 
-- **Handouts as web pages** (what students open in class; links open in new tabs): [1: Hello micro:bit](https://mtg101.github.io/CCC/mb-btp-1) · [2: Make a Game](https://mtg101.github.io/CCC/mb-btp-2) · [3: Radio and Clips](https://mtg101.github.io/CCC/mb-btp-3) · [4: Blocks Are Python Too](https://mtg101.github.io/CCC/mb-btp-4) · [5: Why Type?](https://mtg101.github.io/CCC/mb-btp-5) · [6: Real Python](https://mtg101.github.io/CCC/mb-btp-6). Add `/tv` for the classroom TV (like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)).
+## The six weeks
+| Week | Handout (web page) | Big idea | Pairs? |
+|---|---|---|---|
+| 1 | [**Hello micro:bit**](https://mtg101.github.io/CCC/mb-btp-1) ([Markdown](week_1.md)) | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
+| 2 | [**Make a Game**](https://mtg101.github.io/CCC/mb-btp-2) ([Markdown](week_2.md)) | Random numbers, variables and scores make games | On your own |
+| 3 | [**Radio and Clips**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
+| 4 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | Flip to Python: every block is a line of text. Type your first program | On your own |
+| 5 | [**Why Type?**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
+| 6 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | MicroPython on python.microbit.org: make it talk and sing, the light strips with your own functions | Pairs for the strips and radio |
+
+Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+
+## Links
+
 - Student page (share this one): [students.md](students.md)
-- Each week's handout, as Markdown: [1: Hello micro:bit](week_1.md) · [2: Make a Game](week_2.md) · [3: Radio and Clips](week_3.md) · [4: Blocks Are Python Too](week_4.md) · [5: Why Type?](week_5.md) · [6: Real Python](week_6.md). The web pages above are built from these (see [SHORT_LINKS.md](../../SHORT_LINKS.md)): edit these.
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md), **about £125 in all**, plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 3 and 6, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
@@ -24,16 +36,6 @@ This page is for us helpers. It's built on the lessons in [Scratch 2026-11/learn
 - **No show and tell to the class**: students show their family at pickup instead. Showing the class leaves students who are behind feeling bad.
 - **No headphones.** Students get told to be quiet far too often: the micro:bits beep, and that's fine. Agree a "hands off, silence" signal for when you need the room.
 - **Everyone is "they"**, and it's "show your family", not "show your parents" (see [A note on words](#a-note-on-words)).
-
-## The shape of the course
-| Week | Title | Big idea | Pairs? |
-|---|---|---|---|
-| [1](week_1.md) | [Hello micro:bit](week_1.md) | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
-| [2](week_2.md) | [Make a Game](week_2.md) | Random numbers, variables and scores make games | On your own |
-| [3](week_3.md) | [Radio and Clips](week_3.md) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
-| [4](week_4.md) | [Blocks Are Python Too](week_4.md) | Flip to Python: every block is a line of text. Type your first program | On your own |
-| [5](week_5.md) | [Why Type?](week_5.md) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
-| [6](week_6.md) | [Real Python](week_6.md) | MicroPython on python.microbit.org: make it talk and sing, the light strips with your own functions | Pairs for the strips and radio |
 
 Weeks 1 to 3 are Blocks, and get everyone hooked on what the micro:bit can do. Week 4 shows that blocks *are* Python. Week 5 is the "why would you type?" lesson: students find out for themselves where text wins (long lists, repeating things, find and replace, sharing code) and where blocks are still nice. Week 6 is real Python, with no blocks to fall back on.
 

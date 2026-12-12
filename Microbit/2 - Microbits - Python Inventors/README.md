@@ -5,9 +5,21 @@
 
 A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): real circuits on a breadboard, coded in **Python**. LEDs and a button, a knob and a colour-mixing LED, a distance sensor, a screen, then an alarm with a light strip, ending with a gadget each pair invents.
 
-- **Handouts as web pages** (what students open in class; links open in new tabs): [1: Traffic Lights in Python](https://mtg101.github.io/CCC/mb-inv-1) · [2: Knobs and Colours](https://mtg101.github.io/CCC/mb-inv-2) · [3: How Far, on Average?](https://mtg101.github.io/CCC/mb-inv-3) · [4: A Screen Full of Words](https://mtg101.github.io/CCC/mb-inv-4) · [5: Alarm!](https://mtg101.github.io/CCC/mb-inv-5) · [6: Invent a Gadget](https://mtg101.github.io/CCC/mb-inv-6). Add `/tv` for the classroom TV (like [mb-inv-1/tv](https://mtg101.github.io/CCC/mb-inv-1/tv)).
+## The six weeks
+| Week | Handout (web page) | Quick win | Main build | New Python ideas |
+|---|---|---|---|---|
+| 1 | [**Traffic Lights in Python**](https://mtg101.github.io/CCC/mb-inv-1) ([Markdown](week_1.md)) | Blink an LED in Python | Traffic lights with a function, then a crossing button | Pins in Python, `def` with inputs, `if` |
+| 2 | [**Knobs and Colours**](https://mtg101.github.io/CCC/mb-inv-2) ([Markdown](week_2.md)) | The knob on a bar graph | A colour knob on the RGB LED | Numbers and maths, `1023 - knob`, random colours |
+| 3 | [**How Far, on Average?**](https://mtg101.github.io/CCC/mb-inv-3) ([Markdown](week_3.md)) | Show the distance | A parking sensor, then smoothing out jumpy readings | `if`/`elif`/`else`, `for` loops, averages |
+| 4 | [**A Screen Full of Words**](https://mtg101.github.io/CCC/mb-inv-4) ([Markdown](week_4.md)) | "Hello!" on the screen | A dashboard: the knob, temperature and light, with labels | Strings, joining text and numbers |
+| 5 | [**Alarm!**](https://mtg101.github.io/CCC/mb-inv-5) ([Markdown](week_5.md)) | A light strip that sees you coming | A tripwire alarm with a secret code | Modes (a variable that remembers what state it's in), `global`, a shared function |
+| 6 | [**Invent a Gadget**](https://mtg101.github.io/CCC/mb-inv-6) ([Markdown](week_6.md)) | (none: plan first) | Each pair's own gadget, from the parts so far | Planning a program, one function per part |
+
+Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-inv-1/tv](https://mtg101.github.io/CCC/mb-inv-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
+
+## Links
+
 - Student page (share this one): [students.md](students.md)
-- Each week's handout, as Markdown: [1: Traffic Lights in Python](week_1.md) · [2: Knobs and Colours](week_2.md) · [3: How Far, on Average?](week_3.md) · [4: A Screen Full of Words](week_4.md) · [5: Alarm!](week_5.md) · [6: Invent a Gadget](week_6.md). The web pages above are built from these (see [SHORT_LINKS.md](../../SHORT_LINKS.md)): edit these.
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Wiring diagrams: [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py) (change a circuit in the script, then run `python Microbit/tools/draw_wiring.py` from the top folder)
 - More screen ideas, for Week 4 and the gadgets: [oled_sessions_notes.md](oled_sessions_notes.md), screen lessons first written for an earlier plan of the Python course, then dropped there.
@@ -19,16 +31,6 @@ For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-
 **In pairs**, one kit box per pair.
 
 **The kit** ([BOM.md](BOM.md)) is bought before the course starts.
-
-## The six weeks
-| Week | Title | Quick win | Main build | New Python ideas |
-|---|---|---|---|---|
-| [1](week_1.md) | [Traffic Lights in Python](week_1.md) | Blink an LED in Python | Traffic lights with a function, then a crossing button | Pins in Python, `def` with inputs, `if` |
-| [2](week_2.md) | [Knobs and Colours](week_2.md) | The knob on a bar graph | A colour knob on the RGB LED | Numbers and maths, `1023 - knob`, random colours |
-| [3](week_3.md) | [How Far, on Average?](week_3.md) | Show the distance | A parking sensor, then smoothing out jumpy readings | `if`/`elif`/`else`, `for` loops, averages |
-| [4](week_4.md) | [A Screen Full of Words](week_4.md) | "Hello!" on the screen | A dashboard: the knob, temperature and light, with labels | Strings, joining text and numbers |
-| [5](week_5.md) | [Alarm!](week_5.md) | A light strip that sees you coming | A tripwire alarm with a secret code | Modes (a variable that remembers what state it's in), `global`, a shared function |
-| [6](week_6.md) | [Invent a Gadget](week_6.md) | (none: plan first) | Each pair's own gadget, from the parts so far | Planning a program, one function per part |
 
 Every page has the full wiring diagram for its own circuits.
 
