@@ -45,6 +45,7 @@ Each week has its own page. Open this week's one in class (a helper will show th
 ## Want to keep going at home?
 - **Carry on with your class projects:** before you go, click **Share** in MakeCode, then scan the **QR code** with a phone or copy the **link** onto paper. It opens at home, no account needed: [Keeping your projects](../saving.md).
 - You don't need your own micro:bit: the **simulators** on https://makecode.microbit.org/ and https://python.microbit.org/ are free.
-- Want your own kit? Look for a micro:bit **V2**, a breakout board and a starter pack of LEDs, resistors and buttons:
+- **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+- For circuits too, add a breakout board and a starter pack of LEDs, resistors and buttons:
   - https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit
   - https://thepihut.com/collections/micro-bit-kits-bundles
