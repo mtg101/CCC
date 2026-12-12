@@ -14,31 +14,10 @@ Different teachers will run it, so the tutorials aren't fixed: there's an exampl
 - [handout.md](handout.md): for students (and families) on the example course. One start page with all the links. Copy it for your own course.
 - [PLAN.md](../PLAN.md): what's still to do before running it.
 
-# What we learned, and what this course does about it
-
-## Every class is a mix of levels
-So every week has the same layers:
-- **Goal**: the tutorial. Everyone can get there.
-- **Change it**: tweak the code you just wrote to make it do something different.
-- **Stretch**: bigger ideas for anyone who finishes, in class or at home.
-- **Too easy?**: a harder tutorial on the same idea, for students who've done lots of Scratch already.
-
-## Fast feedback
-Every tutorial was picked because you see something working within the first few minutes: a ghost blinks, a rocket moves, a boat follows your mouse. No 20 minutes of setting up before anything happens.
-
-## Understand it: the students are in charge, not the instructions
-Assistants walk round asking the same three questions every week (see the [Assistant's guide](assistant_guide.md#the-three-questions)):
-1. What does this block do?
-2. What happens if you change the number?
-3. What could you make it do instead?
-
-We're aiming for "I changed the code and it did a different thing", not just "I swapped the ghost picture".
-
-## Students trickle in
-No big intro. The tutorial link is up on the screen before anyone arrives, and each student gets a 30 second "come in, grab a seat, here's what we're doing this week" as they turn up.
-
-## Nobody needs a Scratch account
-Each week is a new, standalone tutorial, so there's nothing to save between weeks. Students who want to keep going at home can get an account (or ask their family to help them make one), and the handout tells them how.
-
-# Advanced classes
-This course is aimed at beginner and mixed classes. For an advanced class the same weekly template works, but with 2 or 3 bigger tutorials spread over the 6 weeks, and a checkpoint project saved for each stage so students without accounts can carry on where they left off.
+# How it works
+Built on what we learned in the first course. The details, and how to run each class, are in the [teacher's guide](teacher_guide.md).
+- **Every class is a mix of levels,** so every week has a goal (the tutorial), "change it", stretch goals, and a harder tutorial for anyone it's too easy for.
+- **Fast feedback:** every tutorial shows something working in the first few minutes.
+- **Students are in charge, not the instructions:** assistants ask the same [three questions](assistant_guide.md#the-three-questions) every week.
+- **Students trickle in,** so there's no big intro: a 30-second welcome as each one arrives.
+- **Nobody needs a Scratch account:** each week is a new, standalone tutorial.

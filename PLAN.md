@@ -39,7 +39,7 @@ To do, in this order:
   - Week 3: the fruit piano (banana on pin 1, easy peeler on pin 2, easy peeler on GND). Does the strip flicker when the micro:bit makes a sound? (If so, add **set audio pin enabled false** to the handout.)
   - The strip code: Weeks 3 and 6 (`neopixel.NeoPixel(pin0, 8)`, `pin=None`), and the light strip guide's blocks and Python.
   - Helper prep: plug a Grove cable into each strip's input end, cut 8 lights off, tape back the unused white wire, bag 7 sets (see [KIT.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md#helper-prep)).
-- [ ] **When the Techno:bit tracker is published:** put its address in week_6.md, students.md and the course README (search for `TODO: link to the tracker`), and check Week 6's steps (make a track on the page, send it to the micro:bit from the page) match how the page works.
+- [ ] **When the Techno:bit tracker is published:** put its address in week_6.md, students.md and the helper's guide (search for `TODO: link to the tracker`), and check Week 6's steps (make a track on the page, send it to the micro:bit from the page) match how the page works.
 - [ ] Near the end of the course: point students who get a micro:bit at the [light strip guide](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/christmas_lights.md) for an at-home project.
 - [ ] **Later, for another course:** when the pre-wired DFRobot strip clips are back in stock in the UK (click **Notify me** at [The Pi Hut](https://thepihut.com/products/3-pin-led-strip-connector-cables-single-head-5-pieces)), buy some for the leftover 22-light strip pieces.
 
