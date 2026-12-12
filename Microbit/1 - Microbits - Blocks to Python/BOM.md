@@ -22,7 +22,7 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 - **Reusable with the club's Raspberry Pi Picos:** everything here works with a Pico too.
 - **Not counted: the club's 10 Pico kits.** They stay whole, in case we run a Pico course (see [CUPBOARD.md](../../CUPBOARD.md)). Nothing on this list is left off because of them.
 - A class of **12** (the most safeguarding allows). The clips and strips are for **pairs**: 6 pairs + 1 spare set = **7 kits**.
-- **Already in the cupboard, not on this list:** 11 micro:bits, all V2, each with a USB cable, battery pack and batteries (counted 12 December 2026, see [CUPBOARD.md](../../CUPBOARD.md)). (Still to do: test the cables are data cables.)
+- **Already in the cupboard, not on this list:** 11 micro:bits, all V2, each with a USB cable, battery pack and batteries (counted 12 December 2026, see [CUPBOARD.md](../../CUPBOARD.md)). All 11 cables are data cables (checked 13 December 2026).
 - Prices are **inc VAT**. Check before ordering.
 
 ## 3 more micro:bits

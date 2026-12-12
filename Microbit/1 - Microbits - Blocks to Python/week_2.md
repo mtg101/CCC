@@ -12,14 +12,14 @@ Real games need a few more blocks: **variables** to keep the score, **if** to de
 - **Quick win:** [Coin Flipper](https://makecode.microbit.org/#tutorial:/projects/coin-flipper). Heads or tails, picked at random.
   - **Change it:** make the coin spin longer before it lands. Add a sound for heads and another for tails.
 - **Menu** (easier ones first):
-  - [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess): a guessing game to play with friends
+  - [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess): hold it on your forehead and guess the word your friends act out. Tilt forward if you got it, back to pass
   - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds): press the button when you think exactly 7 seconds have passed
-  - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors)
-    - **Change it:** add lizard and Spock. Keep score: how many wins for A, how many for B?
   - [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato): pass it round before it goes off
   - [Step Counter](https://makecode.microbit.org/#tutorial:/projects/step-counter): put it in your sock and walk round the room
   - [Stopwatch](https://makecode.microbit.org/#tutorial:/projects/stopwatch)
   - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot)
+  - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors): long, but every step is easy
+    - **Change it:** add lizard and Spock. Keep score: how many wins for A, how many for B?
   - [Crashy Bird](https://makecode.microbit.org/#tutorial:/projects/crashy-bird): the hardest, a whole arcade game
 - **Change it:** make your game get harder the longer you play. Add a winning sound and a losing sound. Show a high score.
 - **Combo score:** give your game a **streak**: each hit in a row is worth more. Make a variable `streak` that goes up on a hit and back to 0 on a miss, then **change score by** (10 × streak). Remember this one: it comes back in Week 5!
