@@ -58,6 +58,11 @@ To do, in this order:
   - Decided (12 December 2026): **buy 3 more micro:bits.** Safeguarding allows at most 12 students in a class, and we keep 2 spares (a helper's demo, and cover for one broken or taken home by accident): 14 in all. Three micro:bit V2 Go packs, £54, are on the [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md).
 - [ ] Test every USB cable is a **data** cable and label the good ones.
 - [ ] Order the kit ([BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)): pairs, so 7 sets.
+- [ ] **Work out MakeCode accounts, so students can keep going after the course.** Each lesson stands alone, so nobody *needs* an account in class (Share links and saving work without one: see the course README's [Saving work](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md#saving-work-no-accounts-needed)). But an account keeps all their projects safe in the cloud, at club and at home. MakeCode has no accounts of its own: students sign in with a Microsoft, Google or Clever account. To find out:
+  - **No school accounts** (decided 13 December 2026): students use an account their family sets up at home, or none.
+  - **Home accounts:** for under-13s, a parent sets up the account (Google Family Link or a Microsoft family account). Ask the Club Manager to email families how to do it, with the link, before Week 1.
+  - **In class:** a slot in Week 1 to sign in (or to pick "no account" and use Share links), and a **sign out** step at the end of every class: the school's laptops are shared, and the next student mustn't land in someone else's account. Helpers never type a student's password, and the club never makes or keeps accounts for them.
+  - Week 6's python.microbit.org has no accounts at all: **Save** downloads a file. Decide how students take that home.
 - [ ] Helper prep: cut the strips into pieces with their clips, and bag a set per pair (see [KIT.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md#helper-prep)).
 
 ## Festive lights (micro:bit NeoPixels)
