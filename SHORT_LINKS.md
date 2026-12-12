@@ -6,6 +6,7 @@ GitHub page addresses are long, and assistants have to type them into every lapt
 Each one shows the page as a web page on GitHub Pages, built from its Markdown here. They're ours, so they never expire and have no adverts. On those pages:
 - **Every link opens in a new tab**, so clicking a tutorial never loses the handout. (Markdown on GitHub can't do that, which is why we don't send students to the GitHub page.)
 - **Leaving the page asks "are you sure?"** (the back button, closing the tab). Browsers only ask once the page has been clicked, and write their own message.
+- **Made for the school's small laptop screens:** soft colours rather than bright white (and dark, if the laptop is set to dark mode), compact headings, and pictures as wide as the text. Click a picture (a wiring diagram, say) to open it full size in a new tab.
 - Pages a handout links to (the course's student page, a guide like the [connecting guide](Microbit/connecting.md)) are built too, so students stay off GitHub. Each page has a "This page on GitHub" link at the bottom.
 
 Keep editing the Markdown here as usual: the web pages rebuild by themselves a couple of minutes after a push.

@@ -31,6 +31,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 from markdown_it import MarkdownIt
+from markdown_it.token import Token
 from mdit_py_plugins.anchors import anchors_plugin
 
 REPO = Path(__file__).resolve().parents[2]
@@ -57,7 +58,10 @@ REDIRECT = """<!DOCTYPE html>
 </html>
 """
 
-# A handout. Looks roughly like GitHub, readable on the school's small laptop screens.
+# A handout. Built for the school's small laptop screens: compact headings and spacing,
+# a comfortable reading width, wiring diagrams as wide as the text (click one to open it
+# full size in a new tab, for reading hole numbers), and tables that scroll rather than squash. Soft colours rather than glaring white, and a dark version
+# when the laptop is set to dark mode.
 # The script asks "are you sure?" before leaving the page: browsers only show it once
 # the page has been clicked or tapped, and write their own message.
 HANDOUT = """<!DOCTYPE html>
@@ -66,26 +70,45 @@ HANDOUT = """<!DOCTYPE html>
 <meta charset="utf-8">
 <title>{title}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <style>
-body {{ font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px;
-       line-height: 1.5; color: #1f2328; background: #fff; margin: 0; }}
-main {{ max-width: 900px; margin: 0 auto; padding: 16px 24px 40px; }}
-h1, h2 {{ border-bottom: 1px solid #d1d9e0; padding-bottom: .3em; }}
-h1 {{ font-size: 1.9em; }} h2 {{ font-size: 1.5em; }} h3 {{ font-size: 1.25em; }}
-h1, h2, h3, h4 {{ margin: 1.2em 0 .6em; line-height: 1.25; }}
-a {{ color: #0969da; }}
-code {{ font-family: Consolas, Menlo, monospace; font-size: 90%; background: #eff1f3;
-       padding: .15em .35em; border-radius: 5px; }}
-pre {{ background: #f6f8fa; padding: 12px 16px; border-radius: 6px; overflow: auto; }}
-pre code {{ background: none; padding: 0; font-size: 90%; }}
-table {{ border-collapse: collapse; margin: 1em 0; display: block; overflow: auto; }}
-th, td {{ border: 1px solid #d1d9e0; padding: 6px 12px; vertical-align: top; }}
-th {{ background: #f6f8fa; }}
-tr:nth-child(2n) td {{ background: #f6f8fa; }}
-img {{ max-width: 100%; }}
-blockquote {{ margin: 0; padding: 0 1em; color: #59636e; border-left: .25em solid #d1d9e0; }}
-hr {{ border: 0; border-top: 1px solid #d1d9e0; margin: 24px 0; }}
-footer {{ margin-top: 40px; font-size: 85%; color: #59636e; }}
+:root {{ --bg: #f3f1ec; --text: #24292f; --muted: #5b636d; --link: #0b5cc2;
+        --line: #d6d2c8; --code: #e6e2d8; --panel: #ebe8e0; }}
+@media (prefers-color-scheme: dark) {{
+  :root {{ --bg: #1e2227; --text: #d5d9de; --muted: #9aa3ad; --link: #74b4ff;
+          --line: #3a4048; --code: #2d333b; --panel: #262b31; }}
+}}
+html {{ background: var(--bg); }}
+body {{ font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif;
+       font-size: clamp(15px, 1.1vw + 9px, 18px); line-height: 1.5;
+       color: var(--text); background: var(--bg); margin: 0; }}
+main {{ max-width: 46em; margin: 0 auto; padding: .6em 1.2em 2em; }}
+h1 {{ font-size: 1.15em; font-weight: 600; color: var(--muted); margin: .4em 0 0; }}
+h2 {{ font-size: 1.45em; margin: .2em 0 .5em; padding-bottom: .2em; border-bottom: 1px solid var(--line); }}
+h3 {{ font-size: 1.2em; margin: 1.1em 0 .4em; }}
+h4 {{ font-size: 1.05em; margin: 1em 0 .3em; }}
+h1, h2, h3, h4 {{ line-height: 1.25; }}
+h1 + h2 {{ margin-top: .1em; }}
+p, ul, ol, table, pre, blockquote {{ margin: .5em 0; }}
+ul, ol {{ padding-left: 1.4em; }}
+li {{ margin: .15em 0; }}
+li > ul, li > ol {{ margin: .15em 0; }}
+a {{ color: var(--link); text-underline-offset: 2px; }}
+code {{ font-family: Consolas, Menlo, monospace; font-size: 88%; background: var(--code);
+       padding: .1em .3em; border-radius: 4px; }}
+pre {{ background: var(--panel); padding: .7em 1em; border-radius: 6px; overflow: auto; }}
+pre code {{ background: none; padding: 0; }}
+table {{ border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }}
+th, td {{ border: 1px solid var(--line); padding: .3em .6em; vertical-align: top; }}
+th {{ background: var(--panel); text-align: left; }}
+img {{ max-width: 100%; height: auto; display: block; margin: .6em auto; border-radius: 6px; }}
+a.picture {{ display: block; cursor: zoom-in; }}
+blockquote {{ padding: .1em 1em; color: var(--muted); border-left: .25em solid var(--line); }}
+hr {{ border: 0; border-top: 1px solid var(--line); margin: 1.2em 0; }}
+footer {{ margin-top: 2em; font-size: 85%; color: var(--muted); }}
+@media (prefers-color-scheme: dark) {{
+  img {{ filter: brightness(.9); }}
+}}
 </style>
 </head>
 <body>
@@ -182,6 +205,22 @@ def walk(tokens):
             yield from walk(tok.children)
 
 
+def picture_links(children):
+    """Wrap each picture that isn't already a link in a link to itself."""
+    out, depth = [], 0
+    for tok in children:
+        depth += tok.type == "link_open"
+        depth -= tok.type == "link_close"
+        if tok.type == "image" and depth == 0:
+            link = Token("link_open", "a", 1)
+            link.attrs = {"href": tok.attrGet("src"), "target": "_blank", "rel": "noopener",
+                          "class": "picture", "title": "Open the picture full size"}
+            out += [link, tok, Token("link_close", "a", -1)]
+        else:
+            out.append(tok)
+    return out
+
+
 def local_target(href, page):
     """The repo path and #fragment a relative link points at, or None if it's not local."""
     parts = urlsplit(href)
@@ -226,6 +265,9 @@ class Site:
                     tok.attrSet("rel", "noopener")
             elif tok.type == "image":
                 tok.attrSet("src", self.fix(tok.attrGet("src") or "", page, here))
+        for tok in walk(tokens):  # every picture opens full size in a new tab
+            if tok.type == "inline" and tok.children:
+                tok.children = picture_links(tok.children)
         for i, tok in enumerate(tokens):  # no title given: the first heading, for the browser tab
             if not title and tok.type == "heading_open":
                 title = tokens[i + 1].content
