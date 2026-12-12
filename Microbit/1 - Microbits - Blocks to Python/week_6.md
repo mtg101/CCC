@@ -62,12 +62,13 @@ music.play(["C4:4", "D4", "E4", "C4", "C4", "D4", "E4", "C4"])
 
 ### Then: make your own techno track
 Remember the music from Week 4? That was **Techno:bit**: one micro:bit playing drums, bass and a tune all at once. Now **you** make the music, on a web page, and play it on your micro:bit. There's no wrong answer: only what sounds good to you.
-1. Open the **Techno:bit tracker** <!-- TODO: link to the tracker page once it's published (see PLAN.md) --> (**link coming soon**: a helper will show it on the TV). Time runs down the page, and each column is an instrument: lead, bass, harmony and drums. Click a square, type a note, and press play to hear it.
-2. **Start with the drums:** a kick every 4 rows and a snare in between. Then add a bass line, then a tune on top.
-3. **Put it on your micro:bit:** plug it in and send your song from the tracker page (it shows you how). Unplug it, battery pack on: your micro:bit plays your track!
+1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)**. It opens with a tune: press **▶ Song** to hear it, then **New** to start your own. Time runs down the page, and there are 4 tracks side by side: each can play any instrument.
+2. Pick an instrument on the right, click a square, and type a note: the bottom row of letters (**Z X C V**...) plays like a piano. **Start with the drums:** a kick every 4 rows and a snare in between. Then add a bass line, then a tune on top. Press **▶ Song** to hear it.
+3. **Put it on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect**. It plays straight away (**B** stops it). Unplug it, battery pack on: your micro:bit plays your track!
+   **Send to micro:bit** doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
 - **Change it:** make it faster or slower, try a different instrument, add a second part that plays after the first.
-- **With your partner:** one of you makes the drums and bass, the other the tune, then put them together.
-- **Curious how it works?** Your song is saved as text, one row per line, and a Python program on the micro:bit reads it and turns it into sound. Ask a helper to show you.
+- **With your partner:** share one laptop and take turns: one of you makes the drums and bass, the other adds the tune on top.
+- **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask a helper to show you.
 
 ### Then: the light strips, in Python (with your partner)
 Clip your Week 3 light strip back on, the same way: **pin 0** to **yellow**, **3V** to **red**, **GND** to **black**. In MicroPython, each light is a list item holding (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.
