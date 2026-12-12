@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1470" viewBox="0 0 900 1470">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1496" viewBox="0 0 900 1496">
 <style>
 text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; }
 .title { font-size: 24px; font-weight: 600; fill: #222; }
@@ -21,7 +21,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .left { text-anchor: start; }
 .end { text-anchor: end; }
 </style>
-<rect width="900" height="1470" fill="#fff"/>
+<rect width="900" height="1496" fill="#fff"/>
 <text x="450.0" y="40" class="title">The alarm: a distance sensor and a light strip</text>
 <rect x="134.0" y="350" width="632.0" height="140" rx="6" fill="#151515"/>
 <rect x="164.0" y="352" width="572.0" height="30" fill="#000"/>
@@ -613,7 +613,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <circle cx="552" cy="1102" r="20" fill="#f2c600" opacity="0.25"/>
 <rect x="540" y="1090" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
 <circle cx="552" cy="1102" r="7" fill="#f2c600"/>
-<rect x="-13.050000000000011" y="1142" width="718.1" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="346.0" y="1156" class="label">A short piece of light strip (about 10 lights), its clip's three wires pushed into the breadboard</text>
+<rect x="16.150000000000034" y="1142" width="659.6999999999999" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="346.0" y="1156" class="label">A short piece of light strip (8 lights): the pins of its cable pushed into the breadboard</text>
 <path d="M198.0,420 C198.0,526.0 198,526.0 198,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
 <path d="M198.0,420 C198.0,526.0 198,526.0 198,632" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
 <rect x="192.0" y="414" width="12" height="12" rx="2" fill="#222"/>
@@ -623,7 +623,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="192" y="722" width="12" height="12" rx="2" fill="#222"/>
 <rect x="192" y="770" width="12" height="12" rx="2" fill="#222"/>
 <path d="M198,1030 C198,951.0 198,951.0 198,872" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
-<path d="M198,1030 C198,951.0 198,951.0 198,872" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<path d="M198,1030 C198,951.0 198,951.0 198,872" fill="none" stroke="#f2c600" stroke-width="6" stroke-linecap="round"/>
 <rect x="192" y="1024" width="12" height="12" rx="2" fill="#222"/>
 <rect x="192" y="866" width="12" height="12" rx="2" fill="#222"/>
 <path d="M582.0,420 C582.0,526.0 558,526.0 558,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
@@ -709,22 +709,25 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="72" y="1220" class="head left">The wires</text>
 <line x1="72" y1="1241" x2="106" y2="1241" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1241" x2="106" y2="1241" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1246" class="note left">Pin 0 to j5. A short wire jumps the middle gap from f5 to e5, and the strip's DIN wire goes in a5.</text>
+<text x="122" y="1246" class="note left">Pin 0 to j5. A short wire jumps the middle gap from f5 to e5.</text>
 <line x1="72" y1="1267" x2="106" y2="1267" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1267" x2="106" y2="1267" stroke="#f08c00" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1272" class="note left">3V to j20, the sensor's VCC, as in Week 3. A short red wire from i20 to the top + line.</text>
+<line x1="72" y1="1267" x2="106" y2="1267" stroke="#f2c600" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1272" class="note left">The strip cable's yellow (data) pin goes in a5. Its white one isn't used.</text>
 <line x1="72" y1="1293" x2="106" y2="1293" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1293" x2="106" y2="1293" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1298" class="note left">A long wire joins the top + line to the bottom + line. The strip's 5V wire goes in the bottom + line.</text>
+<line x1="72" y1="1293" x2="106" y2="1293" stroke="#f08c00" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1298" class="note left">3V to j20, the sensor's VCC, as in Week 3. A short red wire from i20 to the top + line.</text>
 <line x1="72" y1="1319" x2="106" y2="1319" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1319" x2="106" y2="1319" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1324" class="note left">0V to the top − line, and a long wire joins it to the bottom − line, where the strip's GND goes.</text>
+<line x1="72" y1="1319" x2="106" y2="1319" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1324" class="note left">A long wire joins the top + line to the bottom + line. The strip's 5V wire goes in the bottom + line.</text>
 <line x1="72" y1="1345" x2="106" y2="1345" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1345" x2="106" y2="1345" stroke="#7b4fc9" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1350" class="note left">Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line, as in Week 3.</text>
-<polygon points="89,1356 106,1380 72,1380" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
-<text x="89" y="1377" class="tiny">!</text>
-<text x="122" y="1376" class="note left warn">Read the labels on your strip's clip, not the wire colours: they change between makers.</text>
-<text x="122" y="1396" class="note left">The strip runs from the micro:bit's 3V: keep its brightness at 40 or less.</text>
-<text x="72" y="1430" class="note left">Shaded: each numbered line of five holes (a–e, or f–j) is joined inside the breadboard.</text>
+<line x1="72" y1="1345" x2="106" y2="1345" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1350" class="note left">0V to the top − line, and a long wire joins it to the bottom − line, where the strip's GND goes.</text>
+<line x1="72" y1="1371" x2="106" y2="1371" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1371" x2="106" y2="1371" stroke="#7b4fc9" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1376" class="note left">Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line, as in Week 3.</text>
+<polygon points="89,1382 106,1406 72,1406" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
+<text x="89" y="1403" class="tiny">!</text>
+<text x="122" y="1402" class="note left warn">Check your strip cable's colours on the first one: yellow data, red power, black GND.</text>
+<text x="122" y="1422" class="note left">The strip runs from the micro:bit's 3V: keep its brightness at 40 or less.</text>
+<text x="72" y="1456" class="note left">Shaded: each numbered line of five holes (a–e, or f–j) is joined inside the breadboard.</text>
 </svg>

@@ -67,13 +67,13 @@ Remember the music from Week 4? **[Techno:bit](https://github.com/mtg101/Techno-
 - **Challenge:** write a tune of your own into it.
 
 ### Then: the light strips, in Python (with your partner)
-Clip your Week 3 light strip back on, the same way: **pin 0** to **DIN**, **3V** to **5V**, **GND** to **GND**. In MicroPython, each light is a list item holding (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.
+Clip your Week 3 light strip back on, the same way: **pin 0** to **yellow**, **3V** to **red**, **GND** to **black**. In MicroPython, each light is a list item holding (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.
 
 ```python
 from microbit import *
 import neopixel
 
-np = neopixel.NeoPixel(pin0, 10)
+np = neopixel.NeoPixel(pin0, 8)
 
 def fill(colour):
     for i in range(len(np)):
@@ -88,7 +88,7 @@ while True:
 ```
 
 `fill` is **your own function**: you made up its name and what it does, and now you can use it as many times as you like.
-- **Change it:** write a function `chase(colour)` that lights one light at a time along the strip. Or `twinkle()`, that lights a random light (`random.randint(0, 9)`).
+- **Change it:** write a function `chase(colour)` that lights one light at a time along the strip. Or `twinkle()`, that lights a random light (`random.randint(0, 7)`).
 - **Challenge:** button A and B change between your patterns. Keep whole-strip flashes slower than 3 a second (a `sleep` of 300 or more).
 - **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`.
 

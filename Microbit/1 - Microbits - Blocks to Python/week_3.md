@@ -24,14 +24,14 @@ Put the same code on both micro:bits and press A. Then send pictures, or numbers
 ### Then: a fruit piano
 Fruit conducts electricity, so it can be a button!
 1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
-2. Clip a lead from **pin 1** to a **banana**, and one from **pin 2** to another fruit.
+2. Clip a lead from **pin 1** to the **banana**, and one from **pin 2** to the other orange.
 3. Code it: **on pin P1 pressed** → **play tone Middle C**. **On pin P2 pressed** → **play tone Middle E**. And for a third note, **on logo pressed** → **play tone Middle G**.
-4. Hold the orange and tap a banana. Music!
+4. Hold the GND orange and tap the banana or the other orange. Music!
 
 **Change it:** play a short tune instead of one note. Make each fruit show a picture too.
 
 ### Then: light up a strip
-Clip a strip of colour-changing lights to the micro:bit: **pin 0** to the strip's **DIN**, **3V** to its **5V**, **GND** to its **GND**, on the end its arrows point away from. A helper will show you. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
+Clip a strip of colour-changing lights to the micro:bit, on the pins of its cable: **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (the white one isn't used). A helper will show you. Our pieces have **8 lights**. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
 
 Keep the **brightness at 40 or less**, and whole-strip flashes slower than 3 a second (see [the safety notes](christmas_lights.md#ask-a-grown-up-to-read-this-bit-with-you)).
 

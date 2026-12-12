@@ -29,15 +29,15 @@ No headphones, in any week: the micro:bits beep out loud, and that's fine.
 | Item | Per pair | For 6 pairs | Notes |
 |---|---|---|---|
 | Sticky notes + marker | 1 note | 1 pad | Each pair's radio group number. Stops the class flooding each other's micro:bits. |
-| WS2812 (NeoPixel) strip piece, about 10 lights, with a strip clip snapped on (its 3 wires come already fitted) and a jumper pin in each wire's socket, for the crocodile clips to grip | 1 | 6 | Cut from 1 m strips (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
-| Crocodile clip leads | 7 | 42 | 3 for the strip (pin 0 to DIN, 3V to 5V, GND to GND), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
-| Fruit | 2 bananas and 1 easy peeler | 12 bananas and 6 easy peelers (plus a spare set) | Bought the day before (see [BOM.md](BOM.md)). Not for eating afterwards. Spoons or bits of foil work too, if the fruit runs out. |
+| Light strip piece (NeoPixel-style, SK6812), 8 lights, cut from the plug end of a strip, with a Grove to male jumper cable plugged in, for the crocodile clips to grip | 1 | 6 | Cut from 1 m strips (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
+| Crocodile clip leads | 7 | 42 | 3 for the strip (pin 0 to yellow, 3V to red, GND to black), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
+| Fruit | 1 banana and 2 easy peelers | 7 bananas and 14 easy peelers (one set per pair, plus a spare set) | Bought the day before (see [BOM.md](BOM.md)). Not for eating afterwards. Spoons or bits of foil work too, if the fruit runs out. |
 
 ## Week 6: Real Python (per pair)
 The same strip pieces and crocodile leads as Week 3, 4 leads per pair (strip plus a spare). No fruit.
 
 ### Helper prep
-- Cut the strips into pieces of 10 lights (on the copper pads), and snap a strip clip onto the **DIN** end of each piece (the end the arrows point away from). Push a male to male jumper wire into each of the clip's 3 sockets, and leave them in.
+- Plug a Grove to male jumper cable into the **input** end of each of the 7 strips (the arrows on the strip point away from it). Then cut the first **8 lights** off that end with scissors, at the marked cut point. Fold the cable's unused **white** wire back with a bit of tape, so nobody clips onto it. Keep the leftover 22-light pieces in the cupboard for later courses.
 - Bag each pair's set: a strip piece and 7 crocodile leads.
 - Set up one strip piece running a rainbow, to show at the start of Week 3.
 

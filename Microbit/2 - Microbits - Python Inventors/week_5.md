@@ -9,14 +9,14 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 Today you build a real alarm: the distance sensor is a tripwire, a light strip flashes and the micro:bit wails, and only your secret code turns it off. Real alarms, game consoles and washing machines are all built the same way: the program is always in one **mode**, and things that happen switch it to another.
 
 ### Quick win: lights that see you coming
-![Wiring diagram: the distance sensor in f20 to f23 as in Week 3, and a short light strip below the breadboard. Pin 0 to j5, a short wire from f5 to e5 across the gap, and the strip's DIN wire in a5. 3V to j20, and a short wire from i20 to the top plus line. Long wires at the left join the top plus and minus lines to the bottom ones. The strip's 5V wire goes in the bottom plus line, its GND wire in the bottom minus line. Pin 1 to j21, pin 2 to j22, and j23 to the top minus line.](diagrams/strip_distance.png)
+![Wiring diagram: the distance sensor in f20 to f23 as in Week 3, and a short light strip below the breadboard. Pin 0 to j5, a short wire from f5 to e5 across the gap, and the yellow (data) pin of the strip's cable in a5. 3V to j20, and a short wire from i20 to the top plus line. Long wires at the left join the top plus and minus lines to the bottom ones. The strip's 5V wire goes in the bottom plus line, its GND wire in the bottom minus line. Pin 1 to j21, pin 2 to j22, and j23 to the top minus line.](diagrams/strip_distance.png)
 
 1. **Build:** the distance sensor from Week 3, in **f20** to **f23** (pin **1** → **j21**, pin **2** → **j22**, **j23** → the top **− line**), but this time **3V** → **j20** *and* a short wire from **i20** to the top **+ line**, so the strip can share the power.
-2. **The strip:** push the three jumper wires in its clip's sockets into the breadboard: **DIN** into **a5**, **5V** into the bottom **+ line**, **GND** into the bottom **− line**. Then pin **0** → **j5**, a short wire across the gap from **f5** to **e5**, and two long wires at the left-hand end joining the top **+** and **−** lines to the bottom ones. **0V** → the top **− line**.
+2. **The strip:** push the pins of its cable into the breadboard: **yellow** (data) into **a5**, **red** into the bottom **+ line**, **black** into the bottom **− line**. The **white** one isn't used: leave it out. Then pin **0** → **j5**, a short wire across the gap from **f5** to **e5**, and two long wires at the left-hand end joining the top **+** and **−** lines to the bottom ones. **0V** → the top **− line**.
 3. **Code:** add two extensions: **sonar** and **neopixel**. Then:
 
 ```python
-strip = neopixel.create(DigitalPin.P0, 10, NeoPixelMode.RGB)
+strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)
 strip.set_brightness(40)
 
 def on_forever():
@@ -37,7 +37,7 @@ The closer you get, the more lights come on:
 ```python
 def on_forever():
     distance = sonar.ping(DigitalPin.P1, DigitalPin.P2, PingUnit.CENTIMETERS)
-    lit = 10 - distance // 5
+    lit = 8 - distance // 5
     strip.clear()
     for i in range(lit):
         strip.set_pixel_color(i, neopixel.colors(NeoPixelColors.BLUE))
@@ -53,7 +53,7 @@ The program is always in one of three **modes**: `"off"`, `"armed"` or `"alarm"`
 
 ```python
 pins.set_audio_pin_enabled(False)
-strip = neopixel.create(DigitalPin.P0, 10, NeoPixelMode.RGB)
+strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)
 strip.set_brightness(40)
 mode = "off"
 

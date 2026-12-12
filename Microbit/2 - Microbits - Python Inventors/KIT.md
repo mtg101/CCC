@@ -13,7 +13,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 | Battery pack (2 × AAA) and batteries | 1 per pair | For Week 6's gadgets, away from the laptop. (The distance sensor may not work on batteries: see the BOM.) |
 | Laptops with Chrome or Edge | 1 per pair (2 is better) | One builds, one codes. Chrome/Edge download straight to the micro:bit (WebUSB). |
 | Projector or big screen | 1 | For this week's short link and the wiring diagram. |
-| **Kit box** (one per pair) | 7 | See below. |
+| **Kit box** (one per pair, plus a spare) | 7 | See below. |
 
 ## In each kit box
 | Item | How many | First used |
@@ -32,7 +32,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 ## From Blocks to Python's kit
 | Item | Per pair | Notes |
 |---|---|---|
-| Light strip piece (about 10 lights) with its pre-wired strip clip and jumper wires | 1 | Week 5's alarm, and Week 6's gadgets. The jumper wires in the clip's sockets push straight into the breadboard (to test). See [Blocks to Python's KIT.md](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md). |
+| Light strip piece (8 lights, with its Grove to male jumper cable) | 1 | Week 5's alarm, and Week 6's gadgets. The cable's male pins push straight into the breadboard (yellow = data, red = power, black = GND, white not used). See [Blocks to Python's KIT.md](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md). |
 
 ## Helper prep
 - **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Use the spare male headers. Check every LED lights, and every button clicks.

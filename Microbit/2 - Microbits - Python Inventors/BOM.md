@@ -6,7 +6,7 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 ## Assumptions
 - **Agreed with the Club Manager:** we buy this kit before the course.
 - A class of **12** (the most safeguarding allows) in **pairs**, plus a spare kit: **7 kits**. (14 if it's one each.)
-- **Already in the cupboard, not on this list:** micro:bits (all V2), battery packs, USB cables, storage boxes. **From Blocks to Python:** the light strips (with their pre-wired strip clips and jumper wires) and crocodile leads, see [its BOM](../1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md).
+- **Already in the cupboard, not on this list:** micro:bits (all V2), battery packs, USB cables, storage boxes. **From Blocks to Python:** the light strip pieces (8 lights, each with a Grove to male jumper cable) and crocodile leads, see [its BOM](../1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md).
 - **Reusable with the club's Raspberry Pi Picos:** apart from the micro:bit breakouts, everything here works with a Pico too (3.3 V, the same resistors).
 - **Not counted: the club's 10 Pico kits.** They have breadboards, wires, resistors and LEDs, but they stay whole, in case we run a Pico course (see [CUPBOARD.md](../../CUPBOARD.md)). Nothing on this list is left off because of them.
 - Prices are **inc VAT**, from Kitronik where we've picked a product, otherwise a rough guess marked **~**. Check before ordering.

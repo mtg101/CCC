@@ -245,7 +245,7 @@ DISTANCE = {
 STRIP_LEDS = 8
 
 # Python Inventors Week 5, the alarm: the distance sensor from Week 3, plus a short light strip (from Blocks to
-# Python) on pin 0. The strip clip's three wires push straight into the breadboard: data into the bottom half, power
+# Python) on pin 0. The pins of the strip's Grove to male jumper cable push straight into the breadboard (white not used): data into the bottom half, power
 # and GND into the bottom rails. A short wire jumps the middle gap to join pin 0 to the data line, and two long wires
 # at the left-hand end join the bottom rails to the top ones (3V on the top +, 0V on the top −).
 STRIP_DISTANCE = {
@@ -254,11 +254,11 @@ STRIP_DISTANCE = {
     "breakout": True,
     "sonar": DISTANCE["sonar"],
     "strip": {"x": 78, "y": 1080, "leds": STRIP_LEDS,
-              "label": "A short piece of light strip (about 10 lights), its clip's three wires pushed into the breadboard"},
+              "label": "A short piece of light strip (8 lights): the pins of its cable pushed into the breadboard"},
     "wires": [
         {"from": "P0", "to": "j5", "colour": "green", "clip": "none"},
         {"from": "f5", "to": "e5", "colour": "green", "clip": "none"},
-        {"from": "STRIP_DIN", "to": "a5", "colour": "green", "clip": "none"},
+        {"from": "STRIP_DIN", "to": "a5", "colour": "yellow", "clip": "none"},
         {"from": "3V", "to": "j20", "colour": "orange", "clip": "none"},
         {"from": "i20", "to": "top+19", "colour": "red", "clip": "none"},
         {"from": "top+2", "to": "bot+2", "colour": "red", "clip": "none"},
@@ -271,12 +271,13 @@ STRIP_DISTANCE = {
         {"from": "j23", "to": "top-23", "colour": "black", "clip": "none"},
     ],
     "notes": [
-        ("green", "Pin 0 to j5. A short wire jumps the middle gap from f5 to e5, and the strip's DIN wire goes in a5."),
+        ("green", "Pin 0 to j5. A short wire jumps the middle gap from f5 to e5."),
+        ("yellow", "The strip cable's yellow (data) pin goes in a5. Its white one isn't used."),
         ("orange", "3V to j20, the sensor's VCC, as in Week 3. A short red wire from i20 to the top + line."),
         ("red", "A long wire joins the top + line to the bottom + line. The strip's 5V wire goes in the bottom + line."),
         ("black", "0V to the top − line, and a long wire joins it to the bottom − line, where the strip's GND goes."),
         ("purple", "Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line, as in Week 3."),
-        ("warn", "Read the labels on your strip's clip, not the wire colours: they change between makers."),
+        ("warn", "Check your strip cable's colours on the first one: yellow data, red power, black GND."),
         (None, "The strip runs from the micro:bit's 3V: keep its brightness at 40 or less."),
     ],
     "shaded_note": True,
