@@ -16,6 +16,7 @@ Use one of these, or make up your own:
 - **A safe:** turn the knob to each number of the combination, shown on the screen, and press the button after each one. Get it right and the RGB LED goes green. (Knob, button, screen, RGB LED.)
 - **A quiz machine:** questions on the screen, answers on A and B, and the strip shows your score. (Screen, strip.)
 - **A room monitor:** temperature and light level on the screen, and the RGB LED goes red when it's too hot. (Screen, RGB LED.)
+- **A Game of Life machine:** start from Week 4's big challenge. The knob sets how full the screen starts, the button starts again, and the micro:bit beeps when everything has died. (Screen, knob, button.)
 - **A radio doorbell** (with another pair): the distance sensor sees someone at the door, and the other micro:bit plays a tune and shows it on its screen.
 
 ### 2. Plan it, on paper (10 minutes)

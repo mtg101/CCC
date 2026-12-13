@@ -1,65 +1,64 @@
 # micro:bits: Blocks to Python
-## Week 4: Blocks Are Python Too
+## Week 4: Why Type? Blocks vs Python
 Week 4 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-4](https://mtg101.github.io/CCC/mb-btp-4)** ([TV version](https://mtg101.github.io/CCC/mb-btp-4/tv))
 
 How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
 
-**Listen to this first.** A helper will play you **[Techno:bit](https://github.com/mtg101/Techno-bit)**: one micro:bit playing a whole tune, bass, tune and drums all at once. You can't do that with blocks. It's written in **Python**, a language real programmers use every day. And here's the secret: your blocks have been writing Python for you the whole time.
+Blocks and Python can do the same things in MakeCode. So why do programmers type? Today you find out for yourselves, **in pairs**: for each job below, **one of you does it in Blocks, the other in Python**, side by side. Then compare: which was easier? Which was quicker? Swap for the next job.
 
-### Quick win: a shake dice, then flip it
-1. Start a **New Project**. Build a dice in blocks: **on shake** → **show number**, with **pick random 1 to 6** inside it.
-2. Test it in the simulator: click **SHAKE** on the micro:bit on the left.
-3. Click **Python** at the top of MakeCode. You should see:
+### Quick win: a magic 8-ball, two ways
+Shake it, and it answers your question.
+- **Blocks:** **set** `answers` **to** an **array of** words (in **Arrays**), then **on shake** → **show string** → **get value at** (**pick random** 0 to 19) from `answers`. Click the **+** to add each answer. Give it **20** answers.
+- **Python:** type this, with 20 answers of your own:
 
 ```python
+answers = ["Yes", "No", "Maybe", "Ask again", "Definitely", "No way",
+           "Of course", "Never", "Probably", "I doubt it"]
+
 def on_gesture_shake():
-    basic.show_number(randint(1, 6))
+    basic.show_string(answers[randint(0, len(answers) - 1)])
 input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 ```
 
-That's the same program, written as Python!
+Which one was easier to give 20 answers? Which one is easier to change an answer in?
 
-**Change it, by typing:** change `6` to `20`, then flip back to **Blocks**. What happened to the blocks? Change `SHAKE` to `LOGO_UP` (delete `SHAKE`, then type a dot after `Gesture` to see the choices). How do you roll the dice now?
+### More jobs, two ways
+Swap who does Blocks and who does Python each time.
 
-### Then: type one yourself
-Start a **New Project** and switch to **Python** before adding anything. Type this (no copy and paste!), with your own name:
+| Job | In Blocks | In Python |
+|---|---|---|
+| **A 10-frame animation:** a stick person waving | 10 **show leds** blocks, clicking every dot | Copy one `basic.show_leds("""...""")`, paste it, and change a few `#`s and `.`s |
+| **"Make everything twice as fast"** in a program with lots of **pause**s | Find and click every pause block | **Ctrl+H** (find and replace): replace `500` with `250` |
+| **A combo score:** each hit in a row is worth more | Three maths blocks, one inside another | `score = score + 10 * streak` |
+| **Give your code to a friend** to type in at home | Describe every block, or draw them | Write it on paper, or paste it in a message |
+| **See your whole program on this small screen:** open the biggest thing you've made | Scroll round a sprawl of blocks | How many lines fit on the screen? |
+
+### Then: loops and lists
+Python really wins when you do the same thing lots of times. Type this:
 
 ```python
-basic.show_string("Hello!")
-
-def on_button_pressed_a():
-    basic.show_icon(IconNames.HEART)
-input.on_button_pressed(Button.A, on_button_pressed_a)
-
-def on_button_pressed_b():
-    basic.show_string("My name is Sam")
-input.on_button_pressed(Button.B, on_button_pressed_b)
+for x in range(5):
+    led.plot(x, 2)
+    basic.pause(200)
 ```
 
-Handy tricks:
-- Type `basic.` and a list pops up. The arrow keys and **Enter** pick from it.
-- Stuck? Flip to **Blocks**, add the block you need, and flip back: it writes the Python for you.
+Flip to Blocks to see it. Now a tune as a list of notes (262 is middle C):
 
-**What's `def`?** It means "define": a set of instructions with a name. The line after it says when to run them. The lines pushed in (indented) are what's inside. **In Python, the indent is the block.**
+```python
+notes = [262, 294, 330, 349, 392, 440, 494, 523]
 
-### Bug hunt
-Break your code one way at a time. Read the red squiggle (hover over it), then fix it:
-- Delete the `:` at the end of a `def` line
-- Remove the spaces in front of `basic.show_icon(...)`
-- Change `Button.A` to `button.a`
-- Delete one of the `"` marks
-- Misspell `show_string` as `show_strng`
+def on_button_pressed_a():
+    for note in notes:
+        music.play_tone(note, 300)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+```
 
-What happens if you try to flip to Blocks while there's a bug?
+**Change it:** write your own tune by changing the numbers. Light up **every** LED with a loop inside a loop. Make a list of icons and loop through it for an animation.
 
-### Then: flip your own projects
-Open your game from Week 2 (or anything you've made) and click **Python**. Read it: which line does what? Then change it **by typing**: a different score, a different sound, a faster speed. Flip back to check.
-
-### Challenge
-- A thermometer with opinions: **if** it's below 18, show "COLD", **elif** below 24, a happy face, **else** "HOT". Type it in Python, using `input.temperature()`. Flip to Blocks: what did `elif` turn into?
-- Add buttons A and B pressed together (hint: `Button.AB`).
+### Talk about it
+When would you still use Blocks? (There are good answers! Blocks are great for starting out, and for seeing the shape of a program.) When would you rather type?
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

@@ -34,6 +34,7 @@ From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list 
 |---|---|---|---|---|
 | [Vibe Coding and Proper Development](#vibe-coding-and-proper-development) | 11+ | Laptops, AI tool, GitHub (see age note) | No, browser | Scratch |
 | [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
+| [Simple Rules, Big Surprises](#simple-rules-big-surprises) | 10+ | micro:bits, OLED screens, laptops | No, browser | micro:bits: Python Inventors |
 
 **Other suggestions**
 
@@ -235,6 +236,25 @@ Old machines are actually great for learning how computers really work: there's 
 **Stretch goals:** make a sound effect; count how many bytes your program is; find out how much memory a phone has compared to a Spectrum (and how much a Scratch project uses).
 
 **Why it fits us:** surprisingly fast feedback, and it really shows kids there's no magic, just numbers in memory. Good for the "already did the Scratch in 5 minutes" kids.
+
+## Simple Rules, Big Surprises
+Complex things from simple rules: Conway's Game of Life, birds flocking, fractals, fireflies flashing in time. A few lines of code, and out comes something that looks alive. One of our students loves the Game of Life (it's why our OLED breadboard demo runs it), and the googolplex crowd from [Gatchaman](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) were just as excited about fractals.
+
+**Ages:** 10+
+
+**Kit:** micro:bits (we have them), the [Python Inventors](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md) kit boxes for the OLED screens, and laptops. Flocking and fractal trees need a big, fast colour screen, so they'd be on the laptop (Python turtle, or Scratch).
+
+**Shape:**
+1. **Fireflies** - every micro:bit flashes, and nudges its timing when it hears a neighbour over radio. Twelve micro:bits slowly start flashing together across the room, with nobody in charge. MakeCode has a step-by-step [fireflies project](https://makecode.microbit.org/projects/fireflies).
+2. **The Game of Life** - on the micro:bit's 25 lights first (it shows in the simulator), then on the OLED screen (Python Inventors' [Week 4 big challenge](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/week_4.md)). Hunt for patterns that wobble, crawl or never die.
+3. **Patterns from one row** - Langton's ant, and a one-row pattern machine (Rule 30: each new row comes from the row above, by one rule). A handful of lines each, with very surprising results.
+4. **The chaos game** - "jump halfway to a random corner, draw a dot, repeat", and a Sierpinski triangle slowly appears on the screen. The slow drawing is part of the fun.
+5. **Fractal trees** - a function that calls itself, drawing a tree out of smaller trees (laptop).
+6. **Flocking** - birds that each follow three rules (don't crash, keep up, stay close) and make a flock (laptop; the Scratch library's "Swarms, Schools, and Flocks" tutorial, or Python).
+
+**Stretch goals:** invent your own Life rules; a Mandelbrot set drawn dot by dot; fireflies with different flash speeds.
+
+**Why it fits us:** fast, surprising feedback ("I didn't tell it to do that!"), and the rules are tiny, so everyone can change them. It mixes micro:bit and laptop, and Week 1 is a whole-class thing that's nothing like a normal lesson. **Started already:** the Game of Life is the big challenge in Python Inventors' Week 4, and a Week 6 gadget idea.
 
 
 # Other suggestions

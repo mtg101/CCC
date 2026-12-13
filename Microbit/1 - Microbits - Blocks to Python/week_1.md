@@ -9,7 +9,7 @@ How every class works, and how to ask for help: [the course page](students.md).
 A micro:bit is a tiny real computer, with lights, buttons, sensors, a speaker and a radio. Today: a tour of everything it can do. Go at your own speed, and skip anything you've done before.
 
 ### Been here before?
-Done a micro:bit class with us before? Skip to [Invent a machine](#invent-a-machine).
+Done a micro:bit class with us before? Skip to [Invent a machine](#invent-a-machine), or try the [games](#more-games-to-try) at the bottom.
 
 ### Getting started (a helper will show you)
 - **MakeCode** is where you write the code. It works like Scratch: find a block, drag it in. A tutorial's instructions are at the top: click **Next** to go on.
@@ -43,6 +43,17 @@ Join **three** things together with an **if**. One class invented this: cover th
 
 ### Change it
 Whatever you made: what happens if you change *that number*? Can you make it happen on a *different* button, shake or touch? Twice? Forever? Only *sometimes*?
+
+### More games to try
+Finished the tour, or invented your machine? Each of these is a quick game. Pick any, and **change it** once it works.
+- [Coin Flipper](https://makecode.microbit.org/#tutorial:/projects/coin-flipper): heads or tails, picked at random. Make the coin spin longer before it lands, and add a sound for each side.
+- [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess): hold it on your forehead and guess the word your friends act out. Tilt forward if you got it, back to pass.
+- [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds): press the button when you think exactly 7 seconds have passed.
+- [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato): pass it round (gently!) before it goes off. Needs the battery pack.
+- [Step Counter](https://makecode.microbit.org/#tutorial:/projects/step-counter): put it in your sock and walk round the room. Needs the battery pack.
+- [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors): long, but every step is easy. Then add lizard and Spock, or keep score: how many wins for you, how many for your friend?
+
+**What's a variable?** Some of these use one. It's a box with a name that holds a number (or words). **set** puts something in the box. **change** adds to it. Ask yourself: what's in the box, and when does it change?
 
 ### Before you go
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).

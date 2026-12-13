@@ -3,17 +3,17 @@
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp](https://mtg101.github.io/CCC/mb-btp)** ([TV version](https://mtg101.github.io/CCC/mb-btp/tv))
 
-A 6-week course. Students make a tiny real computer do what they tell it: its lights, buttons and sensors, games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython, making the micro:bit talk and sing.
+A 6-week course. Students make a tiny real computer do what they tell it: its lights, buttons and sensors, quick games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython: making the micro:bit talk and sing, then a radio treasure hunt.
 
 ## The six weeks
 | Week | Handout (web page) | Big idea | Pairs? |
 |---|---|---|---|
 | 1 | [**Hello micro:bit**](https://mtg101.github.io/CCC/mb-btp-1) ([Markdown](week_1.md)) | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
-| 2 | [**Make a Game**](https://mtg101.github.io/CCC/mb-btp-2) ([Markdown](week_2.md)) | Random numbers, variables and scores make games | On your own |
-| 3 | [**Radio and Clips**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
-| 4 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | Flip to Python: every block is a line of text. Type your first program | On your own |
-| 5 | [**Why Type?**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
-| 6 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | MicroPython on python.microbit.org: make it talk and sing, the light strips with your own functions | Pairs for the strips and radio |
+| 2 | [**Radio and Clips**](https://mtg101.github.io/CCC/mb-btp-2) ([Markdown](week_2.md)) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
+| 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | Flip to Python: every block is a line of text. Type your first program | On your own |
+| 4 | [**Why Type?**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
+| 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk and sing, the light strip with your own function, your own techno track | On your own |
+| 6 | [**Radio Treasure Hunt**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | Hide a beacon, and find the other pair's with a detector you write in Python: radio signal strength, levels and averages | **Pairs** |
 
 Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 
@@ -23,12 +23,12 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £125 in all, ordered 13 December 2026**, plus about £4 of fruit each time it runs
-- The light strip guide (Weeks 3 and 6, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
+- The light strip guide (Weeks 2 and 5, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
-- MakeCode: https://makecode.microbit.org/ · MicroPython editor (Week 6): https://python.microbit.org/
+- MakeCode: https://makecode.microbit.org/ · MicroPython editor (Weeks 5 and 6): https://python.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
 
-**Kit:** Weeks 3 and 6 use light strips and crocodile clips (see [BOM.md](BOM.md)), bought before the course starts. Everything else is just micro:bits.
+**Kit:** Weeks 2 and 5 use light strips and crocodile clips (see [BOM.md](BOM.md)), bought before the course starts. Everything else is just micro:bits.
 
 ## How it works
 Built on [the one-off micro:bit class we ran in December 2026](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it), where students raced through a page of tutorials in an hour, so it moves fast: something lights up or beeps in the first 5 minutes, every week has more than anyone can finish, and every class runs the same way. The details are in the [helper's guide](helper_guide.md).

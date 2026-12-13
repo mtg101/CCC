@@ -26,12 +26,12 @@ Cool little devices with lots of sensors you can program. Plus the MakeCode way 
 
 **All three are still works in progress:** first drafts, not yet run. Python Robotics is a placeholder. Where every course has got to: [PLAN.md](PLAN.md).
 
-- [1 - micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): 6-week intro: three weeks of Blocks (sensors, games, radio in pairs, a fruit piano and colour-changing light strips on crocodile clips), then the move to Python, ending in real MicroPython. [Student page](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/students.md) · [Kit list](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md) · [Shopping list (ordered December 2026)](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)
+- [1 - micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): 6-week intro: two weeks of Blocks (sensors, quick games, radio in pairs, a fruit piano and colour-changing light strips on crocodile clips), then four weeks of Python, ending in real MicroPython. [Student page](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/students.md) · [Kit list](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md) · [Shopping list (ordered December 2026)](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)
 - [2 - micro:bits: Python Inventors](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md): 6-week follow-on where students build real circuits on a breadboard (LEDs, a button, a knob, a distance sensor, a screen) and code them in Python. [Student page](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/students.md) · [Kit list](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/KIT.md) · [Shopping list (draft)](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/BOM.md)
 - [3 - micro:bits: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md): a placeholder for robot buggies, waiting on the cost.
 
 # Other Courses
-Ideas for courses beyond Scratch and micro:bit. My own picks are vibe coding with AI and 8-bit retro coding on the ZX Spectrum and C64, plus other suggestions: music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).
+Ideas for courses beyond Scratch and micro:bit. My own picks are vibe coding with AI, 8-bit retro coding on the ZX Spectrum and C64, and complex things from simple rules (the Game of Life, flocking, fractals), plus other suggestions: music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).
 
 Plus two concepts that aren't courses yet:
 - [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md): the basic lessons don't work for all the kids. A group project assisted by us (and AI) might be a better way to engage them.

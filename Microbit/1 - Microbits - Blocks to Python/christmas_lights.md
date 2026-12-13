@@ -1,7 +1,7 @@
-# Weeks 3 and 6, and at home: micro:bit tree lights
-Back to [Week 3](week_3.md) · [Week 6](week_6.md) · [the student page](students.md) · MakeCode: https://makecode.microbit.org/
+# Weeks 2 and 5, and at home: micro:bit tree lights
+Back to [Week 2](week_2.md) · [Week 5](week_5.md) · [the student page](students.md) · MakeCode: https://makecode.microbit.org/
 
-In Weeks 3 and 6 you try this at club, on a short piece of strip connected with crocodile clips. Got a micro:bit as a present? Use it at home to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
+In Weeks 2 and 5 you try this at club, on a short piece of strip connected with crocodile clips. Got a micro:bit as a present? Use it at home to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
 
 The lights are a **NeoPixel strip** (the chip on each light is a **WS2812** or **SK6812**). Unlike a single LED, every light on the strip has its own tiny chip, so **one pin** can control the colour of **every light separately**. Light 0 is the one nearest the wire, then 1, 2, 3... up to 7.
 
@@ -150,7 +150,7 @@ The micro:bit sends sound out of pin 0 as well as its speaker. If you add music 
 ## Stretch ideas
 - **Automatic at dusk:** use the **light level** sensor (Week 1) to turn the lights on when the room gets dark, and off in the morning.
 - **Sleep timer:** after 2 hours, the lights turn themselves off. (Hint: **running time (ms)**.)
-- **Remote control:** a second micro:bit sends radio messages to change mode from across the room (Week 3).
+- **Remote control:** a second micro:bit sends radio messages to change mode from across the room (Week 2).
 - **Music lights:** the lights pulse with the **sound level** from the microphone. Play some music and watch.
 - **Snow falling:** hang the strip straight down and make white dots drop from top to bottom.
 - **Countdown:** one more light comes on each time you press A, for the last 8 days before your celebration.

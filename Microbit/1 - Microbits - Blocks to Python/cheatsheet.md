@@ -1,5 +1,5 @@
 # micro:bit Cheat Sheet
-The same instructions as blocks and as MakeCode Python (Weeks 4 and 5), then MakeCode Python and MicroPython side by side (Week 6). If something here looks different from your editor, trust the editor!
+The same instructions as blocks and as MakeCode Python (Weeks 3 and 4), then MakeCode Python and MicroPython side by side (Weeks 5 and 6). If something here looks different from your editor, trust the editor!
 
 Can't remember something? Drag the block into your code and see what it writes.
 
@@ -66,7 +66,7 @@ Changing a variable inside a Python `def`? Put `global score` as the first line 
 
 ---
 
-# MicroPython (Week 6, python.microbit.org)
+# MicroPython (Weeks 5 and 6, python.microbit.org)
 Same ideas, different names. Always start with `from microbit import *`.
 
 | What | MakeCode Python | MicroPython |

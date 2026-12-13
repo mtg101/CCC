@@ -1,126 +1,116 @@
 # micro:bits: Blocks to Python
-## Week 6: Real Python
-Week 6 of 6. No blocks today! The micro:bit Python editor: https://python.microbit.org/
+## Week 6: Radio Treasure Hunt
+Week 6 of 6. Python again: https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-6](https://mtg101.github.io/CCC/mb-btp-6)** ([TV version](https://mtg101.github.io/CCC/mb-btp-6/tv))
 
-How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-week-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
+How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
 
-Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't: like **talk**.
+Today you work **in pairs**, and your pair plays against another pair. Each pair makes a **beacon**: a micro:bit that beeps by radio, over and over. Then you hide your beacon, and hunt for the other pair's with a **detector**: a micro:bit that shows how strong the signal is. The stronger the signal, the closer you are.
 
-### Quick win: make it talk
-Open https://python.microbit.org/, delete what's there, and type:
+Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test everything in the classroom first:** the hunt starts when a helper says.
 
-```python
-from microbit import *
-import speech
-
-speech.say("Hello! I am a micro:bit")
-```
-
-Try it in the simulator, then send it to your micro:bit (see the bottom of this page). Make it say your name. Make it say something silly.
-
-### What's different here
-- `from microbit import *` and `import speech`: here you ask for things before you use them.
-- No **on start** or **forever**: the program just runs from the top. For "forever", you write `while True:`.
-- Names are different: `display.show` instead of `basic.show_number`, and `sleep` instead of `basic.pause`. Every library names things its own way, and programmers look things up all the time: use the [cheat sheet](cheatsheet.md#micropython-week-6-pythonmicrobitorg) or the editor's **Reference** tab.
-
-### Main build: a talking magic 8-ball
-Your Week 5 magic 8-ball, but it says the answer out loud. `random.choice` picks one thing from a list:
-
-```python
-from microbit import *
-import speech
-import random
-
-answers = ["Yes", "No", "Maybe", "Ask me later", "Definitely",
-           "No way", "Of course", "I don't think so"]
-
-while True:
-    if accelerometer.was_gesture('shake'):
-        display.show(Image.SURPRISED)
-        speech.say(random.choice(answers))
-        display.clear()
-    sleep(100)
-```
-
-- **Change it:** your own answers (20 of them!). A different face for thinking. Make it say "Ask me a question" when you press A.
-
-### Then: make it sing
-Tunes are text in MicroPython: a list of notes, `"C4:4"` is the note C, held for 4 beats.
-
-```python
-from microbit import *
-import music
-
-music.play(music.NYAN)
-music.play(["C4:4", "D4", "E4", "C4", "C4", "D4", "E4", "C4"])
-```
-
-- **Change it:** write a tune you know as a list. Try `music.BIRTHDAY`, `music.ENTERTAINER` and the others in the **Reference** tab.
-- **Challenge:** it can sing words too: `speech.sing("#115DOWWWW")`. The number after the `#` is the pitch (smaller is higher).
-
-### Then: make your own techno track
-Remember the music from Week 4? That was **Techno:bit**: one micro:bit playing drums, bass and a tune all at once. Now **you** make the music, on a web page, and play it on your micro:bit. There's no wrong answer: only what sounds good to you.
-1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)**. It opens with a tune: press **▶ Song** to hear it. **Examples** at the top has more songs to play and take apart. **Want to make your own?** Press **▶ Show me** (top left) and watch it make a little song in front of you, key by key (your song comes back afterwards). Then press **New** to start your own. Time runs down the page, and there are 4 tracks side by side: each can play any instrument.
-2. Pick an instrument on the right, click a square, and type a note: the bottom row of letters (**Z X C V**...) plays like a piano. **Start with the drums:** a kick every 4 rows and a snare in between. Then add a bass line, then a tune on top. Press **▶ Song** to hear it.
-3. **Put it on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect**. It plays straight away (**B** stops it). Unplug it, battery pack on: your micro:bit plays your track!
-   **Send to micro:bit** doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
-- **Change it:** make it faster or slower, try a different instrument, add a second part that plays after the first.
-- **With your partner:** share one laptop and take turns: one of you makes the drums and bass, the other adds the tune on top.
-- **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask a helper to show you.
-
-### Then: the light strips, in Python (with your partner)
-Clip your Week 3 light strip back on, the same way: **pin 0** to **yellow**, **3V** to **red**, **GND** to **black**. In MicroPython, each light is a list item holding (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.
-
-```python
-from microbit import *
-import neopixel
-
-np = neopixel.NeoPixel(pin0, 8)
-
-def fill(colour):
-    for i in range(len(np)):
-        np[i] = colour
-    np.show()
-
-while True:
-    fill((40, 0, 0))   # red
-    sleep(500)
-    fill((0, 0, 40))   # blue
-    sleep(500)
-```
-
-`fill` is **your own function**: you made up its name and what it does, and now you can use it as many times as you like.
-- **Change it:** write a function `chase(colour)` that lights one light at a time along the strip. Or `twinkle()`, that lights a random light (`random.randint(0, 7)`).
-- **Challenge:** button A and B change between your patterns. Keep whole-strip flashes slower than 3 a second (a `sleep` of 300 or more).
-- **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`.
-
-### Then: radio, in Python (with your partner)
-Your Week 3 radio, rewritten:
+### Quick win: the beacon
+Ask a helper for your pair's **radio group number**. On one micro:bit:
 
 ```python
 from microbit import *
 import radio
 
 radio.on()
-radio.config(group=7)   # pick your own number, 0 to 255
+radio.config(group=7)   # your pair's number
+
+display.show(Image.HEART)
+while True:
+    radio.send("beep")
+    sleep(200)
+```
+
+Send it to the micro:bit, and put the battery pack on. It's beeping (by radio: you can't hear it).
+
+### Then: the detector
+On the other micro:bit. `radio.receive_full()` gives you the message, **how strong the signal was**, and the time it arrived. Strength is a number from about -40 (right next to it) down to about -100 (far away).
+
+```python
+from microbit import *
+import radio
+
+radio.on()
+radio.config(group=7)   # the number of the beacon you're hunting
 
 while True:
-    if button_a.was_pressed():
-        radio.send("hi")
-    message = radio.receive()
-    if message:
-        display.scroll(message)
+    details = radio.receive_full()
+    if details:
+        message, strength, time = details
+        display.scroll(strength)
     sleep(50)
 ```
 
-- **Change it:** button B sends a different word. A message makes your partner's micro:bit talk, or changes the colour of their lights.
+Test it: walk the detector away from your beacon, then back. Watch the number change.
+
+### Then: warmer, colder
+A scrolling number is slow to read while you walk. Turn the strength into a **level from 0 to 9**, and show that instead:
+
+```python
+        level = (strength + 100) // 6
+        level = min(9, max(0, level))
+        display.show(level)
+```
+
+(Put these lines in place of `display.scroll(strength)`, pushed in the same amount.) -100 gives 0, and -46 or stronger gives 9. `//` divides and throws away the remainder.
+
+- **Change it:** the 100 and the 6 decide how far away 0 and 9 are. Hide the beacon in the next room: does the level still change? Change the numbers until 9 means "it's right here".
+
+### Then: smooth it out
+Signal strength jumps about, even when you stand still. Smooth it by taking the **average** of the last 5 readings, with a list. Before the `while True:`, add:
+
+```python
+readings = []
+```
+
+Then, after `message, strength, time = details`:
+
+```python
+        readings.append(strength)
+        if len(readings) > 5:
+            readings.pop(0)
+        strength = sum(readings) // len(readings)
+```
+
+`append` adds to the end of the list, `pop(0)` takes the oldest one off the front (it's item 0!), and `sum` adds them all up.
+
+- **Change it:** average 10 readings instead of 5. Is it smoother? Is it slower to change?
+
+### Then: beep closer
+Find it with your ears as well as your eyes: add `import music` at the top, and after `display.show(level)`:
+
+```python
+        music.pitch(200 + level * 100, 50)
+```
+
+The closer you get, the higher the beep.
+
+### The hunt
+1. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. Change your detector's group to **their** number, and send it again.
+2. **Hide your beacon** while they hide theirs, then swap over and hunt. Stay with your partner the whole time.
+3. Found it? Bring it back, and hide it somewhere harder.
+
+**The rules:**
+- **Stay on our floor**, and **don't cross the bridge** over the entrance. Only go into the rooms a helper says are ours.
+- **Walk**, don't run.
+- Hide it where people can see it if they look: not inside bags, cupboards or anything that closes, and nowhere you have to climb.
+- Come back to the classroom when a helper calls time.
+
+### Make it harder
+- **A quieter beacon:** add `power=1` to the beacon's `radio.config` (it goes from 0 to 7, normally 6). Now the signal's weaker, so you have to get closer.
+- **Two beacons** on the same group: which one are you getting closer to?
+- **A timer:** the detector counts how long the hunt takes. Can you beat your best?
+- **Found it!** When the level gets to 9, the detector plays a tune and shows a happy face.
 
 ### The same Python runs everywhere
 The Python you've learned (variables, `if`, `while`, `for` loops, lists, `random.choice`, your own functions) works the same on a laptop, a Raspberry Pi, a website or a games server. Only the micro:bit bits (`display`, `button_a`, `speech`) are special. Want more Python? Ask a helper which club course is next.
 
-Leave your best program running on your micro:bit, and show your family what you made when they pick you up!
+**Show your family** your detector at pickup. Got two micro:bits at home? Hide a beacon for them to find.
 
 ### Send it to your micro:bit
 Try your code in the editor's simulator first, then:
@@ -133,6 +123,7 @@ Try your code in the editor's simulator first, then:
 **Send to micro:bit** doesn't work? Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 
 ### Before you go
+- Bring back both micro:bits, switch off the battery packs, and check nothing's still hidden!
 - python.microbit.org has no share links. Everything on this page is here to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 

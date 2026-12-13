@@ -1,33 +1,60 @@
 # micro:bits: Blocks to Python
-## Week 2: Make a Game
+## Week 2: Radio and Clips
 Week 2 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-2](https://mtg101.github.io/CCC/mb-btp-2)** ([TV version](https://mtg101.github.io/CCC/mb-btp-2/tv))
 
 How every class works, and how to ask for help: [the course page](students.md).
 
-Real games need a few more blocks: **variables** to keep the score, **if** to decide who wins, **random** so it's different every time, and **loops** to keep it going.
+Today you work **in pairs**: two micro:bits talking by radio, and things clipped onto them with **crocodile clips**: a fruit piano and a strip of colour-changing lights. Then you join them together.
 
-### This week
-- **Quick win:** [Coin Flipper](https://makecode.microbit.org/#tutorial:/projects/coin-flipper). Heads or tails, picked at random.
-  - **Change it:** make the coin spin longer before it lands. Add a sound for heads and another for tails.
-- **Menu** (easier ones first):
-  - [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess): hold it on your forehead and guess the word your friends act out. Tilt forward if you got it, back to pass
-  - [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds): press the button when you think exactly 7 seconds have passed
-  - [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato): pass it round before it goes off
-  - [Step Counter](https://makecode.microbit.org/#tutorial:/projects/step-counter): put it in your sock and walk round the room
-  - [Stopwatch](https://makecode.microbit.org/#tutorial:/projects/stopwatch)
-  - [Snap the Dot](https://makecode.microbit.org/#tutorial:/projects/snap-the-dot)
-  - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors): long, but every step is easy
-    - **Change it:** add lizard and Spock. Keep score: how many wins for A, how many for B?
-  - [Crashy Bird](https://makecode.microbit.org/#tutorial:/projects/crashy-bird): the hardest, a whole arcade game
-- **Change it:** make your game get harder the longer you play. Add a winning sound and a losing sound. Show a high score.
-- **Combo score:** give your game a **streak**: each hit in a row is worth more. Make a variable `streak` that goes up on a hit and back to 0 on a miss, then **change score by** (10 × streak). Remember this one: it comes back in Week 5!
+### How to work in pairs
+1. **Agree the plan and the test.** "We'll make button A send a 1, and we'll test it by pressing A and seeing a 1 on the other micro:bit."
+2. **One of you builds it, the other tests it.** Then swap for the next thing.
+3. **Stuck?** Talk to each other first. Still stuck? Work out together what to ask a helper: "A sends, but nothing shows on the other one" gets a much better answer than "it's broken".
 
-### Invent your own game
-Use anything from today or last week: a sensor, a score, a timer, a sound. Some ideas: a game where any noise loses, a maze you steer by tilting, a "don't let it get dark" game. Plan it first: what do you do, how do you win, how do you lose?
+### Quick win: send a message
+Ask a helper for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
+- **on start** → **radio set group** (your number)
+- **on button A pressed** → **radio send string** "hi"
+- **on radio received** receivedString → **show string** receivedString
 
-**What's a variable?** A box with a name that holds a number (or words). **set** puts something in the box. **change** adds to it. Ask yourself: what's in the box, and when does it change?
+Put the same code on both micro:bits and press A. Then send pictures, or numbers, instead.
+
+### Then: a fruit piano
+Fruit conducts electricity, so it can be a button!
+1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
+2. Clip a lead from **pin 1** to the **banana**, and one from **pin 2** to the other orange.
+3. Code it: **on pin P1 pressed** → **play tone Middle C**. **On pin P2 pressed** → **play tone Middle E**. And for a third note, **on logo pressed** → **play tone Middle G**.
+4. Hold the GND orange and tap the banana or the other orange. Music!
+
+**Change it:** play a short tune instead of one note. Make each fruit show a picture too.
+
+### Try it: a speaker or headphones on crocodile clips
+The micro:bit sends its sound out of **pin 0** as well as its own little speaker. So you can clip on something louder, or quieter! A helper has a **big speaker** you can try, and there are **headphones** to borrow if you'd like. You don't have to: the micro:bit's own speaker is fine, and making noise is fine too.
+1. **Unclip the light strip first:** it uses pin 0 too.
+2. Look at the metal plug on the end of the speaker's or headphones' cable: thin black rings split it into parts. Clip a crocodile lead from **pin 0** to the **tip**, and one from **GND** to the long metal part nearest the cable.
+3. Play a tune, or tap your fruit piano. **Headphones: hold them away from your ears first**, as it can be loud. Only hearing it in one ear is normal.
+4. Can't hear anything, or it's very quiet? Move the **GND** lead to the next metal part along, towards the tip (headphones with a microphone are wired differently).
+
+**Change it:** add **set built-in speaker OFF** (in **Music**) to **on start**, so the sound only comes out of the crocodile clips.
+
+### Then: light up a strip
+Clip a strip of colour-changing lights to the micro:bit, on the pins of its cable: **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (the white one isn't used). A helper will show you. Our pieces have **8 lights**. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
+
+Keep the **brightness at 40 or less**, and whole-strip flashes slower than 3 a second (see [the safety notes](christmas_lights.md#ask-a-grown-up-to-read-this-bit-with-you)).
+
+### Then: join them together
+Use the radio to connect one partner's micro:bit to the other's lights or fruit:
+- **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
+- **Lights that hear a message:** the strip flashes when a message arrives.
+- **A long-distance piano:** tapping your fruit sends the note number, and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
+- Your own idea!
+
+### Stretch: a double pair
+Join up with another pair on one radio group, so there are 4 micro:bits:
+- **A voting machine:** everyone votes with A or B, and one micro:bit counts the votes.
+- **A band:** each micro:bit plays a different note when its fruit is tapped, all at once.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:
@@ -36,11 +63,11 @@ Try your code in the simulator first, then:
    - **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps. Your browser pops up a list with your micro:bit in it: click it, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
    - **Every time after that,** it goes straight onto your micro:bit: nothing else to do.
 3. Watch the light on the back flash. Now your code is on the real micro:bit!
-4. Plug in the battery pack, unplug the cable, and take it for a walk.
-5. Changed your code? Download it again.
+4. Changed your code? Download it again.
 
 ### Before you go
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- Unclip everything and put the strip, crocodile clips, headphones and fruit back where a helper says. Don't eat the fruit: it's had crocodile clips in it!
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 
 ---

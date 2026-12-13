@@ -23,7 +23,7 @@ Each kit, in its own clear plastic box with blue handles:
 Raspberry Pi computers, each with its own screen, keyboard and mouse, running some sort of Linux. Still to check: how many exactly, which model, which Linux, and what's installed.
 
 ## Headphones and microphones
-Cheap ones. Still to check: how many, and how they plug in (a headphone jack or USB).
+Cheap ones. Still to check: how many, and how they plug in (a headphone jack or USB). Ones with a headphone jack can go on crocodile clips in Week 2 of [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_2.md), for students who want to try (optional).
 
 ## Board games
 Including Settlers of Catan. Still to list the rest.

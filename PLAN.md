@@ -4,7 +4,7 @@ What's still to do, course by course. Back to the [README](README.md).
 Only future work goes here. Take things off once they're done (git history keeps the record).
 
 ## Focus: ready by the end of 2026
-**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: Kuro reviews it, then we test the code. Buy about £4 of fruit before Week 3.
+**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: Kuro reviews it, then we test the code. Buy about £4 of fruit before Week 2.
 
 **Scratch 2026-11, Class 6 (19 December):** students make a winter tune in the Techno:bit tracker alongside their Scratch scene ([handout](Scratch%202026-11/class_6_handout.md)). Before then:
 - [ ] Try the tracker's **Send to micro:bit** on a school laptop, and get the micro:bits, cables and battery packs out of the cupboard.
@@ -31,16 +31,18 @@ Start at the [course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Pyth
 To do, in this order:
 - [ ] **Kuro reviews the course**, starting at mb-btp.
 - [ ] **Test on a real V2, now** (none tested yet):
-  - Week 4: the dice and name badge flip cleanly between Blocks and Python; the bug-hunt bugs give the errors the handout says.
-  - Week 5: every job both ways, including the 8-ball (`answers[randint(0, len(answers) - 1)]`); does MakeCode's Python editor have find and replace (**Ctrl+H**)? Does it fill an hour, and not more?
-  - Week 6: `speech.say` and `speech.sing` (loud enough?), `random.choice`, `music.play` with a list, the radio code. Does **Send to micro:bit** work on the school's laptops, from python.microbit.org and from the [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/)? Try the techno steps on the handout end to end, on a real V2.
+  - Week 3: the dice and name badge flip cleanly between Blocks and Python; the bug-hunt bugs give the errors the handout says.
+  - Week 4: every job both ways, including the 8-ball (`answers[randint(0, len(answers) - 1)]`); does MakeCode's Python editor have find and replace (**Ctrl+H**)? Does it fill an hour, and not more?
+  - Week 5: `speech.say` and `speech.sing` (loud enough?), `random.choice`, `music.play` with a list. Does **Send to micro:bit** work on the school's laptops, from python.microbit.org and from the [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/)? Try the techno steps on the handout end to end, on a real V2.
   - **Share** and its QR code on the school's laptops.
-  - The 17 tutorials on Weeks 1 and 2, in the simulator and on a V2.
+  - Week 6, the treasure hunt, on two or more V2s, on our floor: what signal strengths `radio.receive_full()` gives next to the beacon, across a room and a room or two away (does -100 to -46 suit the levels?), whether averaging 5 steadies it, and whether `power=1` makes it harder but still findable. Does building and testing leave enough time to hunt? Agree which rooms are ours.
+  - The 14 tutorials on Week 1, in the simulator and on a V2.
 - [ ] **When the kit arrives:**
   - Update [CUPBOARD.md](CUPBOARD.md): 14 micro:bits, the strips, cables and crocodile leads.
   - Test one strip before cutting all 7: does the Grove cable fit, are the colours yellow data, red power, black GND, do the crocodile clips grip its pins, do the cut marks show through the coating, does 8 lights run from the micro:bit's 3V at brightness 40 or less? Does it need a 330 Ω resistor in the data line (we haven't bought one)?
-  - Week 3: the fruit piano (banana on pin 1, easy peeler on pin 2, easy peeler on GND). Does the strip flicker when the micro:bit makes a sound? (If so, add **set audio pin enabled false** to the handout.)
-  - The strip code: Weeks 3 and 6 (`neopixel.NeoPixel(pin0, 8)`, `pin=None`), and the light strip guide's blocks and Python.
+  - Week 2: sound on crocodile clips (pin 0 to the plug's tip, GND to the part nearest the cable): with Kuro's speaker (on its aux lead), and with one of the club's headsets (is GND the next part along on those, and how loud is it?). Check the club's headsets have a headphone jack.
+  - Week 2: the fruit piano (banana on pin 1, easy peeler on pin 2, easy peeler on GND). Does the strip flicker when the micro:bit makes a sound? (If so, add **set audio pin enabled false** to the handout.)
+  - The strip code: Weeks 2 and 5 (`neopixel.NeoPixel(pin0, 8)`, `pin=None`), and the light strip guide's blocks and Python.
   - Helper prep: plug a Grove cable into each strip's input end, cut 8 lights off, tape back the unused white wire, bag 7 sets (see [KIT.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md#helper-prep)).
 - [ ] Near the end of the course: point students who get a micro:bit at the [light strip guide](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/christmas_lights.md) for an at-home project.
 - [ ] **Later, for another course:** when the pre-wired DFRobot strip clips are back in stock in the UK (click **Notify me** at [The Pi Hut](https://thepihut.com/products/3-pin-led-strip-connector-cables-single-head-5-pieces)), buy some for the leftover 22-light strip pieces.
@@ -57,10 +59,12 @@ To do:
   - Week 3: the distance sensor. Buy one Adafruit RCWL-1601 (The Pi Hut, only 8 left on 9 December 2026; DigiKey UK has plenty): does it work at the micro:bit's 3 V, from USB **and** on batteries? Do its pins come fitted? Do its size and pin order match the diagram? Does the **sonar** extension read it on pins 1 and 2?
   - Week 4: **one OLED screen** with hammer headers on pins 19 and 20: does the **SSD1306_OLED** extension work with it, in Python? How long does wiring take? The screen's pin order. Questions also in the [OLED notes](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/oled_sessions_notes.md).
   - Check the names: `AnalogPin` for pins 13 to 15, `sonar.ping`, the `OLED` names, `//` and `str()`.
+- [ ] **Week 4's Game of Life (new, untested):** run it on a real screen. Is it fast enough? (Does the OLED extension send every square to the screen one at a time? If it's slow, try fewer squares or a shorter pause.) Does `OLED.draw_rectangle` take two corners, as the code assumes? Do MakeCode Python's `cells: List[number] = []`, `global` on a list, and a function returning `count` all work? Try the 5 × 5 version in the simulator too. Then the Week 6 Life machine (knob, button, beep when it all dies).
 - [ ] **Week 5 (new, untested):** do the pins of the strip's Grove cable push into the breadboard and stay put, and does the wiring in [the diagram](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/diagrams/strip_distance.png) work (the strip and distance sensor both on 3V)? Do the **neopixel** and **sonar** extensions work together in Python? Does `sonar.ping` give 0 with no echo (the handout says so)? Does `range` with a negative number do nothing? `input.on_logo_event`, `global`, a function with `return` and nothing after it, and string `==` in MakeCode Python. Does the siren flicker the strip?
 - [ ] **Week 6 (new, untested):** the pin table, especially the distance sensor moved to pins 12 and 16, and all three extensions in one project. Try two or three of the gadget ideas end to end, to check they fit an hour.
 - [ ] Time each week: Week 1 has the breadboard intro, blink, traffic lights and a crossing; is that too much?
 - [ ] **Add a PIR motion sensor?** A PIR spots people moving, which the micro:bit can't. It needs no extension: it's a plain digital read on one pin. Find one that runs at 3 V with its pins already fitted (the small AM312 runs at 3 V; the common HC-SR501 wants 5 V). Buy one to try on the 5609, then decide where it goes, add it to the BOM, and draw its wiring.
+- [ ] **Idea, for when we plan it: how sound works, with headphones and different speakers.** A couple of USB speakers, a couple of other kinds (a plain speaker, a piezo buzzer) and some headphones, so students try each one on the micro:bit's pins and see how they differ: which needs its own power, which is loud, which only beeps. It bends the "something new, not a part the micro:bit already has" rule (the micro:bit has a speaker), but the point is comparing how they work. Check what's safe to wire straight to a pin first.
 - [ ] Then finalise the BOM and order the kit.
 
 ## micro:bit 3: Python Robotics

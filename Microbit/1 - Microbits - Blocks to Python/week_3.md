@@ -1,51 +1,65 @@
 # micro:bits: Blocks to Python
-## Week 3: Radio and Clips
+## Week 3: Blocks Are Python Too
 Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-3](https://mtg101.github.io/CCC/mb-btp-3)** ([TV version](https://mtg101.github.io/CCC/mb-btp-3/tv))
 
-How every class works, and how to ask for help: [the course page](students.md).
+How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
 
-Today you work **in pairs**: two micro:bits talking by radio, and things clipped onto them with **crocodile clips**: a fruit piano and a strip of colour-changing lights. Then you join them together.
+**Listen to this first.** A helper will play you **[Techno:bit](https://github.com/mtg101/Techno-bit)**: one micro:bit playing a whole tune, bass, tune and drums all at once. You can't do that with blocks. It's written in **Python**, a language real programmers use every day. And here's the secret: your blocks have been writing Python for you the whole time.
 
-### How to work in pairs
-1. **Agree the plan and the test.** "We'll make button A send a 1, and we'll test it by pressing A and seeing a 1 on the other micro:bit."
-2. **One of you builds it, the other tests it.** Then swap for the next thing.
-3. **Stuck?** Talk to each other first. Still stuck? Work out together what to ask a helper: "A sends, but nothing shows on the other one" gets a much better answer than "it's broken".
+### Quick win: a shake dice, then flip it
+1. Start a **New Project**. Build a dice in blocks: **on shake** → **show number**, with **pick random 1 to 6** inside it.
+2. Test it in the simulator: click **SHAKE** on the micro:bit on the left.
+3. Click **Python** at the top of MakeCode. You should see:
 
-### Quick win: send a message
-Ask a helper for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
-- **on start** → **radio set group** (your number)
-- **on button A pressed** → **radio send string** "hi"
-- **on radio received** receivedString → **show string** receivedString
+```python
+def on_gesture_shake():
+    basic.show_number(randint(1, 6))
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+```
 
-Put the same code on both micro:bits and press A. Then send pictures, or numbers, instead.
+That's the same program, written as Python!
 
-### Then: a fruit piano
-Fruit conducts electricity, so it can be a button!
-1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
-2. Clip a lead from **pin 1** to the **banana**, and one from **pin 2** to the other orange.
-3. Code it: **on pin P1 pressed** → **play tone Middle C**. **On pin P2 pressed** → **play tone Middle E**. And for a third note, **on logo pressed** → **play tone Middle G**.
-4. Hold the GND orange and tap the banana or the other orange. Music!
+**Change it, by typing:** change `6` to `20`, then flip back to **Blocks**. What happened to the blocks? Change `SHAKE` to `LOGO_UP` (delete `SHAKE`, then type a dot after `Gesture` to see the choices). How do you roll the dice now?
 
-**Change it:** play a short tune instead of one note. Make each fruit show a picture too.
+### Then: type one yourself
+Start a **New Project** and switch to **Python** before adding anything. Type this (no copy and paste!), with your own name:
 
-### Then: light up a strip
-Clip a strip of colour-changing lights to the micro:bit, on the pins of its cable: **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (the white one isn't used). A helper will show you. Our pieces have **8 lights**. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
+```python
+basic.show_string("Hello!")
 
-Keep the **brightness at 40 or less**, and whole-strip flashes slower than 3 a second (see [the safety notes](christmas_lights.md#ask-a-grown-up-to-read-this-bit-with-you)).
+def on_button_pressed_a():
+    basic.show_icon(IconNames.HEART)
+input.on_button_pressed(Button.A, on_button_pressed_a)
 
-### Then: join them together
-Use the radio to connect one partner's micro:bit to the other's lights or fruit:
-- **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
-- **Lights that hear a message:** the strip flashes when a message arrives.
-- **A long-distance piano:** tapping your fruit sends the note number, and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
-- Your own idea!
+def on_button_pressed_b():
+    basic.show_string("My name is Sam")
+input.on_button_pressed(Button.B, on_button_pressed_b)
+```
 
-### Stretch: a double pair
-Join up with another pair on one radio group, so there are 4 micro:bits:
-- **A voting machine:** everyone votes with A or B, and one micro:bit counts the votes.
-- **A band:** each micro:bit plays a different note when its fruit is tapped, all at once.
+Handy tricks:
+- Type `basic.` and a list pops up. The arrow keys and **Enter** pick from it.
+- Stuck? Flip to **Blocks**, add the block you need, and flip back: it writes the Python for you.
+
+**What's `def`?** It means "define": a set of instructions with a name. The line after it says when to run them. The lines pushed in (indented) are what's inside. **In Python, the indent is the block.**
+
+### Bug hunt
+Break your code one way at a time. Read the red squiggle (hover over it), then fix it:
+- Delete the `:` at the end of a `def` line
+- Remove the spaces in front of `basic.show_icon(...)`
+- Change `Button.A` to `button.a`
+- Delete one of the `"` marks
+- Misspell `show_string` as `show_strng`
+
+What happens if you try to flip to Blocks while there's a bug?
+
+### Then: flip your own projects
+Open something you made in Weeks 1 or 2 (a game, your invented machine, your fruit piano) and click **Python**. Read it: which line does what? Then change it **by typing**: a different number, a different sound, a different picture. Flip back to check.
+
+### Challenge
+- A thermometer with opinions: **if** it's below 18, show "COLD", **elif** below 24, a happy face, **else** "HOT". Type it in Python, using `input.temperature()`. Flip to Blocks: what did `elif` turn into?
+- Add buttons A and B pressed together (hint: `Button.AB`).
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:
@@ -54,11 +68,11 @@ Try your code in the simulator first, then:
    - **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps. Your browser pops up a list with your micro:bit in it: click it, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
    - **Every time after that,** it goes straight onto your micro:bit: nothing else to do.
 3. Watch the light on the back flash. Now your code is on the real micro:bit!
-4. Changed your code? Download it again.
+4. Plug in the battery pack, unplug the cable, and take it for a walk.
+5. Changed your code? Download it again.
 
 ### Before you go
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
-- Unclip everything and put the strip, clips and fruit back where a helper says. Don't eat the fruit: it's had crocodile clips in it!
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 
 ---

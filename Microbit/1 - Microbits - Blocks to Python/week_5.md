@@ -1,77 +1,119 @@
 # micro:bits: Blocks to Python
-## Week 5: Why Type? Blocks vs Python
-Week 5 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+## Week 5: Real Python
+Week 5 of 6. No blocks today! The micro:bit Python editor: https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-5](https://mtg101.github.io/CCC/mb-btp-5)** ([TV version](https://mtg101.github.io/CCC/mb-btp-5/tv))
 
-How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
+How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
 
-Blocks and Python can do the same things in MakeCode. So why do programmers type? Today you find out for yourselves, **in pairs**: for each job below, **one of you does it in Blocks, the other in Python**, side by side. Then compare: which was easier? Which was quicker? Swap for the next job.
+Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't: like **talk**. Into music? Skip to [your own techno track](#then-make-your-own-techno-track) whenever you like.
 
-### Quick win: a magic 8-ball, two ways
-Shake it, and it answers your question.
-- **Blocks:** **set** `answers` **to** an **array of** words (in **Arrays**), then **on shake** → **show string** → **get value at** (**pick random** 0 to 19) from `answers`. Click the **+** to add each answer. Give it **20** answers.
-- **Python:** type this, with 20 answers of your own:
+### Quick win: make it talk
+Open https://python.microbit.org/, delete what's there, and type:
 
 ```python
-answers = ["Yes", "No", "Maybe", "Ask again", "Definitely", "No way",
-           "Of course", "Never", "Probably", "I doubt it"]
+from microbit import *
+import speech
 
-def on_gesture_shake():
-    basic.show_string(answers[randint(0, len(answers) - 1)])
-input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+speech.say("Hello! I am a micro:bit")
 ```
 
-Which one was easier to give 20 answers? Which one is easier to change an answer in?
+Try it in the simulator, then send it to your micro:bit (see the bottom of this page). Make it say your name. Make it say something silly.
 
-### More jobs, two ways
-Swap who does Blocks and who does Python each time.
+### What's different here
+- `from microbit import *` and `import speech`: here you ask for things before you use them.
+- No **on start** or **forever**: the program just runs from the top. For "forever", you write `while True:`.
+- Names are different: `display.show` instead of `basic.show_number`, and `sleep` instead of `basic.pause`. Every library names things its own way, and programmers look things up all the time: use the [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) or the editor's **Reference** tab.
 
-| Job | In Blocks | In Python |
-|---|---|---|
-| **A 10-frame animation:** a stick person waving | 10 **show leds** blocks, clicking every dot | Copy one `basic.show_leds("""...""")`, paste it, and change a few `#`s and `.`s |
-| **"Make everything twice as fast"** in a program with lots of **pause**s | Find and click every pause block | **Ctrl+H** (find and replace): replace `500` with `250` |
-| **A combo score** (from Week 2): each hit in a row is worth more | Three maths blocks, one inside another | `score = score + 10 * streak` |
-| **Give your code to a friend** to type in at home | Describe every block, or draw them | Write it on paper, or paste it in a message |
-| **See your whole game on this small screen:** open your Week 2 game | Scroll round a sprawl of blocks | How many lines fit on the screen? |
-
-### Then: loops and lists
-Python really wins when you do the same thing lots of times. Type this:
+### Main build: a talking magic 8-ball
+Your Week 4 magic 8-ball, but it says the answer out loud. `random.choice` picks one thing from a list:
 
 ```python
-for x in range(5):
-    led.plot(x, 2)
-    basic.pause(200)
+from microbit import *
+import speech
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask me later", "Definitely",
+           "No way", "Of course", "I don't think so"]
+
+while True:
+    if accelerometer.was_gesture('shake'):
+        display.show(Image.SURPRISED)
+        speech.say(random.choice(answers))
+        display.clear()
+    sleep(100)
 ```
 
-Flip to Blocks to see it. Now a tune as a list of notes (262 is middle C):
+- **Change it:** your own answers (20 of them!). A different face for thinking. Make it say "Ask me a question" when you press A.
+
+### Then: make it sing
+Tunes are text in MicroPython: a list of notes, `"C4:4"` is the note C, held for 4 beats.
 
 ```python
-notes = [262, 294, 330, 349, 392, 440, 494, 523]
+from microbit import *
+import music
 
-def on_button_pressed_a():
-    for note in notes:
-        music.play_tone(note, 300)
-input.on_button_pressed(Button.A, on_button_pressed_a)
+music.play(music.NYAN)
+music.play(["C4:4", "D4", "E4", "C4", "C4", "D4", "E4", "C4"])
 ```
 
-**Change it:** write your own tune by changing the numbers. Light up **every** LED with a loop inside a loop. Make a list of icons and loop through it for an animation.
+- **Change it:** write a tune you know as a list. Try `music.BIRTHDAY`, `music.ENTERTAINER` and the others in the **Reference** tab.
+- **Challenge:** it can sing words too: `speech.sing("#115DOWWWW")`. The number after the `#` is the pitch (smaller is higher).
 
-### Talk about it
-When would you still use Blocks? (There are good answers! Blocks are great for starting out, and for seeing the shape of a program.) When would you rather type?
+### Then: the light strip, in Python
+There's one strip between two today: share it with the person next to you, and take turns. Clip it on the same way as in Week 2: **pin 0** to **yellow**, **3V** to **red**, **GND** to **black**. In MicroPython, each light is a list item holding (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.
 
-### Download it to your micro:bit
-Try your code in the simulator first, then:
+```python
+from microbit import *
+import neopixel
+
+np = neopixel.NeoPixel(pin0, 8)
+
+def fill(colour):
+    for i in range(len(np)):
+        np[i] = colour
+    np.show()
+
+while True:
+    fill((40, 0, 0))   # red
+    sleep(500)
+    fill((0, 0, 40))   # blue
+    sleep(500)
+```
+
+`fill` is **your own function**: you made up its name and what it does, and now you can use it as many times as you like.
+- **Change it:** write a function `chase(colour)` that lights one light at a time along the strip. Or `twinkle()`, that lights a random light (`random.randint(0, 7)`, with `import random` at the top).
+- **Challenge:** button A and B change between your patterns. Keep whole-strip flashes slower than 3 a second (a `sleep` of 300 or more).
+- **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`.
+
+### Then: make your own techno track
+Remember the music from Week 3? That was **Techno:bit**: one micro:bit playing drums, bass and a tune all at once. Now **you** make the music, on a web page, and play it on your micro:bit. There's no wrong answer: only what sounds good to you.
+1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)**. It opens with a tune: press **▶ Song** to hear it. **Examples** at the top has more songs to play and take apart. **Want to make your own?** Press **▶ Show me** (top left) and watch it make a little song in front of you, key by key (your song comes back afterwards). Then press **New** to start your own. Time runs down the page, and there are 4 tracks side by side: each can play any instrument.
+2. Pick an instrument on the right, click a square, and type a note: the bottom row of letters (**Z X C V**...) plays like a piano. **Start with the drums:** a kick every 4 rows and a snare in between. Then add a bass line, then a tune on top. Press **▶ Song** to hear it.
+3. **Put it on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect**. It plays straight away (**B** stops it). Unplug it, battery pack on: your micro:bit plays your track!
+   **Send to micro:bit** doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
+- **Change it:** make it faster or slower, try a different instrument, add a second part that plays after the first.
+- **With a friend:** take turns on one laptop: one of you makes the drums and bass, the other adds the tune on top.
+- **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask a helper to show you.
+
+### Next week
+A **radio treasure hunt**, in pairs: hide a micro:bit that beeps by radio, and find the other pair's with a detector you write in Python.
+
+Leave your best program running on your micro:bit, and show your family what you made when they pick you up!
+
+### Send it to your micro:bit
+Try your code in the editor's simulator first, then:
 1. Plug your micro:bit into the laptop with the USB cable.
-2. Click **Download**.
-   - **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps. Your browser pops up a list with your micro:bit in it: click it, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
-   - **Every time after that,** it goes straight onto your micro:bit: nothing else to do.
-3. Watch the light on the back flash. Now your code is on the real micro:bit!
-4. Plug in the battery pack, unplug the cable, and take it for a walk.
-5. Changed your code? Download it again.
+2. Click **Send to micro:bit**. The first time, follow the steps and pick your micro:bit from the list (like [connecting in MakeCode](../connecting.md)). It's slow the first time, because it puts MicroPython onto your micro:bit.
+3. Watch the light on the back flash. Now your Python is on the real micro:bit!
+4. Plug in the battery pack, unplug the cable, and try it.
+5. Changed your code? Send it again.
+
+**Send to micro:bit** doesn't work? Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 
 ### Before you go
-- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- Unclip the strip and put it and the clips back where a helper says.
+- python.microbit.org has no share links. Everything on this page is here to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 
 ---
