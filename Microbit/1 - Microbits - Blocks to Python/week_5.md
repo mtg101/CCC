@@ -25,7 +25,7 @@ Try it in the simulator, then send it to your micro:bit (see the bottom of this 
 - No **on start** or **forever**: the program just runs from the top. For "forever", you write `while True:`.
 - Names are different: `display.show` instead of `basic.show_number`, and `sleep` instead of `basic.pause`. Every library names things its own way, and programmers look things up all the time: use the [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) or the editor's **Reference** tab.
 
-### Main build: a talking magic 8-ball
+### Then: a talking magic 8-ball
 Your Week 4 magic 8-ball, but it says the answer out loud. `random.choice` picks one thing from a list:
 
 ```python

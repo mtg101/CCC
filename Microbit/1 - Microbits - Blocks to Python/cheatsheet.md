@@ -9,6 +9,7 @@ Can't remember something? Drag the block into your code and see what it writes.
 | show string "Hi" | `basic.show_string("Hi")` |
 | show number 5 | `basic.show_number(5)` |
 | show icon (heart) | `basic.show_icon(IconNames.HEART)` |
+| show leds (draw a picture) | `basic.show_leds("""`<br>`    . # . # .`<br>`    ...`<br>`    """)` (5 rows: `#` on, `.` off) |
 | clear screen | `basic.clear_screen()` |
 | plot x 2 y 2 | `led.plot(2, 2)` |
 | unplot x 2 y 2 | `led.unplot(2, 2)` |
@@ -41,6 +42,10 @@ Can't remember something? Drag the block into your code and see what it writes.
 | repeat 4 times | `for index in range(4):` |
 | list | `notes = [262, 294, 330]` |
 | for each value in list | `for note in notes:` |
+| length of array | `len(notes)` |
+| get value at 0 | `notes[0]` (the first one is number 0!) |
+| join "Hi " and name | `"Hi " + name` |
+| divide, whole number only | `7 // 2` (gives 3) |
 
 Changing a variable inside a Python `def`? Put `global score` as the first line inside it.
 
@@ -86,6 +91,11 @@ Same ideas, different names. Always start with `from microbit import *`.
 | pin on | `pins.digital_write_pin(DigitalPin.P0, 1)` | `pin0.write_digital(1)` |
 | radio | `radio.set_group(7)`, `radio.send_string("hi")` | `import radio`, `radio.on()`, `radio.config(group=7)`, `radio.send("hi")`, `radio.receive()` |
 | pick from a list | `answers[randint(0, len(answers) - 1)]` | `import random` then `random.choice(answers)` |
+| number into words | `"It is " + str(5)` | `"It is " + str(5)` |
+| your own picture | `basic.show_leds(...)` | `Image("09090:99999:99999:09990:00900")` (0 off to 9 brightest, `:` for the next row) |
+| tilt | `input.acceleration(Dimension.X)` | `accelerometer.get_x()` |
+| sound level | `input.sound_level()` | `microphone.sound_level()` |
+| radio signal strength | `radio.received_packet(RadioPacketProperty.SIGNAL_STRENGTH)` | `radio.receive_full()` gives (message, strength, time) |
 | talk | (can't!) | `import speech` then `speech.say("Hello")` |
 | a tune as text | (one note at a time) | `music.play(["C4:4", "D4", "E4"])` or `music.play(music.NYAN)` |
 | light strip, 8 lights | `strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)` | `import neopixel` then `np = neopixel.NeoPixel(pin0, 8)` |

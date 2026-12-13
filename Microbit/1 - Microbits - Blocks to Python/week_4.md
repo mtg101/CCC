@@ -10,7 +10,7 @@ Blocks and Python can do the same things in MakeCode. So why do programmers type
 
 **Getting to Python:** use the switch at the top of MakeCode. If its second half says **JavaScript**, click the arrow ▾ next to it and pick **Python** (code with `{ }` and `;` is JavaScript).
 
-### First: what's a list?
+### Quick win: what's a list?
 A variable is a box that holds **one** thing (Week 3's `food = 3`). A **list** holds **lots** of things, in order, under one name. In Python you write it in square brackets `[ ]`, with commas between the things:
 
 ```python
@@ -27,7 +27,7 @@ So `answers[0]` is `"Yes"`, and `answers[2]` is `"Maybe"`. And `len(answers)` is
 
 **Try it:** start a **New Project** in Python and type the list above, then `basic.show_string(answers[1])`. Which word shows? Change the `1` to `0`, then `2`. What happens with `3`?
 
-### Quick win: a magic 8-ball, two ways
+### Then: a magic 8-ball, two ways
 Shake it, and it answers your question. One of you does **Blocks**, the other **Python**, each on your own laptop. Both give it **20** answers.
 
 **Blocks:**
@@ -284,6 +284,7 @@ Try your code in the simulator first, then:
 5. Changed your code? Download it again.
 
 ### Before you go
+- **Show your family** what you made at pickup: leave it running on your micro:bit.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 

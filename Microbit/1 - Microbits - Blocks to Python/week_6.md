@@ -107,7 +107,7 @@ The closer you get, the higher the beep.
 - **A timer:** the detector counts how long the hunt takes. Can you beat your best?
 - **Found it!** When the level gets to 9, the detector plays a tune and shows a happy face.
 
-### More challenges
+### Challenges: more radio
 For while the other pair is hiding, after the hunt, or if you finish early. They get harder as you go down.
 
 1. **Which way is it?** Your body blocks radio a bit. Stand still, hold the detector against your chest, and turn round slowly. Is the level highest when you face the beacon, or when your back's to it? Use it in the next hunt.

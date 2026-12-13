@@ -24,7 +24,7 @@ Done a micro:bit class with us before? Skip to [Invent a machine](#invent-a-mach
   5. Changed your code? Download it again.
 
 ### The tour
-In order, or skip around: it's up to you.
+Start with number 1: it's your **quick win**. Then go in order, or skip around: it's up to you.
 1. **Draw your own emoji:** [Flashing Heart](https://makecode.microbit.org/#tutorial:/projects/flashing-heart). Then draw your own picture instead: happy, sad, a cat...
 2. **A name badge:** [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag). Scroll your name across the lights.
 3. **Buttons and sounds:** [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons) shows a different face for each button. It has no sounds, so add them yourself: put a **play sound** or **play melody** block (in **Music**) with each face.
@@ -56,6 +56,7 @@ Finished the tour, or invented your machine? Each of these is a quick game. Pick
 **What's a variable?** Some of these use one. It's a box with a name that holds a number (or words). **set** puts something in the box. **change** adds to it. Ask yourself: what's in the box, and when does it change?
 
 ### Before you go
+- **Show your family** what you made at pickup: leave it running on your micro:bit.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 

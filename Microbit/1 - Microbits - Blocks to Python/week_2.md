@@ -56,11 +56,6 @@ Use the radio to connect one partner's micro:bit to the other's lights or fruit:
 - **A long-distance piano:** tapping your fruit sends the note number, and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
 - Your own idea!
 
-### Stretch: a double pair
-Join up with another pair on one radio group, so there are 4 micro:bits:
-- **A voting machine:** everyone votes with A or B, and one micro:bit counts the votes.
-- **A band:** each micro:bit plays a different note when its fruit is tapped, all at once.
-
 ### More with clips
 - **A human chain:** one partner holds the GND orange, the other taps the banana, and you **hold hands**. Does it still play? The current goes through both of you! Join up with another pair and try a chain of 4.
 - **What conducts?** Code **on pin P1 pressed** → **show icon** (tick), **pause**, **clear screen**. Then, without touching the metal yourself, touch the GND clip and the pin 1 clip onto the same thing: a spoon, a coin, foil, a plastic ruler, paper, a damp tissue, a leaf. Guess first, then test, and make a list of what works. Then scribble a thick, dark pencil line on paper and touch a clip to each end. Pencil lead is carbon, and it conducts!
@@ -72,6 +67,11 @@ Most of these need one micro:bit on its **battery pack**, so you can move it aro
 - **A spy sensor:** one micro:bit sends its **light level** (or **temperature**) every second, and your partner's shows it. Put the sender by the window, under the table, in your sleeve. Then make the strip brighter as the number goes up.
 - **Steer a light:** tilt one micro:bit left and right, and a single light moves along your partner's strip. Send **acceleration (mg) x**, and on the other side **map** it from -1023 to 1023 onto 0 to 7 (use **round** so it's a whole number). Then **clear** the strip, **set pixel color** at that number, and **show**.
 
+### Stretch: a double pair
+Join up with another pair on one radio group, so there are 4 micro:bits:
+- **A voting machine:** everyone votes with A or B, and one micro:bit counts the votes.
+- **A band:** each micro:bit plays a different note when its fruit is tapped, all at once.
+
 ### Download it to your micro:bit
 Try your code in the simulator first, then:
 1. Plug your micro:bit into the laptop with the USB cable.
@@ -79,9 +79,11 @@ Try your code in the simulator first, then:
    - **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps. Your browser pops up a list with your micro:bit in it: click it, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
    - **Every time after that,** it goes straight onto your micro:bit: nothing else to do.
 3. Watch the light on the back flash. Now your code is on the real micro:bit!
-4. Changed your code? Download it again.
+4. Plug in the battery pack, unplug the cable, and take it for a walk.
+5. Changed your code? Download it again.
 
 ### Before you go
+- **Show your family** what you made at pickup: leave it running on your micro:bit.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 - Unclip everything and put the strip, crocodile clips, headphones and fruit back where a helper says. Don't eat the fruit: it's had crocodile clips in it!
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
