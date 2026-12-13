@@ -96,6 +96,8 @@ Same ideas, different names. Always start with `from microbit import *`.
 | tilt | `input.acceleration(Dimension.X)` | `accelerometer.get_x()` |
 | sound level | `input.sound_level()` | `microphone.sound_level()` |
 | radio signal strength | `radio.received_packet(RadioPacketProperty.SIGNAL_STRENGTH)` | `radio.receive_full()` gives (message, strength, time) |
+| see what your code is doing (debugging) | `serial.write_value("x", x)`, then **Show data** | `print("x is", x)`, then **Serial** / **Show serial** |
+| keep a log of readings (V2) | (datalogger extension) | `import log`, `log.set_labels("temperature")`, `log.add({"temperature": temperature()})`, then open **MY_DATA** on the MICROBIT drive |
 | talk | (can't!) | `import speech` then `speech.say("Hello")` |
 | a tune as text | (one note at a time) | `music.play(["C4:4", "D4", "E4"])` or `music.play(music.NYAN)` |
 | light strip, 8 lights | `strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)` | `import neopixel` then `np = neopixel.NeoPixel(pin0, 8)` |

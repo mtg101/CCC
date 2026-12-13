@@ -178,6 +178,8 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.B, on_button_pressed_a)
 ```
 
+**Stuck?** Try the debugger, further down this page, or make the program tell you what it's doing. Put the number in a variable, `roll = randint(0, 5)`, then add `serial.write_value("roll", roll)` (in Blocks: **serial write value**, in **Advanced** → **Serial**). Shake it a few times, then click **Show data** under the simulator: you'll see every number it picked. Spot anything odd?
+
 #### Job 9: sparkle
 Make 100 random LEDs flicker on and off, really fast, like sparkles.
 - **Blocks:** **on shake** → **repeat** 100 times: **toggle x** (**pick random** 0 to 4) **y** (**pick random** 0 to 4) (in **Led**, under **more**), then **pause** 20.
@@ -221,6 +223,19 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 - Write your own tune by changing the numbers (higher numbers are higher notes).
 - Light up **every** LED with a loop inside a loop. Hint: `for y in range(5):`, and inside it (pushed in further) `for x in range(5):`, and inside *that* `led.plot(x, y)`.
 - Make a list of pictures, `pictures = [IconNames.HEART, IconNames.HAPPY, IconNames.DUCK]`, and loop through it for an animation: `for picture in pictures:`, and pushed in under it, `basic.show_icon(picture)`.
+
+### Then: watch your code run, step by step
+When code runs but does the wrong thing, it helps to slow it right down. MakeCode has a **debugger**: a tool that runs your code **one line at a time**, and shows you what's in every variable as it goes. You're in charge of when it moves on.
+
+1. Use the loop that lights the middle row (`for x in range(5):`), in **Python**.
+2. Click the **bug button** under the simulator. The debugger's buttons appear above your code, and a **Variables** panel.
+3. Add a **breakpoint**, a place where the code will stop and wait: click just to the left of the line number of `led.plot(x, 2)`. A red dot appears.
+4. The code runs, and stops at the red dot. That line is highlighted: it's the next one to run. The **Variables** panel shows `x` is 0.
+5. Click **Step over**: one line runs, and the highlight moves on. Keep clicking. Watch `x` go up, and the lights come on one at a time.
+
+**Step over or step into?** When the highlighted line uses a `def` of your own, **step into** goes inside it, one line at a time. **Step over** runs the whole thing in one go and stops on the next line. **Continue** runs until the next red dot.
+
+**Try it on a bug:** go back to Job 8's dice. So the debugger can show you the number, put it in a variable first: `roll = randint(0, 5)`, then `basic.show_number(roll)`. Put a red dot on the `show_number` line, shake a few times, and look at `roll` in **Variables** each time it stops. Spot the bug?
 
 ### Read the code: what will it do?
 Programmers read code much more than they write it. For each one: **don't type it yet**. Read it together and write down what you think the micro:bit will show. Then type it in and check. Were you right? If not, work out why.

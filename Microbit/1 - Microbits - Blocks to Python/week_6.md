@@ -115,8 +115,49 @@ For while the other pair is hiding, after the hunt, or if you finish early. They
 3. **A treasure with a secret:** the beacon sends a secret word instead of `"beep"`. The detector only shows the word when the level is 8 or more: you have to really find it to read it.
 4. **Warmer, colder, out loud:** keep the last level in a variable. With `import speech`, if the new level is higher, say "warmer"; if it's lower, say "colder". (Only say it when the level changes, or it'll never stop talking!)
 5. **A beacon that knows it's been found:** when the detector reaches 9, it sends `"found"` back, on the same group. The beacon listens with `radio.receive()` between beeps, and when it hears `"found"` it plays a tune and shows a happy face. Now both ends talk!
-6. **Measure it, like a scientist:** stand 1 step from the beacon and write down the strength (the smoothed one). Then 2 steps, 4 steps, 8 steps, and through a wall. Does doubling the distance always drop it by the same amount? Does a wall or a person in the way matter more?
+6. **Measure it, like a scientist:** stand 1 step from the beacon and write down the strength (the smoothed one). Then 2 steps, 4 steps, 8 steps, and through a wall. Does doubling the distance always drop it by the same amount? Does a wall or a person in the way matter more? Easier with Week 5's tricks: `log` the strength as you walk (battery pack on), then read the table in **MY_DATA** back in the classroom.
 7. **Two treasures:** each pair's beacon sends its own name (`"red"`, `"blue"`) on one shared group. The detector keeps a strength for each name, in two variables, and button A switches which one you're hunting. Team up with another pair and hide both.
+
+### Then: tests that check your code for you
+Here's a problem real programmers have all the time. You fix a bug, then later you change something else... and the old bug comes back, without you noticing. The answer is **automated tests**: little bits of code whose only job is to check your other code. Every time you run them, they check everything, in a blink. If you break something, a test tells you straight away.
+
+Try it on your detector's level maths. First, put the maths in a function of its own, so it can be tested on its own:
+
+```python
+def level_for(strength):
+    level = (strength + 100) // 6
+    return min(9, max(0, level))
+```
+
+(In your detector, use `level = level_for(strength)` in place of the two `level =` lines.) Then, at the top of the program, just after the function, write down what you **expect** it to give, as tests:
+
+```python
+assert level_for(-100) == 0    # far away: 0
+assert level_for(-46) == 9     # right next to it: 9
+assert level_for(-200) == 0    # never less than 0
+assert level_for(-30) == 9     # never more than 9
+print("All tests passed")
+```
+
+`assert` means "this **must** be true". If it is, nothing happens, and the program carries on. If it isn't, the program stops with an `AssertionError`, and the line number tells you which test failed.
+
+- **Break it on purpose:** change the `9` in `min(9, ...)` to `8`, and send it. Which test catches it? Put it back.
+- **Add a test of your own:** what should `level_for(-73)` be? Work it out on paper first, then add a test.
+- **Changing the numbers on purpose** (to make 9 mean "closer")? Then change the tests to match: the tests are where you write down what you *want* the code to do.
+
+Big programs, like games and apps, have thousands of tests, run by a computer every time anyone changes anything. Want to know more? Khan Academy has two short videos (watch them at home): [Unit testing](https://www.youtube.com/watch?v=3OmfTIf-SOU) and [Debugging with test cases](https://www.youtube.com/watch?v=eNmRjbVIZ0s).
+
+### How real programmers work
+You've already used lots of the habits professional programmers use every day:
+- **Small steps, tested as you go.** Today: beacon, then detector, then levels, then smoothing, testing each one before the next. Never write a lot of code and test it all at the end.
+- **Working in pairs** (Weeks 2, 4 and 6). Professionals call it **pair programming**, and lots of teams work this way: one types, one checks, then swap.
+- **Debugging:** the debugger (Week 4), `print` (Week 5), and reading error messages.
+- **Tests that run themselves** (above).
+- **Good names.** `level_for(strength)` says what it does; `f(s)` doesn't. You'll read your code far more often than you write it.
+- **Comments.** A `#` starts a note for humans, which Python ignores: `# your pair's number`. Explain *why*, not just what.
+- **Reading the docs.** The **Reference** and **API** tabs (Week 5) and the cheat sheet. Nobody remembers every name: looking things up is normal.
+- **Explain it to a duck.** Stuck? Explain your code, line by line, out loud, to someone (or a toy, or a duck). Halfway through, you often spot the bug yourself. Programmers really do this: it's called **rubber duck debugging**.
+- **Keeping old versions.** Your **Share** links in MakeCode keep a copy of your project as it was. Professionals use a tool called **git** that keeps every version of every file, so they can always go back.
 
 ### The same Python runs everywhere
 The Python you've learned (variables, `if`, `while`, `for` loops, lists, `random.choice`, your own functions) works the same on a laptop, a Raspberry Pi, a website or a games server. Only the micro:bit bits (`display`, `button_a`, `speech`) are special. Want more Python? Ask a helper which club course is next.

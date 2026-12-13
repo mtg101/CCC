@@ -20,10 +20,67 @@ speech.say("Hello! I am a micro:bit")
 
 Try it in the simulator, then send it to your micro:bit (see the bottom of this page). Make it say your name. Make it say something silly.
 
+### Finding your way round the editor
+No blocks, but plenty of help. Have a look round:
+- **On the left: Reference.** Everything the micro:bit can do, in groups (display, buttons, sound, radio...), each with a little example. **Drag an example into your code**, or copy it, then change it. **Ideas**, next to it, has whole projects to try.
+- **Also on the left: API.** The full list of everything in MicroPython for the micro:bit, a part (programmers say a **module**) at a time: `display`, `music`, `speech`, `radio`, `log` and more, with what each thing does. It's where the hidden extras live: dozens of built-in pictures (try `Image.GIRAFFE`), sound effects, tunes, and ways to make speech sound different. **Explore it:** find three things you didn't know the micro:bit could do, and try one.
+- **On the right: the simulator.** A pretend micro:bit that runs your code: press **▶** to start it. Under it are the **sensors**: sliders for temperature, light and sound, and buttons to shake or tilt it. So you can test a thermometer without a heater!
+- **The dot popup:** type `display.` (with the dot) and a list pops up of everything `display` can do, just like MakeCode in Week 3. The arrow keys and **Enter** pick from it. Type the `(` and it tells you what goes in the brackets. Hover over any name to see what it does.
+- **Red squiggles** mean a bug, just like in Week 3: hover over it to read what's wrong.
+
 ### What's different here
 - `from microbit import *` and `import speech`: here you ask for things before you use them.
 - No **on start** or **forever**: the program just runs from the top. For "forever", you write `while True:`.
 - Names are different: `display.show` instead of `basic.show_number`, and `sleep` instead of `basic.pause`. Every library names things its own way, and programmers look things up all the time: use the [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) or the editor's **Reference** tab.
+
+### Things only real Python can do
+MakeCode can't do any of these. Each is a line or two: try them in a new file, one at a time (keep `from microbit import *` at the top).
+
+- **Ready-made animations:** a clock hand going round, then a spinning arrow.
+
+  ```python
+  display.show(Image.ALL_CLOCKS, loop=True, delay=100)
+  ```
+
+  Change it to `Image.ALL_ARROWS`. Make it spin faster.
+
+- **Pictures with brightness:** in MakeCode each light is on or off. Here it's **0** (off) to **9** (full brightness), one number per light, five per row, with `:` between the rows:
+
+  ```python
+  ghost = Image("09990:90909:99999:99999:90909")
+  display.show(ghost)
+  ```
+
+  Draw your own. Make one that fades, with 9s, 5s and 1s. Then put two pictures in a list and animate them: `display.show([ghost, ghost2], delay=300, loop=True)`.
+
+- **Enormous numbers:** `**` means "to the power of", so `2 ** 100` is 2 times itself 100 times.
+
+  ```python
+  display.scroll(2 ** 100)
+  ```
+
+  Count the digits as they go past! MakeCode gets numbers this big wrong. Try `9 ** 50`.
+
+- **Word tricks:** `[::-1]` turns words backwards, and `.upper()` makes them SHOUT.
+
+  ```python
+  import speech
+  word = "hello"
+  display.scroll(word[::-1])
+  speech.say(word.upper())
+  ```
+
+  Make it say your name backwards. What does `"racecar"[::-1]` give?
+
+- **Stretch: a dictionary.** A list you look things up in by name, not by number. MakeCode's Python can't do these:
+
+  ```python
+  import speech
+  sounds = {"cat": "meow", "dog": "woof", "cow": "moo"}
+  speech.say(sounds["dog"])
+  ```
+
+  Add more animals. Then: button A says a random one (`import random`; `name = random.choice(list(sounds))` picks an animal, then say `sounds[name]`).
 
 ### Then: a talking magic 8-ball
 Your Week 4 magic 8-ball, but it says the answer out loud. `random.choice` picks one thing from a list:
@@ -45,6 +102,55 @@ while True:
 ```
 
 - **Change it:** your own answers (20 of them!). A different face for thinking. Make it say "Ask me a question" when you press A.
+
+### Then: when it goes wrong
+In Blocks, lots of mistakes were impossible: a block only clicks in where it fits. Typing gives you many more ways to get it wrong, and that's normal. Real programmers spend a big part of their time **debugging**: finding out why the code doesn't do what they meant. There are two kinds of bug:
+- **It stops with an error.** Python can't run a line: a typo, a missing bracket, a name it doesn't know.
+- **It runs, but does the wrong thing.** No error at all, so Python can't help you. You have to find out what the code is *really* doing.
+
+#### Errors: read the line number
+When a running program hits an error, the micro:bit **scrolls a message across its lights**, like `line 12 NameError`. The message can be confusing, but the **line number** tells you where to look: the editor numbers every line down the left. Check that line, and the one above it.
+
+**Try it:** in your 8-ball, misspell `answers` as `anwsers` on the `random.choice` line. Send it, shake it, and watch. Which line does it say? (`NameError` means "I don't know that name".) Fix it.
+
+#### Wrong answers: make it tell you, with `print`
+Last week, MakeCode's **debugger** let you run your code one line at a time and watch the variables. This editor doesn't have one: you can't pause a program running on a real micro:bit. So programmers use the oldest trick there is, and it works on every computer: make the program **tell you what it's doing**.
+
+`print` sends a line of text from the micro:bit back to the laptop (not to the lights). The text arrives in a panel called **serial**: think of it as a message channel along the USB cable.
+
+1. In your 8-ball, swap the line `speech.say(random.choice(answers))` for these three (pushed in the same amount):
+
+   ```python
+           answer = random.choice(answers)
+           print("Shaken! Picked:", answer)
+           speech.say(answer)
+   ```
+
+   Now the answer goes into a variable first, so you can both `print` it and say it.
+2. **In the simulator:** open the **Serial** panel under the micro:bit, then press the simulator's shake button a few times. Each shake writes a line, like `Shaken! Picked: Maybe`.
+3. **On a real micro:bit:** send it, keep the cable plugged in, and click **Show serial**. Shake it, and watch the lines arrive.
+
+**How to use it to find a bug:** pick the variable you're unsure about, `print` it just before the line that goes wrong, and run it. Is the number or word what you expected? If not, the bug is earlier: move your `print` up, and try again. Once it's fixed, take the `print` lines out (or leave them: they don't show on the lights).
+
+#### Then: log some data, like a scientist
+`print` only works while the cable is plugged in. A micro:bit V2 can also keep a **log**: a table of readings it writes down on its own, on battery, with no laptop. Scientists do this with weather stations and space probes. This one writes down the temperature and the light level every 10 seconds:
+
+```python
+from microbit import *
+import log
+
+log.set_labels("temperature", "light", timestamp=log.SECONDS)
+
+while True:
+    log.add({"temperature": temperature(), "light": display.read_light_level()})
+    display.show(Image.YES)
+    sleep(10000)
+```
+
+- `set_labels` names the columns of your table. `timestamp=log.SECONDS` adds a column for when each reading was taken.
+- `log.add` adds one row to the table: each label, and the reading that goes with it.
+
+Send it, put the battery pack on, unplug it, and leave it somewhere: by the window, in the corridor, under a coat. Come back in 10 minutes and plug it in. On the laptop, open the **MICROBIT** drive (like a USB stick) and open **MY_DATA**: there's your table, and a graph. Where's warmest? Where's darkest? Want a fresh, empty log? Put `log.delete()` near the top of your program, send it once, then take that line out.
 
 ### Then: make it sing
 Tunes are text in MicroPython: a list of notes, `"C4:4"` is the note C, held for 4 beats.
@@ -109,16 +215,7 @@ Done the 8-ball, the singing and the strip, and want more code? These get harder
 
    Put it inside a `while True:` loop (with `sleep(100)` at the end). Then make it say "brr" if it's below 18.
 
-2. **Your own pictures, with brightness:** in MicroPython you can draw a picture with numbers: 0 is off, 9 is full brightness, and `:` starts the next row.
-
-   ```python
-   ghost = Image("09990:90909:99999:99999:90909")
-   display.show(ghost)
-   ```
-
-   Draw two or three pictures, put them in a list, and play them as an animation: `display.show([ghost, ghost2], delay=300, loop=True)`. Try a fading one, with 9s, 5s and 1s.
-
-3. **A tilt theremin:** a strange instrument you play by tilting. `accelerometer.get_x()` is a number from about -1000 (tilted left) to 1000 (tilted right):
+2. **A tilt theremin:** a strange instrument you play by tilting. `accelerometer.get_x()` is a number from about -1000 (tilted left) to 1000 (tilted right):
 
    ```python
    import music
@@ -130,11 +227,11 @@ Done the 8-ball, the singing and the strip, and want more code? These get harder
 
    Make tilting forward and back (`get_y()`) change something too. Button B for silence (`music.stop()`)?
 
-4. **A counting robot:** a variable `count` that goes up each time you press A. Press B, and it says "You pressed it 7 times" (with the real number). Then: it gets bored, and says "Stop it!" after 10.
+3. **A counting robot:** a variable `count` that goes up each time you press A. Press B, and it says "You pressed it 7 times" (with the real number). Then: it gets bored, and says "Stop it!" after 10.
 
-5. **A maths quiz that talks:** pick two random numbers from 2 to 12 (`random.randint(2, 12)`), and say the question: "What is 7 times 8?". Then show the answer on the screen after 5 seconds. Keep score?
+4. **A maths quiz that talks:** pick two random numbers from 2 to 12 (`random.randint(2, 12)`), and say the question: "What is 7 times 8?". Then show the answer on the screen after 5 seconds. Keep score?
 
-6. **A sound meter on the strip:** `microphone.sound_level()` is a number from 0 (silent) to 255 (very loud). Write a function that turns it into how many lights to light:
+5. **A sound meter on the strip:** `microphone.sound_level()` is a number from 0 (silent) to 255 (very loud). Write a function that turns it into how many lights to light:
 
    ```python
    def how_many(level):
@@ -143,7 +240,7 @@ Done the 8-ball, the singing and the strip, and want more code? These get harder
 
    `return` hands an answer back: `how_many(100)` gives 3. Light that many lights in green, the rest off, in a `while True:`. Sing, clap and whisper at it. (Numbers at 40 or less!)
 
-7. **A talking story where you choose:** the micro:bit tells a story, and at each turn says "Press A to open the door, or B to run away". Make at least three choices before the end. Can your neighbour reach the treasure? This function waits for a button, and hands back which one: use it at every choice.
+6. **A talking story where you choose:** the micro:bit tells a story, and at each turn says "Press A to open the door, or B to run away". Make at least three choices before the end. Can your neighbour reach the treasure? This function waits for a button, and hands back which one: use it at every choice.
 
    ```python
    def choose():
