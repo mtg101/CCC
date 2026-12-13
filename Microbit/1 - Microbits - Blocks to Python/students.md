@@ -39,7 +39,7 @@ Each week has its own page. Open this week's one in class (a helper will show th
 - You don't need your own micro:bit: everything works in the **simulator**, on https://makecode.microbit.org/ and https://python.microbit.org/
 - More tutorials: the MakeCode home page has loads more projects and games.
 - Got a micro:bit and a light strip as a present? Make your own tree (or other celebration) lights: [christmas_lights.md](christmas_lights.md)
-- Music fans: make your own techno tracks in the **Techno:bit tracker** (from Week 5): https://mtg101.github.io/Techno-bit/tracker/, and play them on a micro:bit.
+- Music fans: make your own techno tracks in the **Techno:bit tracker** (from Week 5): https://mtg101.github.io/Techno-bit/tracker/, and play them on a micro:bit. Made one at club? Its **Share…** QR code takes it home on a phone: see [Keeping your projects](../saving.md#songs-from-the-technobit-tracker).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, everything you need. About **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 - Robots and add-ons:
   - https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit

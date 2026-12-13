@@ -281,6 +281,7 @@ Your scene needs music! Remember Techno:bit, the micro:bits playing music last w
 4. Make it your own: change some notes, try a different instrument, add drums. Not sure how? Click **? Help** at the top left.
 5. **Put it on a micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick the micro:bit and press **Connect**. It plays straight away (**A** pauses it, **B** stops it). Doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
 6. Battery pack on, and your micro:bit plays your tune next to your scene!
+7. **Take your song home:** press **Share…** at the top, and your song turns into a QR code. Scan it with a phone (yours, or your family's at pickup) and tap the link: the phone plays your song, and **Send this link to your computer** sends it on, by email or a message. At home, the link opens your song in the tracker, ready to play and change. Keep the link safe: your whole song is inside it, and it's the only copy.
 
 ### Stretch Goals: more things you can do with this project, in class or later at home
 - make the scene interactive

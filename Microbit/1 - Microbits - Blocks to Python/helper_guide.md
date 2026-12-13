@@ -135,6 +135,7 @@ MakeCode's Python (Weeks 3 and 4) is a special version that maps exactly onto bl
 - **Nobody needs last week's project:** each week is its own small project. MakeCode saves in that laptop's browser: don't rely on it.
 - **Share is how students carry on at home, so make time for it at the end of every class:** click **Share**, then **Share Project**. MakeCode shows a short link (like `makecode.com/_AbC123`) and a **QR code**: scan the QR code with a phone (a family's at pickup works too), or copy the link onto paper. It opens in MakeCode at home, no account needed. It's the "Before you go" step on every handout.
 - **python.microbit.org (Weeks 5 and 6)** has no share links: **Save** downloads a file to that laptop. Everything on those pages can be typed in again at home, so students only need to copy their own changes onto paper.
+- **The Techno:bit tracker (Week 5)** has its own **Share…**: a QR code with the whole song inside the link (nothing uploaded). A phone scans it, plays the song, and sends the link on to a home computer. The links are too long for paper, so at the end of class, students who made a song scan it with a family member's phone at pickup (or their own). Step by step: [saving.md](../saving.md#songs-from-the-technobit-tracker).
 
 # A note on words
 Two small habits that save awkward moments (the same as in the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)):

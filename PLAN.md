@@ -7,7 +7,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 **[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: Kuro reviews it, then we test the code. Buy about £4 of fruit before Week 2.
 
 **Scratch 2026-11, Class 6 (19 December):** students make a winter tune in the Techno:bit tracker alongside their Scratch scene ([handout](Scratch%202026-11/class_6_handout.md)). Before then:
-- [ ] Try the tracker's **Send to micro:bit** on a school laptop, and get the micro:bits, cables and battery packs out of the cupboard.
+- [ ] Try the tracker's **Send to micro:bit** and **Share…** on a school laptop (does a phone read the QR code off the school's screen, play the song, and send the link on?), and get the micro:bits, cables and battery packs out of the cupboard.
 
 Parked until then: micro:bit 2 and 3, everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
 

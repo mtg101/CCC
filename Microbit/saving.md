@@ -16,6 +16,15 @@ This is how you keep a project and carry on with it at home, with no account. Be
 
 The link keeps working, so you can come back to it any time. Anyone with the link can see the project, so don't put your full name in it.
 
+## Songs from the Techno:bit tracker
+The [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/) has its own way to take a song home, with no account:
+1. Press **Share…** at the top: your song turns into a **QR code**.
+2. Scan it with a phone (yours, or a grown-up's at pickup) and tap the link. The phone opens a little page that plays your song.
+3. Press **Send this link to your computer** on that page, and send it by email or a message.
+4. At home, open the link on a computer: your song opens in the tracker, ready to play, change and put on a micro:bit.
+
+The whole song is packed inside the link: nothing is uploaded or stored anywhere, so only people with the link have it. It's too long to copy onto paper, so keep the link safe: until it's opened, it's the only copy.
+
 ## The micro:bit Python editor (python.microbit.org)
 It has no share links. Your code stays in that laptop's browser, and **Save** downloads a file to the laptop. To keep it:
 - Each week's page has all its code on it, so you can type it in again at home.
