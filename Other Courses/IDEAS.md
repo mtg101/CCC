@@ -12,7 +12,7 @@ Courses already being planned elsewhere:
 - **micro:bits: Python Robotics** - a placeholder: robot buggies on floor mats, waiting on the cost, see [micro:bits: Python Robotics](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)
 
 Concepts: bigger ideas with their own notes, not yet courses:
-- **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)
+- **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md). Robots might be its first trial: see [Two ways to run it](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/course_sketch.md#two-ways-to-run-it) in the robotics sketch.
 - **Butlerian Jihad** - off-grid mesh networks, see [CONCEPT](Butlerian%20Jihad/CONCEPT.md)
 
 

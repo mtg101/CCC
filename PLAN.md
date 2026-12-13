@@ -17,7 +17,7 @@ Parked until then: micro:bit 2 and 3, everything in [Other Courses](Other%20Cour
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Iterate when feedback comes in from the club |
 | [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Refine it as ideas come, test the code on a real V2; get ready when the kit arrives |
 | [micro:bit 2: Python Inventors](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md) | Build each week's circuit on Kuro's 5609 with a test kit, then order the class kit (about £240) |
-| [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Compare robot buggies and their prices |
+| [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Answer the kit questions (which robots, camera, drones); check the draft BOM |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
 ## Intro Scratch Course
@@ -70,11 +70,23 @@ To do:
 - [ ] Then finalise the BOM and order the kit.
 
 ## micro:bit 3: Python Robotics
-A placeholder ([README.md](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)), so every micro:bit idea is listed. Nothing's written until we've picked a robot.
+A [course sketch](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/course_sketch.md) (13 December 2026) that works with whichever robots or drones we pick: make it move, don't crash, follow the road, robots that see (an AI camera), robots that do things, mission day. No handouts or short links until the kit's chosen and tried. First drafts of the [kit list](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/KIT.md) and [BOM](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/BOM.md): every team's robot gets a camera and a laser sensor (decided 13 December 2026: seeing, hearing, sonar and lidar are the heart of it). Front-runners: the DFRobot Maqueen Plus V2 robot (made to take a HuskyLens) and, if drones, the Tello EDU (its camera works with Python). Robots only: about £1,050 in teams of 2, £750 in threes, £620 in fours.
 
-To do (not before Blocks to Python is done):
-- [ ] Compare robot buggies (Kitronik :MOVE Motor, 4tronix Bit:Bot, DFRobot Maqueen, Elecfreaks Cutebot): price per robot and per class, sensors, batteries, toughness, Python support.
-- [ ] Take the numbers to the Club Manager about funding. Not discussed yet: the kit agreement covers the first two micro:bit courses, not robots. One robot for a whole-class project might be an easy first ask.
+To do (not before Blocks to Python is done). **Questions to answer first:**
+- [ ] **Structured, Gatchaman teams, or a mix?** The sketch has both: six weekly handouts, or two shared weeks then team projects with a facilitator and a younger helper per team ([Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md)). Teams need more adults, and kit for different projects (a small budget per team?). This could be the first real Gatchaman trial.
+- [ ] **Which robots?** Compare micro:bit buggies: Elecfreaks Cutebot (and Cutebot Pro), DFRobot Maqueen (and Maqueen Plus), Kitronik :MOVE Motor, 4tronix Bit:Bot, and any others. For each: price per robot and for a class (6 teams of 2, or 4 teams of 3, plus a spare), its sensors (line, distance, light), whether it takes a servo or gripper, its batteries (AA or rechargeable, and how long they last), how tough it is, and how well it works in **MakeCode Python** (and MicroPython). Check each is still sold.
+- [ ] **Which AI camera?** One per team (decided). HuskyLens is the front-runner and fits the Maqueen: does it fit any cheaper robot? What can it recognise (colours, tags, lines, objects, faces), can students train it on new things, and does it store any pictures?
+- [ ] **Which laser (lidar) sensor?** A plug-in time-of-flight distance sensor with a MakeCode extension, that fits the robot's sockets. None found yet.
+- [ ] **Pico robots instead?** The club owns 10 Raspberry Pi Pico kits (see [CUPBOARD.md](CUPBOARD.md)). Is a Pico robot platform cheaper, and would MicroPython on a Pico make a better next step than more MakeCode? (It would change the course's name.)
+- [ ] **Drones: yes or no, and how?** Priced in the [BOM](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/BOM.md#at-a-glance-what-it-costs): drones instead of robots (£950 to £1,500), half and half with teams swapping (about £1,200 to £1,550), or a robot and a drone per team working together (£1,550 to £2,500). The front-runner is the Tello EDU, because students' Python on a laptop can use its camera (the micro:bit Air:bit 2's camera only streams to a phone). Still to check: it's still made, our laptops can run Python with its libraries (installed beforehand; the laptop loses the internet while flying), a room to fly in, what the UK rules say about flying indoors, how long the batteries last, and how easy it is to fly without crashing. Buy one to try.
+- [ ] **AI-driven car:** can our robot plus camera drive itself on a road mat with lane lines and printed signs? That's the best Week 6 mission, if so.
+- [ ] **Servos and grippers:** which robots take a gripper or servo (for the lock box and pick-and-place), and do they power it from the robot's own batteries (so the micro:bit doesn't restart)?
+- [ ] **Space:** teams draw their own maps (decided 13 December 2026: cheaper and more fun than printed mats). How much floor space per team (about 1 m of paper each), and is there room in our classrooms? Does a black tape line work better than a marker line for the line sensors?
+- [ ] **Safeguarding:** ask the Club Manager about cameras in class. The sketch says no photos, recordings or stored faces of students: faces are practised on printed pictures only. Is that enough?
+- [ ] **Batteries:** who charges rechargeables, where, and how (LiPo safety if drones)?
+- [ ] **Check the draft BOM:** every price and stock (some were sold out), the Maqueen's gripper and whether its ultrasonic sensor is included, and the batteries and chargers. Do we need 2 more micro:bits (teams of 2 use all 14)?
+- [ ] **Funding:** take the numbers to the Club Manager. Not discussed yet: the kit agreement covers the first two micro:bit courses, not robots. One robot for a whole-class project might be an easy first ask. Also ask about lending schemes and sponsors.
+- [ ] Then buy **one** of the front-runner (robot with its camera and laser sensor, and a drone if any) and try the sketch's six quick wins on it before buying a class set.
 
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
