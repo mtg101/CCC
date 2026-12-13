@@ -5,9 +5,7 @@
 Each diagram goes in its own course's diagrams/ folder:
 
 micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
-    xmas_microbit_power     Light strip: a short strip powered by the micro:bit (Weeks 3 and 6)
-    xmas_usb_strip          Light strip: a strip with its own USB plug (two clips)
-    xmas_own_power          Light strip: a strip with a separate 5 V supply
+    xmas_microbit_power     Light strip: 8 lights on crocodile clips, powered by the micro:bit (Weeks 3 and 6)
 
 micro:bits: Python Inventors, 2 - Microbits - Python Inventors/diagrams/:
     breadboard_inside       Week 1: which holes are joined inside a breadboard
@@ -284,65 +282,29 @@ STRIP_DISTANCE = {
 }
 
 
-# Tree lights, a short piece powered by the micro:bit itself, from its 3V pin. No extra power supply.
+# Tree lights: a piece of strip with 8 lights, and a cable whose three wires (yellow data, red power, black GND) end in
+# pins for the crocodile clips. Powered by the micro:bit itself, from its 3V pin: no breakout, no extra power supply.
+# Each wire's pin sits right under the micro:bit pin it's clipped to.
 XMAS_3V = {
-    "title": "Tree lights: a short strip powered by the micro:bit",
+    "title": "Tree lights: 8 lights on crocodile clips",
     "breadboard": False,
-    "strip": {"x": 360, "y": 600, "leds": STRIP_LEDS, "usb": False,
-              "label": "A short piece of LED strip: up to about 10 lights"},
+    "strip": {"x": 300, "y": 900, "leds": STRIP_LEDS,
+              "cable": {"CABLE_DIN": ("DIN", "yellow", "0"), "CABLE_5V": ("5V", "red", "3V"),
+                        "CABLE_GND": ("GND", "black", "GND")},
+              "label": "Light strip: 8 lights, with a cable: yellow (DIN), red (5V), black (GND)"},
     "wires": [
-        {"from": "0", "to": "STRIP_DIN", "colour": "green", "clip": "both"},
-        {"from": "3V", "to": "STRIP_5V", "colour": "red", "clip": "both"},
-        {"from": "GND", "to": "STRIP_GND", "colour": "black", "clip": "both"},
+        {"from": "0", "to": "CABLE_DIN", "colour": "green", "clip": "both"},
+        {"from": "3V", "to": "CABLE_5V", "colour": "red", "clip": "both"},
+        {"from": "GND", "to": "CABLE_GND", "colour": "black", "clip": "both"},
     ],
+    "notes_head": "The crocodile clips",
     "notes": [
-        ("green", "Pin 0 to the strip's DIN (data in)."),
-        ("red", "The micro:bit's 3V to the strip's 5V (or +). The lights run happily on 3 V, just a bit dimmer."),
-        ("black", "The micro:bit's GND to the strip's GND."),
-        (None, "No extra power supply: the micro:bit's USB cable or battery pack powers the lights too."),
-        (None, "Only for a short piece: up to about 10 lights, at brightness 40 or less."),
-        ("warn", "More lights, or brighter? Use a 5 V supply for the strip instead (the other diagrams)."),
-    ],
-}
-
-# Tree lights, a strip with its own USB plug: power is sorted, so only data and GND come from the micro:bit.
-XMAS_USB = {
-    "title": "Tree lights: a strip with a USB plug",
-    "breadboard": False,
-    "strip": {"x": 360, "y": 600, "leds": STRIP_LEDS, "usb": True},
-    "wires": [
-        {"from": "0", "to": "STRIP_DIN", "colour": "green", "clip": "both"},
-        {"from": "GND", "to": "STRIP_GND", "colour": "black", "clip": "both"},
-    ],
-    "notes": [
-        ("green", "Pin 0 to the strip's DIN (data in). This is where your code talks to the lights."),
-        ("black", "The micro:bit's GND to the strip's GND, so they share a ground. Easy to forget!"),
-        (None, "The strip gets its power from its own USB plug: a phone charger or power bank."),
-        (None, "Read the labels printed on your strip, not the wire colours: they change between makers."),
-        (None, "Use the end where the arrows point away from you (the DIN end)."),
-        ("warn", "Never connect a 5 V supply to the micro:bit: 5 V will break it."),
-    ],
-}
-
-# Tree lights, a strip with three bare wires and a separate 5 V supply.
-XMAS_OWN = {
-    "title": "Tree lights: a strip with its own 5 V supply",
-    "breadboard": False,
-    "strip": {"x": 360, "y": 600, "leds": STRIP_LEDS, "usb": False},
-    "supply": {"x": 30, "y": 400},
-    "wires": [
-        {"from": "0", "to": "STRIP_DIN", "colour": "green", "clip": "both"},
-        {"from": "GND", "to": "STRIP_GND", "colour": "black", "clip": "both"},
-        {"from": "SUPPLY_5V", "to": "STRIP_5V", "colour": "red", "clip": "none"},
-        {"from": "SUPPLY_GND", "to": "STRIP_GND", "colour": "black", "clip": "none"},
-    ],
-    "notes": [
-        ("green", "Pin 0 to the strip's DIN (data in)."),
-        ("black", "GND: the micro:bit's GND and the power supply's GND both go to the strip's GND."),
-        ("red", "The power supply's 5 V to the strip's 5 V. Only the strip: never the micro:bit!"),
-        (None, "A 5 V USB supply only (a phone charger, 2 A or more, or a power bank). Not 9 V, not 12 V."),
-        (None, "Read the labels printed on your strip, not the wire colours: they change between makers."),
-        ("warn", "Never connect a 5 V supply to the micro:bit: 5 V will break it."),
+        ("green", "Pin 0 to the strip's yellow wire (DIN: data in, where your code talks to the lights)."),
+        ("red", "3V to the strip's red wire (5V). The lights run happily on 3 V, just a bit dimmer."),
+        ("black", "GND to the strip's black wire (GND)."),
+        (None, "No extra power: the micro:bit's USB cable or battery pack powers the lights too."),
+        (None, "8 lights, at brightness 40 or less."),
+        ("warn", "Check the cable's colours: yellow data, red power, black GND. A white wire, if there is one, isn't used."),
     ],
 }
 
@@ -393,8 +355,6 @@ INVENTORS = "2 - Microbits - Python Inventors"
 # name: (course folder, circuit)
 DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
-    "xmas_usb_strip": (BLOCKS, XMAS_USB),
-    "xmas_own_power": (BLOCKS, XMAS_OWN),
     "breadboard_inside": (INVENTORS, BREADBOARD_INSIDE),
     "one_led": (INVENTORS, ONE_LED),
     "led_and_button": (INVENTORS, LED_AND_BUTTON),
@@ -464,6 +424,7 @@ BANDS_BY_VALUE = {"220": BANDS, "10k": ["#7a4a21", "#222222", "#f08c00", "#c9a22
 STRIP_PITCH = 62            # between lights on the strip
 STRIP_PADS = [("5V", "STRIP_5V"), ("DIN", "STRIP_DIN"), ("GND", "STRIP_GND")]   # along the top edge, from the end
 PAD_GAP = 80
+CABLE_UP = 330              # how far above the strip the cable's pins stand
 
 
 def col_x(col):
@@ -503,9 +464,9 @@ def where(spot, circuit):
         for k, (_, key) in enumerate(STRIP_PADS):
             if key == spot:
                 return st["x"] + 40 + k * PAD_GAP, st["y"] - 50
-    if spot.startswith("SUPPLY_"):
-        sx, sy = circuit["supply"]["x"], circuit["supply"]["y"]
-        return (sx + 40, sy + 80) if spot == "SUPPLY_5V" else (sx + 120, sy + 80)
+    if spot.startswith("CABLE_"):
+        st = circuit["strip"]
+        return PIN_X[st["cable"][spot][2]], st["y"] - CABLE_UP      # the tip of the wire's pin
     sys.exit(f"{spot}: don't know where that is")
 
 
@@ -885,10 +846,13 @@ def svg_strip(out, circuit):
     length = 40 + st["leds"] * STRIP_PITCH
     out.append(f'<rect x="{x}" y="{y - 50}" width="{length}" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" '
                f'stroke-width="1.5"/>')
-    for name, key in STRIP_PADS:
-        px, py = where(key, circuit)
-        out.append(f'<rect x="{px - 10}" y="{py - 4}" width="20" height="16" fill="#d9a441"/>')
-        out.append(f'<text x="{px}" y="{py + 30}" class="tiny2">{name}</text>')
+    if st.get("cable"):
+        svg_cable(out, circuit)
+    else:
+        for name, key in STRIP_PADS:
+            px, py = where(key, circuit)
+            out.append(f'<rect x="{px - 10}" y="{py - 4}" width="20" height="16" fill="#d9a441"/>')
+            out.append(f'<text x="{px}" y="{py + 30}" class="tiny2">{name}</text>')
     colours = ["#d93030", "#2f9e44", "#f2c600", "#2f6fd9", "#f08c00"]
     ly = y + 22
     for i in range(st["leds"]):
@@ -901,30 +865,25 @@ def svg_strip(out, circuit):
         if i < st["leds"] - 1:
             out.append(f'<polygon points="{ax - 5},{ly - 6} {ax + 5},{ly} {ax - 5},{ly + 6}" fill="#777"/>')
     out.append(label(x + length / 2, y + 76, st.get("label", "LED strip (NeoPixel / WS2812): the arrows point away from DIN")))
-    if st.get("usb"):
-        # the strip's own USB lead, from its end to a charger
-        ux, uy = x, y + 10
-        out.append(f'<path d="M{ux},{uy} C{ux - 90},{uy} {ux - 60},{uy + 150} {ux - 150},{uy + 150}" fill="none" '
-                   f'stroke="#555" stroke-width="7" stroke-linecap="round"/>')
-        out.append(f'<rect x="{ux - 190}" y="{uy + 139}" width="40" height="22" rx="3" fill="#bbb" stroke="#777"/>')
-        out.append(f'<rect x="{ux - 300}" y="{uy + 127}" width="110" height="46" rx="8" fill="#eee" stroke="#999"/>')
-        out.append(f'<text x="{ux - 245}" y="{uy + 147}" class="tiny2">USB charger</text>')
-        out.append(f'<text x="{ux - 245}" y="{uy + 163}" class="tiny2">or power bank</text>')
-        out.append(label(ux - 60, uy + 200, "the strip's own USB plug gives it 5 V and GND"))
 
 
-def svg_supply(out, circuit):
-    s = circuit.get("supply")
-    if not s:
-        return
-    x, y = s["x"], s["y"]
-    out.append(f'<rect x="{x}" y="{y}" width="160" height="80" rx="10" fill="#eee" stroke="#999"/>')
-    out.append(f'<text x="{x + 80}" y="{y + 26}" class="label">5 V supply</text>')
-    out.append(f'<text x="{x + 80}" y="{y + 44}" class="tiny2">USB, 2 A or more</text>')
-    for name, key, colour in (("5V", "SUPPLY_5V", "#d63b3b"), ("GND", "SUPPLY_GND", "#222")):
-        px, py = where(key, circuit)
-        out.append(f'<rect x="{px - 9}" y="{py - 9}" width="18" height="18" fill="#d9a441"/>')
-        out.append(f'<text x="{px}" y="{py - 16}" class="tiny2">{name}</text>')
+def svg_cable(out, circuit):
+    """The strip's cable: a plug on its input end, and three wires that end in pins for the crocodile clips."""
+    st = circuit["strip"]
+    x, y = st["x"], st["y"]
+    out.append(f'<rect x="{x - 40}" y="{y - 24}" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" '
+               f'stroke-width="1.5"/>')
+    order = sorted(st["cable"].items(), key=lambda kv: PIN_X[kv[1][2]])
+    for k, (key, (name, colour, _)) in enumerate(order):
+        tx, ty = where(key, circuit)
+        wx = x - 32 + k * 14                         # where the wire leaves the top of the plug
+        by = ty + 44                                 # the bottom of the pin's plastic
+        d = f"M{wx},{y - 24} C{wx},{y - 170} {tx},{by + 130} {tx},{by}"
+        out.append(f'<path d="{d}" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>')
+        out.append(f'<path d="{d}" fill="none" stroke="{COLOURS[colour]}" stroke-width="4.5" stroke-linecap="round"/>')
+        out.append(f'<rect x="{tx - 7}" y="{ty + 10}" width="14" height="34" rx="2" fill="#222"/>')
+        out.append(f'<rect x="{tx - 2.5}" y="{ty - 14}" width="5" height="26" fill="#c9c9c9" stroke="#888"/>')
+        out.append(f'<text x="{tx + 16}" y="{ty + 34}" class="tiny2 left">{name}</text>')
 
 
 def clip(out, x, y, colour, up):
@@ -1049,9 +1008,8 @@ def build_svg(circuit):
     if circuit.get("free_leds"):
         bottom = max(bottom, max(l["at"][1] for l in circuit["free_leds"]) + 250)
     svg_strip(out, circuit)
-    svg_supply(out, circuit)
     if circuit.get("strip"):
-        bottom = max(bottom, circuit["strip"]["y"] + (230 if circuit["strip"].get("usb") else 90))
+        bottom = max(bottom, circuit["strip"]["y"] + 90)
     svg_wires(out, circuit)
     if circuit.get("breakout"):
         svg_pin_labels(out, circuit)
