@@ -6,23 +6,29 @@ Real circuits on a breadboard, coded in Python: lights, a button, a knob, a colo
 
 ## How every class works
 1. **Quick win:** build this week's first circuit and type its code as soon as you sit down. It's on this week's page.
-2. **Main build:** follow the steps on the page.
-3. **Change it:** when it works, change the *code* to make it do something different. Then try the challenges!
+2. **Work down the page:** each step builds on the last. Easier things are at the top.
+3. **Change it:** when it works, change the *code* to make it do something different. Then try the challenges: there are more than anyone can finish, getting harder as you go down.
 4. **Try it in the simulator** on the left of MakeCode first, then **Download** to your micro:bit.
 
-You work in pairs. One of you builds while the other types, then swap.
+### Working in pairs
+1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the bar graph".
+2. **One of you builds, the other types.** Then swap for the next step.
+3. **Stuck?** Talk to each other first, then ask a helper together.
 
 ## Python tips
 - **Spaces at the start of a line matter.** Everything inside a `def`, `if` or `for` is pushed in by the same amount. MakeCode does it for you when you press Enter after a `:`.
 - **Type a dot** after `pins`, `basic` or `OLED`, and a list of everything it can do pops up.
 - **A red line under your code?** Hover over it to see what's wrong. Usually it's a missing `:` or `)`, or a capital letter.
 - **Stuck?** Click **Blocks** at the top to see your Python as blocks, then flip back.
+- **The switch says JavaScript, not Python?** Click the arrow ▾ next to it and pick **Python**.
+- **See what the micro:bit sees:** `serial.write_value("knob", knob)` sends a number to the laptop. Click **Show data** under the simulator to see it as a graph.
 
 ## Breadboard tips
 - **Unplug the USB cable before you change any wires.** Plug it back in when you're done.
 - **LEDs only work one way round.** Long leg towards the pin, short leg (the flat side) towards 0V.
 - **One hole out is the most common mistake.** Check each leg and wire against the diagram, hole by hole: **h3** means row h, column 3.
 - **Never wire 3V straight to 0V** with nothing in between.
+- **Not working? Circuit or code?** Check the code in the simulator (it lights up the pins). Check the circuit with a tiny program you know works, like the Week 1 blink. Then you know where to look.
 - At the end, put every part back in the kit box, so it's all there next week.
 
 ### How to ask for help

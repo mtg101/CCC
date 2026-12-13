@@ -24,7 +24,9 @@ OLED.write_string_new_line("Hello!")
 
 4. Download it. **The simulator won't show the screen,** so download after every change this week.
 
-### Main build: a dashboard
+**Nothing on the screen?** Circuit or code? Add `basic.show_icon(IconNames.YES)` after `OLED.init`: if the tick shows but the screen stays dark, your code is running, so check the screen's four wires against its labels. No tick? The code stopped: look for a red line.
+
+### Then: a dashboard
 Put the knob back from Week 2 (on pin 1: **3V** → **j19**, pin **1** → **j21**, **j23** → the **− line**, with its legs in **f19**, **f21** and **f23**). Now show three things at once, each with a label:
 
 ```python
@@ -48,10 +50,24 @@ basic.forever(on_forever)
 - Cover the micro:bit's light sensor (the LED screen) with your hand. Which number changes?
 - Show **"Too hot!"** when the temperature is over 25 (use `if`).
 
-### Challenge
-- Draw the knob as a bar: `OLED.draw_line(0, 50, knob // 8, 50)`. Why divide by 8? (Hint: the screen is 128 dots across.)
-- A **stopwatch:** **A** starts it, **B** stops it, and the screen shows the time.
-- Draw a picture with `OLED.draw_rectangle()` and `OLED.draw_circle()`: x goes from 0 to 127, y from 0 to 63.
+### Challenges: more on the screen
+They get harder as you go down.
+1. **Draw the knob as a bar:** `OLED.draw_line(0, 50, knob // 8, 50)`. Why divide by 8? (Hint: the screen is 128 dots across.)
+2. **Draw a picture** with `OLED.draw_rectangle()` and `OLED.draw_circle()`: x goes from 0 to 127, y from 0 to 63. A house? A face? A robot?
+3. **Hottest and coldest:** remember the highest and lowest temperature since it was switched on, and show them under the temperature. (Hint: two variables, and `if` the new one's bigger.)
+4. **A stopwatch:** **A** starts it, **B** stops it, and the screen shows the time.
+5. **A graph:** draw the knob's value as a line going across the screen, one step to the right every half a second, like a heart monitor. When it reaches the right-hand edge, clear the screen and start again at the left.
+6. **A menu:** the screen shows three choices (Knob, Temp, Light). **A** moves an arrow down the list, and **B** picks one and shows just that, big. (Hint: a variable for which line the arrow's on, and `% 3` to go back to the top.)
+
+### More to try
+Still going? Pick any of these: they're not in order. Some use the micro:bit's own sensors, and some need another pair.
+- **A name badge:** your name in the middle of the screen, with a rectangle round it as a frame. Then make the frame flash.
+- **A spirit level:** a dot on the screen that rolls the way you tilt the micro:bit, using `input.acceleration(Dimension.X)` and `Dimension.Y`. Draw a circle in the middle: can you keep the dot in it?
+- **A quiz:** a question on the screen, **A** for true and **B** for false, and a score at the end. Write five questions, in a list.
+- **A dice you can see:** shake it, and draw the dots of a dice with `OLED.draw_circle()`, the way a real dice looks.
+- **A clock:** count the time since it started, as minutes and seconds, like `2:07`. (Hint: `// 60` and `% 60`. What goes wrong at 2:7, and how do you add the 0?)
+- **A sound meter:** a bar across the screen that grows with `input.sound_level()`, like a music studio.
+- **Messages on the big screen** (with another pair): send words by radio, and show them on each other's screens.
 
 ### Big challenge: the Game of Life
 The screen is a grid of 16 squares across and 8 down. Each square is either alive or empty. Every step, each square counts how many of the 8 squares around it are alive:
@@ -130,6 +146,8 @@ basic.forever(on_forever)
 4. Changed your code? Download it again.
 
 ### Before you go
+- Unplug the USB cable, then put every part back in the kit box (count the LEDs!), so it's all there next week.
+- **Show your family** at pickup: tell them what you built, and open your **Share** link at home to show them your code running in the simulator.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 
 ---

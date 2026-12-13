@@ -18,12 +18,18 @@ Use one of these, or make up your own:
 - **A room monitor:** temperature and light level on the screen, and the RGB LED goes red when it's too hot. (Screen, RGB LED.)
 - **A Game of Life machine:** start from Week 4's big challenge. The knob sets how full the screen starts, the button starts again, and the micro:bit beeps when everything has died. (Screen, knob, button.)
 - **A radio doorbell** (with another pair): the distance sensor sees someone at the door, and the other micro:bit plays a tune and shows it on its screen.
+- **A weather station:** temperature and light on the screen, with the highest and lowest since it was switched on, and the RGB LED showing hot or cold. (Screen, RGB LED.)
+- **A fridge door alarm:** the light sensor sees the door open (it's light inside a fridge!), and after 10 seconds it beeps and flashes red. (RGB LED or strip.)
+- **A box guard:** the distance sensor watches your pencil case, and a radio message tells your partner's micro:bit if a hand comes near. (Distance sensor.)
+- **A music box:** the knob picks a tune, the button plays it, and the strip dances in time. (Knob, button, strip.)
+- **A pet on the screen:** draw a face that gets hungry over time; the button feeds it, and the knob plays with it. (Screen, knob, button.)
+- **A scoreboard** for a table game: two buttons, one for each team (not a race: one point each time someone scores), and the scores big on the screen. (Two buttons, screen.)
 
 ### 2. Plan it, on paper (10 minutes)
 Before you touch a wire, write down together:
 1. **What it does**, in one sentence.
 2. **Which parts**, and **which pins** (see the table below: two parts can't use the same pin).
-3. **How you'll test it**: "when I turn the knob all the way, the strip goes all blue".
+3. **How you'll test it**, as a test table like Week 5's: "turn the knob all the way → the strip goes all blue". One row for each thing it should do.
 
 Show your plan to a helper.
 
@@ -49,11 +55,28 @@ Don't build everything and then hope! Add **one part**, write the code just for 
 - The **LEDs** can go on any free pin: change the pin numbers in your code to match.
 - **Power:** lots of parts need 3V and 0V. Join 3V to the **+ line** and 0V to the **− line** once, then take power from the lines (like Week 5).
 
+### When it doesn't work
+It won't, at first: that's normal, even for professionals. Don't guess. Use what you've learned:
+- **Circuit or code?** (Week 1.) Does the part work with a tiny program that only tests that part? Then it's your code.
+- **Make it tell you.** `serial.write_value` and **Show data** (Weeks 1 to 3), or show a number or the mode on the micro:bit's screen (Week 5).
+- **Go back a step.** It worked before you added the last part? The bug is in the last part. That's why you build one part at a time.
+- **Explain it to your partner,** line by line. Halfway through, you'll often spot it yourselves.
+
 ### 4. Make it better
 When it works:
 - **Show its mode:** a startup picture, or a "ready" light.
 - **Make it easy for someone else to use:** would your family know what to do without you telling them? Add words on the screen, or a picture on the micro:bit.
-- **Tidy the code:** are there bits you've copied and pasted? Make them a function.
+- **Tidy the code:** are there bits you've copied and pasted? Make them a function. Do your names say what things are (`distance`, not `d`)?
+- **Run your test table again,** every row, after every change.
+
+### Finished early?
+- **Add a part:** what would make it better? A sound, a screen, a light? Plan it, then add it the same way: one part, tested.
+- **A second mode:** a button that switches your gadget between two ways of working, like Week 5's modes.
+- **A user guide:** write three lines on paper, or on the screen at startup, so someone who's never seen it knows what to do. Then give it to another pair to try without your help. Did they manage?
+- **Swap and test:** test another pair's gadget against **their** test table. Find a bug? Tell them nicely: that's what testers do!
+
+### You worked like real engineers
+Look at what you did today: an idea, a plan on paper, a list of tests, then building **one part at a time**, testing each, finding bugs and fixing them, in pairs. That's how real products are made, from phones to washing machines to space probes. The only difference is the size.
 
 ### At pickup
 Leave your gadget running, and show your family what it does, and how you made it. Then everything goes back in the kit box (count the LEDs!).

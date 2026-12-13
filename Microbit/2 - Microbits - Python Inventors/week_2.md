@@ -25,7 +25,9 @@ basic.forever(on_forever)
 
 `knob` is a **variable**: a name for a number. Here it's whatever the knob says, from 0 to 1023.
 
-### Main build: a dimmer, then any colour
+**Watch the numbers as a graph:** add `serial.write_value("knob", knob)` inside `on_forever`. Click **Show data** under the simulator (**Simulator** to watch the simulator's pin, **Device** for your real micro:bit, with the cable in). Turn the knob slowly, then fast. It's the same trick as last week's "circuit or code?": make the program tell you what it sees.
+
+### Then: a dimmer, then any colour
 1. **A dimmer:** add a line inside `on_forever`, and the knob sets the LED's brightness:
 
 ```python
@@ -60,10 +62,25 @@ Turn the knob: red fades to purple, then blue. `1023 - knob` goes **down** as th
 - Make the knob fade from green to red instead.
 - Find your favourite colour, and write down its three numbers.
 
-### Challenge
-- A **mood light:** press **A** for a random colour, with `randint(0, 1023)` for each of the three.
-- A **rainbow:** a `for` loop that slowly fades red to green to blue, with no knob.
-- A **traffic light in one LED:** your Week 1 `lights` sequence, using `colour()` instead. What's amber?
+### Challenges: more colours
+They get harder as you go down.
+1. **A mood light:** press **A** for a random colour, with `randint(0, 1023)` for each of the three.
+2. **A traffic light in one LED:** your Week 1 `lights` sequence, using `colour()` instead. What's amber?
+3. **A knob instrument:** the knob picks a note: `music.play_tone(200 + knob, 100)`. Then make it play only the notes of a scale, using a list of notes and `knob // 128` to pick one of 8.
+4. **A breathing light:** with no knob, fade the RGB LED slowly up and then down, over and over, like a sleeping laptop. Two `for` loops: one going up, one coming down (`1023 - i`).
+5. **A rainbow:** a `for` loop that slowly fades red to green to blue, and round again.
+6. **Pick a colour with the buttons:** **A** chooses which colour the knob controls (red, then green, then blue: show R, G or B on the screen), so the knob can mix any colour. (Hint: a variable that remembers which one, and `global`.)
+7. **Find the secret colour:** the micro:bit picks a secret number from 0 to 1023. As you turn the knob, the LED goes blue when you're far away and red when you're close. Press **B** when you think you've found it. (Hint: `abs(knob - secret)` is how far away you are, either way.)
+
+### More to try
+Still going? Pick any of these: they're not in order. Some use the micro:bit's own sensors, and some need another pair.
+- **A thermometer light:** the RGB LED goes from blue when it's cold to red when it's warm, using `input.temperature()`. Hold the micro:bit in your hands to warm it up.
+- **A noise light:** the louder the room, the redder the light, using the microphone: `input.sound_level()` goes from 0 to 255. (Multiply by 4 to get up to 1023.)
+- **Knob catch:** the knob moves a dot along the bottom row of the micro:bit's screen (`knob // 205` gives 0 to 4). A dot falls from the top: catch it! Keep score.
+- **A combination lock:** turn the knob to three secret numbers in turn (show the number on the screen as you turn), pressing **A** at each one. All three right? The RGB LED goes green.
+- **Match the colour:** the micro:bit lights the RGB LED a random colour for 3 seconds, then it's up to you: with the knob and buttons, how close can you get?
+- **Remote colour** (with another pair): your knob sets the colour of **their** RGB LED, by radio, and theirs sets yours.
+- **Two lights, two ways:** keep the red LED on pin 0 as well, and make it bright when the RGB LED is dim, and dim when it's bright.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:
@@ -75,6 +92,8 @@ Try your code in the simulator first, then:
 4. Changed your code? Download it again.
 
 ### Before you go
+- Unplug the USB cable, then put every part back in the kit box (count the LEDs!), so it's all there next week.
+- **Show your family** at pickup: tell them what you built, and open your **Share** link at home to show them your code running in the simulator.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 
 ---

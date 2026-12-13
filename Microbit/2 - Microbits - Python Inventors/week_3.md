@@ -26,7 +26,7 @@ basic.forever(on_forever)
 
 5. Download it, and move your hand towards the sensor. The number is how far away it is, in centimetres. **The simulator can't see your hand:** download often this week.
 
-### Main build: a parking sensor
+### Then: a parking sensor
 Cars have these: they beep faster as you get closer to the wall.
 
 ```python
@@ -50,7 +50,9 @@ basic.forever(on_forever)
 `elif` means "else if": Python checks each one in order, and does the first that's true.
 
 ### Then: smoothing out jumpy readings
-Hold your hand still. Does the number jump about? Sensors sometimes get a wrong echo. Scientists fix this by taking **several readings and averaging them**:
+Hold your hand still. Does the number jump about? **See it as a graph:** add `serial.write_value("distance", distance)` after the `sonar.ping` line, download, and click **Show data** (**Device**) under the simulator, with the cable in. Hold your hand still: the line should be flat, but every so often it jumps. Sensors sometimes get a wrong echo.
+
+Scientists fix this by taking **several readings and averaging them**:
 
 ```python
 def average_distance():
@@ -63,15 +65,34 @@ def average_distance():
 
 Now use `distance = average_distance()` in your parking sensor. `//` divides and throws away the remainder, so you get a whole number.
 
+`return` hands the answer back to whoever asked, so `distance = average_distance()` puts the average into `distance`. Check the graph again: is the line smoother?
+
+**Test it like a scientist:** put a book exactly 10 cm from the sensor (use a ruler), and check the number. Then 20 cm, then 50 cm. Write down what you expected and what you got. Is it right every time? When is it wrong?
+
 ### Change it
 - Change the distances: start beeping at 50 cm instead of 30.
 - Make the LED's brightness follow the distance: `pins.analog_write_pin(AnalogPin.P0, ...)`. Closer should be brighter!
 - Average 10 readings instead of 5. Is it steadier? Is it slower?
 
-### Challenge
-- An **intruder alarm:** press **A** to arm it. If something comes closer than usual, flash the LED and sound the alarm until you press **B**.
-- A **tape measure:** press **A** to measure, and show the answer. How tall is the table? How far is the wall?
-- Find the **biggest** and **smallest** of your five readings, and leave them out of the average.
+### Challenges: more measuring
+They get harder as you go down.
+1. **A tape measure:** press **A** to measure, and show the answer. How tall is the table? How far is the wall?
+2. **A theremin:** an instrument you play without touching it. The closer your hand, the higher the note: `music.play_tone(1000 - distance * 10, 100)`. Keep it in tune: what happens when `distance` is over 100?
+3. **An intruder alarm:** press **A** to arm it. If something comes closer than usual, flash the LED and sound the alarm until you press **B**.
+4. **Inches too:** press **B** to switch between centimetres and inches (1 inch is about 2.54 cm). Show `cm` or `in` first, so you know which.
+5. **A people counter:** count how many times something passes in front of the sensor. Careful: a hand that stays there should only count once. (Hint: a variable that remembers whether something was there last time.)
+6. **Leave out the silly ones:** find the **biggest** and **smallest** of your five readings, and leave them out of the average. (Hint: keep the readings in a list, then `max()` and `min()`.)
+7. **A speed meter:** take a reading, wait half a second, take another. How far did your hand move? That's its speed. Show it in cm per second.
+
+### More to try
+Still going? Pick any of these: they're not in order. Some use the micro:bit's own sensors, and some need another pair.
+- **Robot eyes:** the micro:bit shows a face that changes with distance: happy when you're far away, surprised when you get close, scared when you're very close.
+- **A bar graph:** show the distance on the micro:bit's own screen, with `led.plot_bar_graph(distance, 100)`. Then the other way round, so it fills up as you get closer.
+- **Wave to change:** a quick wave in front of the sensor changes the song, the picture or the LED. Make sure a hand that stays there only counts once.
+- **Which things echo best?** Measure a book at 20 cm, then a jumper, a cushion, a plastic cup and your hand, all at 20 cm. Write down what the sensor says for each. Which are wrong, and why might that be? (Soft things soak up sound.)
+- **Does the angle matter?** Hold the book at 20 cm, then tilt it more and more. When does the number go wrong? That's why parking sensors sometimes miss a pole.
+- **How tall is the room?** Point the sensor straight up from the table. How far is the ceiling? Then from the floor. Does the difference match the table's height?
+- **A door monitor** (with another pair): your sensor watches a doorway, and sends a radio message to their micro:bit each time someone walks through. They keep the count.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:
@@ -83,6 +104,8 @@ Try your code in the simulator first, then:
 4. Changed your code? Download it again.
 
 ### Before you go
+- Unplug the USB cable, then put every part back in the kit box (count the LEDs!), so it's all there next week.
+- **Show your family** at pickup: tell them what you built, and open your **Share** link at home to show them your code running in the simulator.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 
 ---

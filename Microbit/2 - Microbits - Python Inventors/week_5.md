@@ -48,7 +48,7 @@ basic.forever(on_forever)
 
 What happens when `distance` is 60, so `lit` is less than 0? Try it. Why does `range` not mind?
 
-### Main build: the alarm
+### Then: the alarm
 The program is always in one of three **modes**: `"off"`, `"armed"` or `"alarm"`. Touch the logo to arm it, and you have 3 seconds to get out of the way.
 
 ```python
@@ -119,15 +119,47 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 
 `press` is one function that both buttons share: the button just says which letter it is.
 
+### Test it, like a real alarm company
+An alarm that doesn't go off is worse than no alarm. Before anyone trusts it, test **every** way it should work, and write the tests down so you can run them all again after every change. Copy this onto paper, do each one, and tick it:
+
+| Do this | It should | ✓ |
+|---|---|---|
+| Switch it on | Glow green (off) | |
+| Touch the logo | Count 3, 2, 1, then go dark (armed) | |
+| Wave a hand at it, armed | Flash red and wail (alarm) | |
+| Type the right code | Tick, and back to green | |
+| Type a wrong code | Cross, and keep wailing | |
+| Wave a hand at it, off | Nothing at all | |
+| Type the code when it's off | Nothing at all | |
+
+Then add a row for every new thing you make. **Changed the code? Run all the tests again,** not just the new one. That's the only way to know you haven't broken something that worked before. (Big companies have computers run thousands of tests like this every time anyone changes anything.)
+
+**A test fails?** Make the program tell you what it's thinking: add `serial.write_value` lines, or show the mode on the micro:bit's screen (`basic.show_string(mode)`), so you can see which mode it's really in.
+
 ### Change it
 - Change the secret code. Make it longer. Does the code still work, and why? (Look at `len(secret)`.)
 - Make the tripwire closer or further away.
 - A different siren: change the notes, or make the strip go red and blue like a police car.
 
-### Challenge
-- **A warning first**, like a real house alarm: when the tripwire goes, a new mode, `"warning"`, glows amber for 10 seconds while you type the code. Only then does it go to `"alarm"`.
-- **Three wrong codes** and the alarm goes off straight away, even when it's armed.
-- **Tell a friend:** when the alarm goes off, send a radio message, so a partner's micro:bit across the room shows a skull.
+### Challenges: a better alarm
+They get harder as you go down. Add a row to your test table for each one!
+1. **Show the code going in:** a dot on the micro:bit's screen for each letter typed, so you know how far you've got.
+2. **A night alarm:** only arm when it's dark (the micro:bit's own `input.light_level()`), like a shop at night.
+3. **Count the alarms:** remember how many times it's gone off. Press **A** and **B** together, when it's off, to see the number.
+4. **A warning first**, like a real house alarm: when the tripwire goes, a new mode, `"warning"`, glows amber for 10 seconds while you type the code. Only then does it go to `"alarm"`.
+5. **Three wrong codes** and the alarm goes off straight away, even when it's armed.
+6. **Tell a friend:** when the alarm goes off, send a radio message, so a partner's micro:bit across the room shows a skull. Or a **silent alarm**: no siren at all, just the message.
+7. **Change the code:** a way to set a new secret code, but only after typing the old one first.
+
+### More to try
+Still going? Pick any of these: they're not in order. Some use the micro:bit's own sensors, and some need another pair.
+- **A countdown on the strip:** when you arm it, all 8 lights come on, and one goes out each second. When they're all out, it's armed.
+- **A calm "armed" light:** instead of all dark, one light glows dim blue while it's armed, so you know it's working.
+- **Don't pick it up:** if anyone moves the micro:bit while it's armed, that sets the alarm off too (`input.on_gesture(Gesture.SHAKE, ...)`).
+- **A panic button:** your kit's button, on pin 8 like Week 1, sets the alarm off straight away, even when it's off.
+- **When did it go off?** Remember the time (`input.running_time()`) each time the alarm goes off. When it's off, the micro:bit can tell you how many seconds ago it last went off.
+- **Draw it first:** before you add the warning mode, draw all your modes on paper as circles, with an arrow for each thing that changes the mode. Then check every arrow is in your code. (Engineers call this a **state diagram**.)
+- **Linked alarms** (with another pair): if either alarm goes off, both of them do, by radio.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:
@@ -139,6 +171,8 @@ Try your code in the simulator first, then:
 4. Changed your code? Download it again.
 
 ### Before you go
+- Unplug the USB cable, then put every part back in the kit box (count the LEDs!), so it's all there next week.
+- **Show your family** at pickup: tell them what you built, and open your **Share** link at home to show them your code running in the simulator.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 
 ---
