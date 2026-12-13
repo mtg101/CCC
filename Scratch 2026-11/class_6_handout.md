@@ -26,7 +26,7 @@ Let's make our own animated scenes in Scratch showing how we all celebrate winte
 ### Make a winter tune: the Techno:bit tracker
 Your scene needs music! Remember Techno:bit, the micro:bits playing music last week? Now you can make your own winter tune on a web page, and play it on a micro:bit next to your Scratch scene.
 1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)** in a new tab.
-2. Click **Examples** at the top and pick a winter song: **Jingle Bells**, **Deck the Halls**, **We Wish You a Merry Christmas** or **Carol of the Bells**. Press **▶ Song** to hear it.
+2. Click **Examples** at the top and pick a winter song: **Jingle Bells**, **Deck the Halls**, **We Wish You a Merry Christmas**, **Carol of the Bells**, **The Skaters' Waltz** or **Maoz Tzur** (a Hanukkah song). Press **▶ Song** to hear it.
 3. Make it your own: change some notes, try a different instrument, add drums. Not sure how? Click **? Help** at the top left.
 4. **Put it on a micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick the micro:bit and press **Connect**. It plays straight away (**A** pauses it, **B** stops it). Doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
 5. Battery pack on, and your micro:bit plays your tune next to your scene!
