@@ -260,6 +260,8 @@ If you get stuck, ask for help. And remember to try and ask good questions so yo
 
 ### Course: https://scratch.mit.edu/
 
+### Kit: the club's micro:bits, with their USB cables and battery packs, for the winter tunes (one each where we can, or shared)
+
 ### Goal: Make an animated winter celebration scene
 - start with a blank new project and create a winter celebration scene
 - start with a background, then add sprites for people and objects, probably some food :)
@@ -271,14 +273,22 @@ If you get stuck, ask for help. And remember to try and ask good questions so yo
     - **a winter feast:** a table of your family's favourite food, where each dish says what it is when you click it
     - **a snowy day:** a snowman, people in hats and scarves, and snow falling from the sky
 
+### Make a winter tune: the Techno:bit tracker
+Your scene needs music! Remember Techno:bit, the micro:bits playing music last week? Now you can make your own winter tune on a web page, and play it on a micro:bit next to your Scratch scene.
+1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)** in a new tab.
+2. Click **Examples** at the top and pick a winter song: **Jingle Bells**, **Deck the Halls**, **We Wish You a Merry Christmas** or **Carol of the Bells**. Press **▶ Song** to hear it.
+3. Make it your own: change some notes, try a different instrument, add drums. Not sure how? Click **? Help** at the top left.
+4. **Put it on a micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick the micro:bit and press **Connect**. It plays straight away (**A** pauses it, **B** stops it). Doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
+5. Battery pack on, and your micro:bit plays your tune next to your scene!
+
 ### Stretch Goals: more things you can do with this project, in class or later at home
 - make the scene interactive
     - can you change the colour of lights by clicking them?
     - can people in the scene say things when you click on them?
 - play a winter tune
     - what tune makes you think of winter?
-    - how can you play that tune?
-- show your scene to your family when they pick you up
+    - can you make it in the tracker, or play it with Scratch's own **Music** blocks?
+- show your scene to your family when they pick you up, with your tune playing on the micro:bit
     - and talk to them about the ways that other people celebrate
     - do you have any special family celebrations that have been passed down?
 

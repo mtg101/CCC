@@ -23,6 +23,14 @@ Let's make our own animated scenes in Scratch showing how we all celebrate winte
     - **a winter feast:** a table of your family's favourite food, where each dish says what it is when you click it
     - **a snowy day:** a snowman, people in hats and scarves, and snow falling from the sky
 
+### Make a winter tune: the Techno:bit tracker
+Your scene needs music! Remember Techno:bit, the micro:bits playing music last week? Now you can make your own winter tune on a web page, and play it on a micro:bit next to your Scratch scene.
+1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)** in a new tab.
+2. Click **Examples** at the top and pick a winter song: **Jingle Bells**, **Deck the Halls**, **We Wish You a Merry Christmas** or **Carol of the Bells**. Press **▶ Song** to hear it.
+3. Make it your own: change some notes, try a different instrument, add drums. Not sure how? Click **? Help** at the top left.
+4. **Put it on a micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick the micro:bit and press **Connect**. It plays straight away (**A** pauses it, **B** stops it). Doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
+5. Battery pack on, and your micro:bit plays your tune next to your scene!
+
 ### How to ask for help
 If you get stuck, ask for help. When you ask, it helps if you tell us what you're trying to do, and what isn't working, like 'I've added sprites for my friends but they are the wrong colour' rather than just shouting 'it's broken it's broken'.
 
@@ -32,7 +40,7 @@ If you get stuck, ask for help. When you ask, it helps if you tell us what you'r
     - can people in the scene say things when you click on them?
 - play a winter tune
     - what tune makes you think of winter?
-    - how can you play that tune?
-- show your scene to your family when they pick you up
+    - can you make it in the tracker, or play it with Scratch's own **Music** blocks?
+- show your scene to your family when they pick you up, with your tune playing on the micro:bit
     - and talk to them about the ways that other people celebrate
     - do you have any special family celebrations that have been passed down?
