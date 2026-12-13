@@ -107,6 +107,17 @@ The closer you get, the higher the beep.
 - **A timer:** the detector counts how long the hunt takes. Can you beat your best?
 - **Found it!** When the level gets to 9, the detector plays a tune and shows a happy face.
 
+### More challenges
+For while the other pair is hiding, after the hunt, or if you finish early. They get harder as you go down.
+
+1. **Which way is it?** Your body blocks radio a bit. Stand still, hold the detector against your chest, and turn round slowly. Is the level highest when you face the beacon, or when your back's to it? Use it in the next hunt.
+2. **A bar instead of a number:** show the level as rows lighting up from the bottom, like a phone's signal bars. `display.set_pixel(x, y, 9)` lights one LED (x across, y down, 0 to 4). A loop inside a loop, and `display.clear()` first.
+3. **A treasure with a secret:** the beacon sends a secret word instead of `"beep"`. The detector only shows the word when the level is 8 or more: you have to really find it to read it.
+4. **Warmer, colder, out loud:** keep the last level in a variable. With `import speech`, if the new level is higher, say "warmer"; if it's lower, say "colder". (Only say it when the level changes, or it'll never stop talking!)
+5. **A beacon that knows it's been found:** when the detector reaches 9, it sends `"found"` back, on the same group. The beacon listens with `radio.receive()` between beeps, and when it hears `"found"` it plays a tune and shows a happy face. Now both ends talk!
+6. **Measure it, like a scientist:** stand 1 step from the beacon and write down the strength (the smoothed one). Then 2 steps, 4 steps, 8 steps, and through a wall. Does doubling the distance always drop it by the same amount? Does a wall or a person in the way matter more?
+7. **Two treasures:** each pair's beacon sends its own name (`"red"`, `"blue"`) on one shared group. The detector keeps a strength for each name, in two variables, and button A switches which one you're hunting. Team up with another pair and hide both.
+
 ### The same Python runs everywhere
 The Python you've learned (variables, `if`, `while`, `for` loops, lists, `random.choice`, your own functions) works the same on a laptop, a Raspberry Pi, a website or a games server. Only the micro:bit bits (`display`, `button_a`, `speech`) are special. Want more Python? Ask a helper which club course is next.
 

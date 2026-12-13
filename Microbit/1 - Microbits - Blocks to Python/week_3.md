@@ -11,7 +11,12 @@ How every class works, and how to ask for help: [the course page](students.md). 
 ### Quick win: a shake dice, then flip it
 1. Start a **New Project**. Build a dice in blocks: **on shake** → **show number**, with **pick random 1 to 6** inside it.
 2. Test it in the simulator: click **SHAKE** on the micro:bit on the left.
-3. Click **Python** at the top of MakeCode. You should see:
+3. Switch to **Python**. At the top of MakeCode there's a switch with two halves: **Blocks**, and a second half that says **JavaScript** or **Python**.
+   - **It says Python?** Click it.
+   - **It says JavaScript?** Click the little **arrow ▾** on its right, and pick **Python**. From then on MakeCode remembers, and the switch says Python.
+   - Code full of `{ }` and `;`? That's JavaScript, another language. Use the arrow to pick **Python** instead.
+
+   You should see:
 
 ```python
 def on_gesture_shake():
@@ -24,7 +29,9 @@ That's the same program, written as Python!
 **Change it, by typing:** change `6` to `20`, then flip back to **Blocks**. What happened to the blocks? Change `SHAKE` to `LOGO_UP` (delete `SHAKE`, then type a dot after `Gesture` to see the choices). How do you roll the dice now?
 
 ### Then: type one yourself
-Start a **New Project** and switch to **Python** before adding anything. Type this (no copy and paste!), with your own name:
+Start a **New Project** and switch to **Python** before adding anything (the same switch as before: if it says JavaScript, use the arrow ▾). Type this (no copy and paste!), with your own name.
+
+**Type it exactly as shown.** Computers are fussy: capital letters, dots, brackets, quotes and colons `:` all matter. So do the **indents**: the lines pushed in, under each `def`. When you press **Enter** after a line ending in `:`, the editor pushes the next line in for you. To come back out for the line after, press **Backspace**. (Pushing a line in by hand? Press **Tab**.)
 
 ```python
 basic.show_string("Hello!")
@@ -39,13 +46,17 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
 Handy tricks:
-- Type `basic.` and a list pops up. The arrow keys and **Enter** pick from it.
+- Did you notice the list that popped up while you typed? After `basic.`, the editor suggests what can come next. You don't have to type it all: the arrow keys and **Enter** pick from the list. Real programmers use this all the time. Try it on your next line.
 - Stuck? Flip to **Blocks**, add the block you need, and flip back: it writes the Python for you.
 
 **What's `def`?** It means "define": a set of instructions with a name. The line after it says when to run them. The lines pushed in (indented) are what's inside. **In Python, the indent is the block.**
 
 ### Bug hunt
-Break your code one way at a time. Read the red squiggle (hover over it), then fix it:
+A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is called **debugging**, and it's a big part of programming.
+
+The editor spots some bugs for you: it puts a **red squiggly line** under the problem, like a spelling mistake. Hover your mouse over it to read what's wrong. The message can be confusing, but it tells you **where** to look, and that's the useful part. (Some bugs get no squiggle at all: the code runs, but does the wrong thing. You find those by testing.)
+
+So let's make some bugs on purpose, and learn what they look like. Break your code one way at a time. Read the red squiggle, then fix it before the next one:
 - Delete the `:` at the end of a `def` line
 - Remove the spaces in front of `basic.show_icon(...)`
 - Change `Button.A` to `button.a`
@@ -54,12 +65,54 @@ Break your code one way at a time. Read the red squiggle (hover over it), then f
 
 What happens if you try to flip to Blocks while there's a bug?
 
-### Then: flip your own projects
-Open something you made in Weeks 1 or 2 (a game, your invented machine, your fruit piano) and click **Python**. Read it: which line does what? Then change it **by typing**: a different number, a different sound, a different picture. Flip back to check.
+From now on, when you get a squiggle: read it, look at that line (and the one above it), and check the fussy bits: spelling, capitals, brackets, quotes, colons and indents.
 
-### Challenge
-- A thermometer with opinions: **if** it's below 18, show "COLD", **elif** below 24, a happy face, **else** "HOT". Type it in Python, using `input.temperature()`. Flip to Blocks: what did `elif` turn into?
-- Add buttons A and B pressed together (hint: `Button.AB`).
+### Then: variables, by typing
+A variable is a box with a name that holds something (you met them in Week 1). In Python you make one just by typing its name, `=`, and what goes in it. Start a **New Project** in Python and type this: a pet that gets hungry.
+
+```python
+pet = "Biscuit"
+food = 3
+basic.show_string(pet)
+
+def on_button_pressed_a():
+    global food
+    food = food + 1
+    basic.show_number(food)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+```
+
+- **`=` doesn't mean "equals"** here. It means "put this in the box". So `food = food + 1` means "take what's in `food`, add 1, and put it back".
+- **Quotes or no quotes?** `"Biscuit"` has quotes: it's words (programmers say a **string**). `3` has none: it's a number, so you can do maths with it.
+- **`global food`** means "the `food` inside this `def` is the same box as the one at the top". Delete it and see what happens.
+- **Names** can't have spaces. Use `_` instead: `pet_name`, `high_score`.
+
+Flip to Blocks: where did your variables go? Then flip back and change the Python:
+- Give your pet your own name for it.
+- Button B: the pet eats, so `food` goes down by 1. When `food` gets to 0, show a sad face.
+- A shortcut: `food += 1` does the same as `food = food + 1`. Try it.
+- Try `food = "3"` (with quotes) at the top. What goes wrong, and why?
+
+### Then: guess the Python
+Each of these is a few blocks. For each one: build it in **Blocks** (a **New Project** each time), and **guess** what the Python will look like. Tell your neighbour, or write it down. Then flip to **Python** and check. Were you close? Then change the Python itself, by typing in it, to make it do something new. Flip back to Blocks: the blocks have changed too!
+
+1. **A heartbeat:** **forever** → **show icon** (big heart), **pause** 500, **show icon** (small heart), **pause** 500. *Now change the Python:* make it beat faster.
+2. **A counter:** **on start** → **set** `score` **to** 0. **On button A pressed** → **change** `score` **by** 1, **show number** `score`. *Look for:* `score = 0`, `score += 1` and `global score`, just like your pet. *Now change the Python:* make B take one away.
+3. **Day or night:** **on button A pressed** → **if** **light level** < 50, **show icon** (a moon: draw it with **show leds**), **else** a sun. *Look for:* where the `if` and `else` go, and what's indented. *Now change the Python:* change 50 to a different number, and test it by covering the micro:bit.
+4. **Do it again:** **on button A pressed** → **repeat** 4 **times**: **play tone Middle C** for 1/4 beat, **rest** 1/4 beat. *Look for:* `for index in range(4):`. *Now change the Python:* make it repeat 10 times.
+5. **Radio, from Week 2:** **on start** → **radio set group** (any number). **On button A pressed** → **radio send number** 1. **On radio received** receivedNumber → **show number** receivedNumber. *Look for:* `receivedNumber` *inside the brackets* of the `def` line. That's how the number that arrived gets handed in. *Now change the Python:* send a 2 from button B.
+6. **Your own:** anything you made in Weeks 1 or 2. If it's under **My Projects** on this laptop, or you kept its **Share link** (type the link into the browser, then click **Edit**), open it and flip it. Or build a favourite again: it's quick the second time.
+
+### Challenges: Python first
+Got the hang of it? These start in **Python**: type them in a **New Project**, and only flip to **Blocks** at the end, to see what you made. Stuck on one line? Use the trick: flip, add that one block, flip back. They get harder as you go down.
+
+1. **A thermometer with opinions:** **if** it's below 18, show "COLD", **elif** below 24, a happy face, **else** "HOT". Use `input.temperature()`. Flip to Blocks: what did `elif` turn into?
+2. **Both buttons:** add something for A and B pressed together (hint: `Button.AB`).
+3. **Rocket launch:** on button A, count down from 10 to 1, then show a rocket you drew and play a sound. Use a `for` loop: `for i in range(10):` counts 0 to 9, so what do you show to count *down*? (Hint: `10 - i`.)
+4. **Your own `def`:** write `def celebrate():` with a picture and a tune inside. Then use `celebrate()` in **three** places: on button A, on shake, and on logo pressed. Change the tune once, and all three change. What does it look like in Blocks?
+5. **A stopwatch:** button A remembers the time (`start = input.running_time()`), and button B shows how many seconds have passed since. `running_time` is in milliseconds: there are 1000 in a second. (Remember `global start`.) Count to 10 in your head, then check: how close were you?
+6. **Higher or lower:** the micro:bit picks a secret number from 1 to 10 (`randint(1, 10)`). Button A adds 1 to your guess and shows it. Button B checks: a tick if you're right, "UP" if the secret's higher, "DOWN" if it's lower. Then a new secret, and keep score?
+7. **Week 2's radio, in Python:** with a partner, type your own radio project from Week 2 (Morse code, a remote control, a guard alarm) in Python, without any blocks.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

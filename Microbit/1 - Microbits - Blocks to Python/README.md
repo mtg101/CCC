@@ -1,5 +1,4 @@
 # micro:bits: Blocks to Python
-![Under construction](../under_construction.svg)
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp](https://mtg101.github.io/CCC/mb-btp)** ([TV version](https://mtg101.github.io/CCC/mb-btp/tv))
 

@@ -97,10 +97,69 @@ Remember the music from Week 3? That was **Techno:bit**: one micro:bit playing d
 - **With a friend:** take turns on one laptop: one of you makes the drums and bass, the other adds the tune on top.
 - **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask a helper to show you.
 
-### Next week
-A **radio treasure hunt**, in pairs: hide a micro:bit that beeps by radio, and find the other pair's with a detector you write in Python.
+### Challenges: more Python
+Done the 8-ball, the singing and the strip, and want more code? These get harder as you go down. Each starts from a few lines: the rest is up to you. (The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the **Reference** tab have the names.)
 
-Leave your best program running on your micro:bit, and show your family what you made when they pick you up!
+1. **A talking thermometer:** press A, and it says the temperature out loud. Speech needs words, so turn the number into words with `str()`:
+
+   ```python
+   if button_a.was_pressed():
+       speech.say("It is " + str(temperature()) + " degrees")
+   ```
+
+   Put it inside a `while True:` loop (with `sleep(100)` at the end). Then make it say "brr" if it's below 18.
+
+2. **Your own pictures, with brightness:** in MicroPython you can draw a picture with numbers: 0 is off, 9 is full brightness, and `:` starts the next row.
+
+   ```python
+   ghost = Image("09990:90909:99999:99999:90909")
+   display.show(ghost)
+   ```
+
+   Draw two or three pictures, put them in a list, and play them as an animation: `display.show([ghost, ghost2], delay=300, loop=True)`. Try a fading one, with 9s, 5s and 1s.
+
+3. **A tilt theremin:** a strange instrument you play by tilting. `accelerometer.get_x()` is a number from about -1000 (tilted left) to 1000 (tilted right):
+
+   ```python
+   import music
+   while True:
+       music.pitch(600 + accelerometer.get_x() // 4, 50)
+   ```
+
+   **What's `//`?** Dividing, but keeping only the whole number: `7 // 2` is 3, not 3.5. So the tilt (-1000 to 1000) becomes -250 to 250, and the pitch goes from 350 (low) to 850 (high). Change the 4 to 2 for a wider range.
+
+   Make tilting forward and back (`get_y()`) change something too. Button B for silence (`music.stop()`)?
+
+4. **A counting robot:** a variable `count` that goes up each time you press A. Press B, and it says "You pressed it 7 times" (with the real number). Then: it gets bored, and says "Stop it!" after 10.
+
+5. **A maths quiz that talks:** pick two random numbers from 2 to 12 (`random.randint(2, 12)`), and say the question: "What is 7 times 8?". Then show the answer on the screen after 5 seconds. Keep score?
+
+6. **A sound meter on the strip:** `microphone.sound_level()` is a number from 0 (silent) to 255 (very loud). Write a function that turns it into how many lights to light:
+
+   ```python
+   def how_many(level):
+       return level // 32
+   ```
+
+   `return` hands an answer back: `how_many(100)` gives 3. Light that many lights in green, the rest off, in a `while True:`. Sing, clap and whisper at it. (Numbers at 40 or less!)
+
+7. **A talking story where you choose:** the micro:bit tells a story, and at each turn says "Press A to open the door, or B to run away". Make at least three choices before the end. Can your neighbour reach the treasure? This function waits for a button, and hands back which one: use it at every choice.
+
+   ```python
+   def choose():
+       while True:
+           if button_a.was_pressed():
+               return "A"
+           if button_b.was_pressed():
+               return "B"
+           sleep(50)
+
+   speech.say("You find a door. Press A to open it, or B to run away.")
+   if choose() == "A":
+       speech.say("It creaks open...")
+   else:
+       speech.say("You run into a forest...")
+   ```
 
 ### Send it to your micro:bit
 Try your code in the editor's simulator first, then:
@@ -113,6 +172,7 @@ Try your code in the editor's simulator first, then:
 **Send to micro:bit** doesn't work? Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 
 ### Before you go
+- Leave your best program running on your micro:bit, and show your family what you made when they pick you up!
 - Unclip the strip and put it and the clips back where a helper says.
 - python.microbit.org has no share links. Everything on this page is here to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.

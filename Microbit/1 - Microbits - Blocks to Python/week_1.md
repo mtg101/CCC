@@ -31,7 +31,7 @@ In order, or skip around: it's up to you.
 4. **Shake it:** [Dice](https://makecode.microbit.org/#tutorial:/projects/dice). Shaking is spotted by the **accelerometer**, a sensor that feels movement.
 5. **More sensors:** pick any you like.
    - **Light:** [Light Level Meter](https://makecode.microbit.org/#tutorial:/projects/light-level-meter). Cover the micro:bit with your hand and watch the bars.
-   - **Sound:** from **Input**, an **on loud sound** block with a **show icon** inside. Clap! (In the simulator, drag the sound slider up.) More: [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights).
+   - **Sound:** from **Input**, an **on loud sound** block with a **show icon** inside. Clap! (In the simulator, drag the sound slider up.) More: [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights). Or make a **sound meter**: in a **forever**, **plot bar graph of** (in **Led**) **sound level** up to **255**. Sing, clap, whisper, and watch the bars.
    - **Touch:** from **Input**, an **on logo pressed** block with a **play sound** inside, then touch the gold logo. More: [Pet Hamster](https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster), a pet that giggles when you tickle it.
 6. **Radio:** [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat). Send messages to a friend's micro:bit. Agree a **radio group** number first, and ask a helper which numbers are free, so you don't fill other people's screens.
 7. **Make a sound when a message arrives.** Work this one out yourself!

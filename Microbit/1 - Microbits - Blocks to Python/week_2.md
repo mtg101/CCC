@@ -23,10 +23,15 @@ Put the same code on both micro:bits and press A. Then send pictures, or numbers
 
 ### Then: a fruit piano
 Fruit conducts electricity, so it can be a button!
+
+**Clipping onto fruit:** clip one end of the lead onto the micro:bit's pin, as usual. At the other end, squeeze the clip open and let it bite the fruit's **skin**: a fold of orange peel you've pinched up, or the banana's peel near its stalk. The teeth only need to dig into the skin. Don't push anything into the fruit. If a clip keeps slipping off, try a different spot.
+
 1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
 2. Clip a lead from **pin 1** to the **banana**, and one from **pin 2** to the other orange.
 3. Code it: **on pin P1 pressed** → **play tone Middle C**. **On pin P2 pressed** → **play tone Middle E**. And for a third note, **on logo pressed** → **play tone Middle G**.
 4. Hold the GND orange and tap the banana or the other orange. Music!
+
+**Why does it work? You're part of the circuit!** A tiny electric current goes from the pin into the banana, through your finger, up your arm, across your body, down your other arm, into the GND orange and back to the micro:bit. It's far too small to feel. Let go of the GND orange and the circuit is broken, so nothing plays. (The gold logo is different: it feels your finger without needing GND.)
 
 **Change it:** play a short tune instead of one note. Make each fruit show a picture too.
 
@@ -55,6 +60,17 @@ Use the radio to connect one partner's micro:bit to the other's lights or fruit:
 Join up with another pair on one radio group, so there are 4 micro:bits:
 - **A voting machine:** everyone votes with A or B, and one micro:bit counts the votes.
 - **A band:** each micro:bit plays a different note when its fruit is tapped, all at once.
+
+### More with clips
+- **A human chain:** one partner holds the GND orange, the other taps the banana, and you **hold hands**. Does it still play? The current goes through both of you! Join up with another pair and try a chain of 4.
+- **What conducts?** Code **on pin P1 pressed** → **show icon** (tick), **pause**, **clear screen**. Then, without touching the metal yourself, touch the GND clip and the pin 1 clip onto the same thing: a spoon, a coin, foil, a plastic ruler, paper, a damp tissue, a leaf. Guess first, then test, and make a list of what works. Then scribble a thick, dark pencil line on paper and touch a clip to each end. Pencil lead is carbon, and it conducts!
+
+### More with radio
+Most of these need one micro:bit on its **battery pack**, so you can move it around.
+- **Secret Morse code:** button A sends a 1 and B sends a 2. When your partner's micro:bit gets a 1 it plays a short beep and shows a dot; a 2 is a long beep and a dash. Send **SOS** (· · · – – – · · ·), then spell your names using a [Morse code chart](https://en.wikipedia.org/wiki/Morse_code#/media/File:International_Morse_Code.svg). Can your partner write down what you sent?
+- **A guard micro:bit:** put one micro:bit on your pencil case or water bottle. **On shake**, it sends "ALARM". Your partner's micro:bit plays a siren and turns its strip red. Who's touching my stuff?
+- **A spy sensor:** one micro:bit sends its **light level** (or **temperature**) every second, and your partner's shows it. Put the sender by the window, under the table, in your sleeve. Then make the strip brighter as the number goes up.
+- **Steer a light:** tilt one micro:bit left and right, and a single light moves along your partner's strip. Send **acceleration (mg) x**, and on the other side **map** it from -1023 to 1023 onto 0 to 7 (use **round** so it's a whole number). Then **clear** the strip, **set pixel color** at that number, and **show**.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

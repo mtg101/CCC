@@ -4,7 +4,7 @@ What's still to do, course by course. Back to the [README](README.md).
 Only future work goes here. Take things off once they're done (git history keeps the record).
 
 ## Focus: ready by the end of 2026
-**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: Kuro reviews it, then we test the code. Buy about £4 of fruit before Week 2.
+**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: a first full version is done (13 December), so refine it as ideas come, and test the code. Buy about £4 of fruit before Week 2.
 
 **Scratch 2026-11, Class 6 (19 December):** students make a winter tune in the Techno:bit tracker alongside their Scratch scene ([handout](Scratch%202026-11/class_6_handout.md)). Before then:
 - [ ] Try the tracker's **Send to micro:bit** and **Share…** on a school laptop (does a phone read the QR code off the school's screen, play the song, and send the link on?), and get the micro:bits, cables and battery packs out of the cupboard.
@@ -15,7 +15,7 @@ Parked until then: micro:bit 2 and 3, everything in [Other Courses](Other%20Cour
 | Course | Next step |
 |---|---|
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Iterate when feedback comes in from the club |
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Kuro reviews it, then test the code on a real V2; get ready when the kit arrives |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Refine it as ideas come, test the code on a real V2; get ready when the kit arrives |
 | [micro:bit 2: Python Inventors](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md) | Build each week's circuit on Kuro's 5609 with a test kit, then order the class kit (about £240) |
 | [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Compare robot buggies and their prices |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
@@ -29,19 +29,19 @@ To do, when feedback comes in from the teachers, assistants and students who use
 Start at the [course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link **mb-btp**). The kit's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md) is mb-btp-bom.
 
 To do, in this order:
-- [ ] **Kuro reviews the course**, starting at mb-btp.
+- [ ] **Refine it** as ideas come (first full version done 13 December 2026), starting at mb-btp.
 - [ ] **Test on a real V2, now** (none tested yet):
-  - Week 3: the dice and name badge flip cleanly between Blocks and Python; the bug-hunt bugs give the errors the handout says.
-  - Week 4: every job both ways, including the 8-ball (`answers[randint(0, len(answers) - 1)]`); does MakeCode's Python editor have find and replace (**Ctrl+H**)? Does it fill an hour, and not more?
-  - Week 5: `speech.say` and `speech.sing` (loud enough?), `random.choice`, `music.play` with a list. Does **Send to micro:bit** work on the school's laptops, from python.microbit.org and from the [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/)? Try the techno steps on the handout end to end, on a real V2.
+  - Week 3: the dice and name badge flip cleanly between Blocks and Python, and so do the six "guess the Python" programs (do they show `score += 1`, `global score`, `for index in range(4):` and `receivedNumber` in the `def` brackets, as the handout says?); the hungry pet (does deleting `global food` give a clear error, and what does `food = "3"` do?); the seven "Python first" challenges work in MakeCode Python (`for i in range(10):`, a `def` of your own called in three places, `input.running_time()` with `global start`, `randint`) and each flips back to Blocks; the bug-hunt bugs give the errors the handout says (a red squiggle you hover over); does Enter after a `:` indent the next line, and does Backspace come back out? On a school laptop, does the switch start as **Blocks | JavaScript**, and does it stay on Python after picking it from the arrow (even after a New Project, or the next Saturday)?
+  - Week 4: every job both ways, including the 8-ball (`answers[randint(0, len(answers) - 1)]`, and is the Blocks one **set text list to array of** in Arrays?); what does `answers[3]` do on a 3-item list (an error, or something odd?); the `show_leds` frames, Job 2's icon names (`SMALL_DIAMOND`, `SURPRISED`), the combo score, and `IconNames.DUCK` in the loops; Jobs 6 to 9 (does Ctrl+H rename cleanly, `range(1, 13)`, Job 8's two bugs show no squiggle, `led.toggle` and the **toggle** block's place in Led); the read-the-code answers (10; 0, 1, 2; fish; 10; 25); the seven challenges (joining strings with `+`, two lists with `for i in range(len(notes)):`, `led.unplot`, and does `range(4, -1, -1)` work in MakeCode Python?); does MakeCode's Python editor have find and replace (**Ctrl+H**)? Does it fill an hour, and not more?
+  - Week 5: `speech.say` and `speech.sing` (loud enough?), the seven challenges (`str(temperature())`, `Image("09990:...")` with `display.show(list, delay=300, loop=True)`, the theremin's `music.pitch`, `microphone.sound_level()` on the strip, the story's `choose()`), `random.choice`, `music.play` with a list. Does **Send to micro:bit** work on the school's laptops, from python.microbit.org and from the [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/)? Try the techno steps on the handout end to end, on a real V2.
   - **Share** and its QR code on the school's laptops.
-  - Week 6, the treasure hunt, on two or more V2s, on our floor: what signal strengths `radio.receive_full()` gives next to the beacon, across a room and a room or two away (does -100 to -46 suit the levels?), whether averaging 5 steadies it, and whether `power=1` makes it harder but still findable. Does building and testing leave enough time to hunt? Agree which rooms are ours.
+  - Week 6, the treasure hunt, on two or more V2s, on our floor: what signal strengths `radio.receive_full()` gives next to the beacon, across a room and a room or two away (does -100 to -46 suit the levels?), whether averaging 5 steadies it, and whether `power=1` makes it harder but still findable. Does building and testing leave enough time to hunt? Agree which rooms are ours. The challenges: does the body block the signal enough to tell direction, and does the beacon hear `"found"` between its beeps (sending and listening on one group)?
   - The 14 tutorials on Week 1, in the simulator and on a V2.
 - [ ] **When the kit arrives:**
   - Update [CUPBOARD.md](CUPBOARD.md): 14 micro:bits, the strips, cables and crocodile leads.
   - Test one strip before cutting all 7: does the Grove cable fit, are the colours yellow data, red power, black GND, do the crocodile clips grip its pins, do the cut marks show through the coating, does 8 lights run from the micro:bit's 3V at brightness 40 or less? Does it need a 330 Ω resistor in the data line (we haven't bought one)?
   - Week 2: sound on crocodile clips (pin 0 to the plug's tip, GND to the part nearest the cable): with Kuro's speaker (on its aux lead), and with one of the club's headsets (is GND the next part along on those, and how loud is it?). Check the club's headsets have a headphone jack.
-  - Week 2: the fruit piano (banana on pin 1, easy peeler on pin 2, easy peeler on GND). Does the strip flicker when the micro:bit makes a sound? (If so, add **set audio pin enabled false** to the handout.)
+  - Week 2: the fruit piano (banana on pin 1, easy peeler on pin 2, easy peeler on GND). Do the clips hold when they bite the peel, or do they slip off? And the "More with clips/radio" extras: does a human chain of 4 still play, does a pencil line trigger pin 1, and does the tilt-steering (map, round, set pixel color) work? Does the strip flicker when the micro:bit makes a sound? (If so, add **set audio pin enabled false** to the handout.)
   - The strip code: Weeks 2 and 5 (`neopixel.NeoPixel(pin0, 8)`, `pin=None`), and the light strip guide's blocks and Python.
   - Helper prep: plug a Grove cable into each strip's input end, cut 8 lights off, tape back the unused white wire, bag 7 sets (see [KIT.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md#helper-prep)).
 - [ ] Near the end of the course: point students who get a micro:bit at the [light strip guide](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/christmas_lights.md) for an at-home project.
@@ -83,4 +83,4 @@ Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
 - **Butlerian Jihad classes:** two drop-in classes for when the internet's down and class is still on, in [classes.md](Other%20Courses/Butlerian%20Jihad/classes.md). Get ready before it happens:
 
 ## All courses
-- **Kuro reviews every course Claude helped write, before it runs:** read each page as a student and as a helper, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: micro:bit 1 (Blocks to Python), micro:bit 2 (Python Inventors), and each new course as it's written.
+- **Kuro reviews every course Claude helped write, before it runs:** read each page as a student and as a helper, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: micro:bit 1 (Blocks to Python: the shape of the classes is agreed, 13 December 2026, but the code and tutorials still need trying for real), micro:bit 2 (Python Inventors), and each new course as it's written.

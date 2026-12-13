@@ -24,7 +24,7 @@ Having learned from trying to script all the classes, we know generic classes li
 # [micro:bit](Microbit/README.md)
 Cool little devices with lots of sensors you can program. Plus the MakeCode way of programming them does both Blocks and Python, so it's a cool way to transition from blocks to text coding. 
 
-**All three are still works in progress:** first drafts, not yet run. Python Robotics is a placeholder. Where every course has got to: [PLAN.md](PLAN.md).
+**Blocks to Python** is a first full version, being refined and tested before it runs. **Python Inventors** is still a first draft, and **Python Robotics** a placeholder. Where every course has got to: [PLAN.md](PLAN.md).
 
 - [1 - micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): 6-week intro: two weeks of Blocks (sensors, quick games, radio in pairs, a fruit piano and colour-changing light strips on crocodile clips), then four weeks of Python, ending in real MicroPython. [Student page](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/students.md) · [Kit list](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md) · [Shopping list (ordered December 2026)](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)
 - [2 - micro:bits: Python Inventors](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md): 6-week follow-on where students build real circuits on a breadboard (LEDs, a button, a knob, a distance sensor, a screen) and code them in Python. [Student page](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/students.md) · [Kit list](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/KIT.md) · [Shopping list (draft)](Microbit/2%20-%20Microbits%20-%20Python%20Inventors/BOM.md)

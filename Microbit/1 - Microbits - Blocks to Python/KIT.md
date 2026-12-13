@@ -33,6 +33,7 @@ No headphones needed, in any week: the micro:bits beep out loud, and that's fine
 | Crocodile clip leads | 7 | 42 | 3 for the strip (pin 0 to yellow, 3V to red, GND to black), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
 | Optional: a speaker with an aux lead | | 1 | Kuro's own: plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
 | Optional: wired headphones | | a few | The club's (see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |
+| Soft pencil (2B or darker) and paper | | a few | For "What conducts?": a thick pencil line conducts. Bits of foil, spoons and coins are good to test too. |
 | Fruit | 1 banana and 2 easy peelers | 7 bananas and 14 easy peelers (one set per pair, plus a spare set) | Bought the day before (see [BOM.md](BOM.md)). Not for eating afterwards. Spoons or bits of foil work too, if the fruit runs out. |
 
 ## Week 5: Real Python (one strip between two)
