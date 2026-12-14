@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="560" fill="#fff"/><text x="500.0" y="44" class="title">Record and replay: the remote has no secret</text>
+<text x="80" y="100" class="big" style="text-anchor:start">1. Record</text>
+<rect x="136" y="130" width="48" height="100" rx="12" fill="#333"/>
+<circle cx="160" cy="142" r="4" fill="#c33"/>
+<circle cx="148" cy="162" r="4" fill="#aaa"/>
+<circle cx="160" cy="162" r="4" fill="#aaa"/>
+<circle cx="172" cy="162" r="4" fill="#aaa"/>
+<circle cx="148" cy="178" r="4" fill="#aaa"/>
+<circle cx="160" cy="178" r="4" fill="#aaa"/>
+<circle cx="172" cy="178" r="4" fill="#aaa"/>
+<circle cx="148" cy="194" r="4" fill="#aaa"/>
+<circle cx="160" cy="194" r="4" fill="#aaa"/>
+<circle cx="172" cy="194" r="4" fill="#aaa"/>
+<circle cx="148" cy="210" r="4" fill="#aaa"/>
+<circle cx="160" cy="210" r="4" fill="#aaa"/>
+<circle cx="172" cy="210" r="4" fill="#aaa"/>
+<text x="160" y="254" class="name">the remote</text>
+<text x="160" y="276" class="sub">you press a button</text>
+<path d="M200.0,170.0 L204.2,176.0 L208.4,170.0 L212.6,164.0 L216.9,170.0 L221.1,176.0 L225.3,170.0 L229.5,164.0 L233.7,170.0 L237.9,176.0 L242.1,170.0 L246.4,164.0 L250.6,170.0 L254.8,176.0 L259.0,170.0 L263.2,164.0 L267.4,170.0 L271.6,176.0 L275.9,170.0 L280.1,164.0 L284.3,170.0 L288.5,176.0 L292.7,170.0 L296.9,164.0 L301.1,170.0 L305.4,176.0 L309.6,170.0 L313.8,164.0 L318.0,170.0 L322.2,176.0 L326.4,170.0 L330.6,164.0 L334.9,170.0 L339.1,176.0 L343.3,170.0 L347.5,164.0 L351.7,170.0 L355.9,176.0 L360.1,170.0 L364.4,164.0 L368.6,170.0 L372.8,176.0 L377.0,170.0 L381.2,164.0 L385.4,170.0 L389.6,176.0 L393.9,170.0 L398.1,164.0 L402.3,170.0 L406.5,176.0 L410.7,170.0 L414.9,164.0 L419.1,170.0 L423.4,176.0 L427.6,170.0 L431.8,164.0 L436.0,170.0" fill="none" stroke="#d93030" stroke-width="4" stroke-linecap="round"/>
+<polygon points="450,170 435.6,177.0 435.6,163.0" fill="#d93030"/>
+<rect x="263.0" y="125" width="124" height="30" rx="8" fill="#fff" stroke="#d93030" stroke-width="2"/>
+<text x="325" y="145" class="msg" style="fill:#d93030">0x00FF30CF</text>
+<rect x="465" y="130" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="465" y="200" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="494" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="505" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="516" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="527" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="538" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="494" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="505" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="516" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="527" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="538" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="494" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="505" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="516" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="527" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="538" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="494" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="505" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="516" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="527" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="538" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="494" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="505" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="516" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="527" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="538" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="478" cy="166" r="7" fill="#777"/><circle cx="562" cy="166" r="7" fill="#777"/>
+<text x="520" y="242" class="name">your micro:bit</text>
+<text x="520" y="264" class="sub">the receiver hears it,</text>
+<text x="520" y="283" class="sub">and remembers it</text>
+<text x="80" y="330" class="big" style="text-anchor:start">2. Replay</text>
+<rect x="245" y="360" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="245" y="430" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="274" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="285" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="296" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="307" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="318" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="274" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="285" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="296" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="307" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="318" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="274" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="285" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="296" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="307" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="318" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="274" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="285" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="296" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="307" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="318" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="274" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="285" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="296" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="307" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="318" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="258" cy="396" r="7" fill="#777"/><circle cx="342" cy="396" r="7" fill="#777"/>
+<text x="300" y="472" class="name">your micro:bit</text>
+<text x="300" y="494" class="sub">its infrared LED</text>
+<text x="300" y="513" class="sub">plays it back</text>
+<path d="M365.0,400.0 L369.2,406.0 L373.5,400.0 L377.7,394.0 L381.9,400.0 L386.2,406.0 L390.4,400.0 L394.6,394.0 L398.9,400.0 L403.1,406.0 L407.3,400.0 L411.6,394.0 L415.8,400.0 L420.0,406.0 L424.3,400.0 L428.5,394.0 L432.8,400.0 L437.0,406.0 L441.2,400.0 L445.5,394.0 L449.7,400.0 L453.9,406.0 L458.2,400.0 L462.4,394.0 L466.6,400.0 L470.9,406.0 L475.1,400.0 L479.3,394.0 L483.6,400.0 L487.8,406.0 L492.0,400.0 L496.3,394.0 L500.5,400.0 L504.7,406.0 L509.0,400.0 L513.2,394.0 L517.4,400.0 L521.7,406.0 L525.9,400.0 L530.1,394.0 L534.4,400.0 L538.6,406.0 L542.8,400.0 L547.1,394.0 L551.3,400.0 L555.5,406.0 L559.8,400.0 L564.0,394.0 L568.2,400.0 L572.5,406.0 L576.7,400.0 L581.0,394.0 L585.2,400.0 L589.4,406.0 L593.7,400.0 L597.9,394.0 L602.1,400.0 L606.4,406.0 L610.6,400.0 L614.8,394.0 L619.1,400.0 L623.3,406.0 L627.5,400.0 L631.8,394.0 L636.0,400.0" fill="none" stroke="#d93030" stroke-width="4" stroke-linecap="round"/>
+<polygon points="650,400 635.6,407.0 635.6,393.0" fill="#d93030"/>
+<rect x="445.0" y="355" width="124" height="30" rx="8" fill="#fff" stroke="#d93030" stroke-width="2"/>
+<text x="507" y="375" class="msg" style="fill:#d93030">0x00FF30CF</text>
+<rect x="665" y="360" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="665" y="430" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="694" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="716" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="727" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="738" y="370" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="694" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="716" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="727" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="738" y="381" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="694" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="716" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="727" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="738" y="392" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="694" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="716" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="727" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="738" y="403" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="694" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="716" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="727" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="738" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="678" cy="396" r="7" fill="#777"/><circle cx="762" cy="396" r="7" fill="#777"/>
+<text x="720" y="472" class="name">your partner's micro:bit</text>
+<text x="720" y="494" class="sub">it can't tell the copy</text>
+<text x="720" y="513" class="sub">from the real remote</text></svg>

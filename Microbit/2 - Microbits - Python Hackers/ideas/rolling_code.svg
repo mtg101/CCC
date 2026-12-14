@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="520" fill="#fff"/><text x="500.0" y="44" class="title">A rolling code: every press sends a new message</text>
+<rect x="75" y="110" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="75" y="180" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="104" y="120" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="115" y="120" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="126" y="120" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="137" y="120" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="148" y="120" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="104" y="131" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="115" y="131" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="126" y="131" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="137" y="131" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="148" y="131" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="104" y="142" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="115" y="142" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="126" y="142" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="137" y="142" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="148" y="142" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="104" y="153" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="115" y="153" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="126" y="153" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="137" y="153" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="148" y="153" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="104" y="164" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="115" y="164" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="126" y="164" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="137" y="164" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="148" y="164" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="88" cy="146" r="7" fill="#777"/><circle cx="172" cy="146" r="7" fill="#777"/>
+<text x="130" y="222" class="name">key fob</text>
+<text x="130" y="244" class="sub">counts its presses</text>
+<rect x="800" y="100" width="80" height="110" fill="#e9ecef" stroke="#555" stroke-width="3"/>
+<rect x="804" y="104" width="72" height="102" fill="#a0522d" stroke="#5a2d0c" stroke-width="2"/>
+<circle cx="864" cy="158" r="5" fill="#ffd43b"/>
+<text x="840" y="234" class="name">the door</text>
+<text x="840" y="256" class="sub">remembers the last one</text>
+<path d="M195,120 L776.0,120.0" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="790,120 775.6,127.0 775.6,113.0" fill="#3b6fd8"/>
+<rect x="293.0" y="94" width="74" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="330" y="114" class="msg" style="fill:#3b6fd8">open1</text>
+<path d="M195,160 L776.0,160.0" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="790,160 775.6,167.0 775.6,153.0" fill="#3b6fd8"/>
+<rect x="433.0" y="134" width="74" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="470" y="154" class="msg" style="fill:#3b6fd8">open2</text>
+<path d="M195,200 L776.0,200.0" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="790,200 775.6,207.0 775.6,193.0" fill="#3b6fd8"/>
+<rect x="573.0" y="174" width="74" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="610" y="194" class="msg" style="fill:#3b6fd8">open3</text>
+<circle cx="480" cy="292" r="22" fill="#8b3fd1"/>
+<path d="M442,370 Q442,320 480,320 Q518,320 518,370 Z" fill="#8b3fd1"/>
+<text x="480" y="394" class="name">Eve</text>
+<text x="480" y="416" class="sub">replays open2</text>
+<path d="M530.0,330.0 L534.1,336.0 L538.2,330.0 L542.3,324.0 L546.4,330.0 L550.5,336.0 L554.6,330.0 L558.7,324.0 L562.8,330.0 L566.9,336.0 L571.0,330.0 L575.1,324.0 L579.2,330.0 L583.3,336.0 L587.4,330.0 L591.5,324.0 L595.6,330.0 L599.7,336.0 L603.8,330.0 L607.9,324.0 L612.0,330.0 L616.1,336.0 L620.2,330.0 L624.3,324.0 L628.4,330.0 L632.5,336.0 L636.6,330.0 L640.7,324.0 L644.8,330.0 L648.9,336.0 L653.0,330.0 L657.1,324.0 L661.2,330.0 L665.3,336.0 L669.4,330.0 L673.5,324.0 L677.6,330.0 L681.7,336.0 L685.8,330.0 L689.9,324.0 L694.0,330.0 L698.1,336.0 L702.2,330.0 L706.3,324.0 L710.4,330.0 L714.5,336.0 L718.6,330.0 L722.7,324.0 L726.8,330.0 L730.9,336.0 L735.0,330.0 L739.1,324.0 L743.2,330.0 L747.3,336.0 L751.4,330.0 L755.5,324.0 L759.6,330.0 L763.7,336.0 L767.8,330.0 L771.9,324.0 L776.0,330.0" fill="none" stroke="#8b3fd1" stroke-width="4" stroke-linecap="round"/>
+<polygon points="790,330 775.6,337.0 775.6,323.0" fill="#8b3fd1"/>
+<rect x="623.0" y="285" width="74" height="30" rx="8" fill="#fff" stroke="#8b3fd1" stroke-width="2"/>
+<text x="660" y="305" class="msg" style="fill:#8b3fd1">open2</text>
+<text x="840" y="325" class="sub">Used already:</text>
+<text x="840" y="350" class="big ok">NO!</text>
+<text x="60" y="450" class="note">The door only opens for a number bigger than the last one it saw, so a copy is no use.</text></svg>

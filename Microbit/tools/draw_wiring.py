@@ -6,6 +6,7 @@ Each diagram goes in its own course's diagrams/ folder:
 
 micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
     xmas_microbit_power     Light strip: 8 lights on crocodile clips, powered by the micro:bit (Weeks 3 and 6)
+    fruit_piano             Week 2: the fruit piano: crocodile clips from pins 1, 2 and GND onto fruit
 
 micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     breadboard_inside       Week 1: which holes are joined inside a breadboard
@@ -18,15 +19,23 @@ micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     distance                An LED and an ultrasonic distance sensor (not used now: Week 4's tripwire uses distance_oled)
     oled                    Week 2 (and 5): an I2C OLED screen
     strip_distance          Week 6: the light strip on the breadboard (drawn with the distance sensor)
-    controller              Week 2: a game controller: the screen and four buttons
+    controller              A game controller: the screen and four buttons (Week 6's parts table; Week 2 builds it in steps)
     distance_screen         Week 2: how far away? The distance sensor and the screen
     distance_oled           How far? The distance sensor and the screen, on the rails (Week 4's tripwire challenge, Week 6's parts table)
     pir_oled                Motion: a PIR sensor and the screen (Week 6's parts table)
     alarm_oled              The intruder alarm: a PIR, a door sensor and the screen (Week 6's parts table)
     reed_oled               A door sensor: a reed switch and the screen (Week 6's parts table)
-    rfid_oled               Week 4: a swipe-card lock: a card reader and the screen
-    door_alarm              Week 4: the alarmed door: a card reader, a PIR, a door sensor and the screen
-    ir_oled                 Week 3: remote control hacking: an infrared receiver, an infrared LED and the screen
+    rfid_oled               A swipe-card lock: a card reader and the screen (Week 6's parts table; Week 4 builds it in steps)
+    door_alarm              The alarmed door: a card reader, a PIR, a door sensor and the screen (Week 6; Week 4 in steps)
+    ir_oled                 Remote control hacking: an infrared receiver, an infrared LED and the screen (Week 6; Week 3 in steps)
+
+Step by step: a big circuit is also drawn as steps (STEPS, below), so students build it a few wires at a time
+instead of facing the finished tangle at once. Each step shows the wires already in faded, and the new ones glowing:
+    controller_step1 to 3    Week 2: the buttons, a pin for each, then each one's other side to the − line
+    ir_oled_step1 to 3       Week 3: the power moves to the rails, the receiver, then the infrared LED
+    rfid_oled_step1 to 2     Week 4: the card reader, then its six wires
+    door_alarm_step1 to 2    Week 4: the PIR, then the reed switch
+The handouts show the steps; the finished diagram stays for Week 6's parts table.
 
 Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
 few lines, and git shows exactly what changed. Based on tools/draw_breadboard.py in the first_microbit_breadboard
@@ -315,6 +324,31 @@ XMAS_3V = {
         (None, "No extra power: the micro:bit's USB cable or battery pack powers the lights too."),
         (None, "8 lights, at brightness 40 or less."),
         ("warn", "Check the cable's colours: yellow data, red power, black GND. A white wire, if there is one, isn't used."),
+    ],
+}
+
+# Blocks to Python Week 2: the fruit piano. Crocodile clips from the big pins bite the fruit's skin; you hold the GND
+# orange, tap another fruit, and the current goes through you.
+FRUIT_PIANO = {
+    "title": "The fruit piano: crocodile clips onto fruit",
+    "breadboard": False,
+    "fruits": [
+        {"kind": "banana", "x": 300, "y": 640, "label": "banana: tap it"},
+        {"kind": "orange", "x": 470, "y": 640, "label": "orange: tap it"},
+        {"kind": "orange", "x": 700, "y": 640, "label": "orange: hold it in one hand"},
+    ],
+    "wires": [
+        {"from": "1", "to": "FRUIT0", "colour": "green", "clip": "both"},
+        {"from": "2", "to": "FRUIT1", "colour": "blue", "clip": "both"},
+        {"from": "GND", "to": "FRUIT2", "colour": "black", "clip": "both"},
+    ],
+    "notes_head": "The crocodile clips",
+    "notes": [
+        ("green", "Pin 1 to the banana: on pin P1 pressed plays a note."),
+        ("blue", "Pin 2 to the other orange: on pin P2 pressed plays another."),
+        ("black", "GND to an orange you hold in one hand. Tap a fruit with the other: the circuit goes through you."),
+        (None, "The clips only bite the skin (a pinched-up fold of peel): nothing goes into the fruit."),
+        (None, "A third note needs no clip: the gold logo feels your finger (on logo pressed)."),
     ],
 }
 
@@ -642,8 +676,66 @@ BLOCKS = "1 - Microbits - Blocks to Python"
 HACKERS = "2 - Microbits - Python Hackers"
 
 # name: (course folder, circuit)
+def steps(circuit, already, step_list):
+    """One diagram per build step, so students never face the finished tangle at once. already: the indexes of
+    wires that were in before step 1 (drawn faded). Each step: (what it adds, the indexes of its new wires, its
+    notes, and the parts not in yet). The step's new wires glow, the ones before are faded."""
+    done = list(already)
+    out = []
+    for number, (what, new, notes, without) in enumerate(step_list, 1):
+        c = {k: v for k, v in circuit.items() if k not in without}
+        c["title"] = f"Step {number} of {len(step_list)}: {what}"
+        c["wires"] = [circuit["wires"][k] for k in done + list(new)]
+        c["faded"] = set(range(len(done)))
+        c["glow"] = set(range(len(done), len(done) + len(new)))
+        c["notes"] = ([(None, "Faded wires are already in, from before. The glowing ones are new:")]
+                      if done and new else []) + list(notes)
+        c["notes_head"] = "This step"
+        out.append(c)
+        done += list(new)
+    return out
+
+
+CONTROLLER_STEPS = steps(CONTROLLER, [8, 10, 11, 12], [
+    ("the four buttons", [], [
+        (None, "Leave the screen in. Four buttons across the middle gap, each with legs in rows e and f:"),
+        (None, "left in columns 2 and 4, up in 7 and 9, down in 12 and 14, right in 17 and 19. Press them in firmly."),
+    ], []),
+    ("a pin for each button", [0, 1, 2, 3], CONTROLLER["notes"][1:5], []),
+    ("each button's other side to the − line", [4, 5, 6, 7, 9], [
+        ("black", "Short wires from j4, j9, j14 and j19 (each button's other side) to the top − line."),
+        ("black", "The breakout's second 0V pin to the top − line."),
+    ], []),
+])
+
+IR_STEPS = steps(IR_OLED, [], [
+    ("the power moves to the + and − lines", [0, 1, 2, 3, 4, 5], OLED_ON_RAILS_NOTES, ["leds", "resistors", "module"]),
+    ("the infrared receiver", [7, 8, 9], [
+        (None, "Push the receiver's three legs into f12, f13 and f14, its dome facing out over the bottom half."),
+    ] + IR_OLED["notes"][5:9], ["leds", "resistors"]),
+    ("the infrared LED", [6], [IR_OLED["notes"][3], IR_OLED["notes"][4]], []),
+])
+
+RFID_STEPS = steps(RFID_OLED, [0, 1, 2, 3, 4, 5], [
+    ("the card reader", [], [
+        (None, "The screen and its power stay as they are. Push the card reader's 8 pins into f3 to f10,"),
+        (None, "standing up, facing out over the bottom half."),
+        RFID_OLED["notes"][-1],
+    ], []),
+    ("its six wires", [6, 7, 8, 9, 10, 11], RFID_OLED["notes"][3:10], []),
+])
+
+DOOR_STEPS = steps(DOOR_ALARM, list(range(12)), [
+    ("the PIR", [12, 13, 14], [
+        (None, "The card reader and the screen stay as they are. The PIR's pins go in f14, f15 and f16."),
+    ] + DOOR_ALARM["notes"][5:7], ["reed"]),
+    ("the reed switch", [15, 16], DOOR_ALARM["notes"][7:9], []),
+])
+
+
 DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
+    "fruit_piano": (BLOCKS, FRUIT_PIANO),
     "breadboard_inside": (HACKERS, BREADBOARD_INSIDE),
     "one_led": (HACKERS, ONE_LED),
     "led_and_button": (HACKERS, LED_AND_BUTTON),
@@ -664,6 +756,10 @@ DIAGRAMS = {
     "door_alarm": (HACKERS, DOOR_ALARM),
     "ir_oled": (HACKERS, IR_OLED),
 }
+for _name, _steps in (("controller", CONTROLLER_STEPS), ("ir_oled", IR_STEPS), ("rfid_oled", RFID_STEPS),
+                      ("door_alarm", DOOR_STEPS)):
+    for _n, _c in enumerate(_steps, 1):
+        DIAGRAMS[f"{_name}_step{_n}"] = (HACKERS, _c)
 
 MICROBIT_DIR = Path(__file__).resolve().parent.parent
 
@@ -768,6 +864,9 @@ def where(spot, circuit):
     if spot.startswith("CABLE_"):
         st = circuit["strip"]
         return PIN_X[st["cable"][spot][2]], st["y"] - CABLE_UP      # the tip of the wire's pin
+    if spot.startswith("FRUIT"):
+        fr = circuit["fruits"][int(spot[5:])]
+        return (fr["x"], fr["y"] - 52) if fr["kind"] == "orange" else (fr["x"] - 58, fr["y"] - 34)
     sys.exit(f"{spot}: don't know where that is")
 
 
@@ -1239,6 +1338,23 @@ def svg_strip(out, circuit):
     out.append(label(x + length / 2, y + 76, st.get("label", "LED strip (NeoPixel / WS2812): the arrows point away from DIN")))
 
 
+def svg_fruits(out, circuit):
+    """Fruit for a fruit piano: an orange or a banana, with a label under it."""
+    for fr in circuit.get("fruits", []):
+        x, y = fr["x"], fr["y"]
+        if fr["kind"] == "orange":
+            out.append(f'<circle cx="{x}" cy="{y}" r="55" fill="#f59f00" stroke="#c46a00" stroke-width="3"/>')
+            for dx, dy in ((-20, -18), (14, -26), (24, 8), (-8, 20), (-30, 10), (6, -2), (30, -10), (-14, -4)):
+                out.append(f'<circle cx="{x + dx}" cy="{y + dy}" r="2" fill="#d97800"/>')
+            out.append(f'<path d="M{x + 2},{y - 54} q16,-18 30,-6 q-14,10 -30,6 Z" fill="#2f9e44"/>')
+        else:
+            out.append(f'<path d="M{x - 70},{y - 30} C{x - 40},{y + 50} {x + 50},{y + 60} {x + 90},{y - 6} '
+                       f'C{x + 50},{y + 30} {x - 30},{y + 20} {x - 56},{y - 38} Z" fill="#f2d024" stroke="#b08f00" '
+                       f'stroke-width="3" stroke-linejoin="round"/>')
+            out.append(f'<path d="M{x - 70},{y - 30} l-8,-12 l12,-6 l10,10 Z" fill="#6b5310"/>')
+        out.append(label(x, y + 92, fr["label"]))
+
+
 def svg_cable(out, circuit):
     """The strip's cable: a plug on its input end, and three wires that end in pins for the crocodile clips."""
     st = circuit["strip"]
@@ -1278,6 +1394,13 @@ def svg_wires(out, circuit):
             c0x, c0y, c1x, c1y = x0, y0 + bend, x1, y1 - bend
         d = f"M{x0},{y0} C{c0x},{c0y} {c1x},{c1y} {x1},{y1}"
         colour = COLOURS[w["colour"]]
+        i = circuit["wires"].index(w)
+        faded = i in circuit.get("faded", ())
+        if i in circuit.get("glow", ()):
+            out.append(f'<path d="{d}" fill="none" stroke="#ffd43b" stroke-width="22" stroke-linecap="round" '
+                       f'opacity="0.75"/>')
+        if faded:
+            out.append('<g opacity="0.3">')
         out.append(f'<path d="{d}" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" '
                    f'opacity="0.85"/>')
         out.append(f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="6" stroke-linecap="round"/>')
@@ -1287,6 +1410,8 @@ def svg_wires(out, circuit):
                 clip(out, x, y, w["colour"], up=toward > y)
             else:
                 out.append(f'<rect x="{x - 6}" y="{y - 6}" width="12" height="12" rx="2" fill="#222"/>')
+        if faded:
+            out.append('</g>')
 
 
 def svg_notes(out, circuit, y):
@@ -1380,6 +1505,9 @@ def build_svg(circuit):
     svg_free_leds(out, circuit)
     if circuit.get("free_leds"):
         bottom = max(bottom, max(l["at"][1] for l in circuit["free_leds"]) + 250)
+    svg_fruits(out, circuit)
+    if circuit.get("fruits"):
+        bottom = max(bottom, max(fr["y"] for fr in circuit["fruits"]) + 100)
     svg_strip(out, circuit)
     if circuit.get("strip"):
         bottom = max(bottom, circuit["strip"]["y"] + 90)

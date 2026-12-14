@@ -77,11 +77,15 @@ Your teacher shows you a **see-through lock**, so you can see inside.
 ### Then: what's my card's number?
 Office doors, hotel rooms, bus passes and contactless bank cards all work the same way: a **card reader** sends out radio waves, and a tiny chip in the card wakes up and answers with its number.
 
-![Wiring diagram: 3V to the top plus line and 0V to the top minus line. The screen in f24 to f27, powered from the lines, with pin 19 to j26 and pin 20 to j27. The card reader's eight pins in f3 to f10 (SDA, SCK, MOSI, MISO, IRQ, GND, RST, 3.3V): pin 16 to j3, pin 13 to j4, pin 15 to j5, pin 14 to j6, j8 to the minus line, and the plus line to j10. IRQ and RST aren't used.](diagrams/rfid_oled.png)
-
 1. **Build:** take last week's infrared parts out. The screen and the power lines stay, like last week (**3V** → the top **+ line**, **0V** → the top **− line**, the screen powered from the lines, pins **19** → **j26** and **20** → **j27**).
 2. **The card reader:** push its eight pins into **f3** to **f10**. **Read the labels on its pins:** the order here is SDA, SCK, MOSI, MISO, IRQ, GND, RST, 3.3V. If yours is different, follow the labels.
+
+   ![Step 1 of 2: the screen and power lines as last week, and the card reader's eight pins in f3 to f10, standing up (SDA, SCK, MOSI, MISO, IRQ, GND, RST, 3.3V).](diagrams/rfid_oled_step1.png)
+
 3. Pin **16** → **j3** (SDA), pin **13** → **j4** (SCK), pin **15** → **j5** (MOSI), pin **14** → **j6** (MISO), **j8** (GND) → the **− line**, and the **+ line** → **j10** (3.3V). Nothing on IRQ or RST.
+
+   ![Step 2 of 2: pin 16 to j3, pin 13 to j4, pin 15 to j5, pin 14 to j6, j8 to the minus line, and the plus line to j10. IRQ and RST aren't used. The earlier wires are faded.](diagrams/rfid_oled_step2.png)
+
 4. **Code:** start a new project. Click **Extensions**, search **rfid**, and add **MFRC522**. Add **SSD1306_OLED** too. Then:
 
 ```python
@@ -165,10 +169,14 @@ A **PIR** (passive infrared) sensor sees the warmth of a moving body: it's the t
 
 Now your card turns the alarm **on** as you leave, and **off** as you come in.
 
-![Wiring diagram: the card reader and the screen as before. A small PIR sensor with three pins in f14 to f16 (VCC, OUT, GND): the plus line to j14, pin 8 to j15, and j16 to the minus line. A reed switch lying along row i, its legs in i17 and i21: pin 12 to j17, and j21 to the minus line.](diagrams/door_alarm.png)
-
 1. **The PIR:** its three pins in **f14** to **f16** (read the labels: VCC, OUT, GND here). The **+ line** → **j14**, pin **8** → **j15**, **j16** → the **− line**.
+
+   ![Step 1 of 2: the card reader and the screen as before. The PIR's three pins in f14 to f16 (VCC, OUT, GND): the plus line to j14, pin 8 to j15, and j16 to the minus line.](diagrams/door_alarm_step1.png)
+
 2. **The reed switch:** its legs in **i17** and **i21**, lying along row **i** (row f has no room). **Careful: the glass is thin.** Bend the legs gently, near the ends, not at the glass. Pin **12** → **j17**, **j21** → the **− line**.
+
+   ![Step 2 of 2: the reed switch lying along row i, its legs in i17 and i21: pin 12 to j17, and j21 to the minus line. This is the finished alarmed door.](diagrams/door_alarm_step2.png)
+
 3. **Code:** add these near the top:
 
 ```python

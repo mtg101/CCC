@@ -25,7 +25,7 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 - **Assistant's guide** (how each class runs, helping with circuits and Python, before the course, week by week): [assistant_guide.md](assistant_guide.md)
 - Student page (share this one): [students.md](students.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
-- Wiring diagrams: [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py) (change a circuit in the script, then run `python Microbit/tools/draw_wiring.py` from the top folder)
+- Wiring diagrams (the big circuits step by step too): [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py) (change a circuit in the script, then run `python Microbit/tools/draw_wiring.py` from the top folder). Pictures of how the ideas work (an echo, a replay attack, Alice, Bob and Eve): [ideas/](ideas/), drawn by [../tools/draw_ideas.py](../tools/draw_ideas.py)
 - More screen ideas, for Week 2 and the vaults: [oled_sessions_notes.md](oled_sessions_notes.md), screen lessons first written for an earlier plan of the Python course, then dropped there.
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 

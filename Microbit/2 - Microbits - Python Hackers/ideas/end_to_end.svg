@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="600" fill="#fff"/><text x="500.0" y="44" class="title">End-to-end encryption: what the servers in the middle see</text>
+<text x="60" y="100" class="big" style="text-anchor:start">Without it</text>
+<rect x="98" y="130" width="64" height="110" rx="10" fill="#222"/>
+<rect x="104" y="140" width="52" height="86" rx="3" fill="#e7f5ff"/>
+<text x="130" y="188" class="msg" style="font-size:10px">MEET AT 4</text>
+<text x="130" y="264" class="name">Alice's phone</text>
+<rect x="450" y="140" width="100" height="26" rx="4" fill="#495057"/>
+<circle cx="536" cy="153" r="4" fill="#51cf66"/>
+<rect x="450" y="170" width="100" height="26" rx="4" fill="#495057"/>
+<circle cx="536" cy="183" r="4" fill="#51cf66"/>
+<rect x="450" y="200" width="100" height="26" rx="4" fill="#495057"/>
+<circle cx="536" cy="213" r="4" fill="#51cf66"/>
+<text x="500" y="256" class="name">the company's servers</text>
+<rect x="838" y="130" width="64" height="110" rx="10" fill="#222"/>
+<rect x="844" y="140" width="52" height="86" rx="3" fill="#e7f5ff"/>
+<text x="870" y="188" class="msg" style="font-size:10px">MEET AT 4</text>
+<text x="870" y="264" class="name">Bob's phone</text>
+<path d="M170,185 L426.0,185.0" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+<polygon points="440,185 425.6,192.0 425.6,178.0" fill="#888"/>
+<path d="M560,185 L816.0,185.0" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+<polygon points="830,185 815.6,192.0 815.6,178.0" fill="#888"/>
+<text x="500" y="120" class="msg" style="fill:#b00">can read: MEET AT 4</text>
+<text x="60" y="330" class="big" style="text-anchor:start">With end-to-end encryption</text>
+<rect x="98" y="360" width="64" height="110" rx="10" fill="#222"/>
+<rect x="104" y="370" width="52" height="86" rx="3" fill="#e7f5ff"/>
+<text x="130" y="418" class="msg" style="font-size:10px">MEET AT 4</text>
+<text x="130" y="494" class="name">Alice's phone</text>
+<rect x="450" y="370" width="100" height="26" rx="4" fill="#495057"/>
+<circle cx="536" cy="383" r="4" fill="#51cf66"/>
+<rect x="450" y="400" width="100" height="26" rx="4" fill="#495057"/>
+<circle cx="536" cy="413" r="4" fill="#51cf66"/>
+<rect x="450" y="430" width="100" height="26" rx="4" fill="#495057"/>
+<circle cx="536" cy="443" r="4" fill="#51cf66"/>
+<text x="500" y="486" class="name">the company's servers</text>
+<rect x="838" y="360" width="64" height="110" rx="10" fill="#222"/>
+<rect x="844" y="370" width="52" height="86" rx="3" fill="#e7f5ff"/>
+<text x="870" y="418" class="msg" style="font-size:10px">MEET AT 4</text>
+<text x="870" y="494" class="name">Bob's phone</text>
+<path d="M170,415 L426.0,415.0" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+<polygon points="440,415 425.6,422.0 425.6,408.0" fill="#888"/>
+<path d="M560,415 L816.0,415.0" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+<polygon points="830,415 815.6,422.0 815.6,408.0" fill="#888"/>
+<text x="500" y="350" class="msg" style="fill:#1a7f37">can read: x7#Qp!9&amp;</text>
+<text x="60" y="565" class="note">Only the two phones at the ends have the key, so nobody in the middle can read it: not the company, not a hacker.</text></svg>

@@ -22,7 +22,8 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £125 in all, ordered 13 December 2026**, plus about £4 of fruit each time it runs
-- The light strip guide (Weeks 2 and 5, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
+- The light strip guide (Weeks 2 and 5, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/) (the light strip and the fruit piano), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
+- Pictures in the handouts: editor screenshots and GIFs in [images/](images/) (Weeks 3 and 5), made by [../tools/screenshots/](../tools/screenshots/make_screenshots.js) from the real editors, and how radio groups work in [ideas/](ideas/), drawn by [../tools/draw_ideas.py](../tools/draw_ideas.py)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 - MakeCode: https://makecode.microbit.org/ · MicroPython editor (Weeks 5 and 6): https://python.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC

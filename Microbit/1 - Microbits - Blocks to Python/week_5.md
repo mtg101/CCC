@@ -24,10 +24,19 @@ Try it in the simulator, then send it to your micro:bit (see the bottom of this 
 
 ### Finding your way round the editor
 No blocks, but plenty of help. Have a look round:
+
+![The python.microbit.org editor, with its parts numbered: 1 Reference and 2 API on the left, 3 your code in the middle, 4 the simulator and its ▶ button top right, 5 the sensors under it, and 6 the Send to micro:bit button at the bottom](images/week_5/editor.png)
+
 - **On the left: Reference.** Everything the micro:bit can do, in groups (display, buttons, sound, radio...), each with a little example. **Drag an example into your code**, or copy it, then change it. **Ideas**, next to it, has whole projects to try.
+
+  ![The Reference tab open on the left: Variables, Display, Buttons, Loops, Logic, Accelerometer, each with a picture and a little example](images/week_5/reference.png)
+
 - **Also on the left: API.** The full list of everything in MicroPython for the micro:bit, a part (programmers say a **module**) at a time: `display`, `music`, `speech`, `radio`, `log` and more, with what each thing does. It's where the hidden extras live: dozens of built-in pictures (try `Image.GIRAFFE`), sound effects, tunes, and ways to make speech sound different. **Explore it:** find three things you didn't know the micro:bit could do, and try one.
 - **On the right: the simulator.** A pretend micro:bit that runs your code: press **▶** to start it. Under it are the **sensors**: sliders for temperature, light and sound, and buttons to shake or tilt it. So you can test a thermometer without a heater!
 - **The dot popup:** type `display.` (with the dot) and a list pops up of everything `display` can do, just like MakeCode in Week 3. The arrow keys and **Enter** pick from it. Type the `(` and it tells you what goes in the brackets. Hover over any name to see what it does.
+
+  ![Typing display. makes a list pop up of everything display can do](images/week_5/dot_popup.gif)
+
 - **Red squiggles** mean a bug, just like in Week 3: hover over it to read what's wrong.
 
 ### What's different here
@@ -129,7 +138,10 @@ Last week, MakeCode's **debugger** let you run your code one line at a time and 
    ```
 
    Now the answer goes into a variable first, so you can both `print` it and say it.
-2. **In the simulator:** open the **Serial** panel under the micro:bit, then press the simulator's shake button a few times. Each shake writes a line, like `Shaken! Picked: Maybe`.
+2. **In the simulator:** press **▶**, click **Show serial** under the micro:bit, then press the **▷** next to **shake** a few times. Each shake writes a line, like `Shaken! Picked: Maybe`.
+
+   ![The serial panel under the simulator, after four shakes: four lines, each Shaken! Picked: and an answer](images/week_5/serial.png)
+
 3. **On a real micro:bit:** send it, keep the cable plugged in, and click **Show serial**. Shake it, and watch the lines arrive.
 
 **How to use it to find a bug:** pick the variable you're unsure about, `print` it just before the line that goes wrong, and run it. Is the number or word what you expected? If not, the bug is earlier: move your `print` up, and try again. Once it's fixed, take the `print` lines out (or leave them: they don't show on the lights).
@@ -195,7 +207,7 @@ while True:
 - **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`.
 
 ### Then: make your own techno track
-Remember the music from Week 3? That was **Techno:bit**: one micro:bit playing drums, bass and a tune all at once. Blocks can't do that: they're stuck with one sound at a time. The player that runs your song on the micro:bit is written in real **MicroPython**, like the code you're writing today, and MicroPython can mix sounds together. Now **you** make the music, on a web page, and play it on your micro:bit. There's no wrong answer: only what sounds good to you.
+Remember the music from the demos in Week 1? That was **Techno:bit**: one micro:bit playing drums, bass and a tune all at once. Blocks can't do that: they're stuck with one sound at a time. The player that runs your song on the micro:bit is written in real **MicroPython**, like the code you're writing today, and MicroPython can mix sounds together. Now **you** make the music, on a web page, and play it on your micro:bit. There's no wrong answer: only what sounds good to you.
 1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)**. It opens with a tune: press **▶ Song** to hear it. **Examples** at the top has more songs to play and take apart. **Want to make your own?** Press **▶ Show me** (top left) and watch it make a little song in front of you, key by key (your song comes back afterwards). Then press **New** to start your own. Time runs down the page, and there are 4 tracks side by side: each can play any instrument.
 2. Pick an instrument on the right, click a square, and type a note: the bottom row of letters (**Z X C V**...) plays like a piano. **Start with the drums:** a kick every 4 rows and a snare in between. Then add a bass line, then a tune on top. Press **▶ Song** to hear it.
 3. **Put it on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect**. It plays straight away (**B** stops it). Unplug it, battery pack on: your micro:bit plays your track!

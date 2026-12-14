@@ -49,6 +49,8 @@ basic.forever(on_forever)
 ### Then: how far away?
 A **distance sensor** works like a bat: it sends out a click of sound too high for you to hear (**ultrasound**), and times how long the echo takes to come back. Parking sensors on cars, automatic doors and robots all do this.
 
+![The distance sensor clicks out a ping of ultrasound towards your hand, and times how long the echo takes to come back. Twice as long means twice as far.](ideas/echo.png)
+
 ![Wiring diagram: the screen as before in f24 to f27. The distance sensor stands up in f10 to f13 (VCC, TRIG, ECHO, GND), facing out over the bottom half. A wire from i25 to j10, pin 1 to j11, pin 2 to j12, and the breakout's second 0V pin to j13.](diagrams/distance_screen.png)
 
 1. **Build:** leave the screen in. **Read the labels on the sensor's pins:** the order here is VCC, TRIG, ECHO, GND. Push its pins into **f10** to **f13**, standing up, its two "eyes" facing out over the bottom of the breadboard.
@@ -80,11 +82,18 @@ When it works, **take the distance sensor and its wires out** (keep the screen i
 ### Then: build a game controller
 Every games controller is just buttons, each wired to its own pin. Build one with four, like arrow keys.
 
-![Wiring diagram: the screen as before in f24 to f27. Four buttons across the middle gap: left in columns 2 and 4, up in 7 and 9, down in 12 and 14, right in 17 and 19. Pin 13 to j2, pin 14 to j7, pin 15 to j12 and pin 16 to j17. Short wires from j4, j9, j14 and j19 to the minus line, and the second 0V pin to the minus line.](diagrams/controller.png)
-
 1. **Build:** leave the screen in (the distance sensor's out). Four buttons across the middle gap, each with its legs in rows **e** and **f**: **left** in columns **2** and **4**, **up** in **7** and **9**, **down** in **12** and **14**, **right** in **17** and **19**. Press them firmly in.
+
+   ![Step 1 of 3: the screen as before, and four buttons across the middle gap: left in columns 2 and 4, up in 7 and 9, down in 12 and 14, right in 17 and 19.](diagrams/controller_step1.png)
+
 2. Pin **13** → **j2** (left), pin **14** → **j7** (up), pin **15** → **j12** (down), pin **16** → **j17** (right).
+
+   ![Step 2 of 3: pin 13 to j2, pin 14 to j7, pin 15 to j12 and pin 16 to j17, one wire to each button. The screen's wires are faded: they're already in.](diagrams/controller_step2.png)
+
 3. A short wire from the other side of each button to the **− line**: **j4**, **j9**, **j14** and **j19**. Then the breakout's second **0V** pin → the **− line**.
+
+   ![Step 3 of 3: short wires from j4, j9, j14 and j19 to the top minus line, and the breakout's second 0V pin to the minus line. This is the finished controller.](diagrams/controller_step3.png)
+
 4. **Code:** test every button before you make a game with them:
 
 ```python

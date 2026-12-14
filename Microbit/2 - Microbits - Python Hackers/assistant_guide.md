@@ -10,7 +10,7 @@ Week 3 is hacking remote controls with infrared: reading their codes, then recor
 
 Reshaped on 13 December 2026. Left out on purpose: **humidity and soil sensors** (fun, but off the theme), **servos** (they can make the micro:bit restart, and their own batteries are a lot of wiring for a lifting sign: they're for [Python Robotics](../3%20-%20Microbits%20-%20Python%20Robotics/README.md)), and **a camera at the door** in Week 4 (real security systems photograph people as they swipe; we never take or keep photos of students, and the page says so).
 
-Every page has the full wiring diagram for its own circuits.
+Every page has a wiring diagram for each of its circuits. The big ones (the game controller, the remote control circuit, the card reader and the alarmed door) are drawn step by step, a few wires at a time: in each step the wires already in are faded and the new ones glow, so pairs check only the glowing ones. Some ideas get a picture too (an echo, a replay attack, Alice, Bob and Eve). The finished diagrams are all in Week 6's parts table.
 
 ## Which Python
 - **MakeCode Python, all six weeks.** It has a simulator, and its extensions (**SSD1306_OLED** for the screen, **sonar** for the distance sensor, **MFRC522** for the card reader, **makerbit-ir-receiver** and **makerbit-ir-transmitter** for infrared, **neopixel** for the strip) work in Python. Every new project needs its extensions added again: the most common "it doesn't know `OLED`" problem. Anyone stuck can flip to **Blocks** to see their code as blocks.
@@ -46,7 +46,7 @@ When a pair says "we're done", ask one of these before pointing them at the chal
 ## Helping with circuits
 Most problems are one of these, roughly in this order:
 1. **The LED's the wrong way round.** Long leg towards the pin. Flip it first.
-2. **One hole out.** Check each leg and wire against the diagram, hole by hole.
+2. **One hole out.** Check each leg and wire against the diagram, hole by hole. In a step-by-step build, check the glowing wires of the step they're on.
 3. **The micro:bit isn't pushed all the way into the breakout.**
 4. **No 0V wire** to the − line, so there's no loop.
 5. **A part in the same line of five as both its legs** (an LED or resistor across a single line does nothing).

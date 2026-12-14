@@ -30,7 +30,7 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 ## Breadboard tips
 - **Unplug the USB cable before you change any wires.** Plug it back in when you're done.
 - **LEDs only work one way round.** Long leg towards the pin, short leg (the flat side) towards 0V.
-- **One hole out is the most common mistake.** Check each leg and wire against the diagram, hole by hole: **h3** means row h, column 3.
+- **One hole out is the most common mistake.** Check each leg and wire against the diagram, hole by hole: **h3** means row h, column 3. Big circuits are drawn step by step: the faded wires are already in, and the glowing ones are this step's.
 - **Never wire 3V straight to 0V** with nothing in between.
 - **Not working? Circuit or code?** Check the code in the simulator (it lights up the pins). Check the circuit with a tiny program you know works, like the Week 1 blink. Then you know where to look.
 - At the end, put every part back in the kit box, so it's all there next week.

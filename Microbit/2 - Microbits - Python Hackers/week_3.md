@@ -13,10 +13,14 @@ A TV remote talks to the TV with flashes of **infrared** light: a colour too red
 **The rule:** only ever control your own gadgets, and your partner's if they say yes. Never the classroom's TV or projector, or anyone else's at home.
 
 ### Quick win: read the remote
-![Wiring diagram: 3V to the top plus line and 0V to the top minus line. The screen in f24 to f27, powered from the lines, with pin 19 to j26 and pin 20 to j27. An infrared receiver standing in f12 to f14 (OUT, GND, VCC): pin 8 to j12, j13 to the minus line, and the plus line to j14. An infrared LED with its long leg in h3 and short leg in h4, pin 0 to j3, and a 220 ohm resistor from i4 to the minus line.](diagrams/ir_oled.png)
-
 1. **Build:** take the buttons out, and leave the screen in **f24** to **f27**. Lots of parts need power now, and the breakout has only one 3V pin, so power goes along the lines: **3V** → the top **+ line**, **0V** → the top **− line**. Then the screen takes its power from the lines: the **+ line** → **j25** (VCC), and **j24** (GND) → the **− line**. Pins **19** → **j26** and **20** → **j27**, as before.
+
+   ![Step 1 of 3: 3V to the top plus line, 0V to the top minus line. The screen stays in f24 to f27: the plus line to j25, j24 to the minus line, pin 19 to j26 and pin 20 to j27.](diagrams/ir_oled_step1.png)
+
 2. **The receiver:** the small black part with a bump (a dome). Push its three legs into **f12**, **f13** and **f14**, the dome facing out. Looking at the dome, the legs are **OUT, GND, VCC**. Pin **8** → **j12** (OUT), **j13** (GND) → the **− line**, and the **+ line** → **j14** (VCC).
+
+   ![Step 2 of 3: the infrared receiver standing in f12 to f14 (OUT, GND, VCC): pin 8 to j12, j13 to the minus line, and the plus line to j14. The power and screen wires are faded: they're already in.](diagrams/ir_oled_step2.png)
+
 3. **Code:** click **Extensions**, search **ir**, and add **makerbit-ir-receiver**. Add **SSD1306_OLED** too. Then:
 
 ```python
@@ -59,6 +63,9 @@ makerbit.on_ir_datagram(on_ir_datagram)
 The other part on your breadboard is an **infrared LED**: it looks like a normal LED, but its light is invisible.
 
 1. **Build:** its long leg in **h3**, short leg in **h4**. Pin **0** → **j3**, and a 220 Ω resistor (red, red, brown) from **i4** → the **− line**. Like Week 1's LED.
+
+   ![Step 3 of 3: the infrared LED with its long leg in h3 and short leg in h4, pin 0 to j3, and a 220 ohm resistor from i4 to the minus line.](diagrams/ir_oled_step3.png)
+
 2. **Code:** add the **makerbit-ir-transmitter** extension too. Then add this, with a code from **your** table:
 
 ```python
@@ -99,6 +106,8 @@ Press a button on your remote, then point your breadboard at your partner's rece
 - **A remote has no secret.** Anything that sends the same flashes **is** the remote, as far as the TV knows. Nobody minds for a TV: you have to be in the room, and the worst you can do is change the channel.
 - **But a door is different.** Some early car key fobs used infrared, and crooks recorded them and played them back, just like you did. In Week 5 you'll see the same attack by radio, which goes through walls, and how real car keys beat it.
 - **Infrared is everywhere:** remotes, air conditioning, the beams across lift doors and in shop doorways, hand dryers and taps that see your hands, night-vision cameras, and the face scanner on some phones (it shines dots of infrared you can't see).
+
+![Record: the remote sends its code, 0x00FF30CF, and your micro:bit's receiver remembers it. Replay: your micro:bit's infrared LED sends the same code to your partner's micro:bit, which can't tell the copy from the real remote.](ideas/record_replay.png)
 
 ### Change it
 - Make different buttons play different notes, so the remote's a piano.

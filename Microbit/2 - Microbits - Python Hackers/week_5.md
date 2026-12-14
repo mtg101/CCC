@@ -83,6 +83,8 @@ Press the fob's **A**: the door opens for 3 seconds, then locks again.
 ### Then: spy, and break in
 **The spy** shows every message it hears, remembers the last one, and **B** sends it again:
 
+![A replay attack: the key fob sends open swordfish to the door. Eve, the spy, hears it and copies it, then sends the same message herself, and the door opens.](ideas/replay_attack.png)
+
 ```python
 radio.set_group(7)
 OLED.init(128, 64)
@@ -117,6 +119,8 @@ Now try the spy again. Did the secret word help? (The spy heard the secret word 
 ### Then: a rolling code
 Car key fobs beat replay attacks with a **rolling code**: every press sends a **different** message, and the car never accepts the same one twice. The fob counts its presses:
 
+![A rolling code: the key fob sends open1, open2, open3, a new message each press, and the door remembers the last one. When Eve replays open2, the door says no: it's been used already.](ideas/rolling_code.png)
+
 ```python
 radio.set_group(7)
 count = 0
@@ -149,6 +153,8 @@ Now the spy replays `open3`, and the door's already had `open3`: nothing happens
 
 ### Then: secret messages
 Now **Alice** wants to send **Bob** a message, and **Eve** the spy is listening. Messages Eve can hear need **scrambling** (**encryption**), so only someone with the secret **key** can read them. Julius Caesar did it 2,000 years ago: move every letter along the alphabet by 3, so A becomes D. Start a new project with this function:
+
+![Alice and Bob both know the key, shift 3. Alice's MEET AT THE DOOR goes over the radio as PHHW DW WKH GRRU, and Bob turns it back. Eve hears only PHHW DW WKH GRRU.](ideas/alice_bob_eve.png)
 
 ```python
 def caesar(message, shift):
@@ -205,6 +211,8 @@ Click **Show data** (**Device**, with the cable in), and look down the list for 
 ### Then: end-to-end encryption
 When you send a message on WhatsApp, it doesn't fly straight to your friend: it goes through the company's computers (their **servers**) on the way. **End-to-end encryption** means the message is scrambled on Alice's phone, and only unscrambled on Bob's. The servers in the middle pass it on, but only ever see scramble. Eve can't read it, even if Eve **is** the company, or a hacker who's broken into its servers.
 
+![Without end-to-end encryption, the company's servers in the middle can read MEET AT 4. With it, they only see scramble: x7#Qp!9&. Only Alice's and Bob's phones can read it.](ideas/end_to_end.png)
+
 Not everything works like this. Ordinary text messages and most emails can be read by the companies that carry them. The padlock in your browser scrambles things between you and the website, but the website itself can read them.
 
 Real encryption uses maths with so many possible keys that every computer in the world together couldn't try them all. **But there's a puzzle.** Alice and Bob need the **same key**. If Alice sends Bob the key by radio, Eve hears that too. How can they agree a secret when everything they say can be heard?
@@ -215,6 +223,8 @@ Real encryption uses maths with so many possible keys that every computer in the
 2. Alice secretly mixes in her own colour (**red**), and sends Bob the **orange**. Bob secretly mixes in **blue**, and sends Alice the **green**. Eve sees orange and green go past.
 3. Alice adds her red to Bob's green. Bob adds his blue to Alice's orange. **Both get the same brown!** That's their key.
 4. Eve has yellow, orange and green, but she can't **unmix** paint to find the red or the blue, so she can't make the brown.
+
+![The paint trick: everyone knows yellow. Alice adds her secret red to make orange, Bob adds his secret blue to make green, and they swap. Alice adds red to Bob's green, Bob adds blue to Alice's orange, and both get the same brown. Eve saw yellow, orange and green, but can't unmix paint.](ideas/paint.png)
 
 Real end-to-end encryption does this with maths that's easy one way and very hard to undo, like mixing paint. (It's called a **Diffie-Hellman key exchange**, after two of the people who invented it in 1976.)
 

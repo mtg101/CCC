@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">Radio groups: you only hear your own group</text>
+<rect x="40" y="80" width="440" height="270" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
+<rect x="520" y="80" width="440" height="270" rx="16" fill="#fff4e6" stroke="#ffa94d" stroke-width="2"/>
+<text x="260" y="112" class="big">Group 1</text>
+<text x="740" y="112" class="big">Group 2</text>
+<rect x="95" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="95" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="124" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="135" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="146" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="157" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="168" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="124" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="135" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="146" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="157" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="168" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="124" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="135" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="146" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="157" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="168" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="124" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="135" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="146" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="157" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="168" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="124" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="135" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="146" y="204" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="157" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="168" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="108" cy="186" r="7" fill="#777"/><circle cx="192" cy="186" r="7" fill="#777"/>
+<text x="150" y="262" class="name">you</text>
+<rect x="315" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="315" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="344" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="355" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="366" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="377" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="388" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="344" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="355" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="366" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="377" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="388" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="344" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="355" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="366" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="377" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="388" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="344" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="355" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="366" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="377" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="388" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="344" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="355" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="366" y="204" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="377" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="388" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="328" cy="186" r="7" fill="#777"/><circle cx="412" cy="186" r="7" fill="#777"/>
+<text x="370" y="262" class="name">your partner</text>
+<rect x="575" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="575" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="604" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="615" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="626" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="637" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="648" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="604" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="615" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="626" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="637" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="648" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="604" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="615" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="626" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="637" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="648" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="604" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="615" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="626" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="637" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="648" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="604" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="615" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="626" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="637" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="648" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="588" cy="186" r="7" fill="#777"/><circle cx="672" cy="186" r="7" fill="#777"/>
+<text x="630" y="262" class="name">another pair</text>
+<rect x="795" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="795" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="824" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="835" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="846" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="857" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="868" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="824" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="835" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="846" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="857" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="868" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="824" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="835" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="846" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="857" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="868" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="824" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="835" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="846" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="857" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="868" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="824" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="835" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="846" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="857" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="868" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="808" cy="186" r="7" fill="#777"/><circle cx="892" cy="186" r="7" fill="#777"/>
+<text x="850" y="262" class="name">another pair</text>
+<path d="M215.0,190.0 L219.8,196.0 L224.5,190.0 L229.2,184.0 L234.0,190.0 L238.8,196.0 L243.5,190.0 L248.2,184.0 L253.0,190.0 L257.8,196.0 L262.5,190.0 L267.2,184.0 L272.0,190.0 L276.8,196.0 L281.5,190.0 L286.2,184.0 L291.0,190.0" fill="none" stroke="#3b6fd8" stroke-width="4" stroke-linecap="round"/>
+<polygon points="305,190 290.6,197.0 290.6,183.0" fill="#3b6fd8"/>
+<path d="M695.0,190.0 L699.8,196.0 L704.5,190.0 L709.2,184.0 L714.0,190.0 L718.8,196.0 L723.5,190.0 L728.2,184.0 L733.0,190.0 L737.8,196.0 L742.5,190.0 L747.2,184.0 L752.0,190.0 L756.8,196.0 L761.5,190.0 L766.2,184.0 L771.0,190.0" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="785,190 770.6,197.0 770.6,183.0" fill="#e8590c"/>
+<text x="60" y="400" class="note">Radio goes everywhere in the room, but a micro:bit only listens to messages in its own group.</text>
+<text x="60" y="426" class="note">So every pair needs its own group number, or you'll fill other people's screens.</text></svg>

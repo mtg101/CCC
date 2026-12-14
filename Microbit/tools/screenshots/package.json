@@ -1,0 +1,10 @@
+{
+  "name": "ccc-microbit-screenshots",
+  "version": "1.0.0",
+  "description": "Makes the editor screenshots and GIFs for the micro:bit handouts: see make_screenshots.js",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.59.1"
+  }
+}

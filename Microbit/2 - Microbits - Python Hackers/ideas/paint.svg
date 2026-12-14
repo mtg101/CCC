@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="700" fill="#fff"/><text x="500.0" y="44" class="title">The paint trick: a shared secret, while Eve watches</text>
+<text x="180" y="90" class="big">Alice</text>
+<text x="820" y="90" class="big">Bob</text>
+<text x="500" y="90" class="big">Eve sees</text>
+<path d="M470,140 C470,104.0 530,104.0 530,140 C530,170 470,170 470,140 Z" fill="#ffd43b" stroke="#333" stroke-width="1.5"/>
+<text x="500" y="194" class="sub">yellow (everyone knows it)</text>
+<path d="M100,220 C100,184.0 160,184.0 160,220 C160,250 100,250 100,220 Z" fill="#ffd43b" stroke="#333" stroke-width="1.5"/>
+<text x="180" y="226" class="big">+</text>
+<path d="M200,220 C200,184.0 260,184.0 260,220 C260,250 200,250 200,220 Z" fill="#e03131" stroke="#333" stroke-width="1.5"/>
+<text x="230" y="274" class="sub">her secret red</text>
+<path d="M840,220 C840,184.0 900,184.0 900,220 C900,250 840,250 840,220 Z" fill="#ffd43b" stroke="#333" stroke-width="1.5"/>
+<text x="820" y="226" class="big">+</text>
+<path d="M740,220 C740,184.0 800,184.0 800,220 C800,250 740,250 740,220 Z" fill="#1c7ed6" stroke="#333" stroke-width="1.5"/>
+<text x="770" y="274" class="sub">his secret blue</text>
+<path d="M150,340 C150,304.0 210,304.0 210,340 C210,370 150,370 150,340 Z" fill="#fd7e14" stroke="#333" stroke-width="1.5"/>
+<text x="180" y="394" class="sub">orange</text>
+<path d="M790,340 C790,304.0 850,304.0 850,340 C850,370 790,370 790,340 Z" fill="#37b24d" stroke="#333" stroke-width="1.5"/>
+<text x="820" y="394" class="sub">green</text>
+<path d="M230,340 L756.1,393.6" fill="none" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="770,395 755.0,400.5 756.4,386.6" fill="#e8590c"/>
+<path d="M770,340 L243.9,393.6" fill="none" stroke="#2f9e44" stroke-width="3" stroke-linecap="round"/>
+<polygon points="230,395 243.6,386.6 245.0,400.5" fill="#2f9e44"/>
+<path d="M432,300 C432,278.4 468,278.4 468,300 C468,318 432,318 432,300 Z" fill="#fd7e14" stroke="#333" stroke-width="1.5"/>
+<path d="M532,300 C532,278.4 568,278.4 568,300 C568,318 532,318 532,300 Z" fill="#37b24d" stroke="#333" stroke-width="1.5"/>
+<text x="500" y="340" class="sub">orange and green go past</text>
+<path d="M100,470 C100,434.0 160,434.0 160,470 C160,500 100,500 100,470 Z" fill="#37b24d" stroke="#333" stroke-width="1.5"/>
+<text x="180" y="476" class="big">+</text>
+<path d="M200,470 C200,434.0 260,434.0 260,470 C260,500 200,500 200,470 Z" fill="#e03131" stroke="#333" stroke-width="1.5"/>
+<path d="M840,470 C840,434.0 900,434.0 900,470 C900,500 840,500 840,470 Z" fill="#fd7e14" stroke="#333" stroke-width="1.5"/>
+<text x="820" y="476" class="big">+</text>
+<path d="M740,470 C740,434.0 800,434.0 800,470 C800,500 740,500 740,470 Z" fill="#1c7ed6" stroke="#333" stroke-width="1.5"/>
+<path d="M150,560 C150,524.0 210,524.0 210,560 C210,590 150,590 150,560 Z" fill="#8b5a2b" stroke="#333" stroke-width="1.5"/>
+<text x="180" y="614" class="sub">brown!</text>
+<path d="M790,560 C790,524.0 850,524.0 850,560 C850,590 790,590 790,560 Z" fill="#8b5a2b" stroke="#333" stroke-width="1.5"/>
+<text x="820" y="614" class="sub">brown!</text>
+<text x="500" y="480" class="sub">Eve has yellow, orange and green,</text>
+<text x="500" y="502" class="sub">but she can't unmix paint:</text>
+<text x="500" y="524" class="sub">no brown for her.</text>
+<text x="60" y="665" class="note">Both end up with the same brown (yellow + red + blue), and it never went over the radio.</text></svg>

@@ -13,6 +13,11 @@ After Blocks to Python, students can also go on to the club's Python course (alg
 
 Every course uses the same step-by-step guide to pairing a micro:bit and downloading code, with screenshots: [connecting.md](connecting.md). And one guide to keeping projects (no logins: Share links, scanned as a QR code or copied onto paper, so students carry on at home), for students and families: [saving.md](saving.md).
 
-The wiring diagrams for every course are drawn by one tool, [tools/draw_wiring.py](tools/draw_wiring.py).
+The pictures in the handouts are made by scripts in [tools/](tools/), never by hand, so they're easy to change and redo:
+- **Wiring diagrams** (and the same circuits step by step, a few wires at a time): [tools/draw_wiring.py](tools/draw_wiring.py), into each course's `diagrams/`.
+- **Idea pictures** (how something works: an echo, a replay attack, Alice, Bob and Eve): [tools/draw_ideas.py](tools/draw_ideas.py), into each course's `ideas/`.
+- **Editor screenshots and short GIFs** (the blocks, the dot popup, autocomplete, a red squiggle), taken from the real MakeCode and python.microbit.org: [tools/screenshots/](tools/screenshots/make_screenshots.js), into each course's `images/`. Rerun it when an editor changes how it looks.
+- **Photos of the real kit** (which leg is longer, which way a part goes in) are taken by hand: the list is in [PLAN](../PLAN.md).
+- The pairing screenshots in [connecting.md](connecting.md) were taken by hand too: the browser's own pairing box can't be scripted.
 
 Back to the [main README](../README.md).

@@ -21,6 +21,8 @@ Ask an assistant for your pair's **radio group number**. Only use your number, o
 - **on button A pressed** → **radio send string** "hi"
 - **on radio received** receivedString → **show string** receivedString
 
+![Two boxes. Group 1: you and your partner, whose micro:bits send each other messages. Group 2: another pair, who only hear each other.](ideas/radio_groups.png)
+
 Put the same code on both micro:bits and press A. Then send pictures, or numbers, instead.
 
 ### Then: a fruit piano
@@ -30,6 +32,9 @@ Fruit conducts electricity, so it can be a button!
 
 1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
 2. Clip a lead from **pin 1** to the **banana**, and one from **pin 2** to the other orange.
+
+   ![The fruit piano: crocodile clips from the micro:bit's pin 1 to a banana, pin 2 to an orange, and GND to an orange you hold in one hand](diagrams/fruit_piano.png)
+
 3. Code it: **on pin P1 pressed** → **play tone Middle C**. **On pin P2 pressed** → **play tone Middle E**. And for a third note, **on logo pressed** → **play tone Middle G**.
 4. Hold the GND orange and tap the banana or the other orange. Music!
 
@@ -47,7 +52,11 @@ The micro:bit sends its sound out of **pin 0** as well as its own little speaker
 **Change it:** add **set built-in speaker OFF** (in **Music**) to **on start**, so the sound only comes out of the crocodile clips.
 
 ### Then: light up a strip
-Clip a strip of colour-changing lights to the micro:bit, on the pins of its cable: **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (the white one isn't used). An assistant will show you. Our pieces have **8 lights**. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
+Clip a strip of colour-changing lights to the micro:bit, on the pins of its cable: **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (the white one isn't used). An assistant will show you. Our pieces have **8 lights**.
+
+![Crocodile clips from micro:bit pin 0 to the strip cable's yellow wire, from 3V to its red wire, and from GND to its black wire](diagrams/xmas_microbit_power.png)
+
+Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
 
 Keep the **brightness at 40 or less**, and whole-strip flashes slower than 3 a second (see [the safety notes](christmas_lights.md#ask-a-grown-up-to-read-this-bit-with-you)).
 

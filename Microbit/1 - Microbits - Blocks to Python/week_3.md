@@ -16,11 +16,16 @@ Here's the secret: **your blocks have been Python all along.** MakeCode shows yo
 
 ### Quick win: Week 1's dice, flipped to Python
 1. Start a **New Project**. Build the dice from Week 1 again: it's three blocks. **on shake** → **show number**, with **pick random 1 to 6** inside it.
+
+   ![The dice in blocks: on shake, show number, pick random 1 to 6.](images/week_3/dice_blocks.png)
+
 2. Test it in the simulator: click **SHAKE** on the micro:bit on the left.
 3. Now **flip** it to Python. At the top of MakeCode there's a switch with two halves: **Blocks**, and a second half that says **JavaScript** or **Python**.
    - **It says Python?** Click it.
    - **It says JavaScript?** Click the little **arrow ▾** on its right, and pick **Python**. From then on MakeCode remembers, and the switch says Python.
    - Code full of `{ }` and `;`? That's JavaScript, another language. Use the arrow to pick **Python** instead.
+
+   ![The switch at the top of MakeCode: Blocks, then JavaScript, then a down arrow. The arrow's menu has JavaScript and Python in it.](images/week_3/switch_javascript.png)
 
    You should see:
 
@@ -31,6 +36,8 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 ```
 
 **What just happened?** You didn't change your program at all: you changed how MakeCode **shows** it. The blocks and the Python are one program, shown two ways, like a clock with hands and a digital clock: the same time, shown differently. MakeCode can show it either way, so you can flip back and forth whenever you like. Click **SHAKE** again: it still works.
+
+![Flipping the switch: the dice's blocks turn into three lines of Python, then back into the same blocks.](images/week_3/flip.gif)
 
 ### Reading your first Python
 Three lines, and every bit of them comes from one of your blocks. Read them with your blocks in mind (flip back to look if you like):
@@ -52,6 +59,8 @@ Start a **New Project** and switch to **Python** before adding anything (the sam
 
 **Type it exactly as shown.** Computers are fussy: capital letters, dots, brackets, quotes and colons `:` all matter. So do the **indents**: the lines pushed in, under each `def`. When you press **Enter** after a line ending in `:`, the editor pushes the next line in for you. To come back out for the line after, press **Backspace**. (Pushing a line in by hand? Press **Tab**.)
 
+![Typing in MakeCode's Python editor: after the def line and Enter, the next line starts pushed in. After that line, Enter then Backspace comes back out for the line after.](images/week_3/indent.gif)
+
 ```python
 basic.show_string("Hello!")
 
@@ -66,6 +75,9 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 
 Handy tricks:
 - Did you notice the list that popped up while you typed? After `basic.`, the editor suggests what can come next. You don't have to type it all: the arrow keys and **Enter** pick from the list. Real programmers use this all the time. Try it on your next line.
+
+  ![Typing basic and a dot: a list pops up with show_number, show_leds, show_icon and more. Typing show_i narrows it to show_icon, and Enter picks it.](images/week_3/autocomplete.gif)
+
 - Stuck? Flip to **Blocks**, add the block you need, and flip back: it writes the Python for you.
 
 **Spot the same shape as the dice:** each `def` names a set of instructions, the lines pushed in are what's inside, and the line after says when to run them. The first line isn't in a `def` at all, so it runs once, as soon as the micro:bit starts (like **on start**). **In Python, the indent is the block.**
@@ -74,6 +86,8 @@ Handy tricks:
 A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is called **debugging**, and it's a big part of programming.
 
 The editor spots some bugs for you: it puts a **red squiggly line** under the problem, like a spelling mistake. Hover your mouse over it to read what's wrong. The message can be confusing, but it tells you **where** to look, and that's the useful part. (Some bugs get no squiggle at all: the code runs, but does the wrong thing. You find those by testing.)
+
+![The dice's def line with its colon missing: a small red squiggle after the brackets, and hovering over it says: expecting ':'.](images/week_3/squiggle.png)
 
 So let's make some bugs on purpose, and learn what they look like. Break your code one way at a time. Read the red squiggle, then fix it before the next one:
 - Delete the `:` at the end of a `def` line
@@ -116,10 +130,25 @@ Flip to Blocks: where did your variables go? Then flip back and change the Pytho
 Each of these is a few blocks. For each one: build it in **Blocks** (a **New Project** each time), and **guess** what the Python will look like. Tell your neighbour, or write it down. Then flip to **Python** and check. Were you close? Then change the Python itself, by typing in it, to make it do something new. Flip back to Blocks: the blocks have changed too!
 
 1. **A heartbeat:** **forever** → **show icon** (big heart), **pause** 500, **show icon** (small heart), **pause** 500. *Now change the Python:* make it beat faster.
+
+   ![The blocks to build: forever: show icon big heart, pause 500, show icon small heart, pause 500.](images/week_3/guess_1_heartbeat.png)
+
 2. **A counter:** **on start** → **set** `score` **to** 0. **On button A pressed** → **change** `score` **by** 1, **show number** `score`. *Look for:* `score = 0`, `score += 1` and `global score`, just like your pet. *Now change the Python:* make B take one away.
+
+   ![The blocks to build: on start: set score to 0. On button A pressed: change score by 1, show number score.](images/week_3/guess_2_counter.png)
+
 3. **Day or night:** **on button A pressed** → **if** **light level** < 50, **show icon** (a moon: draw it with **show leds**), **else** a sun. *Look for:* where the `if` and `else` go, and what's indented. *Now change the Python:* change 50 to a different number, and test it by covering the micro:bit.
+
+   ![The blocks to build: on button A pressed: if light level is less than 50, show leds with a moon, else show leds with a sun.](images/week_3/guess_3_day_or_night.png)
+
 4. **Do it again:** **on button A pressed** → **repeat** 4 **times**: **play tone Middle C** for 1/4 beat, **rest** 1/4 beat. *Look for:* `for index in range(4):`. *Now change the Python:* make it repeat 10 times.
+
+   ![The blocks to build: on button A pressed: repeat 4 times: play tone Middle C for 1/4 beat until done, rest for 1/4 beat.](images/week_3/guess_4_repeat.png)
+
 5. **Radio, from Week 2:** **on start** → **radio set group** (any number). **On button A pressed** → **radio send number** 1. **On radio received** receivedNumber → **show number** receivedNumber. *Look for:* `receivedNumber` *inside the brackets* of the `def` line. That's how the number that arrived gets handed in. *Now change the Python:* send a 2 from button B.
+
+   ![The blocks to build: on start: radio set group 1. On button A pressed: radio send number 1. On radio received receivedNumber: show number receivedNumber.](images/week_3/guess_5_radio.png)
+
 6. **Your own:** anything you made in Weeks 1 or 2. If it's under **My Projects** on this laptop, or you kept its **Share link** (type the link into the browser, then click **Edit**), open it and flip it. Or build a favourite again: it's quick the second time.
 
 ### Challenges: Python first
