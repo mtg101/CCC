@@ -6,7 +6,7 @@ Numbers assume a class of **12 students** (the most safeguarding allows) in **te
 ## Every week
 | Item | How many | Notes |
 |---|---|---|
-| Robot buggy, with its micro:bit plugged in | 1 per team + 1 spare + 1 demo (8) | The front-runner is DFRobot's Maqueen Plus V2 (see [BOM.md](BOM.md)): line sensors, an ultrasonic (sonar) sensor and lights built in, and sockets for a camera and more sensors. The demo one is the teacher's, for showing each week's quick win. |
+| Robot buggy, with its micro:bit plugged in | 1 per team + 1 spare + 1 demo (8) | The front-runner is DFRobot's Maqueen Plus V2 (see [BOM.md](BOM.md)): line sensors, an ultrasonic (sonar) sensor and lights built in, and sockets for a camera and more sensors. The demo one is the teacher's, for showing each week's Start here step. |
 | BBC micro:bit **V2** | 1 per robot (8), plus 1 per team as a remote (6) | From the cupboard: 14 after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)). The remote one is for radio control and robots talking to each other. |
 | Micro-USB **data** cables | 1 per team + spares | To download to the robot's micro:bit (it stays plugged into the robot). |
 | Rechargeable AA batteries | 4 per robot, plus a full spare set per robot | Flat batteries end a class. Charged the day before, by a grown-up. |

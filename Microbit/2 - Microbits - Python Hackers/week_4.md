@@ -12,7 +12,7 @@ Last week you hacked remote controls. Now you're **white-hat hackers** for real:
 
 **The one rule of lock picking, and of hacking:** only ever pick a lock you own, or one the owner has said you can. Computers are the same: only ever try to break into your own, or one you've been asked to test. Breaking into anyone else's is a crime, even "just to see".
 
-### Quick win: a safe
+### Start here: a safe
 No wiring: the micro:bit's own buttons are the keypad. The secret code is four presses of **A** and **B**:
 
 ```python

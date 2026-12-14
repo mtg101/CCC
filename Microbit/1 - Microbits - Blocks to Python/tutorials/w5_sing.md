@@ -1,0 +1,21 @@
+# Week 5 · micro:bits: Blocks to Python
+## Make it sing
+Tunes are text in MicroPython: a list of notes, where `"C4:4"` is the note C, held for 4 beats. Editor: https://python.microbit.org/
+
+```python
+from microbit import *
+import music
+
+music.play(music.NYAN)
+music.play(["C4:4", "D4", "E4", "C4", "C4", "D4", "E4", "C4"])
+```
+
+### Change it
+- Write a tune you know as a list.
+- Try `music.BIRTHDAY`, `music.ENTERTAINER` and the others in the **Reference** tab.
+- **Challenge:** it can sing words too: `speech.sing("#115DOWWWW")` (with `import speech`). The number after the `#` is the pitch (smaller is higher).
+- The light strip clipped on? Sound upsets it: use `music.play(music.NYAN, pin=None)`.
+
+---
+
+Back to [Week 5's page](../week_5.md).

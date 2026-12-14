@@ -1,0 +1,41 @@
+# Week 4 · micro:bits: Blocks to Python
+## Loops and lists
+Both of you in **Python** now: one types, the other checks every line, then swap. MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
+
+Python really wins when you do the same thing lots of times. A **loop** does it for you.
+
+### A loop
+Start a **New Project** in Python and type this:
+
+```python
+for x in range(5):
+    led.plot(x, 2)
+    basic.pause(200)
+```
+
+**What it means:** `range(5)` is the numbers 0, 1, 2, 3, 4 (five numbers, starting at 0 again!). The loop runs the pushed-in lines once for each, with `x` being that number. `led.plot(x, 2)` lights the LED `x` along and `2` down: so it lights the middle row, one LED at a time.
+
+Flip to Blocks to see it.
+
+### A loop through a list
+Now loop through a **list**: a tune as a list of notes (262 is middle C):
+
+```python
+notes = [262, 294, 330, 349, 392, 440, 494, 523]
+
+def on_button_pressed_a():
+    for note in notes:
+        music.play_tone(note, 300)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+```
+
+`for note in notes:` takes each thing in the list, in order, and calls it `note` while the pushed-in lines run.
+
+### Change it
+- Write your own tune by changing the numbers (higher numbers are higher notes).
+- Light up **every** LED with a loop inside a loop. Hint: `for y in range(5):`, and inside it (pushed in further) `for x in range(5):`, and inside *that* `led.plot(x, y)`.
+- Make a list of pictures, `pictures = [IconNames.HEART, IconNames.HAPPY, IconNames.DUCK]`, and loop through it for an animation: `for picture in pictures:`, and pushed in under it, `basic.show_icon(picture)`.
+
+---
+
+Done? Go back to the tab with [Week 4's page](../week_4.md) for the next one: [find the bugs, with the debugger](w4_debugger.md).

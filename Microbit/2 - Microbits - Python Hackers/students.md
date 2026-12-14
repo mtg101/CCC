@@ -5,7 +5,7 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 - Quick top link: https://github.com/mtg101/CCC
 
 ## How every class works
-1. **Quick win:** build this week's first circuit and type its code as soon as you sit down. It's on this week's page.
+1. **Start here:** build this week's first circuit and type its code as soon as you sit down. It's on this week's page.
 2. **Work down the page:** each step builds on the last. Easier things are at the top.
 3. **Change it:** when it works, change the *code* to make it do something different. Then try the challenges: there are more than anyone can finish, getting harder as you go down.
 4. **Try it in the simulator** on the left of MakeCode first, then **Download** to your micro:bit.

@@ -72,7 +72,7 @@ Changing a variable inside a Python `def`? Put `global score` as the first line 
 ---
 
 # MicroPython (Weeks 5 and 6, python.microbit.org)
-Same ideas, different names. Always start with `from microbit import *`.
+Same ideas, different names. Always start with `from microbit import *`. And there are no events ("on button pressed"): your program is a `while True:` loop that keeps checking, with an `if` for each thing it reacts to. Week 5's [What's different from MakeCode](tutorials/w5_whats_different.md) shows the same program both ways.
 
 | What | MakeCode Python | MicroPython |
 |---|---|---|

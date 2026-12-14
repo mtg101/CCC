@@ -33,7 +33,7 @@ You build them on a **breadboard**. A breadboard is for **prototyping**: trying 
 - The **resistor** stops too much electricity going through the LED. It can go either way round.
 - LED not lighting? Flip it round before you change anything else!
 
-### Quick win: blink an LED, in Python
+### Start here: blink an LED, in Python
 ![Wiring diagram: the micro:bit plugged into the Kitronik breakout. A jumper wire from pin 0 to j3, next to the red LED's long leg in h3, and one from 0V to the minus line. A resistor goes from i4 up to the minus line.](diagrams/one_led.png)
 
 1. **Build:** the red LED's long leg in **h3**, short leg in **h4**. A resistor from **i4** up to the **− line**. Jumper wires: pin **0** → **j3**, and **0V** → the **− line**.
@@ -105,7 +105,7 @@ basic.forever(on_forever)
 ### Circuit or code? Finding the problem
 When something doesn't work, there are two places the bug can be: the **circuit** or the **code**. Find out which before you change anything, or you might "fix" the bit that was right.
 1. **Is the code right? Use the simulator.** It draws the micro:bit's pins, and lights up each one your code switches on. Pin lights up in the simulator but your LED doesn't? The code's fine: it's the circuit.
-2. **Is the circuit right? Use code you know works.** Go back to the quick win's blink program, change `P0` to the pin of the LED that won't light, and download it. It blinks? The circuit's fine: it's your code. Still dark? It's the circuit: flip the LED, then check every leg and wire against the diagram, hole by hole.
+2. **Is the circuit right? Use code you know works.** Go back to the Start here step's blink program, change `P0` to the pin of the LED that won't light, and download it. It blinks? The circuit's fine: it's your code. Still dark? It's the circuit: flip the LED, then check every leg and wire against the diagram, hole by hole.
 3. **What does the micro:bit see?** For the button, add this line inside `on_forever`:
 
    ```python

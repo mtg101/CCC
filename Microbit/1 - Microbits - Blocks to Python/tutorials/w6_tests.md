@@ -1,0 +1,38 @@
+# Week 6 · micro:bits: Blocks to Python
+## Tests that check your code for you
+Here's a problem real programmers have all the time. You fix a bug, then later you change something else... and the old bug comes back, without you noticing. The answer is **automated tests**: little bits of code whose only job is to check your other code. Every time you run them, they check everything, in a blink. If you break something, a test tells you straight away. Editor: https://python.microbit.org/
+
+### Put the maths in a function
+Try it on your [detector](w6_detector.md)'s level maths. First, put the maths in a function of its own, so it can be tested on its own:
+
+```python
+def level_for(strength):
+    level = (strength + 100) // 6
+    return min(9, max(0, level))
+```
+
+(In your detector, use `level = level_for(strength)` in place of the two `level =` lines.)
+
+### Write down what you expect
+Then, at the top of the program, just after the function, write down what you **expect** it to give, as tests:
+
+```python
+assert level_for(-100) == 0    # far away: 0
+assert level_for(-46) == 9     # right next to it: 9
+assert level_for(-200) == 0    # never less than 0
+assert level_for(-30) == 9     # never more than 9
+print("All tests passed")
+```
+
+`assert` means "this **must** be true". If it is, nothing happens, and the program carries on. If it isn't, the program stops with an `AssertionError`, and the line number tells you which test failed.
+
+### Try it
+- **Break it on purpose:** change the `9` in `min(9, ...)` to `8`, and send it. Which test catches it? Put it back.
+- **Add a test of your own:** what should `level_for(-73)` be? Work it out on paper first, then add a test.
+- **Changing the numbers on purpose** (to make 9 mean "closer")? Then change the tests to match: the tests are where you write down what you *want* the code to do.
+
+Big programs, like games and apps, have thousands of tests, run by a computer every time anyone changes anything. Want to know more? Khan Academy has two short videos (watch them at home): [Unit testing](https://www.youtube.com/watch?v=3OmfTIf-SOU) and [Debugging with test cases](https://www.youtube.com/watch?v=eNmRjbVIZ0s).
+
+---
+
+Back to [Week 6's page](../week_6.md).

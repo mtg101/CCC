@@ -11,14 +11,16 @@ A 6-week course. Students make a tiny real computer do what they tell it: its li
 | 2 | [**Radio and Clips**](https://mtg101.github.io/CCC/mb-btp-2) ([Markdown](week_2.md)) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
 | 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | What a typed language is. Flip Week 1's dice to Python, read it line by line against the blocks, then type your first program | On your own |
 | 4 | [**Why Type? Blocks vs Python**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
-| 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk and sing, the light strip with your own function, your own techno track | On your own |
+| 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk, a loop instead of events, finding bugs with `print`, the light strip with your own function | On your own |
 | 6 | [**Radio Treasure Hunt**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | Hide a beacon, and find the other pair's with a detector you write in Python: radio signal strength, levels and averages | **Pairs** |
 
 Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 
+Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (the core), and **More** for anyone who finishes. Each step links to its own tutorial page, as Week 1 links to MakeCode's: ours are in [tutorials/](tutorials/), named by week (`w3_bug_hunt.md`).
+
 ## Links
 
-- **Assistant's guide** (how each class runs, helping in class, downloading, before the course, week by week): [assistant_guide.md](assistant_guide.md)
+- **Assistant's guide** (how each class runs, helping in class, downloading, before the course, a card for each week): [assistant_guide.md](assistant_guide.md)
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £125 in all, ordered 13 December 2026**, plus about £4 of fruit each time it runs

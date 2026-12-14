@@ -7,8 +7,8 @@ Make a tiny real computer do what you tell it! Start with blocks, and finish wri
 - Quick top link: https://github.com/mtg101/CCC
 
 ## How every class works
-1. **Quick win:** do this week's quick win as soon as you sit down. It takes 5 minutes.
-2. **Work down the page:** easier things are at the top. Pick what looks fun.
+1. **Start here:** do this week's **Start here** step as soon as you sit down. It takes 5 minutes.
+2. **Today:** work through this week's **Today** list. Each one opens its own page in a new tab: your week's page stays open in the tab behind it. Finished? Pick anything from **More**.
 3. **Change it:** when something works, change the *code* to make it do something different. Then try the next one!
 4. **Try it in the simulator** first, then **Download** to your micro:bit.
 

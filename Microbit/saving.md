@@ -27,5 +27,5 @@ The whole song is packed inside the link: nothing is uploaded or stored anywhere
 
 ## The micro:bit Python editor (python.microbit.org)
 It has no share links. Your code stays in that laptop's browser, and **Save** downloads a file to the laptop. To keep it:
-- Each week's page has all its code on it, so you can type it in again at home.
+- Each week's page, and the tutorial pages it links to, have all the code on them, so you can type it in again at home.
 - Your own changes: copy them onto paper before you go.

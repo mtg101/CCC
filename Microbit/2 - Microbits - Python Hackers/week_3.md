@@ -12,7 +12,7 @@ A TV remote talks to the TV with flashes of **infrared** light: a colour too red
 
 **The rule:** only ever control your own gadgets, and your partner's if they say yes. Never the classroom's TV or projector, or anyone else's at home.
 
-### Quick win: read the remote
+### Start here: read the remote
 1. **Build:** take the buttons out, and leave the screen in **f24** to **f27**. Lots of parts need power now, and the breakout has only one 3V pin, so power goes along the lines: **3V** → the top **+ line**, **0V** → the top **− line**. Then the screen takes its power from the lines: the **+ line** → **j25** (VCC), and **j24** (GND) → the **− line**. Pins **19** → **j26** and **20** → **j27**, as before.
 
    ![Step 1 of 3: 3V to the top plus line, 0V to the top minus line. The screen stays in f24 to f27: the plus line to j25, j24 to the minus line, pin 19 to j26 and pin 20 to j27.](diagrams/ir_oled_step1.png)

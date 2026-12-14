@@ -10,7 +10,7 @@ A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20
 Weeks 1 to 3 build circuits, a screen, and a micro:bit that hacks remote controls. Weeks 4 to 6 are how alarms, locks, radios, codes and websites get hacked, and how to stop it.
 
 ## The six weeks
-| Week | Handout (web page) | Quick win | Then | New Python ideas |
+| Week | Handout (web page) | Start here | Then | New Python ideas |
 |---|---|---|---|---|
 | 1 | [**Lights, Buttons and Knobs**](https://mtg101.github.io/CCC/mb-hack-1) ([Markdown](week_1.md)) | Blink an LED in Python | Traffic lights with a function, a crossing button, then a knob mixing colours on an RGB LED | Pins in Python, `def` with inputs, `if`, 0 to 1023; debugging: circuit or code? |
 | 2 | [**A Screen of Your Own**](https://mtg101.github.io/CCC/mb-hack-2) ([Markdown](week_2.md)) | "Hello!" on the screen | Words and numbers, a distance sensor (a parking sensor), a four-button game controller, an Etch-a-Sketch, tilt to draw | Strings and `str()`, a function that returns, `global`, x and y |

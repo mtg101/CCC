@@ -14,7 +14,7 @@ Car key fobs, garage doors, wireless doorbells and contactless cards all send ra
 
 **The rule:** only spy on, and break into, **your own team's** door. Spying on other people's messages without permission is against the law.
 
-### Quick win: a message on their screen
+### Start here: a message on their screen
 ![Wiring diagram: the micro:bit in the Kitronik breakout. 0V to j24 (the screen's GND), 3V to j25 (VCC), pin 19 to j26 (SCL) and pin 20 to j27 (SDA). The screen's pins are in f24 to f27, with the screen lying over the bottom half of the breadboard.](diagrams/oled.png)
 
 1. **Build:** just the screen, like Week 2.
@@ -256,7 +256,7 @@ Both press **A**. Each micro:bit shows a number: **the same number on both**, th
 - **Put it together:** use the key as your Caesar shift (More to try). Now Alice and Bob never said the key out loud.
 
 ### Spot the phish
-The quick win showed it: a message can say it's from anyone. Crooks do it with emails, texts and game chats, pretending to be a bank, a delivery company or someone you know, to trick you into clicking a link, giving away a password, or sending money. That's called **phishing** (like fishing: they're hoping you'll bite).
+The Start here step showed it: a message can say it's from anyone. Crooks do it with emails, texts and game chats, pretending to be a bank, a delivery company or someone you know, to trick you into clicking a link, giving away a password, or sending money. That's called **phishing** (like fishing: they're hoping you'll bite).
 
 Which of these are phishing, and how can you tell? (The companies are made up.)
 1. **ParcelZoom:** "We couldn't deliver your parcel. Pay £1.45 within 24 hours to rebook: parcelzoom-redeliver.biz"

@@ -1,0 +1,50 @@
+# Week 4 · micro:bits: Blocks to Python
+## Two races
+**Swap** who does Blocks and who does Python from the [8-ball](w4_magic_8ball.md). Time yourselves if you like. MakeCode: https://makecode.microbit.org/
+
+### Race 1: make everything twice as fast
+1. The **Python** partner: start a **New Project**, switch to **Python**, and **copy** this in (copying is fine for this one): pictures one after another, with lots of **pause**s.
+2. The **Blocks** partner does the same on their laptop, then flips it to **Blocks**. Now you both have the same program, one as Blocks and one as Python.
+3. **Race:** make every pause twice as quick (500 becomes 250).
+   - **Blocks:** find every **pause** block and change it.
+   - **Python:** press **Ctrl+H** (find and replace). Find `500`, replace with `250`, and click **Replace all** (the last button on the replace line).
+
+```python
+def on_button_pressed_a():
+    basic.show_icon(IconNames.HEART)
+    basic.pause(500)
+    basic.show_icon(IconNames.SMALL_HEART)
+    basic.pause(500)
+    basic.show_icon(IconNames.HAPPY)
+    basic.pause(500)
+    basic.show_icon(IconNames.SURPRISED)
+    basic.pause(500)
+    basic.show_icon(IconNames.DIAMOND)
+    basic.pause(500)
+    basic.show_icon(IconNames.SMALL_DIAMOND)
+    basic.pause(500)
+    basic.show_icon(IconNames.HEART)
+    basic.pause(500)
+    basic.clear_screen()
+input.on_button_pressed(Button.A, on_button_pressed_a)
+```
+
+Now look at the whole program in **Blocks**, then **Python**. Which one fits on the screen?
+
+### Race 2: the 7 times table
+Show 7, 14, 21... all the way to 84 (7 × 12), one after another, when you press A. **Swap** again.
+- **Blocks:** you could use 12 **show number** blocks, or find a loop that does it.
+- **Python:**
+
+```python
+def on_button_pressed_a():
+    for n in range(1, 13):
+        basic.show_number(7 * n)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+```
+
+`range(1, 13)` is the numbers from 1 up to 12 (it stops just *before* 13). Now change it to the 9 times table. Which was quicker to change?
+
+---
+
+Done? Go back to the tab with [Week 4's page](../week_4.md) for the next one: [loops and lists](w4_loops_and_lists.md).

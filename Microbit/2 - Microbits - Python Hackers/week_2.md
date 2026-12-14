@@ -10,7 +10,7 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 
 The micro:bit's screen is 25 lights. Today you add a real screen, 128 dots across and 64 down, a **distance sensor** that measures with sound, and a **game controller** built out of buttons: then you draw, and make games.
 
-### Quick win: say hello
+### Start here: say hello
 An assistant has already fitted pins 19 and 20 on your breakout: the screen needs those two.
 
 ![Wiring diagram: the micro:bit in the Kitronik breakout. 0V to j24 (the screen's GND), 3V to j25 (VCC), pin 19 to j26 (SCL) and pin 20 to j27 (SDA). The screen's pins are in f24 to f27, with the screen lying over the bottom half of the breadboard.](diagrams/oled.png)

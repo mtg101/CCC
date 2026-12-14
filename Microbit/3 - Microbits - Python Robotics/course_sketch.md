@@ -11,13 +11,13 @@ Each week adds one new way to sense or act, and one new way to think. Students a
 
 ## How it would run
 - **Teams of 2 or 3 per robot**, not one each: robots cost too much, and robots are better in teams anyway (one drives the code, one watches the robot, one keeps the test table). Swap jobs each step.
-- **The same class shape as the other micro:bit courses:** a quick win in the first 5 minutes (the robot does *something*), then down the page, then challenges and more to try. Fast teams never run out.
+- **The same class shape as the other micro:bit courses:** a Start here step in the first 5 minutes (the robot does *something*), then down the page, then challenges and more to try. Fast teams never run out.
 - **A floor area per team,** taped out, so robots don't crash into each other. **Teams draw their own maps** on big paper (roads in black tape, buildings and signs in pen): cheaper than printed mats, and much more fun. Plus one shared big map for missions.
 - **Debugging is physical now:** "is it the code, the robot, or the floor?" A robot that turns 85° instead of 90° isn't a bug in your code: it's the real world. Measuring and adjusting (calibrating) is part of every week.
 - **Test tables** from Python Hackers carry on: write down what the robot should do, run every row after every change.
 
 ## Two ways to run it
-**A. Structured:** the six weeks below, one handout a week, like the other micro:bit courses. Everyone does the same quick win, then works down the page at their own speed.
+**A. Structured:** the six weeks below, one handout a week, like the other micro:bit courses. Everyone does the same Start here step, then works down the page at their own speed.
 
 **B. Gatchaman teams:** the [Science Ninja Team Gatchaman](../../Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) way. Robots suit it well: they're naturally a team thing, open-ended, and full of "how do we make it do *that*?" problems.
 - **Weeks 1 and 2 together:** everyone does *Make it move* and *Don't crash*, so every team knows how to drive and sense.
@@ -30,7 +30,7 @@ Each week adds one new way to sense or act, and one new way to think. Students a
 A mix works too: structured for most of the class, and a Gatchaman team for the students who've raced ahead or want to build their own thing.
 
 ## The six weeks (a sketch)
-| Week | Title | Sense / think / act | Quick win | Main idea | Real-world link |
+| Week | Title | Sense / think / act | Start here | Main idea | Real-world link |
 |---|---|---|---|---|---|
 | 1 | **Make it move** | Act | Drive forward 1 second, then stop | Functions for moves (`forward(cm)`, `turn(degrees)`), then a square, a dance. Calibrating: why the square isn't square | Factory robots, delivery robots |
 | 2 | **Don't crash** | Sense distance, `if` | Stop before the wall | The sense, think, act loop. A robot pet that follows your hand, or runs away from it. Bumpers | Parking sensors, robot vacuums |
