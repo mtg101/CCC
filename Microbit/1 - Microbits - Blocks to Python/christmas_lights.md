@@ -39,7 +39,7 @@ If the micro:bit keeps restarting, or acts strangely when the lights come on, th
    - **set strip to NeoPixel at pin P0 with 8 leds as RGB (GRB format)**
    - **strip set brightness 40**
    - **strip show color red**
-3. Look at the simulator: you should see a red strip. Download it. Red lights? You've done the hard bit!
+3. Look at the simulator: you should see a red strip. [Download it](../connecting.md). Red lights? You've done the hard bit!
 
 If the colours come out wrong (red shows as green), your strip uses a different colour order. Try the other formats in the dropdown.
 

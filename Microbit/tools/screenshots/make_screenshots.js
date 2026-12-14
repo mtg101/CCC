@@ -6,7 +6,9 @@
 //                               node Microbit/tools/screenshots/make_screenshots.js btp3-dice  (names starting with...)
 //
 // It uses the Microsoft Edge that's already on the PC (or Chrome), headless: no window opens. GIFs need ffmpeg.
-// Each picture is listed in SHOTS below: where it goes, and what to do in the editor to get it.
+// Each picture is listed below: where it goes, and what to do in the editor to get it. SHOTS are the editor
+// screenshots; SIM_SHOTS (MakeCode) and PY_SHOTS (python.microbit.org) are "what you'll make": the finished
+// program running in the simulator, cropped to the micro:bit (radio programs: both boards, side by side).
 // Never edit the pictures by hand: change the list and rerun.
 
 const path = require("path");
@@ -88,6 +90,62 @@ class MakeCode {
     await this.page.keyboard.press("Control+A");
     await this.page.keyboard.press("Delete");
     await sleep(500);
+  }
+
+  // ---- The simulator: run the program, press its buttons, and crop to the micro:bit(s) ----
+
+  async startSim() {
+    await this.page.locator(".simtoolbar .play-button").filter({ visible: true }).first().click();
+    await sleep(3500);
+  }
+
+  // One frame per simulated micro:bit (a radio program gets two), top to bottom.
+  simFrames() { return this.page.frames().filter((f) => f.url().includes("---simulator")); }
+
+  async press(button = "A", board = 0) {
+    const b = this.simFrames()[board].locator(".sim-button-outer").nth({ A: 0, B: 1, AB: 2 }[button]);
+    await b.dispatchEvent("pointerdown");
+    await sleep(150);
+    await b.dispatchEvent("pointerup");
+  }
+
+  async shake(board = 0) {
+    await this.simFrames()[board].locator(".sim-shake").first().dispatchEvent("click");
+  }
+
+  // Around every simulated micro:bit, as one box.
+  async boardsRect(pad = 8) {
+    const boxes = [];
+    // With parts on the pins (a light strip), the whole picture: board and parts.
+    for (const f of this.simFrames()) {
+      if (!this.withParts) { boxes.push(await f.locator(".sim-board").first().boundingBox()); continue; }
+      const all = [];
+      for (const s of await f.locator("svg").all()) { const b = await s.boundingBox(); if (b && b.width > 60) all.push(b); }
+      // As wide as the board (the parts hang below it), as tall as everything.
+      const board = await f.locator(".sim-board").first().boundingBox();
+      const y = Math.min(...all.map((b) => b.y));
+      boxes.push({ x: board.x, y, width: board.width, height: Math.max(...all.map((b) => b.y + b.height)) - y });
+    }
+    // Several boards: each one on its own (sideBySide scrolls to each, as a parts can push one off the screen).
+    if (boxes.length > 1 && !this.oneBox) return this.simFrames().map((f) => f.locator(".sim-board").first());
+    const x = Math.min(...boxes.map((b) => b.x)), y = Math.min(...boxes.map((b) => b.y));
+    const r = Math.max(...boxes.map((b) => b.x + b.width)), btm = Math.max(...boxes.map((b) => b.y + b.height));
+    return grow({ x, y, width: r - x, height: btm - y }, pad);
+  }
+
+  // An extension, the way a student adds one: Extensions, search, pick it.
+  async addExtension(name) {
+    const p = this.page;
+    await p.getByText("Extensions", { exact: true }).filter({ visible: true }).first().click({ force: true });
+    const search = p.locator("input[placeholder*='Search']").filter({ visible: true }).last();
+    await search.waitFor({ timeout: 60000 });
+    await search.fill(name);
+    await search.press("Enter");
+    await sleep(4000);
+    const title = p.getByText(name, { exact: true }).filter({ visible: true }).first();
+    const box = await title.boundingBox();
+    await p.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    await sleep(6000);
   }
 
   async blocksRect(pad = 16) {
@@ -492,6 +550,268 @@ const SHOTS = [
   },
 ];
 
+// ---------- "What you'll make" in MicroPython: python.microbit.org's simulator ----------
+
+function pySim(name, file, code, act, opts = {}) {
+  const box = async (ed) => {
+    const b = await ed.page.frameLocator("iframe").first().locator("svg").first().boundingBox();
+    return grow(b, 6);
+  };
+  const prepare = async (ed) => {
+    await ed.open();
+    await ed.setCode(code);
+    await ed.startSimulator();
+    await sleep(2500);
+  };
+  if (opts.gif) {
+    return { name, out: [BTP, file], gif: true, editor: "python", setup: prepare,
+      async run(ed) { const b = await box(ed); if (act) await act(ed); else await sleep(opts.gif); return b; } };
+  }
+  return { name, out: [BTP, file], editor: "python",
+    async run(ed) { await prepare(ed); if (act) await act(ed); return opts.clip || box(ed); } };
+}
+
+const PY_SHOTS = [
+  pySim("btp5-heart", "images/week_5/button_heart.png", `from microbit import *
+
+while True:
+    if button_a.was_pressed():
+        display.show(Image.HEART)
+    sleep(100)
+`, async (ed) => {
+    const a = ed.page.frameLocator("iframe").first().locator('[aria-label="Button A"]');
+    await a.focus();
+    await ed.page.keyboard.down("Space"); await sleep(200); await ed.page.keyboard.up("Space");
+    await sleep(800);
+  }),
+  pySim("btp5-8ball", "images/week_5/8ball.png", EIGHT_BALL, async (ed) => {
+    await ed.page.getByRole("button", { name: "Send gesture" }).click();
+    await sleep(400);
+  }),
+  pySim("btp6-tests", "images/week_6/tests.png", `from microbit import *
+
+def level_for(strength):
+    level = (strength + 100) // 6
+    return min(9, max(0, level))
+
+assert level_for(-100) == 0    # far away: 0
+assert level_for(-46) == 9     # right next to it: 9
+assert level_for(-200) == 0    # never less than 0
+assert level_for(-30) == 9     # never more than 9
+print("All tests passed")
+
+while True:  # not in the tutorial: keeps the program running, so the serial still shows the message
+    sleep(1000)
+`, async (ed) => {
+    await ed.page.getByRole("button", { name: "Show serial" }).click();
+    await sleep(1500);
+  }, { clip: { x: 920, y: 0, width: 360, height: 540 } }),
+];
+
+// ---------- "What you'll make": the finished programs, running in the simulator ----------
+
+const SIM = {
+  heart: `basic.show_icon(IconNames.HEART)
+`,
+  chat: `radio.set_group(1)
+def on_button_pressed_a():
+    radio.send_string("hi")
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_received_string(receivedString):
+    basic.show_string(receivedString)
+radio.on_received_string(on_received_string)
+`,
+  morse: `radio.set_group(1)
+def on_button_pressed_b():
+    radio.send_number(2)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+def on_received_number(receivedNumber):
+    if receivedNumber == 2:
+        basic.show_leds("""
+            . . . . .
+            . . . . .
+            # # # # #
+            . . . . .
+            . . . . .
+            """)
+radio.on_received_number(on_received_number)
+`,
+  pet: `pet = "Biscuit"
+food = 3
+def on_button_pressed_a():
+    global food
+    food = food + 1
+    basic.show_number(food)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+`,
+  rocket: `basic.show_leds("""
+    . . # . .
+    . # # # .
+    . # # # .
+    # # # # #
+    # . # . #
+    """)
+`,
+  loop: `for x in range(5):
+    led.plot(x, 2)
+    basic.pause(400)
+`,
+  stick: `def on_forever():
+    basic.show_leds("""
+        . . # . .
+        # # # # #
+        . . # . .
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        # . # . .
+        . # # # #
+        . . # . .
+        . # . # .
+        # . . . #
+        """)
+basic.forever(on_forever)
+`,
+  edge: `def on_forever():
+    for x in range(5):
+        led.plot(x, 0)
+        basic.pause(80)
+        led.unplot(x, 0)
+    for y in range(5):
+        led.plot(4, y)
+        basic.pause(80)
+        led.unplot(4, y)
+    for x2 in range(4, -1, -1):
+        led.plot(x2, 4)
+        basic.pause(80)
+        led.unplot(x2, 4)
+    for y2 in range(4, -1, -1):
+        led.plot(0, y2)
+        basic.pause(80)
+        led.unplot(0, y2)
+basic.forever(on_forever)
+`,
+  rainbow: `strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)
+strip.set_brightness(40)
+strip.show_rainbow(1, 360)
+def on_forever():
+    strip.rotate(1)
+    strip.show()
+    basic.pause(100)
+basic.forever(on_forever)
+`,
+  list: `answers = ["Yes", "No", "Maybe"]
+def on_forever():
+    basic.show_string(answers[1])
+    basic.pause(500)
+basic.forever(on_forever)
+`,
+  replace: `def on_button_pressed_a():
+    basic.show_icon(IconNames.HEART)
+    basic.pause(500)
+    basic.show_icon(IconNames.SMALL_HEART)
+    basic.pause(500)
+    basic.show_icon(IconNames.HAPPY)
+    basic.pause(500)
+    basic.show_icon(IconNames.SURPRISED)
+    basic.pause(500)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+`,
+  eight_ball: `answers = ["Yes", "No", "Maybe", "Ask again", "Definitely"]
+def on_gesture_shake():
+    basic.show_string(answers[randint(0, 4)])
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+`,
+  debug: `def on_gesture_shake():
+    roll = randint(0, 5)
+    basic.show_number(roll)
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+`,
+};
+
+// A MakeCode program, running in the simulator: then act(mc) (press a button...), and crop to the micro:bit(s).
+function simShot(name, file, code, act, opts = {}) {
+  const prepare = async (mc) => {
+    mc.withParts = !!opts.withParts;
+    mc.oneBox = !!opts.gif; // a GIF is one crop of the video: all the boards in one box
+    await mc.newProject("python");
+    if (opts.extension) await mc.addExtension(opts.extension);
+    await mc.setPython(code);
+    await sleep(2500);
+    await mc.startSim();
+    if (opts.warmup) await opts.warmup(mc); // before the recording starts (a radio's second board only appears once it's used)
+  };
+  if (opts.gif) {
+    return { name, out: [BTP, file], gif: true, setup: prepare, view: opts.view,
+      async run(mc) { const box = await mc.boardsRect(); if (act) await act(mc); else await sleep(opts.gif); return box; } };
+  }
+  return { name, out: [BTP, file],
+    async run(mc) { await prepare(mc); if (act) await act(mc); return mc.boardsRect(); } };
+}
+
+const SIM_SHOTS = [
+  simShot("btp1-heart", "images/week_1/heart.png", SIM.heart),
+  simShot("btp1-dice", "images/week_1/dice.gif", DICE, async (mc) => {
+    for (let i = 0; i < 4; i++) { await mc.shake(); await sleep(1300); }
+  }, { gif: true }),
+  simShot("btp1-chat", "images/week_1/chat.gif", SIM.chat, async (mc) => { await sleep(500); await mc.press("A", 0); await sleep(3000); },
+    { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => { await mc.press("A", 0); await sleep(3500); } }),
+  simShot("btp2-rainbow", "images/week_2/rainbow.gif", SIM.rainbow, () => sleep(4000), { gif: 4000, extension: "neopixel", withParts: true }),
+  simShot("btp2-morse", "images/week_2/morse.png", SIM.morse, async (mc) => { await mc.press("B", 0); await sleep(800); }),
+  simShot("btp3-pet", "images/week_3/pet.png", SIM.pet, async (mc) => { await mc.press("A"); await sleep(900); }),
+  simShot("btp3-rocket", "images/week_3/rocket.png", SIM.rocket, () => sleep(800)),
+  simShot("btp4-list", "images/week_4/list.gif", SIM.list, () => sleep(3500), { gif: 3500 }),
+  simShot("btp4-loop", "images/week_4/loop.gif", SIM.loop, async (mc) => {
+    await mc.page.locator(".simtoolbar .restart-button").filter({ visible: true }).first().click(); await sleep(3500);
+  }, { gif: true }),
+  simShot("btp4-stick", "images/week_4/stick_person.gif", SIM.stick, () => sleep(3000), { gif: 3000 }),
+  simShot("btp4-edge", "images/week_4/edge_runner.gif", SIM.edge, () => sleep(2500), { gif: 2500 }),
+  {
+    name: "btp4-8ball-blocks", out: [BTP, "images/week_4/8ball_blocks.png"],
+    async run(mc) {
+      await mc.newProject("python");
+      await mc.setPython(SIM.eight_ball);
+      await mc.toBlocks();
+      return mc.blocksRect();
+    },
+  },
+  {
+    name: "btp4-replace", out: [BTP, "images/week_4/find_replace.png"],
+    async run(mc) {
+      await mc.newProject("python");
+      await mc.setPython(SIM.replace);
+      await mc.page.keyboard.press("Control+Home");
+      await mc.page.keyboard.press("Control+H");
+      await sleep(1000);
+      await mc.page.keyboard.type("500", { delay: 80 });
+      await mc.page.keyboard.press("Tab");
+      await mc.page.keyboard.type("250", { delay: 80 });
+      await sleep(1500);
+      return mc.codeRect(12, 700);
+    },
+  },
+  {
+    name: "btp4-debugger", out: [BTP, "images/week_4/debugger.png"],
+    async run(mc) {
+      const p = mc.page;
+      await mc.newProject("python");
+      await mc.setPython(SIM.debug);
+      await sleep(2500);
+      await p.locator(".simtoolbar .debug-button").filter({ visible: true }).first().click();
+      await sleep(5000);
+      // A breakpoint on the show_number line: click just left of its line number.
+      const line = p.locator(".monaco-editor .line-numbers").filter({ hasText: /^3$/ }).first();
+      const b = await line.boundingBox();
+      await p.mouse.click(b.x - 6, b.y + b.height / 2);
+      await sleep(1500);
+      await mc.simFrames()[0].getByText("SHAKE", { exact: true }).first().click({ force: true });
+      await sleep(4000);
+      return { x: 0, y: 64, width: 1280, height: 520 };
+    },
+  },
+];
+
 function indent(t) { return t.split("\n").map((l) => "    | " + l).join("\n"); }
 
 // ---------- Running them ----------
@@ -503,12 +823,31 @@ async function launch() {
   throw new Error("No Edge, Chrome or Playwright Chromium found");
 }
 
+// Several boxes (two simulated micro:bits), each shot on its own, then put side by side with a gap.
+async function sideBySide(page, clips, file) {
+  const parts = [];
+  for (const [i, clip] of clips.entries()) {
+    parts.push(path.join(__dirname, `_part${i}.png`));
+    if (clip.screenshot) await clip.screenshot({ path: parts[i] });
+    else await page.screenshot({ path: parts[i], clip });
+  }
+  const inputs = parts.flatMap((f) => ["-i", f]);
+  // A white edge round each board (16 = 8 px at 2x), and a gap between them.
+  // Every piece as tall as the tallest (a board can come out a pixel or two short).
+  const h = Math.max(...parts.map((f) => Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "stream=height", "-of", "csv=p=0", f]).toString().trim())));
+  const padded = parts.map((_, i) => `[${i}]pad=iw+32:${h + 32}:16:16:color=white,pad=iw+${i < parts.length - 1 ? 60 : 0}:ih:0:0:color=white[p${i}]`).join(";");
+  const stack = parts.map((_, i) => `[p${i}]`).join("") + `hstack=inputs=${parts.length}`;
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...inputs, "-filter_complex", `${padded};${stack}`, file]);
+  for (const f of parts) fs.rmSync(f, { force: true });
+}
+
 async function png(browser, shot, file) {
   const ctx = await browser.newContext({ viewport: VIEW, deviceScaleFactor: 2, permissions: ["clipboard-read", "clipboard-write"] });
   const page = await ctx.newPage();
   try {
     const clip = await shot.run(shot.editor === "python" ? new PythonEditor(page) : new MakeCode(page));
-    await page.screenshot({ path: file, clip });
+    if (Array.isArray(clip)) await sideBySide(page, clip, file);
+    else await page.screenshot({ path: file, clip });
   } catch (e) {
     await page.screenshot({ path: path.join(__dirname, "_failed.png") }).catch(() => {});
     throw e;
@@ -519,8 +858,8 @@ async function gif(browser, shot, file) {
   const videoDir = path.join(__dirname, "_video");
   fs.rmSync(videoDir, { recursive: true, force: true });
   const ctx = await browser.newContext({
-    viewport: VIEW, deviceScaleFactor: 1, permissions: ["clipboard-read", "clipboard-write"],
-    recordVideo: { dir: videoDir, size: VIEW },
+    viewport: shot.view || VIEW, deviceScaleFactor: 1, permissions: ["clipboard-read", "clipboard-write"],
+    recordVideo: { dir: videoDir, size: shot.view || VIEW },
   });
   const page = await ctx.newPage();
   const t0 = Date.now();
@@ -530,6 +869,9 @@ async function gif(browser, shot, file) {
     await shot.setup(mc);
     start = (Date.now() - t0) / 1000;
     clip = await shot.run(mc);
+  } catch (e) {
+    await page.screenshot({ path: path.join(__dirname, "_failed.png") }).catch(() => {});
+    throw e;
   } finally { await ctx.close(); }
   const video = await page.video().path();
   const c = `${Math.round(clip.width)}:${Math.round(clip.height)}:${Math.round(clip.x)}:${Math.round(clip.y)}`;
@@ -541,8 +883,8 @@ async function gif(browser, shot, file) {
 
 (async () => {
   const wanted = process.argv.slice(2);
-  const shots = SHOTS.filter((s) => !wanted.length || wanted.some((w) => s.name.startsWith(w)));
-  if (!shots.length) { console.log("Nothing matches. Names:\n" + SHOTS.map((s) => "  " + s.name).join("\n")); return; }
+  const shots = [...SHOTS, ...SIM_SHOTS, ...PY_SHOTS].filter((s) => !wanted.length || wanted.some((w) => s.name.startsWith(w)));
+  if (!shots.length) { console.log("Nothing matches. Names:\n" + [...SHOTS, ...SIM_SHOTS, ...PY_SHOTS].map((s) => "  " + s.name).join("\n")); return; }
   const browser = await launch();
   let failed = 0;
   for (const shot of shots) {

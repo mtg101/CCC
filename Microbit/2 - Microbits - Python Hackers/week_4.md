@@ -44,13 +44,13 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
-Download it, and type **A, B, B, A**: a tick! Type anything else: a cross.
+[Download it](#download-it-to-your-microbit), and type **A, B, B, A**: a tick! Type anything else: a cross.
 
 - `typed` collects the presses. When it's as long as the secret, the safe checks it, then empties `typed` for the next try.
 - `len()` is how long a string is: `len("ABBA")` is 4.
 
 ### Then: crack your partner's safe
-1. Each of you changes `secret` to a new four-letter code of **A**s and **B**s, without the other seeing. Download it.
+1. Each of you changes `secret` to a new four-letter code of **A**s and **B**s, without the other seeing. [Download it](#download-it-to-your-microbit).
 2. Swap micro:bits. Try to open your partner's safe. **Count your tries** on paper. Take your time: it's about counting, not speed. (Be gentle with the buttons.)
 3. **The maths:** each press is A or B: 2 choices. Four presses: 2 × 2 × 2 × 2 = **16** possible codes. So the most tries it can ever take is 16. How many did you need?
 
@@ -103,7 +103,7 @@ def on_forever():
 basic.forever(on_forever)
 ```
 
-5. Download it, and hold a card or key fob flat against the reader. Its number appears! **Write down the number of every card and fob in your kit,** on paper: you need them next.
+5. [Download it](#download-it-to-your-microbit), and hold a card or key fob flat against the reader. Its number appears! **Write down the number of every card and fob in your kit,** on paper: you need them next.
 
 `MFRC522.get_id()` **waits** until a card comes near, then hands back its number. Every card has its own number, set when it was made: no two the same.
 

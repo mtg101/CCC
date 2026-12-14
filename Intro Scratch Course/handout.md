@@ -35,26 +35,41 @@ If you get stuck, ask! It helps if you tell us what you're trying to do, and wha
 ## Stretch goals: more things to try, in class or at home
 
 ### Week 1 - Ghostbusters
+![Ghostbusters: a ghost floating through a spooky forest, with the score and timer at the top.](images/week_1_ghostbusters.png)
+*Picture: Raspberry Pi Foundation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 - Add a second sprite worth more points, or one that loses you points.
 - Add a sound when you catch a ghost.
 - Make the ghost a random size each time it appears.
 
 ### Week 2 - Lost in Space
+![Lost in Space: a monkey, a rocket, a star and an asteroid floating in space, with the Earth behind.](images/week_2_lost-in-space.png)
+*Picture: Raspberry Pi Foundation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 - Add another space object. What would float in space? How would it move?
 - Add space music that plays while the scene animates.
 - Make the rocket move until it touches Earth ("repeat until touching Earth") instead of counting steps.
 
 ### Week 3 - Boat Race
+![Boat Race: a little boat at the bottom of a maze of wooden walls, with the finish island in the corner.](images/week_3_editor-boat-race.png)
+*Picture: Raspberry Pi Foundation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 - Add a timer, and try to beat your best time (step 8).
 - Add slime that slows the boat down, or sounds when you crash and win.
 - Design a harder course, or a second level.
 
 ### Week 4 - Beat the Goalie
+![Beat the Goalie: a penguin goalie says "Goal!" next to a football, with the score and timer at the top.](images/week_4_beat-the-goalie.png)
+*Picture: Raspberry Pi Foundation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 - Make the goalie harder to beat.
 - Add a cheer when you score a goal.
 - Change the sport! Basketball? Hockey? Throwing snowballs?
 
 ### Week 5 - Chatbot
+![Chatbot: a friendly robot face with big yellow eyes and an aerial.](images/week_5_chatbot.png)
+*Picture: Raspberry Pi Foundation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 - Give your chatbot a personality. Grumpy? Super excited? A pirate?
 - Make it a quiz that keeps score.
 - Try it in pairs: one of you writes the next bit of code, the other tests it, then swap. Agree what you're going to make it do, and how you'll test it, before you start.

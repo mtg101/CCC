@@ -32,7 +32,7 @@ def on_ir_datagram():
 makerbit.on_ir_datagram(on_ir_datagram)
 ```
 
-4. Download it, point the remote at the receiver, and press a button. A code appears, like `0x00FF30CF`! Press another: a different code.
+4. [Download it](#download-it-to-your-microbit), point the remote at the receiver, and press a button. A code appears, like `0x00FF30CF`! Press another: a different code.
 5. **Write down the code for each button** on paper, in a table: you need them later.
 
 - Every code is a number written in **hexadecimal** (`0x` at the start): counting in 16s, with A to F for 10 to 15. Computers like it because it's short.

@@ -2,6 +2,8 @@
 ## More with radio
 Most of these need one micro:bit on its **battery pack**, so you can move it around. Use your pair's radio group number, as before. MakeCode: https://makecode.microbit.org/
 
+![Secret Morse code in the simulator: B pressed on one micro:bit, and a long dash shows on the other.](../images/week_2/morse.png)
+
 ### Secret Morse code
 Button A sends a 1 and B sends a 2. When your partner's micro:bit gets a 1 it plays a short beep and shows a dot; a 2 is a long beep and a dash. Send **SOS** (· · · – – – · · ·), then spell your names using a [Morse code chart](https://en.wikipedia.org/wiki/Morse_code#/media/File:International_Morse_Code.svg). Can your partner write down what you sent?
 

@@ -2,6 +2,8 @@
 ## More jobs, two ways
 For each job, decide who does it in Blocks and who in Python, and **swap each time**. Time yourselves if you like. Then talk: which was quicker, and which was easier? MakeCode: https://makecode.microbit.org/
 
+![A stick person waving on the simulator's lights, frame after frame.](../images/week_4/stick_person.gif)
+
 ### A waving stick person
 Make an animation of a stick person waving, with **6 frames** (pictures), one after the other, in a **forever**.
 - **Blocks:** 6 **show leds** blocks, clicking the dots of each one.

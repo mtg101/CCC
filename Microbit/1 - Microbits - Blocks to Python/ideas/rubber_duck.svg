@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="400" fill="#fff"/><text x="500.0" y="44" class="title">Rubber duck debugging: explain your code, out loud</text>
+<circle cx="130" cy="172" r="22" fill="#3b6fd8"/>
+<path d="M92,250 Q92,200 130,200 Q168,200 168,250 Z" fill="#3b6fd8"/>
+<text x="130" y="274" class="name">you</text>
+<ellipse cx="800" cy="245" rx="70" ry="45" fill="#ffd43b" stroke="#e6a700" stroke-width="2"/>
+<circle cx="850" cy="190" r="34" fill="#ffd43b" stroke="#e6a700" stroke-width="2"/>
+<path d="M880,186 L920,196 L880,206 Z" fill="#fd7e14"/><circle cx="860" cy="180" r="5" fill="#222"/>
+<text x="800" y="322" class="name">the duck</text>
+<text x="800" y="344" class="sub">(or a toy, or a friend)</text>
+<rect x="293.0" y="100" width="314" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="450" y="120" class="msg" style="fill:#3b6fd8">Line 3 adds 1 to the score...</text>
+<rect x="273.0" y="155" width="354" height="30" rx="8" fill="#fff" stroke="#2f9e44" stroke-width="2"/>
+<text x="450" y="175" class="msg" style="fill:#2f9e44">...but it's outside the def. Bug!</text>
+<text x="60" y="372" class="note">Halfway through explaining what each line does, you often spot the bug yourself.</text></svg>

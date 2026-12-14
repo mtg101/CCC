@@ -11,7 +11,7 @@ Different teachers will run it, so the tutorials aren't fixed: there's an exampl
 - [choosing_lessons.md](choosing_lessons.md): why those lessons were picked, gotchas, and how to check a new tutorial.
 - [starter_projects.md](starter_projects.md): sharing a project partway through a tutorial, by hand or with Claude Code.
 - [example_course.md](example_course.md): a ready-made 6 weeks from the library.
-- [handout.md](handout.md): for students (and families) on the example course. One start page with all the links. Copy it for your own course.
+- [handout.md](handout.md): for students (and families) on the example course. One start page with all the links, and a picture of each week's project (the Raspberry Pi Foundation's, credited, fetched into `images/` by `tools/fetch_project_pictures.py`). Copy it for your own course.
 - [PLAN.md](../PLAN.md): what's still to do before running it.
 
 # How it works

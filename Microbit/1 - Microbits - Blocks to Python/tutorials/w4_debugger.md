@@ -2,6 +2,8 @@
 ## Find the bugs, with the debugger
 Both of you in **Python**. MakeCode: https://makecode.microbit.org/
 
+![MakeCode's debugger: its buttons above the code, a red dot (a breakpoint) by a line number, and the Variables panel.](../images/week_4/debugger.png)
+
 When code runs but does the wrong thing, it helps to slow it right down. MakeCode has a **debugger**: a tool that runs your code **one line at a time**, and shows you what's in every variable as it goes. You're in charge of when it moves on.
 
 ### Watch a loop run, step by step

@@ -24,7 +24,7 @@ OLED.init(128, 64)
 OLED.write_string_new_line("Hello!")
 ```
 
-4. Download it. **The simulator won't show the screen,** so download after every change today.
+4. [Download it](#download-it-to-your-microbit). **The simulator won't show the screen,** so download after every change today.
 
 **Nothing on the screen?** Circuit or code? Add `basic.show_icon(IconNames.YES)` after `OLED.init`: if the tick shows but the screen stays dark, your code is running, so check the screen's four wires against its labels. No tick? The code stopped: look for a red line.
 

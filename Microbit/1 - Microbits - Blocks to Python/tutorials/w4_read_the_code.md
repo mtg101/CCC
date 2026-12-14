@@ -2,6 +2,8 @@
 ## Read the code: what will it do?
 Programmers read code much more than they write it. For each one: **don't type it yet**. Read it together and write down what you think the micro:bit will show. Then type it in (MakeCode, in Python: https://makecode.microbit.org/) and check. Were you right? If not, work out why.
 
+![Read the code first: a student looks at the code and guesses what the micro:bit will show, then runs it to check.](../ideas/read_the_code.png)
+
 ```python
 x = 2
 x = x + 3

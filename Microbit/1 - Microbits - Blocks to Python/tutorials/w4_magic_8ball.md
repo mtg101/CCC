@@ -2,6 +2,8 @@
 ## A magic 8-ball, two ways
 Shake it, and it answers your question. One of you does **Blocks**, the other **Python**, each on your own laptop. Both give it **20** answers. MakeCode: https://makecode.microbit.org/
 
+![The magic 8-ball in Blocks: on shake, pick a random answer from a list and show it.](../images/week_4/8ball_blocks.png)
+
 ### The list's numbers
 In Python a list is in square brackets `[ ]`, with commas between the things. In Blocks, a list is called an **array**: it's the same thing. The numbers start at 0:
 

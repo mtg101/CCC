@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="430" fill="#fff"/><text x="500.0" y="44" class="title">What conducts? Test it with two crocodile clips</text>
+<rect x="145" y="100" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="145" y="170" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="174" y="110" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="185" y="110" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="196" y="110" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="207" y="110" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="218" y="110" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="174" y="121" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="185" y="121" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="196" y="121" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="207" y="121" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="218" y="121" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="174" y="132" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="185" y="132" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="196" y="132" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="207" y="132" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="218" y="132" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="174" y="143" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="185" y="143" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="196" y="143" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="207" y="143" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="218" y="143" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="174" y="154" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="185" y="154" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="196" y="154" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="207" y="154" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="218" y="154" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="158" cy="136" r="7" fill="#777"/><circle cx="242" cy="136" r="7" fill="#777"/>
+<text x="300" y="130" class="name" style="text-anchor:start">your micro:bit:</text>
+<text x="300" y="154" class="sub" style="text-anchor:start">on pin P1 pressed, show a tick</text>
+<path d="M172,186 C172,300 420,300 552,262" fill="none" stroke="#d93030" stroke-width="5"/>
+<path d="M240,186 C240,250 470,250 632,240" fill="none" stroke="#222" stroke-width="5"/>
+<text x="132" y="250" class="name" style="fill:#d93030">pin 1</text>
+<text x="300" y="206" class="name">GND</text>
+<rect x="540" y="200" width="120" height="70" rx="14" fill="#ced4da" stroke="#495057" stroke-width="2"/>
+<text x="600" y="244" class="big">?</text>
+<text x="760" y="222" class="sub">a spoon? a coin?</text>
+<text x="760" y="244" class="sub">foil? a leaf? a ruler?</text>
+<text x="760" y="266" class="sub">paper? a pencil line?</text>
+<text x="60" y="370" class="note">Clip both onto the same thing (without touching the metal yourself). Guess first, then test:</text>
+<text x="60" y="396" class="note">a tick means electricity got through it, so it conducts.</text></svg>

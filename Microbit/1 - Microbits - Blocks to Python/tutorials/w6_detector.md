@@ -2,6 +2,8 @@
 ## Build your detector
 On your pair's second micro:bit. Build it a step at a time, and test each step on your own beacon before the next. Editor: https://python.microbit.org/
 
+![The treasure hunt: a hidden beacon sends radio beeps; the detector shows a bigger number the closer you get.](../ideas/treasure_hunt.png)
+
 ### Step 1: how strong is the signal?
 `radio.receive_full()` gives you the message, **how strong the signal was**, and the time it arrived. Strength is a number from about -40 (right next to it) down to about -100 (far away).
 
@@ -20,7 +22,7 @@ while True:
     sleep(50)
 ```
 
-Test it: walk the detector away from your beacon, then back. Watch the number change. It's slow to read, and a bit behind: the beacon's messages pile up while the number scrolls. The next step fixes that.
+[Send it](../week_6.md#send-it-to-your-microbit) to the micro:bit, battery pack on. Test it: walk the detector away from your beacon, then back. Watch the number change. It's slow to read, and a bit behind: the beacon's messages pile up while the number scrolls. The next step fixes that.
 
 ### Step 2: warmer, colder
 A scrolling number is slow to read while you walk. Turn the strength into a **level from 0 to 9**, and show that instead. Put these lines in place of `display.scroll(strength)`, pushed in the same amount:

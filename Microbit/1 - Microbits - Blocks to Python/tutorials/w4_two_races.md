@@ -9,6 +9,8 @@
    - **Blocks:** find every **pause** block and change it.
    - **Python:** press **Ctrl+H** (find and replace). Find `500`, replace with `250`, and click **Replace all** (the last button on the replace line).
 
+   ![MakeCode's find and replace box: find 500, replace with 250, and the Replace all button.](../images/week_4/find_replace.png)
+
 ```python
 def on_button_pressed_a():
     basic.show_icon(IconNames.HEART)

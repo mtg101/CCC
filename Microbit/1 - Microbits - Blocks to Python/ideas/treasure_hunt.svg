@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="430" fill="#fff"/><text x="500.0" y="44" class="title">The treasure hunt: the closer you get, the stronger the signal</text>
+<rect x="770" y="80" width="190" height="230" rx="16" fill="#fff4e6" stroke="#ffa94d" stroke-width="2"/>
+<rect x="810" y="130" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="810" y="200" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="839" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="850" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="861" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="872" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="883" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="839" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="850" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="861" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="872" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="883" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="839" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="850" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="861" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="872" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="883" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="839" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="850" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="861" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="872" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="883" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="839" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="850" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="861" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="872" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="883" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="823" cy="166" r="7" fill="#777"/><circle cx="907" cy="166" r="7" fill="#777"/>
+<text x="865" y="242" class="name">the beacon</text>
+<text x="865" y="264" class="sub">hidden, beeping</text>
+<text x="865" y="283" class="sub">by radio</text>
+<path d="M755.0,93.0 A140.0,140.0 0 0 0 755.0,253.0" fill="none" stroke="#e8590c" stroke-width="3" stroke-dasharray="6 8" opacity="0.7"/>
+<path d="M711.0,61.0 A196.0,196.0 0 0 0 711.0,285.0" fill="none" stroke="#e8590c" stroke-width="3" stroke-dasharray="6 8" opacity="0.7"/>
+<rect x="65" y="130" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="65" y="200" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="94" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="105" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="116" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="127" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="138" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="94" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="105" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="116" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="127" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="138" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="94" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="105" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="116" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="127" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="138" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="94" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="105" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="116" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="127" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="138" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="94" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="105" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="116" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="127" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="138" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="78" cy="166" r="7" fill="#777"/><circle cx="162" cy="166" r="7" fill="#777"/>
+<text x="120" y="242" class="name">far away</text>
+<text x="120" y="264" class="sub">weak signal</text>
+<rect x="275" y="130" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="275" y="200" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="304" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="315" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="326" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="337" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="348" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="304" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="315" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="326" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="337" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="348" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="304" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="315" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="326" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="337" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="348" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="304" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="315" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="326" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="337" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="348" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="304" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="315" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="326" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="337" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="348" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="288" cy="166" r="7" fill="#777"/><circle cx="372" cy="166" r="7" fill="#777"/>
+<text x="330" y="242" class="name">closer</text>
+<rect x="505" y="130" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="505" y="200" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="534" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="545" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="556" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="567" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="578" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="534" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="545" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="556" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="567" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="578" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="534" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="545" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="556" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="567" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="578" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="534" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="545" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="556" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="567" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="578" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="534" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="545" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="556" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="567" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="578" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="518" cy="166" r="7" fill="#777"/><circle cx="602" cy="166" r="7" fill="#777"/>
+<text x="560" y="242" class="name">right here!</text>
+<text x="560" y="264" class="sub">strong signal</text>
+<path d="M185,173 L251.0,173.0" fill="none" stroke="#3b6fd8" stroke-width="5" stroke-linecap="round"/>
+<polygon points="265,173 250.6,180.0 250.6,166.0" fill="#3b6fd8"/>
+<path d="M395,173 L481.0,173.0" fill="none" stroke="#3b6fd8" stroke-width="5" stroke-linecap="round"/>
+<polygon points="495,173 480.6,180.0 480.6,166.0" fill="#3b6fd8"/>
+<text x="60" y="370" class="note">Your detector shows how strong the beacon's signal is, from 0 to 9. Walk around:</text>
+<text x="60" y="396" class="note">if the number goes up, you're getting warmer. If it goes down, turn round.</text></svg>

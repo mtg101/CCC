@@ -20,7 +20,9 @@ import speech
 speech.say("Hello! I am a micro:bit")
 ```
 
-Press **▶** on the simulator to try it, then send it to your micro:bit (see the bottom of this page). Make it say your name. Make it say something silly.
+Press **▶** on the simulator to try it, then [send it to your micro:bit](#send-it-to-your-microbit). Make it say your name. Make it say something silly.
+
+![Today's main build, the talking magic 8-ball, in python.microbit.org's simulator: shaken, it shows a surprised face while it says the answer.](images/week_5/8ball.png)
 
 ### Today
 Each one opens in a new tab. Go in order.

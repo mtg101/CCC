@@ -12,6 +12,8 @@ Today you work **in pairs**, and your pair plays against another pair. Each pair
 
 Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test everything in the classroom first:** the hunt starts when an assistant says.
 
+![The treasure hunt: a beacon micro:bit hidden in the room sends radio beeps; the hunting pair's detector shows a bigger number the closer they get.](ideas/treasure_hunt.png)
+
 ### Start here: the beacon
 Ask an assistant for your pair's **radio group number**. On one micro:bit:
 
@@ -28,12 +30,12 @@ while True:
     sleep(200)
 ```
 
-Send it to the micro:bit, and put the battery pack on. It's beeping (by radio: you can't hear it).
+[Send it to the micro:bit](#send-it-to-your-microbit), and put the battery pack on. It's beeping (by radio: you can't hear it).
 
 ### Today
 1. **[Build your detector](tutorials/w6_detector.md):** on the other micro:bit, step by step: the signal's strength, then warmer and colder, then smoothing, then a beep that gets higher as you get closer. Test it on your own beacon in the classroom.
 2. **The hunt:**
-   1. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. Change your detector's group to **their** number, and send it again.
+   1. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. Change your detector's group to **their** number, and [send it](#send-it-to-your-microbit) again.
    2. **Hide your beacon** while they hide theirs, then swap over and hunt. Stay with your partner the whole time.
    3. Found it? Bring it back, and hide it somewhere harder.
 

@@ -15,7 +15,7 @@ Fruit conducts electricity, so it can be a button! For this you need a banana, t
 - **on pin P2 pressed** → **play tone Middle E**
 - And for a third note: **on logo pressed** → **play tone Middle G**
 
-Download it, then hold the GND orange and tap the banana or the other orange. Music!
+[Download it](../../connecting.md), then hold the GND orange and tap the banana or the other orange. Music!
 
 ### Why does it work? You're part of the circuit!
 A tiny electric current goes from the pin into the banana, through your finger, up your arm, across your body, down your other arm, into the GND orange and back to the micro:bit. It's far too small to feel. Let go of the GND orange and the circuit is broken, so nothing plays. (The gold logo is different: it feels your finger without needing GND.)

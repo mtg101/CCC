@@ -2,6 +2,8 @@
 ## A talking magic 8-ball
 Your Week 4 magic 8-ball, but it says the answer out loud. Editor: https://python.microbit.org/
 
+![The talking 8-ball in python.microbit.org's simulator: shaken, it shows a surprised face while it says the answer.](../images/week_5/8ball.png)
+
 `random.choice` picks one thing from a list. And look at the loop: it's the "keep checking" loop from [What's different from MakeCode](w5_whats_different.md), checking for a shake.
 
 ```python

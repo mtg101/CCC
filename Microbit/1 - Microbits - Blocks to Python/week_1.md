@@ -19,7 +19,9 @@ A micro:bit is a tiny real computer, with lights, buttons, sensors, a speaker an
   - Battery pack on, cable out: take it for a walk.
 
 ### Start here: a flashing heart
-[Flashing Heart](https://makecode.microbit.org/#tutorial:/projects/flashing-heart). Then draw your own picture instead (happy, sad, a cat...) and download it to your micro:bit.
+[Flashing Heart](https://makecode.microbit.org/#tutorial:/projects/flashing-heart). Then draw your own picture instead (happy, sad, a cat...) and [download it to your micro:bit](../connecting.md).
+
+![The simulator's micro:bit showing a red heart on its lights.](images/week_1/heart.png)
 
 ### Then: pick your path
 - **New to the micro:bit?** Do [the tour](#the-tour), then [invent a machine](#invent-a-machine).
@@ -36,6 +38,8 @@ Go in order, or skip around: it's up to you.
    - **Touch:** from **Input**, an **on logo pressed** block with a **play sound** inside, then touch the gold logo. More: [Pet Hamster](https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster), a pet that giggles when you tickle it.
 5. **Radio:** [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat). Send messages to a friend's micro:bit. Agree a **radio group** number first, and ask an assistant which numbers are free, so you don't fill other people's screens.
 6. **Make a sound when a message arrives.** Work this one out yourself!
+
+![Shaking the simulator's micro:bit: it shows a random number from 1 to 6 each time, like a dice.](images/week_1/dice.gif)
 
 ### Invent a machine
 Join **three** things together with an **if**. One class invented this: cover the light sensor, then shout at it, and it rolls a dice. If you get a 6, it plays a tune! What will yours do?

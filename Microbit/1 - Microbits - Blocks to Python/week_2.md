@@ -21,6 +21,8 @@ Ask an assistant for your pair's **radio group number**. Only use your number, o
 - **on button A pressed** → **radio send string** "hi"
 - **on radio received** receivedString → **show string** receivedString
 
+![Two simulated micro:bits: pressing A on the top one sends "hi", and it scrolls across the other one's lights.](images/week_1/chat.gif)
+
 ![Two boxes. Group 1: you and your partner, whose micro:bits send each other messages. Group 2: another pair, who only hear each other.](ideas/radio_groups.png)
 
 Put the same code on both micro:bits and press A. Then send pictures, or numbers, instead.

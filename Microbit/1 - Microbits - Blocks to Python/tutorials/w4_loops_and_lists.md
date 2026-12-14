@@ -2,6 +2,8 @@
 ## Loops and lists
 Both of you in **Python** now: one types, the other checks every line, then swap. MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
 
+![A for loop in the simulator: the middle row of lights comes on one at a time, left to right.](../images/week_4/loop.gif)
+
 Python really wins when you do the same thing lots of times. A **loop** does it for you.
 
 ### A loop

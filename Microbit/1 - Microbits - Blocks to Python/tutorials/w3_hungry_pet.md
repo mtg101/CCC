@@ -2,6 +2,8 @@
 ## A hungry pet: variables, by typing
 MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
 
+![The hungry pet in the simulator: button A pressed, and it shows how much food it has, 4.](../images/week_3/pet.png)
+
 A variable is a box with a name that holds something (you met one in [Guess the Python](w3_guess_the_python.md)'s counter). In Python you make one just by typing its name, `=`, and what goes in it. Start a **New Project** in Python and type this: a pet that gets hungry.
 
 ```python

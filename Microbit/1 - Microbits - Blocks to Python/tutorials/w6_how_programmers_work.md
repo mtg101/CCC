@@ -11,6 +11,8 @@ You've already used lots of the habits professional programmers use every day:
 - **Explain it to a duck.** Stuck? Explain your code, line by line, out loud, to someone (or a toy, or a duck). Halfway through, you often spot the bug yourself. Programmers really do this: it's called **rubber duck debugging**.
 - **Keeping old versions.** Your **Share** links in MakeCode keep a copy of your project as it was. Professionals use a tool called **git** that keeps every version of every file, so they can always go back.
 
+![Explaining code to a rubber duck, line by line, out loud: halfway through, you spot the bug.](../ideas/rubber_duck.png)
+
 ---
 
 Back to [Week 6's page](../week_6.md).

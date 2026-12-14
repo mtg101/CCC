@@ -9,6 +9,10 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
 
     micro:bits: Blocks to Python, ideas/:
         radio_groups     Week 2: micro:bits only hear their own radio group
+        what_conducts    Week 2: testing what conducts with two crocodile clips
+        read_the_code    Week 4: read it, guess, run it, check
+        treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
+        rubber_duck      Week 6: explain your code out loud, and spot the bug
     micro:bits: Python Hackers, ideas/:
         echo             Week 2: how the distance sensor measures, with an echo
         record_replay    Week 3: record a remote's code, then play it back
@@ -314,8 +318,88 @@ def paint():
     return p
 
 
+DIGITS = {
+    "2": [".##..", "#..#.", "..#..", ".#...", "####."],
+    "5": ["####.", "#....", "###..", "...#.", "###.."],
+    "9": [".##..", "#..#.", ".###.", "...#.", ".##.."],
+}
+TICK = [".....", "....#", "...#.", "#.#..", ".#..."]
+QUESTION = [".###.", "#...#", "..##.", ".....", "..#.."]
+
+
+def treasure_hunt():
+    p = Pic("The treasure hunt: the closer you get, the stronger the signal", 430)
+    p.add('<rect x="770" y="80" width="190" height="230" rx="16" fill="#fff4e6" stroke="#ffa94d" stroke-width="2"/>')
+    p.microbit(865, 130, "the beacon", "hidden, beeping\nby radio", face=HEART)
+    for r in (100, 140):
+        p.add(f'<path d="M{865 - r * 1.1},{173 - r * 0.8} A{r * 1.4},{r * 1.4} 0 0 0 {865 - r * 1.1},{173 + r * 0.8}" '
+              f'fill="none" stroke="{ORANGE}" stroke-width="3" stroke-dasharray="6 8" opacity="0.7"/>')
+    for x, d, name, sub in ((120, "2", "far away", "weak signal"), (330, "5", "closer", ""), (560, "9", "right here!", "strong signal")):
+        p.microbit(x, 130, name, sub or None, face=DIGITS[d])
+    p.arrow(185, 173, 265, 173, BLUE, width=5)
+    p.arrow(395, 173, 495, 173, BLUE, width=5)
+    p.notes(370, ["Your detector shows how strong the beacon's signal is, from 0 to 9. Walk around:",
+                  "if the number goes up, you're getting warmer. If it goes down, turn round."])
+    return p
+
+
+def what_conducts():
+    p = Pic("What conducts? Test it with two crocodile clips", 430)
+    p.microbit(200, 100, face=TICK)
+    p.text(300, 130, "your micro:bit:", "name", text_anchor="start")
+    p.text(300, 154, "on pin P1 pressed, show a tick", "sub", text_anchor="start")
+    # Two leads, from pin 1 and GND on the micro:bit's bottom edge, to the thing being tested.
+    p.add(f'<path d="M172,186 C172,300 420,300 552,262" fill="none" stroke="{RED}" stroke-width="5"/>')
+    p.add('<path d="M240,186 C240,250 470,250 632,240" fill="none" stroke="#222" stroke-width="5"/>')
+    p.text(132, 250, "pin 1", "name", fill=RED)
+    p.text(300, 206, "GND", "name")
+    p.add('<rect x="540" y="200" width="120" height="70" rx="14" fill="#ced4da" stroke="#495057" stroke-width="2"/>')
+    p.text(600, 244, "?", "big")
+    p.text(760, 222, "a spoon? a coin?", "sub")
+    p.text(760, 244, "foil? a leaf? a ruler?", "sub")
+    p.text(760, 266, "paper? a pencil line?", "sub")
+    p.notes(370, ["Clip both onto the same thing (without touching the metal yourself). Guess first, then test:",
+                  "a tick means electricity got through it, so it conducts."])
+    return p
+
+
+def read_the_code():
+    p = Pic("Read the code: guess before you run it", 330)
+    steps = [("1. Read it", "line by line,", "together"), ("2. Guess", "write down what", "it will show"),
+             ("3. Run it", "type it in,", "and try it"), ("4. Check", "right? If not,", "work out why")]
+    for i, (big, a, b) in enumerate(steps):
+        x = 125 + i * 250
+        p.add(f'<rect x="{x - 95}" y="90" width="190" height="130" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>')
+        p.text(x, 132, big, "big")
+        p.text(x, 168, a, "sub", font_size="16px")
+        p.text(x, 190, b, "sub", font_size="16px")
+        if i < 3:
+            p.arrow(x + 100, 155, x + 150, 155, BLUE)
+    p.notes(270, ["Programmers read code much more than they write it. Getting it wrong is how you learn what it really does."])
+    return p
+
+
+def rubber_duck():
+    p = Pic("Rubber duck debugging: explain your code, out loud", 400)
+    p.person(130, 150, "you", BLUE)
+    # A duck: body, head, beak, eye.
+    p.add('<ellipse cx="800" cy="245" rx="70" ry="45" fill="#ffd43b" stroke="#e6a700" stroke-width="2"/>')
+    p.add('<circle cx="850" cy="190" r="34" fill="#ffd43b" stroke="#e6a700" stroke-width="2"/>')
+    p.add('<path d="M880,186 L920,196 L880,206 Z" fill="#fd7e14"/><circle cx="860" cy="180" r="5" fill="#222"/>')
+    p.text(800, 322, "the duck", "name")
+    p.text(800, 344, "(or a toy, or a friend)", "sub")
+    p.bubble(450, 120, "Line 3 adds 1 to the score...", BLUE)
+    p.bubble(450, 175, "...but it's outside the def. Bug!", GREEN)
+    p.notes(372, ["Halfway through explaining what each line does, you often spot the bug yourself."])
+    return p
+
+
 PICTURES = {
     "radio_groups": (BLOCKS, radio_groups),
+    "what_conducts": (BLOCKS, what_conducts),
+    "read_the_code": (BLOCKS, read_the_code),
+    "treasure_hunt": (BLOCKS, treasure_hunt),
+    "rubber_duck": (BLOCKS, rubber_duck),
     "echo": (HACKERS, echo),
     "record_replay": (HACKERS, record_replay),
     "replay_attack": (HACKERS, replay_attack),

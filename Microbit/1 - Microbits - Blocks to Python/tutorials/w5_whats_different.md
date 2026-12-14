@@ -2,6 +2,8 @@
 ## What's different from MakeCode
 The Python in Weeks 3 and 4 was **MakeCode's** Python, made to match its blocks. Today's is **MicroPython**, which is much closer to the Python people use on laptops. The shape is the same: indents, `if`, `for`, variables, lists and `def`. Three things are different. Editor: https://python.microbit.org/
 
+![python.microbit.org's simulator: button A pressed, and the loop has shown a heart.](../images/week_5/button_heart.png)
+
 ### 1. Ask for things before you use them
 `from microbit import *` at the top gets you the micro:bit's screen, buttons and sensors. Extras need asking for too: `import speech`, `import music`, `import radio`, `import random`.
 

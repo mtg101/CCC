@@ -34,7 +34,7 @@ def on_received_string(receivedString):
 radio.on_received_string(on_received_string)
 ```
 
-3. Download it, and press **A**: your message pops up on **every other** screen in your team, with a beep!
+3. [Download it](#download-it-to-your-microbit), and press **A**: your message pops up on **every other** screen in your team, with a beep!
 
 - **Keep messages short:** 19 letters at most. Longer ones get cut off.
 - `on_received_string` is a function that the radio **calls for you** whenever a message arrives, with the message inside `receivedString`.

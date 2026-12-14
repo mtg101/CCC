@@ -20,12 +20,12 @@ while True:
 - `log.add` adds one row to the table: each label, and the reading that goes with it.
 
 ### Leave it somewhere
-Send it, put the battery pack on, unplug it, and leave it somewhere **in the classroom**: by the window, by the radiator, under a coat, in a bag. Come back in 10 minutes and plug it in.
+[Send it](../week_5.md#send-it-to-your-microbit), put the battery pack on, unplug it, and leave it somewhere **in the classroom**: by the window, by the radiator, under a coat, in a bag. Come back in 10 minutes and plug it in.
 
 ### Read your table
 On the laptop, open the **MICROBIT** drive (like a USB stick) and open **MY_DATA**: there's your table, and a graph. Where's warmest? Where's darkest?
 
-Want a fresh, empty log? Put `log.delete()` near the top of your program, send it once, then take that line out.
+Want a fresh, empty log? Put `log.delete()` near the top of your program, [send it](../week_5.md#send-it-to-your-microbit) once, then take that line out.
 
 ---
 
