@@ -15,6 +15,7 @@ Let's make our own animated scenes in Scratch showing how we all celebrate winte
 ### Goal: Make an animated winter celebration scene
 - start with a blank new project and create a winter celebration scene
 - start with a background, then add sprites for people and objects, probably some food :)
+- make a winter tune in the Techno:bit tracker and download it to a micro:bit, to play next to your scene
 - not sure what to make? Pick one of these:
     - **a digital Christmas card:** a winter backdrop, snowflakes that `glide` down the screen, and a message that pops up with `say`
     - **an animated menorah:** draw candles that each have an unlit and a lit costume, and `switch costume` to light one each time you click
@@ -29,12 +30,18 @@ Your scene needs music! Remember Techno:bit, the micro:bits playing music last w
 2. Click **Examples** at the top and pick a winter song: **Jingle Bells**, **Deck the Halls**, **We Wish You a Merry Christmas**, **Carol of the Bells**, **The Skaters' Waltz** or **Maoz Tzur** (a Hanukkah song). Press **▶ Song** to hear it.
 3. **Want to make your own?** Press **▶ Show me** (top left) and watch it make a little song in front of you, key by key. Your song is safe: it comes back afterwards.
 4. Make it your own: change some notes, try a different instrument, add drums. Not sure how? Click **? Help** at the top left.
-5. **Put it on a micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick the micro:bit and press **Connect**. It plays straight away (**A** pauses it, **B** stops it). Doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
-6. Battery pack on, and your micro:bit plays your tune next to your scene!
+5. **Download it to a micro:bit**, like we did with MakeCode last week:
+    - Get a micro:bit and a USB cable from a helper, and plug the micro:bit into your laptop.
+    - In the tracker, press **Send to micro:bit**.
+    - The first time, a box pops up at the top of the browser: click **BBC micro:bit CMSIS-DAP** (that's your micro:bit), then **Connect**.
+    - The light on the back of the micro:bit flashes while your song downloads, then it plays straight away (**A** pauses it, **B** stops it).
+    - Changed your song? Press **Send to micro:bit** again: no box this time.
+    - **Doesn't work?** Check the cable's pushed in at both ends, and you're in Chrome or Edge. Still stuck? Press **Download .hex**, open the laptop's file explorer, and drag the file onto the **MICROBIT** drive. Ask a helper if you're not sure how. (More help: [connecting your micro:bit](../Microbit/connecting.md#if-it-doesnt-work).)
+6. Plug in the battery pack, unplug the USB cable, and your micro:bit plays your tune next to your scene!
 7. **Take your song home:** press **Share…** at the top, and your song turns into a QR code. Scan it with a phone (yours, or your family's at pickup) and tap the link: the phone plays your song, and **Send this link to your computer** sends it on, by email or a message. At home, the link opens your song in the tracker, ready to play and change. Keep the link safe: your whole song is inside it, and it's the only copy.
 
 ### How to ask for help
-If you get stuck, ask for help. When you ask, it helps if you tell us what you're trying to do, and what isn't working, like 'I've added sprites for my friends but they are the wrong colour' rather than just shouting 'it's broken it's broken'.
+If you get stuck, ask for help. When you ask, it helps if you tell us what you're trying to do, and what isn't working, like 'my snowflakes glide down once and then stop, but I want them to keep falling', or 'I pressed Send to micro:bit but no box popped up', rather than just shouting 'it's broken it's broken'.
 
 ### Stretch Goals: more things you can do with this project, in class or later at home 
 - make the scene interactive

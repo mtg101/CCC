@@ -6,6 +6,8 @@ Week 4 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
 
+**Asking for help?** Say what you're trying to do and what happens instead, like "my magic 8-ball only ever says the first answer in the list", not just "it's broken".
+
 Blocks and Python can do the same things in MakeCode. So why do programmers type? Today you find out for yourselves, **in pairs**: for each job below, **one of you does it in Blocks, the other in Python**, side by side. Then compare: which was easier? Which was quicker? Swap for the next job.
 
 **Getting to Python:** use the switch at the top of MakeCode. If its second half says **JavaScript**, click the arrow ▾ next to it and pick **Python** (code with `{ }` and `;` is JavaScript).

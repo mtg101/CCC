@@ -6,6 +6,8 @@ Week 2 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 How every class works, and how to ask for help: [the course page](students.md).
 
+**Asking for help?** Say what you're trying to do and what happens instead, like "I touch the banana but my partner's micro:bit doesn't play a note", not just "it's broken".
+
 Today you work **in pairs**: two micro:bits talking by radio, and things clipped onto them with **crocodile clips**: a fruit piano and a strip of colour-changing lights. Then you join them together.
 
 ### How to work in pairs

@@ -7,17 +7,25 @@ Each diagram goes in its own course's diagrams/ folder:
 micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
     xmas_microbit_power     Light strip: 8 lights on crocodile clips, powered by the micro:bit (Weeks 3 and 6)
 
-micro:bits: Python Inventors, 2 - Microbits - Python Inventors/diagrams/:
+micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     breadboard_inside       Week 1: which holes are joined inside a breadboard
     one_led                 Week 1: one LED on the breakout's breadboard
     led_and_button          The LED, plus your own button (from the old micro:bit Inventors course; not used now)
     traffic_lights          Week 1: red, amber and green LEDs
     crossing                Week 1: the traffic lights, plus a crossing button
-    knob                    Week 2: an LED and a knob (potentiometer)
-    rgb_knob                Week 2: an RGB (colour-mixing) LED, plus the knob
-    distance                Week 3: an LED and an ultrasonic distance sensor
-    oled                    Week 4: an I2C OLED screen
-    strip_distance          Week 5: the alarm: the distance sensor, plus a light strip on the breadboard
+    knob                    An LED and a knob (potentiometer) (Week 6's combination dial; Week 1 uses rgb_knob)
+    rgb_knob                Week 1: an RGB (colour-mixing) LED, plus the knob
+    distance                An LED and an ultrasonic distance sensor (not used now: Week 4's tripwire uses distance_oled)
+    oled                    Week 2 (and 5): an I2C OLED screen
+    strip_distance          Week 6: the light strip on the breadboard (drawn with the distance sensor)
+    controller              Week 2: a game controller: the screen and four buttons
+    distance_oled           How far? The distance sensor and the screen (Week 4's tripwire challenge, Week 6's parts table)
+    pir_oled                Motion: a PIR sensor and the screen (Week 6's parts table)
+    alarm_oled              The intruder alarm: a PIR, a door sensor and the screen (Week 6's parts table)
+    reed_oled               A door sensor: a reed switch and the screen (Week 6's parts table)
+    rfid_oled               Week 4: a swipe-card lock: a card reader and the screen
+    door_alarm              Week 4: the alarmed door: a card reader, a PIR, a door sensor and the screen
+    ir_oled                 Week 3: remote control hacking: an infrared receiver, an infrared LED and the screen
 
 Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
 few lines, and git shows exactly what changed. Based on tools/draw_breadboard.py in the first_microbit_breadboard
@@ -29,6 +37,7 @@ How to say where things go:
     "top-12"     the top power rail's minus row, under column 12 ("top+12" the plus row; "bot-" / "bot+" the
                  bottom rail). Rail holes come in groups of five, so columns 6, 12, 18, 24 and 30 have none.
     "0", "GND"   one of the micro:bit's big pins: "0", "1", "2", "3V", "GND"
+    "P8", "0V"   with the breakout: one of its header pins ("0V2" is the second 0V pin)
     (x, y)       a point in the picture, for parts that aren't on a breadboard
 
 The PNG is made by Edge or Chrome in headless mode (no window). Plain Python 3, nothing to install.
@@ -43,7 +52,7 @@ from pathlib import Path
 # The circuits. Change these to change the pictures.
 # ---------------------------------------------------------------------------------------------------------------
 
-# Inventors Week 1: just the red LED, in the same holes it has in Week 2, so Week 2 only adds amber and green.
+# Hackers (an older plan) Week 1: just the red LED, in the same holes it has in Week 2, so Week 2 only adds amber and green.
 ONE_LED = {
     "title": "Blink one LED",
     "breadboard": True,
@@ -69,7 +78,7 @@ ONE_LED = {
     "shaded_note": True,
 }
 
-# Inventors Week 2: the Kitronik 5609 prototyping system: the micro:bit plugs into its edge connector breakout,
+# Hackers (an older plan) Week 2: the Kitronik 5609 prototyping system: the micro:bit plugs into its edge connector breakout,
 # with a half-size breadboard beside it. Jumper wires from the breakout's pins to the breadboard.
 TRAFFIC_LIGHTS = {
     "title": "Traffic lights: three LEDs on the breadboard",
@@ -151,7 +160,7 @@ CROSSING = {
     "shaded_note": True,
 }
 
-# Inventors Week 3: the LED from Week 1, plus a knob (a 10K potentiometer, legs in a row) on pin 1.
+# Hackers (an older plan) Week 3: the LED from Week 1, plus a knob (a 10K potentiometer, legs in a row) on pin 1.
 KNOB = {
     "title": "A knob (potentiometer) and an LED",
     "breadboard": True,
@@ -175,7 +184,7 @@ KNOB = {
     "shaded_note": True,
 }
 
-# Inventors Week 3, colour mixing: the single red LED comes out, and an RGB LED goes in. It's common cathode:
+# Hackers (an older plan) Week 3, colour mixing: the single red LED comes out, and an RGB LED goes in. It's common cathode:
 # four legs, in the order red, − (the longest), green, blue. Its legs sit in the bottom half (d8 to d11), and each
 # colour's resistor jumps the middle gap from that colour's pin wire, so all three have their own resistor. The
 # common leg goes to the bottom − line, joined to the top one at the left-hand end. The knob stays from earlier.
@@ -213,7 +222,7 @@ RGB_KNOB = {
     "shaded_note": True,
 }
 
-# Inventors Week 4: the LED from Week 1, plus an ultrasonic distance sensor (a 3 V one: Adafruit's RCWL-1601).
+# Hackers (an older plan) Week 4: the LED from Week 1, plus an ultrasonic distance sensor (a 3 V one: Adafruit's RCWL-1601).
 # Its four pins sit in row f, and the sensor stands up, facing out over the bottom half of the breadboard.
 DISTANCE = {
     "title": "A distance sensor and an LED",
@@ -242,7 +251,7 @@ DISTANCE = {
 
 STRIP_LEDS = 8
 
-# Python Inventors Week 5, the alarm: the distance sensor from Week 3, plus a short light strip (from Blocks to
+# Python Hackers Week 5, the alarm: the distance sensor from Week 3, plus a short light strip (from Blocks to
 # Python) on pin 0. The pins of the strip's Grove to male jumper cable push straight into the breadboard (white not used): data into the bottom half, power
 # and GND into the bottom rails. A short wire jumps the middle gap to join pin 0 to the data line, and two long wires
 # at the left-hand end join the bottom rails to the top ones (3V on the top +, 0V on the top −).
@@ -324,7 +333,7 @@ BREADBOARD_INSIDE = {
     ],
 }
 
-# Inventors Week 5: a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen lies over the
+# Hackers (an older plan) Week 5: a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen lies over the
 # bottom half. Pins 19 (SCL) and 20 (SDA) need hammer headers tapped into the breakout first: no soldering, ever.
 OLED = {
     "title": "The OLED screen",
@@ -349,22 +358,281 @@ OLED = {
     "shaded_note": True,
 }
 
+# The screen, wired as in OLED, used by the circuits below. 3V and 0V go to the top rails, so a sensor can share them.
+OLED_PART = OLED["oled"]
+OLED_ON_RAILS = [
+    {"from": "3V", "to": "top+21", "colour": "red", "clip": "none"},
+    {"from": "0V", "to": "top-22", "colour": "black", "clip": "none"},
+    {"from": "top+25", "to": "j25", "colour": "red", "clip": "none"},
+    {"from": "j24", "to": "top-23", "colour": "black", "clip": "none"},
+    {"from": "P19", "to": "j26", "colour": "yellow", "clip": "none"},
+    {"from": "P20", "to": "j27", "colour": "blue", "clip": "none"},
+]
+OLED_ON_RAILS_NOTES = [
+    ("red", "3V to the top + line, and a short wire from that line to j25, the screen's VCC (power)."),
+    ("black", "0V (the breakout's name for GND) to the top − line, and a short wire from j24 (GND) to it."),
+    ("yellow", "The screen as before: pin 19 to j26 (SCL, the clock), pin 20 to j27 (SDA, the data)."),
+]
+
+# Python Hackers Week 2: a game controller: the screen, plus four buttons across the middle gap (each like the
+# crossing button). Each button's other side goes to the top − line, fed by the second 0V pin.
+def _button(col, name):
+    return {"legs": [f"f{col}", f"f{col + 2}", f"e{col}", f"e{col + 2}"], "label": name}
+
+
+CONTROLLER = {
+    "title": "A game controller: the screen and four buttons",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "buttons": [_button(2, "left"), _button(7, "up"), _button(12, "down"), _button(17, "right")],
+    "wires": [
+        {"from": "P13", "to": "j2", "colour": "green", "clip": "none"},
+        {"from": "P14", "to": "j7", "colour": "purple", "clip": "none"},
+        {"from": "P15", "to": "j12", "colour": "orange", "clip": "none"},
+        {"from": "P16", "to": "j17", "colour": "white", "clip": "none"},
+        {"from": "j4", "to": "top-4", "colour": "black", "clip": "none"},
+        {"from": "j9", "to": "top-9", "colour": "black", "clip": "none"},
+        {"from": "j14", "to": "top-14", "colour": "black", "clip": "none"},
+        {"from": "j19", "to": "top-19", "colour": "black", "clip": "none"},
+        {"from": "0V", "to": "top-22", "colour": "black", "clip": "none"},
+        {"from": "0V2", "to": "j24", "colour": "black", "clip": "none"},
+        {"from": "3V", "to": "j25", "colour": "red", "clip": "none"},
+        {"from": "P19", "to": "j26", "colour": "yellow", "clip": "none"},
+        {"from": "P20", "to": "j27", "colour": "blue", "clip": "none"},
+    ],
+    "notes": [
+        ("red", "The screen as before: the second 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
+        ("green", "Pin 13 to j2, one side of the left button (legs in e2, f2, e4 and f4)."),
+        ("purple", "Pin 14 to j7, the up button (e7, f7, e9, f9)."),
+        ("orange", "Pin 15 to j12, the down button (e12, f12, e14, f14)."),
+        ("white", "Pin 16 to j17, the right button (e17, f17, e19, f19)."),
+        ("black", "Short wires from j4, j9, j14 and j19 (each button's other side) to the top − line."),
+        ("black", "The first 0V (the breakout's name for GND) to the top − line."),
+        (None, "Each button sits across the middle gap: legs in e and f, two columns apart. Press them in firmly."),
+    ],
+    "shaded_note": True,
+}
+
+SENSOR_WARN = ("warn", "Read the labels on your sensor's pins: if the order's different, follow the labels.")
+
+# Python Hackers Week 3: the screen, plus one sensor standing up in row f from column 10, facing out over the
+# bottom half. Everything's powered from the top rails.
+DISTANCE_OLED = {
+    "title": "How far? The distance sensor and the screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "sonar": {"pins": ["f10", "f11", "f12", "f13"], "names": ["VCC", "TRIG", "ECHO", "GND"]},
+    "wires": OLED_ON_RAILS + [
+        {"from": "top+9", "to": "j10", "colour": "red", "clip": "none"},
+        {"from": "P1", "to": "j11", "colour": "green", "clip": "none"},
+        {"from": "P2", "to": "j12", "colour": "purple", "clip": "none"},
+        {"from": "j13", "to": "top-13", "colour": "black", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("red", "A short wire from the top + line to j10, the sensor's VCC (power)."),
+        ("green", "Pin 1 to j11, the sensor's TRIG: the micro:bit tells it to send a ping."),
+        ("purple", "Pin 2 to j12, the sensor's ECHO: the sensor tells the micro:bit when the ping comes back."),
+        ("black", "A short wire from j13, the sensor's GND, to the top − line."),
+        SENSOR_WARN,
+    ],
+    "shaded_note": True,
+}
+
+PIR_OLED = {
+    "title": "Motion: a PIR sensor and the screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "module": {"pins": ["f10", "f11", "f12"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
+               "label": "motion sensor (PIR), standing up, facing out"},
+    "wires": OLED_ON_RAILS + [
+        {"from": "top+9", "to": "j10", "colour": "red", "clip": "none"},
+        {"from": "P8", "to": "j11", "colour": "green", "clip": "none"},
+        {"from": "j12", "to": "top-13", "colour": "black", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("red", "A short wire from the top + line to j10, the sensor's VCC (power)."),
+        ("green", "Pin 8 to j11, the sensor's OUT: it goes to 1 when something warm moves."),
+        ("black", "A short wire from j12, the sensor's GND, to the top − line."),
+        SENSOR_WARN,
+    ],
+    "shaded_note": True,
+}
+
+REED_OLED = {
+    "title": "A door sensor: a reed switch and the screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "reed": {"legs": ["f10", "f14"]},
+    "wires": OLED_ON_RAILS + [
+        {"from": "P12", "to": "j10", "colour": "green", "clip": "none"},
+        {"from": "j14", "to": "top-14", "colour": "black", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("green", "Pin 12 to j10, one leg of the reed switch. Its legs go in f10 and f14, lying flat along row f."),
+        ("black", "A short wire from j14, its other leg, to the top − line (0V)."),
+        (None, "A magnet near the switch closes it, joining pin 12 to 0V, like pressing the crossing button."),
+        (None, "The code sets pin 12's pull to up, as for the button: 1 when the magnet's away, 0 when it's near."),
+        ("warn", "The reed switch is glass: bend its legs gently, away from the glass, or it can crack."),
+    ],
+    "shaded_note": True,
+}
+
+# The intruder alarm: the PIR and the reed switch together, with the screen.
+ALARM_OLED = {
+    "title": "The intruder alarm: a PIR, a door sensor and the screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "module": {"pins": ["f3", "f4", "f5"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
+               "label": "PIR, standing up, facing out"},
+    "reed": {"legs": ["f9", "f13"]},
+    "wires": OLED_ON_RAILS + [
+        {"from": "top+2", "to": "j3", "colour": "red", "clip": "none"},
+        {"from": "P8", "to": "j4", "colour": "green", "clip": "none"},
+        {"from": "j5", "to": "top-7", "colour": "black", "clip": "none"},
+        {"from": "P12", "to": "j9", "colour": "purple", "clip": "none"},
+        {"from": "j13", "to": "top-14", "colour": "black", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("red", "A short wire from the top + line to j3, the PIR's VCC (power)."),
+        ("green", "Pin 8 to j4, the PIR's OUT: it goes to 1 when something warm moves."),
+        ("black", "Short wires from j5 (the PIR's GND) and j13 (the reed switch's other leg) to the top − line."),
+        ("purple", "Pin 12 to j9, one leg of the reed switch (legs in f9 and f13, lying flat along row f)."),
+        (None, "A magnet near the reed switch closes it: pin 12, pulled up, reads 0 when the door's shut."),
+        ("warn", "Read the labels on the PIR's pins: if the order's different, follow the labels."),
+    ],
+    "shaded_note": True,
+}
+
+RFID_OLED = {
+    "title": "A swipe-card lock: a card reader and the screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "module": {"pins": [f"f{c}" for c in range(3, 11)],
+               "names": ["SDA", "SCK", "MOSI", "MISO", "IRQ", "GND", "RST", "3.3V"], "look": "rfid",
+               "name": "RC522", "label": "card reader (RFID, RC522), standing up, facing out"},
+    "wires": OLED_ON_RAILS + [
+        {"from": "P16", "to": "j3", "colour": "white", "clip": "none"},
+        {"from": "P13", "to": "j4", "colour": "green", "clip": "none"},
+        {"from": "P15", "to": "j5", "colour": "orange", "clip": "none"},
+        {"from": "P14", "to": "j6", "colour": "purple", "clip": "none"},
+        {"from": "j8", "to": "top-9", "colour": "black", "clip": "none"},
+        {"from": "top+11", "to": "j10", "colour": "red", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("white", "Pin 16 to j3, the reader's SDA (also called NSS): it picks the reader to talk to."),
+        ("green", "Pin 13 to j4, SCK: the clock that keeps the two in step."),
+        ("orange", "Pin 15 to j5, MOSI: data from the micro:bit to the reader."),
+        ("purple", "Pin 14 to j6, MISO: data from the reader back to the micro:bit."),
+        ("black", "A short wire from j8, the reader's GND, to the top − line."),
+        ("red", "A short wire from the top + line to j10, the reader's 3.3V. 3V is right: never 5V."),
+        (None, "IRQ (j7) and RST (j9) aren't used: nothing goes in those lines."),
+        ("warn", "Read the labels on your reader: if the order's different, follow the labels."),
+    ],
+    "shaded_note": True,
+}
+
+# Week 3, the alarmed door: the swipe-card lock (the card reader wired exactly as in RFID_OLED), plus the PIR and
+# the reed switch in the gap between the reader and the screen. The reader is drawn a little narrower here to make
+# room for the PIR, and the reed switch lies in row i of the top half, clear of both boards.
+DOOR_ALARM = {
+    "title": "The alarmed door: a card reader, a PIR, a door sensor and the screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "modules": [
+        dict(RFID_OLED["module"], w=250, label="card reader (RFID, RC522), standing up"),
+        {"pins": ["f14", "f15", "f16"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
+         "label": "PIR, standing up"},
+    ],
+    "reed": {"legs": ["i17", "i21"]},
+    "wires": RFID_OLED["wires"] + [
+        {"from": "top+13", "to": "j14", "colour": "red", "clip": "none"},
+        {"from": "P8", "to": "j15", "colour": "yellow", "clip": "none"},
+        {"from": "j16", "to": "top-17", "colour": "black", "clip": "none"},
+        {"from": "P12", "to": "j17", "colour": "blue", "clip": "none"},
+        {"from": "j21", "to": "top-20", "colour": "black", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("white", "The card reader as before: pin 16 to j3 (SDA), 13 to j4 (SCK), 15 to j5 (MOSI), 14 to j6 (MISO)."),
+        ("black", "Its GND: j8 to the top − line. Its 3.3V: the top + line to j10. IRQ (j7) and RST (j9) stay empty."),
+        ("red", "The PIR's pins in f14, f15, f16: a short wire from the top + line to j14 (VCC)."),
+        ("yellow", "Pin 8 to j15, the PIR's OUT. A short black wire from j16 (its GND) to the top − line."),
+        ("blue", "Pin 12 to j17, one leg of the reed switch (legs in i17 and i21, lying flat along row i)."),
+        ("black", "A short wire from j21, the reed switch's other leg, to the top − line."),
+        ("warn", "Read the labels on your reader's and PIR's pins: if the order's different, follow the labels."),
+    ],
+    "shaded_note": True,
+}
+
+# Week 3, remote control hacking: the screen, an infrared receiver (Vishay TSOP38238, standing up, its dome facing
+# out), and an infrared LED wired like Week 1's single LED, on pin 0 (sending needs an analog pin).
+IR_OLED = {
+    "title": "Remote control hacking: an infrared receiver, an infrared LED and the screen",
+    "breakout_name_x": 460,       # pin 0's wire crosses the usual corner, so the board's name moves along
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "leds": [{"anode": "h3", "cathode": "h4", "colour": "infrared", "label": "infrared",
+              "text": "infrared LED (940 nm)"}],
+    "resistors": [{"from": "i4", "to": "top-4"}],
+    "module": {"pins": ["f12", "f13", "f14"], "names": ["OUT", "GND", "VCC"], "look": "ir",
+               "label": "IR receiver (TSOP38238)"},
+    "wires": OLED_ON_RAILS + [
+        {"from": "P0", "to": "j3", "colour": "green", "clip": "none"},
+        {"from": "P8", "to": "j12", "colour": "purple", "clip": "none"},
+        {"from": "j13", "to": "top-13", "colour": "black", "clip": "none"},
+        {"from": "top+15", "to": "j14", "colour": "red", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("green", "Pin 0 to j3. The infrared LED's long leg (+) is in h3, its short leg (−) in h4."),
+        (None, "A resistor from i4 (the short leg's line of holes) up to the top − line, as in Week 1."),
+        ("purple", "Pin 8 to j12, the receiver's OUT."),
+        ("black", "A short wire from j13, the receiver's GND, to the top − line."),
+        ("red", "A short wire from the top + line to j14, the receiver's VCC (power)."),
+        ("warn", "Read the receiver's legs: looking at the dome, OUT, GND, VCC. If yours is different, follow its datasheet."),
+        (None, "Infrared is invisible to your eyes: a phone camera can often see the LED flicker when it sends."),
+    ],
+    "shaded_note": True,
+}
+
 BLOCKS = "1 - Microbits - Blocks to Python"
-INVENTORS = "2 - Microbits - Python Inventors"
+HACKERS = "2 - Microbits - Python Hackers"
 
 # name: (course folder, circuit)
 DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
-    "breadboard_inside": (INVENTORS, BREADBOARD_INSIDE),
-    "one_led": (INVENTORS, ONE_LED),
-    "led_and_button": (INVENTORS, LED_AND_BUTTON),
-    "traffic_lights": (INVENTORS, TRAFFIC_LIGHTS),
-    "crossing": (INVENTORS, CROSSING),
-    "knob": (INVENTORS, KNOB),
-    "rgb_knob": (INVENTORS, RGB_KNOB),
-    "distance": (INVENTORS, DISTANCE),
-    "oled": (INVENTORS, OLED),
-    "strip_distance": (INVENTORS, STRIP_DISTANCE),
+    "breadboard_inside": (HACKERS, BREADBOARD_INSIDE),
+    "one_led": (HACKERS, ONE_LED),
+    "led_and_button": (HACKERS, LED_AND_BUTTON),
+    "traffic_lights": (HACKERS, TRAFFIC_LIGHTS),
+    "crossing": (HACKERS, CROSSING),
+    "knob": (HACKERS, KNOB),
+    "rgb_knob": (HACKERS, RGB_KNOB),
+    "distance": (HACKERS, DISTANCE),
+    "oled": (HACKERS, OLED),
+    "strip_distance": (HACKERS, STRIP_DISTANCE),
+    "controller": (HACKERS, CONTROLLER),
+    "distance_oled": (HACKERS, DISTANCE_OLED),
+    "pir_oled": (HACKERS, PIR_OLED),
+    "reed_oled": (HACKERS, REED_OLED),
+    "alarm_oled": (HACKERS, ALARM_OLED),
+    "rfid_oled": (HACKERS, RFID_OLED),
+    "door_alarm": (HACKERS, DOOR_ALARM),
+    "ir_oled": (HACKERS, IR_OLED),
 }
 
 MICROBIT_DIR = Path(__file__).resolve().parent.parent
@@ -415,7 +683,8 @@ COLOURS = {
     "purple": "#7b4fc9", "white": "#f4f4f4", "grey": "#a9a9a9", "black": "#222222", "red": "#d93030",
     "green": "#2f9e44", "blue": "#2f6fd9", "yellow": "#f2c600", "orange": "#f08c00", "amber": "#f59f00",
 }
-LED_DARK = {"red": "#8a1010", "amber": "#a86400", "green": "#1d6b2c"}
+COLOURS["infrared"] = "#cfe3f2"        # an infrared LED: clear, or a pale blue
+LED_DARK = {"red": "#8a1010", "amber": "#a86400", "green": "#1d6b2c", "infrared": "#6f8fa8"}
 
 # A resistor: 220 Ω (red red brown gold) is what the starter packs have most of. 10 kΩ is brown black orange gold.
 BANDS = ["#d02020", "#d02020", "#7a4a21", "#c9a227"]
@@ -440,6 +709,8 @@ def where(spot, circuit):
     if isinstance(spot, tuple):
         return spot
     hdr = spot[1:] if spot.startswith("P") and spot[1:].isdigit() else spot
+    if circuit.get("breakout") and hdr == "0V2":
+        return HDR_X0 + HEADER.index("0V", HEADER.index("0V") + 1) * P, HDR_Y     # the second 0V pin
     if circuit.get("breakout") and hdr in HEADER:
         return HDR_X0 + HEADER.index(hdr) * P, HDR_Y     # with a breakout, "3V" means its header pin
     if spot in PIN_X:
@@ -549,6 +820,8 @@ def svg_breakout(out, circuit):
         out.append(f'<circle cx="{hx}" cy="{HDR_Y}" r="3.5" fill="#bbb"/>')
     # the board's name, in the corner the wires don't pass through
     tx, cls = (x0 + 12, "pin2 left") if circuit.get("headers_19_20") else (x1 - 12, "pin2 end")
+    if circuit.get("breakout_name_x"):
+        tx, cls = circuit["breakout_name_x"], "pin2"
     out.append(f'<text x="{tx}" y="{y0 + 112}" class="{cls}">Kitronik breakout</text>')
     out.append(f'<text x="{tx}" y="{y0 + 128}" class="{cls}">(5609 prototyping system)</text>')
 
@@ -589,11 +862,13 @@ def svg_breadboard(out, circuit):
         spots += [w["from"], w["to"]]
     if circuit.get("oled"):
         spots += circuit["oled"]["pins"]
-    for part in ("button", "knob"):
+    for part in ("button", "knob", "reed"):
         if circuit.get(part):
             spots += circuit[part]["legs"]
-    if circuit.get("sonar"):
-        spots += circuit["sonar"]["pins"]
+    for b in circuit.get("buttons", []):
+        spots += b["legs"]
+    for m in modules(circuit):
+        spots += m["pins"]
     used = {s for s in spots if isinstance(s, str)}
     strips = set()
     for s in used:
@@ -688,7 +963,7 @@ def svg_leds(out, circuit):
                    f'fill="none" stroke="#9a9a9a" stroke-width="3"/>')
         out.append(f'<line x1="{kx}" y1="{ky}" x2="{kx}" y2="{by}" stroke="#9a9a9a" stroke-width="3"/>')
         led_body(out, mx, cy, l["colour"], side)
-        out.append(label(mx, cy + 40, f'{l["label"]} LED'))
+        out.append(label(mx, cy + 40, l.get("text", f'{l["label"]} LED')))
 
 
 OLED_SIZE = 256             # the screen's board, about 27 mm square
@@ -720,9 +995,11 @@ def svg_oled(out, circuit):
 
 def svg_button(out, circuit):
     """A tall tactile switch across the middle gap, seen from above: a square body with a round cap."""
-    b = circuit.get("button")
-    if not b:
-        return
+    for b in ([circuit["button"]] if circuit.get("button") else []) + circuit.get("buttons", []):
+        one_button(out, circuit, b)
+
+
+def one_button(out, circuit, b):
     pts = [where(l, circuit) for l in b["legs"]]
     xs, ys = [x for x, _ in pts], [y for _, y in pts]
     for x, y in pts:
@@ -732,7 +1009,10 @@ def svg_button(out, circuit):
     out.append(f'<rect x="{cx - half}" y="{cy - half}" width="{2 * half}" height="{2 * half}" rx="3" '
                f'fill="#3a3a3a" stroke="#111" stroke-width="2"/>')
     out.append(f'<circle cx="{cx}" cy="{cy}" r="{half * 0.55}" fill="#222" stroke="#666" stroke-width="2"/>')
-    out.append(label(max(xs) + 22, cy + 5, "button", anchor="start"))
+    if b.get("label"):
+        out.append(label(cx, cy + half + 22, b["label"]))     # under it, so buttons side by side have room
+    else:
+        out.append(label(max(xs) + 22, cy + 5, "button", anchor="start"))
 
 
 def svg_knob(out, circuit):
@@ -781,28 +1061,90 @@ def svg_rgb(out, circuit):
     out.append(label(xs[0] - 22, cy + 5, "RGB LED", anchor="end"))
 
 
-def svg_sonar(out, circuit):
-    """An ultrasonic distance sensor standing in the breadboard, seen from the front: its board, two round
-    'eyes' (one sends the ping, one hears the echo), and its four pins in a row."""
-    so = circuit.get("sonar")
-    if not so:
+# Sensor modules that stand up in a row of holes, seen from the front. "sonar" is the ultrasonic distance sensor.
+MODULE_LOOKS = {
+    "sonar": {"w": 300, "h": 130, "fill": "#1f4f9a", "stroke": "#163a72",
+              "label": "distance sensor (ultrasonic), standing up, facing out"},
+    "pir": {"w": 120, "h": 130, "fill": "#2f7d3a", "stroke": "#1d5426"},
+    "rfid": {"w": 290, "h": 190, "fill": "#1f5fb0", "stroke": "#163f78"},
+    "ir": {"w": 76, "h": 84, "fill": "#1e1e1e", "stroke": "#000"},
+}
+
+
+def modules(circuit):
+    """The circuit's standing-up modules, each with its look's sizes and colours filled in."""
+    found = []
+    if circuit.get("sonar"):
+        found.append(dict(MODULE_LOOKS["sonar"], look="sonar", **circuit["sonar"]))
+    for m in ([circuit["module"]] if circuit.get("module") else []) + circuit.get("modules", []):
+        found.append(dict(MODULE_LOOKS[m["look"]], **m))
+    return found
+
+
+def module_bottom(m, circuit):
+    return where(m["pins"][0], circuit)[1] + 14 + m["h"] + 40
+
+
+def svg_modules(out, circuit):
+    """Sensor modules standing in the breadboard, seen from the front: the board, its pins in a row along the top,
+    and what's on its face (the sonar's two 'eyes', the PIR's white dome...)."""
+    for m in modules(circuit):
+        xs = [where(p, circuit)[0] for p in m["pins"]]
+        py = where(m["pins"][0], circuit)[1]
+        cx = (xs[0] + xs[-1]) / 2
+        w, h = m["w"], m["h"]
+        x0, y0 = cx - w / 2, py + 14
+        for x in xs:
+            out.append(f'<line x1="{x}" y1="{py}" x2="{x}" y2="{y0 + 4}" stroke="#9a9a9a" stroke-width="3"/>')
+            out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#c9a227"/>')
+        out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="6" fill="{m["fill"]}" '
+                   f'stroke="{m["stroke"]}" stroke-width="2"/>')
+        look = m["look"]
+        if look == "sonar":
+            for ex in (x0 + 70, x0 + w - 70):
+                out.append(f'<circle cx="{ex}" cy="{y0 + h / 2 + 8}" r="46" fill="#c8c8c8" stroke="#888" '
+                           f'stroke-width="3"/>')
+                out.append(f'<circle cx="{ex}" cy="{y0 + h / 2 + 8}" r="34" fill="#3a3a3a"/>')
+        elif look == "pir":
+            dy = y0 + 64
+            out.append(f'<circle cx="{cx}" cy="{dy}" r="36" fill="#f7f7f7" stroke="#bbb" stroke-width="2"/>')
+            for r in (24, 12):
+                out.append(f'<circle cx="{cx}" cy="{dy}" r="{r}" fill="none" stroke="#d6d6d6" stroke-width="2"/>')
+            out.append(f'<circle cx="{cx - 12}" cy="{dy - 14}" r="6" fill="#fff"/>')
+        elif look == "ir":          # the infrared receiver's black body, and the dome that faces out
+            out.append(f'<circle cx="{cx}" cy="{y0 + 50}" r="20" fill="#3a3a3a" stroke="#555" stroke-width="2"/>')
+            out.append(f'<circle cx="{cx - 7}" cy="{y0 + 43}" r="5" fill="#777" opacity="0.7"/>')
+        elif look == "rfid":
+            out.append(f'<rect x="{x0 + 24}" y="{y0 + 28}" width="{w - 48}" height="{h - 66}" rx="14" fill="none" '
+                       f'stroke="#d9ac3a" stroke-width="4"/>')
+            out.append(f'<rect x="{x0 + 36}" y="{y0 + 40}" width="{w - 72}" height="{h - 90}" rx="10" fill="none" '
+                       f'stroke="#d9ac3a" stroke-width="4"/>')
+            out.append(f'<rect x="{cx - 16}" y="{y0 + h / 2 - 22}" width="32" height="32" fill="#222"/>')
+        for x, name in zip(xs, m["names"]):
+            small = ' style="font-size: 7.5px"' if look != "sonar" and len(name) > 3 else ""    # fits 0.1" apart
+            out.append(f'<text x="{x}" y="{y0 + 16}" class="oledpin"{small}>{name}</text>')
+        if m.get("name"):
+            out.append(f'<text x="{cx}" y="{y0 + h - 10}" class="mb">{m["name"]}</text>')
+        out.append(label(cx, y0 + h + 22, m["label"]))
+
+
+def svg_reed(out, circuit):
+    """A reed switch lying flat along a row: a small glass tube with two springy metal strips inside that touch
+    when a magnet comes near, and a long leg out of each end."""
+    rd = circuit.get("reed")
+    if not rd:
         return
-    xs = [where(p, circuit)[0] for p in so["pins"]]
-    py = where(so["pins"][0], circuit)[1]
-    cx = (xs[0] + xs[-1]) / 2
-    w, h = 300, 130
-    x0, y0 = cx - w / 2, py + 14
-    for x in xs:
-        out.append(f'<line x1="{x}" y1="{py}" x2="{x}" y2="{y0 + 4}" stroke="#9a9a9a" stroke-width="3"/>')
-        out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#c9a227"/>')
-    out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="6" fill="#1f4f9a" stroke="#163a72" '
-               f'stroke-width="2"/>')
-    for ex in (x0 + 70, x0 + w - 70):
-        out.append(f'<circle cx="{ex}" cy="{y0 + h / 2 + 8}" r="46" fill="#c8c8c8" stroke="#888" stroke-width="3"/>')
-        out.append(f'<circle cx="{ex}" cy="{y0 + h / 2 + 8}" r="34" fill="#3a3a3a"/>')
-    for x, name in zip(xs, so["names"]):
-        out.append(f'<text x="{x}" y="{y0 + 16}" class="oledpin">{name}</text>')
-    out.append(label(cx, y0 + h + 22, "distance sensor (ultrasonic), standing up, facing out"))
+    (x0, y), (x1, _) = [where(l, circuit) for l in rd["legs"]]
+    t0, t1 = x0 + 16, x1 - 16
+    for x, tx in ((x0, t0), (x1, t1)):
+        out.append(f'<line x1="{x}" y1="{y}" x2="{tx}" y2="{y}" stroke="#9a9a9a" stroke-width="3"/>')
+        out.append(f'<rect x="{x - 4}" y="{y - 4}" width="8" height="8" fill="#9a9a9a"/>')
+    out.append(f'<rect x="{t0}" y="{y - 9}" width="{t1 - t0}" height="18" rx="9" fill="#dff1f7" opacity="0.9" '
+               f'stroke="#7fb3c4" stroke-width="2"/>')
+    mx = (t0 + t1) / 2
+    out.append(f'<line x1="{t0}" y1="{y}" x2="{mx + 8}" y2="{y - 2}" stroke="#777" stroke-width="2.5"/>')
+    out.append(f'<line x1="{mx - 8}" y1="{y + 2}" x2="{t1}" y2="{y}" stroke="#777" stroke-width="2.5"/>')
+    out.append(label(mx, y + 36, "reed switch (glass)"))
 
 
 def svg_resistors(out, circuit):
@@ -997,9 +1339,10 @@ def build_svg(circuit):
     svg_oled(out, circuit)
     svg_button(out, circuit)
     svg_knob(out, circuit)
-    svg_sonar(out, circuit)
-    if circuit.get("sonar"):
-        bottom = max(bottom, where(circuit["sonar"]["pins"][0], circuit)[1] + 14 + 130 + 40)
+    svg_modules(out, circuit)
+    svg_reed(out, circuit)
+    for m in modules(circuit):
+        bottom = max(bottom, module_bottom(m, circuit))
     if circuit.get("knob"):
         bottom = max(bottom, where(circuit["knob"]["legs"][0], circuit)[1] + 140)
     if circuit.get("oled"):

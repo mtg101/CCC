@@ -6,7 +6,7 @@
 Robots that move, sense the world and react: drive around maps they've drawn themselves, follow roads, stop before walls, see colours, signs and objects with an AI camera, and do things (grab, unlock, act like a pet). Maybe drones too. Very cool, and the most "wow" of any micro:bit course. The catch is the kit.
 
 ## Who it's for, and where it fits
-**Ages:** 10+. The third micro:bit course, coded in Python: after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md), and ideally [micro:bits: Python Inventors](../2%20-%20Microbits%20-%20Python%20Inventors/README.md), whose students will know the distance sensor already: it's the robot's eyes. Anyone stuck can flip to Blocks in MakeCode.
+**Ages:** 10+. The third micro:bit course, coded in Python: after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md), and ideally [micro:bits: Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), whose students will know the distance sensor already: it's the robot's eyes. Anyone stuck can flip to Blocks in MakeCode.
 
 ## Kit
 A robot buggy that the micro:bit plugs into, with line-following and distance sensors. No printed mats: teams draw their own maps (roads, mazes, a city) on big paper, with black tape for the lines. Fancier ones add a small camera that recognises colours, faces or tags.
@@ -16,7 +16,7 @@ A robot buggy that the micro:bit plugs into, with line-following and distance se
 - **Drones (maybe):** three or four times a robot's price. Front-runner: the Tello EDU, whose camera students' Python can use. Drones instead of robots, half and half with teams swapping (about £1,200 in teams of 3), or a robot and a drone per team working together: all priced in the [BOM](BOM.md#at-a-glance-what-it-costs).
 - **The lists (drafts):** [KIT.md](KIT.md) (what's needed, and what for) and [BOM.md](BOM.md) (what it costs, and the robot choices).
 - **Batteries:** spare batteries matter. Flat buggies end a class.
-- **Servos** belong here too (an arm, a gripper, a turning head). We kept them out of Python Inventors because a servo can draw enough power to make the micro:bit restart, so robots need their own battery pack powering the motors.
+- **Servos** belong here too (an arm, a gripper, a turning head). We kept them out of Python Hackers because a servo can draw enough power to make the micro:bit restart, so robots need their own battery pack powering the motors.
 
 ## The six weeks (sketch)
 1. **Make it move:** functions for moves, a square, a dance, and calibrating.

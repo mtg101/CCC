@@ -6,6 +6,8 @@ Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
 
+**Asking for help?** Say what you're trying to do and what happens instead, like "I typed the dice code, but there's a red line under `randint`", not just "it's broken".
+
 **Listen to this first.** A helper will play you **[Techno:bit](https://github.com/mtg101/Techno-bit)**: one micro:bit playing a whole tune, bass, tune and drums all at once. You can't do that with blocks. It's written in **Python**, a language real programmers use every day. And here's the secret: your blocks have been writing Python for you the whole time.
 
 ### Quick win: a shake dice, then flip it

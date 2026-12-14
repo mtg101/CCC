@@ -8,7 +8,7 @@ None of these are fully planned. Each one is a sketch: who it's for, what kit we
 Courses already being planned elsewhere:
 - **Intro Scratch Course** - the reusable intro course from [learnings](../Scratch%202026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
 - **micro:bits: Blocks to Python** - the intro: blocks, sensors, radio in pairs, a fruit piano and light strips on crocodile clips, then the move to Python, ending in MicroPython, see [micro:bits: Blocks to Python](../Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)
-- **micro:bits: Python Inventors** - real circuits on a breadboard, coded in Python, see [micro:bits: Python Inventors](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md)
+- **micro:bits: Python Hackers** - real circuits on a breadboard, coded in Python, see [micro:bits: Python Hackers](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md)
 - **micro:bits: Python Robotics** - a placeholder: robot buggies on floor mats, waiting on the cost, see [micro:bits: Python Robotics](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)
 
 Concepts: bigger ideas with their own notes, not yet courses:
@@ -34,7 +34,7 @@ From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list 
 |---|---|---|---|---|
 | [Vibe Coding and Proper Development](#vibe-coding-and-proper-development) | 11+ | Laptops, AI tool, GitHub (see age note) | No, browser | Scratch |
 | [8-Bit Retro Coding](#8-bit-retro-coding-zx-spectrum--c64) | 11+ | Laptops, browser emulators | No (optional) | Scratch, any text coding |
-| [Simple Rules, Big Surprises](#simple-rules-big-surprises) | 10+ | micro:bits, OLED screens, laptops | No, browser | micro:bits: Python Inventors |
+| [Simple Rules, Big Surprises](#simple-rules-big-surprises) | 10+ | micro:bits, OLED screens, laptops | No, browser | micro:bits: Python Hackers |
 
 **Other suggestions**
 
@@ -242,11 +242,11 @@ Complex things from simple rules: Conway's Game of Life, birds flocking, fractal
 
 **Ages:** 10+
 
-**Kit:** micro:bits (we have them), the [Python Inventors](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md) kit boxes for the OLED screens, and laptops. Flocking and fractal trees need a big, fast colour screen, so they'd be on the laptop (Python turtle, or Scratch).
+**Kit:** micro:bits (we have them), the [Python Hackers](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) kit boxes for the OLED screens, and laptops. Flocking and fractal trees need a big, fast colour screen, so they'd be on the laptop (Python turtle, or Scratch).
 
 **Shape:**
 1. **Fireflies** - every micro:bit flashes, and nudges its timing when it hears a neighbour over radio. Twelve micro:bits slowly start flashing together across the room, with nobody in charge. MakeCode has a step-by-step [fireflies project](https://makecode.microbit.org/projects/fireflies).
-2. **The Game of Life** - on the micro:bit's 25 lights first (it shows in the simulator), then on the OLED screen (Python Inventors' [Week 4 big challenge](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/week_4.md)). Hunt for patterns that wobble, crawl or never die.
+2. **The Game of Life** - on the micro:bit's 25 lights first (it shows in the simulator), then on the OLED screen (Python Hackers' [Week 4 big challenge](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/week_4.md)). Hunt for patterns that wobble, crawl or never die.
 3. **Patterns from one row** - Langton's ant, and a one-row pattern machine (Rule 30: each new row comes from the row above, by one rule). A handful of lines each, with very surprising results.
 4. **The chaos game** - "jump halfway to a random corner, draw a dot, repeat", and a Sierpinski triangle slowly appears on the screen. The slow drawing is part of the fun.
 5. **Fractal trees** - a function that calls itself, drawing a tree out of smaller trees (laptop).
@@ -254,7 +254,7 @@ Complex things from simple rules: Conway's Game of Life, birds flocking, fractal
 
 **Stretch goals:** invent your own Life rules; a Mandelbrot set drawn dot by dot; fireflies with different flash speeds.
 
-**Why it fits us:** fast, surprising feedback ("I didn't tell it to do that!"), and the rules are tiny, so everyone can change them. It mixes micro:bit and laptop, and Week 1 is a whole-class thing that's nothing like a normal lesson. **Started already:** the Game of Life is the big challenge in Python Inventors' Week 4, and a Week 6 gadget idea.
+**Why it fits us:** fast, surprising feedback ("I didn't tell it to do that!"), and the rules are tiny, so everyone can change them. It mixes micro:bit and laptop, and Week 1 is a whole-class thing that's nothing like a normal lesson. **Started already:** the Game of Life is the big challenge in Python Hackers' Week 4, and a Week 6 gadget idea.
 
 
 # Other suggestions
@@ -380,7 +380,7 @@ For after the micro:bit courses: real electronics with a real microcontroller, c
 
 **Stretch goals:** a Pico W that shows readings on your phone; an OLED screen; a weather station (hello, Gatchaman project list).
 
-**Why it fits us:** natural next step from micro:bit (especially after [Python Inventors](../Microbit/2%20-%20Microbits%20-%20Python%20Inventors/README.md)), uses kit we already have, and feeds straight into the Gatchaman project groups.
+**Why it fits us:** natural next step from micro:bit (especially after [Python Hackers](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md)), uses kit we already have, and feeds straight into the Gatchaman project groups.
 
 
 ## Make a Real Game in Godot

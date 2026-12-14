@@ -6,6 +6,8 @@ Week 6 of 6. Python again: https://python.microbit.org/
 
 How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
 
+**Asking for help?** Say what you're trying to do and what happens instead, like "my detector shows the beacon's signal, but the number doesn't change when I walk closer", not just "it's broken".
+
 Today you work **in pairs**, and your pair plays against another pair. Each pair makes a **beacon**: a micro:bit that beeps by radio, over and over. Then you hide your beacon, and hunt for the other pair's with a **detector**: a micro:bit that shows how strong the signal is. The stronger the signal, the closer you are.
 
 Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test everything in the classroom first:** the hunt starts when a helper says.

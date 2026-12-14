@@ -6,6 +6,8 @@ Week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 How every class works, and how to ask for help: [the course page](students.md).
 
+**Asking for help?** Say what you're trying to do and what happens instead, like "I shake the micro:bit but no number comes up", not just "it's broken".
+
 A micro:bit is a tiny real computer, with lights, buttons, sensors, a speaker and a radio. Today: a tour of everything it can do. Go at your own speed, and skip anything you've done before.
 
 ### Been here before?

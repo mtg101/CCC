@@ -7,14 +7,14 @@ Every robot, from a toy buggy to a self-driving car or a Mars rover, does the sa
 2. **Think:** what should I do about it? (The code: `if`, modes, maths.)
 3. **Act:** move, turn, grab, light up, beep.
 
-Each week adds one new way to sense or act, and one new way to think. Students already know the thinking from Blocks to Python and Python Inventors (functions, `if`, loops, averages, modes, debugging, test tables): now it moves.
+Each week adds one new way to sense or act, and one new way to think. Students already know the thinking from Blocks to Python and Python Hackers (functions, `if`, loops, averages, modes, debugging, test tables): now it moves.
 
 ## How it would run
 - **Teams of 2 or 3 per robot**, not one each: robots cost too much, and robots are better in teams anyway (one drives the code, one watches the robot, one keeps the test table). Swap jobs each step.
 - **The same class shape as the other micro:bit courses:** a quick win in the first 5 minutes (the robot does *something*), then down the page, then challenges and more to try. Fast teams never run out.
 - **A floor area per team,** taped out, so robots don't crash into each other. **Teams draw their own maps** on big paper (roads in black tape, buildings and signs in pen): cheaper than printed mats, and much more fun. Plus one shared big map for missions.
 - **Debugging is physical now:** "is it the code, the robot, or the floor?" A robot that turns 85° instead of 90° isn't a bug in your code: it's the real world. Measuring and adjusting (calibrating) is part of every week.
-- **Test tables** from Python Inventors Week 5 carry on: write down what the robot should do, run every row after every change.
+- **Test tables** from Python Hackers carry on: write down what the robot should do, run every row after every change.
 
 ## Two ways to run it
 **A. Structured:** the six weeks below, one handout a week, like the other micro:bit courses. Everyone does the same quick win, then works down the page at their own speed.
@@ -36,7 +36,7 @@ A mix works too: structured for most of the class, and a Gatchaman team for the 
 | 2 | **Don't crash** | Sense distance, `if` | Stop before the wall | The sense, think, act loop. A robot pet that follows your hand, or runs away from it. Bumpers | Parking sensors, robot vacuums |
 | 3 | **Follow the road** | Sense lines, feedback | Follow a straight black line | Line following, from wobbly (left/right) to smooth (turn more the further off you are). Junctions on the team's own road map | Warehouse robots, self-driving cars' lane keeping |
 | 4 | **Robots that see** | Sense with an AI camera | The robot says hello when it sees a colour | What AI vision is: it learns from examples, it gives a "how sure am I", and it gets things wrong. Colours, tags, then objects. Stop at a stop sign, follow a ball | Self-driving cars, face unlock, sorting machines |
-| 5 | **Robots that do things** | Act: servos, grippers, latches; modes | Open and close the gripper | A robot pet with moods (modes from Python Inventors), or a lock box that opens for the right tag or code. Pick up and deliver | Robot arms, smart locks, robot pets |
+| 5 | **Robots that do things** | Act: servos, grippers, latches; modes | Open and close the gripper | A robot pet with moods (modes from Python Hackers), or a lock box that opens for the right tag or code. Pick up and deliver | Robot arms, smart locks, robot pets |
 | 6 | **Mission day** | All of it | (none: plan first) | Each team plans and runs a mission on the big map: deliver a parcel along the roads, avoid obstacles, park in a bay. Plan, test table, one part at a time | How real robots are built and tested |
 
 If we get **drones**, they follow the same six weeks in the air: take off, hover and land (move), don't hit the wall (sense), follow a route of markers (follow the road), spot a tag or colour with the camera (see), drop or carry something light (do things), and an obstacle course (mission day). Three ways to use them (priced in [BOM.md](BOM.md#at-a-glance-what-it-costs)):
@@ -64,5 +64,5 @@ If we get **drones**, they follow the same six weeks in the air: take off, hover
 
 ## What it reuses
 - **From Blocks to Python:** radio, MicroPython or MakeCode Python, the debugger, `print`/serial, logging (log a robot's journey), tests.
-- **From Python Inventors:** the distance sensor (now the robot's eyes), averaging jumpy readings, modes, test tables, "circuit or code?" (now "code, robot, or floor?"), building one part at a time.
+- **From Python Hackers:** the distance sensor (now the robot's eyes), averaging jumpy readings, modes, test tables, "circuit or code?" (now "code, robot, or floor?"), building one part at a time.
 - **No soldering, ever:** every robot, sensor and camera must plug or clip together. Kits that need soldering are out.

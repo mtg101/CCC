@@ -1,10 +1,12 @@
-# micro:bits: Python Inventors
-## Week 1: Traffic Lights in Python
+# micro:bits: Python Hackers
+## Week 1: Lights, Buttons and Knobs
 Week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
-**Short link to this page: [mtg101.github.io/CCC/mb-inv-1](https://mtg101.github.io/CCC/mb-inv-1)** ([TV version](https://mtg101.github.io/CCC/mb-inv-1/tv))
+**Short link to this page: [mtg101.github.io/CCC/mb-hack-1](https://mtg101.github.io/CCC/mb-hack-1)** ([TV version](https://mtg101.github.io/CCC/mb-hack-1/tv))
 
 How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
+
+**Asking for help?** Say what you're trying to do and what happens instead, like "the red light comes on, but the green one never does", not just "it's broken".
 
 You work in pairs: one of you builds the circuit, the other types the Python, then you swap for the next step.
 
@@ -46,7 +48,7 @@ def on_forever():
 basic.forever(on_forever)
 ```
 
-3. Try it in the simulator: pin 0 lights up on and off. Then download it. Your LED blinks!
+3. Try it in the simulator: pin 0 lights up on and off. Then download it (steps at the [bottom of the page](#download-it-to-your-microbit)). Your LED blinks!
 
 `1` is on, `0` is off. In Blocks, that's the **digital write** block. Click **Blocks** at the top to check.
 
@@ -114,30 +116,62 @@ When something doesn't work, there are two places the bug can be: the **circuit*
 
 Programmers call this **debugging**, and it's most of the job. The trick is the same every time: don't guess, **test one thing at a time**.
 
+### Then: a knob that mixes colours
+So far your pins have been on (1) or off (0). Now they go in between, from **0** to **1023**, and you mix any colour you like with a **knob** and an **RGB LED**: three tiny lights in one, **r**ed, **g**reen and **b**lue.
+
+![Wiring diagram: an RGB LED with its four legs in d8 to d11, in the order red, minus (the longest), green, blue. Pin 13 to j8, pin 14 to j10 and pin 15 to j11, each with a resistor jumping the gap to the colour's leg. A short wire from a9 to the bottom minus line, and a long one joining the bottom minus line to the top one. A knob with its three legs in f19, f21 and f23: 3V to j19, pin 1 to j21 (the middle leg), and j23 to the minus line.](diagrams/rgb_knob.png)
+
+1. **Build:** take the traffic lights, their resistors and the button out (keep 0V to the **− line**).
+2. **The knob:** its three legs in **f19**, **f21** and **f23**. **3V** → **j19**, pin **1** → **j21** (the middle leg), and a short wire from **j23** to the **− line**.
+3. **The RGB LED:** its legs in **d8** to **d11**: red, then **−** (the longest leg), then green, then blue. A resistor from each colour's line across the gap: **h8** to **e8**, **h10** to **e10**, **h11** to **e11**. Pins **13**, **14** and **15** → **j8**, **j10** and **j11**. A short wire from **a9** to the bottom **− line**, and a long one joining the two − lines.
+4. **Code:** a function that sets all three colours at once:
+
+```python
+def colour(red, green, blue):
+    pins.analog_write_pin(AnalogPin.P13, red)
+    pins.analog_write_pin(AnalogPin.P14, green)
+    pins.analog_write_pin(AnalogPin.P15, blue)
+
+def on_forever():
+    knob = pins.analog_read_pin(AnalogPin.P1)
+    colour(knob, 0, 1023 - knob)
+    serial.write_value("knob", knob)
+basic.forever(on_forever)
+```
+
+5. Turn the knob: red fades to purple, then blue. (In the simulator, drag pin 1 to turn it.)
+
+- `knob` is a **variable**: a name for a number. Here it's whatever the knob says, from 0 to 1023.
+- `1023 - knob` goes **down** as the knob goes **up**, so one colour fades out as the other fades in.
+- Click **Show data** to watch the knob as a graph, the same trick as the button.
+
+**This is how every colour screen works.** Every dot on a phone, laptop or TV is three tiny lights, red, green and blue, and how much of each it shows makes every colour you see.
+
 ### Change it
 - Make the green man beep 10 times instead of 5. Which number did you change?
-- Make the beeps get faster as the time to cross runs out. (Hint: the pause can use `i`.)
-- Show a countdown on the screen while it's safe to cross: `basic.show_number(5 - i)`.
+- Show a countdown on the micro:bit's screen while it's safe to cross: `basic.show_number(5 - i)`.
+- Try `colour(1023, 1023, 0)`, `colour(1023, 0, 1023)`, and all three at 1023. What colours do you get?
+- Make the knob fade from green to red instead.
 
 ### Challenges: more lights
 They get harder as you go down.
 1. **A wait for green:** after someone presses the button, keep the lights green for 3 more seconds first, like a real crossing.
-2. **Two functions:** make `crossing()` its own function, so `on_forever` is just a few lines that read like English.
-3. **Another country's lights:** look up another country's traffic lights. Do they go in the same order? Make them.
-4. **SOS:** flash the red LED in Morse code: three short, three long, three short. Write two functions, `dot()` and `dash()`, and use them nine times.
-5. **A night mode:** at night, real lights sometimes just flash amber. Use the micro:bit's light sensor: if `input.light_level()` is below 30, flash amber only. Test it by covering the micro:bit with your hand.
-6. **A chase:** the lights take turns, red, amber, green, red... like a light running along. Put the pins in a list, `leds = [DigitalPin.P0, DigitalPin.P1, DigitalPin.P2]`, and use a `for` loop over it.
-7. **A crossing that remembers:** if someone presses the button while the lights are busy changing, the crossing should still happen next time round. (Hint: a variable, `waiting = True`, and `global waiting`.)
+2. **SOS:** flash the red LED in Morse code: three short, three long, three short. Write two functions, `dot()` and `dash()`, and use them nine times.
+3. **A mood light:** press **A** for a random colour, with `randint(0, 1023)` for each of the three.
+4. **A traffic light in one LED:** your `lights` sequence, using `colour()` instead. What's amber?
+5. **A breathing light:** with no knob, fade the RGB LED slowly up and then down, over and over, like a sleeping laptop. Two `for` loops: one going up, one coming down (`1023 - i`).
+6. **Pick a colour with the buttons:** **A** chooses which colour the knob controls (red, then green, then blue: show R, G or B on the screen), so the knob can mix any colour. (Hint: a variable that remembers which one, and `global`.)
+7. **Find the secret colour:** the micro:bit picks a secret number from 0 to 1023. As you turn the knob, the LED goes blue when you're far away and red when you're close. Press **B** when you think you've found it. (Hint: `abs(knob - secret)` is how far away you are, either way.)
 
 ### More to try
 Still going? Pick any of these: they're not in order. Some use the micro:bit's own sensors, and some need another pair.
-- **Count in binary:** your three LEDs can show any number from 0 to 7, the way computers count: green is 1, amber is 2, red is 4, and you add up the ones that are on. Make button **A** count up, one each press. What's 5? What comes after 7?
-- **A crossing on both sides:** your kit has a second button. Put it on another pin (pin 12, say), so people on both sides of the road can press.
-- **Tilt to change:** tilt the micro:bit left for red, hold it flat for amber, tilt it right for green (`input.acceleration(Dimension.X)`). Unplug the cable? Plug in the battery pack.
+- **Count in binary:** your three traffic light LEDs can show any number from 0 to 7, the way computers count: green is 1, amber is 2, red is 4, and you add up the ones that are on. Make button **A** count up, one each press. What's 5? What comes after 7?
+- **A night mode:** at night, real lights sometimes just flash amber. If `input.light_level()` is below 30, flash amber only. Test it by covering the micro:bit with your hand.
 - **Clap for the green man:** use the micro:bit's microphone instead of the button: `input.on_sound(DetectedSound.LOUD, ...)`.
-- **A sunrise light:** pins 0, 1 and 2 can be dimmed too: `pins.analog_write_pin(AnalogPin.P1, 512)` is half brightness. Make amber slowly get brighter over 10 seconds, then switch to green. (That's next week's big idea: you're ahead!)
-- **A remote crossing** (with another pair): their micro:bit's button A sends a radio message, and your crossing starts. Agree a radio group first.
-- **A dice:** press the button, and the LEDs flash quickly, slow down, and stop with a number from 1 to 6 on the micro:bit's screen, like a dice rolling.
+- **A thermometer light:** the RGB LED goes from blue when it's cold to red when it's warm, using `input.temperature()`. Hold the micro:bit in your hands to warm it up.
+- **A knob instrument:** the knob picks a note: `music.play_tone(200 + knob, 100)`. Then make it play only the notes of a scale, using a list of notes and `knob // 128` to pick one of 8.
+- **A combination lock:** turn the knob to three secret numbers in turn (show the number on the screen as you turn), pressing **A** at each one. All three right? The RGB LED goes green.
+- **Remote colour** (with another pair): your knob sets the colour of **their** RGB LED, by radio, and theirs sets yours. Agree a radio group first.
 
 ### Download it to your micro:bit
 Try your code in the simulator first, then:

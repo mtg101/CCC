@@ -1,5 +1,5 @@
-# Notes: OLED screen session plans, for Python Inventors
-> **Notes, not a course.** This was the "kit track" of an earlier plan for the Python course (micro:bit Blocks to Python), written in December 2026: the same six weeks with an OLED screen on the breadboard. We dropped it there (the lessons never really used the screen). It's kept as a starting point for **[Python Inventors](README.md)**, the course that adds Python to the breadboard: its Weeks 4 and 5 use the screen. Nothing here is tested: the code, the screen, the wiring or the timings.
+# Notes: OLED screen session plans, for Python Hackers
+> **Notes, not a course.** This was the "kit track" of an earlier plan for the Python course (micro:bit Blocks to Python), written in December 2026: the same six weeks with an OLED screen on the breadboard. We dropped it there (the lessons never really used the screen). It's kept as a starting point for **[Python Hackers](README.md)**, the course that adds Python to the breadboard: its Weeks 4 and 5 use the screen. Nothing here is tested: the code, the screen, the wiring or the timings.
 
 What it assumed: the breadboard kit (Kitronik 5609 breakout and breadboard), plus an OLED screen per kit, with pins 19 and 20 fitted onto each breakout without soldering (hammer headers: see the [BOM](BOM.md)). The micro:bit only version became [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md).
 
@@ -288,7 +288,7 @@ for i in range(len(heights)):
 Change the numbers in the list and the chart changes. Can you make a bar chart of your tune's notes?
 
 ### Stretch
-- Traffic lights on the breadboard from the intro course, in Python, with each stage's name on the screen. Put red, amber and green LEDs beside the screen, on pins P0, P1 and P2, wired like Python Inventors' [Week 1](week_1.md):
+- Traffic lights on the breadboard from the intro course, in Python, with each stage's name on the screen. Put red, amber and green LEDs beside the screen, on pins P0, P1 and P2, wired like Python Hackers' [Week 1](week_1.md):
 
   ![Wiring diagram: the micro:bit in the Kitronik breakout. Jumper wires from pins 0, 1 and 2 to the red, amber and green LEDs' long legs, and from 0V to the minus line. Each LED's short leg has a resistor up to the minus line.](diagrams/traffic_lights.png)
 

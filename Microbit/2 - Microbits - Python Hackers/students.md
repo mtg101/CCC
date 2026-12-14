@@ -1,5 +1,5 @@
-# micro:bits: Python Inventors
-Real circuits on a breadboard, coded in Python: lights, a button, a knob, a colour-mixing light, a distance sensor, a screen, an alarm, and a gadget you invent yourselves.
+# micro:bits: Python Hackers
+Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen and a game controller, and a micro:bit that copies remote controls. Then hacking the way you hear about on the news: how locks, radios and computers get broken into, and how to stop it: alarms, locks and safe-cracking, radio spies, secret codes, and red team against blue team, where you build a vault and try to break into someone else's.
 
 - MakeCode (where we write the code): https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
@@ -11,9 +11,13 @@ Real circuits on a breadboard, coded in Python: lights, a button, a knob, a colo
 4. **Try it in the simulator** on the left of MakeCode first, then **Download** to your micro:bit.
 
 ### Working in pairs
-1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the bar graph".
+1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the colour change".
 2. **One of you builds, the other types.** Then swap for the next step.
 3. **Stuck?** Talk to each other first, then ask a helper together.
+
+### Hackers in the good sense
+- **Hacking as exploring:** taking things apart, working out how they really work, and making them do something clever they weren't built for. That's what you do with the breadboard every week. And it's just cool to find out how things work: what's inside a lock, how an alarm knows you're there, what a key fob says over the radio.
+- **White-hat hacking:** breaking into things **with permission**, to find the holes and fix them before the crooks do. From Week 4 you learn how break-ins work, so you can stop them, like the white hats companies pay to test their security. (The crooks are the "black hats".) The one rule: **only ever break into your own things, or ones you've been asked to test.** Breaking into anyone else's lock, computer or messages is a crime, even "just to see".
 
 ## Python tips
 - **Spaces at the start of a line matter.** Everything inside a `def`, `if` or `for` is pushed in by the same amount. MakeCode does it for you when you press Enter after a `:`.
@@ -39,12 +43,12 @@ Tell us what you're trying to do, and what isn't working, like "the LED should g
 ## The weeks
 Each week has its own page. Open this week's one in class (a helper will show the short link on the TV).
 
-1. [Traffic Lights in Python](week_1.md): **mtg101.github.io/CCC/mb-inv-1**
-2. [Knobs and Colours](week_2.md): **mtg101.github.io/CCC/mb-inv-2**
-3. [How Far, on Average?](week_3.md): **mtg101.github.io/CCC/mb-inv-3**
-4. [A Screen Full of Words](week_4.md): **mtg101.github.io/CCC/mb-inv-4**
-5. [Alarm!](week_5.md): **mtg101.github.io/CCC/mb-inv-5**
-6. [Invent a Gadget](week_6.md): **mtg101.github.io/CCC/mb-inv-6**
+1. [Lights, Buttons and Knobs](week_1.md): **mtg101.github.io/CCC/mb-hack-1**
+2. [A Screen of Your Own](week_2.md): **mtg101.github.io/CCC/mb-hack-2**
+3. [Remote Control Hacking](week_3.md): **mtg101.github.io/CCC/mb-hack-3**
+4. [Alarms, Locks and Safes](week_4.md): **mtg101.github.io/CCC/mb-hack-4**
+5. [Radio Spies and Secret Codes](week_5.md): **mtg101.github.io/CCC/mb-hack-5**
+6. [Red Team, Blue Team](week_6.md): **mtg101.github.io/CCC/mb-hack-6**
 
 ---
 

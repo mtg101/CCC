@@ -6,6 +6,8 @@ Week 5 of 6. No blocks today! The micro:bit Python editor: https://python.microb
 
 How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
 
+**Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit scrolls an error about line 7, but line 7 looks right to me", not just "it's broken".
+
 Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't: like **talk**. Into music? Skip to [your own techno track](#then-make-your-own-techno-track) whenever you like.
 
 ### Quick win: make it talk

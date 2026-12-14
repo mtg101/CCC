@@ -23,7 +23,7 @@ No headphones needed, in any week: the micro:bits beep out loud, and that's fine
 | Item | How many | Notes |
 |---|---|---|
 | [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | Several micro:bits playing together. Kuro's own, or run before the class micro:bits are handed out. |
-| Breadboard with OLED screen and light strips | 1 | Kuro's, from [Python Inventors](../2%20-%20Microbits%20-%20Python%20Inventors/README.md). |
+| Breadboard with OLED screen and light strips | 1 | Kuro's, from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). |
 
 ## Week 2: Radio and Clips (per pair, so 6 sets for 12 students)
 | Item | Per pair | For 6 pairs | Notes |

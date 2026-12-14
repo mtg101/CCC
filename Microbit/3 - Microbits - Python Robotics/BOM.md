@@ -3,7 +3,7 @@
 
 Prices are from a web search on 13 December 2026, including VAT. Some items were **sold out**, and some are guesses ("to check"): **check every one** before ordering, and ask for a little more than the total.
 
-**Every setup has cameras and sensors.** Robots and drones that see, hear, echo-locate and measure with lasers are the point of the course: see [The senses we cover](#the-senses-we-cover).
+**Every setup has cameras and sensors.** Robots and drones that see, hear, echo-locate and measure with lasers are the point of the course: see [The senses we cover](#the-senses-we-cover). So we only list robots made to take them: things cost what they cost, and if it's too much we rethink the course rather than buy kit that can't do it.
 
 ## At a glance: what it costs
 Rough totals for a class of 12, rounded. Each includes everything that setup needs from the [shopping list](#the-shopping-list) below, with a camera and a laser distance sensor for every team's robot.
@@ -11,7 +11,6 @@ Rough totals for a class of 12, rounded. Each includes everything that setup nee
 | Setup | Teams of 2 | Teams of 3 | Teams of 4 |
 |---|---|---|---|
 | **Robots only** (Maqueen Plus V2) | £1,050 | **£750** | £620 |
-| Robots only, cheaper (:MOVE Motor, if a camera and sensor fit it) | £900 | £650 | £530 |
 | Drones only (Tello EDU) | £1,500 | £1,150 | £950 |
 | **Half robots, half drones, teams swapping** | £1,550 | **£1,200** | £1,200 |
 | A robot **and** a drone per team, working together | £2,500 | £1,850 | £1,550 |
@@ -72,7 +71,6 @@ Quantities for robots only. For half and half, use the [How many](#how-many-of-e
 
 - **The laser sensor is still to find:** it must plug in (no soldering), fit the robot's sensor sockets, and have a MakeCode extension. Bare VL53L0X boards (£4 to £17) need wiring and code we'd have to check.
 - **The newer HuskyLens 2** is £86.30 (The Pi Hut, sold out).
-- **Cheaper with the :MOVE Motor** (£34.50, with a £9.90 Klaw gripper), but only if a camera and laser sensor fit it: it doesn't have the Maqueen's sockets for extra sensors (to check). Other robots: [Choosing the robot](#choosing-the-robot).
 
 ### 3. Drones (if we're doing drones)
 | Item | How many | Each | Cost |
@@ -87,7 +85,6 @@ Also needed: **a room to fly in** (a hall, or a cleared, marked-off area with no
 | Robot | Each | Built in | Extra sensors? | Notes |
 |---|---|---|---|---|
 | **[DFRobot Maqueen Plus V2](https://thepihut.com/products/micro-maqueen-plus-v2-aa-battery-advanced-stem-education-robot-for-micro-bit)** (front-runner) | about £48 (sold out at The Pi Hut; RS about £47.54) | Line sensors, ultrasonic sensor (check it's included), lights | **Yes:** made to take a HuskyLens, with sockets for more sensors | Gripper kits from DFRobot. AA or 18650 versions: get AA. |
-| [Kitronik :MOVE Motor](https://kitronik.co.uk/products/5683-move-motor-for-the-bbc-micro-bit) | £34.50 (The Pi Hut); £33.60 from Kitronik | Line sensors, ultrasonic sensor, 4 colour lights, buzzer | To check: maybe not | UK maker, like the rest of our kit. The cheap **Klaw** gripper fits it (check it's still made). Great if a camera fits. |
 | [Elecfreaks Smart Cutebot](https://thepihut.com/products/micro-bit-smart-cutebot) | £29 (The Pi Hut, 12 in stock) | Line sensors, headlights; a socket for an ultrasonic sensor | To check | Cheapest. Check what's included. |
 | [Elecfreaks Smart Cutebot Pro](https://thepihut.com/products/smart-cutebot-pro-for-micro-bit) | £67.10 (The Pi Hut) | More sensors, encoders for exact distances | To check | Probably too dear, and lithium batteries need more care. |
 
@@ -115,7 +112,6 @@ Drones cost **three or four times as much as a robot**, and a crash costs propel
 - [ ] Check every price and stock (the Maqueen Plus V2 was sold out at The Pi Hut).
 - [ ] Check the Maqueen Plus V2 comes with its ultrasonic sensor, and price its gripper.
 - [ ] Find a plug-in laser distance sensor with a MakeCode extension that fits the robot.
-- [ ] Check whether a HuskyLens and a laser sensor fit the :MOVE Motor (the cheaper robot).
 - [ ] If drones: check the Tello EDU is still made, and that our laptops can run Python with its libraries and fly it.
 - [ ] Decide the team size, and whether to have drones.
 - [ ] Price the batteries, chargers and stationery properly.
