@@ -42,7 +42,7 @@ The robots' senses are the heart of the course (all of them: [The senses we cove
 ## Drones (only if we go with them)
 | Item | How many | Notes |
 |---|---|---|
-| A drone (front-runner: **Tello EDU**: a camera Python can use, a laser height sensor, mission pads) | depends on the plan: see [BOM.md](BOM.md#how-many-of-everything) | With **propeller guards**, always. |
+| A drone (front-runner was the **Tello EDU**: a camera Python can use, a laser height sensor, mission pads; but it's discontinued, see [BOM.md](BOM.md#choosing-the-drone)) | depends on the plan: see [BOM.md](BOM.md#how-many-of-everything) | With **propeller guards**, always. |
 | A laptop per drone, set up beforehand | 1 per drone | Python plus the drone and camera libraries, installed before class. It joins the drone's WiFi, so no internet while flying. |
 | Mission pads | come with the drone | Printed mats it recognises from above. |
 | Spare batteries and propellers | a spares kit per drone | Propellers break in crashes. Batteries fly a few minutes each. |

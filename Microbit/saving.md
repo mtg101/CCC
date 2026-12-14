@@ -8,10 +8,14 @@ MakeCode (https://makecode.microbit.org/) saves your project in **that laptop's 
 
 ## Carry on at home: Share it
 This is how you keep a project and carry on with it at home, with no account. Before you go:
-1. In MakeCode, click **Share** (next to the project name), then **Share Project**.
-2. MakeCode shows your project's **link** (like `makecode.com/_AbC123`) and a **QR code**. Take it home one of these ways:
-   - **Scan the QR code** with a phone (yours, or a grown-up's at pickup), and save the link.
-   - **Copy the link onto paper** (it's short).
+1. In MakeCode, click the **Share** button at the top (three dots joined by lines), then **Share Project**.
+
+   ![MakeCode with the Share box open: 1, the Share button in the top bar; 2, the purple Share Project button under the project's name](images/saving/share_1.png)
+2. MakeCode shows your project's **link** (like `makecode.microbit.org/_AbC123xyz`) and a small **QR code**. Take it home one of these ways:
+   - **Scan the QR code** with a phone (yours, or a grown-up's at pickup), and save the link. Click the QR code first to make it big: it's easier to scan.
+   - **Copy the link onto paper** (it's short: just the letters after the `_` matter, so copy them carefully, capitals and all).
+
+   ![MakeCode's Share box after sharing: 1, the project's link, with a Copy button; 2, the QR code, which you click to make big and then scan](images/saving/share_2.png)
 3. At home, open the link (or type it into a browser): your project opens in MakeCode, and you can carry on with it there. It works in the simulator, so you don't need a micro:bit.
 
 The link keeps working, so you can come back to it any time. Anyone with the link can see the project, so don't put your full name in it.

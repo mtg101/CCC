@@ -16,7 +16,7 @@ Every course uses the same step-by-step guide to pairing a micro:bit and downloa
 The pictures in the handouts are made by scripts in [tools/](tools/), never by hand, so they're easy to change and redo:
 - **Wiring diagrams** (and the same circuits step by step, a few wires at a time): [tools/draw_wiring.py](tools/draw_wiring.py), into each course's `diagrams/`.
 - **Idea pictures** (how something works: an echo, a replay attack, Alice, Bob and Eve): [tools/draw_ideas.py](tools/draw_ideas.py), into each course's `ideas/`.
-- **Editor screenshots and short GIFs** (the blocks, the dot popup, autocomplete, a red squiggle), and **what you'll make** (the finished program running in the simulator: a still, or a GIF if it moves), taken from the real MakeCode and python.microbit.org: [tools/screenshots/](tools/screenshots/make_screenshots.js), into each course's `images/`. Rerun it when an editor changes how it looks.
+- **Editor screenshots and short GIFs** (the blocks, the dot popup, autocomplete, a red squiggle), and **what you'll make** (the finished program running in the simulator: a still, or a GIF if it moves), taken from the real MakeCode and python.microbit.org: [tools/screenshots/](tools/screenshots/make_screenshots.js), into each course's `images/` (and the Share box for [saving.md](saving.md) into `images/saving/`: that one publishes a little heart project on MakeCode each time, so it only runs when asked for by name). Rerun it when an editor changes how it looks.
 - **Photos of the real kit** (which leg is longer, which way a part goes in) are taken by hand: the list is in [PLAN](../PLAN.md).
 - The pairing screenshots in [connecting.md](connecting.md) were taken by hand too: the browser's own pairing box can't be scripted.
 

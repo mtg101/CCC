@@ -294,6 +294,7 @@ async function annotate(page, items) {
       if (side === "right") Object.assign(tag.style, { left: b.x + b.width + 10 + "px", top: b.y + b.height / 2 - 14 + "px" });
       if (side === "left") Object.assign(tag.style, { right: innerWidth - b.x + 10 + "px", top: b.y + b.height / 2 - 14 + "px" });
       if (side === "below") Object.assign(tag.style, { left: b.x + "px", top: b.y + b.height + 10 + "px" });
+      if (side === "below-left") Object.assign(tag.style, { right: innerWidth - b.x - b.width + "px", top: b.y + b.height + 10 + "px" });
       if (side === "above") Object.assign(tag.style, { left: b.x + "px", top: b.y - 40 + "px" });
       document.body.append(frame, tag);
     }
@@ -387,6 +388,48 @@ radio.on_received_number(on_received_number)
 const SWITCH = { x: 410, y: 0, width: 345, height: 64 };
 
 const SHOTS = [
+  {
+    // For saving.md: the Share box, before and after. **This publishes a real project** (a heart called "My heart")
+    // on makecode.microbit.org, where anyone with its link can see it, so it only runs when asked for by name:
+    //   node Microbit/tools/screenshots/make_screenshots.js saving-share
+    // It writes share_1.png itself (the box before you share), and returns the crop for share_2.png (the link and QR code).
+    name: "saving-share", out: ["images/saving/share_2.png"], byNameOnly: true,
+    async run(mc) {
+      const p = mc.page;
+      await p.goto(MAKECODE, { waitUntil: "domcontentloaded", timeout: 120000 });
+      await p.waitForSelector(".newprojectcard", { timeout: 120000 });
+      await sleep(500);
+      await p.click(".newprojectcard");
+      await sleep(800);
+      await p.keyboard.type("My heart");
+      await p.keyboard.press("Enter");
+      await p.waitForSelector(".blocklySvg", { timeout: 120000 });
+      await sleep(1500);
+      await p.keyboard.press("Escape");
+      await sleep(800);
+      await mc.toPython();
+      await mc.setPython("basic.show_icon(IconNames.HEART)\n");
+      await mc.toBlocks();
+      const shareButton = p.locator(".shareproject").filter({ visible: true }).first();
+      await shareButton.click();
+      await sleep(2000);
+      const publish = p.locator("[role=dialog] button").filter({ hasText: "Share Project" }).filter({ visible: true }).last();
+      await annotate(p, [{ box: await shareButton.boundingBox(), text: "Share", side: "left" },
+                         { box: await publish.boundingBox(), text: "Share Project", side: "below" }]);
+      await sleep(300);
+      await p.screenshot({ path: path.join(MICROBIT, "images/saving/share_1.png"), clip: { x: 0, y: 0, width: 1280, height: 600 } });
+      await p.evaluate(() => document.querySelectorAll("body > div[style*='99998'], body > div[style*='99999']").forEach((d) => d.remove()));
+      await publish.click();
+      await p.waitForSelector("img.qrcode-image", { timeout: 60000 });
+      await sleep(2000);
+      const qr = await p.locator("button.project-qrcode").first().boundingBox();
+      const link = await p.locator("input[aria-label='Your shareable project link']").boundingBox();
+      await annotate(p, [{ box: link, text: "Your link", side: "above" },
+                         { box: qr, text: "QR code: click it to make it big, then scan it", side: "below-left" }]);
+      await sleep(300);
+      return { x: 160, y: 243, width: 960, height: 320 };
+    },
+  },
   {
     name: "btp3-switch-javascript", out: [BTP, "images/week_3/switch_javascript.png"],
     async run(mc) {
@@ -919,7 +962,9 @@ async function gif(browser, shot, file) {
 
 (async () => {
   const wanted = process.argv.slice(2);
-  const shots = [...SHOTS, ...SIM_SHOTS, ...PY_SHOTS].filter((s) => !wanted.length || wanted.some((w) => s.name.startsWith(w)));
+  // A shot marked byNameOnly (one that publishes something) only runs when its name is given.
+  const shots = [...SHOTS, ...SIM_SHOTS, ...PY_SHOTS].filter((s) =>
+    wanted.length ? wanted.some((w) => s.name.startsWith(w)) && (!s.byNameOnly || wanted.includes(s.name)) : !s.byNameOnly);
   if (!shots.length) { console.log("Nothing matches. Names:\n" + [...SHOTS, ...SIM_SHOTS, ...PY_SHOTS].map((s) => "  " + s.name).join("\n")); return; }
   const browser = await launch();
   let failed = 0;

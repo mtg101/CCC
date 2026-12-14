@@ -55,7 +55,7 @@ Quantities for robots only. For half and half, use the [How many](#how-many-of-e
 ### 1. Every class: batteries and maps
 | Item | Teams of 2 | Teams of 3 | Teams of 4 | Cost | Notes |
 |---|---|---|---|---|---|
-| Rechargeable AA batteries (NiMH) | 64 | 48 | 40 | **£40 to £60** (to check) | 2 sets per robot, so a flat set swaps straight out. Check how many each robot takes. |
+| Rechargeable AA batteries (NiMH) | 64 | 48 | 40 | **£40 to £60** (to check) | 2 sets of 4 per robot, so a flat set swaps straight out. The Maqueen Plus V2 takes 4 AA (checked 14 December 2026). |
 | AA battery chargers, 8 bays or more | 2 | 2 | 2 | **about £30** (to check) | |
 | Lining paper roll, about 10 m | 1 | 1 | 1 | **about £5** (to check) | Teams draw their own maps on it: no printed mats. |
 | Black insulating tape, 19 mm | 10 rolls | 8 rolls | 6 rolls | **about £8** (to check) | The lines the robots follow. |
@@ -84,7 +84,7 @@ Also needed: **a room to fly in** (a hall, or a cleared, marked-off area with no
 ## Choosing the robot
 | Robot | Each | Built in | Extra sensors? | Notes |
 |---|---|---|---|---|
-| **[DFRobot Maqueen Plus V2](https://thepihut.com/products/micro-maqueen-plus-v2-aa-battery-advanced-stem-education-robot-for-micro-bit)** (front-runner) | about £48 (sold out at The Pi Hut; RS about £47.54) | Line sensors, ultrasonic sensor (check it's included), lights | **Yes:** made to take a HuskyLens, with sockets for more sensors | Gripper kits from DFRobot. AA or 18650 versions: get AA. |
+| **[DFRobot Maqueen Plus V2](https://thepihut.com/products/micro-maqueen-plus-v2-aa-battery-advanced-stem-education-robot-for-micro-bit)** (front-runner) | about £48 (sold out at The Pi Hut; RS about £47.54) | Line sensors, ultrasonic sensor (included: checked 14 December 2026), lights | **Yes:** made to take a HuskyLens (it plugs into the robot's 5V I2C socket with its own cable; MakeCode has a HuskyLens extension), with sockets for more sensors | Gripper kits from DFRobot. AA or 18650 versions: get AA. |
 | [Elecfreaks Smart Cutebot](https://thepihut.com/products/micro-bit-smart-cutebot) | £29 (The Pi Hut, 12 in stock) | Line sensors, headlights; a socket for an ultrasonic sensor | To check | Cheapest. Check what's included. |
 | [Elecfreaks Smart Cutebot Pro](https://thepihut.com/products/smart-cutebot-pro-for-micro-bit) | £67.10 (The Pi Hut) | More sensors, encoders for exact distances | To check | Probably too dear, and lithium batteries need more care. |
 
@@ -93,7 +93,7 @@ Drones cost **three or four times as much as a robot**, and a crash costs propel
 
 | Drone | Each | Coded with | Senses | Notes |
 |---|---|---|---|---|
-| **[Ryze Tello EDU](https://www.dronesdirect.co.uk/p/telloedu/dji-tello-edu-drone)** (front-runner) | about £138 to £155 | Python (or Scratch) on a laptop, over the drone's WiFi | **A camera Python can use**, a downward laser for height, mission pads | The only one whose camera our code can use: students' Python sees the picture and steers. Ready to fly, very stable. **To check:** it's still made; the laptop joins the drone's WiFi, so it loses the internet while flying; and Python plus its drone and camera libraries must be installed on the laptops beforehand. |
+| **[Ryze Tello EDU](https://www.dronesdirect.co.uk/p/telloedu/dji-tello-edu-drone)** (front-runner) | about £138 to £155 | Python (or Scratch) on a laptop, over the drone's WiFi | **A camera Python can use**, a downward laser for height, mission pads | The only one whose camera our code can use: students' Python sees the picture and steers. Ready to fly, very stable. **But it's **discontinued**: DJI stopped selling the Tello and its education range in January 2024, so only leftover stock is left, and spare parts will run out.** Also: the laptop joins the drone's WiFi, so it loses the internet while flying; and Python plus its drone and camera libraries must be installed on the laptops beforehand. |
 | [Robolink CoDrone EDU](https://uk.robotshop.com/products/codrone-edu) | about £200 to £240 | Python or Blockly on a laptop, through its controller | Front and downward lasers, colour sensors underneath (only when landed). **No camera** | Lidar, but no seeing. The dearest. |
 | [MakeKit Air:bit 2](https://uk.robotshop.com/products/airbit-2-programmable-drone-kit-w-2x-microbit) | £106 without micro:bits (RobotShop) | A micro:bit in MakeCode, flown with a second micro:bit | Its optional WiFi camera only sends video to a phone: **code can't see**. A socket for sensors (which ones work: to check) | The best fit with micro:bits (same editor, same radio), and students build it (check: no soldering). Doesn't give us seeing. |
 
@@ -110,9 +110,9 @@ Drones cost **three or four times as much as a robot**, and a crash costs propel
 
 ## To do
 - [ ] Check every price and stock (the Maqueen Plus V2 was sold out at The Pi Hut).
-- [ ] Check the Maqueen Plus V2 comes with its ultrasonic sensor, and price its gripper.
+- [ ] Price the Maqueen Plus V2's gripper. (Its ultrasonic sensor comes in the box, and it takes 4 AA: checked 14 December 2026.)
 - [ ] Find a plug-in laser distance sensor with a MakeCode extension that fits the robot.
-- [ ] If drones: check the Tello EDU is still made, and that our laptops can run Python with its libraries and fly it.
+- [ ] If drones: the Tello EDU is discontinued (January 2024). Find another drone whose camera Python can use, or decide whether leftover Tello stock is worth it with spares running out. Then check our laptops can run Python with its libraries and fly it.
 - [ ] Decide the team size, and whether to have drones.
 - [ ] Price the batteries, chargers and stationery properly.
 - [ ] Buy **one** robot with its camera and sensor (and one drone, if we're doing drones) to try, before a class set.

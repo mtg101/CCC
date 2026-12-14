@@ -21,6 +21,8 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         alice_bob_eve    Week 5: a Caesar-scrambled message: Bob can read it, Eve can't
         end_to_end       Week 5: what the servers in the middle can see, with and without end-to-end encryption
         paint            Week 5: the paint trick: agree a secret colour while Eve watches
+    micro:bits: Python Robotics, ideas/:
+        sense_think_act  the course sketch's big idea: every robot senses, thinks and acts, over and over
 """
 import shutil
 import subprocess
@@ -31,6 +33,7 @@ from xml.sax.saxutils import escape
 MICROBIT_DIR = Path(__file__).resolve().parent.parent
 BLOCKS = "1 - Microbits - Blocks to Python"
 HACKERS = "2 - Microbits - Python Hackers"
+ROBOTICS = "3 - Microbits - Python Robotics"
 WIDTH = 1000
 
 STYLE = """
@@ -400,6 +403,29 @@ def rubber_duck():
     return p
 
 
+def sense_think_act():
+    p = Pic("Every robot: sense, think, act, over and over", 440)
+    steps = [("Sense", "what's around me?", "sonar, lines, camera", "a wall, 8 cm ahead", BLUE, "#e7f5ff", "#74c0fc"),
+             ("Think", "what should I do?", "the code: if, modes", "closer than 10 cm?", PURPLE, "#f3f0ff", "#b197fc"),
+             ("Act", "do it", "wheels, gripper, lights", "turn left", GREEN, "#ebfbee", "#8ce99a")]
+    for i, (big, a, b, eg, colour, fill, edge) in enumerate(steps):
+        x = 180 + i * 320
+        p.add(f'<rect x="{x - 120}" y="80" width="240" height="150" rx="16" fill="{fill}" stroke="{edge}" stroke-width="2"/>')
+        p.text(x, 122, big, "big", fill=colour)
+        p.text(x, 156, a, "sub", font_size="16px")
+        p.text(x, 182, b, "sub", font_size="16px")
+        p.bubble(x, 270, eg, colour)
+        if i < 2:
+            p.arrow(x + 126, 155, x + 194, 155, "#333")
+    # Back round from Act to Sense: the loop.
+    p.add('<path d="M820,300 C820,350 820,350 760,350 L240,350 C180,350 180,350 180,300" fill="none" stroke="#333" '
+          'stroke-width="4" stroke-dasharray="10 8"/>')
+    p.add('<polygon points="180,288 170,306 190,306" fill="#333"/>')
+    p.text(500, 340, "...then sense again, many times a second", "sub", font_size="16px")
+    p.notes(400, ["A robot vacuum, a self-driving car and a Mars rover all do this. Each week adds a new way to sense or act."])
+    return p
+
+
 PICTURES = {
     "radio_groups": (BLOCKS, radio_groups),
     "what_conducts": (BLOCKS, what_conducts),
@@ -413,6 +439,7 @@ PICTURES = {
     "alice_bob_eve": (HACKERS, alice_bob_eve),
     "end_to_end": (HACKERS, end_to_end),
     "paint": (HACKERS, paint),
+    "sense_think_act": (ROBOTICS, sense_think_act),
 }
 
 

@@ -7,17 +7,19 @@ Every robot, from a toy buggy to a self-driving car or a Mars rover, does the sa
 2. **Think:** what should I do about it? (The code: `if`, modes, maths.)
 3. **Act:** move, turn, grab, light up, beep.
 
+![Three boxes in a loop: Sense (what's around me? a wall, 8 cm ahead), Think (what should I do? closer than 10 cm?), Act (do it: turn left), then a dashed arrow back to Sense: sense again, many times a second](ideas/sense_think_act.png)
+
 Each week adds one new way to sense or act, and one new way to think. Students already know the thinking from Blocks to Python and Python Hackers (functions, `if`, loops, modes, debugging, test tables): now it moves.
 
 ## How it would run
-- **Teams of 2 or 3 per robot**, not one each: robots cost too much, and robots are better in teams anyway (one drives the code, one watches the robot, one keeps the test table). Swap jobs each step.
-- **The same class shape as the other micro:bit courses:** a Start here step in the first 5 minutes (the robot does *something*), then down the page, then challenges and more to try. Fast teams never run out.
+- **Teams of 2, 3 or 4 per robot**, not one each: robots cost too much, and robots are better in teams anyway (one drives the code, one watches the robot, one keeps the test table). Swap jobs each step. What each team size costs: [BOM.md](BOM.md#at-a-glance-what-it-costs).
+- **The same class shape as the other micro:bit courses:** a Start here step in the first 5 minutes (the robot does *something*), then **Today**'s 3 to 5 steps (each a line on the handout, linking to its own tutorial page), then **More** for teams who finish. Fast teams never run out.
 - **A floor area per team,** taped out, so robots don't crash into each other. **Teams draw their own maps** on big paper (roads in black tape, buildings and signs in pen): cheaper than printed mats, and much more fun. Plus one shared big map for missions.
 - **Debugging is physical now:** "is it the code, the robot, or the floor?" A robot that turns 85° instead of 90° isn't a bug in your code: it's the real world. Measuring and adjusting (calibrating) is part of every week.
 - **Test tables** from Python Hackers carry on: write down what the robot should do, run every row after every change.
 
 ## Two ways to run it
-**A. Structured:** the six weeks below, one handout a week, like the other micro:bit courses. Everyone does the same Start here step, then works down the page at their own speed.
+**A. Structured:** the six weeks below, one handout a week, like the other micro:bit courses. Everyone does the same Start here step, then Today's steps at their own speed, and More if they finish.
 
 **B. Gatchaman teams:** the [Science Ninja Team Gatchaman](../../Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) way. Robots suit it well: they're naturally a team thing, open-ended, and full of "how do we make it do *that*?" problems.
 - **Weeks 1 and 2 together:** everyone does *Make it move* and *Don't crash*, so every team knows how to drive and sense.
