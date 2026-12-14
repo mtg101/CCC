@@ -50,7 +50,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 - **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Use the spare male headers. Check every LED lights, and every button clicks.
 - **Before Week 1, too:** split the big box of breadboard wires into a small bag per kit, a mix of every length.
 - **Every week:** count the parts back into each box at the end. Top up LEDs, resistors and buttons from the spares.
-- **Before Week 2:** check every screen's pin labels. If any are in a different order from the diagram (GND, VCC, SCL, SDA), mark them, and tell those pairs.
+- **Before Week 2:** check every screen's pin labels. If any are in a different order from the diagram (GND, VCC, SCL, SDA), mark them, and tell those pairs. Check every distance sensor's labels too (VCC, TRIG, ECHO, GND), and that each one reads a distance (the "How far away?" code).
 - **Before Week 3:** check every infrared remote has a battery and shows its codes (the quick win's code), and every receiver's legs are straight.
 - **Before Week 4:** check each sensor's pin labels against the diagrams the same way, and that every reed switch's glass is whole. Bring the see-through locks and picks, and practise the demo (5 to 10 minutes: the pins, the shear line, picking one pin at a time).
 - **Before Week 4, too:** check every card reader reads its card (the "What's my card's number?" code), and label each kit's cards with a number on a sticker, so they go back in the right box.
