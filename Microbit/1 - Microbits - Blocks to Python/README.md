@@ -9,7 +9,7 @@ A 6-week course. Students make a tiny real computer do what they tell it: its li
 |---|---|---|---|
 | 1 | [**Hello micro:bit**](https://mtg101.github.io/CCC/mb-btp-1) ([Markdown](week_1.md)) | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
 | 2 | [**Radio and Clips**](https://mtg101.github.io/CCC/mb-btp-2) ([Markdown](week_2.md)) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
-| 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | Flip to Python: every block is a line of text. Type your first program | On your own |
+| 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | What a typed language is. Flip Week 1's dice to Python, read it line by line against the blocks, then type your first program | On your own |
 | 4 | [**Why Type? Blocks vs Python**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
 | 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk and sing, the light strip with your own function, your own techno track | On your own |
 | 6 | [**Radio Treasure Hunt**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | Hide a beacon, and find the other pair's with a detector you write in Python: radio signal strength, levels and averages | **Pairs** |

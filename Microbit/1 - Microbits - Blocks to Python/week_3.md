@@ -8,12 +8,16 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I typed the dice code, but there's a red line under `randint`", not just "it's broken".
 
-**Listen to this first.** An assistant will play you **[Techno:bit](https://github.com/mtg101/Techno-bit)**: one micro:bit playing a whole tune, bass, tune and drums all at once. You can't do that with blocks: they're stuck playing one sound at a time. Techno:bit is written in **MicroPython**, "real" Python for the micro:bit (you'll write some in Week 5), which can mix sounds together. Python is a language real programmers use every day. And here's the secret: your blocks have been writing Python for you the whole time.
+So far you've coded by snapping blocks together. Most programmers don't use blocks: they **type** their code, as words and symbols, in a **programming language**. There are hundreds of languages. **Python** is one of the most popular in the world: it runs websites, science experiments, games and AI.
 
-### Quick win: a shake dice, then flip it
-1. Start a **New Project**. Build a dice in blocks: **on shake** → **show number**, with **pick random 1 to 6** inside it.
+Here's the secret: **your blocks have been Python all along.** MakeCode shows your program as blocks to make it easy to start, but it can show you exactly the same program as typed text. Today you flip between the two, learn to read Python, and type your first program.
+
+**What's different about typing?** The ideas are the ones you already know: things that happen when you press a button, loops, `if`, variables. Only the way you write them changes. But blocks only snap in where they fit, so they stop you making some mistakes. When you type, nothing stops you typing something wrong, and the computer reads every letter exactly as you typed it: spelling, capital letters, brackets and spaces all matter. You'll see how to find and fix those mistakes later on.
+
+### Quick win: Week 1's dice, flipped to Python
+1. Start a **New Project**. Build the dice from Week 1 again: it's three blocks. **on shake** → **show number**, with **pick random 1 to 6** inside it.
 2. Test it in the simulator: click **SHAKE** on the micro:bit on the left.
-3. Switch to **Python**. At the top of MakeCode there's a switch with two halves: **Blocks**, and a second half that says **JavaScript** or **Python**.
+3. Now **flip** it to Python. At the top of MakeCode there's a switch with two halves: **Blocks**, and a second half that says **JavaScript** or **Python**.
    - **It says Python?** Click it.
    - **It says JavaScript?** Click the little **arrow ▾** on its right, and pick **Python**. From then on MakeCode remembers, and the switch says Python.
    - Code full of `{ }` and `;`? That's JavaScript, another language. Use the arrow to pick **Python** instead.
@@ -26,7 +30,20 @@ def on_gesture_shake():
 input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 ```
 
-That's the same program, written as Python!
+**What just happened?** You didn't change your program at all: you changed how MakeCode **shows** it. The blocks and the Python are one program, shown two ways, like a clock with hands and a digital clock: the same time, shown differently. MakeCode can show it either way, so you can flip back and forth whenever you like. Click **SHAKE** again: it still works.
+
+### Reading your first Python
+Three lines, and every bit of them comes from one of your blocks. Read them with your blocks in mind (flip back to look if you like):
+
+| The Python | What it means | Your block |
+|---|---|---|
+| `def on_gesture_shake():` | "Here's a set of instructions, called `on_gesture_shake`." `def` is short for **define**. The `:` at the end means "the instructions start on the next line". | The inside of **on shake** |
+| `basic.show_number(randint(1, 6))` | The instructions. This line is **pushed in** (indented), and that's how Python knows it's inside. `show_number` is the block's name, with `_` instead of spaces. The brackets `( )` hold what goes in the block's gap: `randint(1, 6)` is **pick random 1 to 6** ("rand" for random, "int" for integer, a whole number). | **show number**, with **pick random** inside |
+| `input.on_gesture(Gesture.SHAKE, on_gesture_shake)` | "When the micro:bit is **shaken**, run `on_gesture_shake`." This line joins the shake to the instructions. | The top of **on shake** |
+
+Two things to spot:
+- **The word before the dot is the drawer the block came from.** `basic.show_number` is in the **Basic** drawer, and `input.on_gesture` is in **Input**. Look at the drawers' names in Blocks: `music.`, `led.` and `radio.` are drawers too. That's how Python keeps hundreds of commands tidy.
+- **The order looks back to front.** In Blocks, **on shake** sits on top. In Python, the instructions come first, then the line that says when to run them.
 
 **Change it, by typing:** change `6` to `20`, then flip back to **Blocks**. What happened to the blocks? Change `SHAKE` to `LOGO_UP` (delete `SHAKE`, then type a dot after `Gesture` to see the choices). How do you roll the dice now?
 
@@ -51,7 +68,7 @@ Handy tricks:
 - Did you notice the list that popped up while you typed? After `basic.`, the editor suggests what can come next. You don't have to type it all: the arrow keys and **Enter** pick from the list. Real programmers use this all the time. Try it on your next line.
 - Stuck? Flip to **Blocks**, add the block you need, and flip back: it writes the Python for you.
 
-**What's `def`?** It means "define": a set of instructions with a name. The line after it says when to run them. The lines pushed in (indented) are what's inside. **In Python, the indent is the block.**
+**Spot the same shape as the dice:** each `def` names a set of instructions, the lines pushed in are what's inside, and the line after says when to run them. The first line isn't in a `def` at all, so it runs once, as soon as the micro:bit starts (like **on start**). **In Python, the indent is the block.**
 
 ### Bug hunt
 A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is called **debugging**, and it's a big part of programming.
