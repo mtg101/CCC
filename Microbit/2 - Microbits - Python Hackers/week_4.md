@@ -301,7 +301,7 @@ Still going? Pick any of these: they're not in order.
 - **Both must agree:** an alarm that's fooled by a coat moving on a hanger is annoying. Only go off if the PIR **and** the door both see something within 10 seconds. Harder to fool, or easier?
 - **Hide the code:** the safe shows each letter as you type it, so anyone looking over your shoulder sees the code. Show a dot instead. (That's why cash machines tell you to cover the keypad.)
 - **How far can it read?** Move a card slowly towards the reader. Does it read through a book? Your hand? A metal pencil tin? (That's why some people keep bank cards in a metal wallet.)
-- **Treasure chests:** turn the cards into treasure chests for an adventure game: gold, a potion or a monster. Keep `hp` and `gold` as the player's **stats**, and a list of chests already `opened`. Hide the cards round your table, and play each other's games. (Or write the loot onto each card's chip: `MFRC522.write("gold")`, and `MFRC522.read()` to read it back.)
+- **Treasure chests:** turn your card and fob into treasure chests for an adventure game: gold, a potion or a monster. Keep `hp` and `gold` as the player's **stats**, and a list of chests already `opened`. Hide the cards round your table, and play each other's games. (Or write the loot onto each card's chip: `MFRC522.write("gold")`, and `MFRC522.read()` to read it back.)
 - **A remote-control safe:** type the safe's code on last week's infrared remote. (The receiver used pin 8, and so does the PIR: move one.)
 
 ### Download it to your micro:bit

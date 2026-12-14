@@ -22,7 +22,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 | Jumper wires, male-to-male (in the 5609 box, plus spares): from the breakout to the breadboard | 16 or more | Week 1 |
 | Bag of breadboard wires (pre-cut, lie flat): for short joins on the breadboard | about 120, a share of the big box | Week 1 |
 | Red, amber and green LEDs | 2 of each | Week 1 |
-| 220 Ω resistors (red, red, brown) | 6 | Week 1 |
+| 220 Ω resistors (red, red, brown), for the LEDs | 6 | Week 1 |
 | Tall buttons (tactile switches) | 4 | Week 1 (all 4 in Week 2) |
 | Knob (10K potentiometer) | 1 | Week 1 |
 | RGB LED (common cathode, diffused) | 1 | Week 1 |
@@ -31,7 +31,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 | Mini PIR motion sensor | 1 | Week 4 |
 | Reed switch and a magnet | 1 of each | Week 4 |
 | Infrared receiver (TSOP38238), an infrared LED, and a small infrared remote (NEC), with its battery | 1 of each | Week 3 |
-| Card reader (Joy-it RC522), with its card and fob, plus 3 spare cards | 1 | Week 4 |
+| Card reader (Joy-it RC522), with its card and key fob | 1 | Week 4 |
 | A slip of paper for the remote's codes and the cards' numbers | 1 | Week 3 |
 
 ## For the class

@@ -7,18 +7,27 @@
 ## Total cost
 **About £125, bought once, plus about £4 of fruit each time the course runs.**
 
-| Where from | What | Cost |
-|---|---|---|
-| Kitronik | 3 micro:bit V2 Go packs (£54), 6 packs of crocodile leads (£21.60). Postage **free** (the order is over £50 before VAT) | **£75.60** |
-| The Pi Hut | 7 M5Stack light strips, 50 cm (£39.90), 3 packs of Grove to male jumper cables (£6), postage (£3.99, Royal Mail Tracked) | **£49.89** |
-| **Total, bought once** | Kept in the cupboard and reused every time we run the course | **about £125** |
-| Supermarket, each Week 2 | 7 bananas and 2 bags of easy peelers | **about £4** |
+From nothing (a club with no micro:bits: 14 Go packs, not 3): about £323, plus the fruit.
 
 Prices inc VAT. Kitronik's prices, postage and stock checked 13 December 2026 (all in stock). The Pi Hut's prices and stock checked 13 December 2026 (the strips: 11 left). The details of each item are below.
 
 Back to the [course plan](README.md) · What each week uses in class: [KIT.md](KIT.md)
 
 **How this fits with KIT.md:** KIT.md says what goes on the tables each week. This page is only what we still need to **buy**, with quantities and costs. Keep the two matching.
+
+## Click to buy
+**Ordered December 2026.** For running it again, or another club. The details are below.
+
+**[Kitronik](https://kitronik.co.uk/): £75.60** (postage free)
+- [ ] 3 × [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack) (we had 11: a club starting from nothing needs 14, £252)
+- [ ] 6 × [crocodile leads 2485, 150 mm, pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads)
+
+**[The Pi Hut](https://thepihut.com/): £49.89** (with £3.99 postage)
+- [ ] 7 × [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812)
+- [ ] 3 × [Grove to male jumper cables, pack of 5](https://thepihut.com/collections/new-products-maker/products/grove-4-pin-male-jumper-to-grove-4-pin-conversion-cable-5-pcs-per-pack)
+
+**Total: £125.49**, bought once (from nothing: about £323). Plus, from a supermarket the day before Week 2 (about £4):
+- [ ] 7 × [bananas](https://www.tesco.com/groceries/en-GB/products/275280804) and 2 × [easy peelers, 600 g](https://www.tesco.com/shop/en-GB/products/316925730)
 
 ## Assumptions
 - **Agreed with the Club Manager:** we buy this kit before the course. The breadboard kit is [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/BOM.md)' own shopping list.
@@ -46,9 +55,6 @@ Each pair shares one light strip piece and one set of fruit in Week 2 (a pair we
 | [**Bananas**, loose](https://www.tesco.com/groceries/en-GB/products/275280804) | 1 | 7 bananas = **~£1.12** | ~16p each (Tesco, 12 December 2026) | Week 2's fruit piano, on pin 1. One per pair, plus a spare set. Any supermarket's will do. |
 | [**Easy peelers**](https://www.tesco.com/shop/en-GB/products/316925730) (clementines or satsumas), 600 g bag | 2 | 14 = 2 bags = **~£3** | ~£1.50 a bag (Tesco, 12 December 2026) | One the student holds, clipped to GND, and one on pin 2. A 600 g bag is usually 7 or 8 small ones: count them. Any orange will do. |
 
-> ### **Total: £125.49, bought once**
-> Kitronik **£75.60** (free postage) + The Pi Hut **£49.89** (with postage). Plus about **£4 of fruit** each time the course runs. The same as the [grand total](#grand-total) at the end of this page.
-
 **Why 7 whole strips, cut down:** nobody sells a short strip with wires already on, ready to clip to: guides tell you to solder them, and we don't solder. A piece cut from the middle of a strip needs a strip clip to give it wires, and the only good ones (pre-wired, [DFRobot FIT0865](https://thepihut.com/products/3-pin-led-strip-connector-cables-single-head-5-pieces)) were out of stock in the UK in December 2026; the bare clips you push your own wires into are too fiddly. So each pair gets the plug end of a whole strip, and the leftover 22-light pieces wait in the cupboard. (8 lights is also about the most a micro:bit's 3V pin should power.)
 
 **Later, not in this order:** DFRobot FIT0865 pre-wired strip clips (pack of 5, about £2.80 at The Pi Hut), when they're back in stock. With them, the 7 leftover 22-light pieces become more strips for later courses (cut them shorter, or use them whole with their own power: see [christmas_lights.md](christmas_lights.md)).
@@ -58,14 +64,3 @@ Each pair shares one light strip piece and one set of fruit in Week 2 (a pair we
 ## When it arrives
 - Test one strip before cutting all 7 (see [PLAN.md](../../PLAN.md)): which end is the **input** (the arrows on the strip point away from it), the Grove cable fits its plug, the wire colours (yellow data, red power, black GND), the crocodile clips grip the cable's pins, the cut marks show through the coating, and an 8-light piece runs from the micro:bit's own power at brightness 40 or less.
 - Update the micro:bit count in [CUPBOARD.md](../../CUPBOARD.md) (11 + 3 = 14), and add the strips, cables and crocodile leads.
-
-## Grand total
-
-> ### **Total: about £125, bought once**
-> | Where from | Cost |
-> |---|---|
-> | Kitronik (3 micro:bit Go packs, 6 packs of crocodile leads; free postage) | **£75.60** |
-> | The Pi Hut (7 light strips, 3 packs of Grove cables, postage) | **£49.89** |
-> | **Total** | **£125.49** |
->
-> **Plus about £4 of fruit** each time the course runs (Week 2). Prices inc VAT, checked 13 December 2026.

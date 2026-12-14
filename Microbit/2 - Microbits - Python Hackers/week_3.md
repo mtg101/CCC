@@ -62,7 +62,7 @@ makerbit.on_ir_datagram(on_ir_datagram)
 ### Then: be the remote
 The other part on your breadboard is an **infrared LED**: it looks like a normal LED, but its light is invisible.
 
-1. **Build:** its long leg in **h3**, short leg in **h4**. Pin **0** → **j3**, and a 220 Ω resistor (red, red, brown) from **i4** → the **− line**. Like Week 1's LED.
+1. **Build:** its long leg in **h3**, short leg in **h4**. Pin **0** → **j3**, and a resistor from your box (220 Ω, red, red, brown, like Week 1's) from **i4** → the **− line**. Like Week 1's LED.
 
    ![Step 3 of 3: the infrared LED with its long leg in h3 and short leg in h4, pin 0 to j3, and a 220 ohm resistor from i4 to the minus line.](diagrams/ir_oled_step3.png)
 
