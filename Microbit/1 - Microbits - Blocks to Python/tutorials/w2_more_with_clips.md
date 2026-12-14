@@ -2,8 +2,6 @@
 ## More with clips
 Got the [fruit piano](w2_fruit_piano.md) working? Try these, in any order. MakeCode: https://makecode.microbit.org/
 
-![The light strip in MakeCode's simulator: crocodile clips from pin 0, 3V and GND, and a rainbow moving along the lights.](../images/week_2/rainbow.gif)
-
 ### A human chain
 One partner holds the GND orange, the other taps the banana, and you **hold hands**. Does it still play? The current goes through both of you! Join up with another pair and try a chain of 4.
 

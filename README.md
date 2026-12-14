@@ -1,5 +1,5 @@
 # Coding Club Resources
-I needed somewhere to plan things for our coding club, and share with others, and turns out markdown on GitHub is a really easy was to do it. 
+I needed somewhere to plan things for our coding club, and share with others, and turns out markdown on GitHub is a really easy way to do it.
 
 Where each course's planning has got to, and what's still to do: [PLAN.md](PLAN.md).
 
@@ -34,7 +34,7 @@ Cool little devices with lots of sensors you can program. Plus the MakeCode way 
 Ideas for courses beyond Scratch and micro:bit. My own picks are vibe coding with AI, 8-bit retro coding on the ZX Spectrum and C64, and complex things from simple rules (the Game of Life, flocking, fractals), plus other suggestions: music with code, websites, Python games and more. See [the ideas list](Other%20Courses/IDEAS.md).
 
 Plus two concepts that aren't courses yet:
-- [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md): the basic lessons don't work for all the kids. A group project assisted by us (and AI) might be a better way to engage them.
+- [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md): the basic lessons don't work for all the students. A group project assisted by us (and AI) might be a better way to engage them.
 - [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md): what if AIs take down the internet, and the power grid is unstable? Don't worry - we can still have class. And lunch. Two [drop-in classes](Other%20Courses/Butlerian%20Jihad/classes.md) for when it really happens.
 
 

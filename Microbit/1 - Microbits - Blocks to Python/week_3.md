@@ -12,6 +12,9 @@ Here's a secret: **your blocks have been Python all along.** Today you flip betw
 
 ### Start here: Week 1's dice, flipped to Python
 1. Start a **New Project**. Build the dice from Week 1 again: it's three blocks. **on shake** → **show number**, with **pick random 1 to 6** inside it. Test it: click **SHAKE** on the simulator.
+
+   ![The dice in Blocks: on shake, show number, with pick random 1 to 6 inside it.](images/week_3/dice_blocks.png)
+
 2. Now **flip** it to Python. At the top of MakeCode there's a switch with two halves: **Blocks**, and a second half that says **JavaScript** or **Python**.
    - **It says Python?** Click it.
    - **It says JavaScript?** Click the little **arrow ▾** on its right, and pick **Python**. From then on MakeCode remembers.

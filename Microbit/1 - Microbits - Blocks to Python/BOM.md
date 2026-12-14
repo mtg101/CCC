@@ -53,7 +53,7 @@ Each pair shares one light strip piece and one set of fruit in Week 2 (a pair we
 
 **Later, not in this order:** DFRobot FIT0865 pre-wired strip clips (pack of 5, about £2.80 at The Pi Hut), when they're back in stock. With them, the 7 leftover 22-light pieces become more strips for later courses (cut them shorter, or use them whole with their own power: see [christmas_lights.md](christmas_lights.md)).
 
-**Fruit:** buy it the day before Week 2, so it's fresh and firm. Students mustn't eat it afterwards: it's had crocodile clips in it, and been handled by the whole class (and ask the Club Manager about allergies first). Take it home, or compost it.
+**Fruit:** buy it the day before Week 2, so it's fresh and firm. Students mustn't eat it afterwards: it's had crocodile clips on it, and been handled by the whole class (and ask the Club Manager about allergies first). Take it home, or compost it.
 
 ## When it arrives
 - Test one strip before cutting all 7 (see [PLAN.md](../../PLAN.md)): which end is the **input** (the arrows on the strip point away from it), the Grove cable fits its plug, the wire colours (yellow data, red power, black GND), the crocodile clips grip the cable's pins, the cut marks show through the coating, and an 8-light piece runs from the micro:bit's own power at brightness 40 or less.

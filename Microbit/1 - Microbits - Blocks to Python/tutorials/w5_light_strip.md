@@ -3,7 +3,9 @@
 There's one strip between two today: share it with the person next to you, and take turns. Editor: https://python.microbit.org/
 
 ### Clip it on
-The same way as in Week 2 (the [light strip guide](../christmas_lights.md#wiring-it-up) has the picture): **pin 0** to **yellow**, **3V** to **red**, **GND** to **black**.
+The same way as in Week 2: **pin 0** to **yellow**, **3V** to **red**, **GND** to **black** (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).
+
+![Wiring diagram: crocodile clips from the micro:bit's pin 0 to the strip cable's yellow wire, 3V to red, and GND to black. A white wire, if there is one, isn't used.](../diagrams/xmas_microbit_power.png)
 
 ### Code it
 In MicroPython, each light is a list item holding (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.

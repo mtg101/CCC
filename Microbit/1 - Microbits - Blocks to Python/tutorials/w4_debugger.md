@@ -10,7 +10,7 @@ When code runs but does the wrong thing, it helps to slow it right down. MakeCod
 1. Use the loop from [Loops and lists](w4_loops_and_lists.md) that lights the middle row (`for x in range(5):`), in **Python**.
 2. Click the **bug button** under the simulator. The debugger's buttons appear above your code, and a **Variables** panel.
 3. Add a **breakpoint**, a place where the code will stop and wait: click just to the left of the line number of `led.plot(x, 2)`. A red dot appears.
-4. The code runs, and stops at the red dot. That line is highlighted: it's the next one to run. The **Variables** panel shows `x` is 0.
+4. Click the green **restart** arrows in the debugger's buttons above your code (the simulator's own restart is greyed out while you're debugging): the code runs again from the top, and stops at the red dot. That line is highlighted: it's the next one to run. The **Variables** panel shows `x` is 0.
 5. Click **Step over**: one line runs, and the highlight moves on. Keep clicking. Watch `x` go up, and the lights come on one at a time.
 
 **Step over or step into?** When the highlighted line uses a `def` of your own, **step into** goes inside it, one line at a time. **Step over** runs the whole thing in one go and stops on the next line. **Continue** runs until the next red dot.
@@ -29,7 +29,7 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.B, on_button_pressed_a)
 ```
 
-**Use the debugger:** put a red dot on the `show_number` line, and click **SHAKE** a few times. Each time it stops, look at `roll` in **Variables**. Is it always a number a dice could roll? Then press A, and B. Which one smiles?
+**Use the debugger:** put a red dot on the `show_number` line, click the green **restart** arrows, then click **SHAKE** a few times. Each time it stops, look at `roll` in **Variables**. Is it always a number a dice could roll? Then press A, and B. Which one smiles?
 
 Fix both bugs, and test it again.
 

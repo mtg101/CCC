@@ -14,7 +14,7 @@ Numbers assume a class of **12 students** (the most safeguarding allows). We hav
 | Micro-USB **data** cable | 1 per micro:bit + spares | Charge-only cables look identical and won't download. Our 11 are all data cables (checked 13 December 2026): test any new or borrowed one before it's used. |
 | Battery pack (2 × AAA, JST plug) | 1 per micro:bit | For shaking, step counting, Hot Potato and radio. |
 | AAA batteries | 2 per pack + a spare set | Rechargeables are fine. Switch packs off at the end of class! |
-| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [README's checklist](assistant_guide.md#its-not-working-checklist)). |
+| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [assistant's guide's checklist](assistant_guide.md#its-not-working-checklist)). |
 | Projector or big screen | 1 | For this week's short link (the TV page), so students can start as they arrive. |
 
 No headphones needed, in any week: the micro:bits beep out loud, and that's fine. (In Week 2 students *may* try headphones on crocodile clips: see below.)

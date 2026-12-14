@@ -54,5 +54,5 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 - **Before Week 3:** check every infrared remote has a battery and shows its codes (the Start here step's code), and every receiver's legs are straight.
 - **Before Week 4:** check each sensor's pin labels against the diagrams the same way, and that every reed switch's glass is whole. Bring the see-through locks and picks, and practise the demo (5 to 10 minutes: the pins, the shear line, picking one pin at a time).
 - **Before Week 4, too:** check every card reader reads its card (the "What's my card's number?" code), and label each kit's cards with a number on a sticker, so they go back in the right box.
-- **Before Week 5:** split the class into teams of 3 pairs (2 pairs plus a spare micro:bit works too), and give each team its own radio group number (2 to 9). Write them on the board. 
+- **Before Week 5:** split the class into teams of 3 pairs (2 pairs plus a spare micro:bit works too), and give each team its own radio group number (2 to 9). Write them on the board.
 - **Before Week 6:** have an idea which pairs could swap vaults (similar levels attack each other), knowing some pairs will choose to be locksmiths instead, and leave room on the board for the hole numbers.

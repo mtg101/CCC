@@ -8,7 +8,7 @@ Most of these need one micro:bit on its **battery pack**, so you can move it aro
 Button A sends a 1 and B sends a 2. When your partner's micro:bit gets a 1 it plays a short beep and shows a dot; a 2 is a long beep and a dash. Send **SOS** (· · · – – – · · ·), then spell your names using a [Morse code chart](https://en.wikipedia.org/wiki/Morse_code#/media/File:International_Morse_Code.svg). Can your partner write down what you sent?
 
 ### A guard micro:bit
-Put one micro:bit on your pencil case or water bottle. **On shake**, it sends "ALARM". Your partner's micro:bit plays a siren and turns its strip red. Who's touching my stuff?
+Put one micro:bit on your pencil case or water bottle. **On shake**, it sends "ALARM". Your partner's micro:bit plays a siren (and turns its strip red, if it has one clipped on). Who's touching my stuff?
 
 ### A spy sensor
 One micro:bit sends its **light level** (or **temperature**) every second, and your partner's shows it. Put the sender by the window, under the table, in your sleeve. Then make the strip brighter as the number goes up.

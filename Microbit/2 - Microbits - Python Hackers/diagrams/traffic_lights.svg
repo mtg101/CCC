@@ -65,37 +65,36 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <circle cx="606.0" cy="420" r="3.5" fill="#bbb"/>
 <rect x="623.0" y="413" width="14" height="14" fill="#555"/>
 <circle cx="630.0" cy="420" r="3.5" fill="#bbb"/>
-<text x="754.0" y="462" class="pin2 end">Kitronik breakout</text>
-<text x="754.0" y="478" class="pin2 end">(5609 prototyping system)</text>
+<text x="754.0" y="478" class="pin2 end">Kitronik breakout (5609)</text>
 <rect x="240.0" y="100" width="420" height="270" rx="14" fill="#1b1b1b"/>
 <polygon points="240.0,114 254.0,100 310.0,100 240.0,170" fill="#2bb5a0"/>
 <polygon points="320.0,100 360.0,100 320.0,140" fill="#2bb5a0"/>
 <rect x="424.0" y="122" width="52" height="26" rx="13" fill="none" stroke="#c8a24a" stroke-width="4"/>
-<rect x="383.0" y="164" width="6" height="12" fill="#d33"/>
-<rect x="415.0" y="164" width="6" height="12" fill="#d33"/>
-<rect x="447.0" y="164" width="6" height="12" fill="#d33"/>
-<rect x="479.0" y="164" width="6" height="12" fill="#d33"/>
-<rect x="511.0" y="164" width="6" height="12" fill="#d33"/>
-<rect x="383.0" y="194" width="6" height="12" fill="#d33"/>
-<rect x="415.0" y="194" width="6" height="12" fill="#d33"/>
-<rect x="447.0" y="194" width="6" height="12" fill="#d33"/>
-<rect x="479.0" y="194" width="6" height="12" fill="#d33"/>
-<rect x="511.0" y="194" width="6" height="12" fill="#d33"/>
-<rect x="383.0" y="224" width="6" height="12" fill="#d33"/>
-<rect x="415.0" y="224" width="6" height="12" fill="#d33"/>
-<rect x="447.0" y="224" width="6" height="12" fill="#d33"/>
-<rect x="479.0" y="224" width="6" height="12" fill="#d33"/>
-<rect x="511.0" y="224" width="6" height="12" fill="#d33"/>
-<rect x="383.0" y="254" width="6" height="12" fill="#d33"/>
-<rect x="415.0" y="254" width="6" height="12" fill="#d33"/>
-<rect x="447.0" y="254" width="6" height="12" fill="#d33"/>
-<rect x="479.0" y="254" width="6" height="12" fill="#d33"/>
-<rect x="511.0" y="254" width="6" height="12" fill="#d33"/>
-<rect x="383.0" y="284" width="6" height="12" fill="#d33"/>
-<rect x="415.0" y="284" width="6" height="12" fill="#d33"/>
-<rect x="447.0" y="284" width="6" height="12" fill="#d33"/>
-<rect x="479.0" y="284" width="6" height="12" fill="#d33"/>
-<rect x="511.0" y="284" width="6" height="12" fill="#d33"/>
+<rect x="383.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="284" width="6" height="12" fill="#3a3a3a"/>
 <rect x="272.0" y="215" width="36" height="36" fill="#999"/>
 <circle cx="290.0" cy="233" r="11" fill="#222"/>
 <text x="290.0" y="280" class="mb">A</text>

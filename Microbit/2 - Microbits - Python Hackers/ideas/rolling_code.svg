@@ -65,5 +65,5 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="623.0" y="285" width="74" height="30" rx="8" fill="#fff" stroke="#8b3fd1" stroke-width="2"/>
 <text x="660" y="305" class="msg" style="fill:#8b3fd1">open2</text>
 <text x="840" y="325" class="sub">Used already:</text>
-<text x="840" y="350" class="big ok">NO!</text>
+<text x="840" y="350" class="big ok">Stays shut!</text>
 <text x="60" y="450" class="note">The door only opens for a number bigger than the last one it saw, so a copy is no use.</text></svg>

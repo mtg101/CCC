@@ -83,8 +83,6 @@ Press the fob's **A**: the door opens for 3 seconds, then locks again.
 ### Then: spy, and break in
 **The spy** shows every message it hears, remembers the last one, and **B** sends it again:
 
-![A replay attack: the key fob sends open swordfish to the door. Eve, the spy, hears it and copies it, then sends the same message herself, and the door opens.](ideas/replay_attack.png)
-
 ```python
 radio.set_group(7)
 OLED.init(128, 64)
@@ -115,6 +113,8 @@ Fix the door: it only opens for a secret word. Change the fob to send `"open swo
 ```
 
 Now try the spy again. Did the secret word help? (The spy heard the secret word too, and replays it all the same.) **A secret that's shouted across the room isn't a secret.**
+
+![A replay attack: the key fob sends open swordfish to the door. Eve, the spy, hears it and copies it, then sends the same message herself, and the door opens.](ideas/replay_attack.png)
 
 ### Then: a rolling code
 Car key fobs beat replay attacks with a **rolling code**: every press sends a **different** message, and the car never accepts the same one twice. The fob counts its presses:

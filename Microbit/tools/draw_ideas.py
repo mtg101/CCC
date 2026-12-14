@@ -123,9 +123,15 @@ class Pic:
         self._names(x, y + 90, name, sub)
 
     def hand(self, x, y, name="your hand"):
-        self.add(f'<path d="M{x - 18},{y + 110} L{x - 18},{y + 40} Q{x - 18},{y + 20} {x - 8},{y + 20} L{x - 8},{y} '
-                 f'Q{x},{y - 8} {x + 8},{y} L{x + 8},{y + 20} Q{x + 22},{y + 22} {x + 22},{y + 44} L{x + 22},{y + 110} Z" '
-                 f'fill="#f1c27d" stroke="#c68642" stroke-width="2"/>')
+        """An open hand, palm towards the left: four fingers up, the thumb out to the side, and a wrist below."""
+        skin = 'fill="#f1c27d" stroke="#c68642" stroke-width="2"'
+        for dx, top in ((-21, 12), (-7, 0), (7, 4), (21, 18)):          # the fingers, the middle one tallest
+            self.add(f'<rect x="{x + dx - 6.5}" y="{y + top}" width="13" height="{60 - top}" rx="6.5" {skin}/>')
+        self.add(f'<rect x="{x - 29}" y="{y + 40}" width="58" height="56" rx="14" {skin}/>')   # the palm
+        self.add(f'<rect x="{x - 52}" y="{y + 54}" width="40" height="14" rx="7" {skin} '
+                 f'transform="rotate(-35 {x - 16} {y + 68})"/>')                                # the thumb
+        self.add(f'<rect x="{x - 16}" y="{y + 92}" width="32" height="22" {skin}/>')           # the wrist
+        self.add(f'<rect x="{x - 27}" y="{y + 42}" width="54" height="40" rx="12" fill="#f1c27d"/>')  # hide the joins
         self._names(x, y + 134, name, None)
 
     def blob(self, x, y, colour, name=None, r=30):
@@ -256,7 +262,7 @@ def rolling_code():
     p.arrow(530, 330, 790, 330, PURPLE, wave=True)
     p.bubble(660, 305, "open2", PURPLE)
     p.text(840, 325, "Used already:", "sub")
-    p.text(840, 350, "NO!", "big ok")
+    p.text(840, 350, "Stays shut!", "big ok")
     p.notes(450, ["The door only opens for a number bigger than the last one it saw, so a copy is no use."])
     return p
 

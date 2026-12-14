@@ -79,7 +79,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 3. Point your breadboard at your **partner's** receiver (close: it's not as bright as a real remote), and press **A**. Their micro:bit does whatever that button does on their remote. Your micro:bit **is** a remote now!
 4. Check with the phone camera: does your infrared LED flash when you press **A**?
 
-The infrared LED has to be on pin **0, 1 or 2**: it flashes 38,000 times a second inside each flash, and only those pins can do that.
+Inside each flash, the infrared LED flickers 38,000 times a second. The receiver only listens for that flicker, so sunlight and lamps don't set it off.
 
 ### Then: record and replay
 Why type the codes in? Let the micro:bit **record** whatever it hears, and **replay** it on **B**:

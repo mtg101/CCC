@@ -31,9 +31,9 @@ If AIs take down the internet, or even the power grid, these mesh networks keep 
 
 The network round here is good: it reaches across the country, and we can chat on it.
 
-![Catford mesh](local_mesh.jpg)
-![National mesh](country_mesh.jpg)
-![Mesh chat](chat_mesh.jpg)
+![The MeshCore app's map of south-east London, with radio repeaters around Catford, Brockley and Lewisham](local_mesh.jpg)
+![The MeshCore app's map of England, with clusters of mesh radios from Southampton to Norwich, over 100 round London](country_mesh.jpg)
+![The MeshCore app's #london channel: people chatting over the mesh, each message showing how many hops it took](chat_mesh.jpg)
 
 # I've got a kit for a lesson! (Plus a camp stove and ramyun!)
 I have 3 radios (2 on MeshCore, 1 on Meshtastic), and a phone and a tablet with the apps, to show them working.

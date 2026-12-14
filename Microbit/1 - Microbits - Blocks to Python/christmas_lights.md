@@ -49,6 +49,8 @@ Keep the **set strip** and **set brightness** blocks, and swap **show color** fo
 
 Each time round the loop, every colour moves one light along, and the last one wraps back to the start.
 
+![The light strip in MakeCode's simulator: crocodile clips from pin 0, 3V and GND, and a rainbow moving along the lights.](images/week_2/rainbow.gif)
+
 **Change it:** make it faster or slower. Rotate by -1 to go the other way. What does **show rainbow from 1 to 120** look like?
 
 ## Step 3: More patterns to try

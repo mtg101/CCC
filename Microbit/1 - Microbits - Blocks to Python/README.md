@@ -25,7 +25,7 @@ Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (th
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £125 in all, ordered 13 December 2026**, plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 2 and 5, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/) (the light strip and the fruit piano), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
-- Pictures: each handout has one of what the week makes, and each tutorial starts with one, then its step pictures. Simulator pictures, editor screenshots and GIFs are in [images/](images/), made by [../tools/screenshots/](../tools/screenshots/make_screenshots.js) from the real editors; idea pictures (radio groups, what conducts, the treasure hunt, a rubber duck) are in [ideas/](ideas/), drawn by [../tools/draw_ideas.py](../tools/draw_ideas.py)
+- Pictures: each handout has one of what the week makes, and each tutorial starts with one, then its step pictures. Simulator pictures, editor screenshots and GIFs are in [images/](images/), made by [../tools/screenshots/](../tools/screenshots/make_screenshots.js) from the real editors; idea pictures (radio groups, what conducts, reading code, the treasure hunt, a rubber duck) are in [ideas/](ideas/), drawn by [../tools/draw_ideas.py](../tools/draw_ideas.py)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 - MakeCode: https://makecode.microbit.org/ · MicroPython editor (Weeks 5 and 6): https://python.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC

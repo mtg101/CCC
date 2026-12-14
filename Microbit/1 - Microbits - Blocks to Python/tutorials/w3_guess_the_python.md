@@ -28,7 +28,7 @@ Each of these is a few blocks. For each one:
 *Now change the Python:* make B take one away. (Your B `def` needs its own `global score` too.)
 
 ### 3. Day or night
-**on button A pressed** → **if** **light level** < 50, **show icon** (a moon: draw it with **show leds**), **else** a sun.
+**on button A pressed** → **if** **light level** < 50, **show leds** (draw a moon), **else** **show leds** (draw a sun).
 
 ![The blocks to build: on button A pressed: if light level is less than 50, show leds with a moon, else show leds with a sun.](../images/week_3/guess_3_day_or_night.png)
 
@@ -42,7 +42,7 @@ Each of these is a few blocks. For each one:
 *Look for:* `for index in range(4):`. *Now change the Python:* make it repeat 10 times.
 
 ### 5. Radio, from Week 2
-**on start** → **radio set group** (any number). **On button A pressed** → **radio send number** 1. **On radio received** receivedNumber → **show number** receivedNumber.
+**on start** → **radio set group** (your number from Week 2, or ask an assistant for one). **On button A pressed** → **radio send number** 1. **On radio received** receivedNumber → **show number** receivedNumber.
 
 ![The blocks to build: on start: radio set group 1. On button A pressed: radio send number 1. On radio received receivedNumber: show number receivedNumber.](../images/week_3/guess_5_radio.png)
 

@@ -142,7 +142,7 @@ Read the reports about your vault. Fix the worst hole first. Then try it again (
 
 **Two parts on the same pin?** Move one:
 - The **card reader** can't move: its extension always uses pins 13 to 16. Move the other part. (So the card reader and the controller can't both be in one vault: pick one, or use **A** and **B** for a PIN.)
-- The **knob** and the **infrared LED** have to stay on pin **0, 1 or 2**: only those can read a number from 0 to 1023, or flash fast enough for infrared.
+- The **knob** has to stay on pin **0, 1 or 2**: of the free pins, only those can read a number from 0 to 1023. Keep the **infrared LED** on 0, 1 or 2 as well.
 - The **infrared receiver**, the **PIR** and Week 1's **crossing button** all use pin 8 in their weeks: move one.
 - Everything else can go on any free pin from **0, 1, 2, 8, 12, 13, 14, 15** and **16**: wire it there, and change the pin in your code to match. (The other pins are busy with the micro:bit's own lights and buttons.)
 - **Power:** lots of parts need 3V and 0V. Join 3V to the **+ line** and 0V to the **− line** once, then take power from the lines, like Week 3 onwards.

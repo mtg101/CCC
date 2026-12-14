@@ -2,6 +2,8 @@
 ## Things only real Python can do
 MakeCode can't do any of these. Each is a line or two: try them in a new file, one at a time (keep `from microbit import *` at the top). Editor: https://python.microbit.org/
 
+![The first trick in the simulator: a clock hand going round and round on the micro:bit's lights.](../images/week_5/clocks.gif)
+
 ### Ready-made animations
 A clock hand going round, then a spinning arrow.
 
@@ -31,16 +33,16 @@ display.scroll(2 ** 100)
 Count the digits as they go past! MakeCode gets numbers this big wrong. Try `9 ** 50`.
 
 ### Word tricks
-`[::-1]` turns words backwards, and `.upper()` makes them SHOUT.
+`reversed` takes the letters backwards, `"".join` sticks them back together into a word, and `.upper()` makes it SHOUT.
 
 ```python
 import speech
 word = "hello"
-display.scroll(word[::-1])
+display.scroll("".join(reversed(word)))
 speech.say(word.upper())
 ```
 
-Make it say your name backwards. What does `"racecar"[::-1]` give?
+Make it say your name backwards. What does `"racecar"` give backwards?
 
 ### Stretch: a dictionary
 A list you look things up in by name, not by number. MakeCode's Python can't do these:

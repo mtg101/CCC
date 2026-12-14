@@ -22,7 +22,7 @@ We don't go deep into Python: that's for the club's own Python course (algorithm
 |---|---|---|
 | As each student arrives | **Welcome + Start here** | "Hi, grab a seat and a micro:bit, open this week's page, do Start here. Shout if you get stuck." 30 seconds, max. Late arrivals do exactly the same, whenever they get here. |
 | First 10 minutes for each student | **Everyone gets a win** | Assistants go round making sure each student gets the Start here step working, first in the simulator, then on a real micro:bit. Spot students who find it too easy and point them at **More**. |
-| Most of the hour | **Today, then More** | Each week's page is short: the Start here step, a **Today** list of 3 to 5 steps, then **More** for anyone who finishes. Each step is a link to its own tutorial page (Week 1's are MakeCode's own; from Week 2 they're ours, in [tutorials/](tutorials/)), which opens in a new tab, so the week's page stays open behind it. Today is the core: getting through it is a good hour, and nobody's expected to finish More. Ask "what could you change?" whenever someone finishes something. |
+| Most of the hour | **Today, then More** | Each week's page is short: the Start here step, a **Today** list of 3 to 5 steps, then **More** for anyone who finishes. Each step is a link to its own tutorial page (ours, in [tutorials/](tutorials/); Week 1's lead on to MakeCode's own tutorials), which opens in a new tab, so the week's page stays open behind it. Today is the core: getting through it is a good hour, and nobody's expected to finish More. Ask "what could you change?" whenever someone finishes something. |
 | Last 5 minutes | **Show your family** | Leave something running on the micro:bit to show at pickup. No show and tell to the class. (Week 6: a 2-minute chat first, on how real programmers work.) |
 
 ## Every week: the "change it" questions
@@ -127,7 +127,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - Before the 8-ball, check every pair has tried `answers[3]` on a 3-item list and seen why it fails: the `- 1` in `randint(0, len(answers) - 1)` depends on it.
   - In the 8-ball and the races, one partner does Blocks and one Python: make sure they **swap** for the races. From loops and lists on, both are in Python: one types, one checks.
   - Find and replace in MakeCode's Python is **Ctrl+H**.
-  - The debugger: the **bug button** under the simulator, then click left of a line number for a red-dot breakpoint. It's the one place in the course students can pause code and look inside, so every pair should try it. (Week 5's editor has no debugger: there it's `print`.)
+  - The debugger: the **bug button** under the simulator, then click left of a line number for a red-dot breakpoint, then the debugger's green restart arrows above the code (the simulator's own restart is greyed out in debug mode), so the code runs again and stops there. It's the one place in the course students can pause code and look inside, so every pair should try it. (Week 5's editor has no debugger: there it's `print`.)
 - **Answers:** Read the code: 10; 0, 1, 2; fish; 10; 25. The debugger's two bugs: `randint(0, 5)` (should be 1 to 6), and button **B** where it should be **A**.
 - **End:** "when would you still use Blocks?", table by table. There's no wrong answer: renaming a variable is one Blocks may win.
 

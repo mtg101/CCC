@@ -235,7 +235,7 @@ def draw():
     for y in range(H):
         for x in range(W):
             if cells[y * W + x] == 1:
-                OLED.draw_rectangle(x * 8, y * 8, x * 8 + 6, y * 8 + 6)
+                OLED.draw_filled_circle(x * 8 + 3, y * 8 + 3, 3)
 
 def on_button_pressed_a():
     random_start()
@@ -251,7 +251,7 @@ def on_forever():
 basic.forever(on_forever)
 ```
 
-- All the squares live in one long list, `cells`: square (x, y) is at `y * W + x`.
+- All the squares live in one long list, `cells`: square (x, y) is at `y * W + x`. Each live square is drawn as a dot, 8 screen dots across.
 - The `% W` makes the edges wrap round: a shape that crawls off the right comes back on the left.
 - **Change it:** start with fewer squares alive (hint: `randint(0, 3)`, and only append 1 when it's 0). Does it last longer?
 - **Change it:** make the rules different. What if a square is born with 3 **or 6** neighbours?

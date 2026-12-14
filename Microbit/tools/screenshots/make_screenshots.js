@@ -95,6 +95,8 @@ class MakeCode {
   // ---- The simulator: run the program, press its buttons, and crop to the micro:bit(s) ----
 
   async startSim() {
+    // The grey "<" tab that folds the simulator away pokes into the crop: hide it.
+    await this.page.addStyleTag({ content: "#computertogglesim { visibility: hidden !important; }" });
     await this.page.locator(".simtoolbar .play-button").filter({ visible: true }).first().click();
     await sleep(3500);
   }
@@ -109,8 +111,9 @@ class MakeCode {
     await b.dispatchEvent("pointerup");
   }
 
+  // A real click on the simulator's SHAKE button (a click event on its own doesn't reach it).
   async shake(board = 0) {
-    await this.simFrames()[board].locator(".sim-shake").first().dispatchEvent("click");
+    await this.simFrames()[board].locator(".sim-shake").first().click({ force: true });
   }
 
   // Around every simulated micro:bit, as one box.
@@ -335,13 +338,16 @@ const GUESS = {
     basic.pause(500)
 basic.forever(on_forever)
 `,
-  counter: `score = 0
-def on_button_pressed_a():
+  counter: `def on_button_pressed_a():
     global score
     score += 1
     basic.show_number(score)
 input.on_button_pressed(Button.A, on_button_pressed_a)
-`,
+
+score = 0
+score = 0
+`, // twice: MakeCode's blocks drop a lone "score = 0" (it counts as just making the variable), and the page asks for on start
+
   day_or_night: `def on_button_pressed_a():
     if input.light_level() < 50:
         basic.show_leds("""
@@ -434,6 +440,7 @@ const SHOTS = [
   },
   {
     name: "btp3-indent", out: [BTP, "images/week_3/indent.gif"], gif: true,
+    view: { width: 1600, height: 800 }, // wide, so the long last line doesn't scroll the indents out of sight
     async setup(mc) {
       await mc.newProject("python");
       await mc.focusCode();
@@ -450,8 +457,10 @@ const SHOTS = [
       await k.press("Backspace"); await sleep(1500); // back out, for the line after
       await typeLine("input.on_button_pressed(Button.A, on_button_pressed_a");
       await k.press("End");
+      await k.press("Escape"); // no hint box over the end
+      await mc.page.mouse.move(5, 795);
       await sleep(2500);
-      return { x: 632, y: 64, width: 648, height: 230 };
+      return { x: 632, y: 64, width: 720, height: 230 };
     },
   },
   {
@@ -572,6 +581,10 @@ function pySim(name, file, code, act, opts = {}) {
 }
 
 const PY_SHOTS = [
+  pySim("btp5-clocks", "images/week_5/clocks.gif", `from microbit import *
+
+display.show(Image.ALL_CLOCKS, loop=True, delay=100)
+`, null, { gif: 2500 }),
   pySim("btp5-heart", "images/week_5/button_heart.png", `from microbit import *
 
 while True:
@@ -765,6 +778,24 @@ const SIM_SHOTS = [
   simShot("btp4-loop", "images/week_4/loop.gif", SIM.loop, async (mc) => {
     await mc.page.locator(".simtoolbar .restart-button").filter({ visible: true }).first().click(); await sleep(3500);
   }, { gif: true }),
+  simShot("btp4-races", "images/week_4/races.gif", `def on_button_pressed_a():
+    basic.show_icon(IconNames.HEART)
+    basic.pause(500)
+    basic.show_icon(IconNames.SMALL_HEART)
+    basic.pause(500)
+    basic.show_icon(IconNames.HAPPY)
+    basic.pause(500)
+    basic.show_icon(IconNames.SURPRISED)
+    basic.pause(500)
+    basic.show_icon(IconNames.DIAMOND)
+    basic.pause(500)
+    basic.show_icon(IconNames.SMALL_DIAMOND)
+    basic.pause(500)
+    basic.show_icon(IconNames.HEART)
+    basic.pause(500)
+    basic.clear_screen()
+input.on_button_pressed(Button.A, on_button_pressed_a)
+`, async (mc) => { await sleep(500); await mc.press("A"); await sleep(4500); }, { gif: true }),
   simShot("btp4-stick", "images/week_4/stick_person.gif", SIM.stick, () => sleep(3000), { gif: 3000 }),
   simShot("btp4-edge", "images/week_4/edge_runner.gif", SIM.edge, () => sleep(2500), { gif: 2500 }),
   {
@@ -805,7 +836,12 @@ const SIM_SHOTS = [
       const b = await line.boundingBox();
       await p.mouse.click(b.x - 6, b.y + b.height / 2);
       await sleep(1500);
-      await mc.simFrames()[0].getByText("SHAKE", { exact: true }).first().click({ force: true });
+      // Restart with the debugger's green arrows, as the page says (the simulator's own restart is greyed out
+      // in debug mode), so the code runs again with the red dot in place; then shake.
+      await p.addStyleTag({ content: "#computertogglesim { visibility: hidden !important; }" });
+      await p.locator("i.icon.refresh.green").filter({ visible: true }).first().click();
+      await sleep(5000);
+      await mc.shake();
       await sleep(4000);
       return { x: 0, y: 64, width: 1280, height: 520 };
     },

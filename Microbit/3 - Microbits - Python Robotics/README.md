@@ -24,7 +24,7 @@ A robot buggy that the micro:bit plugs into, with line-following and distance se
 3. **Follow the road:** line following, from wobbly to smooth.
 4. **Robots that see:** an AI camera: colours, tags, signs, objects, and how AI gets things wrong.
 5. **Robots that do things:** servos and grippers, a lock box, a robot pet with moods.
-6. **Mission day:** each team's mission on the big mat.
+6. **Mission day:** each team's mission on the big map.
 
 The details, the ideas bank (AI-driven cars, mazes, robot football, robot pets) and safety: [course_sketch.md](course_sketch.md).
 

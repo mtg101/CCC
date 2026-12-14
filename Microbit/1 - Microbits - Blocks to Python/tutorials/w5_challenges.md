@@ -9,7 +9,7 @@ These get harder as you go down. Each starts from a few lines: the rest is up to
        speech.say("It is " + str(temperature()) + " degrees")
    ```
 
-   Put it inside a `while True:` loop (with `sleep(100)` at the end). Then make it say "brr" if it's below 18.
+   Put `import speech` at the top, and the `if` inside a `while True:` loop (with `sleep(100)` at the end). Then make it say "brr" if it's below 18.
 
 2. **A tilt theremin:** a strange instrument you play by tilting. `accelerometer.get_x()` is a number from about -1000 (tilted left) to 1000 (tilted right):
 
@@ -25,7 +25,7 @@ These get harder as you go down. Each starts from a few lines: the rest is up to
 
 3. **A counting robot:** a variable `count` that goes up each time you press A. Press B, and it says "You pressed it 7 times" (with the real number). Then: it gets bored, and says "Stop it!" after 10.
 
-4. **A maths quiz that talks:** pick two random numbers from 2 to 12 (`random.randint(2, 12)`), and say the question: "What is 7 times 8?". Then show the answer on the screen after 5 seconds. Keep score?
+4. **A maths quiz that talks:** pick two random numbers from 2 to 12 (`random.randint(2, 12)`, with `import random`), and say the question: "What is 7 times 8?". Then show the answer on the screen after 5 seconds. Keep score?
 
 5. **A sound meter on the strip:** `microphone.sound_level()` is a number from 0 (silent) to 255 (very loud). Write a function that turns it into how many lights to light:
 

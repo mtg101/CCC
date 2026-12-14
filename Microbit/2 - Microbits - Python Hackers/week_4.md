@@ -169,13 +169,13 @@ A **PIR** (passive infrared) sensor sees the warmth of a moving body: it's the t
 
 Now your card turns the alarm **on** as you leave, and **off** as you come in.
 
-1. **The PIR:** its three pins in **f14** to **f16** (read the labels: VCC, OUT, GND here). The **+ line** → **j14**, pin **8** → **j15**, **j16** → the **− line**.
+1. **The PIR:** its three pins in **f16** to **f18**, right next to the card reader (read the labels: VCC, OUT, GND here). The **+ line** → **j16**, pin **8** → **j17**, **j18** → the **− line**.
 
-   ![Step 1 of 2: the card reader and the screen as before. The PIR's three pins in f14 to f16 (VCC, OUT, GND): the plus line to j14, pin 8 to j15, and j16 to the minus line.](diagrams/door_alarm_step1.png)
+   ![Step 1 of 2: the card reader and the screen as before. The PIR's three pins in f16 to f18 (VCC, OUT, GND), next to the card reader: the plus line to j16, pin 8 to j17, and j18 to the minus line.](diagrams/door_alarm_step1.png)
 
-2. **The reed switch:** its legs in **i17** and **i21**, lying along row **i** (row f has no room). **Careful: the glass is thin.** Bend the legs gently, near the ends, not at the glass. Pin **12** → **j17**, **j21** → the **− line**.
+2. **The reed switch:** its legs in **i19** and **i23**, lying along row **i** (row f has no room). **Careful: the glass is thin.** Bend the legs gently, near the ends, not at the glass. Pin **12** → **j19**, **j23** → the **− line**.
 
-   ![Step 2 of 2: the reed switch lying along row i, its legs in i17 and i21: pin 12 to j17, and j21 to the minus line. This is the finished alarmed door.](diagrams/door_alarm_step2.png)
+   ![Step 2 of 2: the reed switch lying along row i, its legs in i19 and i23: pin 12 to j19, and j23 to the minus line. This is the finished alarmed door.](diagrams/door_alarm_step2.png)
 
 3. **Code:** add these near the top:
 
@@ -266,7 +266,7 @@ Every sensor only sees **one thing**, and a hacker's first question is: what exa
 - **The door sensor only feels a magnet.** Hold a second magnet against the reed switch (borrow one), then take the "door's" magnet away. The switch still feels a magnet, so it thinks the door's shut.
 - **The card reader only knows numbers.** A copied card with the same number gets straight in, and the log says it was Ada.
 
-**Real ones get fooled too.** Many office doors have a motion sensor above them on the inside, so the door unlocks by itself when someone walks up to leave. Red teamers (white-hat hackers paid to break in) have opened doors like that from the **outside**, by pushing a helium balloon or a puff of smoke from a vape through the gap round the door, or spraying cold air from a can: the sensor sees something move, and lets them in. (Don't try those here: just know they happen.) The fix: the door also needs a button pushed, or a card swiped, to open.
+**Real ones get fooled too.** Many office doors have a motion sensor above them on the inside, so the door unlocks by itself when someone walks up to leave. Red teamers (white-hat hackers paid to break in) have opened doors like that from the **outside**, by pushing a helium balloon or a puff of smoke through the gap round the door, or spraying cold air from a can: the sensor sees something move, and lets them in. (Don't try those here: just know they happen.) The fix: the door also needs a button pushed, or a card swiped, to open.
 
 **How to make it harder to fool:** use **two different senses** that watch the same thing, like your PIR and your door sensor. A trick that fools one usually doesn't fool the other. That's why real alarms have more than one sensor in each room.
 
