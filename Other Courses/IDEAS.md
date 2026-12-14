@@ -69,8 +69,8 @@ So there's **one shared project** for the whole class: a game we vibe code toget
 **Kit:** Laptops with a browser, an AI coding tool that makes single-page web apps, and a GitHub repo for the class game.
 
 **Big caveat - age limits:** most AI chat tools have minimum ages (often 13+, some 18+) and need accounts, and so does GitHub (13+). Options:
-- a helper drives the AI on the big screen and the kids tell them what to ask for (works at any age, and is honestly a good format)
-- kids work in pairs with a helper's laptop, and helpers' GitHub accounts (or a shared class account)
+- an assistant drives the AI on the big screen and the kids tell them what to ask for (works at any age, and is honestly a good format)
+- kids work in pairs with an assistant's laptop, and assistants' GitHub accounts (or a shared class account)
 - check if there's a kids/education tool that's appropriate at the time we run it
 
 Safeguarding sign-off needed before running this one.
@@ -83,7 +83,7 @@ Safeguarding sign-off needed before running this one.
 **Shape (rough):**
 1. **Wish it into existence** - the class decides on a simple game (click the thing, get a point) and the teacher drives the AI on the big screen: working in 10 minutes. Fast feedback! Commit it. Look at the history: there's our first save.
 2. **Read the code, then change it** - find the number that controls speed, change it by hand, see what happens. Then each pair asks the AI for one small feature on its own branch. Review a few on the big screen: read the diff, try it, merge it.
-3. **The AI is wrong sometimes** - ask for something tricky, find the bug together. How do you describe a bug well? (Same as asking us for help: "it's broken!" vs "the score goes up twice when I click".) Write a test checklist for the game (or one real automated test, set up by helpers). A pull request that breaks a test gets "not yet, because...".
+3. **The AI is wrong sometimes** - ask for something tricky, find the bug together. How do you describe a bug well? (Same as asking us for help: "it's broken!" vs "the score goes up twice when I click".) Write a test checklist for the game (or one real automated test, set up by assistants). A pull request that breaks a test gets "not yet, because...".
 4. **Say exactly what you mean** - writing a clear spec. Pair up: one writes the instructions, the other builds exactly what's written. Hilarity. Then put the ideas and bugs on a to-do board as tickets, and each pair picks one.
 5. **Clashes** - two pull requests change the same thing. Sort the merge conflict out together.
 6. **Publish it** - put the game on the real internet (e.g. GitHub Pages) so families can play it on their phones at pick-up, and look back through the history: who added what, what broke, how we fixed it.
@@ -98,7 +98,7 @@ Safeguarding sign-off needed before running this one.
 
 **Things to watch:**
 - **Not everyone will do homework,** or has a laptop at home (see the family-laptop hogging in the learnings). The class session has to work for kids who did nothing between weeks. Homework branches are the extra for those who want more, which fits "more for those who find it too easy".
-- **Review takes time.** Ten pull requests is too many for one hour. Keep them small (one feature each), and maybe review a few on the big screen, with helpers reviewing the rest at tables.
+- **Review takes time.** Ten pull requests is too many for one hour. Keep them small (one feature each), and maybe review a few on the big screen, with assistants reviewing the rest at tables.
 - **Clashes:** several branches changing the same code will conflict. That's a good lesson, but the teacher needs time to sort them out, or should ask the kid to update their branch.
 - **Accounts and safeguarding:** GitHub and most AI tools are 13+, and home use means parents have to be on board. Use a private repo (or GitHub Classroom), and don't put kids' real names in public.
 
@@ -110,7 +110,7 @@ Safeguarding sign-off needed before running this one.
 
 The point isn't "look how clever"; it's "one person, no team, no budget: you could do this too".
 
-**It's not just games: get it to build you tools.** Some of the most useful things you can vibe code are little helpers for your own projects, made in a minute and thrown away after:
+**It's not just games: get it to build you tools.** Some of the most useful things you can vibe code are little assistants for your own projects, made in a minute and thrown away after:
 - *"Make me a webpage with the different versions of the sounds on it, so I can compare them."*
 - *"Show me graphs comparing how gravity works on different planets."* Then use them to make your game's jump feel right on the Moon or on Jupiter.
 - *"Make me a page with sliders for jump height and speed, so I can try them out before I change my game."*
@@ -190,7 +190,7 @@ How long the AI takes depends on how big the project is and how much the AI does
 - **Testing means a checklist the kids write**, not an automated test suite the AI runs every time. Before asking for a change, kids write what they'll check ("click the target, score goes up by exactly 1"), then work through it when the change comes back.
 - **Give kids something to do while the AI works.** Before pressing go, write down what you expect to change. While it runs, write the next request, or your partner reads the code that came back last time. Pairs swap roles: one types the request, the other checks the result.
 - **Pick fast over clever.** A chat tool that makes single-page apps, a fast model, short requests. Not agent tools that run whole test suites.
-- **Watch out for a queue.** If one helper drives the AI for the whole class, kids wait for each other's changes as well as for the AI. Aim for one helper per table (or per 2-3 pairs).
+- **Watch out for a queue.** If one assistant drives the AI for the whole class, kids wait for each other's changes as well as for the AI. Aim for one assistant per table (or per 2-3 pairs).
 
 **Before committing:** do a timed dry run at home. Build the class game through the six weeks with the actual tool and model we'd use in class, and time each change. If most come back in under 2 minutes, it works in an hour. If not, the fix is smaller projects or a faster tool, not longer classes.
 
@@ -208,11 +208,11 @@ How long the AI takes depends on how big the project is and how much the AI does
 - **Live reload:** save the file and the page updates by itself. Small thing, big boost to fast feedback.
 - **Publishing it (e.g. GitHub Pages):** put the game on the real internet so families can play it on their phones at pick-up. Turns "come and see" into "here's my link".
 - **Code review / pull requests:** your partner checks your change before it goes in. The same as reading a diff, but with a person saying "are you sure?"
-- **Tests that run by themselves (CI):** every time you save to GitHub, the tests run and you get a green tick or a red cross. Stretch goal, and probably a helper demo.
+- **Tests that run by themselves (CI):** every time you save to GitHub, the tests run and you get a green tick or a red cross. Stretch goal, and probably an assistant demo.
 - **Issue tracker or to-do board:** write down bugs and ideas as tickets, then tick them off. Good for planning the own-project week.
 - **Linting and formatting:** tools that tidy up the code and nag about likely mistakes. Handy for reading code someone else wrote.
 
-**Kit catch:** VS Code and Docker need installing, but this course is meant to need only a browser. Options: helpers set the laptops up before the course; use browser versions instead (vscode.dev, or GitHub Codespaces, which gives VS Code and a container in the browser with nothing to install, but needs a GitHub account, so 13+); or show Docker as a helper demo on the big screen rather than having every kid run it.
+**Kit catch:** VS Code and Docker need installing, but this course is meant to need only a browser. Options: assistants set the laptops up before the course; use browser versions instead (vscode.dev, or GitHub Codespaces, which gives VS Code and a container in the browser with nothing to install, but needs a GitHub account, so 13+); or show Docker as an assistant demo on the big screen rather than having every kid run it.
 
 ## 8-Bit Retro Coding: ZX Spectrum & C64
 The computers I learned on. 48K of memory, and you could make them do anything if you knew where to `POKE`.
@@ -246,7 +246,7 @@ Complex things from simple rules: Conway's Game of Life, birds flocking, fractal
 
 **Shape:**
 1. **Fireflies** - every micro:bit flashes, and nudges its timing when it hears a neighbour over radio. Twelve micro:bits slowly start flashing together across the room, with nobody in charge. MakeCode has a step-by-step [fireflies project](https://makecode.microbit.org/projects/fireflies).
-2. **The Game of Life** - on the micro:bit's 25 lights first (it shows in the simulator), then on the OLED screen (Python Hackers' [Week 4 big challenge](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/week_4.md)). Hunt for patterns that wobble, crawl or never die.
+2. **The Game of Life** - on the micro:bit's 25 lights first (it shows in the simulator), then on the OLED screen (Python Hackers' [Week 2 big challenge](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/week_2.md)). Hunt for patterns that wobble, crawl or never die.
 3. **Patterns from one row** - Langton's ant, and a one-row pattern machine (Rule 30: each new row comes from the row above, by one rule). A handful of lines each, with very surprising results.
 4. **The chaos game** - "jump halfway to a random corner, draw a dot, repeat", and a Sierpinski triangle slowly appears on the screen. The slow drawing is part of the fun.
 5. **Fractal trees** - a function that calls itself, drawing a tree out of smaller trees (laptop).
@@ -254,7 +254,7 @@ Complex things from simple rules: Conway's Game of Life, birds flocking, fractal
 
 **Stretch goals:** invent your own Life rules; a Mandelbrot set drawn dot by dot; fireflies with different flash speeds.
 
-**Why it fits us:** fast, surprising feedback ("I didn't tell it to do that!"), and the rules are tiny, so everyone can change them. It mixes micro:bit and laptop, and Week 1 is a whole-class thing that's nothing like a normal lesson. **Started already:** the Game of Life is the big challenge in Python Hackers' Week 4, and a Week 6 gadget idea.
+**Why it fits us:** fast, surprising feedback ("I didn't tell it to do that!"), and the rules are tiny, so everyone can change them. It mixes micro:bit and laptop, and Week 1 is a whole-class thing that's nothing like a normal lesson. **Started already:** the Game of Life is the big challenge in Python Hackers' Week 2.
 
 
 # Other suggestions

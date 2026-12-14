@@ -195,7 +195,7 @@ while True:
 - **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`.
 
 ### Then: make your own techno track
-Remember the music from Week 3? That was **Techno:bit**: one micro:bit playing drums, bass and a tune all at once. Now **you** make the music, on a web page, and play it on your micro:bit. There's no wrong answer: only what sounds good to you.
+Remember the music from Week 3? That was **Techno:bit**: one micro:bit playing drums, bass and a tune all at once. Blocks can't do that: they're stuck with one sound at a time. The player that runs your song on the micro:bit is written in real **MicroPython**, like the code you're writing today, and MicroPython can mix sounds together. Now **you** make the music, on a web page, and play it on your micro:bit. There's no wrong answer: only what sounds good to you.
 1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)**. It opens with a tune: press **▶ Song** to hear it. **Examples** at the top has more songs to play and take apart. **Want to make your own?** Press **▶ Show me** (top left) and watch it make a little song in front of you, key by key (your song comes back afterwards). Then press **New** to start your own. Time runs down the page, and there are 4 tracks side by side: each can play any instrument.
 2. Pick an instrument on the right, click a square, and type a note: the bottom row of letters (**Z X C V**...) plays like a piano. **Start with the drums:** a kick every 4 rows and a snare in between. Then add a bass line, then a tune on top. Press **▶ Song** to hear it.
 3. **Put it on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect**. It plays straight away (**B** stops it). Unplug it, battery pack on: your micro:bit plays your track!
@@ -203,7 +203,7 @@ Remember the music from Week 3? That was **Techno:bit**: one micro:bit playing d
 4. **Take your song home:** press **Share…** at the top, and your song turns into a QR code. Scan it with a phone (yours, or your family's at pickup) and tap the link: the phone plays your song, and **Send this link to your computer** sends it on, by email or a message. At home, the link opens your song in the tracker, ready to play and change. Keep the link safe: your whole song is inside it, and it's the only copy.
 - **Change it:** make it faster or slower, try a different instrument, add a second part that plays after the first.
 - **With a friend:** take turns on one laptop: one of you makes the drums and bass, the other adds the tune on top.
-- **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask a helper to show you.
+- **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask an assistant to show you.
 
 ### Challenges: more Python
 Done the 8-ball, the singing and the strip, and want more code? These get harder as you go down. Each starts from a few lines: the rest is up to you. (The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the **Reference** tab have the names.)
@@ -272,7 +272,7 @@ Try your code in the editor's simulator first, then:
 
 ### Before you go
 - Leave your best program running on your micro:bit, and show your family what you made when they pick you up!
-- Unclip the strip and put it and the clips back where a helper says.
+- Unclip the strip and put it and the clips back where an assistant says.
 - python.microbit.org has no share links. Everything on this page is here to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 

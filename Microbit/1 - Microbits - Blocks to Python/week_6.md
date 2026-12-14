@@ -10,10 +10,10 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 Today you work **in pairs**, and your pair plays against another pair. Each pair makes a **beacon**: a micro:bit that beeps by radio, over and over. Then you hide your beacon, and hunt for the other pair's with a **detector**: a micro:bit that shows how strong the signal is. The stronger the signal, the closer you are.
 
-Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test everything in the classroom first:** the hunt starts when a helper says.
+Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test everything in the classroom first:** the hunt starts when an assistant says.
 
 ### Quick win: the beacon
-Ask a helper for your pair's **radio group number**. On one micro:bit:
+Ask an assistant for your pair's **radio group number**. On one micro:bit:
 
 ```python
 from microbit import *
@@ -98,10 +98,10 @@ The closer you get, the higher the beep.
 3. Found it? Bring it back, and hide it somewhere harder.
 
 **The rules:**
-- **Stay on our floor**, and **don't cross the bridge** over the entrance. Only go into the rooms a helper says are ours.
+- **Stay on our floor**, and **don't cross the bridge** over the entrance. Only go into the rooms an assistant says are ours.
 - **Walk**, don't run.
 - Hide it where people can see it if they look: not inside bags, cupboards or anything that closes, and nowhere you have to climb.
-- Come back to the classroom when a helper calls time.
+- Come back to the classroom when an assistant calls time.
 
 ### Make it harder
 - **A quieter beacon:** add `power=1` to the beacon's `radio.config` (it goes from 0 to 7, normally 6). Now the signal's weaker, so you have to get closer.
@@ -162,7 +162,7 @@ You've already used lots of the habits professional programmers use every day:
 - **Keeping old versions.** Your **Share** links in MakeCode keep a copy of your project as it was. Professionals use a tool called **git** that keeps every version of every file, so they can always go back.
 
 ### The same Python runs everywhere
-The Python you've learned (variables, `if`, `while`, `for` loops, lists, `random.choice`, your own functions) works the same on a laptop, a Raspberry Pi, a website or a games server. Only the micro:bit bits (`display`, `button_a`, `speech`) are special. Want more Python? Ask a helper which club course is next.
+The Python you've learned (variables, `if`, `while`, `for` loops, lists, `random.choice`, your own functions) works the same on a laptop, a Raspberry Pi, a website or a games server. Only the micro:bit bits (`display`, `button_a`, `speech`) are special. Want more Python? Ask an assistant which club course is next.
 
 **Show your family** your detector at pickup. Got two micro:bits at home? Hide a beacon for them to find.
 

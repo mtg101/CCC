@@ -298,7 +298,7 @@ class Site:
             copy.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(file, copy)
         else:
-            return BLOB + quote(path) + fragment  # helpers' pages, code: on GitHub
+            return BLOB + quote(path) + fragment  # assistants' pages, code: on GitHub
         url = self.url_of(path)
         rel = posixpath.relpath(url, here or ".") + ("/" if url.endswith("/") else "")
         return quote(rel) + fragment

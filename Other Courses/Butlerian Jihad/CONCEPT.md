@@ -92,7 +92,7 @@ For students to take home: make your family's own kit list together, and show it
 Ideas, not a plan yet:
 - **Be the network.** Students pass a paper message across the room, each only allowed to hand it to a neighbour. That's a mesh. What happens when someone in the middle leaves? Can the message find another way round?
 - **Send real messages** between the radios, with no internet, and see them pop up on the phone and tablet.
-- **How far does it reach?** Walk a radio down the corridor (or outside, with a helper) until it drops out. Where would you put a repeater?
+- **How far does it reach?** Walk a radio down the corridor (or outside, with an assistant) until it drops out. Where would you put a repeater?
 - **Wind up the FM radio** and find a news station. How many turns of the handle for how long of listening?
 - **Download it before you need it.** Everyone installs a first aid app and an offline map, switches to flight mode, and tries them out. Learn one thing from the first aid app, like the recovery position.
 - **Build a micro:bit messenger** with the micro:bit's radio, and send messages across the room.

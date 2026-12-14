@@ -32,7 +32,7 @@ makerbit.on_ir_datagram(on_ir_datagram)
 5. **Write down the code for each button** on paper, in a table: you need them later.
 
 - Every code is a number written in **hexadecimal** (`0x` at the start): counting in 16s, with A to F for 10 to 15. Computers like it because it's short.
-- **See the invisible:** ask a helper to point their phone's camera at the end of the remote, and press a button. On the phone's screen, it flashes purple! Cameras can see a little infrared; your eyes can't. (Just look: no photos.)
+- **See the invisible:** ask an assistant to point their phone's camera at the end of the remote, and press a button. On the phone's screen, it flashes purple! Cameras can see a little infrared; your eyes can't. (Just look: no photos.)
 - (If MakeCode writes a name a bit differently, trust MakeCode: type `makerbit.` and pick from the list. Click **Blocks** to see it as blocks too.)
 
 ### Then: the remote controls your micro:bit
@@ -122,7 +122,7 @@ Still going? Pick any of these: they're not in order.
 - **Bank shot:** can you bounce the remote's flashes off the ceiling, or a wall, or a whiteboard, and still reach the receiver?
 - **How far, and what angle?** How far away does the remote still work? From the side? Behind the receiver?
 - **Remotes from home:** do other remotes show codes? Many don't, because they speak a different code "language" (a **protocol**): the receiver only understands one, called **NEC**.
-- **A remote-control safe:** the micro:bit only shows its secret when you type a code on the remote.
+- **Remote-control music:** each button on the remote plays a different note on the micro:bit's speaker. Can you play a tune?
 - **Count the flashes:** each press of a button is 32 flashes, 0 or 1, one after the other. Write your code in binary (each hex digit is four 0s and 1s): can you see a pattern between the buttons?
 - **Sunlight:** does the receiver work by a sunny window? Sunlight is full of infrared.
 

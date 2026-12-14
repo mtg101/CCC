@@ -47,7 +47,7 @@ The robots' senses are the heart of the course (all of them: [The senses we cove
 | Mission pads | come with the drone | Printed mats it recognises from above. |
 | Spare batteries and propellers | a spares kit per drone | Propellers break in crashes. Batteries fly a few minutes each. |
 | Multi-charger for the drone batteries | 1 or 2 | LiPo batteries: charged by a grown-up, in a LiPo bag, never left charging alone. |
-| A marked flying zone | 1 per drone flying | Tape on the floor; a helper by each one. |
+| A marked flying zone | 1 per drone flying | Tape on the floor; an assistant by each one. |
 
 - **Before Week 1:** put a micro:bit in each robot, check every robot drives, turns and sees a line, and label robots and remotes with the team's number. Charge every battery.
 - **Before each class:** charge the batteries (all 8 sets plus spares), and put a spare set in each team's box.

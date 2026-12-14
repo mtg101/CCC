@@ -23,7 +23,7 @@ Real red teams have written permission, and rules about what they're allowed to 
 - **Only the vault you've been given,** in this room, today.
 - **Allowed:** pressing its buttons, swiping any card from your kit, sending radio messages in its group, moving a magnet or your hand near its sensors, watching and listening, and asking its owners questions (they don't have to answer truthfully!).
 - **Not allowed:** touching its wires or breadboard, unplugging anything, looking at its laptop or its code, or breaking anything. If you think you'd need to, write it in your report instead.
-- **Stop** when the owners or a helper say stop.
+- **Stop** when the owners or an assistant say stop.
 
 In the UK, breaking into a computer without permission is against the law, even if you don't change anything (the **Computer Misuse Act**). With permission, it's a job.
 
@@ -87,7 +87,7 @@ Write down together:
 2. **Which parts**, and **which pins** (see the table below: two parts can't use the same pin).
 3. **Your test table:** one row for each thing it should do, and each thing it should stop. "Wrong code three times → locked for 30 seconds, and the log says so."
 
-Show your plan to a helper.
+Show your plan to an assistant.
 
 ### 2. Build it one part at a time
 Don't build everything and then hope! Add **one part**, write the code just for that part, and test it. When it works, add the next. One of you builds, the other types, then swap for the next part.
@@ -95,7 +95,7 @@ Don't build everything and then hope! Add **one part**, write the code just for 
 **Make each part its own function**, like `who()` and `add_to_log()`. Then the main code reads like your plan. When it's done, run your test table, every row.
 
 ### 3. Break in (15 minutes)
-**Red team, blue team:** a helper swaps you with another pair. Look at their vault (don't touch the wires!). **Master locksmiths:** attack your own lock. Either way, think like an attacker:
+**Red team, blue team:** an assistant swaps you with another pair. Look at their vault (don't touch the wires!). **Master locksmiths:** attack your own lock. Either way, think like an attacker:
 - **Guessing:** how many codes are there? Is there a lockout? Does it tell you anything as you go, like the leaky safe?
 - **Watching:** can you see the code being typed? Does it make a different sound for right and wrong?
 - **Radio:** can you hear its messages, and replay them? What group is it in? (Week 5's spy.)
@@ -112,7 +112,7 @@ Every way in you find (or nearly find) goes on a **vulnerability report**, one f
 | **How bad** | Low, medium or high: could anyone do it, and what would they get? |
 | **How to fix it** | Your idea: "Lock it for 30 seconds after 3 wrong codes" |
 
-Give your reports to the vault's owners (locksmiths: keep your own), and a helper writes each hole on the board with a number: **CCC-2026-001**, **CCC-2026-002**…
+Give your reports to the vault's owners (locksmiths: keep your own), and an assistant writes each hole on the board with a number: **CCC-2026-001**, **CCC-2026-002**…
 
 ### 4. Fix it (10 minutes)
 Read the reports about your vault. Fix the worst hole first. Then try it again (or ask the red team to): did your fix work? (Testing the fix is part of the job.) Check your log too: does it show their attack?
@@ -143,7 +143,7 @@ Read the reports about your vault. Fix the worst hole first. Then try it again (
 **Two parts on the same pin?** Move one:
 - The **card reader** can't move: its extension always uses pins 13 to 16. Move the other part. (So the card reader and the controller can't both be in one vault: pick one, or use **A** and **B** for a PIN.)
 - The **knob** and the **infrared LED** have to stay on pin **0, 1 or 2**: only those can read a number from 0 to 1023, or flash fast enough for infrared.
-- The **infrared receiver** and the **PIR** both use pin 8 in their weeks: move one.
+- The **infrared receiver**, the **PIR** and Week 1's **crossing button** all use pin 8 in their weeks: move one.
 - Everything else can go on any free pin from **0, 1, 2, 8, 12, 13, 14, 15** and **16**: wire it there, and change the pin in your code to match. (The other pins are busy with the micro:bit's own lights and buttons.)
 - **Power:** lots of parts need 3V and 0V. Join 3V to the **+ line** and 0V to the **− line** once, then take power from the lines, like Week 3 onwards.
 - **The light strip** runs from the micro:bit's 3V: keep its brightness at 40 or less.

@@ -8,14 +8,14 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit shows the tick, but the screen stays blank", not just "it's broken".
 
-The micro:bit's screen is 25 lights. Today you add a real screen, 128 dots across and 64 down, and build a **game controller** for it out of buttons: then you draw, and make games.
+The micro:bit's screen is 25 lights. Today you add a real screen, 128 dots across and 64 down, a **distance sensor** that measures with sound, and a **game controller** built out of buttons: then you draw, and make games.
 
 ### Quick win: say hello
-A helper has already fitted pins 19 and 20 on your breakout: the screen needs those two.
+An assistant has already fitted pins 19 and 20 on your breakout: the screen needs those two.
 
 ![Wiring diagram: the micro:bit in the Kitronik breakout. 0V to j24 (the screen's GND), 3V to j25 (VCC), pin 19 to j26 (SCL) and pin 20 to j27 (SDA). The screen's pins are in f24 to f27, with the screen lying over the bottom half of the breadboard.](diagrams/oled.png)
 
-1. **Build:** take everything else off the breadboard. **Read the labels on your screen's pins first:** the order here is GND, VCC, SCL, SDA. If yours is different, ask a helper: GND and VCC the wrong way round can break the screen.
+1. **Build:** take everything else off the breadboard. **Read the labels on your screen's pins first:** the order here is GND, VCC, SCL, SDA. If yours is different, ask an assistant: GND and VCC the wrong way round can break the screen.
 2. Push the screen's pins into **f24** to **f27**. **0V** → **j24** (GND), **3V** → **j25** (VCC), pin **19** → **j26** (SCL), pin **20** → **j27** (SDA).
 3. **Code:** click **Extensions**, search **oled**, and add **SSD1306_OLED**. Then:
 
@@ -46,12 +46,43 @@ basic.forever(on_forever)
 - `"Temp: "` is a **string**: text, in quotes. `input.temperature()` is a **number**.
 - `str()` turns the number into text, and `+` joins the bits of text together. Python won't join text and a number without it. Try taking `str()` out and see what MakeCode says.
 
+### Then: how far away?
+A **distance sensor** works like a bat: it sends out a click of sound too high for you to hear (**ultrasound**), and times how long the echo takes to come back. Parking sensors on cars, automatic doors and robots all do this.
+
+![Wiring diagram: the screen as before in f24 to f27. The distance sensor stands up in f10 to f13 (VCC, TRIG, ECHO, GND), facing out over the bottom half. A wire from i25 to j10, pin 1 to j11, pin 2 to j12, and the breakout's second 0V pin to j13.](diagrams/distance_screen.png)
+
+1. **Build:** leave the screen in. **Read the labels on the sensor's pins:** the order here is VCC, TRIG, ECHO, GND. Push its pins into **f10** to **f13**, standing up, its two "eyes" facing out over the bottom of the breadboard.
+2. A wire from **i25** to **j10** (VCC): the sensor shares the screen's 3V. Pin **1** → **j11** (TRIG), pin **2** → **j12** (ECHO), and the breakout's second **0V** pin → **j13** (GND).
+3. **Code:** click **Extensions**, search **sonar**, and add it. Then:
+
+```python
+OLED.init(128, 64)
+
+def on_forever():
+    distance = sonar.ping(DigitalPin.P1, DigitalPin.P2, PingUnit.CENTIMETERS)
+    OLED.clear()
+    OLED.write_string_new_line("Distance: " + str(distance) + " cm")
+    basic.pause(200)
+basic.forever(on_forever)
+```
+
+Move your hand towards it and away. Try a book, a wall, a jumper: which echo best? It reads **0** when no echo comes back (too far, or something soft and fluffy).
+
+**Make it a parking sensor:** add this inside the loop, after the screen. The closer you get, the higher the beep:
+
+```python
+    if distance > 0 and distance < 30:
+        music.play_tone(1000 - distance * 25, music.beat(BeatFraction.SIXTEENTH))
+```
+
+When it works, **take the distance sensor and its wires out** (keep the screen in): the controller needs those holes. Put the sensor back in the box carefully: it's back in Week 4 as a burglar's tripwire.
+
 ### Then: build a game controller
 Every games controller is just buttons, each wired to its own pin. Build one with four, like arrow keys.
 
 ![Wiring diagram: the screen as before in f24 to f27. Four buttons across the middle gap: left in columns 2 and 4, up in 7 and 9, down in 12 and 14, right in 17 and 19. Pin 13 to j2, pin 14 to j7, pin 15 to j12 and pin 16 to j17. Short wires from j4, j9, j14 and j19 to the minus line, and the second 0V pin to the minus line.](diagrams/controller.png)
 
-1. **Build:** leave the screen in. Four buttons across the middle gap, each with its legs in rows **e** and **f**: **left** in columns **2** and **4**, **up** in **7** and **9**, **down** in **12** and **14**, **right** in **17** and **19**. Press them firmly in.
+1. **Build:** leave the screen in (the distance sensor's out). Four buttons across the middle gap, each with its legs in rows **e** and **f**: **left** in columns **2** and **4**, **up** in **7** and **9**, **down** in **12** and **14**, **right** in **17** and **19**. Press them firmly in.
 2. Pin **13** → **j2** (left), pin **14** → **j7** (up), pin **15** → **j12** (down), pin **16** → **j17** (right).
 3. A short wire from the other side of each button to the **− line**: **j4**, **j9**, **j14** and **j19**. Then the breakout's second **0V** pin → the **− line**.
 4. **Code:** test every button before you make a game with them:
@@ -127,6 +158,7 @@ Tilt the whole breadboard gently. `acceleration` goes from about −1023 to 1023
 - Press **A** to clear the screen (`OLED.clear()`) and start a new drawing.
 - Show a fourth line on the dashboard: how long the micro:bit's been on, `input.running_time() // 1000`, in seconds.
 - Make the tilt gentler or stronger. Which number?
+- Make the parking sensor show **STOP!** when you're closer than 5 cm.
 
 ### Challenges: more on the screen
 They get harder as you go down.

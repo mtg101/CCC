@@ -67,17 +67,17 @@ Plus, from the cupboard: a micro:bit V2, battery pack and USB cable (see [Alread
 | Item | Per kit | 7 kits (pairs) | 14 kits (each) | Price | Notes |
 |---|---|---|---|---|---|
 | [**0.96" OLED display, 128×64, I2C**](https://thepihut.com/products/0-96-oled-display-module-128x64) (SSD1306) | 1 | 7 = **£28** | 14 = **£56** | £4 each (The Pi Hut: not confirmed, its site blocked our search) | Weeks 2 to 6. Pins come fitted, so it pushes into the breadboard. 4 pins: VCC (to 3V), GND (0V), SCL (pin 19), SDA (pin 20). **The pin order varies between makers: read the labels on the ones that arrive.** Swapping VCC and GND can break it. |
-| **Hammer headers, for pins 19 and 20:** [starter pack (headers and the jig)](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950933073), plus [extra male headers](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950973009) | 2 pins | 1 of each = **~£9** | 1 of each = **~£9** | **~**£6–7 a starter pack, **~**£2 extra males (The Pi Hut: check; the starter pack showed sold out, £6 at Coretec Robotics) | The 5609 has no header on pins 19 and 20 (the screen's I2C pins), just holes. Hammer headers are tapped in with a hammer and the jig: no soldering. Tried on Kuro's 5609, and they work. **A helper job, before the course.** The extra males are spares for mishaps. |
+| **Hammer headers, for pins 19 and 20:** [starter pack (headers and the jig)](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950933073), plus [extra male headers](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950973009) | 2 pins | 1 of each = **~£9** | 1 of each = **~£9** | **~**£6–7 a starter pack, **~**£2 extra males (The Pi Hut: check; the starter pack showed sold out, £6 at Coretec Robotics) | The 5609 has no header on pins 19 and 20 (the screen's I2C pins), just holes. Hammer headers are tapped in with a hammer and the jig: no soldering. Tried on Kuro's 5609, and they work. **An assistant job, before the course.** The extra males are spares for mishaps. |
 | **Subtotal** | | **about £37** | **about £65** | | |
 
 **Screen software:** in MakeCode, the **SSD1306_OLED** extension (https://makecode.microbit.org/pkg/tinkertanker/pxt-oled-ssd1306); Kitronik's own OLED extension should also work. MakeCode's Python view shows extension blocks as Python too (not tested yet). For real MicroPython on https://python.microbit.org/, add Kitronik's `ssd1306.py` files to the project (https://github.com/KitronikLtd/micropython-microbit-kitronik-oled). Wiring diagram: [diagrams/oled.png](diagrams/oled.png).
 
 ### 5. Sensors
-Week 4's alarmed door, and Week 6's vaults. (The distance sensor is Week 4's tripwire challenge, and a Week 6 option.) **Every one must run on 3 V and come with its pins fitted:** check the exact part before ordering lots.
+Week 4's alarmed door, and Week 6's vaults. (The distance sensor is Week 2's: how far away, and a parking sensor. It comes back in Week 4's tripwire challenge and Week 6's vaults.) **Every one must run on 3 V and come with its pins fitted:** check the exact part before ordering lots.
 
 | Item | Per kit | 7 kits (pairs) | 14 kits (each) | Price | Notes |
 |---|---|---|---|---|---|
-| **Ultrasonic distance sensor, 3 V:** [Adafruit RCWL-1601 (4007)](https://thepihut.com/collections/adafruit-sensors/products/ultrasonic-distance-sensor-3v-or-5v-hc-sr04-compatible), The Pi Hut | 1 | 7 = **~£25.50** | 14 = **~£51** | **~**£3.64 each (8 left on 9 December 2026) | How far away things are. MakeCode's **sonar** extension reads it. More below. |
+| **Ultrasonic distance sensor, 3 V:** [Adafruit RCWL-1601 (4007)](https://thepihut.com/collections/adafruit-sensors/products/ultrasonic-distance-sensor-3v-or-5v-hc-sr04-compatible), The Pi Hut | 1 | 7 = **~£25.50** | 14 = **~£51** | **~**£3.64 each (8 left on 9 December 2026) | How far away things are (Week 2). MakeCode's **sonar** extension reads it. More below. |
 | [**Mini PIR motion sensor**](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header), The Pi Hut | 1 | 7 = **~£24.50** | 14 = **~£49** | **~**£3.50 each (£3 to £3.50 seen) | Sees people moving. Breadboard friendly, with a 3-pin header; runs on 3 to 12 V. No extension: a plain digital read. (Not the common HC-SR501: it wants 5 V.) |
 | **Reed switch and a magnet** | 1 of each | 7 + 7 = **~£10.50** | 14 + 14 = **~£21** | **~**£1 a switch, **~**50p a magnet (to find) | A door sensor: a magnet closes it. Plain legs that push in. **The glass is thin:** buy a few spares. A small, strong magnet (neodymium) works from further away; keep magnets away from bank cards and phones. |
 | **Subtotal** | | **about £61** | **about £121** | | |
@@ -92,7 +92,7 @@ Week 4's alarmed door, and Week 6's vaults. (The distance sensor is Week 4's tri
 | Item | Per kit | 7 kits (pairs) | 14 kits (each) | Price | Notes |
 |---|---|---|---|---|---|
 | [**Joy-it SBC-RFID-RC522** card reader](https://www.rapidonline.com/joy-it-rfid-module-00-0843) (13.56 MHz), Rapid | 1 | 7 = **~£53.20** | 14 = **~£106.40** | **~**£7.60 (£6.33 + VAT) | Week 4's card-reader door, and Week 6's vaults. Joy-it make the **MFRC522** extension for it (approved in MakeCode). Usually comes with a card and a key fob: check, and check its **pins come fitted**. Runs on 3.3 V. |
-| Spare 13.56 MHz cards (MIFARE Classic 1K) | 3 | about 25 = **~£10** | about 45 = **~£20** | **~**40p each (to find) | More badges for the door lock (and treasure chests, for a challenge). |
+| Spare 13.56 MHz cards (MIFARE Classic 1K) | 3 | about 25 = **~£10** | about 45 = **~£20** | **~**40p each (to find) | More badges for the door lock (and treasure chests, in Week 4's More to try). |
 | **Subtotal** | | **about £63** | **about £126** | | |
 
 **About the card reader:**
@@ -128,7 +128,7 @@ One set for the teacher, not one per kit: Week 4's demo of how a real lock is pi
 Not on this list (see [CUPBOARD.md](../../CUPBOARD.md)):
 - **micro:bits** (all V2), battery packs, USB cables, storage boxes.
 - **From Blocks to Python:** the light strip pieces (8 lights, each with a Grove to male jumper cable) and crocodile leads (see [its BOM](../1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)). The strip can be a flashing alarm light in Week 6.
-- **Kuro's own Kitronik 5609:** the **helper demo board**, and for trying the builds before ordering the rest.
+- **Kuro's own Kitronik 5609:** the **assistant demo board**, and for trying the builds before ordering the rest.
 - **Not counted: the club's 10 Pico kits.** They have breadboards, wires, resistors and LEDs, but they stay whole in case we run a Pico course. Nothing here is left off because of them. (Apart from the micro:bit breakouts, everything on this list works with a Pico too: 3.3 V, the same resistors.)
 - **Paper and pens** for the test tables, the safe-cracking tally and Week 6's vulnerability reports.
 

@@ -104,7 +104,7 @@ basic.forever(on_forever)
 `MFRC522.get_id()` **waits** until a card comes near, then hands back its number. Every card has its own number, set when it was made: no two the same.
 
 ### Then: a door with an audit trail
-A real door has a list of the cards that are allowed in, and an **audit trail**: a log of every swipe, allowed or not, with the time. Change the code to this, with **your** card numbers in the list, and your names (or made-up ones):
+A real door has a list of the cards that are allowed in, and an **audit trail**: a log of every swipe, allowed or not, with the time. Change the code to this, with **your** card numbers in the list, and your names (or made-up ones). **Your box has 5 cards:** read them all, put 4 in the list with a name each, and keep 1 out as a stranger's card, to test that the door says no:
 
 ```python
 MFRC522.init()
@@ -282,7 +282,7 @@ They get harder as you go down.
 2. **A leaky safe:** make the safe beep high each time a press is right so far, and low when it's wrong. (Hint: `secret[:len(typed)]` is the start of the secret, as long as what's been typed.) Now crack your partner's: how many presses does it take? That's how picking a lock works. Then **fix it**, so it only tells you at the end.
 3. **Time to leave:** after a card arms it, count down 10 seconds on the screen before the alarm starts watching, so you can get out. And when it's armed, give 15 seconds after the door opens to swipe your card, before the siren.
 4. **Two-factor:** after a good card, the person must type a PIN on **A** and **B** within 10 seconds. Card and PIN both right? Welcome!
-5. **A tripwire:** add the distance sensor ([its wiring](diagrams/distance_oled.png): pins 1 and 2, add **sonar**). Anything closer than 20 cm while it's armed sets the alarm off. It needs holes of its own: plan where it goes first, and move it along. (It reads 0 when it hears no echo, so check `distance > 0`.)
+5. **A tripwire:** add Week 2's distance sensor, powered from the + and − lines now ([its wiring](diagrams/distance_oled.png): pins 1 and 2, add **sonar**). Anything closer than 20 cm while it's armed sets the alarm off. It needs holes of its own: plan where it goes first, and move it along. (It reads 0 when it hears no echo, so check `distance > 0`.)
 6. **In or out?** The log says `IN` or `OUT`, and **B** shows who's inside right now: your fire register. (Hint: a list of names who are in; add or remove them.)
 7. **A robot burglar:** make the micro:bit crack a safe by itself. Put the check in a function, `def opens(code):`, then try every code in a loop and count the tries. (Hint: the 16 codes are counting in binary: for each number from 0 to 15, A for every 0 and B for every 1.)
 

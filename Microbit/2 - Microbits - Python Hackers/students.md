@@ -1,5 +1,5 @@
 # micro:bits: Python Hackers
-Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen and a game controller, and a micro:bit that copies remote controls. Then hacking the way you hear about on the news: how locks, radios and computers get broken into, and how to stop it: alarms, locks and safe-cracking, radio spies, secret codes, and red team against blue team, where you build a vault and try to break into someone else's.
+Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen, a distance sensor and a game controller, and a micro:bit that copies remote controls. Then hacking the way you hear about on the news: how locks, radios and computers get broken into, and how to stop it: alarms, locks and safe-cracking, radio spies, secret codes, and red team against blue team, where you build a vault and try to break into someone else's.
 
 - MakeCode (where we write the code): https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
@@ -13,7 +13,7 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 ### Working in pairs
 1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the colour change".
 2. **One of you builds, the other types.** Then swap for the next step.
-3. **Stuck?** Talk to each other first, then ask a helper together.
+3. **Stuck?** Talk to each other first, then ask an assistant together.
 
 ### Hackers in the good sense
 - **Hacking as exploring:** taking things apart, working out how they really work, and making them do something clever they weren't built for. That's what you do with the breadboard every week. And it's just cool to find out how things work: what's inside a lock, how an alarm knows you're there, what a key fob says over the radio.
@@ -41,7 +41,7 @@ Tell us what you're trying to do, and what isn't working, like "the LED should g
 ---
 
 ## The weeks
-Each week has its own page. Open this week's one in class (a helper will show the short link on the TV).
+Each week has its own page. Open this week's one in class (an assistant will show the short link on the TV).
 
 1. [Lights, Buttons and Knobs](week_1.md): **mtg101.github.io/CCC/mb-hack-1**
 2. [A Screen of Your Own](week_2.md): **mtg101.github.io/CCC/mb-hack-2**

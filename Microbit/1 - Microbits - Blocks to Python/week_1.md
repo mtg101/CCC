@@ -13,7 +13,7 @@ A micro:bit is a tiny real computer, with lights, buttons, sensors, a speaker an
 ### Been here before?
 Done a micro:bit class with us before? Skip to [Invent a machine](#invent-a-machine), or try the [games](#more-games-to-try) at the bottom.
 
-### Getting started (a helper will show you)
+### Getting started (an assistant will show you)
 - **MakeCode** is where you write the code. It works like Scratch: find a block, drag it in. A tutorial's instructions are at the top: click **Next** to go on.
 - **The simulator** is the pretend micro:bit on the left. It runs your code straight away. Click its **A** and **B** buttons to try them. Always try your code here first!
 - **Download it to a real micro:bit:**
@@ -35,7 +35,7 @@ Start with number 1: it's your **quick win**. Then go in order, or skip around: 
    - **Light:** [Light Level Meter](https://makecode.microbit.org/#tutorial:/projects/light-level-meter). Cover the micro:bit with your hand and watch the bars.
    - **Sound:** from **Input**, an **on loud sound** block with a **show icon** inside. Clap! (In the simulator, drag the sound slider up.) More: [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights). Or make a **sound meter**: in a **forever**, **plot bar graph of** (in **Led**) **sound level** up to **255**. Sing, clap, whisper, and watch the bars.
    - **Touch:** from **Input**, an **on logo pressed** block with a **play sound** inside, then touch the gold logo. More: [Pet Hamster](https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster), a pet that giggles when you tickle it.
-6. **Radio:** [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat). Send messages to a friend's micro:bit. Agree a **radio group** number first, and ask a helper which numbers are free, so you don't fill other people's screens.
+6. **Radio:** [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat). Send messages to a friend's micro:bit. Agree a **radio group** number first, and ask an assistant which numbers are free, so you don't fill other people's screens.
 7. **Make a sound when a message arrives.** Work this one out yourself!
 
 ### Invent a machine

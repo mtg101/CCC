@@ -25,7 +25,7 @@ Never change or reuse a short name once it's been used in class: someone might h
 
 **Every real course has them.** Each week's student handout gets a short link, a TV page and a row here (with the week's title and summary), and the link at the top of the handout. A course with one handout for the whole course (like the Intro Scratch Course) gets one short link for the course, with the course's name and summary. Ideas in [Other Courses](Other%20Courses/IDEAS.md) don't need them until they become real courses.
 
-**Pages for helpers** can have one too, to send round (on WhatsApp, say): like **mb-btp** (Blocks to Python's README) and **mb-btp-bom** (its shopping list). Name them after the course's short links.
+**Pages for assistants** can have one too, to send round (on WhatsApp, say): like **mb-btp** (Blocks to Python's README) and **mb-btp-bom** (its shopping list). Name them after the course's short links.
 
 | Short name | Page | Course | Title | Summary |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Never change or reuse a short name once it's been used in class: someone might h
 | nov26-5 | Scratch 2026-11/class_5_handout.md | Introduction to Block Code | Class 5: Hello, Micro:bit! | Today we play with micro:bits: tiny computers with lights, buttons, sensors and a speaker. We program them in MakeCode, with blocks just like Scratch. |
 | nov26-6 | Scratch 2026-11/class_6_handout.md | Introduction to Block Code | Class 6: Happy Holidays! | Make an animated scene in Scratch showing how you celebrate winter, and a winter tune for a micro:bit, then show your family at pickup. |
 | scratch | Intro Scratch Course/handout.md | Intro Scratch Course | Make games, animations and stories | A 6-week course for students new to making computers do what they're told: games, animations and stories, made by snapping blocks together. |
-| mb-btp | Microbit/1 - Microbits - Blocks to Python/README.md | micro:bits: Blocks to Python | The course plan | A 6-week course: two weeks of MakeCode Blocks, then four of Python. For helpers. |
+| mb-btp | Microbit/1 - Microbits - Blocks to Python/README.md | micro:bits: Blocks to Python | The course plan | A 6-week course: two weeks of MakeCode Blocks, then four of Python. For assistants. |
 | mb-btp-bom | Microbit/1 - Microbits - Blocks to Python/BOM.md | micro:bits: Blocks to Python | Shopping list | What we're buying for the course, and what it costs. |
 | mb-btp-1 | Microbit/1 - Microbits - Blocks to Python/week_1.md | micro:bits: Blocks to Python | Week 1: Hello micro:bit | A tour of a tiny real computer: lights, buttons, a dice, sensors that hear and feel, and messages to a friend by radio. Then invent your own machine. |
 | mb-btp-2 | Microbit/1 - Microbits - Blocks to Python/week_2.md | micro:bits: Blocks to Python | Week 2: Radio and Clips | In pairs: send messages by radio, clip on a fruit piano and a strip of colour-changing lights, then join them together. |
@@ -45,7 +45,7 @@ Never change or reuse a short name once it's been used in class: someone might h
 | mb-btp-5 | Microbit/1 - Microbits - Blocks to Python/week_5.md | micro:bits: Blocks to Python | Week 5: Real Python | No blocks today: make your micro:bit talk and sing, light up the strip with your own function, and make your own techno track. |
 | mb-btp-6 | Microbit/1 - Microbits - Blocks to Python/week_6.md | micro:bits: Blocks to Python | Week 6: Radio Treasure Hunt | In pairs: write a radio beacon and a detector in Python, then hide your beacon and hunt for the other pair's. |
 | mb-hack-1 | Microbit/2 - Microbits - Python Hackers/week_1.md | micro:bits: Python Hackers | Week 1: Lights, Buttons and Knobs | Your first breadboard code in Python: blink an LED, traffic lights with your own function, a crossing button, then a knob that mixes colours. |
-| mb-hack-2 | Microbit/2 - Microbits - Python Hackers/week_2.md | micro:bits: Python Hackers | Week 2: A Screen of Your Own | A real screen: words and numbers, then a game controller built from buttons, an Etch-a-Sketch and games. |
+| mb-hack-2 | Microbit/2 - Microbits - Python Hackers/week_2.md | micro:bits: Python Hackers | Week 2: A Screen of Your Own | A real screen: words and numbers, a distance sensor that measures with sound, then a game controller built from buttons, an Etch-a-Sketch and games. |
 | mb-hack-3 | Microbit/2 - Microbits - Python Hackers/week_3.md | micro:bits: Python Hackers | Week 3: Remote Control Hacking | Read a TV remote's invisible codes, make the remote control your micro:bit, then turn your micro:bit into a remote that copies any button. |
 | mb-hack-4 | Microbit/2 - Microbits - Python Hackers/week_4.md | micro:bits: Python Hackers | Week 4: Alarms, Locks and Safes | Crack a safe, see a real lock picked, then build a card-reader door with a burglar alarm that logs everything, and find out how to fool it. |
 | mb-hack-5 | Microbit/2 - Microbits - Python Hackers/week_5.md | micro:bits: Python Hackers | Week 5: Radio Spies and Secret Codes | Spy on a radio door and break in, then make it harder to break. Secret codes, end-to-end encryption, spotting phishing, and a family password. |

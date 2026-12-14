@@ -27,7 +27,7 @@ Both these groups of kids might do better if we let them come up what they think
 I'm confident that left to their own devices (with enabling adults) something interesting will happen. 
 
 ## I think we'd be good at this? Or our skills better applied....
-Our younger Duke of Edinburgh helpers are our Scratch experts. 
+Our younger Duke of Edinburgh assistants are our Scratch experts. 
 
 The rest of us teachers/assistants are just experienced coders and developers. AKA old farts who really don't know the pitfalls of Scratch!
 
@@ -68,7 +68,7 @@ The amount of sensors, gadgets and screens you can but for £100 is amazing!
 - hardware and robotics
   - make a weather sensor (winds, humidity, temp, etc)
   - make a robot that can navigate mazes or just a room
-  - make LED matrix badges for all the class helpers (like my one but without needing to hand over all your phone's permissions to set the name!)
+  - make LED matrix badges for all the class assistants (like my one but without needing to hand over all your phone's permissions to set the name!)
   - andyeah  I'm struggling to have any creative ideas (that's what we need the students for!)
   - but... check out all the things you can get to play with
     - sensors

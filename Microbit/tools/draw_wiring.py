@@ -10,7 +10,7 @@ micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
 micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     breadboard_inside       Week 1: which holes are joined inside a breadboard
     one_led                 Week 1: one LED on the breakout's breadboard
-    led_and_button          The LED, plus your own button (from the old micro:bit Inventors course; not used now)
+    led_and_button          The LED, plus your own button (from this course's first plan, as Python Inventors; not used now)
     traffic_lights          Week 1: red, amber and green LEDs
     crossing                Week 1: the traffic lights, plus a crossing button
     knob                    An LED and a knob (potentiometer) (Week 6's combination dial; Week 1 uses rgb_knob)
@@ -19,7 +19,8 @@ micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     oled                    Week 2 (and 5): an I2C OLED screen
     strip_distance          Week 6: the light strip on the breadboard (drawn with the distance sensor)
     controller              Week 2: a game controller: the screen and four buttons
-    distance_oled           How far? The distance sensor and the screen (Week 4's tripwire challenge, Week 6's parts table)
+    distance_screen         Week 2: how far away? The distance sensor and the screen
+    distance_oled           How far? The distance sensor and the screen, on the rails (Week 4's tripwire challenge, Week 6's parts table)
     pir_oled                Motion: a PIR sensor and the screen (Week 6's parts table)
     alarm_oled              The intruder alarm: a PIR, a door sensor and the screen (Week 6's parts table)
     reed_oled               A door sensor: a reed switch and the screen (Week 6's parts table)
@@ -251,7 +252,7 @@ DISTANCE = {
 
 STRIP_LEDS = 8
 
-# Python Hackers Week 5, the alarm: the distance sensor from Week 3, plus a short light strip (from Blocks to
+# Python Hackers Week 6, a vault's alarm light: the distance sensor (Week 2, and Week 4's tripwire challenge), plus a short light strip (from Blocks to
 # Python) on pin 0. The pins of the strip's Grove to male jumper cable push straight into the breadboard (white not used): data into the bottom half, power
 # and GND into the bottom rails. A short wire jumps the middle gap to join pin 0 to the data line, and two long wires
 # at the left-hand end join the bottom rails to the top ones (3V on the top +, 0V on the top −).
@@ -280,10 +281,10 @@ STRIP_DISTANCE = {
     "notes": [
         ("green", "Pin 0 to j5. A short wire jumps the middle gap from f5 to e5."),
         ("yellow", "The strip cable's yellow (data) pin goes in a5. Its white one isn't used."),
-        ("orange", "3V to j20, the sensor's VCC, as in Week 3. A short red wire from i20 to the top + line."),
+        ("orange", "3V to j20, the sensor's VCC. A short red wire from i20 to the top + line."),
         ("red", "A long wire joins the top + line to the bottom + line. The strip's 5V wire goes in the bottom + line."),
         ("black", "0V to the top − line, and a long wire joins it to the bottom − line, where the strip's GND goes."),
-        ("purple", "Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line, as in Week 3."),
+        ("purple", "Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line."),
         ("warn", "Check your strip cable's colours on the first one: yellow data, red power, black GND."),
         (None, "The strip runs from the micro:bit's 3V: keep its brightness at 40 or less."),
     ],
@@ -353,7 +354,7 @@ OLED = {
         ("yellow", "Pin 19 to j26, the screen's SCL (the clock)."),
         ("blue", "Pin 20 to j27, the screen's SDA (the data)."),
         ("warn", "Read the labels on your screen: the pin order varies. GND and VCC swapped can break it."),
-        (None, "Pins 19 and 20 need hammer headers tapped into the breakout first (a helper job, no soldering)."),
+        (None, "Pins 19 and 20 need hammer headers tapped into the breakout first (an assistant job, no soldering)."),
     ],
     "shaded_note": True,
 }
@@ -375,7 +376,7 @@ OLED_ON_RAILS_NOTES = [
 ]
 
 # Python Hackers Week 2: a game controller: the screen, plus four buttons across the middle gap (each like the
-# crossing button). Each button's other side goes to the top − line, fed by the second 0V pin.
+# crossing button). Each button's other side goes to the top − line, fed by the second 0V pin (the first 0V stays on j24, as in the quick win).
 def _button(col, name):
     return {"legs": [f"f{col}", f"f{col + 2}", f"e{col}", f"e{col + 2}"], "label": name}
 
@@ -396,20 +397,20 @@ CONTROLLER = {
         {"from": "j9", "to": "top-9", "colour": "black", "clip": "none"},
         {"from": "j14", "to": "top-14", "colour": "black", "clip": "none"},
         {"from": "j19", "to": "top-19", "colour": "black", "clip": "none"},
-        {"from": "0V", "to": "top-22", "colour": "black", "clip": "none"},
-        {"from": "0V2", "to": "j24", "colour": "black", "clip": "none"},
+        {"from": "0V", "to": "j24", "colour": "black", "clip": "none"},
+        {"from": "0V2", "to": "top-22", "colour": "black", "clip": "none"},
         {"from": "3V", "to": "j25", "colour": "red", "clip": "none"},
         {"from": "P19", "to": "j26", "colour": "yellow", "clip": "none"},
         {"from": "P20", "to": "j27", "colour": "blue", "clip": "none"},
     ],
     "notes": [
-        ("red", "The screen as before: the second 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
+        ("red", "The screen as before: 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
         ("green", "Pin 13 to j2, one side of the left button (legs in e2, f2, e4 and f4)."),
         ("purple", "Pin 14 to j7, the up button (e7, f7, e9, f9)."),
         ("orange", "Pin 15 to j12, the down button (e12, f12, e14, f14)."),
         ("white", "Pin 16 to j17, the right button (e17, f17, e19, f19)."),
         ("black", "Short wires from j4, j9, j14 and j19 (each button's other side) to the top − line."),
-        ("black", "The first 0V (the breakout's name for GND) to the top − line."),
+        ("black", "The second 0V pin (the breakout's name for GND) to the top − line."),
         (None, "Each button sits across the middle gap: legs in e and f, two columns apart. Press them in firmly."),
     ],
     "shaded_note": True,
@@ -417,7 +418,7 @@ CONTROLLER = {
 
 SENSOR_WARN = ("warn", "Read the labels on your sensor's pins: if the order's different, follow the labels.")
 
-# Python Hackers Week 3: the screen, plus one sensor standing up in row f from column 10, facing out over the
+# Python Hackers Weeks 4 and 6: the screen, plus one sensor standing up in row f from column 10, facing out over the
 # bottom half. Everything's powered from the top rails.
 DISTANCE_OLED = {
     "title": "How far? The distance sensor and the screen",
@@ -437,6 +438,34 @@ DISTANCE_OLED = {
         ("green", "Pin 1 to j11, the sensor's TRIG: the micro:bit tells it to send a ping."),
         ("purple", "Pin 2 to j12, the sensor's ECHO: the sensor tells the micro:bit when the ping comes back."),
         ("black", "A short wire from j13, the sensor's GND, to the top − line."),
+        SENSOR_WARN,
+    ],
+    "shaded_note": True,
+}
+
+
+# Python Hackers Week 2: the screen as in the quick win (no rails yet), plus the distance sensor standing up in
+# row f from column 10. Its power comes from the screen's VCC line (a short wire from i25), and its GND from the
+# breakout's second 0V pin.
+DISTANCE_SCREEN = {
+    "title": "How far away? The distance sensor and the screen",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "sonar": {"pins": ["f10", "f11", "f12", "f13"], "names": ["VCC", "TRIG", "ECHO", "GND"]},
+    "wires": OLED["wires"] + [
+        {"from": "i25", "to": "j10", "colour": "red", "clip": "none"},
+        {"from": "P1", "to": "j11", "colour": "green", "clip": "none"},
+        {"from": "P2", "to": "j12", "colour": "purple", "clip": "none"},
+        {"from": "0V2", "to": "j13", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("yellow", "The screen as before: 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
+        ("red", "A wire from i25 (the screen's power line) to j10, the sensor's VCC: they share the 3V."),
+        ("green", "Pin 1 to j11, the sensor's TRIG: the micro:bit tells it to send a ping."),
+        ("purple", "Pin 2 to j12, the sensor's ECHO: the sensor tells the micro:bit when the ping comes back."),
+        ("black", "The breakout's second 0V pin to j13, the sensor's GND."),
         SENSOR_WARN,
     ],
     "shaded_note": True,
@@ -543,7 +572,7 @@ RFID_OLED = {
     "shaded_note": True,
 }
 
-# Week 3, the alarmed door: the swipe-card lock (the card reader wired exactly as in RFID_OLED), plus the PIR and
+# Week 4, the alarmed door: the swipe-card lock (the card reader wired exactly as in RFID_OLED), plus the PIR and
 # the reed switch in the gap between the reader and the screen. The reader is drawn a little narrower here to make
 # room for the PIR, and the reed switch lies in row i of the top half, clear of both boards.
 DOOR_ALARM = {
@@ -627,6 +656,7 @@ DIAGRAMS = {
     "strip_distance": (HACKERS, STRIP_DISTANCE),
     "controller": (HACKERS, CONTROLLER),
     "distance_oled": (HACKERS, DISTANCE_OLED),
+    "distance_screen": (HACKERS, DISTANCE_SCREEN),
     "pir_oled": (HACKERS, PIR_OLED),
     "reed_oled": (HACKERS, REED_OLED),
     "alarm_oled": (HACKERS, ALARM_OLED),

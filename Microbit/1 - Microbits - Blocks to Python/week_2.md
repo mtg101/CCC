@@ -13,10 +13,10 @@ Today you work **in pairs**: two micro:bits talking by radio, and things clipped
 ### How to work in pairs
 1. **Agree the plan and the test.** "We'll make button A send a 1, and we'll test it by pressing A and seeing a 1 on the other micro:bit."
 2. **One of you builds it, the other tests it.** Then swap for the next thing.
-3. **Stuck?** Talk to each other first. Still stuck? Work out together what to ask a helper: "A sends, but nothing shows on the other one" gets a much better answer than "it's broken".
+3. **Stuck?** Talk to each other first. Still stuck? Work out together what to ask an assistant: "A sends, but nothing shows on the other one" gets a much better answer than "it's broken".
 
 ### Quick win: send a message
-Ask a helper for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
+Ask an assistant for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
 - **on start** → **radio set group** (your number)
 - **on button A pressed** → **radio send string** "hi"
 - **on radio received** receivedString → **show string** receivedString
@@ -38,7 +38,7 @@ Fruit conducts electricity, so it can be a button!
 **Change it:** play a short tune instead of one note. Make each fruit show a picture too.
 
 ### Try it: a speaker or headphones on crocodile clips
-The micro:bit sends its sound out of **pin 0** as well as its own little speaker. So you can clip on something louder, or quieter! A helper has a **big speaker** you can try, and there are **headphones** to borrow if you'd like. You don't have to: the micro:bit's own speaker is fine, and making noise is fine too.
+The micro:bit sends its sound out of **pin 0** as well as its own little speaker. So you can clip on something louder, or quieter! An assistant has a **big speaker** you can try, and there are **headphones** to borrow if you'd like. You don't have to: the micro:bit's own speaker is fine, and making noise is fine too.
 1. **Unclip the light strip first:** it uses pin 0 too.
 2. Look at the metal plug on the end of the speaker's or headphones' cable: thin black rings split it into parts. Clip a crocodile lead from **pin 0** to the **tip**, and one from **GND** to the long metal part nearest the cable.
 3. Play a tune, or tap your fruit piano. **Headphones: hold them away from your ears first**, as it can be loud. Only hearing it in one ear is normal.
@@ -47,7 +47,7 @@ The micro:bit sends its sound out of **pin 0** as well as its own little speaker
 **Change it:** add **set built-in speaker OFF** (in **Music**) to **on start**, so the sound only comes out of the crocodile clips.
 
 ### Then: light up a strip
-Clip a strip of colour-changing lights to the micro:bit, on the pins of its cable: **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (the white one isn't used). A helper will show you. Our pieces have **8 lights**. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
+Clip a strip of colour-changing lights to the micro:bit, on the pins of its cable: **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (the white one isn't used). An assistant will show you. Our pieces have **8 lights**. Then follow **Step 1** (the whole strip red) and **Step 2** (a rainbow chase) of the [light strip guide](christmas_lights.md#step-1-light-it-up).
 
 Keep the **brightness at 40 or less**, and whole-strip flashes slower than 3 a second (see [the safety notes](christmas_lights.md#ask-a-grown-up-to-read-this-bit-with-you)).
 
@@ -87,7 +87,7 @@ Try your code in the simulator first, then:
 ### Before you go
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
-- Unclip everything and put the strip, crocodile clips, headphones and fruit back where a helper says. Don't eat the fruit: it's had crocodile clips in it!
+- Unclip everything and put the strip, crocodile clips, headphones and fruit back where an assistant says. Don't eat the fruit: it's had crocodile clips in it!
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 
 ---

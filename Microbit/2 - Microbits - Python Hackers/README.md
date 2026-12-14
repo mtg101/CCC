@@ -13,7 +13,7 @@ Weeks 1 to 3 build circuits, a screen, and a micro:bit that hacks remote control
 | Week | Handout (web page) | Quick win | Then | New Python ideas |
 |---|---|---|---|---|
 | 1 | [**Lights, Buttons and Knobs**](https://mtg101.github.io/CCC/mb-hack-1) ([Markdown](week_1.md)) | Blink an LED in Python | Traffic lights with a function, a crossing button, then a knob mixing colours on an RGB LED | Pins in Python, `def` with inputs, `if`, 0 to 1023; debugging: circuit or code? |
-| 2 | [**A Screen of Your Own**](https://mtg101.github.io/CCC/mb-hack-2) ([Markdown](week_2.md)) | "Hello!" on the screen | Words and numbers, a four-button game controller, an Etch-a-Sketch, tilt to draw | Strings and `str()`, a function that returns, `global`, x and y |
+| 2 | [**A Screen of Your Own**](https://mtg101.github.io/CCC/mb-hack-2) ([Markdown](week_2.md)) | "Hello!" on the screen | Words and numbers, a distance sensor (a parking sensor), a four-button game controller, an Etch-a-Sketch, tilt to draw | Strings and `str()`, a function that returns, `global`, x and y |
 | 3 | [**Remote Control Hacking**](https://mtg101.github.io/CCC/mb-hack-3) ([Markdown](week_3.md)) | Read a remote's codes | The remote controls your micro:bit, an infrared LED makes the micro:bit a remote, then record and replay any button | Hexadecimal, two extensions together, a replay attack |
 | 4 | [**Alarms, Locks and Safes**](https://mtg101.github.io/CCC/mb-hack-4) ([Markdown](week_4.md)) | A safe with a code on **A** and **B** | Crack your partner's safe, a lock-picking demo, then a card-reader door with a burglar alarm and an audit trail; how to fool sensors, and websites | Strings and `len()`, brute force, searching a list, modes, two loops at once |
 | 5 | [**Radio Spies and Secret Codes**](https://mtg101.github.io/CCC/mb-hack-5) ([Markdown](week_5.md)) | A message on every screen in the team | Spy on a radio door and replay the key, a rolling code, a Caesar cipher and cracking it, Alice, Bob and Eve, end-to-end encryption; spot the phish, and a family password | A rolling counter, `ord()` and `chr()`, `%`, brute force with a loop |
@@ -22,7 +22,7 @@ Weeks 1 to 3 build circuits, a screen, and a micro:bit that hacks remote control
 Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-hack-1/tv](https://mtg101.github.io/CCC/mb-hack-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 
 ## Links
-- **Helper's guide** (how each class runs, helping with circuits and Python, before the course, week by week): [helper_guide.md](helper_guide.md)
+- **Assistant's guide** (how each class runs, helping with circuits and Python, before the course, week by week): [assistant_guide.md](assistant_guide.md)
 - Student page (share this one): [students.md](students.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list (draft): [BOM.md](BOM.md)
 - Wiring diagrams: [diagrams/](diagrams/), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py) (change a circuit in the script, then run `python Microbit/tools/draw_wiring.py` from the top folder)
@@ -30,9 +30,9 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 
 ## Who it's for
-For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): they've typed MakeCode Python and MicroPython, worked in pairs, and clipped a fruit piano and a light strip onto the pins. Now they build real circuits on a breadboard: screens, distance and motion sensors, card readers, things the micro:bit doesn't already have, and use them to learn how security works, from both sides. (The club's other Python course, run by another teacher, is algorithms and data structures on a laptop: a different way on.)
+For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): they've typed MakeCode Python and MicroPython, worked in pairs, and clipped a fruit piano and a light strip onto the pins. Now they build real circuits on a breadboard: screens, distance sensors, infrared, motion sensors, card readers, things the micro:bit doesn't already have, and use them to learn how security works, from both sides. (The club's other Python course, run by another teacher, is algorithms and data structures on a laptop: a different way on.)
 
-**In pairs**, one kit box per pair. **The kit** ([BOM.md](BOM.md)) is bought before the course starts. Coded in **MakeCode Python** all six weeks (see the [helper's guide](helper_guide.md#which-python)).
+**In pairs**, one kit box per pair. **The kit** ([BOM.md](BOM.md)) is bought before the course starts. Coded in **MakeCode Python** all six weeks (see the [assistant's guide](assistant_guide.md#which-python)).
 
 ## After this course
 - **[micro:bits: Python Robotics](../3%20-%20Microbits%20-%20Python%20Robotics/README.md)** (still an idea): robots that drive, follow lines and see walls, with the same distance sensor as their eyes, in Python.

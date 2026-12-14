@@ -14,7 +14,7 @@ Numbers assume a class of **12 students** (the most safeguarding allows). We hav
 | Micro-USB **data** cable | 1 per micro:bit + spares | Charge-only cables look identical and won't download. Our 11 are all data cables (checked 13 December 2026): test any new or borrowed one before it's used. |
 | Battery pack (2 × AAA, JST plug) | 1 per micro:bit | For shaking, step counting, Hot Potato and radio. |
 | AAA batteries | 2 per pack + a spare set | Rechargeables are fine. Switch packs off at the end of class! |
-| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [README's checklist](helper_guide.md#its-not-working-checklist)). |
+| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [README's checklist](assistant_guide.md#its-not-working-checklist)). |
 | Projector or big screen | 1 | For this week's short link (the TV page), so students can start as they arrive. |
 
 No headphones needed, in any week: the micro:bits beep out loud, and that's fine. (In Week 2 students *may* try headphones on crocodile clips: see below.)
@@ -42,7 +42,7 @@ The same strip pieces and crocodile leads as Week 2, shared between neighbours, 
 ## Week 6: Radio Treasure Hunt (per pair)
 Two micro:bits per pair (one beacon, one detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. No strips.
 
-### Helper prep
+### Assistant prep
 - Plug a Grove to male jumper cable into the **input** end of each of the 7 strips (the arrows on the strip point away from it). Then cut the first **8 lights** off that end with scissors, at the marked cut point. Fold the cable's unused **white** wire back with a bit of tape, so nobody clips onto it. Keep the leftover 22-light pieces in the cupboard for later courses.
 - Bag each pair's set: a strip piece and 7 crocodile leads.
 - Set up one strip piece running a rainbow, to show at the start of Week 2.

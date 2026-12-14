@@ -29,7 +29,7 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 - Prices are **inc VAT**, as ordered on 13 December 2026.
 
 ## 3 more micro:bits
-One micro:bit per student, for 12 students, plus **2 spares**: one for a helper's demo, and one to cover a broken one or one that accidentally goes home with a student. That's 14, and we have 11.
+One micro:bit per student, for 12 students, plus **2 spares**: one for an assistant's demo, and one to cover a broken one or one that accidentally goes home with a student. That's 14, and we have 11.
 
 | Item | How many | Price | Notes |
 |---|---|---|---|

@@ -10,7 +10,7 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 
 Car key fobs, garage doors, wireless doorbells and contactless cards all send radio messages. But radio is like shouting across a room: **anyone** nearby can hear. In Week 3 you recorded a remote control's code and played it back. Radio's the same, but it goes through walls. Today your team builds a radio door, then spies on it, breaks in, and makes it harder to break. Then: how to send messages the spy can hear, but can't read.
 
-**Your team:** a helper puts you in a team of **3 pairs** (or 2 pairs and a spare micro:bit), and gives your team a **radio group** number. Only micro:bits in the same group hear each other, so use yours and nobody else's.
+**Your team:** an assistant puts you in a team of **3 pairs** (or 2 pairs and a spare micro:bit), and gives your team a **radio group** number. Only micro:bits in the same group hear each other, so use yours and nobody else's.
 
 **The rule:** only spy on, and break into, **your own team's** door. Spying on other people's messages without permission is against the law.
 
@@ -68,7 +68,7 @@ def on_received_string(receivedString):
 radio.on_received_string(on_received_string)
 ```
 
-**The key fob** (no screen needed):
+**The key fob** (no screen needed; a battery pack lets you walk about with it):
 
 ```python
 radio.set_group(7)
@@ -297,9 +297,9 @@ Still going? Pick any of these: they're not in order.
 - **Key exchange, then talk:** after the key exchange, set `shift` to the key, and send scrambled messages with it. Nobody ever said the key out loud.
 - **Eve cracks the key exchange:** Eve heard Alice's mixed number. Try every secret from 1 to 22 with `mix(5, secret)` until one matches. Why doesn't this work on real keys?
 - **A password checker:** a function that takes a password and says "too short" (under 8 letters), "OK", or "strong" (three words or more: count the spaces).
-- **How far does it reach?** Walk away from the door with the key fob (stay in the room, or ask a helper), and find out where it stops working. Is a weaker fob safer? Why?
+- **How far does it reach?** Walk away from the door with the key fob (stay in the room, or ask an assistant), and find out where it stops working. Is a weaker fob safer? Why?
 - **Signal strength:** `radio.received_packet(RadioPacketProperty.SIGNAL_STRENGTH)` says how strong each message was. Make the door only open if the fob is close.
-- **A secret message hunt:** hide a scrambled clue on the screen of a micro:bit somewhere in the room (ask a helper where's OK). Another pair has to find it and crack it.
+- **A secret message hunt:** hide a scrambled clue on the screen of a micro:bit somewhere in the room (ask an assistant where's OK). Another pair has to find it and crack it.
 - **Write your own phish:** make up a phishing message for a made-up company, with three signs hidden in it. Can your partner spot all three?
 
 ### Download it to your micro:bit

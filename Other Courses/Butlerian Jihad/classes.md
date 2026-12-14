@@ -87,7 +87,7 @@ Everyone with a phone turns on **flight mode**, then:
 That's the point: it only works because you downloaded it before.
 
 ### How far does it reach? (10 min)
-A helper walks one LoRa radio down the corridor (or outside), sending a message every so often, until the radio in the room stops hearing it. Mark where on a paper map of the school. If we have walkie-talkies, test those too. Which reaches further? Where would you put a repeater to reach further?
+An assistant walks one LoRa radio down the corridor (or outside), sending a message every so often, until the radio in the room stops hearing it. Mark where on a paper map of the school. If we have walkie-talkies, test those too. Which reaches further? Where would you put a repeater to reach further?
 
 ### micro:bit messenger (15 min)
 The micro:bits run on batteries, and they have a radio built in: a ready-made offline network.

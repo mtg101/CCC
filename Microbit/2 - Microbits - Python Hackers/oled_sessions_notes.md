@@ -1,5 +1,5 @@
 # Notes: OLED screen session plans, for Python Hackers
-> **Notes, not a course.** This was the "kit track" of an earlier plan for the Python course (micro:bit Blocks to Python), written in December 2026: the same six weeks with an OLED screen on the breadboard. We dropped it there (the lessons never really used the screen). It's kept as a starting point for **[Python Hackers](README.md)**, the course that adds Python to the breadboard: its Weeks 4 and 5 use the screen. Nothing here is tested: the code, the screen, the wiring or the timings.
+> **Notes, not a course.** This was the "kit track" of an earlier plan for the Python course (micro:bit Blocks to Python), written in December 2026: the same six weeks with an OLED screen on the breadboard. We dropped it there (the lessons never really used the screen). It's kept as a starting point for **[Python Hackers](README.md)**, the course that adds Python to the breadboard: it uses the screen from Week 2 onwards. Nothing here is tested: the code, the screen, the wiring or the timings.
 
 What it assumed: the breadboard kit (Kitronik 5609 breakout and breadboard), plus an OLED screen per kit, with pins 19 and 20 fitted onto each breakout without soldering (hammer headers: see the [BOM](BOM.md)). The micro:bit only version became [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md).
 
@@ -93,7 +93,7 @@ Pairs: one person builds 3 or 4 blocks without showing the other, flips to Pytho
 - Show the dice as dots, like a real dice: **draw filled circle** blocks, one per dot. Where do the dots go for a 1, a 2, a 3?
 - Peek at the JavaScript for everything you build. Same ideas, curly brackets instead of indents.
 
-### Helper notes
+### Assistant notes
 - Wiring the screen and adding the extension takes about 10 minutes the first time. Do it first, while people arrive.
 - Nothing on the screen? Check the 4 wires against the diagram and the labels on the screen, and that **initialize OLED** is in **on start**.
 - If someone can't find the Python option: it hides behind the dropdown arrow on the JavaScript button.
@@ -154,7 +154,7 @@ Then: what happens if you try to flip to Blocks while there's an error? (It won'
 - Make your badge animate: show one message, `basic.pause(1000)`, `OLED.clear()`, show the next
 - Pair up: break each other's code with ONE bug, swap laptops, race to fix it
 
-### Helper notes
+### Assistant notes
 - This is where us experienced devs earn our keep. Don't fix it for them: ask "what does the error say?" and "which line is it on?"
 - Capitals matter (`Button.A`, `OLED`). Spaces vs tabs: MakeCode handles it, but mixing very different indents can confuse things. Four spaces is the norm.
 - Typing is slow for some students. That's fine. Dragging blocks into the text editor is not cheating.
@@ -222,7 +222,7 @@ Flip to blocks: `if` / `elif` / `else` becomes `if` / `else if` / `else`. To tes
 - A countdown timer on the screen: press A, count down from 10 seconds in big numbers, then play a tune (`input.running_time()` gives milliseconds)
 - Flip your thermometer to JavaScript. Where did `elif` go?
 
-### Helper notes
+### Assistant notes
 - Common bug: `if temp < 18` with no colon, or `else` at the wrong indent
 - `=` sets, `==` compares. If someone writes `if steps = 50:` it's a great moment to explain why
 - The real micro:bit's temperature sensor reads the chip temperature, so it reads a bit warm. Worth a "why might that be?" chat
@@ -322,7 +322,7 @@ basic.forever(on_forever)
 - Draw a smiley face with a circle, two small filled circles and a line
 - `#` starts a comment: words for humans that the micro:bit ignores. Add comments to explain your code to your family.
 
-### Helper notes
+### Assistant notes
 - `range(5)` gives 0, 1, 2, 3, 4. Off-by-one confusion is normal (and never goes away, ask any of us...)
 - Screen coordinates: x is across (0 left to 127 right), y is down (0 top to 63 bottom). y going *down* surprises people who've done graphs at school
 - The traffic light LEDs share the breadboard with the screen: the diagram's holes for the LEDs (columns 3 to 17) don't clash with the screen's (24 to 27)
@@ -381,7 +381,7 @@ Then use `show_message(receivedString)` instead of `OLED.write_string_new_line(r
 - Hot potato: a number gets sent back and forth, going down by 1 each time. Show the number on the screen. Whoever's holding it at 0 loses
 - Techno:bit (from the intro course) is all radio. Have a look at its code in Python: https://github.com/mtg101/Techno-bit
 
-### Helper notes
+### Assistant notes
 - Clashing group numbers cause chaos (and some hilarity). The whiteboard list avoids it
 - Common bug: `set_group` inside a button function instead of at the top, so it only gets set after pressing A
 - Strings sent by radio are limited to about 19 characters
@@ -397,7 +397,7 @@ Then use `show_message(receivedString)` instead of `OLED.write_string_new_line(r
 ### Goal: your shake dice again, in MicroPython
 Same dice as week 1, but in the official micro:bit Python editor, https://python.microbit.org/.
 
-MicroPython needs a driver for the screen: Kitronik's free files, from https://github.com/KitronikLtd/micropython-microbit-kitronik-oled. Add `ssd1306.py` and `ssd1306_text.py` to the project (**Project** → **Add file**; a helper can put them on each laptop beforehand). Text goes on a grid of 12 columns and 5 rows:
+MicroPython needs a driver for the screen: Kitronik's free files, from https://github.com/KitronikLtd/micropython-microbit-kitronik-oled. Add `ssd1306.py` and `ssd1306_text.py` to the project (**Project** → **Add file**; an assistant can put them on each laptop beforehand). Text goes on a grid of 12 columns and 5 rows:
 
 ```python
 from microbit import *
@@ -442,7 +442,7 @@ Last 5 minutes: families arrive, students show what they made. The screens make 
 - MicroPython on the micro:bit is very close to the Python you'd use on a laptop. Next steps at home: https://projects.raspberrypi.org/en/pathways (Python pathway) or https://microbit.org/projects/make-it-code-it/?filters=python
 - Have a peek at how the same thing looks in a "real" laptop Python program. `print("Hello")` instead of `add_text(0, 0, "Hello")`
 
-### Helper notes
+### Assistant notes
 - **Send to micro:bit** needs Chrome or Edge (WebUSB). Otherwise **Save** downloads a `.hex` to drag onto the MICROBIT drive
 - First flash can take a while because it installs MicroPython onto the micro:bit
 - `ImportError` means the driver files aren't in the project. Add them again (**Project** → **Add file**)

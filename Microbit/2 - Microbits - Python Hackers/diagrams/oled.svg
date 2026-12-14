@@ -652,6 +652,6 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <polygon points="89,1168 106,1192 72,1192" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
 <text x="89" y="1189" class="tiny">!</text>
 <text x="122" y="1188" class="note left warn">Read the labels on your screen: the pin order varies. GND and VCC swapped can break it.</text>
-<text x="122" y="1208" class="note left">Pins 19 and 20 need hammer headers tapped into the breakout first (a helper job, no soldering).</text>
+<text x="122" y="1208" class="note left">Pins 19 and 20 need hammer headers tapped into the breakout first (an assistant job, no soldering).</text>
 <text x="72" y="1242" class="note left">Shaded: each numbered line of five holes (a–e, or f–j) is joined inside the breadboard.</text>
 </svg>

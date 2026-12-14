@@ -32,4 +32,4 @@ The details, the ideas bank (AI-driven cars, mazes, robot football, robot pets) 
 Which robots, which camera, whether drones, funding and safety are all open questions, listed in [PLAN.md](../../PLAN.md#microbit-3-python-robotics).
 
 ## Why it fits us
-Very visible, physical feedback, and group work for free (one robot per small team). It could run as weekly handouts, or as [Science Ninja Team Gatchaman](../../Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) project teams, each with a facilitator and a younger helper (see [Two ways to run it](course_sketch.md#two-ways-to-run-it)).
+Very visible, physical feedback, and group work for free (one robot per small team). It could run as weekly handouts, or as [Science Ninja Team Gatchaman](../../Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) project teams, each with a facilitator and a younger assistant (see [Two ways to run it](course_sketch.md#two-ways-to-run-it)).

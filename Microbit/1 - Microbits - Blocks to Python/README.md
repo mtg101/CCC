@@ -18,7 +18,7 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 
 ## Links
 
-- **Helper's guide** (how each class runs, helping in class, downloading, before the course, week by week): [helper_guide.md](helper_guide.md)
+- **Assistant's guide** (how each class runs, helping in class, downloading, before the course, week by week): [assistant_guide.md](assistant_guide.md)
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £125 in all, ordered 13 December 2026**, plus about £4 of fruit each time it runs
@@ -30,9 +30,9 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 **Kit:** Weeks 2 and 5 use light strips and crocodile clips (see [BOM.md](BOM.md)), bought before the course starts. Everything else is just micro:bits.
 
 ## How it works
-Built on [the one-off micro:bit class we ran in December 2026](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it), where students raced through a page of tutorials in an hour, so it moves fast: something lights up or beeps in the first 5 minutes, every week has more than anyone can finish, and every class runs the same way. The details are in the [helper's guide](helper_guide.md).
+Built on [the one-off micro:bit class we ran in December 2026](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it), where students raced through a page of tutorials in an hour, so it moves fast: something lights up or beeps in the first 5 minutes, every week has more than anyone can finish, and every class runs the same way. The details are in the [assistant's guide](assistant_guide.md).
 
 ## After this course
 - **The club's Python course** (run by another teacher): algorithms and data structures, in Python on a laptop. Week 6's "the same Python runs everywhere" leads into it.
-- **[micro:bits: Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)**: real circuits on a breadboard (distance sensors, knobs, screens), coded in Python.
+- **[micro:bits: Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)**: real circuits on a breadboard (knobs, screens, distance sensors, infrared, card readers and alarms), coded in Python, and how security works.
 - **[micro:bits: Python Robotics](../3%20-%20Microbits%20-%20Python%20Robotics/README.md)** (a placeholder, still an idea): robots that drive and see.

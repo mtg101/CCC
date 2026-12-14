@@ -15,7 +15,7 @@ Make a tiny real computer do what you tell it! Start with blocks, and finish wri
 ### Working in pairs (Weeks 2, 4 and 6)
 1. **Agree the plan and the test.**
 2. **One of you builds it, the other tests it.** Then swap.
-3. **Stuck?** Talk to each other first, then ask a helper together.
+3. **Stuck?** Talk to each other first, then ask an assistant together.
 
 ### How to ask for help
 Tell us what you're trying to do, and what isn't working, like "I pressed A but the heart doesn't show on my micro:bit" rather than "it's broken it's broken". Good questions get good answers!
@@ -23,7 +23,7 @@ Tell us what you're trying to do, and what isn't working, like "I pressed A but 
 ---
 
 ## The weeks
-Each week has its own page. Open this week's one in class (a helper will show the short link on the TV).
+Each week has its own page. Open this week's one in class (an assistant will show the short link on the TV).
 
 1. [Hello micro:bit](week_1.md): **mtg101.github.io/CCC/mb-btp-1**
 2. [Radio and Clips](week_2.md) (in pairs): **mtg101.github.io/CCC/mb-btp-2**
@@ -39,7 +39,7 @@ Each week has its own page. Open this week's one in class (a helper will show th
 - You don't need your own micro:bit: everything works in the **simulator**, on https://makecode.microbit.org/ and https://python.microbit.org/
 - More tutorials: the MakeCode home page has loads more projects and games.
 - Got a micro:bit and a light strip as a present? Make your own tree (or other celebration) lights: [christmas_lights.md](christmas_lights.md)
-- Music fans: make your own techno tracks in the **Techno:bit tracker** (from Week 5): https://mtg101.github.io/Techno-bit/tracker/, and play them on a micro:bit. Made one at club? Its **Share…** QR code takes it home on a phone: see [Keeping your projects](../saving.md#songs-from-the-technobit-tracker).
+- Music fans: make your own techno tracks in the **Techno:bit tracker** (from Week 5): https://mtg101.github.io/Techno-bit/tracker/, and play them on a micro:bit. The player is written in real MicroPython, which mixes the tracks together: blocks can only play one sound at a time. Made one at club? Its **Share…** QR code takes it home on a phone: see [Keeping your projects](../saving.md#songs-from-the-technobit-tracker).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, everything you need. About **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 - Robots and add-ons:
   - https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit

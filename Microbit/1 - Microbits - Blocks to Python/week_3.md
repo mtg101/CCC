@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I typed the dice code, but there's a red line under `randint`", not just "it's broken".
 
-**Listen to this first.** A helper will play you **[Techno:bit](https://github.com/mtg101/Techno-bit)**: one micro:bit playing a whole tune, bass, tune and drums all at once. You can't do that with blocks. It's written in **Python**, a language real programmers use every day. And here's the secret: your blocks have been writing Python for you the whole time.
+**Listen to this first.** An assistant will play you **[Techno:bit](https://github.com/mtg101/Techno-bit)**: one micro:bit playing a whole tune, bass, tune and drums all at once. You can't do that with blocks: they're stuck playing one sound at a time. Techno:bit is written in **MicroPython**, "real" Python for the micro:bit (you'll write some in Week 5), which can mix sounds together. Python is a language real programmers use every day. And here's the secret: your blocks have been writing Python for you the whole time.
 
 ### Quick win: a shake dice, then flip it
 1. Start a **New Project**. Build a dice in blocks: **on shake** → **show number**, with **pick random 1 to 6** inside it.

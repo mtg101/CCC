@@ -715,7 +715,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="122" y="1272" class="note left">The strip cable's yellow (data) pin goes in a5. Its white one isn't used.</text>
 <line x1="72" y1="1293" x2="106" y2="1293" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1293" x2="106" y2="1293" stroke="#f08c00" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1298" class="note left">3V to j20, the sensor's VCC, as in Week 3. A short red wire from i20 to the top + line.</text>
+<text x="122" y="1298" class="note left">3V to j20, the sensor's VCC. A short red wire from i20 to the top + line.</text>
 <line x1="72" y1="1319" x2="106" y2="1319" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1319" x2="106" y2="1319" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
 <text x="122" y="1324" class="note left">A long wire joins the top + line to the bottom + line. The strip's 5V wire goes in the bottom + line.</text>
@@ -724,7 +724,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="122" y="1350" class="note left">0V to the top − line, and a long wire joins it to the bottom − line, where the strip's GND goes.</text>
 <line x1="72" y1="1371" x2="106" y2="1371" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1371" x2="106" y2="1371" stroke="#7b4fc9" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1376" class="note left">Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line, as in Week 3.</text>
+<text x="122" y="1376" class="note left">Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line.</text>
 <polygon points="89,1382 106,1406 72,1406" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
 <text x="89" y="1403" class="tiny">!</text>
 <text x="122" y="1402" class="note left warn">Check your strip cable's colours on the first one: yellow data, red power, black GND.</text>
