@@ -55,10 +55,10 @@ Both are copyleft: you can take as much as you like, but you can't lock it up.
 **Not ours to license, so keeping their own terms:**
 - The Raspberry Pi Foundation's project pictures in `Intro Scratch Course/images/`: CC BY-SA 4.0, credited where they're used.
 - **The Scratch checkpoints skill** in `.claude/skills/scratch-checkpoints/` was first made by Tom, who **keeps the copyright**. He hasn't given it a licence, but has told us (informally, December 2026) that we can use it for our classes, and that he's happy for other people to use it too. So it's shared here **with Tom's permission, not under our GPL**, and that includes our changes to it, until he picks a licence.
+- Names and logos (micro:bit, MakeCode, Scratch, Raspberry Pi) belong to their owners, and screenshots of their editors show their software.
 
 **Permission isn't a licence: how we stay on the safe side.** A friendly "yes, go ahead" is real permission, but it's a grey area: it isn't written down, it doesn't say exactly what's allowed (changing it? sharing changed copies? selling?), and it only covers what was asked. So with anything like this we:
 - **Say exactly what was agreed, and no more:** never call it open source or put our licence on it.
 - **Credit the person** wherever it's used.
 - **Ask for it in writing,** and best of all, ask them to pick a licence: that's what licences are for. Until then, anyone else who wants to reuse it should ask the owner too.
 - **Stop and ask again** if we want to do something the permission didn't clearly cover.
-- Names and logos (micro:bit, MakeCode, Scratch, Raspberry Pi) belong to their owners, and screenshots of their editors show their software.

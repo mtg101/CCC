@@ -106,6 +106,7 @@ A [sketch](Other%20Courses/Vibe%20Coding%20and%20Proper%20Development/course_ske
 - [ ] **The assistants' Claude Pro:** the teacher and each adult assistant driving the AI in class needs it. Do they use their own, or is it a club cost (then a BOM)?
 - [ ] **Enough adult assistants:** one per table of two teams of three, driving the AI.
 - [ ] **A timed dry run at home** with Claude Code: build the class game through the six weeks, timing each change (most under two minutes, or the game's too big). Include the automation: can the AI write the test and publishing workflows in class time, and how long does GitHub take to run them? Keep the working workflows (tests, publishing, documents) as the assistants' fallback and week 6 setup.
+- [ ] **Help with the AI cost:** any family who asks the Club Manager gets help with the £36, no reasons needed, kept private (decided 15 December 2026). Agree with the Club Manager who pays (Kuro or the club), and how the money reaches the family discreetly (paying them back, say). Check the sign-up form mentions it next to the cost.
 - [ ] **Recheck the Claude Pro price** before the course is advertised (about £18 a month, December 2026).
 - [ ] **A GitHub organisation for the club,** set up for Gitflow (`main` and `develop`), with branch protection on both (only the teacher merges, and only on a green tick), GitHub Actions, GitHub Pages and interaction limits.
 - [ ] **The clips:** short, carefully chosen clips of KTBT and WAISAD.
