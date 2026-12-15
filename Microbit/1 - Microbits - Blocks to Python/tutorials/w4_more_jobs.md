@@ -7,10 +7,17 @@ For each job, decide who does it in Blocks and who in Python, and **swap each ti
 ### A waving stick person
 Make an animation of a stick person waving, with **6 frames** (pictures), one after the other, in a **forever**.
 - **Blocks:** 6 **show leds** blocks, clicking the dots of each one.
-- **Python:** type the first frame, then **copy** it (select it, **Ctrl+C**), **paste** it 5 times (**Ctrl+V**), and change a few `#`s (on) and `.`s (off) in each:
+- **Python:** type the first frame, then **copy** it (select it, **Ctrl+C**), **paste** it 5 times (**Ctrl+V**), and change a few `#`s (on) and `.`s (off) in each, so the arms go down, out and up. One way:
 
 ```python
 def on_forever():
+    basic.show_leds("""
+        . . # . .
+        . # # # .
+        # . # . #
+        . # . # .
+        # . . . #
+        """)
     basic.show_leds("""
         . . # . .
         # # # # #
@@ -22,6 +29,27 @@ def on_forever():
         # . # . .
         . # # # #
         . . # . .
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        # . # . #
+        . # # # .
+        . . # . .
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        . . # . #
+        # # # # .
+        . . # . .
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        . . # . #
+        . # # # .
+        # . # . .
         . # . # .
         # . . . #
         """)

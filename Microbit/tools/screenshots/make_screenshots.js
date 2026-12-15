@@ -737,6 +737,13 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
   stick: `def on_forever():
     basic.show_leds("""
         . . # . .
+        . # # # .
+        # . # . #
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        . . # . .
         # # # # #
         . . # . .
         . # . # .
@@ -746,6 +753,27 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
         # . # . .
         . # # # #
         . . # . .
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        # . # . #
+        . # # # .
+        . . # . .
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        . . # . #
+        # # # # .
+        . . # . .
+        . # . # .
+        # . . . #
+        """)
+    basic.show_leds("""
+        . . # . #
+        . # # # .
+        # . # . .
         . # . # .
         # . . . #
         """)
@@ -910,7 +938,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
     basic.clear_screen()
 input.on_button_pressed(Button.A, on_button_pressed_a)
 `, async (mc) => { await sleep(500); await mc.press("A"); await sleep(4500); }, { gif: true }),
-  simShot("btp4-stick", "images/week_4/stick_person.gif", SIM.stick, () => sleep(3000), { gif: 3000 }),
+  simShot("btp4-stick", "images/week_4/stick_person.gif", SIM.stick, () => sleep(3000), { gif: 2400 }),
   simShot("btp4-edge", "images/week_4/edge_runner.gif", SIM.edge, () => sleep(2500), { gif: 2500 }),
   {
     name: "btp4-8ball-blocks", out: [BTP, "images/week_4/8ball_blocks.png"],
