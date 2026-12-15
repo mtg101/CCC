@@ -6,7 +6,7 @@ You've already used lots of the habits professional programmers use every day:
 - **Small steps, tested as you go.** Today: beacon, then detector, then levels, then smoothing, testing each one before the next. Never write a lot of code and test it all at the end.
 - **Working in pairs** (Weeks 2, 4 and 6). Professionals call it **pair programming**, and lots of teams work this way: one types, one checks, then swap.
 - **Debugging:** red squiggles (Week 3), the debugger (Week 4), `print` (Week 5), and reading error messages.
-- **Tests that run themselves** ([tests that check your code](w6_tests.md)).
+- **Tests that run themselves** ([tests that check your code](w6_tests.md)). This course's own code is tested that way, every week.
 - **Good names.** `level_for(strength)` says what it does; `f(s)` doesn't. You'll read your code far more often than you write it.
 - **Comments.** A `#` starts a note for humans, which Python ignores: `# your pair's number`. Explain *why*, not just what.
 - **Reading the docs.** The **Reference** and **API** tabs (Week 5) and the [cheat sheet](../cheatsheet.md). Nobody remembers every name: looking things up is normal.

@@ -33,7 +33,7 @@ print("All tests passed")
 - **Add a test of your own:** what should `level_for(-73)` be? Work it out on paper first, then add a test.
 - **Changing the numbers on purpose** (to make 9 mean "closer")? Then change the tests to match: the tests are where you write down what you *want* the code to do.
 
-Big programs, like games and apps, have thousands of tests, run by a computer every time anyone changes anything. Want to know more? Khan Academy has two short videos (watch them at home): [Unit testing](https://www.youtube.com/watch?v=3OmfTIf-SOU) and [Debugging with test cases](https://www.youtube.com/watch?v=eNmRjbVIZ0s).
+Big programs, like games and apps, have thousands of tests, run by a computer every time anyone changes anything. Even this course has them: a computer runs every piece of code on these pages once a week, in the real editors, and tells us if anything's stopped working ([how we test it](https://github.com/mtg101/CCC/blob/main/TESTS.md)). Want to know more? Khan Academy has two short videos (watch them at home): [Unit testing](https://www.youtube.com/watch?v=3OmfTIf-SOU) and [Debugging with test cases](https://www.youtube.com/watch?v=eNmRjbVIZ0s).
 
 ---
 

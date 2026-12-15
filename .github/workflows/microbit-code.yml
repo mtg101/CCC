@@ -1,0 +1,51 @@
+# Tests every piece of Python on micro:bits: Blocks to Python's pages, in the real editors
+# (MakeCode and python.microbit.org), in a hidden browser: see TESTS.md.
+# The editors are other people's websites, so they can change without us pushing anything:
+# this runs once a week (Monday 6:30am UTC). It also runs when a push changes the course's pages,
+# the tests (or this file), and can be run by hand from the Actions tab on GitHub.
+name: micro:bit code tests
+
+on:
+  schedule:
+    - cron: '30 6 * * 1'
+  push:
+    paths:
+      - 'Microbit/1 - Microbits - Blocks to Python/**.md'
+      - 'Microbit/tools/code_tests/**'
+      - '.github/workflows/microbit-code.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-code:
+    # Not ubuntu-latest: the same reason as the scratch-checkpoints tests (Playwright and the runner's Chrome).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: Microbit/tools/code_tests
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 'lts/*'
+      # Uses the Google Chrome GitHub's runner already has, not Playwright's own Chromium.
+      - name: Set up the tests
+        timeout-minutes: 5
+        run: |
+          npm ci --no-audit --no-fund
+          which google-chrome && google-chrome --version
+      - name: Run every piece of the course's code in the real editors
+        timeout-minutes: 32
+        run: node test_code.js
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+      - name: Keep a screenshot of anything that got stuck
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: stuck
+          path: Microbit/tools/code_tests/_failed.png
+          if-no-files-found: ignore

@@ -1,0 +1,11 @@
+{
+  "name": "ccc-microbit-code-tests",
+  "version": "1.0.0",
+  "description": "Tests every piece of Python on the micro:bit course pages in the real editors: see test_code.js",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "test": "node test_code.js" },
+  "dependencies": {
+    "playwright-core": "^1.59.1"
+  }
+}

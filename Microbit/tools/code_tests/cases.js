@@ -1,0 +1,611 @@
+// The tests for micro:bits: Blocks to Python's code: every ```python block on its pages, plus
+// the code its challenges and "Change it" lines ask for.
+//
+// Each case is one program, run in the real editor:
+//   editor: "makecode" (Weeks 1 to 4) or "micropython" (Weeks 5 and 6, python.microbit.org).
+//   block: a block's id ("tutorials/w4_read_the_code.md#2": the page, and which block on it),
+//     and the code is taken from the page itself, so a change to the page is tested too.
+//   Or code: (blocks) => "...", for a program built from a page's pieces (blocks[id] is a block's code),
+//     with uses: [ids] for the blocks it's built from.
+//   Then what to check (all optional):
+//   errors: true (it must get a red squiggle, for the bug hunts), or a regex the error must match.
+//   run: { actions: ["A", "B", "shake", ms], expect: [lines] or (lines) => true/"what's wrong" }:
+//     runs it in the simulator. What it would show on the lights is written to serial instead
+//     (show_number and show_string in MakeCode; display.scroll, display.show and speech.say in
+//     MicroPython), so the test can read it.
+//   MakeCode only: flips to Blocks and back. It must flip with no grey "<python code>" block
+//     (blocks: false if a page says it can't). roundtrip: true where a page shows the Python MakeCode
+//     writes from blocks: then it must come back with the same lines (MakeCode moves code about, so
+//     not in order). extension: "neopixel" adds an extension first.
+//   MicroPython only: the editor's own red underlines must be empty (lintOk: true if the case breaks it
+//     on purpose), and nothing it runs may stop with an error ("Traceback"), unless run.raw.
+//   report: true prints what happened even when it passes (for answers a page asks about).
+//   check: (blocks) => true or "what's wrong", for a check that needs no editor.
+
+const BTP = "1 - Microbits - Blocks to Python";
+
+const between = (lo, hi) => (lines) => lines.length >= 1 && lines.every((l) => /^-?\d+$/.test(l) && +l >= lo && +l <= hi)
+  || `expected numbers from ${lo} to ${hi}, got ${JSON.stringify(lines)}`;
+const oneOf = (list, prefix = "") => (lines) => lines.length >= 1 && lines.every((l) => list.some((a) => l === prefix + a))
+  || `expected one of the answers, got ${JSON.stringify(lines)}`;
+const answersIn = (code) => [...code.matchAll(/"([^"]+)"/g)].map((m) => m[1]);
+const MP = "from microbit import *\n";
+
+// Week 3's typed program, broken one way at a time (the bug hunt).
+const typed = "tutorials/w3_type_your_own.md#1";
+const bug = (name, from, to) => ({ name: `Week 3 bug hunt: ${name}`, editor: "makecode", uses: [typed], errors: true,
+  code: (b) => { if (!b[typed].includes(from)) throw new Error(`"${from}" isn't in the typed program`); return b[typed].replace(from, to); } });
+
+// The detector, put together the way its tutorial says, step by step.
+function detector(b) {
+  const d = "tutorials/w6_detector.md#";
+  let code = b[d + 1];
+  const step2 = b[d + 2].trimEnd();
+  code = code.replace("        display.scroll(strength)", step2);
+  code = code.replace("while True:", b[d + 3].trim() + "\nwhile True:");
+  code = code.replace("        message, strength, time = details\n", "        message, strength, time = details\n" + b[d + 4].replace(/\n+$/, "\n"));
+  code = code.replace("import radio\n", "import radio\nimport music\n");
+  code = code.replace("        display.show(level)\n", "        display.show(level)\n" + b[d + 5].replace(/\n+$/, "\n"));
+  return code;
+}
+const tidy = (c) => c.split("\n").map((l) => l.trimEnd()).filter((l) => l.trim()).join("\n");
+
+// The tests page's function and tests, as one program.
+const levelTests = (b) => MP + b["tutorials/w6_tests.md#1"] + "\n" + b["tutorials/w6_tests.md#2"];
+
+module.exports = { course: BTP, cases: [
+  // ---------------- Week 3: MakeCode Python ----------------
+  { name: "Week 3 Start here: the dice", editor: "makecode", roundtrip: true, block: "week_3.md#1",
+    run: { actions: ["shake", "shake", "shake"], expect: between(1, 6) } },
+  { name: "Week 3 Read your first Python: the dice", editor: "makecode", roundtrip: true, block: "tutorials/w3_read_python.md#1" },
+  { name: "Week 3 Read your first Python: Change it (20, LOGO_UP)", editor: "makecode", uses: ["tutorials/w3_read_python.md#1"],
+    code: (b) => b["tutorials/w3_read_python.md#1"].replace("6", "20").replace("SHAKE", "LOGO_UP") },
+  { name: "Week 3 Type one yourself", editor: "makecode", block: typed,
+    run: { actions: ["A", "B"], expect: ["Hello!", "HEART", "My name is Sam"] } },
+  bug("no : on a def", "def on_button_pressed_a():", "def on_button_pressed_a()"),
+  bug("no indent", "    basic.show_icon(", "basic.show_icon("),
+  bug("button.a", "Button.A", "button.a"),
+  bug("a missing quote", '"Hello!"', '"Hello!'),
+  bug("show_strng", "show_string(\"Hello", "show_strng(\"Hello"),
+  { name: "Week 3 Guess the Python 1: a heartbeat", editor: "makecode", roundtrip: true, code: () =>
+`def on_forever():
+    basic.show_icon(IconNames.HEART)
+    basic.pause(500)
+    basic.show_icon(IconNames.SMALL_HEART)
+    basic.pause(500)
+basic.forever(on_forever)
+` },
+  { name: "Week 3 Guess the Python 2: a counter (score = 0, score += 1, global score)", editor: "makecode", roundtrip: true, code: () =>
+`def on_button_pressed_a():
+    global score
+    score += 1
+    basic.show_number(score)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+score = 0
+`, run: { actions: ["A", "A"], expect: ["1", "2"] } },
+  { name: "Week 3 Guess the Python 2: B takes one away", editor: "makecode", roundtrip: true, code: () =>
+`def on_button_pressed_a():
+    global score
+    score += 1
+    basic.show_number(score)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    global score
+    score += -1
+    basic.show_number(score)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+
+score = 0
+`, run: { actions: ["A", "A", "B"], expect: ["1", "2", "1"] } },
+  { name: "Week 3 Guess the Python 3: day or night", editor: "makecode", roundtrip: true, code: () =>
+`def on_button_pressed_a():
+    if input.light_level() < 50:
+        basic.show_leds("""
+            . # # # .
+            # # . . .
+            # # . . .
+            # # . . .
+            . # # # .
+            """)
+    else:
+        basic.show_leds("""
+            # . # . #
+            . # # # .
+            # # # # #
+            . # # # .
+            # . # . #
+            """)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+` },
+  { name: "Week 3 Guess the Python 4: repeat (for index in range(4):)", editor: "makecode", roundtrip: true, code: () =>
+`def on_button_pressed_a():
+    for index in range(4):
+        music.play_tone(262, music.beat(BeatFraction.QUARTER))
+        music.rest(music.beat(BeatFraction.QUARTER))
+input.on_button_pressed(Button.A, on_button_pressed_a)
+` },
+  { name: "Week 3 Guess the Python 5: radio (receivedNumber in the def's brackets)", editor: "makecode", roundtrip: true, code: () =>
+`def on_button_pressed_a():
+    radio.send_number(1)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_received_number(receivedNumber):
+    basic.show_number(receivedNumber)
+radio.on_received_number(on_received_number)
+
+radio.set_group(7)
+` },
+  { name: "Week 3 A hungry pet", editor: "makecode", block: "tutorials/w3_hungry_pet.md#1",
+    run: { actions: ["A", "A"], expect: ["Biscuit", "4", "5"] } },
+  { name: "Week 3 A hungry pet: without global food", editor: "makecode", uses: ["tutorials/w3_hungry_pet.md#1"],
+    code: (b) => b["tutorials/w3_hungry_pet.md#1"].replace("    global food\n", ""), errors: true, report: true },
+  { name: "Week 3 A hungry pet: food = \"3\"", editor: "makecode", uses: ["tutorials/w3_hungry_pet.md#1"],
+    code: (b) => b["tutorials/w3_hungry_pet.md#1"].replace("food = 3", 'food = "3"'), errors: true, report: true },
+  { name: "Week 3 A hungry pet: Change it (B eats, a sad face at 0, +=)", editor: "makecode", code: () =>
+`pet = "Biscuit"
+food = 3
+basic.show_string(pet)
+def on_button_pressed_a():
+    global food
+    food += 1
+    basic.show_number(food)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_button_pressed_b():
+    global food
+    food = food - 1
+    basic.show_number(food)
+    if food == 0:
+        basic.show_icon(IconNames.SAD)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+`, run: { actions: ["B", "B", "B"], expect: ["Biscuit", "2", "1", "0", "SAD"] } },
+  // Week 3's challenges: typed in Python, then flipped to Blocks at the end.
+  { name: "Week 3 challenge 1: a thermometer with opinions (elif)", editor: "makecode", code: () =>
+`def on_forever():
+    if input.temperature() < 18:
+        basic.show_string("COLD")
+    elif input.temperature() < 24:
+        basic.show_icon(IconNames.HAPPY)
+    else:
+        basic.show_string("HOT")
+basic.forever(on_forever)
+` },
+  { name: "Week 3 challenge 2: both buttons (Button.AB)", editor: "makecode", code: () =>
+`def on_button_pressed_ab():
+    basic.show_icon(IconNames.SURPRISED)
+input.on_button_pressed(Button.AB, on_button_pressed_ab)
+`, run: { actions: ["AB"], expect: ["SURPRISED"] } },
+  { name: "Week 3 challenge 3: rocket launch (10 - i)", editor: "makecode", code: () =>
+`def on_button_pressed_a():
+    for i in range(10):
+        basic.show_number(10 - i)
+    basic.show_leds("""
+        . . # . .
+        . # # # .
+        . # # # .
+        # # # # #
+        # . # . #
+        """)
+    music.play_tone(523, 500)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+`, run: { actions: ["A"], expect: ["10", "9", "8", "7", "6", "5", "4", "3", "2", "1"] } },
+  { name: "Week 3 challenge 4: your own def, used in three places", editor: "makecode", code: () =>
+`times = 0
+def celebrate():
+    global times
+    times += 1
+    basic.show_number(times)
+    music.play_tone(523, 200)
+def on_button_pressed_a():
+    celebrate()
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_gesture_shake():
+    celebrate()
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+def on_logo_pressed():
+    celebrate()
+input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
+`, run: { actions: ["A", "shake"], expect: ["1", "2"] } },
+  { name: "Week 3 challenge 5: a stopwatch (global start, running_time)", editor: "makecode", code: () =>
+`start = 0
+def on_button_pressed_a():
+    global start
+    start = input.running_time()
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_button_pressed_b():
+    basic.show_number((input.running_time() - start) / 1000)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+`, run: { actions: ["A", 2000, "B"], expect: (l) => (l.length === 1 && +l[0] >= 2 && +l[0] < 6) || `expected about 3 seconds, got ${JSON.stringify(l)}` } },
+  { name: "Week 3 challenge 6: higher or lower (randint(1, 10))", editor: "makecode", code: () =>
+`secret = randint(1, 10)
+guess = 0
+def on_button_pressed_a():
+    global guess
+    guess += 1
+    basic.show_number(guess)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_button_pressed_b():
+    global secret
+    if guess == secret:
+        basic.show_icon(IconNames.YES)
+        secret = randint(1, 10)
+    elif secret > guess:
+        basic.show_string("UP")
+    else:
+        basic.show_string("DOWN")
+input.on_button_pressed(Button.B, on_button_pressed_b)
+`, run: { actions: ["A", "B"], expect: (l) => (l[0] === "1" && ["YES", "UP"].includes(l[1])) || `got ${JSON.stringify(l)}` } },
+
+  // ---------------- Week 4: MakeCode Python ----------------
+  { name: "Week 4 Start here: answers[1]", editor: "makecode", block: "week_4.md#1", run: { expect: ["No"] } },
+  { name: "Week 4 Start here: answers[0] and [2]", editor: "makecode", uses: ["week_4.md#1"],
+    code: (b) => b["week_4.md#1"] + "basic.show_string(answers[0])\nbasic.show_string(answers[2])\n", run: { expect: ["No", "Yes", "Maybe"] } },
+  { name: "Week 4 Start here: answers[3] (one past the end)", editor: "makecode", uses: ["week_4.md#1"],
+    code: (b) => b["week_4.md#1"].replace("answers[1]", "answers[3]"), report: true, run: { expect: ["undefined"] } },
+  { name: "Week 4 A magic 8-ball", editor: "makecode", block: "tutorials/w4_magic_8ball.md#1",
+    run: { actions: ["shake", "shake"], expect: (l, code) => oneOf(answersIn(code))(l) } },
+  { name: "Week 4 Race 1: everything twice as fast", editor: "makecode", block: "tutorials/w4_two_races.md#1" },
+  { name: "Week 4 Race 2: the 7 times table", editor: "makecode", block: "tutorials/w4_two_races.md#2",
+    run: { actions: ["A"], wait: 3000, expect: ["7", "14", "21", "28", "35", "42", "49", "56", "63", "70", "77", "84"] } },
+  { name: "Week 4 Loops and lists: a loop", editor: "makecode", block: "tutorials/w4_loops_and_lists.md#1" },
+  { name: "Week 4 Loops and lists: a tune from a list", editor: "makecode", block: "tutorials/w4_loops_and_lists.md#2" },
+  { name: "Week 4 Loops and lists: a loop inside a loop", editor: "makecode", code: () =>
+`for y in range(5):
+    for x in range(5):
+        led.plot(x, y)
+` },
+  { name: "Week 4 Loops and lists: a list of pictures (IconNames.DUCK)", editor: "makecode", code: () =>
+`pictures = [IconNames.HEART, IconNames.HAPPY, IconNames.DUCK]
+def on_forever():
+    for picture in pictures:
+        basic.show_icon(picture)
+basic.forever(on_forever)
+` },
+  { name: "Week 4 The debugger's buggy dice (0 to 5, smiles on B)", editor: "makecode", block: "tutorials/w4_debugger.md#1",
+    run: { actions: ["shake", "shake", "shake", "shake", "A", "B"], expect: (l) =>
+      (l[l.length - 1] === "HAPPY" && l.filter((x) => x === "HAPPY").length === 1 && between(0, 5)(l.slice(0, -1)) === true) || `got ${JSON.stringify(l)}` } },
+  { name: "Week 4 Read the code 1", editor: "makecode", block: "tutorials/w4_read_the_code.md#1", run: { expect: ["10"] } },
+  { name: "Week 4 Read the code 2", editor: "makecode", block: "tutorials/w4_read_the_code.md#2", run: { expect: ["0", "1", "2"] } },
+  { name: "Week 4 Read the code 3", editor: "makecode", block: "tutorials/w4_read_the_code.md#3", run: { expect: ["fish"] } },
+  { name: "Week 4 Read the code 4", editor: "makecode", block: "tutorials/w4_read_the_code.md#4", run: { expect: ["10"] } },
+  { name: "Week 4 Read the code 5", editor: "makecode", block: "tutorials/w4_read_the_code.md#5", run: { expect: ["25"] } },
+  { name: "Week 4 More jobs: a waving stick person", editor: "makecode", roundtrip: true, block: "tutorials/w4_more_jobs.md#1" },
+  { name: "Week 4 More jobs: a combo score", editor: "makecode", block: "tutorials/w4_more_jobs.md#2",
+    run: { actions: ["A", "A", "A", "B", "A"], expect: ["10", "30", "60", "NO", "70"] } },
+  { name: "Week 4 More jobs: streak renamed to combo", editor: "makecode", uses: ["tutorials/w4_more_jobs.md#2"],
+    code: (b) => b["tutorials/w4_more_jobs.md#2"].replaceAll("streak", "combo") },
+  { name: "Week 4 More jobs: sparkle (led.toggle)", editor: "makecode", block: "tutorials/w4_more_jobs.md#3" },
+  // Week 4's challenges.
+  { name: "Week 4 challenge 1: an excuse machine", editor: "makecode", code: () =>
+`who = ["My dog", "A robot", "My little brother"]
+did = ["ate", "deleted", "sat on"]
+what = ["my homework", "the micro:bit", "my lunch"]
+def on_gesture_shake():
+    basic.show_string(who[randint(0, len(who) - 1)] + " " + did[randint(0, len(did) - 1)] + " " + what[randint(0, len(what) - 1)])
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+`, run: { actions: ["shake"], wait: 1000, expect: (l) => (l.length === 1 && l[0].split(" ").length >= 4) || `got ${JSON.stringify(l)}` } },
+  { name: "Week 4 challenge 2: decide for me (len)", editor: "makecode", code: () =>
+`games = ["tag", "chess", "football"]
+def on_button_pressed_a():
+    basic.show_string(games[randint(0, len(games) - 1)])
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_button_pressed_b():
+    basic.show_number(len(games))
+input.on_button_pressed(Button.B, on_button_pressed_b)
+`, run: { actions: ["B"], expect: ["3"] } },
+  { name: "Week 4 challenge 3: pictures at your speed (global speed)", editor: "makecode", code: () =>
+`speed = 500
+pictures = [IconNames.HEART, IconNames.SMALL_HEART]
+def on_button_pressed_a():
+    global speed
+    speed = speed - 100
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_button_pressed_b():
+    global speed
+    speed = speed + 100
+input.on_button_pressed(Button.B, on_button_pressed_b)
+def on_forever():
+    for picture in pictures:
+        basic.show_icon(picture)
+        basic.pause(speed)
+basic.forever(on_forever)
+` },
+  { name: "Week 4 challenge 4: a tune with rhythm (range(len(notes)))", editor: "makecode", code: () =>
+`notes = [262, 262, 392, 392]
+beats = [200, 200, 400, 400]
+def on_button_pressed_a():
+    for i in range(len(notes)):
+        music.play_tone(notes[i], beats[i])
+input.on_button_pressed(Button.A, on_button_pressed_a)
+` },
+  { name: "Week 4 challenge 5: edge runner (led.unplot)", editor: "makecode", code: () =>
+`def on_forever():
+    for x in range(5):
+        led.plot(x, 0)
+        basic.pause(80)
+        led.unplot(x, 0)
+    for y in range(5):
+        led.plot(4, y)
+        basic.pause(80)
+        led.unplot(4, y)
+basic.forever(on_forever)
+` },
+  { name: "Week 4 challenge 6: fill it up (range(4, -1, -1) counts backwards)", editor: "makecode", report: true, code: () =>
+`for y in range(5):
+    for x in range(5):
+        led.plot(x, y)
+for y2 in range(4, -1, -1):
+    for x2 in range(4, -1, -1):
+        serial.write_line(str(x2))
+        led.unplot(x2, y2)
+`, run: { wait: 1000, expect: (l) => (l.slice(0, 5).join(",") === "4,3,2,1,0" && l.length === 25) || `got ${JSON.stringify(l.slice(0, 10))}...` } },
+
+  // ---------------- Week 5: MakeCode Python, then MicroPython ----------------
+  { name: "Week 5 What's different: Week 3's button program in MakeCode", editor: "makecode", roundtrip: true, block: "tutorials/w5_whats_different.md#1" },
+  { name: "Week 5 Start here: make it talk", editor: "micropython", block: "week_5.md#1", run: { wait: 4000 } },
+  { name: "Week 5 What's different: the button loop", editor: "micropython", block: "tutorials/w5_whats_different.md#2",
+    run: { actions: ["A"], expect: ["Image.HEART"] } },
+  { name: "Week 5 What's different: Try it (B and shake in the same loop)", editor: "micropython", code: () => MP +
+`while True:
+    if button_a.was_pressed():
+        display.show(Image.HEART)
+    if button_b.was_pressed():
+        display.show(Image.HAPPY)
+    if accelerometer.was_gesture('shake'):
+        display.show(Image.SURPRISED)
+    sleep(100)
+`, run: { actions: ["B", "shake"], expect: ["Image.HAPPY", "Image.SURPRISED"] } },
+  { name: "Week 5 A talking magic 8-ball", editor: "micropython", block: "tutorials/w5_talking_8ball.md#1",
+    run: { actions: ["shake"], wait: 4000, expect: (l) => l.some((x) => x.startsWith("say: ")) || `got ${JSON.stringify(l)}` } },
+  { name: "Week 5 When it goes wrong: print", editor: "micropython", uses: ["tutorials/w5_talking_8ball.md#1", "tutorials/w5_when_it_goes_wrong.md#1"],
+    code: (b) => b["tutorials/w5_talking_8ball.md#1"].replace("        speech.say(random.choice(answers))\n", b["tutorials/w5_when_it_goes_wrong.md#1"]),
+    run: { actions: ["shake"], wait: 4000, expect: (l) => l.some((x) => /^Shaken! Picked: \S/.test(x)) || `got ${JSON.stringify(l)}` } },
+  { name: "Week 5 When it goes wrong: anwsers (the error's line number)", editor: "micropython", uses: ["tutorials/w5_talking_8ball.md#1"],
+    code: (b) => b["tutorials/w5_talking_8ball.md#1"].replace("random.choice(answers)", "random.choice(anwsers)"), report: true, lintOk: true,
+    run: { actions: ["shake"], wait: 2000, raw: true, expect: (out, code) => {
+      const line = code.split("\n").findIndex((l) => l.includes("anwsers")) + 1;
+      return (out.includes("NameError") && out.includes(`line ${line}`)) || `expected NameError on line ${line}, got ${JSON.stringify(out)}`; } } },
+  { name: "Week 5 The light strip, in Python", editor: "micropython", block: "tutorials/w5_light_strip.md#1" },
+  { name: "Week 5 The light strip: chase and twinkle", editor: "micropython", code: () => MP +
+`import neopixel
+import random
+np = neopixel.NeoPixel(pin0, 8)
+def chase(colour):
+    for i in range(len(np)):
+        np.clear()
+        np[i] = colour
+        np.show()
+        sleep(100)
+def twinkle():
+    np.clear()
+    np[random.randint(0, 7)] = (40, 40, 40)
+    np.show()
+    sleep(300)
+while True:
+    if button_a.was_pressed():
+        chase((0, 40, 0))
+    twinkle()
+` },
+  { name: "Week 5 Sound with the strip: pin=None", editor: "micropython", code: () => MP + "import music\nmusic.play(music.NYAN, pin=None)\n" },
+  { name: "Week 5 Real Python: ready-made animations", editor: "micropython", uses: ["tutorials/w5_real_python_tricks.md#1"],
+    code: (b) => MP + b["tutorials/w5_real_python_tricks.md#1"] },
+  { name: "Week 5 Real Python: ALL_ARROWS", editor: "micropython", code: () => MP + "display.show(Image.ALL_ARROWS, loop=True, delay=50)\n" },
+  { name: "Week 5 Real Python: pictures with brightness", editor: "micropython", uses: ["tutorials/w5_real_python_tricks.md#2"],
+    code: (b) => MP + b["tutorials/w5_real_python_tricks.md#2"] + 'ghost2 = Image("09990:95959:99999:99999:90909")\ndisplay.show([ghost, ghost2], delay=300, loop=True)\n' },
+  { name: "Week 5 Real Python: enormous numbers", editor: "micropython", uses: ["tutorials/w5_real_python_tricks.md#3"],
+    code: (b) => MP + b["tutorials/w5_real_python_tricks.md#3"] + "display.scroll(9 ** 50)\n",
+    run: { expect: ["1267650600228229401496703205376", String(9n ** 50n)] } },
+  { name: "Week 5 Real Python: word tricks", editor: "micropython", uses: ["tutorials/w5_real_python_tricks.md#4"],
+    code: (b) => MP + b["tutorials/w5_real_python_tricks.md#4"] + 'display.scroll("".join(reversed("racecar")))\n',
+    run: { wait: 3000, expect: ["olleh", "say: HELLO", "racecar"] } },
+  { name: "Week 5 Real Python: a dictionary", editor: "micropython", uses: ["tutorials/w5_real_python_tricks.md#5"],
+    code: (b) => MP + b["tutorials/w5_real_python_tricks.md#5"] +
+`import random
+while True:
+    if button_a.was_pressed():
+        name = random.choice(list(sounds))
+        speech.say(sounds[name])
+    sleep(100)
+`, run: { actions: ["A"], wait: 3000, expect: (l) => (l[0] === "say: woof" && ["say: meow", "say: woof", "say: moo"].includes(l[1])) || `got ${JSON.stringify(l)}` } },
+  { name: "Week 5 Make it sing", editor: "micropython", block: "tutorials/w5_sing.md#1", run: { wait: 1000 } },
+  { name: "Week 5 Make it sing: more tunes, and singing words", editor: "micropython", code: () => MP +
+    'import music\nimport speech\nmusic.play(music.BIRTHDAY)\nmusic.play(music.ENTERTAINER)\nspeech.sing("#115DOWWWW")\n' },
+  { name: "Week 5 Log data like a scientist", editor: "micropython", block: "tutorials/w5_data_log.md#1" },
+  { name: "Week 5 Log data: a fresh log (log.delete)", editor: "micropython", uses: ["tutorials/w5_data_log.md#1"],
+    code: (b) => b["tutorials/w5_data_log.md#1"].replace("import log\n", "import log\nlog.delete()\n") },
+  { name: "Week 5 challenge 1: a talking thermometer", editor: "micropython", uses: ["tutorials/w5_challenges.md#1"],
+    code: (b) => MP + "import speech\nwhile True:\n" + b["tutorials/w5_challenges.md#1"].replace(/^/gm, "    ").replace(/\s+$/, "\n") +
+      "    if button_b.was_pressed() and temperature() < 18:\n        speech.say(\"brr\")\n    sleep(100)\n",
+    run: { actions: ["A"], wait: 3000, expect: (l) => l.some((x) => /^say: It is -?\d+ degrees$/.test(x)) || `got ${JSON.stringify(l)}` } },
+  { name: "Week 5 challenge 2: a tilt theremin", editor: "micropython", uses: ["tutorials/w5_challenges.md#2"],
+    code: (b) => MP + b["tutorials/w5_challenges.md#2"].replace("while True:\n", "while True:\n    if button_b.was_pressed():\n        music.stop()\n        sleep(1000)\n    display.show(accelerometer.get_y() // 300)\n") },
+  { name: "Week 5 challenge 3: a counting robot", editor: "micropython", code: () => MP +
+`import speech
+count = 0
+while True:
+    if button_a.was_pressed():
+        count = count + 1
+        if count > 10:
+            speech.say("Stop it!")
+    if button_b.was_pressed():
+        speech.say("You pressed it " + str(count) + " times")
+    sleep(100)
+`, run: { actions: ["A", "A", "B"], wait: 3000, expect: ["say: You pressed it 2 times"] } },
+  { name: "Week 5 challenge 4: a talking maths quiz", editor: "micropython", code: () => MP +
+`import speech
+import random
+a = random.randint(2, 12)
+b = random.randint(2, 12)
+speech.say("What is " + str(a) + " times " + str(b) + "?")
+sleep(5000)
+display.scroll(a * b)
+`, run: { wait: 7000, expect: (l) => (l.length === 2 && /^say: What is \d+ times \d+\?$/.test(l[0]) && /^\d+$/.test(l[1])) || `got ${JSON.stringify(l)}` } },
+  { name: "Week 5 challenge 5: a sound meter on the strip", editor: "micropython", uses: ["tutorials/w5_challenges.md#3"],
+    code: (b) => MP + "import neopixel\nnp = neopixel.NeoPixel(pin0, 8)\n" + b["tutorials/w5_challenges.md#3"] +
+`print(how_many(100))
+while True:
+    lit = how_many(microphone.sound_level())
+    for i in range(len(np)):
+        if i < lit:
+            np[i] = (0, 40, 0)
+        else:
+            np[i] = (0, 0, 0)
+    np.show()
+    sleep(50)
+`, run: { expect: ["3"] } },
+  { name: "Week 5 challenge 6: a talking story where you choose", editor: "micropython", uses: ["tutorials/w5_challenges.md#4"],
+    code: (b) => MP + "import speech\n" + b["tutorials/w5_challenges.md#4"],
+    run: { actions: [4000, "A"], wait: 3000, expect: (l) => (l[0].startsWith("say: You find a door") && l[1] === "say: It creaks open...") || `got ${JSON.stringify(l)}` } },
+
+  // ---------------- Week 6: MicroPython ----------------
+  { name: "Week 6 Start here: the beacon", editor: "micropython", block: "week_6.md#1" },
+  { name: "Week 6 The beacon: a quieter one (power=1)", editor: "micropython", uses: ["week_6.md#1"],
+    code: (b) => b["week_6.md#1"].replace("radio.config(group=7)", "radio.config(group=7, power=1)") },
+  { name: "Week 6 Detector step 1", editor: "micropython", block: "tutorials/w6_detector.md#1" },
+  { name: "Week 6 Detector steps 1 to 4, put together as the tutorial says", editor: "micropython",
+    uses: ["tutorials/w6_detector.md#1", "tutorials/w6_detector.md#2", "tutorials/w6_detector.md#3", "tutorials/w6_detector.md#4", "tutorials/w6_detector.md#5"],
+    code: detector },
+  { name: "Week 6 The finished detector in the assistant guide matches the tutorial's steps", editor: "micropython",
+    block: "assistant_guide.md#1", check: (b) => tidy(detector(b)) === tidy(b["assistant_guide.md#1"])
+      || "the assistant guide's finished detector isn't what the tutorial's steps make" },
+  { name: "Week 6 Tests: they pass", editor: "micropython", uses: ["tutorials/w6_tests.md#1", "tutorials/w6_tests.md#2"],
+    code: levelTests, run: { expect: ["All tests passed"] } },
+  { name: "Week 6 Tests: broken on purpose (9 to 8), a test catches it", editor: "micropython", uses: ["tutorials/w6_tests.md#1"],
+    code: (b) => levelTests(b).replace("min(9,", "min(8,"), report: true,
+    run: { raw: true, expect: (out, code) => {
+      const line = code.split("\n").findIndex((l) => l.includes("level_for(-46)")) + 1;
+      return (out.includes("AssertionError") && out.includes(`line ${line}`) && !out.includes("All tests passed"))
+        || `expected an AssertionError on line ${line}, got ${JSON.stringify(out)}`; } } },
+  { name: "Week 6 challenges: lost it, bars, a secret word and found", editor: "micropython", code: () => MP +
+`import radio
+import music
+radio.on()
+radio.config(group=7)
+last = running_time()
+level = 0
+while True:
+    details = radio.receive_full()
+    if details:
+        message, strength, time = details
+        last = running_time()
+        level = min(9, max(0, (strength + 100) // 6))
+        if level >= 8:
+            display.scroll(str(message[3:], "utf8"))
+        if level == 9:
+            radio.send("found")
+    if running_time() - last > 1000:
+        level = 0
+    display.clear()
+    for y in range(5):
+        for x in range(5):
+            if 4 - y < level // 2:
+                display.set_pixel(x, y, 9)
+    if radio.receive() == "found":
+        music.play(music.POWER_UP)
+    sleep(50)
+` },
+
+  { name: "Week 6 challenge 4: the message from receive_full, back into words", editor: "micropython", code: () => MP +
+`import radio
+radio.on()
+radio.config(group=7)
+while True:
+    details = radio.receive_full()
+    if details:
+        message, strength, time = details
+        word = str(message[3:], "utf8")
+        print(word)
+    sleep(50)
+`, run: { actions: ["radio:beep"], expect: ["beep"] } },
+
+  // ---------------- The light strip guide (Weeks 2 and 5, and at home) ----------------
+  { name: "Light strip guide: rainbow chase (MakeCode)", editor: "makecode", block: "christmas_lights.md#1", extension: "neopixel" },
+  { name: "Light strip guide: twinkle (MakeCode)", editor: "makecode", block: "christmas_lights.md#2", extension: "neopixel" },
+  { name: "Light strip guide: twinkle (MicroPython)", editor: "micropython", block: "christmas_lights.md#3" },
+
+  // ---------------- The cheat sheet: every name in it ----------------
+  { name: "Cheat sheet: the MakeCode names", editor: "makecode", extension: "neopixel", code: () =>
+`basic.show_string("Hi")
+basic.show_number(5)
+basic.show_icon(IconNames.HEART)
+basic.clear_screen()
+led.plot(2, 2)
+led.unplot(2, 2)
+basic.pause(1000)
+score = 0
+notes = [262, 294, 330]
+def on_forever():
+    global score
+    score += 1
+    if score > 5:
+        serial.write_value("x", score)
+    elif score > 2:
+        basic.show_number(7 // 2)
+    else:
+        basic.show_string("It is " + str(5))
+    for index in range(4):
+        music.play_tone(262, 300)
+    for note in notes:
+        basic.show_number(len(notes) + notes[0] + note)
+basic.forever(on_forever)
+def on_button_pressed_a():
+    basic.show_number(randint(1, 6) + input.temperature() + input.light_level() + input.running_time())
+    basic.show_number(input.acceleration(Dimension.X) + input.sound_level())
+    basic.show_number(radio.received_packet(RadioPacketProperty.SIGNAL_STRENGTH))
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_gesture_shake():
+    pins.digital_write_pin(DigitalPin.P0, 1)
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+def on_pin_pressed_p1():
+    radio.send_number(3)
+input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)
+def on_logo_pressed():
+    radio.send_string("hi")
+input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
+def on_received_string(receivedString):
+    basic.show_string(receivedString)
+radio.on_received_string(on_received_string)
+radio.set_group(7)
+strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)
+strip.set_pixel_color(0, neopixel.colors(NeoPixelColors.RED))
+strip.show()
+` },
+  { name: "Cheat sheet: the MicroPython names", editor: "micropython", code: () => MP +
+`import random
+import music
+import radio
+import speech
+import log
+import neopixel
+answers = ["Yes", "No"]
+display.scroll("Hi")
+display.show(5)
+display.show(Image.HEART)
+display.clear()
+display.set_pixel(2, 2, 9)
+sleep(100)
+print("x is", random.randint(1, 6), temperature(), display.read_light_level())
+print(accelerometer.get_x(), microphone.sound_level(), random.choice(answers), "It is " + str(5))
+display.show(Image("09090:99999:99999:09990:00900"))
+pin0.write_digital(1)
+radio.on()
+radio.config(group=7)
+radio.send("hi")
+print(radio.receive(), radio.receive_full())
+log.set_labels("temperature")
+log.add({"temperature": temperature()})
+music.pitch(262, 300)
+music.play(["C4:4", "D4", "E4"])
+speech.say("Hello")
+np = neopixel.NeoPixel(pin0, 8)
+np[0] = (40, 0, 0)
+np.show()
+while True:
+    if button_a.was_pressed():
+        print("A")
+    if accelerometer.was_gesture('shake'):
+        print("shake")
+    sleep(100)
+`, run: { wait: 3000 } },
+] };

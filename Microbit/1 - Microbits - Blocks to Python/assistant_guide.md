@@ -119,12 +119,13 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - Indentation errors, lots of them: treat them as the lesson ("Python uses the spaces to know what's inside what").
   - `global`: students meet it first in Guess the Python's counter, where MakeCode writes it for them, then type it in the pet. It means the variable inside the `def` is the same box as the one outside.
 - **Ask:** "what do you think the Python will look like?" *before* they flip: the guessing is the point. Check each student can say which line is which block, that the word before the dot is the drawer (`basic.` is Basic), and why the order looks back to front.
+- **Answers:** in the hungry pet, deleting `global food` gives a red squiggle under `food` ("used before its declaration": without `global`, Python thinks `food` inside the `def` is a new, empty box), and `food = "3"` gives "types not compatible: number and string" on the `food + 1` line (you can't add 1 to words).
 
 ## Week 4: Why Type? Blocks vs Python (pairs)
 - **Today:** what's a list (the Start here step), a magic 8-ball two ways, two races (twice as fast with find and replace, then the 7 times table), loops and lists, then finding two bugs with the debugger. Finish with "talk about it".
 - **More:** Read the code, More jobs two ways (a stick person, a combo score, renaming a variable, sparkles), Challenges: lists and loops.
 - **Watch for:**
-  - Before the 8-ball, check every pair has tried `answers[3]` on a 3-item list and seen why it fails: the `- 1` in `randint(0, len(answers) - 1)` depends on it.
+  - Before the 8-ball, check every pair has tried `answers[3]` on a 3-item list and seen why it fails (in the simulator it scrolls **undefined**: there's nothing at number 3): the `- 1` in `randint(0, len(answers) - 1)` depends on it.
   - In the 8-ball and the races, one partner does Blocks and one Python: make sure they **swap** for the races. From loops and lists on, both are in Python: one types, one checks.
   - Find and replace in MakeCode's Python is **Ctrl+H**.
   - The debugger: the **bug button** under the simulator, then click left of a line number for a red-dot breakpoint, then the debugger's green restart arrows above the code (the simulator's own restart is greyed out in debug mode), so the code runs again and stops there. It's the one place in the course students can pause code and look inside, so every pair should try it. (Week 5's editor has no debugger: there it's `print`.)
@@ -143,6 +144,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - The strip flickers when there's sound: sound goes out of pin 0 too, so add `pin=None` (`music.play(music.NYAN, pin=None)`). `twinkle` needs `import random` at the top.
   - The data log: micro:bits left to log stay **in the classroom**.
   - The [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/) is under More: a reward once Today is done, not instead of it (students from Scratch 2026-11 used it in their Class 6). **Send to micro:bit** sends a song straight to a plugged-in micro:bit V2 in Chrome or Edge; if it won't connect, close the student's other tabs that use the micro:bit (only one page can use it at a time), or **Download .hex** and copy the file onto the MICROBIT drive. Do point out the player is only possible in real MicroPython: blocks can only play one sound at a time.
+- **Answers:** misspelling `answers` as `anwsers` in the talking 8-ball stops it on **line 11** (the `random.choice` line) with `NameError: name 'anwsers' isn't defined`.
 
 ## Week 6: Radio Treasure Hunt (pairs)
 - **Set up:** two micro:bits per pair (a beacon and a detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. Agree which rooms are ours before class.
@@ -154,6 +156,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - The detector's first step scrolls the strength, which is slow, and the numbers lag behind (messages pile up while it scrolls). That's expected: step 2's levels fix it.
   - Out of range, the detector keeps showing its last level. Challenge 2 fixes that.
 - **Answers:** `level_for(-73)` is 4, and changing `min(9` to `min(8` fails the `-46` test first. The finished detector is below.
+- **Radio messages from `receive_full()` are bytes, not words:** the beacon's `"beep"` arrives as `b'\x01\x00\x01beep'` (3 bytes of radio header, then the word). Challenges that read the message (a secret word, two treasures) need `str(message[3:], "utf8")`, as the challenges page says.
 - **Where:**
   - We have most of the second floor (the one the school's signs call "floor 2"). Students stay on that floor, don't cross the bridge over the entrance (those rooms are used by other clubs), and only go into the rooms we've said are ours. Say the rooms out loud before the hunt starts.
   - **Assistants** spread out over the rooms in use, so every hunting pair is near an assistant; one stays in the classroom. Partners stay together. Walk, no running. Beacons go where they can be seen if you look (not in bags, cupboards or anything that closes, nowhere to climb).
