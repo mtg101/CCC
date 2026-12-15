@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">Every sensor sees just one thing. Fool that, and it never knows</text>
+<rect x="40" y="80" width="280" height="110" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
+<text x="180" y="122" class="big">PIR</text>
+<text x="180" y="156" class="sub" style="font-size:16px">only sees warmth that moves</text>
+<path d="M180,196 L180.0,232.0" fill="none" stroke="#8b3fd1" stroke-width="3" stroke-linecap="round"/>
+<polygon points="180,246 173.0,231.6 187.0,231.6" fill="#8b3fd1"/>
+<rect x="40" y="252" width="280" height="90" rx="16" fill="#f3f0ff" stroke="#b197fc" stroke-width="2"/>
+<text x="180" y="290" class="sub" style="font-size:16px;fill:#8b3fd1">move very slowly,</text>
+<text x="180" y="312" class="sub" style="font-size:16px;fill:#8b3fd1">or hide behind card</text>
+<rect x="360" y="80" width="280" height="110" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
+<text x="500" y="122" class="big">Reed switch</text>
+<text x="500" y="156" class="sub" style="font-size:16px">only feels a magnet</text>
+<path d="M500,196 L500.0,232.0" fill="none" stroke="#8b3fd1" stroke-width="3" stroke-linecap="round"/>
+<polygon points="500,246 493.0,231.6 507.0,231.6" fill="#8b3fd1"/>
+<rect x="360" y="252" width="280" height="90" rx="16" fill="#f3f0ff" stroke="#b197fc" stroke-width="2"/>
+<text x="500" y="290" class="sub" style="font-size:16px;fill:#8b3fd1">hold a second magnet</text>
+<text x="500" y="312" class="sub" style="font-size:16px;fill:#8b3fd1">against it</text>
+<rect x="680" y="80" width="280" height="110" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
+<text x="820" y="122" class="big">Card reader</text>
+<text x="820" y="156" class="sub" style="font-size:16px">only reads a number</text>
+<path d="M820,196 L820.0,232.0" fill="none" stroke="#8b3fd1" stroke-width="3" stroke-linecap="round"/>
+<polygon points="820,246 813.0,231.6 827.0,231.6" fill="#8b3fd1"/>
+<rect x="680" y="252" width="280" height="90" rx="16" fill="#f3f0ff" stroke="#b197fc" stroke-width="2"/>
+<text x="820" y="290" class="sub" style="font-size:16px;fill:#8b3fd1">a copied card with</text>
+<text x="820" y="312" class="sub" style="font-size:16px;fill:#8b3fd1">the same number</text>
+<text x="60" y="400" class="note">The fix: two different senses watching the same thing. A trick that fools one rarely fools the other.</text></svg>

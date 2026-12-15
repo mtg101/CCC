@@ -1,12 +1,12 @@
 # Kit list: micro:bits: Python Robotics
 A first draft (13 December 2026), for the [course sketch](course_sketch.md). What it costs, and the choices still open: [BOM.md](BOM.md). Back to the [README](README.md).
 
-Numbers assume a class of **12 students** (the most safeguarding allows) in **teams of 3**, our first pick (14 December 2026): 4 teams, so **4 robots on the floor, 1 spare and 1 demo robot = 6 robots**. In **teams of 2** it's 6 teams and **8 robots**; in **teams of 4**, 3 teams and **5 robots**. Anything "per team" or "per robot" below scales the same way. (Costs for each: [BOM.md](BOM.md#at-a-glance-what-it-costs).)
+Numbers assume a class of **12 students** (the most safeguarding allows) in **teams of 3**, our first pick (14 December 2026): 4 teams, so **4 robots on the floor, 1 spare and 1 demo robot = 6 robots**. In **teams of 2** it's 6 teams and **8 robots**; in **teams of 4**, 3 teams and **5 robots**. Anything "per team" or "per robot" below scales the same way. (Costs for each: [BOM.md](BOM.md#at-a-glance-what-it-costs).) The cheapest: **1 robot for the whole class**, with one gripper and one camera, teams plugging in their own micro:bit for their turn ([how it works](BOM.md#the-cheapest-one-robot-for-the-whole-class)).
 
 ## Every week
 | Item | How many | Notes |
 |---|---|---|
-| Robot buggy, with its micro:bit plugged in | 1 per team + 1 spare + 1 demo (6) | Our pick is DFRobot's Maqueen Plus V3, AA version (see [BOM.md](BOM.md)): 5 line sensors, an 8 × 8 laser distance sensor and lights built in, and sockets for a camera. The demo one is the teacher's, for showing each week's Start here step. |
+| Robot buggy, with its micro:bit plugged in | 1 per team + 1 spare + 1 demo (6) | Our pick is DFRobot's Maqueen Plus V3 robot, AA version (see [BOM.md](BOM.md)), carrying one of our micro:bit V2s (V3 is the robot's version, not the micro:bit's): 5 line sensors, an 8 × 8 laser distance sensor and lights built in, and sockets for a camera. The demo one is the teacher's, for showing each week's Start here step. |
 | BBC micro:bit **V2** | 1 per robot (6), plus 1 per team as a remote (4) | From the cupboard: 14 after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)). The remote one is for radio control and robots talking to each other. |
 | Micro-USB **data** cables | 1 per team + spares | To download to the robot's micro:bit (it stays plugged into the robot). |
 | Rechargeable AA batteries | 4 per robot, plus a full spare set per robot | Flat batteries end a class. Charged the day before, by a grown-up. |
@@ -19,18 +19,19 @@ No printed mats: **teams draw their own maps**. It's cheaper, and much more fun:
 |---|---|---|
 | Big paper: a roll of lining paper (or flip-chart sheets) | 1 roll, about 10 m | Each team gets a piece about 1 m long, taped to the floor. White, so the lines show up. |
 | Black insulating tape, 19 mm wide | 10 rolls | **For the lines robots follow.** Line sensors need a wide, very black line: tape is more reliable than pen. |
-| Thick black markers (chisel tip) and coloured pens | 1 pack each | For drawing buildings, parking bays and signs. Try a marker line too: does the robot see it? |
-| Masking tape | 2 rolls | Sticking the maps down, and marking each team's area. |
+| Rechargeable AA batteries and a battery charger (8 at a time) | 48 batteries (2 sets of 4 per robot), 1 charger | Charged the day before each class. |
+| Thick black markers (chisel tip) and coloured pens | 2 packs of markers, 1 tub of felt tips | For drawing buildings, parking bays and signs. Try a marker line too: does the robot see it? |
+| Masking tape | 1 pack of 4 rolls | Sticking the maps down, and marking each team's area. |
 | Small boxes, card and paper cups | a box of them | Walls, obstacles, parcels and "people" to avoid. |
 
 ## Doing things (Week 5 and the missions)
 | Item | How many | Notes |
 |---|---|---|
-| A gripper for the robot: a DFRobot Maqueen Mechanic kit (the Beetle) | 1 per robot (6) | Pick up and deliver; a lock on a parcel box. Its servo is powered by the robot's batteries, so the micro:bit doesn't restart. |
+| A gripper for the robot: a DFRobot Maqueen Mechanic kit (the Beetle) | 1 per robot (6) | Pick up and deliver; a lock on a parcel box. Its servo should run off the robot's batteries, so the micro:bit doesn't restart (to check: the V3's servo pins aren't documented). |
 | Light things to carry: foam blocks, ping-pong balls, paper cups | a box | "Parcels" to pick up and deliver. |
 
-## Senses: seeing, hearing, sonar, lidar
-The robots' senses are the heart of the course (all of them: [The senses we cover](BOM.md#the-senses-we-cover)). Hearing (the micro:bit's microphone), feeling (its accelerometer) and direction (its compass) come free with the micro:bit; sonar and line sensors with the robot.
+## Senses: seeing, hearing, lidar
+The robots' senses are the heart of the course (all of them: [The senses we cover](BOM.md#the-senses-we-cover)). Hearing (the micro:bit's microphone), feeling (its accelerometer) and direction (its compass) come free with the micro:bit; the laser distance sensor (lidar) and line sensors with the robot. (Sonar: the V3 has none, so borrow Python Hackers' distance sensors if we compare them.)
 
 | Item | How many | Notes |
 |---|---|---|

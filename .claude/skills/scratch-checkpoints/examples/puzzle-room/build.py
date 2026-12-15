@@ -2,7 +2,7 @@
 
 Base: official starter (scratch.mit.edu/projects/531567946, same as rpf.io/p/en/puzzle-room-go).
 New sprites (Monet, arrows, crosshair, Rocks) are copied from the RPF complete project
-(scratch.mit.edu/projects/536877672) because the course has pupils add them from the library / paint them.
+(scratch.mit.edu/projects/536877672) because the course has students add them from the library / paint them.
 
 usage: python3 build.py [COURSE_DIR]
   COURSE_DIR holds ref/ from `fetch_course.py puzzle-room COURSE_DIR`; the .sb3 files go in COURSE_DIR/out/.

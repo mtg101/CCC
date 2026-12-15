@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">A story where you choose: A or B, at every turn</text>
+<rect x="413.0" y="76" width="174" height="40" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="500" y="102" class="name" style="font-size:16px">You find a door.</text>
+<path d="M442.5,122 L282.8,194.2" fill="none" stroke="#3b6fd8" stroke-width="4" stroke-linecap="round"/>
+<polygon points="270,200 280.3,187.7 286.0,200.4" fill="#3b6fd8"/>
+<text x="315.0" y="150" class="name" style="fill:#3b6fd8">press A</text>
+<rect x="178.5" y="202" width="183" height="40" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="270" y="228" class="name" style="font-size:16px">It creaks open...</text>
+<path d="M557.5,122 L717.2,194.2" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="730,200 714.0,200.4 719.7,187.7" fill="#e8590c"/>
+<text x="685.0" y="150" class="name" style="fill:#e8590c">press B</text>
+<rect x="607.0" y="202" width="246" height="40" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="730" y="228" class="name" style="font-size:16px">You run into a forest...</text>
+<path d="M234.0,248 L160.8,309.0" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="150,318 156.6,303.4 165.5,314.1" fill="#3b6fd8"/>
+<rect x="94.5" y="320" width="111" height="40" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+<text x="150" y="346" class="name" style="font-size:16px">Treasure!</text>
+<path d="M306.0,248 L379.2,309.0" fill="none" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="390,318 374.5,314.1 383.4,303.4" fill="#e8590c"/>
+<rect x="325.5" y="320" width="129" height="40" rx="10" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="390" y="346" class="name" style="font-size:16px">A dragon...</text>
+<path d="M697.0,248 L630.4,308.6" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="620,318 626.0,303.2 635.3,313.5" fill="#3b6fd8"/>
+<rect x="528.5" y="320" width="183" height="40" rx="10" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="620" y="346" class="name" style="font-size:16px">Lost in the trees</text>
+<path d="M769.0,248 L848.9,309.5" fill="none" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="860,318 844.3,314.7 852.8,303.7" fill="#e8590c"/>
+<rect x="782.0" y="320" width="156" height="40" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+<text x="860" y="346" class="name" style="font-size:16px">A secret path!</text>
+<text x="60" y="420" class="note">The micro:bit says each part out loud, then waits for a button. Can your neighbour reach the treasure?</text></svg>

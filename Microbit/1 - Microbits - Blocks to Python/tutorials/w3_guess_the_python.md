@@ -2,6 +2,8 @@
 ## Guess the Python
 MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
 
+![Flipping the switch: the dice's blocks turn into three lines of Python, then back into the same blocks.](../images/week_3/flip.gif)
+
 Each of these is a few blocks. For each one:
 1. Build it in **Blocks** (a **New Project** each time).
 2. **Guess** what the Python will look like. Tell your neighbour, or write it down.

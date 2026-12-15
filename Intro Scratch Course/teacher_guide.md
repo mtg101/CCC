@@ -14,7 +14,7 @@ Why the course works this way: [README](README.md)
 3. **Prefer instructions and Scratch on one screen.** Raspberry Pi's newer `editor-` projects show the instructions next to Scratch, so students don't have to keep switching tabs on the club laptops. Pick these when there's a choice (see [Good signs](choosing_lessons.md#good-signs)).
 4. **Keep a build-up.** Something gentle in week 1 (a "First week" lesson in the library), and [Make Your Own](library.md#make-your-own) makes a good finish in week 6.
 5. **Want to use a tutorial that isn't in the library?** That's fine, as long as it's a good intro lesson. Read [what makes a good intro lesson](choosing_lessons.md) first: it's why the library's lessons were picked, and has a checklist for trying a new one. If it passes, add it to the library so the next teacher can use it too.
-6. **Write your course down.** Make a folder named for when it runs (like `Scratch 2027-01/`). Copy the [handout](handout.md) into it and change the 6 links and stretch goals to match your lessons. Each week's picture comes from its project: add yours to the list in [tools/fetch_project_pictures.py](tools/fetch_project_pictures.py) and run it (or ask someone who codes to), and keep the credit line under each picture. That's your students' start page.
+6. **Write your course down.** Make a folder named for when it runs (like `Scratch 2027-01/`). Copy the [handout](handout.md) into it and change the 6 links and stretch goals to match your lessons, and give it its own short link in [SHORT_LINKS.md](../SHORT_LINKS.md). Each week's picture comes from its project: copy [tools/fetch_project_pictures.py](tools/fetch_project_pictures.py) into a `tools/` folder in your course folder, change its list to your projects and run it (or ask someone who codes to). It fills your folder's own `images/`, so the handout's picture links work there, and the example course's pictures stay as they are. Keep the credit line under each picture. That's your students' start page.
 
 **Advanced class?** Use 2 or 3 bigger tutorials spread over the 6 weeks instead, with a checkpoint project saved at the end of each class so students without accounts can carry on.
 
@@ -32,7 +32,7 @@ Why the course works this way: [README](README.md)
 Same shape every week. Your job is **the whole room**: keep an eye on time, on who's stuck, and on who's bored. The assistants do most of the one-to-one help.
 
 ## Before students arrive
-- Put the week's tutorial link up on the big screen, plus the handout link (or just https://github.com/mtg101/CCC).
+- Put the week's tutorial link up on the big screen, plus the handout's short link, [mtg101.github.io/CCC/scratch](https://mtg101.github.io/CCC/scratch) (or put its [TV version](https://mtg101.github.io/CCC/scratch/tv) on the big screen). Your own course's handout has its own short link.
 - Assistants set up the laptops: charged, logged in, open on the week's tutorial link, and the club's USB-C chargers out for any that run low (see [Set up the laptops](assistant_guide.md#set-up-the-laptops)). Give them the laptop login.
 - Quick word with the assistants: what we're making, and this week's **Change it** questions (they're in the library entry).
 

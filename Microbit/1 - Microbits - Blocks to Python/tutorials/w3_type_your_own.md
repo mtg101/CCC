@@ -2,6 +2,8 @@
 ## Type one yourself
 MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
 
+![What you'll make, in the simulator: it scrolls Hello!, then shows a heart when button A is pressed.](../images/week_3/hello.gif)
+
 Start a **New Project** and switch to **Python** before adding anything (the same switch as before: if it says JavaScript, use the arrow ▾). Type this (no copy and paste!), with your own name.
 
 ```python

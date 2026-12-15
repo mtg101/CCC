@@ -2,6 +2,8 @@
 ## Challenges: more radio
 For while the other pair is hiding, after the hunt, or if you finish early. They get harder as you go down. Start from your [detector](w6_detector.md). Editor: https://python.microbit.org/
 
+![Challenge 3, signal bars: three rows lit from the bottom of the simulator's lights, like a phone's signal.](../images/week_6/bars.png)
+
 1. **Which way is it?** Your body blocks radio a bit. Stand still, hold the detector against your chest, and turn round slowly. Is the level highest when you face the beacon, or when your back's to it? Use it in the next hunt.
 2. **Lost it?** When the beacon's out of range, the detector keeps showing its last level, which is wrong. Make it show 0 when it's heard nothing for a second. Keep the time of the last message (`last = running_time()` when one arrives), and in the loop, `if running_time() - last > 1000:` show 0.
 3. **A bar instead of a number:** show the level as rows lighting up from the bottom, like a phone's signal bars. `display.set_pixel(x, y, 9)` lights one LED (x across, y down, 0 to 4). A loop inside a loop, and `display.clear()` first.

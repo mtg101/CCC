@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="480" fill="#fff"/><text x="500.0" y="44" class="title">Inside a lock, with the right key in: every gap on the line</text>
+<rect x="120" y="90" width="760" height="260" rx="20" fill="#dee2e6" stroke="#868e96" stroke-width="3"/>
+<rect x="120" y="230" width="760" height="120" rx="20" fill="#ffe8a3" stroke="#d4a017" stroke-width="3"/>
+<line x1="120" y1="230" x2="880" y2="230" stroke="#e03131" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="900" y="236" class="name" style="fill:#d93030;text-anchor:start">the line</text>
+<text x="500" y="330" class="sub" style="font-size:16px">the middle (the part that turns)</text>
+<path d="M210,110 l5,-6 l5,12 l5,-12 l5,12 l5,-12 l5,6" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="206" y="150" width="28" height="80" rx="4" fill="#4dabf7"/>
+<rect x="206" y="232" width="28" height="40" rx="4" fill="#f59f00"/>
+<path d="M350,110 l5,-6 l5,12 l5,-12 l5,12 l5,-12 l5,6" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="346" y="162" width="28" height="68" rx="4" fill="#4dabf7"/>
+<rect x="346" y="232" width="28" height="20" rx="4" fill="#f59f00"/>
+<path d="M490,110 l5,-6 l5,12 l5,-12 l5,12 l5,-12 l5,6" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="486" y="150" width="28" height="80" rx="4" fill="#4dabf7"/>
+<rect x="486" y="232" width="28" height="55" rx="4" fill="#f59f00"/>
+<path d="M630,110 l5,-6 l5,12 l5,-12 l5,12 l5,-12 l5,6" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="626" y="162" width="28" height="68" rx="4" fill="#4dabf7"/>
+<rect x="626" y="232" width="28" height="30" rx="4" fill="#f59f00"/>
+<path d="M770,110 l5,-6 l5,12 l5,-12 l5,12 l5,-12 l5,6" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="766" y="150" width="28" height="80" rx="4" fill="#4dabf7"/>
+<rect x="766" y="232" width="28" height="45" rx="4" fill="#f59f00"/>
+<text x="220" y="140" class="sub" style="font-size:14px">springs push down</text>
+<text x="60" y="395" class="note">The right key lifts every pair so the gap sits exactly on the red line: then the middle turns.</text>
+<text x="60" y="421" class="note">A picker lifts one pin at a time, and each one clicks when it reaches the line.</text></svg>

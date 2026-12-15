@@ -32,15 +32,15 @@ Needs Python 3 (standard library only) and Node 18+. If either install fails, st
    ```
    python3 $SKILL/lib/fetch_course.py <slug> <slug>
    ```
-   The slug is the last part of the course URL, e.g. `projects.raspberrypi.org/en/projects/nature-rover` → `nature-rover`. Read every `ref/stepN.txt` in full. Steps are numbered as on the website. They are the course's Markdown: Scratch blocks are in ```` ```blocks3 ```` sections, in scratchblocks text, and `+` marks lines added at that step. `--- task ---` marks what pupils do; detail is often hidden in `--- collapse ---` and `--- hints ---` sections, so read those too.
+   The slug is the last part of the course URL, e.g. `projects.raspberrypi.org/en/projects/nature-rover` → `nature-rover`. Read every `ref/stepN.txt` in full. Steps are numbered as on the website. They are the course's Markdown: Scratch blocks are in ```` ```blocks3 ```` sections, in scratchblocks text, and `+` marks lines added at that step. `--- task ---` marks what students do; detail is often hidden in `--- collapse ---` and `--- hints ---` sections, so read those too.
 2. **Pick the base.** Compare `ref/starter`, `ref/repo/*` (every .sb3 in the course's repository: one-screen `editor-` courses keep their starter and complete projects only here), `ref/offline` and any file the user supplies with `lib/summ.py` and `lib/dump.py`. Use the official online starter unless told otherwise. A user's own file may be a worked copy with code already in it, and offline starters can be an older version of the course. Say which you used and why.
 3. **Find where the course and starter disagree** before building. Seen so far:
    - sprites the text says exist but the starter lacks (Puzzle Room arrows)
    - colours in `touching color` that don't match the costume (Nature Rover #FFA500 vs the real #ff951c)
    - two different values for the same thing in the text
    Fix with the course's own assets: copy sprites from the linked complete project (`copy_sprite`). Never draw your own.
-4. **Write `<slug>/build.py`**: import the DSL with `sys.path.insert(0, os.environ.get('SCRATCH_CHECKPOINTS_LIB', os.path.expanduser('~/.claude/skills/scratch-checkpoints/lib')))`, adjusting the default if `$SKILL` lives elsewhere. One function per course step that adds exactly that step's scripts, variables, broadcasts and sprites, applied cumulatively. Use `replace_script` where the course changes an existing script. Follow the course's final version of each script, including its block order and values. Use the names pupils will see (`'Monet'`, `'button pressed'`). Output: `<slug>/out/<Course> - N <short label>.sb3`.
-5. **Write `<slug>/tests.js`**: for each step, play it the way a pupil would: arrow keys, real clicks on sprites (`S.clickSprite`), mouse movement, touching and colour checks. Assert positions, variables, costumes and speech. Tests are cumulative: step N also runs all earlier tests.
+4. **Write `<slug>/build.py`**: import the DSL with `sys.path.insert(0, os.environ.get('SCRATCH_CHECKPOINTS_LIB', os.path.expanduser('~/.claude/skills/scratch-checkpoints/lib')))`, adjusting the default if `$SKILL` lives elsewhere. One function per course step that adds exactly that step's scripts, variables, broadcasts and sprites, applied cumulatively. Use `replace_script` where the course changes an existing script. Follow the course's final version of each script, including its block order and values. Use the names students will see (`'Monet'`, `'button pressed'`). Output: `<slug>/out/<Course> - N <short label>.sb3`.
+5. **Write `<slug>/tests.js`**: for each step, play it the way a student would: arrow keys, real clicks on sprites (`S.clickSprite`), mouse movement, touching and colour checks. Assert positions, variables, costumes and speech. Tests are cumulative: step N also runs all earlier tests.
 6. **Run the checks** until everything passes, then confirm that a deliberately broken file fails:
    ```
    python3 <slug>/build.py
@@ -53,7 +53,7 @@ Needs Python 3 (standard library only) and Node 18+. If either install fails, st
 
 - The file list, and the line "all checks pass". Say plainly whether you are done or are waiting on them.
 - **What I couldn't match exactly**: each course/starter mismatch and the default you chose.
-- **Odd behaviour in the course's own code** that the tests found (for example, the hollow-ring crosshair only registers a hit with its edge). Pupils will ask about it.
+- **Odd behaviour in the course's own code** that the tests found (for example, the hollow-ring crosshair only registers a hit with its edge). Students will ask about it.
 - **Editor check**: suggest a 2-minute play-through of each file in the real Scratch editor. The editor shows variable monitors, which the test renderer doesn't.
 
 ## Extended "complete" project (only when asked)

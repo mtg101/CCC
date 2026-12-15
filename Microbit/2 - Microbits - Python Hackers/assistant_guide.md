@@ -4,7 +4,7 @@ For the teacher and assistants: how each class runs, helping with circuits and P
 ## Why it's built like this
 Blocks to Python already did radio and MicroPython, so this course doesn't teach them again: it uses them. It moves fast (students raced through the tutorials in the one-off micro:bit class we ran in December 2026), so Week 1 covers lights, buttons and a knob together, and Week 2 adds a screen, a distance sensor and a game controller.
 
-The name means **hacking** in both senses: hacking hardware to make it do cool things (every week), and how locks, radios and servers get hacked (Weeks 3 to 6), always with the rule that you only break into your own things or ones you've been asked to test.
+The name means **hacking** in both senses: hacking hardware to make it do cool things (every week), and how remotes, locks, radios and servers get hacked (Weeks 3 to 6), always with the rule that you only break into your own things or ones you've been asked to test.
 
 Week 3 is hacking remote controls with infrared: reading their codes, then recording and replaying them, which is the bridge into security. Then **security** for three weeks: safes, a lock-picking demo, and a card-reader door with a burglar alarm and an audit trail (Week 4), radio attacks and defences plus secret codes and encryption (Week 5), then red team against blue team (Week 6). The students are quick, so each security week is packed, with more than anyone can finish. Security gives every circuit a reason to exist, makes testing a game ("can you get past it?"), and teaches things students need anyway: audit logs, long passwords and a family password, spotting phishing, and the law and ethics of breaking in.
 
@@ -24,7 +24,7 @@ Built on [the Scratch 2026-11 learnings](../../Scratch%202026-11/learnings.md):
 |---|---|---|
 | As each pair arrives | **Welcome + Start here** | "Grab your kit box and a micro:bit, open this week's page (short link on the TV), and build the Start here step." 30 seconds, no big intro. |
 | First 10–15 minutes | **Everyone gets a win** | The Start here step is a small circuit and a few lines of Python. Assistants go round checking wiring hole by hole. |
-| Most of the hour | **Work down the page, change it, challenges** | Pairs work down the page. When something works, ask a "change it" question before they move on. Weeks 1 to 5 end with seven challenges, getting harder, then **More to try**: seven more, in no order, some using the micro:bit's own sensors and some with another pair by radio. (Week 6 is the vault project instead.) More than anyone can finish, on purpose: wiring is slow for some pairs and quick for others, and fast pairs should never run out. |
+| Most of the hour | **Today, then More** | Pairs work through the week's **Today** list in order: each step opens its own page (in [tutorials/](tutorials/)), with its wiring and code. When something works, ask a "change it" question before they move on. Then **More**: each week's challenges page, with quick changes, seven challenges getting harder, then **More to try**: seven more, in no order, some using the micro:bit's own sensors and some with another pair by radio. (Week 6 is the vault project instead.) More than anyone can finish, on purpose: wiring is slow for some pairs and quick for others, and fast pairs should never run out. |
 | Last 5 minutes | **Pack up, show your family** | Every part back in the box (count the LEDs!). Encourage students to show their family at pickup. No show and tell to the class. |
 
 **In pairs:** one builds, one types, then swap each step. Watch for one person doing everything.
@@ -86,7 +86,7 @@ Most problems are spaces at the start of a line (indentation), a missing `:` or 
 The same as the other courses (see the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)): say **"they"** about a student, or use their name, and **"your family"** rather than "your mum and dad".
 
 ## Before the course
-- **At most 12 students in a class** (safeguarding rules). In pairs, that's 6 kit boxes, plus a spare.
+- **At most 12 students in a class** (safeguarding rules). In pairs, that's 6 kit boxes, plus a spare, and the assistants' demo kit (the test kit).
 - **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Mention there are no logins: students carry on at home with a Share link, scanned as a QR code or copied onto paper ([Keeping your projects](../saving.md)).
 - **Buy the kit** ([BOM.md](BOM.md)) and check every kit box is complete, with hammer headers on pins 19 and 20 (see [KIT.md](KIT.md), which also has the assistant prep for each week).
 - **Tell the Club Manager the course covers lock picking and hacking**, always with the permission rule, so they can mention it when they send the student page.

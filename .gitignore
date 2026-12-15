@@ -1,2 +1,5 @@
 # Built by .github/scripts/build_short_links.py when run by hand (see TESTS.md)
 _site/
+
+# Python bytecode from running the tools
+__pycache__/

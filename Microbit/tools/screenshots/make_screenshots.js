@@ -431,6 +431,16 @@ const SHOTS = [
     },
   },
   {
+    // Week 5's techno track: the Techno:bit tracker, as it opens, with its example tune.
+    name: "btp5-techno", out: [BTP, "images/week_5/techno.png"],
+    async run(mc) {
+      const p = mc.page;
+      await p.goto("https://mtg101.github.io/Techno-bit/tracker/", { waitUntil: "networkidle", timeout: 120000 });
+      await sleep(2000);
+      return { x: 0, y: 0, width: 1280, height: 800 };
+    },
+  },
+  {
     name: "btp3-switch-javascript", out: [BTP, "images/week_3/switch_javascript.png"],
     async run(mc) {
       await mc.newProject();
@@ -644,6 +654,18 @@ while True:
     await ed.page.getByRole("button", { name: "Send gesture" }).click();
     await sleep(400);
   }),
+  pySim("btp6-bars", "images/week_6/bars.png", `from microbit import *
+
+def bars(rows):
+    display.clear()
+    for y in range(5 - rows, 5):
+        for x in range(5):
+            display.set_pixel(x, y, 9)
+
+bars(3)
+while True:
+    sleep(1000)
+`, () => sleep(800)),
   pySim("btp6-tests", "images/week_6/tests.png", `from microbit import *
 
 def level_for(strength):
@@ -799,10 +821,10 @@ function simShot(name, file, code, act, opts = {}) {
     if (opts.warmup) await opts.warmup(mc); // before the recording starts (a radio's second board only appears once it's used)
   };
   if (opts.gif) {
-    return { name, out: [BTP, file], gif: true, setup: prepare, view: opts.view,
+    return { name, out: [opts.course || BTP, file], gif: true, setup: prepare, view: opts.view,
       async run(mc) { const box = await mc.boardsRect(); if (act) await act(mc); else await sleep(opts.gif); return box; } };
   }
-  return { name, out: [BTP, file],
+  return { name, out: [opts.course || BTP, file],
     async run(mc) { await prepare(mc); if (act) await act(mc); return mc.boardsRect(); } };
 }
 
@@ -815,6 +837,55 @@ const SIM_SHOTS = [
     { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => { await mc.press("A", 0); await sleep(3500); } }),
   simShot("btp2-rainbow", "images/week_2/rainbow.gif", SIM.rainbow, () => sleep(4000), { gif: 4000, extension: "neopixel", withParts: true }),
   simShot("btp2-morse", "images/week_2/morse.png", SIM.morse, async (mc) => { await mc.press("B", 0); await sleep(800); }),
+  // Python Hackers, Week 4's Start here: the safe. A, B, B, A opens it (a tick).
+  simShot("hack4-safe", "images/week_4/safe.gif", `secret = "ABBA"
+typed = ""
+
+def press(letter):
+    global typed
+    typed = typed + letter
+    basic.show_string(letter)
+    basic.clear_screen()
+    if len(typed) == len(secret):
+        if typed == secret:
+            basic.show_icon(IconNames.YES)
+            music.play_tone(1047, 500)
+        else:
+            basic.show_icon(IconNames.NO)
+            music.play_tone(131, 500)
+        typed = ""
+        basic.pause(1000)
+        basic.clear_screen()
+
+def on_button_pressed_a():
+    press("A")
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    press("B")
+input.on_button_pressed(Button.B, on_button_pressed_b)
+`, async (mc) => {
+    for (const b of ["A", "B", "B", "A"]) { await mc.press(b, 0); await sleep(900); }
+    await sleep(1800);
+  }, { gif: 6000, course: HACK }),
+  simShot("btp1-machine", "images/week_1/mood_dice.gif", `def on_gesture_shake():
+    face = randint(1, 3)
+    if face == 1:
+        basic.show_icon(IconNames.HAPPY)
+    elif face == 2:
+        basic.show_icon(IconNames.SAD)
+    else:
+        basic.show_icon(IconNames.SURPRISED)
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+`, async (mc) => {
+    for (let i = 0; i < 5; i++) { await mc.shake(); await sleep(1200); }
+  }, { gif: 6000 }),
+  simShot("btp3-hello", "images/week_3/hello.gif", `basic.show_string("Hello!")
+
+def on_button_pressed_a():
+    basic.show_icon(IconNames.HEART)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+`, async (mc) => { await sleep(5500); await mc.press("A", 0); await sleep(1500); }, { gif: 7000 }),
   simShot("btp3-pet", "images/week_3/pet.png", SIM.pet, async (mc) => { await mc.press("A"); await sleep(900); }),
   simShot("btp3-rocket", "images/week_3/rocket.png", SIM.rocket, () => sleep(800)),
   simShot("btp4-list", "images/week_4/list.gif", SIM.list, () => sleep(3500), { gif: 3500 }),

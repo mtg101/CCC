@@ -1,6 +1,6 @@
 # scratch-checkpoints
 
-A Claude Code skill that builds catch-up checkpoint files for Raspberry Pi Foundation Scratch courses: one `.sb3` per course step, so a pupil who missed a session or got stuck can open the project as it should be at that step. Each file is tested by playing it in the real Scratch engine before you get it.
+A Claude Code skill that builds catch-up checkpoint files for Raspberry Pi Foundation Scratch courses: one `.sb3` per course step, so a student who missed a session or got stuck can open the project as it should be at that step. Each file is tested by playing it in the real Scratch engine before you get it.
 
 The original skill was made by Tom and his Claude. Thanks, Tom! It's been adapted and tested here for Catford Coding Club.
 
@@ -24,7 +24,7 @@ In Claude Code, ask for example:
 
 > Make checkpoint files for https://projects.raspberrypi.org/en/projects/nature-rover
 
-It downloads the course, builds one file per step, tests each one, and tells you where they are and where the course text and starter project disagree. Open each file in the Scratch editor and play it for a minute before giving it to pupils.
+It downloads the course, builds one file per step, tests each one, and tells you where they are and where the course text and starter project disagree. Open each file in the Scratch editor and play it for a minute before giving it to students.
 
 ## Check it works
 After setting it up, or if fetching a course fails, run:
@@ -70,6 +70,6 @@ Create a `LOCAL.md` file next to `SKILL.md` to change the defaults, for example:
 - `REFERENCE.md`: the build DSL and test harness
 - `lib/`: the tools
 - `examples/`: build and test scripts for two courses, used as templates
-- `tests/`: a check that downloading courses still works
+- `tests/`: the download test (courses still download) and the build test (the two worked examples build and play)
 
 Course work is not stored here: each course gets a `<slug>/` folder (course material, build and test scripts, finished files, screenshots) in whatever folder you run Claude Code from.

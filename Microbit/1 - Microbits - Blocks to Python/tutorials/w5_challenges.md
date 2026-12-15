@@ -2,6 +2,8 @@
 ## Challenges: more Python
 These get harder as you go down. Each starts from a few lines: the rest is up to you. (The [cheat sheet](../cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the **Reference** tab have the names.) Editor: https://python.microbit.org/
 
+![Challenge 6, a story where you choose: the micro:bit tells the story, and A or B picks what happens at every turn, to treasure or a dragon.](../ideas/choose_story.png)
+
 1. **A talking thermometer:** press A, and it says the temperature out loud. Speech needs words, so turn the number into words with `str()`:
 
    ```python

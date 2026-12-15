@@ -25,12 +25,12 @@ No headphones needed, in any week: the micro:bits beep out loud, and that's fine
 | [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | Several micro:bits playing together. Kuro's own, or run before the class micro:bits are handed out. |
 | Breadboard with OLED screen and light strips | 1 | Kuro's, from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). |
 
-## Week 2: Radio and Clips (per pair, so 6 sets for 12 students)
-| Item | Per pair | For 6 pairs | Notes |
+## Week 2: Radio and Clips (per pair, so 6 sets for 12 students, plus a spare set)
+| Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
 | Sticky notes + marker | 1 note | 1 pad | Each pair's radio group number. Stops the class flooding each other's micro:bits. |
-| Light strip piece (NeoPixel-style, SK6812), 8 lights, cut from the plug end of a strip, with a Grove to male jumper cable plugged in, for the crocodile clips to grip | 1 | 6 | Cut from 1 m strips (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
-| Crocodile clip leads | 7 | 42 | 3 for the strip (pin 0 to yellow, 3V to red, GND to black), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
+| Light strip piece (NeoPixel-style, SK6812), 8 lights, cut from the plug end of a strip, with a Grove to male jumper cable plugged in, for the crocodile clips to grip | 1 | 7 | Cut from the plug end of a 50 cm strip (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
+| Crocodile clip leads | 7 | 49 | 3 for the strip (pin 0 to yellow, 3V to red, GND to black), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
 | Optional: a speaker with an aux lead | | 1 | Kuro's own: plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
 | Optional: wired headphones | | a few | The club's (see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |
 | Soft pencil (2B or darker) and paper | | a few | For "What conducts?": a thick pencil line conducts. Bits of foil, spoons and coins are good to test too. |

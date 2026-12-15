@@ -1,5 +1,5 @@
 // Behaviour tests for Puzzle Room checkpoints, run in a real Scratch VM + renderer (lib/harness.js).
-// Everything a pupil does is simulated: clicking sprites, moving the mouse.
+// Everything a student does is simulated: clicking sprites, moving the mouse.
 module.exports = async (step, h, expect) => {
   const r = await h.run(async () => {
     const out = {};
@@ -75,7 +75,7 @@ module.exports = async (step, h, expect) => {
     const chair = S.sp('chair'); S.sp('Monet').setXY(chair.x, chair.y - 40); await S.wait(200);
     out.atChair = S.v('at chair');
     out.shots = 0;
-    // The course's crosshair is a hollow ring, so (like a pupil) sweep it over the settled rock until
+    // The course's crosshair is a hollow ring, so (like a student) sweep it over the settled rock until
     // the ring touches it. A new rock can land under the crosshair and count twice: course behaviour.
     const offsets = [];
     for (let dx = -20; dx <= 20; dx += 5) for (let dy = -15; dy <= 15; dy += 5) offsets.push([dx, dy]);

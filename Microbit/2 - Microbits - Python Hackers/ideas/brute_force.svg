@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">Brute force: try every code, and one of them must be right</text>
+<rect x="79" y="84" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="125" y="114" class="msg" style="fill:#333">AAAA</text>
+<rect x="187" y="84" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="233" y="114" class="msg" style="fill:#333">AAAB</text>
+<rect x="295" y="84" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="341" y="114" class="msg" style="fill:#333">AABA</text>
+<rect x="403" y="84" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="449" y="114" class="msg" style="fill:#333">AABB</text>
+<rect x="511" y="84" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="557" y="114" class="msg" style="fill:#333">ABAA</text>
+<rect x="619" y="84" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="665" y="114" class="msg" style="fill:#333">ABAB</text>
+<rect x="727" y="84" width="92" height="44" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+<text x="773" y="114" class="msg" style="fill:#1a7f37">ABBA</text>
+<rect x="835" y="84" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="881" y="114" class="msg" style="fill:#333">ABBB</text>
+<rect x="79" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="125" y="194" class="msg" style="fill:#333">BAAA</text>
+<rect x="187" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="233" y="194" class="msg" style="fill:#333">BAAB</text>
+<rect x="295" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="341" y="194" class="msg" style="fill:#333">BABA</text>
+<rect x="403" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="449" y="194" class="msg" style="fill:#333">BABB</text>
+<rect x="511" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="557" y="194" class="msg" style="fill:#333">BBAA</text>
+<rect x="619" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="665" y="194" class="msg" style="fill:#333">BBAB</text>
+<rect x="727" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="773" y="194" class="msg" style="fill:#333">BBBA</text>
+<rect x="835" y="164" width="92" height="44" rx="8" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+<text x="881" y="194" class="msg" style="fill:#333">BBBB</text>
+<text x="500" y="300" class="name">4 presses, A or B each time: 2 × 2 × 2 × 2 = 16 codes</text>
+<text x="500" y="330" class="sub" style="font-size:16px">so 16 tries is the most it can ever take</text>
+<text x="60" y="400" class="note">A computer can try billions of passwords a second. That's why long passwords, and lockouts, matter.</text></svg>

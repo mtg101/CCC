@@ -13,15 +13,15 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 | Battery pack (2 × AAA) and batteries | 1 per pair | For Week 5's key fobs and Week 6's vaults, away from the laptop. (Test the distance sensor on batteries before the course: see the BOM.) |
 | Laptops with Chrome or Edge | 1 per pair (2 is better) | One builds, one codes. Chrome/Edge download straight to the micro:bit (WebUSB). |
 | Projector or big screen | 1 | For this week's short link and the wiring diagram. |
-| **Kit box** (one per pair, plus a spare) | 7 | See below. |
+| **Kit box** (one per pair, plus a spare) | 7, plus the assistants' demo kit (the test kit) | See below. |
 
 ## In each kit box
 | Item | How many | First used |
 |---|---|---|
 | Kitronik 5609 prototyping system (breakout and breadboard on one base), with **hammer headers on pins 19 and 20** | 1 | Week 1 (pins 19 and 20 in Week 2) |
-| Jumper wires, male-to-male (in the 5609 box, plus spares): from the breakout to the breadboard | 16 or more | Week 1 |
-| Bag of breadboard wires (pre-cut, lie flat): for short joins on the breadboard | about 120, a share of the big box | Week 1 |
-| Red, amber and green LEDs | 2 of each | Week 1 |
+| Jumper wires, **female-to-male** (10 in the 5609 box, plus spares): from the breakout's pins (male) to the breadboard | 10 or more (Week 4's door alarm takes 10) | Week 1 |
+| Bag of breadboard wires (pre-cut, lie flat): for short joins on the breadboard | about 100, a share of the big box (8 kits, with the demo kit) | Week 1 |
+| Red, yellow (amber) and green LEDs | 2 of each | Week 1 |
 | 220 Ω resistors (red, red, brown), for the LEDs | 6 | Week 1 |
 | Tall buttons (tactile switches) | 4 | Week 1 (all 4 in Week 2) |
 | Knob (10K potentiometer) | 1 | Week 1 |
@@ -47,7 +47,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 | Light strip piece (8 lights, with its Grove to male jumper cable) | 1 or 2 for the class | A flashing alarm light for any Week 6 vault that wants one. The cable's male pins push straight into the breadboard (yellow = data, red = power, black = GND, white not used). See [Blocks to Python's KIT.md](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md). |
 
 ## Assistant prep
-- **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Use the spare male headers. Check every LED lights, and every button clicks.
+- **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Snap a new pair off the header strip: the pack has plenty spare. Check every LED lights, and every button clicks.
 - **Before Week 1, too:** split the big box of breadboard wires into a small bag per kit, a mix of every length.
 - **Every week:** count the parts back into each box at the end. Top up LEDs, resistors and buttons from the spares.
 - **Before Week 2:** check every screen's pin labels. If any are in a different order from the diagram (GND, VCC, SCL, SDA), mark them, and tell those pairs. Check every distance sensor's labels too (VCC, TRIG, ECHO, GND), and that each one reads a distance (the "How far away?" code).

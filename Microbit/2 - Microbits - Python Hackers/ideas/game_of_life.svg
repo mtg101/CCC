@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="420" fill="#fff"/><text x="500.0" y="44" class="title">The Game of Life: a glider crawls across the screen</text>
+<rect x="70" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="70" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="70" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="70" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="70" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="104" y="100" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="104" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="104" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="104" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="104" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="138" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="138" y="134" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="138" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="138" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="138" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="172" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="172" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="172" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="172" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="172" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="206" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="206" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="206" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="206" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="206" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<text x="155.0" y="300" class="name">step 1</text>
+<path d="M248,185.0 L278.0,185.0" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="292,185.0 277.6,192.0 277.6,178.0" fill="#333"/>
+<rect x="300" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="300" y="134" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="300" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="300" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="300" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="334" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="334" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="334" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="334" y="202" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="334" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="368" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="368" y="134" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="368" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="368" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="368" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="402" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="402" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="402" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="402" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="402" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="436" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="436" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="436" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="436" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="436" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<text x="385.0" y="300" class="name">step 2</text>
+<path d="M478,185.0 L508.0,185.0" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="522,185.0 507.6,192.0 507.6,178.0" fill="#333"/>
+<rect x="530" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="530" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="530" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="530" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="530" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="564" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="564" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="564" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="564" y="202" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="564" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="598" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="598" y="134" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="598" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="598" y="202" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="598" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="632" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="632" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="632" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="632" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="632" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="666" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="666" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="666" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="666" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="666" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<text x="615.0" y="300" class="name">step 3</text>
+<path d="M708,185.0 L738.0,185.0" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="752,185.0 737.6,192.0 737.6,178.0" fill="#333"/>
+<rect x="760" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="760" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="760" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="760" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="760" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="794" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="794" y="134" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="794" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="794" y="202" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="794" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="828" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="828" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="828" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="828" y="202" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="828" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="862" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="862" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="862" y="168" width="31" height="31" rx="4" fill="#2f9e44"/>
+<rect x="862" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="862" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="896" y="100" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="896" y="134" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="896" y="168" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="896" y="202" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<rect x="896" y="236" width="31" height="31" rx="4" fill="#f1f3f5"/>
+<text x="845.0" y="300" class="name">step 4</text>
+<text x="60" y="350" class="note">Alive with 2 or 3 neighbours: stays alive. Empty with exactly 3: born. Anything else: empty.</text>
+<text x="60" y="376" class="note">After 4 steps, the same shape, one square down and to the right. And on, and on.</text></svg>

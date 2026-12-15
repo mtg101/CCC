@@ -13,6 +13,9 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         read_the_code    Week 4: read it, guess, run it, check
         treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
         rubber_duck      Week 6: explain your code out loud, and spot the bug
+        data_log         Week 5: on battery, the micro:bit writes a row of readings every 10 seconds
+        tune_as_text     Week 5: a tune is text: "C4:4" is the note, which C, and how many beats
+        choose_story     Week 5: a story where you choose: A or B at every turn
     micro:bits: Python Hackers, ideas/:
         echo             Week 2: how the distance sensor measures, with an echo
         record_replay    Week 3: record a remote's code, then play it back
@@ -21,6 +24,22 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         alice_bob_eve    Week 5: a Caesar-scrambled message: Bob can read it, Eve can't
         end_to_end       Week 5: what the servers in the middle can see, with and without end-to-end encryption
         paint            Week 5: the paint trick: agree a secret colour while Eve watches
+        screen_button    Week 3: the remote's button number on the screen, and a face
+        circuit_or_code  Week 1: find out whether the bug's in the circuit or the code
+        binary_count     Week 1: three LEDs count in binary
+        screen_dashboard Week 2: the micro:bit's sensors as words and numbers on the screen
+        screen_etch      Week 2: the Etch-a-Sketch's line on the screen
+        screen_house     Week 2: a house drawn on the screen (a challenge)
+        game_of_life     Week 2: a glider in the Game of Life
+        brute_force      Week 4: all 16 safe codes
+        lock_pins        Week 4: inside a lock: the pins and the line
+        audit_log        Week 4: the door's log on the screen
+        log_alarm        Week 4: a burglar, or the cat? The log
+        fool_sensors     Week 4: what each sensor sees, and how it's fooled
+        phishing         Week 5: the signs of a phishing message
+        red_blue         Week 6: red team, blue team
+        vuln_report      Week 6: a vulnerability report
+        defence_in_depth Week 6: layers: door, safe, alarm
     micro:bits: Python Robotics, ideas/:
         sense_think_act  the course sketch's big idea: every robot senses, thinks and acts, over and over
 """
@@ -403,9 +422,60 @@ def rubber_duck():
     return p
 
 
+def data_log():
+    p = Pic("Log data like a scientist: no laptop needed", 440)
+    p.microbit(150, 110, "your micro:bit", "on its battery pack,\nby the window", face=[".....", "....#", "...#.", "#.#..", ".#..."])
+    p.arrow(240, 160, 380, 160, BLUE, width=5)
+    p.text(310, 140, "every 10 seconds", "sub", font_size="15px")
+    rows = [("time (s)", "temperature", "light"), ("0", "21", "120"), ("10", "21", "118"), ("20", "22", "64"),
+            ("30", "22", "61"), ("...", "...", "...")]
+    for r, row in enumerate(rows):
+        y = 90 + r * 36
+        fill = "#e7f5ff" if r == 0 else ("#fff" if r % 2 else "#f8f9fa")
+        p.add(f'<rect x="400" y="{y}" width="480" height="36" fill="{fill}" stroke="#adb5bd" stroke-width="1"/>')
+        for c, cell in enumerate(row):
+            p.text(480 + c * 160, y + 24, cell, "name" if r == 0 else "msg")
+    p.text(640, 330, "MY_DATA, on the MICROBIT drive: one row per reading", "sub", font_size="15px")
+    p.notes(395, ["Then plug it in: the table and a graph are waiting. Where was warmest? When did someone cover it?"])
+    return p
+
+
+def tune_as_text():
+    p = Pic("A tune is text: each note says which note, and how long", 420)
+    p.text(500, 130, '"C4:4"', "big", font_size="54px", font_family="Consolas, Menlo, monospace")
+    for x, tx, label, sub, colour in ((432, 260, "C", "the note", RED), (480, 500, "4", "which C: the\nmiddle one", BLUE),
+                                       (552, 740, ":4", "4 beats long", GREEN)):
+        p.arrow(x, 150, tx, 225, colour, width=3)
+        p.text(tx, 258, label, "name", fill=colour)
+        for i, line in enumerate(sub.split("\n")):
+            p.text(tx, 280 + i * 19, line)
+    p.notes(360, ['"D4" after it has no beats: it keeps the last one. A list of these in order is a whole tune.'])
+    return p
+
+
+def choose_story():
+    p = Pic("A story where you choose: A or B, at every turn", 470)
+    def box(x, y, t, colour, fill):
+        w = len(t) * 9 + 30
+        p.add(f'<rect x="{x - w / 2}" y="{y - 24}" width="{w}" height="40" rx="10" fill="{fill}" stroke="{colour}" stroke-width="2"/>')
+        p.text(x, y + 2, t, "name", font_size="16px")
+    box(500, 100, "You find a door.", "#495057", "#f1f3f5")
+    for x, key, t in ((270, "A", "It creaks open..."), (730, "B", "You run into a forest...")):
+        p.arrow(500 + (x - 500) * 0.25, 122, x, 200, BLUE if key == "A" else ORANGE)
+        p.text((500 + x) / 2 + (-70 if key == "A" else 70), 150, "press " + key, "name", fill=BLUE if key == "A" else ORANGE)
+        box(x, 226, t, "#495057", "#f1f3f5")
+    for x, key, t, ok in ((150, "A", "Treasure!", True), (390, "B", "A dragon...", False),
+                          (620, "A", "Lost in the trees", False), (860, "B", "A secret path!", True)):
+        parent = 270 if x < 500 else 730
+        p.arrow(parent + (x - parent) * 0.3, 248, x, 318, BLUE if key == "A" else ORANGE, width=3)
+        box(x, 344, t, "#2f9e44" if ok else "#c92a2a", "#ebfbee" if ok else "#fff5f5")
+    p.notes(420, ["The micro:bit says each part out loud, then waits for a button. Can your neighbour reach the treasure?"])
+    return p
+
+
 def sense_think_act():
     p = Pic("Every robot: sense, think, act, over and over", 440)
-    steps = [("Sense", "what's around me?", "sonar, lines, camera", "a wall, 8 cm ahead", BLUE, "#e7f5ff", "#74c0fc"),
+    steps = [("Sense", "what's around me?", "laser, lines, camera", "a wall, 8 cm ahead", BLUE, "#e7f5ff", "#74c0fc"),
              ("Think", "what should I do?", "the code: if, modes", "closer than 10 cm?", PURPLE, "#f3f0ff", "#b197fc"),
              ("Act", "do it", "wheels, gripper, lights", "turn left", GREEN, "#ebfbee", "#8ce99a")]
     for i, (big, a, b, eg, colour, fill, edge) in enumerate(steps):
@@ -425,6 +495,250 @@ def sense_think_act():
     p.notes(400, ["A robot vacuum, a self-driving car and a Mars rover all do this. Each week adds a new way to sense or act."])
     return p
 
+# ---- Python Hackers: pictures for the tutorial pages ----
+
+def screen(p, x, y, lines=(), w=320, h=170, title=None, sub=None, draw=None):
+    """The kit's OLED screen, centred on x, its top at y: a blue board, a black screen, white text lines.
+    draw(p, sx, sy, scale): extra drawing in screen dots (128 x 64), scaled to the picture."""
+    p.add(f'<rect x="{x - w / 2 - 14}" y="{y - 14}" width="{w + 28}" height="{h + 28}" rx="8" fill="#1f4f9a"/>')
+    p.add(f'<rect x="{x - w / 2}" y="{y}" width="{w}" height="{h}" fill="#05070c"/>')
+    for i, line in enumerate(lines):
+        p.text(x - w / 2 + 14, y + 34 + i * 30, line, "msg", fill="#cfe8ff", text_anchor="start", font_size="19px")
+    if draw:
+        draw(p, x - w / 2, y, w / 128)
+    p._names(x, y + h + 46, title, sub)
+
+
+def screen_button():
+    p = Pic("The remote controls your micro:bit", 400)
+    p.remote(140, 110, "the remote", "you press a button")
+    p.arrow(190, 160, 300, 160, RED, wave=True)
+    screen(p, 500, 110, ["Button 48"], w=300, h=90)
+    p.microbit(830, 105, "your micro:bit", "button 48: a happy face", face=[".....", ".#.#.", ".....", "#...#", ".###."])
+    p.notes(370, ["Each button has its own number. Your code decides what each one does: nobody built the remote for this."])
+    return p
+
+
+def circuit_or_code():
+    p = Pic("Circuit or code? Find out which, before you change anything", 470)
+    boxes = [(250, "1. Is the code right?", "Run it in the simulator.", "Does the pin light up there?", BLUE, "#e7f5ff"),
+             (750, "2. Is the circuit right?", "Download the blink program", "to that pin. Does it blink?", GREEN, "#ebfbee")]
+    for x, big, a, b, colour, fill in boxes:
+        p.add(f'<rect x="{x - 210}" y="80" width="420" height="140" rx="16" fill="{fill}" stroke="{colour}" stroke-width="2"/>')
+        p.text(x, 122, big, "big", fill=colour)
+        p.text(x, 158, a, "sub", font_size="16px")
+        p.text(x, 182, b, "sub", font_size="16px")
+    p.bubble(250, 280, "lights in the simulator, not for real?", BLUE)
+    p.text(250, 320, "the code's fine: check the circuit", "name")
+    p.bubble(750, 280, "the blink works?", GREEN)
+    p.text(750, 320, "the circuit's fine: check your code", "name")
+    p.notes(400, ["Test one thing at a time, and you know where the bug is. Guess, and you might \"fix\" the bit that was right."])
+    return p
+
+
+def binary_count():
+    p = Pic("Count in binary with three LEDs: 5 is 4 + 1", 400)
+    for i, (colour, worth, on) in enumerate(((RED, 4, True), ("#f59f00", 2, False), (GREEN, 1, True))):
+        x = 300 + i * 200
+        fill = colour if on else "#dee2e6"
+        p.add(f'<path d="M{x - 30},210 L{x - 30},150 A30,30 0 0 1 {x + 30},150 L{x + 30},210 Z" fill="{fill}" '
+              f'stroke="#495057" stroke-width="2"/>')
+        if on:
+            p.add(f'<circle cx="{x}" cy="160" r="52" fill="{colour}" opacity="0.18"/>')
+        p.text(x, 250, f"worth {worth}", "name")
+        p.text(x, 276, "on: 1" if on else "off: 0", "sub", font_size="16px")
+    p.text(500, 330, "1 0 1  =  4 + 0 + 1  =  5", "msg", font_size="22px")
+    p.notes(380, ["Each LED is worth twice the one to its right. Add up the ones that are on: that's the number."])
+    return p
+
+
+def screen_dashboard():
+    p = Pic("Words and numbers: a dashboard on your screen", 330)
+    screen(p, 500, 80, ["Temp: 21 C", "Light: 120", "Tilt: -40"], h=130)
+    p.height = 290
+    p.notes(262, ["The micro:bit's own sensors, each with a label. Twice a second it clears the screen and writes them again."])
+    return p
+
+
+def screen_etch():
+    p = Pic("An Etch-a-Sketch: the buttons move the pen, and it leaves a line", 340)
+    def scribble(p, sx, sy, k):
+        pts = [(20, 50), (20, 20), (60, 20), (60, 40), (90, 40), (90, 12), (110, 12)]
+        d = "M" + " L".join(f"{sx + x * k:.0f},{sy + y * k:.0f}" for x, y in pts)
+        p.add(f'<path d="{d}" fill="none" stroke="#cfe8ff" stroke-width="{k:.1f}"/>')
+        p.add(f'<circle cx="{sx + 110 * k:.0f}" cy="{sy + 12 * k:.0f}" r="{1.6 * k:.1f}" fill="#ffd43b"/>')
+    screen(p, 500, 80, (), h=160, draw=scribble)
+    p.notes(320, ["x goes across, 0 to 127. y goes down, 0 at the top to 63 at the bottom."])
+    return p
+
+
+def screen_house():
+    p = Pic("Draw a picture: rectangles, lines and circles on the screen", 340)
+    def house(p, sx, sy, k):
+        def r(x, y, w, h):
+            p.add(f'<rect x="{sx + x * k:.0f}" y="{sy + y * k:.0f}" width="{w * k:.0f}" height="{h * k:.0f}" '
+                  f'fill="none" stroke="#cfe8ff" stroke-width="{k:.1f}"/>')
+        r(30, 30, 40, 30); r(45, 44, 10, 16); r(34, 36, 8, 8)
+        p.add(f'<path d="M{sx + 26 * k:.0f},{sy + 30 * k:.0f} L{sx + 50 * k:.0f},{sy + 12 * k:.0f} '
+              f'L{sx + 74 * k:.0f},{sy + 30 * k:.0f}" fill="none" stroke="#cfe8ff" stroke-width="{k:.1f}"/>')
+        p.add(f'<circle cx="{sx + 105 * k:.0f}" cy="{sy + 16 * k:.0f}" r="{9 * k:.0f}" fill="none" stroke="#cfe8ff" stroke-width="{k:.1f}"/>')
+    screen(p, 500, 80, (), h=160, draw=house)
+    p.notes(320, ["One of the challenges: a house with draw_rectangle, a roof with draw_line, and a sun with draw_circle."])
+    return p
+
+
+def game_of_life():
+    p = Pic("The Game of Life: a glider crawls across the screen", 420)
+    frames = [[(1, 0), (2, 1), (0, 2), (1, 2), (2, 2)], [(0, 1), (2, 1), (1, 2), (2, 2), (1, 3)],
+              [(2, 1), (0, 2), (2, 2), (1, 3), (2, 3)], [(1, 1), (2, 2), (3, 2), (1, 3), (2, 3)]]
+    for i, cells in enumerate(frames):
+        x0, y0, c = 70 + i * 230, 100, 34
+        for gx in range(5):
+            for gy in range(5):
+                alive = (gx, gy) in cells
+                p.add(f'<rect x="{x0 + gx * c}" y="{y0 + gy * c}" width="{c - 3}" height="{c - 3}" rx="4" '
+                      f'fill="{"#2f9e44" if alive else "#f1f3f5"}"/>')
+        p.text(x0 + 2.5 * c, y0 + 5 * c + 30, f"step {i + 1}", "name")
+        if i < 3:
+            p.arrow(x0 + 5 * c + 8, y0 + 2.5 * c, x0 + 5 * c + 52, y0 + 2.5 * c, "#333", width=3)
+    p.notes(350, ["Alive with 2 or 3 neighbours: stays alive. Empty with exactly 3: born. Anything else: empty.",
+                  "After 4 steps, the same shape, one square down and to the right. And on, and on."])
+    return p
+
+
+def brute_force():
+    p = Pic("Brute force: try every code, and one of them must be right", 470)
+    codes = [a + b + c + d for a in "AB" for b in "AB" for c in "AB" for d in "AB"]
+    for i, code in enumerate(codes):
+        x, y = 125 + (i % 8) * 108, 110 + (i // 8) * 80
+        right = code == "ABBA"
+        p.add(f'<rect x="{x - 46}" y="{y - 26}" width="92" height="44" rx="8" fill="{"#ebfbee" if right else "#f8f9fa"}" '
+              f'stroke="{"#2f9e44" if right else "#adb5bd"}" stroke-width="2"/>')
+        p.text(x, y + 4, code, "msg", fill="#1a7f37" if right else "#333")
+    p.text(500, 300, "4 presses, A or B each time: 2 × 2 × 2 × 2 = 16 codes", "name")
+    p.text(500, 330, "so 16 tries is the most it can ever take", "sub", font_size="16px")
+    p.notes(400, ["A computer can try billions of passwords a second. That's why long passwords, and lockouts, matter."])
+    return p
+
+
+def lock_pins():
+    p = Pic("Inside a lock, with the right key in: every gap on the line", 480)
+    p.add('<rect x="120" y="90" width="760" height="260" rx="20" fill="#dee2e6" stroke="#868e96" stroke-width="3"/>')
+    p.add('<rect x="120" y="230" width="760" height="120" rx="20" fill="#ffe8a3" stroke="#d4a017" stroke-width="3"/>')
+    p.add('<line x1="120" y1="230" x2="880" y2="230" stroke="#e03131" stroke-width="3" stroke-dasharray="10 6"/>')
+    p.text(900, 236, "the line", "name", fill=RED, text_anchor="start")
+    p.text(500, 330, "the middle (the part that turns)", "sub", font_size="16px")
+    for i, cut in enumerate((40, 20, 55, 30, 45)):
+        x = 220 + i * 140
+        p.add(f'<path d="M{x - 10},110 l5,-6 l5,12 l5,-12 l5,12 l5,-12 l5,6" fill="none" stroke="#555" stroke-width="2"/>')
+        top = 150 + (i % 2) * 12
+        p.add(f'<rect x="{x - 14}" y="{top}" width="28" height="{230 - top}" rx="4" fill="#4dabf7"/>')
+        p.add(f'<rect x="{x - 14}" y="232" width="28" height="{cut}" rx="4" fill="#f59f00"/>')
+    p.text(220, 140, "springs push down", "sub", font_size="14px")
+    p.notes(395, ["The right key lifts every pair so the gap sits exactly on the red line: then the middle turns.",
+                  "A picker lifts one pin at a time, and each one clicks when it reaches the line."])
+    return p
+
+
+def audit_log():
+    p = Pic("An audit trail: every swipe, allowed or not, with the time", 360)
+    screen(p, 500, 80, ["Last 3:", "0:12 IN Ada", "0:40 DENIED 98765", "1:05 IN Ada"], w=380, h=140)
+    p.notes(330, ["Touch the logo to see the last three. Show data shows the whole log, as it happens."])
+    return p
+
+
+def log_alarm():
+    p = Pic("Was it a burglar, or the cat? Ask the log", 360)
+    screen(p, 500, 80, ["Last 3:", "23:58 ARMED by Ada", "2:14 ALARM: movement", "7:30 OFF by Ada"], w=420, h=140)
+    p.notes(330, ["Movement, not the door, at 2:14 in the morning. What do you think happened?"])
+    return p
+
+
+def fool_sensors():
+    p = Pic("Every sensor sees just one thing. Fool that, and it never knows", 470)
+    cols = [("PIR", "sees warmth that moves", "move very slowly,\nor hide behind card"),
+            ("Reed switch", "feels a magnet", "hold a second magnet\nagainst it"),
+            ("Card reader", "reads a number", "a copied card with\nthe same number")]
+    for i, (name, sees, trick) in enumerate(cols):
+        x = 180 + i * 320
+        p.add(f'<rect x="{x - 140}" y="80" width="280" height="110" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>')
+        p.text(x, 122, name, "big")
+        p.text(x, 156, "only " + sees, "sub", font_size="16px")
+        p.arrow(x, 196, x, 246, PURPLE, width=3)
+        p.add(f'<rect x="{x - 140}" y="252" width="280" height="90" rx="16" fill="#f3f0ff" stroke="#b197fc" stroke-width="2"/>')
+        for j, line in enumerate(trick.split("\n")):
+            p.text(x, 290 + j * 22, line, "sub", font_size="16px", fill=PURPLE)
+    p.notes(400, ["The fix: two different senses watching the same thing. A trick that fools one rarely fools the other."])
+    return p
+
+
+def phishing():
+    p = Pic("Spot the phish: the signs to look for", 520)
+    p.add('<rect x="330" y="80" width="340" height="330" rx="28" fill="#222"/>')
+    p.add('<rect x="345" y="110" width="310" height="270" rx="6" fill="#f1f3f5"/>')
+    p.add('<rect x="360" y="130" width="280" height="200" rx="14" fill="#fff" stroke="#ced4da" stroke-width="1.5"/>')
+    msg = ["CONGRATULATIONS! You've", "won 10,000 free gems!", "Log in in the next 10", "minutes to claim:", "b1ockworld-gems.com"]
+    for i, line in enumerate(msg):
+        p.text(375, 160 + i * 32, line, "sub", fill="#222", font_size="16px", text_anchor="start")
+    # Each sign: its label, and an arrow to the line of the message it's about (line i is at y = 154 + 32 i).
+    for side, line, t in (("left", 1, "too good to be true"), ("left", 3, "hurry!"),
+                          ("right", 2, "asks you to log in"), ("right", 4, "b1ock: a 1, not an L")):
+        y = 154 + line * 32
+        if side == "left":
+            p.text(300, y + 6, t, "name", fill=RED, text_anchor="end")
+            p.arrow(306, y, 366, y, RED, width=3)
+        else:
+            p.text(700, y + 6, t, "name", fill=RED, text_anchor="start")
+            p.arrow(694, y, 634, y, RED, width=3)
+    p.notes(460, ["Don't click, and don't reply. Tell a grown-up. Check in the app itself, never from the link."])
+    return p
+
+
+def red_blue():
+    p = Pic("Red team, blue team: build it, break it, fix it", 470)
+    p.person(150, 110, "blue team", BLUE, "builds the vault")
+    p.add('<rect x="410" y="110" width="180" height="140" rx="12" fill="#495057"/>')
+    p.add('<circle cx="500" cy="180" r="38" fill="#868e96" stroke="#dee2e6" stroke-width="4"/>')
+    p.add('<rect x="496" y="146" width="8" height="34" fill="#dee2e6"/>')
+    p.text(500, 280, "the vault", "name")
+    p.text(500, 302, "guards a secret word")
+    p.person(850, 110, "red team", RED, "tries to break in")
+    p.arrow(215, 170, 400, 170, BLUE, width=4)
+    p.arrow(785, 170, 600, 170, RED, width=4)
+    p.add('<path d="M850,300 C850,400 150,400 150,300" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 6"/>')
+    p.add('<polygon points="150,288 140,306 160,306" fill="#333"/>')
+    p.bubble(500, 388, "a report for every hole found", "#333")
+    p.notes(440, ["Then the blue team fixes the worst hole, and tests the fix. Or be a locksmith, and attack your own."])
+    return p
+
+
+def vuln_report():
+    p = Pic("A vulnerability report: one for every hole", 470)
+    rows = [("Vault", "Ada and Sam's safe"), ("What's wrong", "The safe has no lockout"),
+            ("How we did it", "We tried all 16 codes: 3 minutes"), ("How bad", "High: anyone could do it"),
+            ("How to fix it", "Lock it for 30 s after 3 wrong codes")]
+    for i, (k, v) in enumerate(rows):
+        y = 90 + i * 56
+        p.add(f'<rect x="150" y="{y}" width="200" height="56" fill="#e7f5ff" stroke="#adb5bd"/>')
+        p.add(f'<rect x="350" y="{y}" width="500" height="56" fill="#fff" stroke="#adb5bd"/>')
+        p.text(250, y + 34, k, "name")
+        p.text(370, y + 34, v, "sub", font_size="17px", fill="#222", text_anchor="start")
+    p.text(500, 410, "on the board: CCC-2026-001", "msg", font_size="20px", fill=RED)
+    p.notes(450, ["Exact enough that the owners can do it too, and fix it. Real ones get a CVE number on a public list."])
+    return p
+
+
+def defence_in_depth():
+    p = Pic("Defence in depth: if one layer's beaten, the next still stands", 430)
+    layers = [(380, 300, "#e7f5ff", "#74c0fc", "the door: a card"), (290, 210, "#f3f0ff", "#b197fc", "the safe: a code"),
+              (200, 120, "#fff4e6", "#ffa94d", "the alarm: a PIR")]
+    for w, h, fill, edge, label in layers:
+        p.add(f'<rect x="{500 - w}" y="{220 - h / 2}" width="{w * 2}" height="{h}" rx="20" fill="{fill}" stroke="{edge}" stroke-width="3"/>')
+        p.text(500, 220 - h / 2 + 28, label, "name")
+    p.text(500, 236, "the secret", "big")
+    p.notes(400, ["Real banks have all three. A burglar who gets past one still has to beat the next, and the log sees them all."])
+    return p
+
 
 PICTURES = {
     "radio_groups": (BLOCKS, radio_groups),
@@ -432,6 +746,9 @@ PICTURES = {
     "read_the_code": (BLOCKS, read_the_code),
     "treasure_hunt": (BLOCKS, treasure_hunt),
     "rubber_duck": (BLOCKS, rubber_duck),
+    "data_log": (BLOCKS, data_log),
+    "tune_as_text": (BLOCKS, tune_as_text),
+    "choose_story": (BLOCKS, choose_story),
     "echo": (HACKERS, echo),
     "record_replay": (HACKERS, record_replay),
     "replay_attack": (HACKERS, replay_attack),
@@ -439,6 +756,22 @@ PICTURES = {
     "alice_bob_eve": (HACKERS, alice_bob_eve),
     "end_to_end": (HACKERS, end_to_end),
     "paint": (HACKERS, paint),
+    "screen_button": (HACKERS, screen_button),
+    "circuit_or_code": (HACKERS, circuit_or_code),
+    "binary_count": (HACKERS, binary_count),
+    "screen_dashboard": (HACKERS, screen_dashboard),
+    "screen_etch": (HACKERS, screen_etch),
+    "screen_house": (HACKERS, screen_house),
+    "game_of_life": (HACKERS, game_of_life),
+    "brute_force": (HACKERS, brute_force),
+    "lock_pins": (HACKERS, lock_pins),
+    "audit_log": (HACKERS, audit_log),
+    "log_alarm": (HACKERS, log_alarm),
+    "fool_sensors": (HACKERS, fool_sensors),
+    "phishing": (HACKERS, phishing),
+    "red_blue": (HACKERS, red_blue),
+    "vuln_report": (HACKERS, vuln_report),
+    "defence_in_depth": (HACKERS, defence_in_depth),
     "sense_think_act": (ROBOTICS, sense_think_act),
 }
 

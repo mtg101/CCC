@@ -6,8 +6,8 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 
 ## How every class works
 1. **Start here:** build this week's first circuit and type its code as soon as you sit down. It's on this week's page.
-2. **Work down the page:** each step builds on the last. Easier things are at the top.
-3. **Change it:** when it works, change the *code* to make it do something different. Then try the challenges: there are more than anyone can finish, getting harder as you go down.
+2. **Today:** work through this week's Today list, in order. Each step opens its own page, and builds on the last.
+3. **Change it, then More:** when it works, change the *code* to make it do something different. Then try the week's More page: challenges, getting harder as you go down, and more than anyone can finish.
 4. **Try it in the simulator** on the left of MakeCode first, then **Download** to your micro:bit.
 
 ### Working in pairs

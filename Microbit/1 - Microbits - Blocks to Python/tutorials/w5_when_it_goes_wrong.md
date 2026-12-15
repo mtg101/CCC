@@ -2,6 +2,8 @@
 ## When it goes wrong
 Use your [talking magic 8-ball](w5_talking_8ball.md). Editor: https://python.microbit.org/
 
+![What you'll get: the serial panel under the simulator, after four shakes: four lines, each Shaken! Picked: and an answer. Your program telling you what it's doing.](../images/week_5/serial.png)
+
 In Blocks, lots of mistakes were impossible: a block only clicks in where it fits. Typing gives you many more ways to get it wrong, and that's normal. Real programmers spend a big part of their time **debugging**: finding out why the code doesn't do what they meant. There are two kinds of bug:
 - **It stops with an error.** Python can't run a line: a typo, a missing bracket, a name it doesn't know.
 - **It runs, but does the wrong thing.** No error at all, so Python can't help you. You have to find out what the code is *really* doing.
@@ -26,8 +28,6 @@ Last week, MakeCode's **debugger** let you run your code one line at a time and 
 
    Now the answer goes into a variable first, so you can both `print` it and say it.
 2. **In the simulator:** press **▶**, click **Show serial** under the micro:bit, then press the **▷** next to **shake** a few times. Each shake writes a line, like `Shaken! Picked: Maybe`.
-
-   ![The serial panel under the simulator, after four shakes: four lines, each Shaken! Picked: and an answer](../images/week_5/serial.png)
 
 3. **On a real micro:bit:** [send it](../week_5.md#send-it-to-your-microbit), keep the cable plugged in, and click **Show serial**. Shake it, and watch the lines arrive.
 

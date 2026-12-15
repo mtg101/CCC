@@ -36,7 +36,7 @@ const PAGE_SETUP = async (b64) => {
       vm.postIOData('keyboard', { key, isDown: true }); await wait(40);
       vm.postIOData('keyboard', { key, isDown: false }); await wait(ms);
     },
-    // Real click at Scratch stage coordinates (what a pupil does)
+    // Real click at Scratch stage coordinates (what a student does)
     clickAt: async (x, y, ms = 120) => {
       const m = { x: x + 240, y: 180 - y, canvasWidth: 480, canvasHeight: 360 };
       vm.postIOData('mouse', { ...m, isDown: true }); await wait(40);

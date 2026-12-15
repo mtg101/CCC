@@ -12,7 +12,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="60" y="80" width="240" height="150" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
 <text x="180" y="122" class="big" style="fill:#3b6fd8">Sense</text>
 <text x="180" y="156" class="sub" style="font-size:16px">what's around me?</text>
-<text x="180" y="182" class="sub" style="font-size:16px">sonar, lines, camera</text>
+<text x="180" y="182" class="sub" style="font-size:16px">laser, lines, camera</text>
 <rect x="78.0" y="250" width="204" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
 <text x="180" y="270" class="msg" style="fill:#3b6fd8">a wall, 8 cm ahead</text>
 <path d="M306,155 L360.0,155.0" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>

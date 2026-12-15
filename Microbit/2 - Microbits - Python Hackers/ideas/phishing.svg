@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="520" fill="#fff"/><text x="500.0" y="44" class="title">Spot the phish: the signs to look for</text>
+<rect x="330" y="80" width="340" height="330" rx="28" fill="#222"/>
+<rect x="345" y="110" width="310" height="270" rx="6" fill="#f1f3f5"/>
+<rect x="360" y="130" width="280" height="200" rx="14" fill="#fff" stroke="#ced4da" stroke-width="1.5"/>
+<text x="375" y="160" class="sub" style="fill:#222;font-size:16px;text-anchor:start">CONGRATULATIONS! You've</text>
+<text x="375" y="192" class="sub" style="fill:#222;font-size:16px;text-anchor:start">won 10,000 free gems!</text>
+<text x="375" y="224" class="sub" style="fill:#222;font-size:16px;text-anchor:start">Log in in the next 10</text>
+<text x="375" y="256" class="sub" style="fill:#222;font-size:16px;text-anchor:start">minutes to claim:</text>
+<text x="375" y="288" class="sub" style="fill:#222;font-size:16px;text-anchor:start">b1ockworld-gems.com</text>
+<text x="300" y="192" class="name" style="fill:#d93030;text-anchor:end">too good to be true</text>
+<path d="M306,186 L352.0,186.0" fill="none" stroke="#d93030" stroke-width="3" stroke-linecap="round"/>
+<polygon points="366,186 351.6,193.0 351.6,179.0" fill="#d93030"/>
+<text x="300" y="256" class="name" style="fill:#d93030;text-anchor:end">hurry!</text>
+<path d="M306,250 L352.0,250.0" fill="none" stroke="#d93030" stroke-width="3" stroke-linecap="round"/>
+<polygon points="366,250 351.6,257.0 351.6,243.0" fill="#d93030"/>
+<text x="700" y="224" class="name" style="fill:#d93030;text-anchor:start">asks you to log in</text>
+<path d="M694,218 L648.0,218.0" fill="none" stroke="#d93030" stroke-width="3" stroke-linecap="round"/>
+<polygon points="634,218 648.4,211.0 648.4,225.0" fill="#d93030"/>
+<text x="700" y="288" class="name" style="fill:#d93030;text-anchor:start">b1ock: a 1, not an L</text>
+<path d="M694,282 L648.0,282.0" fill="none" stroke="#d93030" stroke-width="3" stroke-linecap="round"/>
+<polygon points="634,282 648.4,275.0 648.4,289.0" fill="#d93030"/>
+<text x="60" y="460" class="note">Don't click, and don't reply. Tell a grown-up. Check in the app itself, never from the link.</text></svg>

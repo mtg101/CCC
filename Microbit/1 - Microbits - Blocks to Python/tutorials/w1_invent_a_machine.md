@@ -2,6 +2,8 @@
 ## Invent a machine
 Join **three** things together with an **if**. One class invented this: cover the light sensor, then shout at it, and it rolls a dice. If you get a 6, it plays a tune! What will yours do? MakeCode: https://makecode.microbit.org/
 
+![A mood dice, one machine you could invent: each shake, an if picks a happy, sad or surprised face.](../images/week_1/mood_dice.gif)
+
 - Plan it first: "when ___ happens, and ___, then ___".
 - Some blocks to try: **if**, **light level**, **sound level**, **temperature**, **on shake**, **on logo pressed**, **pick random**, **play melody**.
 - Stuck for an idea?

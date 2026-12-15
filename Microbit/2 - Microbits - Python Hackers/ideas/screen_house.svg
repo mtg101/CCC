@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="340" fill="#fff"/><text x="500.0" y="44" class="title">Draw a picture: rectangles, lines and circles on the screen</text>
+<rect x="326.0" y="66" width="348" height="188" rx="8" fill="#1f4f9a"/>
+<rect x="340.0" y="80" width="320" height="160" fill="#05070c"/>
+<rect x="415" y="155" width="100" height="75" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
+<rect x="452" y="190" width="25" height="40" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
+<rect x="425" y="170" width="20" height="20" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
+<path d="M405,155 L465,110 L525,155" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
+<circle cx="602" cy="120" r="22" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
+<text x="60" y="320" class="note">One of the challenges: a house with draw_rectangle, a roof with draw_line, and a sun with draw_circle.</text></svg>

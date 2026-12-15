@@ -18,7 +18,7 @@ You can do all of this in the **simulator** first, with no strip at all. MakeCod
 | Item | Notes |
 |---|---|
 | A **micro:bit V2**, with its USB cable or battery pack | |
-| A piece of **NeoPixel light strip with 8 lights**, and a cable on its input end with **three wires**: yellow (DIN), red (5V) and black (GND) | The one we use at club is on the [shopping list](BOM.md). |
+| A piece of **NeoPixel light strip with 8 lights**, and a cable on its input end with **three wires** we use: yellow (DIN), red (5V) and black (GND) (some cables have a fourth, white one: leave it unclipped) | The one we use at club is on the [shopping list](BOM.md). |
 | **3 crocodile clip leads** | |
 
 ## Wiring it up

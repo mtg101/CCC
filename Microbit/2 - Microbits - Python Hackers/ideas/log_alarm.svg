@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="360" fill="#fff"/><text x="500.0" y="44" class="title">Was it a burglar, or the cat? Ask the log</text>
+<rect x="276.0" y="66" width="448" height="168" rx="8" fill="#1f4f9a"/>
+<rect x="290.0" y="80" width="420" height="140" fill="#05070c"/>
+<text x="304.0" y="114" class="msg" style="fill:#cfe8ff;text-anchor:start;font-size:19px">Last 3:</text>
+<text x="304.0" y="144" class="msg" style="fill:#cfe8ff;text-anchor:start;font-size:19px">23:58 ARMED by Ada</text>
+<text x="304.0" y="174" class="msg" style="fill:#cfe8ff;text-anchor:start;font-size:19px">2:14 ALARM: movement</text>
+<text x="304.0" y="204" class="msg" style="fill:#cfe8ff;text-anchor:start;font-size:19px">7:30 OFF by Ada</text>
+<text x="60" y="330" class="note">Movement, not the door, at 2:14 in the morning. What do you think happened?</text></svg>

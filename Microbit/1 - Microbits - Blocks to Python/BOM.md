@@ -4,7 +4,7 @@
 
 > **Ordered on 13 December 2026**, from Kitronik and The Pi Hut. This page is what we bought and why, for the next time we run the course.
 
-## Total cost
+## At a glance: what it costs
 **About £125, bought once, plus about £4 of fruit each time the course runs.**
 
 From nothing (a club with no micro:bits: 14 Go packs, not 3): about £323, plus the fruit.
@@ -18,16 +18,16 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 ## Click to buy
 **Ordered December 2026.** For running it again, or another club. The details are below.
 
-**[Kitronik](https://kitronik.co.uk/): £75.60** (postage free)
-- [ ] 3 × [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack) (we had 11: a club starting from nothing needs 14, £252)
-- [ ] 6 × [crocodile leads 2485, 150 mm, pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads)
+**[Kitronik](https://kitronik.co.uk/): £75.60 for micro:bits and crocodile leads** (postage free)
+- [ ] **micro:bits** (each with a USB cable and battery pack): 3 × [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack) (we had 11: a club starting from nothing needs 14, £252)
+- [ ] **Crocodile leads**, for the fruit piano and light strips: 6 × [crocodile leads 2485, 150 mm, pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads)
 
-**[The Pi Hut](https://thepihut.com/): £49.89** (with £3.99 postage)
-- [ ] 7 × [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812)
-- [ ] 3 × [Grove to male jumper cables, pack of 5](https://thepihut.com/collections/new-products-maker/products/grove-4-pin-male-jumper-to-grove-4-pin-conversion-cable-5-pcs-per-pack)
+**[The Pi Hut](https://thepihut.com/): £49.89 for light strips and their cables** (with £3.99 postage)
+- [ ] **Light strips** (cut into 8-light pieces): 7 × [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812)
+- [ ] **Cables for the light strips**, so crocodile clips can grip them: 3 × [Grove to male jumper cables, pack of 5](https://thepihut.com/collections/new-products-maker/products/grove-4-pin-male-jumper-to-grove-4-pin-conversion-cable-5-pcs-per-pack)
 
 **Total: £125.49**, bought once (from nothing: about £323). Plus, from a supermarket the day before Week 2 (about £4):
-- [ ] 7 × [bananas](https://www.tesco.com/groceries/en-GB/products/275280804) and 2 × [easy peelers, 600 g](https://www.tesco.com/shop/en-GB/products/316925730)
+- [ ] **Fruit for the fruit piano:** 7 × [bananas](https://www.tesco.com/groceries/en-GB/products/275280804) and 2 × [easy peelers, 600 g](https://www.tesco.com/shop/en-GB/products/316925730)
 
 ## Assumptions
 - **Agreed with the Club Manager:** we buy this kit before the course. The breadboard kit is [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/BOM.md)' own shopping list.

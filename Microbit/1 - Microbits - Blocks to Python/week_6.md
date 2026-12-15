@@ -34,10 +34,9 @@ while True:
 
 ### Today
 1. **[Build your detector](tutorials/w6_detector.md):** on the other micro:bit, step by step: the signal's strength, then warmer and colder, then smoothing, then a beep that gets higher as you get closer. Test it on your own beacon in the classroom.
-2. **The hunt:**
-   1. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. Change your detector's group to **their** number, and [send it](#send-it-to-your-microbit) again.
-   2. **Hide your beacon** while they hide theirs, then swap over and hunt. Stay with your partner the whole time.
-   3. Found it? Bring it back, and hide it somewhere harder.
+2. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. Change your detector's group to **their** number, and [send it](#send-it-to-your-microbit) again.
+3. **The hunt:** hide your beacon while they hide theirs, then swap over and hunt for theirs. Stay with your partner the whole time (the rules are below).
+4. **Found it?** Bring it back, and hide it somewhere harder.
 
 **The rules:**
 - **Stay on our floor**, and **don't cross the bridge** over the entrance. Only go into the rooms an assistant says are ours.
@@ -45,12 +44,10 @@ while True:
 - Hide it where people can see it if they look: not inside bags, cupboards or anything that closes, and nowhere you have to climb.
 - Come back to the classroom when an assistant calls time.
 
-### Make it harder
+### More
 - **A quieter beacon:** add `power=1` to the beacon's `radio.config` (it goes from 0 to 7, normally 6). Now the signal's weaker, so you have to get closer.
 - **Two beacons** on the same group: which one are you getting closer to?
 - **Found it!** When the level gets to 9, the detector plays a tune and shows a happy face.
-
-### More
 - **[Challenges: more radio](tutorials/w6_challenges.md):** for while the other pair is hiding, after the hunt, or if you finish early. Which way is it? Signal bars, a secret word, warmer and colder out loud, a beacon that knows it's been found...
 - **[Tests that check your code for you](tutorials/w6_tests.md):** how real programmers stop old bugs coming back.
 

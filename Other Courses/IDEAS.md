@@ -9,7 +9,7 @@ Courses already being planned elsewhere:
 - **Intro Scratch Course** - the reusable intro course from [learnings](../Scratch%202026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
 - **micro:bits: Blocks to Python** - the intro: blocks, sensors, radio in pairs, a fruit piano and light strips on crocodile clips, then the move to Python, ending in MicroPython, see [micro:bits: Blocks to Python](../Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)
 - **micro:bits: Python Hackers** - real circuits on a breadboard, coded in Python, see [micro:bits: Python Hackers](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md)
-- **micro:bits: Python Robotics** - a placeholder: robot buggies on floor mats, waiting on the cost, see [micro:bits: Python Robotics](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)
+- **micro:bits: Python Robotics** - a sketch: robots (maybe drones) that move, sense and react, with an AI camera; kit still being chosen, see [micro:bits: Python Robotics](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)
 
 Concepts: bigger ideas with their own notes, not yet courses:
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md). Robots might be its first trial: see [Two ways to run it](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/course_sketch.md#two-ways-to-run-it) in the robotics sketch.
@@ -20,7 +20,7 @@ Concepts: bigger ideas with their own notes, not yet courses:
 From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list needs:
 - **Fast feedback** - something visibly working in the first 10 minutes of every class. No "keep following the instructions, you'll see later..."
 - **A goal and stretch goals** - a simple thing everyone can do, then more for those who find it too easy. Every class is a mixed-ability class, whatever it says on the label.
-- **Kids in charge of the code** - every class ends with "so what could you change?" and the answer should be about the code, not just the pictures.
+- **Students in charge of the code** - every class ends with "so what could you change?" and the answer should be about the code, not just the pictures.
 - **Works with a trickle of arrivals** - 30-second intro, not a 3-minute speech. Same class template every week.
 - **Doesn't need accounts or saving between weeks** - or if it does, we have checkpoints ready so nobody starts from scratch (lowercase).
 - **Works when the school WiFi doesn't** - or at least has a plan B.
@@ -376,7 +376,7 @@ For after the micro:bit courses: real electronics with a real microcontroller, c
 3. **Make noise** - buzzer tunes, a doorbell.
 4. **Sensors** - temperature, light, motion. Print readings, react to them.
 5. **Build a gadget** - a burglar alarm, a plant watering reminder, a night light.
-6. **Show and tell** - families test the gadgets at pick-up.
+6. **Show your family** - families test the gadgets at pick-up.
 
 **Stretch goals:** a Pico W that shows readings on your phone; an OLED screen; a weather station (hello, Gatchaman project list).
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="340" fill="#fff"/><text x="500.0" y="44" class="title">An Etch-a-Sketch: the buttons move the pen, and it leaves a line</text>
+<rect x="326.0" y="66" width="348" height="188" rx="8" fill="#1f4f9a"/>
+<rect x="340.0" y="80" width="320" height="160" fill="#05070c"/>
+<path d="M390,205 L390,130 L490,130 L490,180 L565,180 L565,110 L615,110" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
+<circle cx="615" cy="110" r="4.0" fill="#ffd43b"/>
+<text x="60" y="320" class="note">x goes across, 0 to 127. y goes down, 0 at the top to 63 at the bottom.</text></svg>

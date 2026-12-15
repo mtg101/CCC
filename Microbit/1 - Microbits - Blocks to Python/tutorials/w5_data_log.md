@@ -2,6 +2,8 @@
 ## Log data like a scientist
 `print` only works while the cable is plugged in. A micro:bit V2 can also keep a **log**: a table of readings it writes down on its own, on battery, with no laptop. Scientists do this with weather stations and space probes. Editor: https://python.microbit.org/
 
+![The micro:bit on its battery pack writes a row every 10 seconds: the time, the temperature and the light level. Plug it in, and the table is on the MICROBIT drive.](../ideas/data_log.png)
+
 This one writes down the temperature and the light level every 10 seconds:
 
 ```python
