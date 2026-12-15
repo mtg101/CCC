@@ -23,6 +23,7 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 - `Other Courses/`: ideas, not yet courses.
   - `IDEAS.md`: ideas for future courses, split into Kuro's own ideas and other suggestions.
   - `Science Ninja Team Gatchaman/`, `Butlerian Jihad/`: concept notes for group-project and offline/mesh-network sessions. `Butlerian Jihad/classes.md` has two drop-in classes for when the internet's down. They move up to the top level if they become real courses.
+  - `Vibe Coding and Proper Development/`: a course sketch (15 December 2026), grown from its idea in `IDEAS.md` (which stays as its bank of tips, examples and tools): a `README.md` and `course_sketch.md` (the six weeks: one shared class game vibe coded with AI, adults driving the AI and GitHub, branches, pull requests, tests, tickets, merge conflicts and publishing). Its to-dos are in PLAN. No handouts or short links until it's a real course.
 
 ## Conventions
 - **Safeguarding: at most 12 students in a class.** Plan kit for 12, plus 2 spares (an assistant's demo, and cover for one broken or taken home by accident).

@@ -95,10 +95,20 @@ To do (not before Blocks to Python is done). **Questions to answer first:**
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).
 
-- **[Vibe Coding and Proper Development](Other%20Courses/IDEAS.md#vibe-coding-and-proper-development):** one course now. Before planning it: the age limits (most AI tools and GitHub are 13+), safeguarding sign-off, and a timed dry run at home (all in the idea).
+- **Vibe Coding and Proper Development:** sketched (15 December 2026) in its [own folder](Other%20Courses/Vibe%20Coding%20and%20Proper%20Development/README.md); its to-dos are below.
 - **8-Bit Retro Coding:** pick one machine (Spectrum or C64) when it's planned.
 - **Concepts**, not yet courses: [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) (group projects for students the standard lessons don't grab) and [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md) (offline / mesh-network sessions).
 - **Butlerian Jihad classes:** two drop-in classes for when the internet's down and class is still on, in [classes.md](Other%20Courses/Butlerian%20Jihad/classes.md). Get ready before it happens: the kit box, printouts, the Club Manager's printed contacts and the school's OK, in its [Before it ever happens](Other%20Courses/Butlerian%20Jihad/classes.md#before-it-ever-happens) checklist.
+
+### Vibe Coding and Proper Development
+A [sketch](Other%20Courses/Vibe%20Coding%20and%20Proper%20Development/course_sketch.md), parked like the rest of Other Courses. Before it becomes a course:
+- [ ] **Age limits and accounts:** the sketch has adults driving the AI and GitHub in class, so students under 13 need no accounts. Is that enough? Is there a children's or education AI tool we could use instead?
+- [ ] **Safeguarding:** ask the Club Manager to sign off the sketch's [safeguarding notes](Other%20Courses/Vibe%20Coding%20and%20Proper%20Development/course_sketch.md#safeguarding-to-check-before-anythings-planned), including optional home use for 13+ with families' OK, and a game published on the real internet.
+- [ ] **Which AI tool,** and what an account for each assistant costs. Then a BOM.
+- [ ] **A timed dry run at home:** build the class game through the six weeks with that tool, timing each change. Most under two minutes, or the game's too big or the tool too slow.
+- [ ] **A GitHub organisation for the club,** with branch protection so only the teacher merges, and GitHub Pages.
+- [ ] **Enough assistants:** one per table (2 or 3 pairs) driving the AI.
+- [ ] **The videos:** short, carefully chosen clips of KTBT and WAISAD.
 
 ## All courses
 - **Kuro reviews every course Claude helped write, before it runs:** read each page as a student and as an assistant, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: micro:bit 1 (Blocks to Python: the shape of the classes is agreed, 13 December 2026, but the code and tutorials still need trying for real), micro:bit 2 (Python Hackers), and each new course as it's written.

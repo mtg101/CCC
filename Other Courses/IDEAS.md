@@ -15,6 +15,9 @@ Concepts: bigger ideas with their own notes, not yet courses:
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md). Robots might be its first trial: see [Two ways to run it](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/course_sketch.md#two-ways-to-run-it) in the robotics sketch.
 - **Butlerian Jihad** - off-grid mesh networks, see [CONCEPT](Butlerian%20Jihad/CONCEPT.md)
 
+Sketched as courses, in their own folders:
+- **Vibe Coding and Proper Development** - the six weeks sketched from the idea below, see [README](Vibe%20Coding%20and%20Proper%20Development/README.md)
+
 
 # Rules every course has to follow
 From [learnings.md](../Scratch%202026-11/learnings.md), any course on this list needs:
@@ -56,6 +59,8 @@ The ones I actually want to run.
 
 
 ## Vibe Coding and Proper Development
+> **Now sketched as a course:** [its own folder](Vibe%20Coding%20and%20Proper%20Development/README.md), with the six weeks in the [course sketch](Vibe%20Coding%20and%20Proper%20Development/course_sketch.md). This idea stays as the bank of tips, examples and tools the sketch links to.
+
 Everyone's talking about AI writing code. Let's show kids how to use it well, and more importantly, how to stay in charge of it. And when AI writes code fast, the things real developers do that aren't writing code (tests, source control, undoing mistakes, working on the same project as someone else without wrecking it) are what stop it breaking the thing that worked yesterday. So this one course is about both.
 
 The point isn't "type a wish, get a game". It's the same lesson as Scratch: **you are in control, the code is how you make the computer do what you want**. AI just means the code shows up faster, so the skill becomes knowing what to ask for, reading what comes back, and spotting when it's wrong.
@@ -107,6 +112,7 @@ Safeguarding sign-off needed before running this one.
   - **Be open about how it's made.** Almost all of it is AI: Claude wrote the code, a local AI invents and voices every character and writes what they say, and a local image AI draws their faces. Say so up front, and talk about it: what did the person do, and what did the AIs do? (Deciding what the game is, what makes it fun, and checking every change: the three amigos below.)
   - **Content warning: it's set in a bar.** Characters drink soju, get tipsy (their voices wobble), and talk about grown-up things like break-ups and quitting jobs. And because an AI writes the conversations live, nobody knows exactly what it'll say. So pick the video clips carefully, watch them all the way through first, and say up front that it's a bar, it's for grown-ups, and the AI wrote the words.
 - **[WAISAD: When All Is Said and Done](https://github.com/mtg101/WAISAD)**: you describe a journey ("the road winds down to a river") and a 3D world builds itself round the next corner.
+- **[Techno:bit](https://github.com/mtg101/Techno-bit)**: the tracker web page and micro:bit player our micro:bit course uses. It runs in a browser, so show it live rather than on video.
 
 The point isn't "look how clever"; it's "one person, no team, no budget: you could do this too".
 
