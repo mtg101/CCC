@@ -1,5 +1,5 @@
 # Testing on real micro:bits: micro:bits: Blocks to Python
-Back to the [course plan](README.md). What still has to be tried on a real micro:bit V2 before the course runs. Nothing here has been tried yet.
+Back to the [course plan](README.md). What still has to be tried on a real micro:bit V2 before the course runs. Nothing here has been tried yet. The kit was delivered by 15 December 2026, so sessions 1 and 2 can both be done now.
 
 **Only what a real micro:bit can show** is here: sensors, sound, radio, the light strip and crocodile clips, and the laptops sending code across. Code that only needs the editor (does it compile, flip to Blocks, give the answer the page says) is tested automatically instead: see [the end of this page](#checked-in-the-simulator-instead).
 
@@ -7,7 +7,7 @@ Back to the [course plan](README.md). What still has to be tried on a real micro
 
 Three sessions, by what's on the table:
 1. [At home: two micro:bits and a laptop](#session-1-at-home-two-microbits-and-a-laptop) (about 1½ hours). Can be done now.
-2. [At home, when the kit arrives: the strip, clips and fruit](#session-2-at-home-when-the-kit-arrives-the-strip-clips-and-fruit) (about 1 hour).
+2. [At home with the kit: the strip, clips and fruit](#session-2-at-home-with-the-kit-the-strip-clips-and-fruit) (about 1 hour). Can be done now.
 3. [At the club: our floor, for the treasure hunt](#session-3-at-the-club-our-floor-for-the-treasure-hunt) (about 30 minutes): which rooms, and the real signal levels.
 
 ## Session 1: at home, two micro:bits and a laptop
@@ -51,7 +51,7 @@ The real levels have to be found on our floor ([session 3](#session-3-at-the-clu
 - [ ] **Tests** ([tutorial](tutorials/w6_tests.md)): with the `assert` lines, does `All tests passed` show in **Show serial**? With the `9` changed to `8`, does the micro:bit scroll an `AssertionError` with the failing test's line number? (Write down what it scrolls.)
 - [ ] **Not on a micro:bit:** watch the two Khan Academy videos the tests page links ([Unit testing](https://www.youtube.com/watch?v=3OmfTIf-SOU), [Debugging with test cases](https://www.youtube.com/watch?v=eNmRjbVIZ0s)): do they suit our students?
 
-## Session 2: at home, when the kit arrives: the strip, clips and fruit
+## Session 2: at home with the kit: the strip, clips and fruit
 **You need:** the same as session 1, plus **one** light strip (still whole), one Grove to male jumper cable, 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one.
 
 ### The strip, before cutting the other 6
@@ -85,8 +85,8 @@ Downloads on the school's laptops already work, and the handouts cover MakeCode'
 ## Checked in the simulator instead
 Code that only needs the editor is tested **automatically**, every week, by the [micro:bit code tests](../../TESTS.md#microbit-code-tests): every piece of Python on this course's pages (and an answer to each challenge) runs in the real MakeCode and python.microbit.org, headless, checking for red squiggles, that it flips to Blocks, and that it shows what the page says. So `range(4, -1, -1)`, the read-the-code answers, `2 ** 100`, the bug hunt's squiggles, the tests page's `AssertionError` and the rest need no micro:bit.
 
-Still to check once by hand in the editors (Claude can, headless), as they're about the editor's buttons, not the code:
-- **Week 3:** Enter after a `:` indents, and Backspace comes back out; the popup list after `basic.`.
-- **Week 4:** **set text list to array of** is in **Arrays**; Ctrl+H's **Replace all**; the debugger as [its page](tutorials/w4_debugger.md) describes it (the bug button, a red-dot breakpoint, the green restart arrows, **Step over**, **Variables** showing `x` and `roll`).
-- **Week 5:** the editor tour matches python.microbit.org (Reference, Ideas and API; the simulator's ▶ and sensor sliders; **Show serial**).
-- **Week 1:** all 14 MakeCode tutorials still open.
+The editors' own buttons were checked once, headless, on 15 December 2026, and all work as the pages say:
+- **Week 3:** Enter after a `:` pushes the next line in, and Backspace comes back out; typing `basic.` pops up the list (`show_number`, `show_leds`, `show_icon`...).
+- **Week 4:** **set text list to array of** and **get value at** are in **Arrays** (under **Advanced**); Ctrl+H opens find and replace, with **Replace all**; the debugger as [its page](tutorials/w4_debugger.md) describes it: the bug button under the simulator, a red dot left of a line number, the green restart arrows, **Step over**, **Step into**, **Continue**, and **Variables** showing `x` in the loop and `roll` in the dice.
+- **Week 5:** python.microbit.org has **Reference**, **Ideas** and **API** down the left, the simulator's ▶ and sensor sliders, **Show serial**, and a **Data log**.
+- **Week 1:** all 14 MakeCode tutorials open.

@@ -3,7 +3,7 @@ Kit the club already owns, and what each lot is for, plus what we borrow from th
 
 ## micro:bits: 11 (counted 12 December 2026)
 All **V2** (speaker, microphone and touch logo). Each one comes with its own **USB cable**, **battery pack** and **batteries**.
-- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more were ordered on 13 December 2026 (Blocks to Python's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)): update this count when they arrive.
+- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more were bought in December 2026 (Blocks to Python's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)), delivered by 15 December: count them and update this.
 - Every cable is a **data** cable, not charge-only (checked 13 December 2026).
 
 ## Raspberry Pi Pico kits: 10 (counted 12 December 2026)

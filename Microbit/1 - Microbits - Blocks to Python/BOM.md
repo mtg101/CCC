@@ -2,7 +2,7 @@
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-bom](https://mtg101.github.io/CCC/mb-btp-bom)** ([TV version](https://mtg101.github.io/CCC/mb-btp-bom/tv))
 
-> **Ordered on 13 December 2026**, from Kitronik and The Pi Hut. This page is what we bought and why, for the next time we run the course.
+> **Ordered on 13 December 2026, from Kitronik and The Pi Hut, and delivered by 15 December 2026.** This page is what we bought and why, for the next time we run the course.
 
 ## At a glance: what it costs
 **About £125, bought once, plus about £4 of fruit each time the course runs.**
@@ -16,7 +16,7 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 **How this fits with KIT.md:** KIT.md says what goes on the tables each week. This page is only what we still need to **buy**, with quantities and costs. Keep the two matching.
 
 ## Click to buy
-**Ordered December 2026.** For running it again, or another club. The details are below.
+**Bought December 2026.** For running it again, or another club. The details are below.
 
 **[Kitronik](https://kitronik.co.uk/): £75.60 for micro:bits and crocodile leads** (postage free)
 - [ ] **micro:bits** (each with a USB cable and battery pack): 3 × [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack) (we had 11: a club starting from nothing needs 14, £252)
@@ -62,5 +62,6 @@ Each pair shares one light strip piece and one set of fruit in Week 2 (a pair we
 **Fruit:** buy it the day before Week 2, so it's fresh and firm. Students mustn't eat it afterwards: it's had crocodile clips on it, and been handled by the whole class (and ask the Club Manager about allergies first). Take it home, or compost it.
 
 ## When it arrives
+Delivered by 15 December 2026: these are now on the to-do list in [PLAN.md](../../PLAN.md).
 - Test one strip before cutting all 7 (see [PLAN.md](../../PLAN.md)): which end is the **input** (the arrows on the strip point away from it), the Grove cable fits its plug, the wire colours (yellow data, red power, black GND), the crocodile clips grip the cable's pins, the cut marks show through the coating, and an 8-light piece runs from the micro:bit's own power at brightness 40 or less.
 - Update the micro:bit count in [CUPBOARD.md](../../CUPBOARD.md) (11 + 3 = 14), and add the strips, cables and crocodile leads.
