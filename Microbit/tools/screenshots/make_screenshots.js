@@ -634,6 +634,32 @@ function pySim(name, file, code, act, opts = {}) {
 }
 
 const PY_SHOTS = [
+  {
+    name: "btp5-datalog", out: [BTP, "images/week_5/data_log_sim.png"], editor: "python",
+    async run(ed) {
+      await ed.page.setViewportSize({ width: 1280, height: 1500 });
+      await ed.open();
+      await ed.setCode(`from microbit import *
+import log
+
+log.set_labels("temperature", "light", timestamp=log.SECONDS)
+
+while True:
+    log.add({"temperature": temperature(), "light": display.read_light_level()})
+    display.show(Image.YES)
+    sleep(10000)
+`);
+      await ed.startSimulator();
+      await sleep(43000); // 5 readings
+      const rows = ed.page.getByText("rows logged").first();
+      await rows.scrollIntoViewIfNeeded();
+      await rows.locator("xpath=ancestor::*[.//button][1]").locator("button").last().click();
+      await sleep(1500);
+      const head = await ed.page.getByText("Data log", { exact: true }).first().boundingBox();
+      const save = await ed.page.getByRole("button", { name: "Save log" }).first().boundingBox();
+      return grow({ x: head.x - 4, y: head.y - 4, width: save.x + save.width - head.x + 4, height: save.y + save.height - head.y + 4 }, 8);
+    },
+  },
   pySim("btp5-clocks", "images/week_5/clocks.gif", `from microbit import *
 
 display.show(Image.ALL_CLOCKS, loop=True, delay=100)
@@ -940,6 +966,39 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 `, async (mc) => { await sleep(500); await mc.press("A"); await sleep(4500); }, { gif: true }),
   simShot("btp4-stick", "images/week_4/stick_person.gif", SIM.stick, () => sleep(3000), { gif: 2400 }),
   simShot("btp4-edge", "images/week_4/edge_runner.gif", SIM.edge, () => sleep(2500), { gif: 2500 }),
+  // Week 2's fruit piano: touching pin 1, then pin 2 (each lights up orange while it's touched).
+  simShot("btp2-piano", "images/week_2/fruit_piano_sim.gif", `def on_pin_pressed_p1():
+    music.play_tone(262, music.beat(BeatFraction.WHOLE))
+input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)
+def on_pin_pressed_p2():
+    music.play_tone(330, music.beat(BeatFraction.WHOLE))
+input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
+`, async (mc) => {
+    for (const pin of [1, 2, 1, 2]) {
+      const t = mc.simFrames()[0].locator(".sim-pin-touch").nth(pin);
+      await t.dispatchEvent("pointerdown"); await sleep(700); await t.dispatchEvent("pointerup"); await sleep(500);
+    }
+  }, { gif: true }),
+  // Week 3's Guess the Python 3: the light-level dial appears on the simulator once the code uses light level.
+  simShot("btp3-light", "images/week_3/light_level.png", `def on_button_pressed_a():
+    if input.light_level() < 50:
+        basic.show_leds("""
+            . # # # .
+            # # . . .
+            # # . . .
+            # # . . .
+            . # # # .
+            """)
+    else:
+        basic.show_leds("""
+            # . # . #
+            . # # # .
+            # # # # #
+            . # # # .
+            # . # . #
+            """)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+`, async (mc) => { await mc.press("A"); await sleep(1200); }),
   {
     name: "btp4-8ball-blocks", out: [BTP, "images/week_4/8ball_blocks.png"],
     async run(mc) {

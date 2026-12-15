@@ -1,15 +1,15 @@
 # Week 3 · micro:bits: Blocks to Python
 ## Bug hunt
-Use the program you typed in [Type one yourself](w3_type_your_own.md).
+You'll break your code on purpose, and learn what the red squiggles mean. Use the Hello program you typed in [Type one yourself](w3_type_your_own.md), in [MakeCode](https://makecode.microbit.org/), in **Python**. (Not got it? Type that page's program first: it takes five minutes.)
 
-A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is called **debugging**, and it's a big part of programming.
+A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is called **debugging**.
 
-The editor spots some bugs for you: it puts a **red squiggly line** under the problem, like a spelling mistake. Hover your mouse over it to read what's wrong. The message can be confusing, but it tells you **where** to look, and that's the useful part. (Some bugs get no squiggle at all: the code runs, but does the wrong thing. You find those by testing.)
+The editor spots some bugs for you: it puts a **red squiggly line** under the problem, like a spelling mistake. Hover your mouse over it to read what's wrong. The message can be confusing, but it tells you **where** to look. (Some bugs get no squiggle at all: the code runs, but does the wrong thing. You find those by testing.)
 
 ![The dice's def line with its colon missing: a small red squiggle after the brackets, and hovering over it says: expecting ':'.](../images/week_3/squiggle.png)
 
 ### Make bugs on purpose
-So let's make some bugs on purpose, and learn what they look like. Break your code one way at a time. Read the red squiggle, then fix it before the next one:
+Break your code one way at a time. Read the red squiggle, then fix it before the next one (**Ctrl+Z** undoes your last change):
 - Delete the `:` at the end of a `def` line
 - Remove the spaces in front of `basic.show_icon(...)`
 - Change `Button.A` to `button.a`

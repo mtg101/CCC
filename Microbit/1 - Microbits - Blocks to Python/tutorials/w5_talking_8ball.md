@@ -1,10 +1,10 @@
 # Week 5 · micro:bits: Blocks to Python
 ## A talking magic 8-ball
-Your Week 4 magic 8-ball, but it says the answer out loud. Editor: https://python.microbit.org/
+Ask it a question, shake it, and it says an answer out loud (like Week 4's 8-ball, which only showed it). A new program: open https://python.microbit.org/, delete what's there, and type this in.
 
 ![The talking 8-ball in python.microbit.org's simulator: shaken, it shows a surprised face while it says the answer.](../images/week_5/8ball.png)
 
-`random.choice` picks one thing from a list. And look at the loop: it's the "keep checking" loop from [What's different from MakeCode](w5_whats_different.md), checking for a shake.
+`answers` is a **list**: lots of things in one variable, in square brackets. `random.choice` picks one of them. The loop keeps checking for a shake (more on that loop in [What's different from MakeCode](w5_whats_different.md)).
 
 ```python
 from microbit import *
@@ -22,7 +22,9 @@ while True:
     sleep(100)
 ```
 
-In the simulator, press **▶**, then the **▷** next to **shake** under the micro:bit. The speech is quiet and robotic: hold the real micro:bit near your ear.
+**Test it:** in the simulator, press **▶**, then the **▷** next to **shake** under the micro:bit. You should see a surprised face and hear an answer. Then [send it to your micro:bit](../week_5.md#send-it-to-your-microbit) and shake that. The speech is quiet and robotic: hold the micro:bit near your ear.
+
+A message scrolls across the lights instead? That's an error: see [When it goes wrong](w5_when_it_goes_wrong.md), next.
 
 ### Change it
 - Your own answers (20 of them!).

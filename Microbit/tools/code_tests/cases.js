@@ -294,12 +294,24 @@ def on_button_pressed_b():
     basic.show_number(len(games))
 input.on_button_pressed(Button.B, on_button_pressed_b)
 `, run: { actions: ["B"], expect: ["3"] } },
+  { name: "Week 3 challenge 7: Week 2's radio in Python (radio.set_group)", editor: "makecode", code: () =>
+`radio.set_group(7)
+def on_button_pressed_a():
+    radio.send_number(1)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+def on_received_number(receivedNumber):
+    if receivedNumber == 1:
+        music.play_tone(523, 200)
+        basic.show_string(".")
+radio.on_received_number(on_received_number)
+` },
   { name: "Week 4 challenge 3: pictures at your speed (global speed)", editor: "makecode", code: () =>
 `speed = 500
 pictures = [IconNames.HEART, IconNames.SMALL_HEART]
 def on_button_pressed_a():
     global speed
-    speed = speed - 100
+    if speed > 100:
+        speed = speed - 100
 input.on_button_pressed(Button.A, on_button_pressed_a)
 def on_button_pressed_b():
     global speed
@@ -419,7 +431,7 @@ while True:
       "    if button_b.was_pressed() and temperature() < 18:\n        speech.say(\"brr\")\n    sleep(100)\n",
     run: { actions: ["A"], wait: 3000, expect: (l) => l.some((x) => /^say: It is -?\d+ degrees$/.test(x)) || `got ${JSON.stringify(l)}` } },
   { name: "Week 5 challenge 2: a tilt theremin", editor: "micropython", uses: ["tutorials/w5_challenges.md#2"],
-    code: (b) => MP + b["tutorials/w5_challenges.md#2"].replace("while True:\n", "while True:\n    if button_b.was_pressed():\n        music.stop()\n        sleep(1000)\n    display.show(accelerometer.get_y() // 300)\n") },
+    code: (b) => MP + b["tutorials/w5_challenges.md#2"].replace("while True:\n", "playing = True\nwhile True:\n    if button_b.was_pressed():\n        playing = not playing\n    display.show(accelerometer.get_y() // 300)\n    if playing:\n    ") },
   { name: "Week 5 challenge 3: a counting robot", editor: "micropython", code: () => MP +
 `import speech
 count = 0

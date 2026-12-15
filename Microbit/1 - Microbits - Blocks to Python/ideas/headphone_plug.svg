@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="400" fill="#fff"/><text x="500.0" y="44" class="title">Sound on crocodile clips: where they go on the plug</text>
+<rect x="60" y="176" width="150" height="28" rx="10" fill="#343a40"/>
+<rect x="200" y="160" width="130" height="60" rx="8" fill="#495057"/>
+<rect x="330" y="172" width="230" height="36" fill="#ced4da" stroke="#868e96" stroke-width="2"/>
+<rect x="560" y="172" width="10" height="36" fill="#111"/>
+<rect x="570" y="172" width="60" height="36" fill="#ced4da" stroke="#868e96" stroke-width="2"/>
+<rect x="630" y="172" width="10" height="36" fill="#111"/>
+<path d="M640,172 L690,172 Q722,190 690,208 L640,208 Z" fill="#ced4da" stroke="#868e96" stroke-width="2"/>
+<path d="M680,80 C680,120 680,140 680,168" fill="none" stroke="#d93030" stroke-width="5"/>
+<path d="M420,80 C420,120 420,140 420,168" fill="none" stroke="#222" stroke-width="5"/>
+<text x="680" y="70" class="name" style="fill:#d93030">from pin 0</text>
+<text x="420" y="70" class="name">from GND</text>
+<text x="690" y="250" class="sub">the tip</text>
+<text x="445" y="250" class="sub">the long part nearest the cable</text>
+<text x="600" y="284" class="sub">black rings split the metal into parts</text>
+<text x="130" y="240" class="sub">cable</text>
+<text x="60" y="330" class="note">Very quiet? Move the GND clip to the next part along, towards the tip</text>
+<text x="60" y="356" class="note">(headphones with a microphone have one more part).</text></svg>

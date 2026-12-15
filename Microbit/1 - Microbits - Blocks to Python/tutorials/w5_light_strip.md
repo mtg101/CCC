@@ -1,14 +1,14 @@
 # Week 5 · micro:bits: Blocks to Python
 ## The light strip, in Python
-There's one strip between two today: share it with the person next to you, and take turns. Editor: https://python.microbit.org/
+Make a strip of 8 coloured lights flash red and blue, then your own patterns. A new program, in https://python.microbit.org/. There's one strip between two: share it with the person next to you, and take turns.
 
 ### Clip it on
-The same way as in Week 2: **pin 0** to **yellow**, **3V** to **red**, **GND** to **black** (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).
+Three crocodile clips: the micro:bit's **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).
 
 ![Wiring diagram: crocodile clips from the micro:bit's pin 0 to the strip cable's yellow wire, 3V to red, and GND to black. A white wire, if there is one, isn't used.](../diagrams/xmas_microbit_power.png)
 
 ### Code it
-In MicroPython, each light is a list item holding (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.
+Delete what's in the editor and type this in. `np` is the strip: light 0 is `np[0]`, and each light holds three numbers, (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.
 
 ```python
 from microbit import *
@@ -28,7 +28,9 @@ while True:
     sleep(500)
 ```
 
-`fill` is **your own function**: you made up its name and what it does, and now you can use it as many times as you like.
+`fill` is **your own function**: a few lines with a name you made up (after `def`), that run whenever you use the name. Here it's used twice.
+
+[Send it to your micro:bit](../week_5.md#send-it-to-your-microbit), with the strip clipped on. It should flash red, then blue. Nothing lights? Check each clip is on the right wire and gripping the metal.
 
 ### Change it
 - Write a function `chase(colour)` that lights one light at a time along the strip.

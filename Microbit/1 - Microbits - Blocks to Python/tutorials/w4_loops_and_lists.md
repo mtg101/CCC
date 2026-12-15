@@ -7,7 +7,7 @@ Both of you in **Python** now: one types, the other checks every line, then swap
 Python really wins when you do the same thing lots of times. A **loop** does it for you.
 
 ### A loop
-Start a **New Project** in Python and type this:
+Start a **New Project** and switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Type this:
 
 ```python
 for x in range(5):
@@ -15,12 +15,12 @@ for x in range(5):
     basic.pause(200)
 ```
 
-**What it means:** `range(5)` is the numbers 0, 1, 2, 3, 4 (five numbers, starting at 0 again!). The loop runs the pushed-in lines once for each, with `x` being that number. `led.plot(x, 2)` lights the LED `x` along and `2` down: so it lights the middle row, one LED at a time.
+**What it means:** `range(5)` is the numbers 0, 1, 2, 3, 4 (five numbers, starting at 0, like a list's). The loop runs the pushed-in lines once for each, with `x` being that number. `led.plot(x, 2)` lights the LED `x` along from the left and `2` down from the top (both count from 0): so it lights the middle row, one LED at a time, like the picture above.
 
 Flip to Blocks to see it.
 
 ### A loop through a list
-Now loop through a **list**: a tune as a list of notes (262 is middle C):
+A **list** holds lots of things, in order, under one name, in square brackets. Here's a tune as a list of notes (262 is middle C). Flip back to Python and type it underneath, then click **A** on the simulator to play it:
 
 ```python
 notes = [262, 294, 330, 349, 392, 440, 494, 523]

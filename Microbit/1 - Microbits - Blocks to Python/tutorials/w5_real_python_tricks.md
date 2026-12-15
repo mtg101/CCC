@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Things only real Python can do
-MakeCode can't do any of these. Each is a line or two: try them in a new file, one at a time (keep `from microbit import *` at the top). Editor: https://python.microbit.org/
+Five short tricks MakeCode can't do. Try them one at a time: open https://python.microbit.org/, delete everything except `from microbit import *` at the top, put the trick under it, and press **▶** on the simulator.
 
 ![The first trick in the simulator: a clock hand going round and round on the micro:bit's lights.](../images/week_5/clocks.gif)
 
@@ -21,10 +21,10 @@ ghost = Image("09990:90909:99999:99999:90909")
 display.show(ghost)
 ```
 
-Draw your own. Make one that fades, with 9s, 5s and 1s. Then put two pictures in a list and animate them: `display.show([ghost, ghost2], delay=300, loop=True)`.
+Draw your own. Make one that fades, with 9s, 5s and 1s. Then make a second picture, `ghost2`, and put the two in a list to animate them: `display.show([ghost, ghost2], delay=300, loop=True)`.
 
 ### Enormous numbers
-`**` means "to the power of", so `2 ** 100` is 2 times itself 100 times.
+`**` means "to the power of", so `2 ** 100` is 100 twos multiplied together.
 
 ```python
 display.scroll(2 ** 100)
@@ -45,7 +45,7 @@ speech.say(word.upper())
 Make it say your name backwards. What does `"racecar"` give backwards?
 
 ### Stretch: a dictionary
-A list you look things up in by name, not by number. MakeCode's Python can't do these:
+A list you look things up in by name, not by number:
 
 ```python
 import speech
@@ -53,7 +53,7 @@ sounds = {"cat": "meow", "dog": "woof", "cow": "moo"}
 speech.say(sounds["dog"])
 ```
 
-Add more animals. Then: button A says a random one (`import random`; `name = random.choice(list(sounds))` picks an animal, then say `sounds[name]`).
+Add more animals. Then: button A says a random one. `name = random.choice(list(sounds))` picks an animal (with `import random`), then say `sounds[name]`. To check for button A, use a loop like [What's different from MakeCode](w5_whats_different.md)'s.
 
 ---
 

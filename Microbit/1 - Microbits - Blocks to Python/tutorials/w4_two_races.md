@@ -1,11 +1,11 @@
 # Week 4 · micro:bits: Blocks to Python
 ## Two races
-**Swap** who does Blocks and who does Python from the [8-ball](w4_magic_8ball.md). Time yourselves if you like. MakeCode: https://makecode.microbit.org/
+Two quick jobs, in pairs: one of you in **Blocks**, the other in **Python**, each on your own laptop. Did the [8-ball](w4_magic_8ball.md) first? **Swap** who does which. Time yourselves if you like. MakeCode: https://makecode.microbit.org/
 
 ![Race 1's program in the simulator: press A, and a heart, a small heart, a smiley, a surprised face, a diamond and a small diamond show one after another.](../images/week_4/races.gif)
 
 ### Race 1: make everything twice as fast
-1. The **Python** partner: start a **New Project**, switch to **Python**, and **copy** this in (copying is fine for this one): pictures one after another, with lots of **pause**s.
+1. The **Python** partner: start a **New Project**, switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**), and **copy** this in (copying is fine for this one): pictures one after another, with lots of **pause**s.
 
    ```python
    def on_button_pressed_a():
@@ -27,7 +27,7 @@
    input.on_button_pressed(Button.A, on_button_pressed_a)
    ```
 
-2. The **Blocks** partner does the same on their laptop, then flips it to **Blocks**. Now you both have the same program, one as Blocks and one as Python.
+2. The **Blocks** partner does the same on their laptop, then flips it to **Blocks**. Now you both have the same program, one as Blocks and one as Python. Click **A** on the simulator: the pictures play.
 3. **Race:** make every pause twice as quick (500 becomes 250).
    - **Blocks:** find every **pause** block and change it.
    - **Python:** press **Ctrl+H** (find and replace). Find `500`, replace with `250`, and click **Replace all** (the last button on the replace line).
@@ -39,7 +39,7 @@ Now look at the whole program in **Blocks**, then **Python**. Which one fits on 
 ### Race 2: the 7 times table
 Show 7, 14, 21... all the way to 84 (7 × 12), one after another, when you press A. **Swap** again.
 - **Blocks:** you could use 12 **show number** blocks, or find a loop that does it.
-- **Python:**
+- **Python:** type this in a **New Project**:
 
 ```python
 def on_button_pressed_a():

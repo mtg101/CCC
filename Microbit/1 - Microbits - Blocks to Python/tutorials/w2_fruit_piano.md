@@ -1,21 +1,28 @@
 # Week 2 · micro:bits: Blocks to Python
 ## A fruit piano
-Fruit conducts electricity, so it can be a button! For this you need a banana, two oranges (easy peelers) and three crocodile leads. MakeCode: https://makecode.microbit.org/
+Fruit conducts electricity (lets it flow through), so it can be a button! Make a piano that plays a note when you tap a piece of fruit. You need a micro:bit, a banana, two oranges (easy peelers) and three crocodile leads. Start a **New Project** in MakeCode: https://makecode.microbit.org/
 
 ![The fruit piano: crocodile clips from the micro:bit's pin 1 to a banana, pin 2 to an orange, and GND to an orange you hold in one hand](../diagrams/fruit_piano.png)
 
 ### Clip it on
-**Clipping onto fruit:** clip one end of the lead onto the micro:bit's pin, as usual. At the other end, squeeze the clip open and let it bite the fruit's **skin**: a fold of orange peel you've pinched up, or the banana's peel near its stalk. The teeth only need to dig into the skin. Don't push anything into the fruit. If a clip keeps slipping off, try a different spot.
+**Clipping onto fruit:** clip one end of the lead onto one of the micro:bit's big pins: the gold strips along its bottom edge, labelled **0**, **1**, **2**, **3V** and **GND**. At the other end, squeeze the clip open and let it bite the fruit's **skin**: a fold of orange peel you've pinched up, or the banana's peel near its stalk. The teeth only need to dig into the skin. Don't push anything into the fruit. If a clip keeps slipping off, try a different spot.
 
 1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
 2. Clip a lead from **pin 1** to the **banana**, and one from **pin 2** to the other orange.
 
 ### Code it
+**on pin P1 pressed** and **on logo pressed** are in **Input**, and **play tone** is in **Music**.
 - **on pin P1 pressed** → **play tone Middle C**
 - **on pin P2 pressed** → **play tone Middle E**
 - And for a third note: **on logo pressed** → **play tone Middle G**
 
-[Download it](../../connecting.md), then hold the GND orange and tap the banana or the other orange. Music!
+Try it in the simulator first: click the simulator's **P1** and **P2** pins, and its logo, to hear each note. A pin lights up orange while it's touched.
+
+![The fruit piano in the simulator: pin 1 lights up orange while it's clicked, then pin 2.](../images/week_2/fruit_piano_sim.gif)
+
+Then [download it](../../connecting.md), hold the GND orange and tap the banana or the other orange. Music!
+
+**Nothing plays?** Are you holding the GND orange? Are the clips on the right pins, and biting the skin? Did you download your latest code?
 
 ### Why does it work? You're part of the circuit!
 A tiny electric current goes from the pin into the banana, through your finger, up your arm, across your body, down your other arm, into the GND orange and back to the micro:bit. It's far too small to feel. Let go of the GND orange and the circuit is broken, so nothing plays. (The gold logo is different: it feels your finger without needing GND.)

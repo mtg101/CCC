@@ -10,6 +10,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
     micro:bits: Blocks to Python, ideas/:
         radio_groups     Week 2: micro:bits only hear their own radio group
         what_conducts    Week 2: testing what conducts with two crocodile clips
+        headphone_plug   Week 2: where the crocodile clips go on a speaker's or headphones' plug
         read_the_code    Week 4: read it, guess, run it, check
         treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
         rubber_duck      Week 6: explain your code out loud, and spot the bug
@@ -391,6 +392,31 @@ def what_conducts():
     return p
 
 
+def headphone_plug():
+    p = Pic("Sound on crocodile clips: where they go on the plug", 400)
+    # The plug, lying flat: the cable on the left, the tip on the right.
+    p.add('<rect x="60" y="176" width="150" height="28" rx="10" fill="#343a40"/>')          # cable
+    p.add('<rect x="200" y="160" width="130" height="60" rx="8" fill="#495057"/>')         # moulded handle
+    metal = "#ced4da"
+    p.add(f'<rect x="330" y="172" width="230" height="36" fill="{metal}" stroke="#868e96" stroke-width="2"/>')  # the long part: GND
+    p.add('<rect x="560" y="172" width="10" height="36" fill="#111"/>')                    # a black ring
+    p.add(f'<rect x="570" y="172" width="60" height="36" fill="{metal}" stroke="#868e96" stroke-width="2"/>')   # the next part along
+    p.add('<rect x="630" y="172" width="10" height="36" fill="#111"/>')                    # a black ring
+    p.add(f'<path d="M640,172 L690,172 Q722,190 690,208 L640,208 Z" fill="{metal}" stroke="#868e96" stroke-width="2"/>')  # the tip
+    # The two leads, from above.
+    p.add(f'<path d="M680,80 C680,120 680,140 680,168" fill="none" stroke="{RED}" stroke-width="5"/>')
+    p.add('<path d="M420,80 C420,120 420,140 420,168" fill="none" stroke="#222" stroke-width="5"/>')
+    p.text(680, 70, "from pin 0", "name", fill=RED)
+    p.text(420, 70, "from GND", "name")
+    p.text(690, 250, "the tip", "sub")
+    p.text(445, 250, "the long part nearest the cable", "sub")
+    p.text(600, 284, "black rings split the metal into parts", "sub")
+    p.text(130, 240, "cable", "sub")
+    p.notes(330, ["Very quiet? Move the GND clip to the next part along, towards the tip",
+                  "(headphones with a microphone have one more part)."])
+    return p
+
+
 def read_the_code():
     p = Pic("Read the code: guess before you run it", 330)
     steps = [("1. Read it", "line by line,", "together"), ("2. Guess", "write down what", "it will show"),
@@ -743,6 +769,7 @@ def defence_in_depth():
 PICTURES = {
     "radio_groups": (BLOCKS, radio_groups),
     "what_conducts": (BLOCKS, what_conducts),
+    "headphone_plug": (BLOCKS, headphone_plug),
     "read_the_code": (BLOCKS, read_the_code),
     "treasure_hunt": (BLOCKS, treasure_hunt),
     "rubber_duck": (BLOCKS, rubber_duck),

@@ -129,7 +129,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - In the 8-ball and the races, one partner does Blocks and one Python: make sure they **swap** for the races. From loops and lists on, both are in Python: one types, one checks.
   - Find and replace in MakeCode's Python is **Ctrl+H**.
   - The debugger: the **bug button** under the simulator, then click left of a line number for a red-dot breakpoint, then the debugger's green restart arrows above the code (the simulator's own restart is greyed out in debug mode), so the code runs again and stops there. It's the one place in the course students can pause code and look inside, so every pair should try it. (Week 5's editor has no debugger: there it's `print`.)
-- **Answers:** Read the code: 10; 0, 1, 2; fish; 10; 25. The debugger's two bugs: `randint(0, 5)` (should be 1 to 6), and button **B** where it should be **A**.
+- **Answers:** Read the code: 10; 0, 1, 2; fish; 10; 25. The debugger's two bugs: `randint(0, 5)` (should be 1 to 6), and button **B** where it should be **A**. Challenge 3 (pictures at your speed): without the `if speed > 100`, pressing A again and again takes the pause to 0 and below, and the pictures flash past.
 - **End:** "when would you still use Blocks?", table by table. There's no wrong answer: renaming a variable is one Blocks may win.
 
 ## Week 5: Real Python
@@ -144,7 +144,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - The strip flickers when there's sound: sound goes out of pin 0 too, so add `pin=None` (`music.play(music.NYAN, pin=None)`). `twinkle` needs `import random` at the top.
   - The data log: micro:bits left to log stay **in the classroom**.
   - The [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/) is under More: a reward once Today is done, not instead of it (students from Scratch 2026-11 used it in their Class 6). **Send to micro:bit** sends a song straight to a plugged-in micro:bit V2 in Chrome or Edge; if it won't connect, close the student's other tabs that use the micro:bit (only one page can use it at a time), or **Download .hex** and copy the file onto the MICROBIT drive. Do point out the player is only possible in real MicroPython: blocks can only play one sound at a time.
-- **Answers:** misspelling `answers` as `anwsers` in the talking 8-ball stops it on **line 11** (the `random.choice` line) with `NameError: name 'anwsers' isn't defined`.
+- **Answers:** misspelling `answers` as `anwsers` in the talking 8-ball stops it on **line 11** (the `random.choice` line) with `NameError: name 'anwsers' isn't defined`. The theremin's silence (challenge 2): `if button_b.was_pressed(): playing = not playing` at the top of the loop, then `if playing:` before the `music.pitch` line.
 
 ## Week 6: Radio Treasure Hunt (pairs)
 - **Set up:** two micro:bits per pair (a beacon and a detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. Agree which rooms are ours before class.
@@ -171,7 +171,7 @@ import radio
 import music
 
 radio.on()
-radio.config(group=7)   # the number of the beacon you're hunting
+radio.config(group=7)   # your beacon's number to test; the other pair's to hunt
 
 readings = []
 while True:

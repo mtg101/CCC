@@ -1,11 +1,11 @@
 # Week 4 · micro:bits: Blocks to Python
 ## A magic 8-ball, two ways
-Shake it, and it answers your question. One of you does **Blocks**, the other **Python**, each on your own laptop. Both give it **20** answers. MakeCode: https://makecode.microbit.org/
+Ask it a question, shake it, and it answers. In pairs: one of you makes it in **Blocks**, the other in **Python**, each on your own laptop, in a **New Project** in MakeCode: https://makecode.microbit.org/. Both give it **20** answers. Which of you finishes first?
 
 ![The magic 8-ball in Blocks: on shake, pick a random answer from a list and show it.](../images/week_4/8ball_blocks.png)
 
 ### The list's numbers
-In Python a list is in square brackets `[ ]`, with commas between the things. In Blocks, a list is called an **array**: it's the same thing. The numbers start at 0:
+A **list** holds lots of things, in order, under one name. In Python it's in square brackets `[ ]`, with commas between the things. In Blocks, a list is called an **array**: it's the same thing. Each thing has a number saying where it is, and the numbers start at 0:
 
 | | `"Yes"` | `"No"` | `"Maybe"` |
 |---|---|---|---|
@@ -16,11 +16,12 @@ So a list of 3 things is numbered 0 to 2, and a list of 20 is numbered 0 to 19. 
 ### Blocks
 1. In **Arrays**, drag **set text list to array of "a" "b" "c"** into **on start**. Rename `text list` to `answers` (click the name, **Rename variable**).
 2. Type your answers into the boxes. Click the **+** to add another box, until there are 20.
-3. **On shake** (in **Input**) → **show string**. Into it, drag **answers get value at 0** (in **Arrays**).
-4. Put **pick random 0 to 19** (in **Math**) where the 0 is. Why 19, not 20? (Look at the list's numbers above.)
+3. **On shake** (in **Input**) → **show string**. Into it, drag the **get value at 0** block (in **Arrays**), and make sure its first box says **answers**.
+4. Put **pick random 0 to 10** (in **Math**) where the 0 is, and change the 10 to 19. Why 19, not 20? (Look at the list's numbers above.)
+5. Test it: click **SHAKE** on the simulator. An answer scrolls past.
 
 ### Python
-Type this, then add answers until there are 20. You can carry on onto a new line after any comma:
+Switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Type this, then add answers until there are 20. You can carry on onto a new line after any comma:
 
 ```python
 answers = ["Yes", "No", "Maybe", "Ask again", "Definitely", "No way",

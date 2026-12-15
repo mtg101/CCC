@@ -1,8 +1,8 @@
 # Week 3 · micro:bits: Blocks to Python
 ## Read your first Python
-Use your dice from Start here, flipped to Python. Stuck on a name? The [cheat sheet](../cheatsheet.md) has blocks and Python side by side.
+You'll read the dice's Python line by line, then change it by typing. Use the dice from [Week 3's Start here](../week_3.md#start-here-week-1s-dice-flipped-to-python), in [MakeCode](https://makecode.microbit.org/), flipped to Python. Not got it? Start a **New Project**, switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**), and type the three lines below. Stuck on a name? The [cheat sheet](../cheatsheet.md) has blocks and Python side by side.
 
-So far you've coded by snapping blocks together. Most programmers don't use blocks: they **type** their code, as words and symbols, in a **programming language**. There are hundreds of languages. **Python** is one of the most popular in the world: it runs websites, science experiments, games and AI. MakeCode shows your program as blocks to make it easy to start, but it can show you exactly the same program as Python.
+So far you've coded by snapping blocks together. Most programmers **type** their code instead, in a **programming language**. **Python** is one of the most popular: it runs websites, science experiments, games and AI. MakeCode can show the same program as blocks or as Python.
 
 ![Flipping the switch: the dice's blocks turn into three lines of Python, then back into the same blocks.](../images/week_3/flip.gif)
 
@@ -26,11 +26,11 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 - **The order looks back to front.** In Blocks, **on shake** sits on top. In Python, the instructions come first, then the line that says when to run them.
 
 ### What's different about typing?
-The ideas are the ones you already know: things that happen when you press a button, loops, `if`, variables. Only the way you write them changes. But blocks only snap in where they fit, so they stop you making some mistakes. When you type, nothing stops you typing something wrong, and the computer reads every letter exactly as you typed it: spelling, capital letters, brackets and spaces all matter. You'll learn to find and fix those mistakes in the [bug hunt](w3_bug_hunt.md).
+The ideas are the ones you know from blocks: buttons, loops, `if`, variables. Only the way you write them changes. Blocks only snap in where they fit, so they stop some mistakes. When you type, nothing stops you, and the computer reads every letter exactly as you typed it: spelling, capital letters, brackets and spaces all matter. You'll learn to find and fix those mistakes in the [bug hunt](w3_bug_hunt.md).
 
 ### Change it, by typing
-- Change `6` to `20`, then flip back to **Blocks**. What happened to the blocks?
-- Change `SHAKE` to `LOGO_UP` (delete `SHAKE`, then type a dot after `Gesture` to see the choices). How do you roll the dice now?
+- Change `6` to `20`. Click **SHAKE** on the simulator a few times to test it. Then flip back to **Blocks**: what happened to the blocks?
+- Change `SHAKE` to `LOGO_UP` (delete `SHAKE`, then type a dot after `Gesture` to see the choices). How do you roll the dice now? (In the simulator, tilt it with your mouse: move the pointer down to the gold pins along the micro:bit's bottom edge.)
 
 ---
 

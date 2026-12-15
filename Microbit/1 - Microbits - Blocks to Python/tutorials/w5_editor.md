@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Find your way round the editor
-No blocks, but plenty of help. Open https://python.microbit.org/ and have a look round:
+Nothing to make yet: a quick tour of the editor you use for the rest of the course. No blocks, but plenty of help. Open https://python.microbit.org/ and have a look round:
 
 ![The python.microbit.org editor, with its parts numbered: 1 Reference and 2 API on the left, 3 your code in the middle, 4 the simulator and its ▶ button top right, 5 the sensors under it, and 6 the Send to micro:bit button at the bottom](../images/week_5/editor.png)
 
@@ -14,10 +14,10 @@ No blocks, but plenty of help. Open https://python.microbit.org/ and have a look
 
   ![Typing display. makes a list pop up of everything display can do](../images/week_5/dot_popup.gif)
 
-- **Red squiggles** mean a bug, just like in Week 3: hover over it to read what's wrong.
+- **Red squiggles** under your code mean a bug (like MakeCode's in Week 3): hover over one to read what's wrong.
 
 ### Explore it
-Find three things in **API** you didn't know the micro:bit could do, and try one.
+Find three things in **API** you didn't know the micro:bit could do. Try one: type it into your code, then press **▶** on the simulator.
 
 ---
 

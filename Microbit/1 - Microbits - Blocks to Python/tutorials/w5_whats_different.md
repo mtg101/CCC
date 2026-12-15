@@ -1,6 +1,8 @@
 # Week 5 · micro:bits: Blocks to Python
 ## What's different from MakeCode
-The Python in Weeks 3 and 4 was **MakeCode's** Python, made to match its blocks. Today's is **MicroPython**, which is much closer to the Python people use on laptops. The shape is the same: indents, `if`, `for`, variables, lists and `def`. Three things are different. Editor: https://python.microbit.org/
+You'll make a button program in MicroPython: press A, and a heart shows. Editor: https://python.microbit.org/
+
+The Python in Weeks 3 and 4 was **MakeCode's** Python, made to match its blocks. Today's is **MicroPython**, which is much closer to the Python people use on laptops. The shape is the same: indents (lines pushed in), `if`, `for`, variables, lists and `def`. Three things are different.
 
 ![python.microbit.org's simulator: button A pressed, and the loop has shown a heart.](../images/week_5/button_heart.png)
 
@@ -8,7 +10,7 @@ The Python in Weeks 3 and 4 was **MakeCode's** Python, made to match its blocks.
 `from microbit import *` at the top gets you the micro:bit's screen, buttons and sensors. Extras need asking for too: `import speech`, `import music`, `import radio`, `import random`.
 
 ### 2. No "on button pressed": a loop that keeps checking
-In MakeCode, you wrote a `def`, then a line that said when to run it, and MakeCode watched the button for you. Here's Week 3's button program:
+In MakeCode, you wrote a `def`, then a line that said when to run it, and MakeCode watched the button for you. Here's a button program in MakeCode's Python (just read this one, don't type it):
 
 ```python
 def on_button_pressed_a():
@@ -16,7 +18,7 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.A, on_button_pressed_a)
 ```
 
-MicroPython has no "when this happens". Your program runs from top to bottom, and then it's finished. So to react to a button, you write a **loop** that keeps checking, many times a second. Here's the same program in MicroPython. Type it in:
+MicroPython has no "when this happens". Your program runs from top to bottom, and then it's finished. So to react to a button, you write a **loop** that keeps checking, many times a second. Here's the same program in MicroPython. Open https://python.microbit.org/, delete what's there, and type it in:
 
 ```python
 from microbit import *
@@ -31,10 +33,12 @@ while True:
 - **`button_a.was_pressed()`** asks "has A been pressed since I last asked?". If it has, the lines under the `if` run.
 - **`sleep(100)`** waits a tenth of a second, then the loop goes round and checks again.
 
+**Test it:** press **▶** on the simulator, then click its **A** button. A heart? It works. An error instead? Check the line it names for a typo, a missing `:` or a line not pushed in.
+
 **Try it:** add button B, with its own `if button_b.was_pressed():` inside the same loop, showing a different picture. Then shaking: `if accelerometer.was_gesture('shake'):`. Everything your program reacts to goes in the one loop, with an `if` for each.
 
 ### 3. Different names
-Every library names things its own way:
+MakeCode and MicroPython use different names for the same things:
 
 | MakeCode Python | MicroPython |
 |---|---|
