@@ -4,6 +4,8 @@ A Claude Code skill that builds catch-up checkpoint files for Raspberry Pi Found
 
 The original skill was made by Tom and his Claude. Thanks, Tom! It's been adapted and tested here for Catford Coding Club.
 
+**Licence:** Tom keeps the copyright. He hasn't given it a licence, but has told us informally that we can use it for our classes and that he's happy for others to use it too. So it's shared here with his permission, not under this repo's GPL (our changes included), until he picks a licence. See [Licence](../../../README.md#licence-open-source-and-copyleft) for what that means.
+
 ## Install
 
 1. Put this folder in your Claude Code skills folder:
