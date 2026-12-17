@@ -101,6 +101,7 @@ It can't check the real micro:bit (sensors, sound, radio range, the light strip)
 - **Every Monday at 6:30am** (UK time in winter). The editors are Microsoft's and the Micro:bit Educational Foundation's websites, so they can change without us pushing anything.
 - **When a push changes the course's pages** (any `.md` in `Microbit/1 - Microbits - Blocks to Python/`), the tests, or the workflow file. This catches a typo in a page's code.
 - **By hand, any time:** on the [Actions tab](https://github.com/mtg101/CCC/actions), pick **micro:bit code tests**, then **Run workflow**.
+- **Only one at a time:** a new push stops a run that's still going for an older one (it shows as cancelled, not failed), so only the latest commit gets a result.
 
 ## If it fails
 1. **Open the failed run** and read the `FAILED` list at the end: each line names the case and what went wrong (a squiggle's message, what the program showed and what was expected). If a case got stuck, a screenshot of the editor is kept under **Artifacts** (**stuck**).

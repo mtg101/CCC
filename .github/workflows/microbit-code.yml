@@ -15,6 +15,12 @@ on:
       - '.github/workflows/microbit-code.yml'
   workflow_dispatch:
 
+# A newer push stops a run still going for an older one: only the latest commit's result matters, and two runs
+# at once means twice the load on the editors' websites.
+concurrency:
+  group: microbit-code-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
