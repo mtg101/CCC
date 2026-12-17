@@ -23,7 +23,7 @@ Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (th
 - **Assistant's guide** (how each class runs, helping in class, downloading, before the course, a card for each week): [assistant_guide.md](assistant_guide.md)
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
-- Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £75 for a class of 12, bought December 2026** (plus a micro:bit each; what we bought: [PURCHASES.md](PURCHASES.md)), plus about £4 of fruit each time it runs
+- Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £96 for a class of 12, bought December 2026** (plus a micro:bit each; what we bought: [PURCHASES.md](PURCHASES.md)), plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 2 and 5, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/) (the light strip and the fruit piano), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
 - Pictures: each handout has one of what the week makes, and each tutorial starts with one, then its step pictures. Simulator pictures, editor screenshots and GIFs are in [images/](images/), made by [../tools/screenshots/](../tools/screenshots/make_screenshots.js) from the real editors; idea pictures (radio groups, what conducts, reading code, the treasure hunt, a rubber duck) are in [ideas/](ideas/), drawn by [../tools/draw_ideas.py](../tools/draw_ideas.py)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)

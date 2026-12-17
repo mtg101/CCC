@@ -1,16 +1,17 @@
 # What we bought: micro:bits: Blocks to Python
 
-The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived. For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
+The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
 
-## In total: £135.48
-Three orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
+## In total: £160.41
+Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
 
 | Shop | Ordered | Arrived | Cost |
 |---|---|---|---|
 | Kitronik | 13 December 2026 | by 15 December 2026 | £75.60 |
 | The Pi Hut | 13 December 2026 | by 15 December 2026 | £49.89 |
 | Amazon | December 2026 | by 17 December 2026 | £9.99 |
-| **Total** | | | **£135.48** |
+| DFRobot | 17 December 2026 | not yet | £24.93 (the club's share: see below) |
+| **Total** | | | **£160.41** |
 
 ## What was in each order
 **[Kitronik](https://kitronik.co.uk/): £75.60** (free postage)
@@ -34,5 +35,14 @@ Three orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bo
 |---|---|---|---|
 | [Jumper wires, 10 cm, mixed pack](https://www.amazon.co.uk/dp/B0BRMHXMPX) (male/male, male/female, female/female) | Weeks 2 and 5: 3 pushed into each strip's plug, for the crocodile clips to grip. The rest are spares for the club | 1 pack | £9.99 |
 
+**[DFRobot](https://www.dfrobot.com/): £24.93 for the club** (£26.94 paid in all, with £14.88 postage)
+
+| What | For | How many | Cost |
+|---|---|---|---|
+| [Strip clips: DFRobot FIT0865 3-pin LED strip connector cables, pack of 5](https://www.dfrobot.com/product-2470.html) | Weeks 2 and 5: to cut each strip into three 10-light pieces, so there's one per student. 14 needed, the rest spares | 5 packs (25 clips) for the club | £10.05 (£2.01 a pack) |
+| Postage | | | £14.88 |
+
+Kuro bought a sixth pack for himself in the same order (£2.01): it isn't counted here, and the club's share carries all the postage. They were out of stock at The Pi Hut, so ordering from DFRobot directly cost more in postage than the clips.
+
 ## What the club keeps afterwards
-Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.
+Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables, strip clips and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.

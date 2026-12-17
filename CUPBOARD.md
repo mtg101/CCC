@@ -8,7 +8,8 @@ All **V2** (speaker, microphone and touch logo). Each one comes with its own **U
 
 ## Light strips, leads and wires (bought December 2026, counted 17 December 2026)
 For [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md) (Weeks 2 and 5) and later courses. What they cost: [PURCHASES.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/PURCHASES.md).
-- **Light strips: 7** (M5Stack SK6812, 50 cm, 30 lights each), each with its converter (3-pin plug to a Grove plug). Kept whole: Blocks to Python uses them whole. Once we have strip clips, each is cut into three 10-light pieces.
+- **Light strips: 7** (M5Stack SK6812, 50 cm, 30 lights each), each with its converter (3-pin plug to a Grove plug). Kept whole until the strip clips arrive, then each is cut into three 10-light pieces (21 in all).
+- **Strip clips: 25 on order** (DFRobot FIT0865, 5 packs of 5, ordered 17 December 2026): 14 for cutting the strips, the rest spares.
 - **Crocodile leads: 60** (Kitronik 2485, 150 mm, 6 packs of 10).
 - **Jumper wires: 1 mixed pack** (10 cm, male/male, male/female and female/female): 21 male-to-male go in the strips' converters, the rest are spares.
 - **Grove to male jumper cables: 15** (3 packs of 5). They don't fit the strips (two plugs); kept for anything with a Grove socket.
