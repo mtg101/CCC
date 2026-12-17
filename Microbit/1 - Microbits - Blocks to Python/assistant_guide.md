@@ -78,7 +78,7 @@ Everyone should try their code in the **simulator** first. It's faster than down
 
 ## Before the course
 - **At most 12 students in a class** (safeguarding rules). The kit is planned for 12, plus 2 spare micro:bits (see [KIT.md](KIT.md)).
-- **Buy the light strips and crocodile clips** ([BOM.md](BOM.md)), and prepare the strip pieces (see [KIT.md](KIT.md#assistant-prep)).
+- **Buy the light strips and crocodile clips** ([BOM.md](BOM.md)), and prepare the strips (see [KIT.md](KIT.md#assistant-prep)).
 - **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that students don't need their own micro:bit (everything works in the simulator at home), and that there are no logins: students carry on at home with a Share link, scanned as a QR code or copied onto paper ([Keeping your projects](../saving.md)).
 - Click through every week's links on the club laptops. MakeCode sometimes renames or moves tutorials.
 - Brief the assistants: send them this guide and the student page.
@@ -100,7 +100,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 - **Ask:** for Invent a machine, "when ___ happens, and ___, then ___?" The page has ideas for anyone stuck.
 
 ## Week 2: Radio and Clips (pairs)
-- **Set up:** a radio group number on a sticky note for each pair. A bag per pair: a strip piece and 7 crocodile leads. Fruit: a banana and two easy peelers per pair, bought the day before (see [BOM.md](BOM.md)). A soft pencil (2B or darker) and paper. Optional: Kuro's speaker (with its aux lead: plug one end into the speaker, students clip onto the other) and a box of the club's wired headphones, with wipes.
+- **Set up:** a radio group number on a sticky note for each pair. A bag per pair: a light strip and 7 crocodile leads. Fruit: a banana and two easy peelers per pair, bought the day before (see [BOM.md](BOM.md)). A soft pencil (2B or darker) and paper. Optional: Kuro's speaker (with its aux lead: plug one end into the speaker, students clip onto the other) and a box of the club's wired headphones, with wipes.
 - **Today:** the radio Start here step, the fruit piano, the light strip (the [light strip guide](christmas_lights.md)'s Wiring it up, Step 1 and Step 2), then joining them together by radio.
 - **More:** More with clips (a human chain, what conducts, a speaker or headphones on clips), More with radio (Morse code, a guard alarm, a spy sensor, steering a light, a double pair).
 - **Watch for:**

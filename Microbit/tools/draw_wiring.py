@@ -5,7 +5,7 @@
 Each diagram goes in its own course's diagrams/ folder:
 
 micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
-    xmas_microbit_power     Light strip: 8 lights on crocodile clips, powered by the micro:bit (Weeks 3 and 6)
+    xmas_microbit_power     Light strip: 30 lights on crocodile clips, powered by the micro:bit (Weeks 2 and 5)
     fruit_piano             Week 2: the fruit piano: crocodile clips from pins 1, 2 and GND onto fruit
     strip_test              Testing a whole strip: its converter, and male-to-male jumpers in the Grove plug (device tests)
 
@@ -232,7 +232,8 @@ STRIP_DISTANCE = {
     "breakout": True,
     "sonar": SONAR,
     "strip": {"x": 78, "y": 1080, "leds": STRIP_LEDS,
-              "label": "A short piece of light strip (8 lights): the jumper wires in its converter pushed into the breadboard"},
+              "more": True,
+              "label": "A light strip: the jumper wires in its converter pushed into the breadboard"},
     "wires": [
         {"from": "P0", "to": "j5", "colour": "green", "clip": "none"},
         {"from": "f5", "to": "e5", "colour": "green", "clip": "none"},
@@ -262,16 +263,16 @@ STRIP_DISTANCE = {
 }
 
 
-# Tree lights: a piece of strip with 8 lights, its converter (3-pin to a Grove plug, in the strip's box), and male-to-male
+# Tree lights: a whole strip (30 lights; 6 drawn, then dots), its converter (3-pin to a Grove plug, in the strip's box), and male-to-male
 # jumper wires pushed into the converter's yellow, red and black holes, for the crocodile clips. Powered by the micro:bit itself, from its 3V pin: no breakout, no extra power supply.
 # Each wire's pin sits right under the micro:bit pin it's clipped to.
 XMAS_3V = {
-    "title": "Tree lights: 8 lights on crocodile clips",
+    "title": "Tree lights: a light strip on crocodile clips",
     "breadboard": False,
-    "strip": {"x": 190, "y": 900, "leds": STRIP_LEDS, "converter": {"gap": 160},
+    "strip": {"x": 190, "y": 900, "leds": 6, "converter": {"gap": 160},
               "cable": {"CABLE_DIN": ("DIN", "yellow", "0"), "CABLE_5V": ("5V", "red", "3V"),
                         "CABLE_GND": ("GND", "black", "GND")},
-              "label": "Light strip: 8 lights"},
+              "more": True, "label": "Light strip: 30 lights"},
     "wires": [
         {"from": "0", "to": "CABLE_DIN", "colour": "green", "clip": "both"},
         {"from": "3V", "to": "CABLE_5V", "colour": "red", "clip": "both"},
@@ -284,7 +285,7 @@ XMAS_3V = {
         ("red", "3V to the red one (5V). The lights run happily on 3 V, just a bit dimmer."),
         ("black", "GND to the black one (GND)."),
         (None, "No extra power: the micro:bit's USB cable or battery pack powers the lights too."),
-        (None, "8 lights, at brightness 40 or less."),
+        (None, "All 30 lights, at brightness 40 or less."),
         ("warn", "Check the converter's colours: yellow data, red power, black GND. The white one isn't used."),
     ],
 }
@@ -294,7 +295,7 @@ XMAS_3V = {
 STRIP_TEST = {
     "title": "Testing a strip: the converter and jumper wires",
     "breadboard": False,
-    "strip": {"x": 300, "y": 900, "leds": 5, "converter": {"gap": 210},
+    "strip": {"x": 300, "y": 900, "leds": 5, "converter": {"gap": 210}, "more": True,
               "cable": {"CABLE_DIN": ("data", "yellow", "0"), "CABLE_5V": ("power", "red", "3V"),
                         "CABLE_GND": ("GND", "black", "GND")},
               "label": "The light strip, still whole (30 lights)"},
@@ -1303,7 +1304,7 @@ def svg_strip(out, circuit):
         return
     y = st["y"]
     x = st["x"] + st.get("converter", {}).get("gap", 0)   # with a converter, the strip sits further along
-    length = 40 + st["leds"] * STRIP_PITCH
+    length = 40 + (st["leds"] + (1 if st.get("more") else 0)) * STRIP_PITCH   # "more": a ... for the lights not drawn
     out.append(f'<rect x="{x}" y="{y - 50}" width="{length}" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" '
                f'stroke-width="1.5"/>')
     if st.get("cable"):
@@ -1322,8 +1323,12 @@ def svg_strip(out, circuit):
         out.append(f'<rect x="{cx - 12}" y="{ly - 12}" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>')
         out.append(f'<circle cx="{cx}" cy="{ly}" r="7" fill="{lit}"/>')
         ax = cx + STRIP_PITCH / 2
-        if i < st["leds"] - 1:
+        if i < st["leds"] - 1 or st.get("more"):
             out.append(f'<polygon points="{ax - 5},{ly - 6} {ax + 5},{ly} {ax - 5},{ly + 6}" fill="#777"/>')
+    if st.get("more"):
+        mx = x + 40 + st["leds"] * STRIP_PITCH
+        for d in (-14, 0, 14):
+            out.append(f'<circle cx="{mx + d}" cy="{ly}" r="4" fill="#777"/>')
     out.append(label(x + length / 2, y + 76, st.get("label", "LED strip (NeoPixel / WS2812): the arrows point away from DIN")))
 
 

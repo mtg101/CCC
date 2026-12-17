@@ -33,10 +33,10 @@ Six programs to make on your own, in https://python.microbit.org/. They get hard
 
    ```python
    def how_many(level):
-       return level // 32
+       return level // 9
    ```
 
-   `return` hands an answer back: `how_many(100)` gives 3. Light that many lights in green, the rest off, in a `while True:`. Sing, clap and whisper at it. (Setting up the strip, and keeping its colour numbers at 40 or less: [the light strip, in Python](w5_light_strip.md).)
+   `return` hands an answer back: `how_many(100)` gives 11 (and the loudest, 255, gives 28). Light that many lights in green, the rest off, in a `while True:`. Sing, clap and whisper at it. (Setting up the strip, and keeping its colour numbers at 40 or less: [the light strip, in Python](w5_light_strip.md).)
 
 6. **A talking story where you choose:** the micro:bit tells a story, and at each turn says "Press A to open the door, or B to run away". Make at least three choices before the end. Can your neighbour reach the treasure? This function waits for a button, and hands back which one: use it at every choice. (Put `import speech` at the top.)
 

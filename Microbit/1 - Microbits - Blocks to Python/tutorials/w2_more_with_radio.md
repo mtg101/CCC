@@ -16,7 +16,7 @@ Put one micro:bit on your pencil case or water bottle. **On shake**, it sends "A
 One micro:bit sends its **light level** (or **temperature**) every second: **forever** → **radio send number** → **pause 1000**. Your partner's shows it with **show number**. Put the sender by the window, under the table, in your sleeve. Then make the strip brighter as the number goes up (use **map** in **Math** to keep the brightness **40 or less**).
 
 ### Steer a light
-Tilt one micro:bit left and right, and a single light moves along your partner's strip. Send **acceleration (mg) x** (in **Input**), and on the other side **map** it from -1023 to 1023 onto 0 to 7 (use **round** so it's a whole number). Then **clear** the strip, **set pixel color** at that number, and **show**.
+Tilt one micro:bit left and right, and a single light moves along your partner's strip. Send **acceleration (mg) x** (in **Input**), and on the other side **map** it from -1023 to 1023 onto 0 to 29 (use **round** so it's a whole number). Then **clear** the strip, **set pixel color** at that number, and **show**.
 
 The strip ideas need a light strip clipped on and set up: see the [light strip guide](../christmas_lights.md#wiring-it-up) (**Wiring it up** and **Step 1**).
 

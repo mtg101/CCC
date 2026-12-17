@@ -1,10 +1,17 @@
 # What's in the cupboard
 Kit the club already owns, and what each lot is for, plus what we borrow from the school. Check here before buying anything, and update it after a count. What each course still needs to buy is in that course's BOM (for example [micro:bits: Blocks to Python's](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)).
 
-## micro:bits: 11 (counted 12 December 2026)
+## micro:bits: 14 (counted 17 December 2026)
 All **V2** (speaker, microphone and touch logo). Each one comes with its own **USB cable**, **battery pack** and **batteries**.
-- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. So 3 more were bought in December 2026 (Blocks to Python's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)), delivered by 15 December: count them and update this.
+- A class of 12 (the most safeguarding allows) with one each, plus 2 spares (a demo, and cover for one broken or taken home), needs 14. We had 11 (counted 12 December 2026) and bought 3 more in December 2026 (see Blocks to Python's [PURCHASES.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/PURCHASES.md)).
 - Every cable is a **data** cable, not charge-only (checked 13 December 2026).
+
+## Light strips, leads and wires (bought December 2026, counted 17 December 2026)
+For [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md) (Weeks 2 and 5) and later courses. What they cost: [PURCHASES.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/PURCHASES.md).
+- **Light strips: 7** (M5Stack SK6812, 50 cm, 30 lights each), each with its converter (3-pin plug to a Grove plug). Kept whole: Blocks to Python uses them whole. Once we have strip clips, each is cut into three 10-light pieces.
+- **Crocodile leads: 60** (Kitronik 2485, 150 mm, 6 packs of 10).
+- **Jumper wires: 1 mixed pack** (10 cm, male/male, male/female and female/female): 21 male-to-male go in the strips' converters, the rest are spares.
+- **Grove to male jumper cables: 15** (3 packs of 5). They don't fit the strips (two plugs); kept for anything with a Grove socket.
 
 ## Raspberry Pi Pico kits: 10 (counted 12 December 2026)
 **Keep these kits whole.** Don't take parts out of them for the micro:bit courses: they're kept as complete kits in case we run a Pico course (see the [Pico Electronics idea](Other%20Courses/IDEAS.md#raspberry-pi-pico-electronics)). So the micro:bit BOMs don't count any of their parts.
@@ -29,7 +36,7 @@ Cheap ones. Still to check: how many, and how they plug in (a headphone jack or 
 Including Settlers of Catan. Still to list the rest.
 
 ## Still to check
-There's probably more in the cupboard: list it here as it turns up. Especially **crocodile clip leads**: Blocks to Python needs about 49, and buys 60 with spares (see its [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)).
+There's probably more in the cupboard: list it here as it turns up. Especially any older **crocodile clip leads**, on top of the 60 bought in December 2026.
 
 ## To buy for the club
 - **USB-C laptop chargers: 2 or 3.** The school's laptops charge in their trolley, which can't come to the tables, so a laptop that runs low in class has nowhere to plug in. We don't need one per student, just a couple per class. Before buying, check:

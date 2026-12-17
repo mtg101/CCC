@@ -30,7 +30,7 @@ Put the same code on both micro:bits and press A. Then send pictures, or numbers
 ### Today
 Each one opens in a new tab. Take turns: one builds, one tests.
 1. **[A fruit piano](tutorials/w2_fruit_piano.md):** fruit on crocodile clips becomes a piano, and you're part of the circuit.
-2. **A light strip:** clip on a strip of 8 colour-changing lights. In the [light strip guide](christmas_lights.md#wiring-it-up), do **Wiring it up**, then **Step 1** (the whole strip red) and **Step 2** (a rainbow chase). An assistant will show you the three clips. Keep the **brightness at 40 or less**.
+2. **A light strip:** clip on a strip of 30 colour-changing lights. In the [light strip guide](christmas_lights.md#wiring-it-up), do **Wiring it up**, then **Step 1** (the whole strip red) and **Step 2** (a rainbow chase). An assistant will show you the three clips. Keep the **brightness at 40 or less**.
 3. **Join them together:** use the radio to connect one partner's micro:bit to the other's lights or fruit.
    - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
    - **Lights that hear a message:** the strip flashes when a message arrives.

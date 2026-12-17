@@ -22,7 +22,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .end { text-anchor: end; }
 </style>
 <rect width="900" height="1244" fill="#fff"/>
-<text x="450.0" y="40" class="title">Tree lights: 8 lights on crocodile clips</text>
+<text x="450.0" y="40" class="title">Tree lights: a light strip on crocodile clips</text>
 <rect x="220.0" y="70" width="460" height="300" rx="14" fill="#1b1b1b"/>
 <polygon points="220.0,84 234.0,70 290.0,70 220.0,140" fill="#2bb5a0"/>
 <polygon points="300.0,70 340.0,70 300.0,110" fill="#2bb5a0"/>
@@ -129,7 +129,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="668.0" y="96" class="small end">micro:bit</text>
 <text x="232.0" y="258" class="small left">power: USB cable</text>
 <text x="232.0" y="274" class="small left">or battery pack</text>
-<rect x="350" y="850" width="536" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" stroke-width="1.5"/>
+<rect x="350" y="850" width="474" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" stroke-width="1.5"/>
 <rect x="150" y="876" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
 <path d="M194,900 C250,900 260,900 316,900" fill="none" stroke="#333" stroke-width="12" stroke-linecap="round"/>
 <rect x="314" y="884" width="36" height="32" rx="4" fill="#444" stroke="#222"/>
@@ -179,14 +179,10 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="688" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
 <circle cx="700" cy="922" r="7" fill="#d93030"/>
 <polygon points="726.0,916 736.0,922 726.0,928" fill="#777"/>
-<circle cx="762" cy="922" r="20" fill="#2f9e44" opacity="0.25"/>
-<rect x="750" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="762" cy="922" r="7" fill="#2f9e44"/>
-<polygon points="788.0,916 798.0,922 788.0,928" fill="#777"/>
-<circle cx="824" cy="922" r="20" fill="#f2c600" opacity="0.25"/>
-<rect x="812" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="824" cy="922" r="7" fill="#f2c600"/>
-<rect x="536.35" y="962" width="163.29999999999998" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="618.0" y="976" class="label">Light strip: 8 lights</text>
+<circle cx="748" cy="922" r="4" fill="#777"/>
+<circle cx="762" cy="922" r="4" fill="#777"/>
+<circle cx="776" cy="922" r="4" fill="#777"/>
+<rect x="501.7" y="962" width="170.6" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="587.0" y="976" class="label">Light strip: 30 lights</text>
 <path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
 <path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
 <path d="M257.0,382 L259.0,342 L266.0,336 L273.0,342 L275.0,382 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
@@ -217,7 +213,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <line x1="72" y1="1133" x2="106" y2="1133" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
 <text x="122" y="1138" class="note left">GND to the black one (GND).</text>
 <text x="122" y="1158" class="note left">No extra power: the micro:bit's USB cable or battery pack powers the lights too.</text>
-<text x="122" y="1178" class="note left">8 lights, at brightness 40 or less.</text>
+<text x="122" y="1178" class="note left">All 30 lights, at brightness 40 or less.</text>
 <polygon points="89,1184 106,1208 72,1208" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
 <text x="89" y="1205" class="tiny">!</text>
 <text x="122" y="1204" class="note left warn">Check the converter's colours: yellow data, red power, black GND. The white one isn't used.</text>

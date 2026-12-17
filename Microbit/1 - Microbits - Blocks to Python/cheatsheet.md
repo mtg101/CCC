@@ -100,7 +100,7 @@ Same ideas, different names. Always start with `from microbit import *`. And the
 | keep a log of readings (V2) | (datalogger extension) | `import log`, `log.set_labels("temperature")`, `log.add({"temperature": temperature()})`, then open **MY_DATA** on the MICROBIT drive |
 | talk | (can't!) | `import speech` then `speech.say("Hello")` |
 | a tune as text | (one note at a time) | `music.play(["C4:4", "D4", "E4"])` or `music.play(music.NYAN)` |
-| light strip, 8 lights | `strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)` | `import neopixel` then `np = neopixel.NeoPixel(pin0, 8)` |
+| light strip, 30 lights | `strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)` | `import neopixel` then `np = neopixel.NeoPixel(pin0, 30)` |
 | one light red | `strip.set_pixel_color(0, neopixel.colors(NeoPixelColors.RED))`, `strip.show()` | `np[0] = (40, 0, 0)`, `np.show()` |
 
 More: https://microbit-micropython.readthedocs.io/

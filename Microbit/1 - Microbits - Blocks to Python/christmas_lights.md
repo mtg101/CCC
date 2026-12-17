@@ -1,14 +1,14 @@
 # Weeks 2 and 5, and at home: micro:bit tree lights
 Back to [Week 2](week_2.md) · [Week 5](week_5.md) · [the student page](students.md) · MakeCode: https://makecode.microbit.org/
 
-In Weeks 2 and 5 you try this at club, on a short piece of strip connected with crocodile clips. Got a micro:bit as a present? Use it at home to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
+In Weeks 2 and 5 you try this at club, on a light strip connected with crocodile clips. Got a micro:bit as a present? Use it at home to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
 
-The lights are a **NeoPixel strip** (the chip on each light is a **WS2812** or **SK6812**). Unlike a single LED, every light on the strip has its own tiny chip, so **one pin** can control the colour of **every light separately**. Light 0 is the one nearest the wire, then 1, 2, 3... up to 7.
+The lights are a **NeoPixel strip** (the chip on each light is a **WS2812** or **SK6812**). Unlike a single LED, every light on the strip has its own tiny chip, so **one pin** can control the colour of **every light separately**. Light 0 is the one nearest the wire, then 1, 2, 3... up to 29 on our 30-light strip.
 
 You can do all of this in the **simulator** first, with no strip at all. MakeCode draws the strip for you.
 
 ## Ask a grown-up to read this bit with you
-- **8 lights, powered by the micro:bit:** no mains, no extra power supply. The micro:bit gets its power from its USB cable or battery pack, and the lights get theirs from the micro:bit.
+- **Up to 30 lights, powered by the micro:bit:** no mains, no extra power supply. The micro:bit gets its power from its USB cable or battery pack, and the lights get theirs from the micro:bit.
 - Clip everything on with the micro:bit **unplugged**. Plug in last.
 - **Flashing lights:** some people are affected by fast flashing. Keep whole-strip flashes slower than about 3 a second (a **pause** of 300 ms or more), and warn people before you show off a strobe mode.
 - Keep the brightness low: **40 or less** (out of 255). It looks great, is kinder on eyes, and is all the power the micro:bit can give.
@@ -18,7 +18,7 @@ You can do all of this in the **simulator** first, with no strip at all. MakeCod
 | Item | Notes |
 |---|---|
 | A **micro:bit V2**, with its USB cable or battery pack | |
-| A piece of **NeoPixel light strip with 8 lights**, with a converter on its input end (ours comes in the strip's box): its plug has **three wires** we use, yellow (DIN), red (5V) and black (GND), and a fourth, white one we don't. Push a **male-to-male jumper wire** into each of the yellow, red and black holes, for the crocodile clips to grip. | The one we use at club is on the [shopping list](BOM.md). |
+| A **NeoPixel light strip** (ours has **30 lights**), with a converter on its input end (ours comes in the strip's box): its plug has **three wires** we use, yellow (DIN), red (5V) and black (GND), and a fourth, white one we don't. Push a **male-to-male jumper wire** into each of the yellow, red and black holes, for the crocodile clips to grip. | The one we use at club is on the [shopping list](BOM.md). |
 | **3 crocodile clip leads** | |
 
 ## Wiring it up
@@ -36,7 +36,7 @@ If the micro:bit keeps restarting, or acts strangely when the lights come on, th
 ## Step 1: Light it up
 1. In MakeCode, click **Extensions** (under the blocks list, or in the ⚙ menu) and search **neopixel**. Add it. A new **Neopixel** drawer appears.
 2. Build this in **on start**:
-   - **set strip to NeoPixel at pin P0 with 8 leds as RGB (GRB format)**
+   - **set strip to NeoPixel at pin P0 with 30 leds as RGB (GRB format)** (the number of lights on your strip)
    - **strip set brightness 40**
    - **strip show color red**
 3. Look at the simulator: you should see a red strip. [Download it](../connecting.md). Red lights? You've done the hard bit!
@@ -90,7 +90,7 @@ Make one program with all your patterns, and switch between them:
 Click **Python** at the top of MakeCode. Here's the rainbow chase:
 
 ```python
-strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)
+strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)
 strip.set_brightness(40)
 strip.show_rainbow(1, 360)
 
@@ -104,7 +104,7 @@ basic.forever(on_forever)
 And the twinkle, typed straight into Python:
 
 ```python
-strip = neopixel.create(DigitalPin.P0, 8, NeoPixelMode.RGB)
+strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)
 strip.set_brightness(40)
 strip.show_color(neopixel.colors(NeoPixelColors.GREEN))
 
@@ -127,7 +127,7 @@ from microbit import *
 import neopixel
 import random
 
-np = neopixel.NeoPixel(pin0, 8)
+np = neopixel.NeoPixel(pin0, 30)
 
 while True:
     spot = random.randint(0, len(np) - 1)
@@ -147,7 +147,7 @@ The micro:bit sends sound out of pin 0 as well as its speaker. If you add music 
 - Nothing lights at all: is **pin 0** on the **yellow** wire, **3V** on **red** and **GND** on **black**? Are the clips biting the wires' metal pins? Is the brightness more than 0?
 - Only the first light works, or random flickering: check the GND clip again, and keep the clip leads short.
 - Wrong colours: try a different format in the **set strip** block (RGB (GRB format), RGB (RGB format), RGB+W).
-- Works in the simulator but not for real: did you actually **download** it? And does **set strip** say **8** leds?
+- Works in the simulator but not for real: did you actually **download** it? And does **set strip** say how many lights your strip really has (**30** for ours)?
 
 ## Stretch ideas
 - **Automatic at dusk:** use the **light level** sensor (Week 1) to turn the lights on when the room gets dark, and off in the morning.

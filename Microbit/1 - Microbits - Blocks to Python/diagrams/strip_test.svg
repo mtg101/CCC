@@ -129,7 +129,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="668.0" y="96" class="small end">micro:bit</text>
 <text x="232.0" y="258" class="small left">power: USB cable</text>
 <text x="232.0" y="274" class="small left">or battery pack</text>
-<rect x="510" y="850" width="350" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" stroke-width="1.5"/>
+<rect x="510" y="850" width="412" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" stroke-width="1.5"/>
 <rect x="260" y="876" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
 <path d="M304,900 C360,900 420,900 476,900" fill="none" stroke="#333" stroke-width="12" stroke-linecap="round"/>
 <rect x="474" y="884" width="36" height="32" rx="4" fill="#444" stroke="#222"/>
@@ -174,7 +174,11 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <circle cx="798" cy="922" r="20" fill="#f08c00" opacity="0.25"/>
 <rect x="786" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
 <circle cx="798" cy="922" r="7" fill="#f08c00"/>
-<rect x="534.0" y="962" width="302.0" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="685.0" y="976" class="label">The light strip, still whole (30 lights)</text>
+<polygon points="824.0,916 834.0,922 824.0,928" fill="#777"/>
+<circle cx="846" cy="922" r="4" fill="#777"/>
+<circle cx="860" cy="922" r="4" fill="#777"/>
+<circle cx="874" cy="922" r="4" fill="#777"/>
+<rect x="565.0" y="962" width="302.0" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="716.0" y="976" class="label">The light strip, still whole (30 lights)</text>
 <path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
 <path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
 <path d="M257.0,382 L259.0,342 L266.0,336 L273.0,342 L275.0,382 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>

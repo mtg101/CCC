@@ -24,7 +24,7 @@ Three orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bo
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) | Weeks 2 and 5: one 8-light piece per pair, plus a spare. The rest of each strip is kept for later courses | 7 | £39.90 (£5.70 each) |
+| [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) | Weeks 2 and 5: one strip per pair, plus a spare. Kept whole for now; once we have strip clips, each is cut into three 10-light pieces (21 strips) | 7 | £39.90 (£5.70 each) |
 | [Grove to male jumper cables, pack of 5](https://thepihut.com/collections/new-products-maker/products/grove-4-pin-male-jumper-to-grove-4-pin-conversion-cable-5-pcs-per-pack) | Meant to connect the strips, but they **don't fit** (found 16 December 2026): the jumper wires below replace them. Kept in the cupboard for anything with a Grove socket | 3 packs (15 cables) | £6.00 (£2 a pack) |
 | Postage | | | £3.99 |
 
@@ -35,4 +35,4 @@ Three orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bo
 | [Jumper wires, 10 cm, mixed pack](https://www.amazon.co.uk/dp/B0BRMHXMPX) (male/male, male/female, female/female) | Weeks 2 and 5: 3 pushed into each strip's plug, for the crocodile clips to grip. The rest are spares for the club | 1 pack | £9.99 |
 
 ## What the club keeps afterwards
-Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables and the leftover 22-light piece of each strip go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.
+Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.

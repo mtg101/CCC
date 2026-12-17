@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## The light strip, in Python
-Make a strip of 8 coloured lights flash red and blue, then your own patterns. A new program, in https://python.microbit.org/. There's one strip between two: share it with the person next to you, and take turns.
+Make a strip of 30 coloured lights flash red and blue, then your own patterns. A new program, in https://python.microbit.org/. There's one strip between two: share it with the person next to you, and take turns.
 
 ### Clip it on
 Three crocodile clips: the micro:bit's **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).
@@ -14,7 +14,7 @@ Delete what's in the editor and type this in. `np` is the strip: light 0 is `np[
 from microbit import *
 import neopixel
 
-np = neopixel.NeoPixel(pin0, 8)
+np = neopixel.NeoPixel(pin0, 30)
 
 def fill(colour):
     for i in range(len(np)):
@@ -34,7 +34,7 @@ while True:
 
 ### Change it
 - Write a function `chase(colour)` that lights one light at a time along the strip.
-- Or `twinkle()`, that lights a random light (`random.randint(0, 7)`, with `import random` at the top).
+- Or `twinkle()`, that lights a random light (`random.randint(0, 29)`, with `import random` at the top).
 - **Challenge:** button A and B change between your patterns. Keep whole-strip flashes slower than 3 a second (a `sleep` of 300 or more).
 - **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`.
 
