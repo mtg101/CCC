@@ -1,5 +1,5 @@
 # Testing on real micro:bits: micro:bits: Blocks to Python
-Back to the [course plan](README.md). What still has to be tried on a real micro:bit V2 before the course runs. The kit's all here (counted 17 December 2026), and the light strip works (tested 17 December 2026: all 30 lights on the micro:bit's 3V, no resistor needed, crocodile clips on male-to-male jumper wires in its converter).
+Back to the [course plan](README.md). **None of this has to be done before the course** (decided 17 December 2026): if the fruit won't work, students hold and touch the crocodile clips' metal instead (and working out fruit against fingers is part of the fun), and students measure the treasure hunt's levels themselves. It's here as a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026), and the light strip works (tested 17 December 2026: all 30 lights on the micro:bit's 3V, no resistor needed, crocodile clips on male-to-male jumper wires in its converter).
 
 **Only the parts that really need testing** are here: the fruit piano, crocodile clips, and sound and radio with the light strip (Week 2), and the radio treasure hunt (Week 6). The small tutorials aren't: they're still being refined, they're short, and Class 5 of the Scratch course already tried the sensors, radio and downloading on real micro:bits with students. Code that only needs the editor (does it compile, flip to Blocks, give the answer the page says) is tested automatically instead: see [the end of this page](#checked-in-the-simulator-instead).
 
@@ -8,17 +8,17 @@ Back to the [course plan](README.md). What still has to be tried on a real micro
 Three sessions, by what's on the table:
 1. [At home: the treasure hunt, on two micro:bits](#session-1-at-home-the-treasure-hunt-on-two-microbits) (about 30 minutes). Can be done now.
 2. [At home with the kit: the strip, clips and fruit](#session-2-at-home-with-the-kit-the-strip-clips-and-fruit) (about 1 hour). Can be done now.
-3. [At the club: our floor, for the treasure hunt](#session-3-at-the-club-our-floor-for-the-treasure-hunt) (about 30 minutes): which rooms, and the real signal levels.
+3. [At the club: our rooms, for the treasure hunt](#session-3-at-the-club-our-rooms-for-the-treasure-hunt) (about 10 minutes): which rooms, and a quick check the signal changes from room to room.
 
 ## Session 1: at home: the treasure hunt, on two micro:bits
 **You need:** 2 micro:bit V2s, 2 battery packs with fresh batteries, a USB data cable, a laptop with Chrome or Edge, and a phone.
 
-The real levels have to be found on our floor ([session 3](#session-3-at-the-club-our-floor-for-the-treasure-hunt)): this is to check the code works and to get a first idea.
+Students measure the real levels in class and choose their own numbers (the [detector](tutorials/w6_detector.md)'s Steps 3 and 4), so this only checks the code works, and that the strength changes enough with distance for that to be worth doing.
 - [ ] **The beacon** ([Week 6](week_6.md#start-here-the-beacon)) on one micro:bit, battery on.
-- [ ] **Detector step 1** ([tutorial](tutorials/w6_detector.md)): write down the strength **right next to it**, **across a room**, **one room away** and **two rooms away**. The page says about -40 next to it and about -100 far away.
-- [ ] **Step 2's levels:** with -100 giving 0 and -46 giving 9, does the level go up as you walk closer, and is it 9 only when you're right next to it?
-- [ ] **Step 3's average of 5:** steadier when you stand still? Still quick enough when you walk?
-- [ ] **Step 4's beep:** can you hear it going higher as you get closer?
+- [ ] **Detector Steps 1 and 2** ([tutorial](tutorials/w6_detector.md)): does the strength change as you walk away and back? Is it steadier after Step 2's average?
+- [ ] **Step 3's measuring:** write down the strength right next to it, across a room, one room away and two rooms away. Different enough to tell apart (at least 10 or so between each)? If they're all about the same, the measuring part of the class won't work: tell Claude.
+- [ ] **Step 4's levels**, with your own `NEAR` and `FAR`: does the level go up as you walk closer? Does changing `NEAR` change where it reaches 9?
+- [ ] **Step 5's beep:** can you hear it going higher as you get closer?
 - [ ] **A quieter beacon:** `power=1` ([Week 6's More](week_6.md#more)): harder, but still findable across a room?
 - [ ] **Lost it?** ([challenge 2](tutorials/w6_challenges.md)): switch the beacon off. Does the detector go to 0 after a second?
 - [ ] **Which way is it?** ([challenge 1](tutorials/w6_challenges.md)): detector against your chest, turn round slowly. Does the level change enough to tell which way the beacon is?
@@ -37,11 +37,10 @@ The real levels have to be found on our floor ([session 3](#session-3-at-the-clu
 - [ ] **A remote control** ([Week 2's Today](week_2.md#today), step 3): A on one micro:bit sends 1, the other's strip goes red.
 - [ ] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
 
-## Session 3: at the club: our floor, for the treasure hunt
-Downloads on the school's laptops already work, and the handouts cover MakeCode's Python and JavaScript switch, so this is only Week 6's rooms. **You need:** 2 micro:bits with battery packs, after class on any Saturday.
+## Session 3: at the club: our rooms, for the treasure hunt
+**You need:** 2 micro:bits with battery packs, after class on any Saturday before Week 6 (about 10 minutes).
 - [ ] **Agree which rooms are ours** for the hunt, and whether students can use them, with the Club Manager or the school.
-- [ ] **The real levels:** the beacon in the classroom; write down the detector's strength in the classroom, at the classroom door, in each of our rooms, and at the far end of the floor. Do -100 to -46 suit those (0 at the far end, 9 only right next to it)? If not, what numbers would? (They go in [the detector page](tutorials/w6_detector.md)'s Step 2 and [the tests page](tutorials/w6_tests.md).)
-- [ ] **`power=1`** on our floor: still findable from the next room?
+- [ ] **A quick walk:** the beacon in the classroom, the detector (Steps 1 and 2) in each of our rooms. Does the strength still change from room to room on our floor? (Students do the real measuring in class.)
 
 ## Checked in the simulator instead
 Code that only needs the editor is tested **automatically**, every week, by the [micro:bit code tests](../../TESTS.md#microbit-code-tests): every piece of Python on this course's pages (and an answer to each challenge) runs in the real MakeCode and python.microbit.org, headless, checking for red squiggles, that it flips to Blocks, and that it shows what the page says. So `range(4, -1, -1)`, the read-the-code answers, `2 ** 100`, the bug hunt's squiggles, the tests page's `AssertionError` and the rest need no micro:bit.

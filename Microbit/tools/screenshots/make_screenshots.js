@@ -694,14 +694,17 @@ while True:
 `, () => sleep(800)),
   pySim("btp6-tests", "images/week_6/tests.png", `from microbit import *
 
+NEAR = -46   # your "right next to it" number: shows 9
+FAR = -100   # your "as far as you're allowed" number: shows 0
+
 def level_for(strength):
-    level = (strength + 100) // 6
+    level = (strength - FAR) * 9 // (NEAR - FAR)
     return min(9, max(0, level))
 
-assert level_for(-100) == 0    # far away: 0
-assert level_for(-46) == 9     # right next to it: 9
-assert level_for(-200) == 0    # never less than 0
-assert level_for(-30) == 9     # never more than 9
+assert level_for(FAR) == 0          # as far as you're allowed: 0
+assert level_for(NEAR) == 9         # right next to it: 9
+assert level_for(FAR - 50) == 0     # even further: never less than 0
+assert level_for(NEAR + 10) == 9    # even closer: never more than 9
 print("All tests passed")
 
 while True:  # not in the tutorial: keeps the program running, so the serial still shows the message

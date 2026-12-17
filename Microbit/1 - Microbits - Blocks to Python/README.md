@@ -12,7 +12,7 @@ A 6-week course. Students make a tiny real computer do what they tell it: its li
 | 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | What a typed language is. Flip Week 1's dice to Python, read it line by line against the blocks, then type your first program | On your own |
 | 4 | [**Why Type? Blocks vs Python**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
 | 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk, a loop instead of events, finding bugs with `print`, the light strip with your own function | On your own |
-| 6 | [**Radio Treasure Hunt**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | Hide a beacon, and find the other pair's with a detector you write in Python: radio signal strength, levels and averages | **Pairs** |
+| 6 | [**Radio Treasure Hunt**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | Hide a beacon, and find the other pair's with a detector you write in Python: measure the radio signal around our rooms, tune your detector's levels to match, then hunt | **Pairs** |
 
 Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 

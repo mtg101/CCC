@@ -40,6 +40,7 @@ Each one opens in a new tab. Take turns: one builds, one tests.
 ### More
 - **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), and a speaker or headphones on crocodile clips.
 - **[More with radio](tutorials/w2_more_with_radio.md):** secret Morse code, a guard for your pencil case, a spy sensor, steering a light by tilting, and a double pair.
+- **[More with the light strip](christmas_lights.md#step-3-more-patterns-to-try):** in the light strip guide, **Step 3** (twinkle, candy cane, fill up) and **Step 4** (switch between your patterns with the buttons, and a sparkle when you shake it). Then try its [stretch ideas](christmas_lights.md#stretch-ideas): lights that come on at dusk, music lights, a countdown...
 
 ### Download it to your micro:bit
 Try it in the simulator first. Then plug your micro:bit in with the USB cable and click **Download**.

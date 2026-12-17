@@ -39,13 +39,15 @@ const bug = (name, from, to) => ({ name: `Week 3 bug hunt: ${name}`, editor: "ma
 // The detector, put together the way its tutorial says, step by step.
 function detector(b) {
   const d = "tutorials/w6_detector.md#";
+  // Code block 1 (Step 1), then: blocks 2 (readings = []) and 4 (NEAR and FAR) before the loop, block 3 (smoothing)
+  // after the details line, block 5 (the level lines) in place of the scroll, and block 6 (the beep, with import music)
+  // after display.show(level).
   let code = b[d + 1];
-  const step2 = b[d + 2].trimEnd();
-  code = code.replace("        display.scroll(strength)", step2);
-  code = code.replace("while True:", b[d + 3].trim() + "\nwhile True:");
-  code = code.replace("        message, strength, time = details\n", "        message, strength, time = details\n" + b[d + 4].replace(/\n+$/, "\n"));
+  code = code.replace("        display.scroll(strength)", b[d + 5].trimEnd());
+  code = code.replace("while True:", b[d + 2].trim() + "\n" + b[d + 4].trim() + "\nwhile True:");
+  code = code.replace("        message, strength, time = details\n", "        message, strength, time = details\n" + b[d + 3].replace(/\n+$/, "\n"));
   code = code.replace("import radio\n", "import radio\nimport music\n");
-  code = code.replace("        display.show(level)\n", "        display.show(level)\n" + b[d + 5].replace(/\n+$/, "\n"));
+  code = code.replace("        display.show(level)\n", "        display.show(level)\n" + b[d + 6].replace(/\n+$/, "\n"));
   return code;
 }
 const tidy = (c) => c.split("\n").map((l) => l.trimEnd()).filter((l) => l.trim()).join("\n");
@@ -475,8 +477,8 @@ while True:
   { name: "Week 6 The beacon: a quieter one (power=1)", editor: "micropython", uses: ["week_6.md#1"],
     code: (b) => b["week_6.md#1"].replace("radio.config(group=7)", "radio.config(group=7, power=1)") },
   { name: "Week 6 Detector step 1", editor: "micropython", block: "tutorials/w6_detector.md#1" },
-  { name: "Week 6 Detector steps 1 to 4, put together as the tutorial says", editor: "micropython",
-    uses: ["tutorials/w6_detector.md#1", "tutorials/w6_detector.md#2", "tutorials/w6_detector.md#3", "tutorials/w6_detector.md#4", "tutorials/w6_detector.md#5"],
+  { name: "Week 6 Detector steps 1 to 5, put together as the tutorial says", editor: "micropython",
+    uses: ["tutorials/w6_detector.md#1", "tutorials/w6_detector.md#2", "tutorials/w6_detector.md#3", "tutorials/w6_detector.md#4", "tutorials/w6_detector.md#5", "tutorials/w6_detector.md#6"],
     code: detector },
   { name: "Week 6 The finished detector in the assistant guide matches the tutorial's steps", editor: "micropython",
     block: "assistant_guide.md#1", check: (b) => tidy(detector(b)) === tidy(b["assistant_guide.md#1"])
@@ -486,7 +488,7 @@ while True:
   { name: "Week 6 Tests: broken on purpose (9 to 8), a test catches it", editor: "micropython", uses: ["tutorials/w6_tests.md#1"],
     code: (b) => levelTests(b).replace("min(9,", "min(8,"), report: true,
     run: { raw: true, expect: (out, code) => {
-      const line = code.split("\n").findIndex((l) => l.includes("level_for(-46)")) + 1;
+      const line = code.split("\n").findIndex((l) => l.includes("level_for(NEAR)")) + 1;
       return (out.includes("AssertionError") && out.includes(`line ${line}`) && !out.includes("All tests passed"))
         || `expected an AssertionError on line ${line}, got ${JSON.stringify(out)}`; } } },
   { name: "Week 6 challenges: lost it, bars, a secret word and found", editor: "micropython", code: () => MP +
@@ -501,7 +503,7 @@ while True:
     if details:
         message, strength, time = details
         last = running_time()
-        level = min(9, max(0, (strength + 100) // 6))
+        level = min(9, max(0, (strength + 100) * 9 // 54))
         if level >= 8:
             display.scroll(str(message[3:], "utf8"))
         if level == 9:

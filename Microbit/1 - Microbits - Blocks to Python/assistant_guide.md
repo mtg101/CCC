@@ -102,7 +102,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 ## Week 2: Radio and Clips (pairs)
 - **Set up:** a radio group number on a sticky note for each pair. A bag per pair: a light strip and 7 crocodile leads. Fruit: a banana and two easy peelers per pair, bought the day before (see [BOM.md](BOM.md)). A soft pencil (2B or darker) and paper. Optional: Kuro's speaker (with its aux lead: plug one end into the speaker, students clip onto the other) and a box of the club's wired headphones, with wipes.
 - **Today:** the radio Start here step, the fruit piano, the light strip (the [light strip guide](christmas_lights.md)'s Wiring it up, Step 1 and Step 2), then joining them together by radio.
-- **More:** More with clips (a human chain, what conducts, a speaker or headphones on clips), More with radio (Morse code, a guard alarm, a spy sensor, steering a light, a double pair).
+- **More:** More with clips (a human chain, what conducts, a speaker or headphones on clips), More with radio (Morse code, a guard alarm, a spy sensor, steering a light, a double pair), and More with the light strip (the light strip guide's Steps 3 and 4 and its stretch ideas). Not its Step 5 (flip it to Python): that's Week 3's surprise.
 - **Watch for:**
   - Messages going missing, or strangers' messages appearing: always the group number.
   - Fruit piano silent: the student must hold the GND fruit while tapping the others. The clips bite the peel (a pinched-up fold of orange peel, or banana peel near the stalk); nothing goes into the fruit.
@@ -148,14 +148,16 @@ One card per week: read this week's before class. **Today** is the core (a good 
 
 ## Week 6: Radio Treasure Hunt (pairs)
 - **Set up:** two micro:bits per pair (a beacon and a detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. Agree which rooms are ours before class.
-- **Today:** the beacon (the Start here step), build your detector (four steps), then the hunt. **Nobody leaves the classroom** until their detector's level goes up and down as they walk to and from their own beacon. For the hunt, two pairs team up and each sets its detector to the other pair's number.
+- **Today:** the beacon (the Start here step), build the detector (strength, then smoothing), **measure and tune it** (pairs write down the strength in five places, then choose their own `NEAR` and `FAR` for the 0 to 9 levels), then the hunt, then tune again and hunt again. **Nobody leaves the classroom** until their detector's level goes up and down as they walk to and from their own beacon. For the hunt, two pairs team up and each sets its detector to the other pair's number.
+- **Measuring:** pairs leave the beacon in the classroom and walk the detector to each place on the [tutorial](tutorials/w6_detector.md#step-3-measure-it)'s list, standing still a few seconds at each. An assistant goes with pairs measuring in the next room and further (the same rules as the hunt). Before class, draw the **class board** on the whiteboard: the five places down the side, a column per pair. Pairs add their numbers, and you ask: are they the same? Why not? (Walls, people standing in the way, which way the micro:bit faces, batteries.) Then they choose `NEAR` and `FAR` from their own numbers, or the class's middle ones. Rough timing: beacon and Steps 1 and 2 by 20 minutes in, measuring and tuning by 35, hunting from 35 to 50, then back for the chat.
 - **More:** make it harder (on the page), Challenges: more radio, Tests that check your code for you.
 - **Last few minutes:** gather everyone back, then a 2-minute chat on [how real programmers work](tutorials/w6_how_programmers_work.md): read out a few of the habits and ask "which of these did you do on this course?" (all of them). Then mention the club's Python course, and [christmas_lights.md](christmas_lights.md) for anyone getting a micro:bit as a present.
 - **Watch for:**
   - The simulator can't show distance: test on real micro:bits.
-  - The detector's first step scrolls the strength, which is slow, and the numbers lag behind (messages pile up while it scrolls). That's expected: step 2's levels fix it.
+  - The detector's first steps scroll the strength, which is slow, and the numbers lag behind (messages pile up while it scrolls). That's expected: Step 4's levels fix it. When measuring, wait for the number to settle.
+  - `NEAR` must be closer to 0 than `FAR` (-46 and -100, not the other way round), or the levels count backwards. And if `NEAR` and `FAR` are the same number, it divides by zero: Python stops with `ZeroDivisionError`.
   - Out of range, the detector keeps showing its last level. Challenge 2 fixes that.
-- **Answers:** `level_for(-73)` is 4, and changing `min(9` to `min(8` fails the `-46` test first. The finished detector is below.
+- **Answers:** with `NEAR` -46 and `FAR` -100, `level_for(-73)` is 4 (`27 * 9 // 54`), and changing `min(9` to `min(8` fails the `level_for(NEAR)` test first. The finished detector is below.
 - **Radio messages from `receive_full()` are bytes, not words:** the beacon's `"beep"` arrives as `b'\x01\x00\x01beep'` (3 bytes of radio header, then the word). Challenges that read the message (a secret word, two treasures) need `str(message[3:], "utf8")`, as the challenges page says.
 - **Where:**
   - We have most of the second floor (the one the school's signs call "floor 2"). Students stay on that floor, don't cross the bridge over the entrance (those rooms are used by other clubs), and only go into the rooms we've said are ours. Say the rooms out loud before the hunt starts.
@@ -174,6 +176,8 @@ radio.on()
 radio.config(group=7)   # your beacon's number to test; the other pair's to hunt
 
 readings = []
+NEAR = -46   # your "right next to it" number: shows 9
+FAR = -100   # your "as far as you're allowed" number: shows 0
 while True:
     details = radio.receive_full()
     if details:
@@ -182,7 +186,7 @@ while True:
         if len(readings) > 5:
             readings.pop(0)
         strength = sum(readings) // len(readings)
-        level = (strength + 100) // 6
+        level = (strength - FAR) * 9 // (NEAR - FAR)
         level = min(9, max(0, level))
         display.show(level)
         music.pitch(200 + level * 100, 50)

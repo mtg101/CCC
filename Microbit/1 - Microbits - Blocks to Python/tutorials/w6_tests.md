@@ -7,11 +7,14 @@ You'll add tests to your [detector](w6_detector.md), in https://python.microbit.
 ![python.microbit.org with the serial panel open: the tests ran and printed "All tests passed".](../images/week_6/tests.png)
 
 ### Put the maths in a function
-The detector's maths turns a signal strength into a level from 0 to 9. Put it in a **function** of its own (named lines you can use again), so it can be tested on its own. It goes near the top, under the `import` lines:
+The detector's maths turns a signal strength into a level from 0 to 9. Put it in a **function** of its own (named lines you can use again), so it can be tested on its own. It goes near the top, under the `import` lines, with your `NEAR` and `FAR` (if they're already in your detector, move them up here rather than typing them twice):
 
 ```python
+NEAR = -46   # your "right next to it" number: shows 9
+FAR = -100   # your "as far as you're allowed" number: shows 0
+
 def level_for(strength):
-    level = (strength + 100) // 6
+    level = (strength - FAR) * 9 // (NEAR - FAR)
     return min(9, max(0, level))
 ```
 
@@ -21,12 +24,14 @@ def level_for(strength):
 Just under the function, write down what you **expect** it to give, as tests:
 
 ```python
-assert level_for(-100) == 0    # far away: 0
-assert level_for(-46) == 9     # right next to it: 9
-assert level_for(-200) == 0    # never less than 0
-assert level_for(-30) == 9     # never more than 9
+assert level_for(FAR) == 0          # as far as you're allowed: 0
+assert level_for(NEAR) == 9         # right next to it: 9
+assert level_for(FAR - 50) == 0     # even further: never less than 0
+assert level_for(NEAR + 10) == 9    # even closer: never more than 9
 print("All tests passed")
 ```
+
+The tests use your own `NEAR` and `FAR`, so they still work when you tune them.
 
 `assert` means "this **must** be true". If it is, nothing happens, and the program carries on. If it isn't, the program stops with an `AssertionError`, and the line number tells you which test failed.
 
@@ -34,8 +39,8 @@ print("All tests passed")
 
 ### Try it
 - **Break it on purpose:** change the `9` in `min(9, ...)` to `8`, and run it in the simulator (or [send it](../week_6.md#send-it-to-your-microbit)). Which test catches it? Put it back.
-- **Add a test of your own:** what should `level_for(-73)` be? Work it out on paper first, then add a test.
-- **Changing the numbers on purpose** (to make 9 mean "closer")? Then change the tests to match: the tests are where you write down what you *want* the code to do.
+- **Add a test of your own:** with `NEAR` -46 and `FAR` -100, what should `level_for(-73)` be? Work it out on paper first, then add a test. (Halfway between should be about halfway up.)
+- **Tuning `NEAR` and `FAR`?** The tests above follow them. But a test with a fixed number, like your `-73` one, needs changing to match: the tests are where you write down what you *want* the code to do.
 
 Big programs, like games and apps, have thousands of tests, run by a computer every time anyone changes anything. Even this course has them: a computer runs every piece of code on these pages once a week, in the real editors, and tells us if anything's stopped working ([how we test it](https://github.com/mtg101/CCC/blob/main/TESTS.md)). Want to know more? Khan Academy has two short videos (watch them at home): [Unit testing](https://www.youtube.com/watch?v=3OmfTIf-SOU) and [Debugging with test cases](https://www.youtube.com/watch?v=eNmRjbVIZ0s).
 

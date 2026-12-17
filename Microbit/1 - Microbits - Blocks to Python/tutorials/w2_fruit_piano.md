@@ -28,6 +28,7 @@ Then [download it](../../connecting.md), hold the GND orange and tap the banana 
 A tiny electric current goes from the pin into the banana, through your finger, up your arm, across your body, down your other arm, into the GND orange and back to the micro:bit. It's far too small to feel. Let go of the GND orange and the circuit is broken, so nothing plays. (The gold logo is different: it feels your finger without needing GND.)
 
 ### Change it
+- **Fruit or fingers?** Take the fruit out: hold the metal of the GND clip in one hand, and touch the metal of the pin 1 clip with the other. Does it still play? Which works better, fruit or fingers? Why might that be?
 - Play a short tune instead of one note.
 - Make each fruit show a picture too.
 - More things to try with the clips (a human chain, what else conducts, a speaker): [More with clips](w2_more_with_clips.md).
