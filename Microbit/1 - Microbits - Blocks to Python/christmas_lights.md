@@ -18,18 +18,18 @@ You can do all of this in the **simulator** first, with no strip at all. MakeCod
 | Item | Notes |
 |---|---|
 | A **micro:bit V2**, with its USB cable or battery pack | |
-| A piece of **NeoPixel light strip with 8 lights**, and a cable on its input end with **three wires** we use: yellow (DIN), red (5V) and black (GND) (some cables have a fourth, white one: leave it unclipped) | The one we use at club is on the [shopping list](BOM.md). |
+| A piece of **NeoPixel light strip with 8 lights**, with a converter on its input end (ours comes in the strip's box): its plug has **three wires** we use, yellow (DIN), red (5V) and black (GND), and a fourth, white one we don't. Push a **male-to-male jumper wire** into each of the yellow, red and black holes, for the crocodile clips to grip. | The one we use at club is on the [shopping list](BOM.md). |
 | **3 crocodile clip leads** | |
 
 ## Wiring it up
-Three crocodile clips, from the micro:bit's big pins to the three wires on the strip's cable:
+Three crocodile clips, from the micro:bit's big pins to the three jumper wires in the converter's plug:
 - **Pin 0** to the **yellow** wire: **DIN**, data in, where your code talks to the lights.
 - **3V** to the **red** wire: **5V**, the power. The lights run fine on 3 V, just a little dimmer.
 - **GND** to the **black** wire: **GND**. This is the one people forget.
 
-The white wire, if there is one, isn't used. The cable goes on the strip's input end, where its little printed **arrows** point **away** from the cable.
+The white wire isn't used. The converter goes on the strip's input end, where its little printed **arrows** point **away** from it.
 
-![Wiring diagram: crocodile clips from micro:bit pin 0 to the strip cable's yellow wire (DIN), from 3V to its red wire (5V), and from GND to its black wire (GND).](diagrams/xmas_microbit_power.png)
+![Wiring diagram: the converter on the strip's input end, jumper wires in its plug, and crocodile clips from micro:bit pin 0 to the yellow one (DIN), from 3V to the red one (5V), and from GND to the black one (GND).](diagrams/xmas_microbit_power.png)
 
 If the micro:bit keeps restarting, or acts strangely when the lights come on, the lights want more power than it can give: turn the brightness down.
 

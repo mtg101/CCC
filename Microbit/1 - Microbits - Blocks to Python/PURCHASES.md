@@ -1,0 +1,38 @@
+# What we bought: micro:bits: Blocks to Python
+
+The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived. For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
+
+## In total: £135.48
+Three orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
+
+| Shop | Ordered | Arrived | Cost |
+|---|---|---|---|
+| Kitronik | 13 December 2026 | by 15 December 2026 | £75.60 |
+| The Pi Hut | 13 December 2026 | by 15 December 2026 | £49.89 |
+| Amazon | December 2026 | by 17 December 2026 | £9.99 |
+| **Total** | | | **£135.48** |
+
+## What was in each order
+**[Kitronik](https://kitronik.co.uk/): £75.60** (free postage)
+
+| What | For | How many | Cost |
+|---|---|---|---|
+| [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack) (micro:bit, USB cable, battery pack) | Every week: one micro:bit per student. We had 11; 12 students plus 2 spares need 14 | 3 | £54.00 (£18 each) |
+| [Crocodile leads, 150 mm, pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads) | Weeks 2 and 5: the fruit piano and the light strips | 6 packs (60 leads) | £21.60 (£3.60 a pack) |
+
+**[The Pi Hut](https://thepihut.com/): £49.89** (with £3.99 postage)
+
+| What | For | How many | Cost |
+|---|---|---|---|
+| [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) | Weeks 2 and 5: one 8-light piece per pair, plus a spare. The rest of each strip is kept for later courses | 7 | £39.90 (£5.70 each) |
+| [Grove to male jumper cables, pack of 5](https://thepihut.com/collections/new-products-maker/products/grove-4-pin-male-jumper-to-grove-4-pin-conversion-cable-5-pcs-per-pack) | Meant to connect the strips, but they **don't fit** (found 16 December 2026): the jumper wires below replace them. Kept in the cupboard for anything with a Grove socket | 3 packs (15 cables) | £6.00 (£2 a pack) |
+| Postage | | | £3.99 |
+
+**[Amazon](https://www.amazon.co.uk/): £9.99** (free postage)
+
+| What | For | How many | Cost |
+|---|---|---|---|
+| [Jumper wires, 10 cm, mixed pack](https://www.amazon.co.uk/dp/B0BRMHXMPX) (male/male, male/female, female/female) | Weeks 2 and 5: 3 pushed into each strip's plug, for the crocodile clips to grip. The rest are spares for the club | 1 pack | £9.99 |
+
+## What the club keeps afterwards
+Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables and the leftover 22-light piece of each strip go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.

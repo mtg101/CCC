@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1224" viewBox="0 0 900 1224">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1244" viewBox="0 0 900 1244">
 <style>
 text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; }
 .title { font-size: 24px; font-weight: 600; fill: #222; }
@@ -21,7 +21,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .left { text-anchor: start; }
 .end { text-anchor: end; }
 </style>
-<rect width="900" height="1224" fill="#fff"/>
+<rect width="900" height="1244" fill="#fff"/>
 <text x="450.0" y="40" class="title">Tree lights: 8 lights on crocodile clips</text>
 <rect x="220.0" y="70" width="460" height="300" rx="14" fill="#1b1b1b"/>
 <polygon points="220.0,84 234.0,70 290.0,70 220.0,140" fill="#2bb5a0"/>
@@ -129,55 +129,64 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="668.0" y="96" class="small end">micro:bit</text>
 <text x="232.0" y="258" class="small left">power: USB cable</text>
 <text x="232.0" y="274" class="small left">or battery pack</text>
-<rect x="300" y="850" width="536" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" stroke-width="1.5"/>
-<rect x="260" y="876" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
-<path d="M268,876 C268,730 266.0,744 266.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M268,876 C268,730 266.0,744 266.0,614" fill="none" stroke="#f2c600" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="350" y="850" width="536" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" stroke-width="1.5"/>
+<rect x="150" y="876" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
+<path d="M194,900 C250,900 260,900 316,900" fill="none" stroke="#333" stroke-width="12" stroke-linecap="round"/>
+<rect x="314" y="884" width="36" height="32" rx="4" fill="#444" stroke="#222"/>
+<text x="172" y="952" class="tiny2">Grove plug</text>
+<text x="285.0" text-anchor="middle" y="854" class="tiny2">converter</text>
+<text x="285.0" text-anchor="middle" y="874" class="tiny2">(came with the strip)</text>
+<text x="100" y="750" class="tiny2">male-to-male</text>
+<text x="100" y="770" class="tiny2">jumper wires,</text>
+<text x="100" y="790" class="tiny2">pushed into</text>
+<text x="100" y="810" class="tiny2">the Grove plug</text>
+<path d="M158,876 C158,730 266.0,744 266.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M158,876 C158,730 266.0,744 266.0,614" fill="none" stroke="#f2c600" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="259.0" y="580" width="14" height="34" rx="2" fill="#222"/>
 <rect x="263.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
 <text x="282.0" y="604" class="tiny2 left">DIN</text>
-<path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M172,876 C172,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M172,876 C172,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="535.0" y="580" width="14" height="34" rx="2" fill="#222"/>
 <rect x="539.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
 <text x="558.0" y="604" class="tiny2 left">5V</text>
-<path d="M296,876 C296,730 634.0,744 634.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M296,876 C296,730 634.0,744 634.0,614" fill="none" stroke="#222222" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M186,876 C186,730 634.0,744 634.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M186,876 C186,730 634.0,744 634.0,614" fill="none" stroke="#222222" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="627.0" y="580" width="14" height="34" rx="2" fill="#222"/>
 <rect x="631.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
 <text x="650.0" y="604" class="tiny2 left">GND</text>
-<circle cx="340" cy="922" r="20" fill="#d93030" opacity="0.25"/>
-<rect x="328" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="340" cy="922" r="7" fill="#d93030"/>
-<polygon points="366.0,916 376.0,922 366.0,928" fill="#777"/>
-<circle cx="402" cy="922" r="20" fill="#2f9e44" opacity="0.25"/>
-<rect x="390" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="402" cy="922" r="7" fill="#2f9e44"/>
-<polygon points="428.0,916 438.0,922 428.0,928" fill="#777"/>
-<circle cx="464" cy="922" r="20" fill="#f2c600" opacity="0.25"/>
-<rect x="452" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="464" cy="922" r="7" fill="#f2c600"/>
-<polygon points="490.0,916 500.0,922 490.0,928" fill="#777"/>
-<circle cx="526" cy="922" r="20" fill="#2f6fd9" opacity="0.25"/>
-<rect x="514" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="526" cy="922" r="7" fill="#2f6fd9"/>
-<polygon points="552.0,916 562.0,922 552.0,928" fill="#777"/>
-<circle cx="588" cy="922" r="20" fill="#f08c00" opacity="0.25"/>
-<rect x="576" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="588" cy="922" r="7" fill="#f08c00"/>
-<polygon points="614.0,916 624.0,922 614.0,928" fill="#777"/>
-<circle cx="650" cy="922" r="20" fill="#d93030" opacity="0.25"/>
-<rect x="638" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="650" cy="922" r="7" fill="#d93030"/>
-<polygon points="676.0,916 686.0,922 676.0,928" fill="#777"/>
-<circle cx="712" cy="922" r="20" fill="#2f9e44" opacity="0.25"/>
-<rect x="700" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="712" cy="922" r="7" fill="#2f9e44"/>
-<polygon points="738.0,916 748.0,922 738.0,928" fill="#777"/>
-<circle cx="774" cy="922" r="20" fill="#f2c600" opacity="0.25"/>
-<rect x="762" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
-<circle cx="774" cy="922" r="7" fill="#f2c600"/>
-<rect x="300.2" y="962" width="535.6" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="568.0" y="976" class="label">Light strip: 8 lights, with a cable: yellow (DIN), red (5V), black (GND)</text>
+<circle cx="390" cy="922" r="20" fill="#d93030" opacity="0.25"/>
+<rect x="378" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="390" cy="922" r="7" fill="#d93030"/>
+<polygon points="416.0,916 426.0,922 416.0,928" fill="#777"/>
+<circle cx="452" cy="922" r="20" fill="#2f9e44" opacity="0.25"/>
+<rect x="440" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="452" cy="922" r="7" fill="#2f9e44"/>
+<polygon points="478.0,916 488.0,922 478.0,928" fill="#777"/>
+<circle cx="514" cy="922" r="20" fill="#f2c600" opacity="0.25"/>
+<rect x="502" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="514" cy="922" r="7" fill="#f2c600"/>
+<polygon points="540.0,916 550.0,922 540.0,928" fill="#777"/>
+<circle cx="576" cy="922" r="20" fill="#2f6fd9" opacity="0.25"/>
+<rect x="564" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="576" cy="922" r="7" fill="#2f6fd9"/>
+<polygon points="602.0,916 612.0,922 602.0,928" fill="#777"/>
+<circle cx="638" cy="922" r="20" fill="#f08c00" opacity="0.25"/>
+<rect x="626" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="638" cy="922" r="7" fill="#f08c00"/>
+<polygon points="664.0,916 674.0,922 664.0,928" fill="#777"/>
+<circle cx="700" cy="922" r="20" fill="#d93030" opacity="0.25"/>
+<rect x="688" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="700" cy="922" r="7" fill="#d93030"/>
+<polygon points="726.0,916 736.0,922 726.0,928" fill="#777"/>
+<circle cx="762" cy="922" r="20" fill="#2f9e44" opacity="0.25"/>
+<rect x="750" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="762" cy="922" r="7" fill="#2f9e44"/>
+<polygon points="788.0,916 798.0,922 788.0,928" fill="#777"/>
+<circle cx="824" cy="922" r="20" fill="#f2c600" opacity="0.25"/>
+<rect x="812" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
+<circle cx="824" cy="922" r="7" fill="#f2c600"/>
+<rect x="536.35" y="962" width="163.29999999999998" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="618.0" y="976" class="label">Light strip: 8 lights</text>
 <path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
 <path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
 <path d="M257.0,382 L259.0,342 L266.0,336 L273.0,342 L275.0,382 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
@@ -197,18 +206,19 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <path d="M625.0,536 L627.0,576 L634.0,582 L641.0,576 L643.0,536 Z" fill="#222222" stroke="#222" stroke-width="2"/>
 <line x1="634.0" y1="580" x2="634.0" y2="540" stroke="#222" stroke-width="1.5"/>
 <text x="72" y="1040" class="head left">The crocodile clips</text>
-<line x1="72" y1="1061" x2="106" y2="1061" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1061" x2="106" y2="1061" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1066" class="note left">Pin 0 to the strip's yellow wire (DIN: data in, where your code talks to the lights).</text>
-<line x1="72" y1="1087" x2="106" y2="1087" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1087" x2="106" y2="1087" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1092" class="note left">3V to the strip's red wire (5V). The lights run happily on 3 V, just a bit dimmer.</text>
-<line x1="72" y1="1113" x2="106" y2="1113" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1113" x2="106" y2="1113" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1118" class="note left">GND to the strip's black wire (GND).</text>
-<text x="122" y="1138" class="note left">No extra power: the micro:bit's USB cable or battery pack powers the lights too.</text>
-<text x="122" y="1158" class="note left">8 lights, at brightness 40 or less.</text>
-<polygon points="89,1164 106,1188 72,1188" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
-<text x="89" y="1185" class="tiny">!</text>
-<text x="122" y="1184" class="note left warn">Check the cable's colours: yellow data, red power, black GND. A white wire, if there is one, isn't used.</text>
+<text x="122" y="1060" class="note left">Jumper wires in the converter's yellow, red and black holes (white stays empty).</text>
+<line x1="72" y1="1081" x2="106" y2="1081" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1081" x2="106" y2="1081" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1086" class="note left">Pin 0 to the yellow one (DIN: data in, where your code talks to the lights).</text>
+<line x1="72" y1="1107" x2="106" y2="1107" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1107" x2="106" y2="1107" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1112" class="note left">3V to the red one (5V). The lights run happily on 3 V, just a bit dimmer.</text>
+<line x1="72" y1="1133" x2="106" y2="1133" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1133" x2="106" y2="1133" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1138" class="note left">GND to the black one (GND).</text>
+<text x="122" y="1158" class="note left">No extra power: the micro:bit's USB cable or battery pack powers the lights too.</text>
+<text x="122" y="1178" class="note left">8 lights, at brightness 40 or less.</text>
+<polygon points="89,1184 106,1208 72,1208" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
+<text x="89" y="1205" class="tiny">!</text>
+<text x="122" y="1204" class="note left warn">Check the converter's colours: yellow data, red power, black GND. The white one isn't used.</text>
 </svg>

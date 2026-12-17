@@ -5,7 +5,7 @@ Make a strip of 8 coloured lights flash red and blue, then your own patterns. A 
 ### Clip it on
 Three crocodile clips: the micro:bit's **pin 0** to the **yellow** wire, **3V** to **red**, **GND** to **black** (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).
 
-![Wiring diagram: crocodile clips from the micro:bit's pin 0 to the strip cable's yellow wire, 3V to red, and GND to black. A white wire, if there is one, isn't used.](../diagrams/xmas_microbit_power.png)
+![Wiring diagram: crocodile clips from the micro:bit's pin 0 to the jumper wire in the strip converter's yellow hole, 3V to red, and GND to black. The white one isn't used.](../diagrams/xmas_microbit_power.png)
 
 ### Code it
 Delete what's in the editor and type this in. `np` is the strip: light 0 is `np[0]`, and each light holds three numbers, (red, green, blue). **Keep the numbers at 40 or less**: that's bright enough, and safe for the micro:bit's power.

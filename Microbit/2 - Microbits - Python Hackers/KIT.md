@@ -44,7 +44,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 ## From Blocks to Python's kit
 | Item | Per pair | Notes |
 |---|---|---|
-| Light strip piece (8 lights, with its Grove to male jumper cable) | 1 or 2 for the class | A flashing alarm light for any Week 6 vault that wants one. The cable's male pins push straight into the breadboard (yellow = data, red = power, black = GND, white not used). See [Blocks to Python's KIT.md](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md). |
+| Light strip piece (8 lights, with its converter and 3 male-to-male jumper wires) | 1 or 2 for the class | A flashing alarm light for any Week 6 vault that wants one. The jumper wires' other ends push straight into the breadboard (yellow = data, red = power, black = GND, white not used). See [Blocks to Python's KIT.md](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md). |
 
 ## Assistant prep
 - **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Snap a new pair off the header strip: the pack has plenty spare. Check every LED lights, and every button clicks.

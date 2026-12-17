@@ -612,7 +612,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <circle cx="552" cy="1102" r="20" fill="#f2c600" opacity="0.25"/>
 <rect x="540" y="1090" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
 <circle cx="552" cy="1102" r="7" fill="#f2c600"/>
-<rect x="16.150000000000034" y="1142" width="659.6999999999999" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="346.0" y="1156" class="label">A short piece of light strip (8 lights): the pins of its cable pushed into the breadboard</text>
+<rect x="-27.649999999999977" y="1142" width="747.3" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="346.0" y="1156" class="label">A short piece of light strip (8 lights): the jumper wires in its converter pushed into the breadboard</text>
 <path d="M198.0,420 C198.0,526.0 198,526.0 198,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
 <path d="M198.0,420 C198.0,526.0 198,526.0 198,632" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
 <rect x="192.0" y="414" width="12" height="12" rx="2" fill="#222"/>
@@ -711,7 +711,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="122" y="1246" class="note left">Pin 0 to j5. A short wire jumps the middle gap from f5 to e5.</text>
 <line x1="72" y1="1267" x2="106" y2="1267" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1267" x2="106" y2="1267" stroke="#f2c600" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1272" class="note left">The strip cable's yellow (data) pin goes in a5. Its white one isn't used.</text>
+<text x="122" y="1272" class="note left">The jumper in the converter's yellow (data) hole goes in a5. Its white hole stays empty.</text>
 <line x1="72" y1="1293" x2="106" y2="1293" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1293" x2="106" y2="1293" stroke="#f08c00" stroke-width="6" stroke-linecap="round"/>
 <text x="122" y="1298" class="note left">3V to j20, the sensor's VCC. A short red wire from i20 to the top + line.</text>
@@ -726,7 +726,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="122" y="1376" class="note left">Pin 1 to j21 (TRIG), pin 2 to j22 (ECHO), and j23 (GND) to the top − line.</text>
 <polygon points="89,1382 106,1406 72,1406" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
 <text x="89" y="1403" class="tiny">!</text>
-<text x="122" y="1402" class="note left warn">Check your strip cable's colours on the first one: yellow data, red power, black GND.</text>
+<text x="122" y="1402" class="note left warn">Check the converter's colours on the first one: yellow data, red power, black GND.</text>
 <text x="122" y="1422" class="note left">The strip runs from the micro:bit's 3V: keep its brightness at 40 or less.</text>
 <text x="72" y="1456" class="note left">Shaded: each numbered line of five holes (a–e, or f–j) is joined inside the breadboard.</text>
 </svg>

@@ -180,7 +180,7 @@ One set for the teacher, not one per kit: Week 4's demo of how a real lock is pi
 ## Already in the cupboard
 Not on this list (see [CUPBOARD.md](../../CUPBOARD.md)):
 - **micro:bits** (all V2), battery packs, USB cables, storage boxes.
-- **From Blocks to Python:** the light strip pieces (8 lights, each with a Grove to male jumper cable) and crocodile leads (see [its BOM](../1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)). The strip can be a flashing alarm light in Week 6.
+- **From Blocks to Python:** the light strip pieces (8 lights, each with its converter and 3 male-to-male jumper wires) and crocodile leads (see [its BOM](../1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md)). The strip can be a flashing alarm light in Week 6.
 - **The test kit** (see [The test kit](#the-test-kit-one-of-each-first)), once it's been bought and tried: it's the **assistants' demo kit**.
 - **Not counted: the club's 10 Pico kits.** They have breadboards, wires, resistors and LEDs, but they stay whole in case we run a Pico course. Nothing here is left off because of them. (Apart from the micro:bit breakouts, everything on this list works with a Pico too: 3.3 V, the same resistors.)
 - **Paper and pens** for the test tables, the safe-cracking tally and Week 6's vulnerability reports.

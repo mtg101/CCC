@@ -29,8 +29,8 @@ No headphones needed, in any week: the micro:bits beep out loud, and that's fine
 | Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
 | Sticky notes + marker | 1 note | 1 pad | Each pair's radio group number. Stops the class flooding each other's micro:bits. |
-| Light strip piece (NeoPixel-style, SK6812), 8 lights, cut from the plug end of a strip, with a Grove to male jumper cable plugged in, for the crocodile clips to grip | 1 | 7 | Cut from the plug end of a 50 cm strip (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
-| Crocodile clip leads | 7 | 49 | 3 for the strip (pin 0 to yellow, 3V to red, GND to black), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
+| Light strip piece (NeoPixel-style, SK6812), 8 lights, cut from the plug end of a strip, with its converter plugged in and 3 male-to-male jumper wires pushed into the converter's plug, for the crocodile clips to grip | 1 | 7 | Cut from the plug end of a 50 cm strip (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. |
+| Crocodile clip leads | 7 | 49 | 3 for the strip's jumper wires (pin 0 to the yellow one, 3V to red, GND to black), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
 | Optional: a speaker with an aux lead | | 1 | Kuro's own: plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
 | Optional: wired headphones | | a few | The club's (see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |
 | Soft pencil (2B or darker) and paper | | a few | For "What conducts?": a thick pencil line conducts. Bits of foil, spoons and coins are good to test too. |
@@ -43,7 +43,7 @@ The same strip pieces and crocodile leads as Week 2, shared between neighbours, 
 Two micro:bits per pair (one beacon, one detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. No strips.
 
 ### Assistant prep
-- Plug a Grove to male jumper cable into the **input** end of each of the 7 strips (the arrows on the strip point away from it). Then cut the first **8 lights** off that end with scissors, at the marked cut point. Fold the cable's unused **white** wire back with a bit of tape, so nobody clips onto it. Keep the leftover 22-light pieces in the cupboard for later courses.
+- Plug the converter that came with each strip into its **input** end (the arrows on the strip point away from it), and push a male-to-male jumper wire into each of the converter plug's **yellow**, **red** and **black** holes (the **white** one stays empty). Then cut the first **8 lights** off that end with scissors, at the marked cut point. Fold the converter's unused **white** wire back with a bit of tape. Keep the leftover 22-light pieces in the cupboard for later courses.
 - Bag each pair's set: a strip piece and 7 crocodile leads.
 - Set up one strip piece running a rainbow, to show at the start of Week 2.
 

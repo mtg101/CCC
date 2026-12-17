@@ -70,7 +70,7 @@ Everyone should try their code in the **simulator** first. It's faster than down
 - Is the USB cable a *data* cable? Charge-only cables are the #1 time-waster. Swap it.
 - Battery pack switched on, batteries not flat?
 - Radio: is the pair on the **same radio group number**, and nobody else on it?
-- Light strip: is pin 0 on the cable's **yellow** wire, 3V on **red** and GND on **black** (not white)? Is the cable pushed fully into the strip's plug? Nothing lights: check the brightness isn't 0, then the clips. A micro:bit that keeps restarting when the lights come on: fewer lights, or lower brightness.
+- Light strip: is pin 0 on the jumper in the converter's **yellow** hole, 3V on **red** and GND on **black** (not white)? Is the converter pushed fully into the strip's plug, and are the jumpers pushed fully into the converter's? Nothing lights: check the brightness isn't 0, then the clips. A micro:bit that keeps restarting when the lights come on: fewer lights, or lower brightness.
 - Light strip flickers when there's sound (Week 5)? Sound goes out of pin 0 too: add `pin=None` to the sound (`music.play(music.NYAN, pin=None)`).
 - Fruit piano does nothing? The student must hold the GND fruit (or the GND clip) with one hand while tapping the others.
 - Python won't run? Look at the red underline: usually indentation (the spaces at the start of a line), a missing `:` or bracket, or a capital letter in the wrong place.

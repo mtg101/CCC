@@ -52,11 +52,14 @@ The real levels have to be found on our floor ([session 3](#session-3-at-the-clu
 - [ ] **Not on a micro:bit:** watch the two Khan Academy videos the tests page links ([Unit testing](https://www.youtube.com/watch?v=3OmfTIf-SOU), [Debugging with test cases](https://www.youtube.com/watch?v=eNmRjbVIZ0s)): do they suit our students?
 
 ## Session 2: at home with the kit: the strip, clips and fruit
-**You need:** the same as session 1, plus **one** light strip (still whole), one Grove to male jumper cable, 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one.
+**You need:** the same as session 1, plus **one** light strip (still whole), 3 male-to-male jumper wires, 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one.
 
 ### The strip, before cutting the other 6
-- [ ] **The cable:** does the Grove cable plug into the strip's input end (the arrows pointing away from it)? Are its colours **yellow** data, **red** power, **black** GND, with a **white** one spare? (Every diagram and page says yellow, red, black.)
-- [ ] **The clips:** do the crocodile clips grip the cable's pins without slipping off?
+
+![Testing a whole strip: the converter that came with it plugs into the strip's input end, male-to-male jumper wires push into the converter's Grove plug, and crocodile clips join them to pin 0 (data), 3V (power) and GND.](diagrams/strip_test.png)
+
+- [x] **The plug** (17 December 2026): the Grove cables we bought don't fit (two plugs), but male-to-male jumper wires pushed into the strip's own converter work. Are the converter's colours **yellow** data, **red** power, **black** GND, with a **white** one spare? (Every diagram and page says yellow, red, black.)
+- [ ] **The clips:** do the crocodile clips grip the jumper wires without slipping off?
 - [ ] **Light it** ([light strip guide](christmas_lights.md#step-1-light-it-up) Step 1, in MakeCode): pin 0 to yellow, 3V to red, GND to black, brightness 40. Red? (If green, the colour order is wrong: which format works?)
 - [ ] **All 30 lights at brightness 40** on the micro:bit's 3V: does the micro:bit restart, or do the far lights go dim or odd colours? Then cut 8 off (do the cut marks show through the coating?) and try the 8.
 - [ ] **A resistor?** Any flicker or a dead first light without one? If so, try a 220 Ω from Python Hackers' pack in the yellow lead.
