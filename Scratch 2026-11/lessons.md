@@ -293,6 +293,8 @@ Remember the music demo last week using lots of micro:bits? Now you can make you
         - if the teacher has a loudspeaker or headphones they can show you how to connect it to the micro:bit with crocodile clips
     - **A tiny screen:** the tracker can show the four sounds as moving pictures on a tiny screen
         - if the teacher has a micro:bit wired up to a tiny OLED screen they can show you how that works too!
+    - **A light strip:** the tracker can make a strip of lights flash and change colour along with your music
+        - if the teacher has a light strip on crocodile clips they can show you how to light up your song!
 
 ### Before you go
 - show your scene and your tune to your family when they pick you up

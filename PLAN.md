@@ -4,7 +4,7 @@ What's still to do, course by course. Back to the [README](README.md).
 Only future work goes here. Take things off once they're done (git history keeps the record).
 
 ## Focus: ready by the end of 2026
-**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: a first full version is done (13 December), and all the kit's here and counted (the light strip tested, 17 December): it's refined, and nothing more needs testing first: now check every week has **enough to do** for a whole hour: see [its to-do list](#microbit-1-blocks-to-python). Buy about £4 of fruit before Week 2.
+**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: a first full version is done (13 December), and all the kit's here and counted (17 December): it's refined. Two things left: **fix the light strips** (they only show red on the micro:bit's 3V), and check every week has **enough to do** for a whole hour: see [its to-do list](#microbit-1-blocks-to-python). Buy about £4 of fruit before Week 2.
 
 **Scratch 2026-11, Class 6 (19 December):** students make a winter tune in the Techno:bit tracker alongside their Scratch scene ([handout](Scratch%202026-11/class_6_handout.md)). Nothing can be tried before the class, so on the day:
 - [ ] Get the micro:bits and cables out of the cupboard, and see whether the tracker's **Send to micro:bit** works on the school's laptops. Count the micro:bits back in before students leave. Add what happened to [learnings.md](Scratch%202026-11/learnings.md).
@@ -15,7 +15,7 @@ Parked until then: micro:bit 2 and 3 (still taking new ideas, but no building, t
 | Course | Next step |
 |---|---|
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Iterate when feedback comes in from the club |
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Refined, kit's here and the strip works: check every week has enough to do, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Refined and the kit's here: fix the light strips (only red on 3V), and check every week has enough to do, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Parked, still taking ideas. Then build each week's circuit with a test kit, then order the class kit (about £404 with the test kit) |
 | [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Parked, still taking ideas. Then answer the kit questions (which robots, camera, drones); check the draft BOM |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
@@ -29,6 +29,11 @@ To do, when feedback comes in from the teachers, assistants and students who use
 Start at the [course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link **mb-btp**). The kit's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md) is mb-btp-bom.
 
 To do, in this order:
+- [ ] **Fix the light strips: they only show red** (found 17 December 2026, while adding light strip effects to the Techno:bit tracker). On USB, on the micro:bit's 3V, the new M5Stack strips show only red, **even a single light**, so it isn't the strip's length. Kuro's older strips, cut to 8 lights, show every colour. With the strip on pin 0 while the tracker played, all 30 lights went bright white. That's probably not the strip working: sound comes out of pin 0 too (our Week 5 pages warn about it), so the strip was fed the music as data, and garbage often shows as bright white. The very first test only ever showed red, so it couldn't catch this. Weeks 2 and 5, the light strip guide and Python Hackers all use the strips, so this comes first:
+  1. **Hardware or code?** In MakeCode, with nothing else in the program and no sound, strip on pin 0, brightness 40: **show color green**, then **blue**. If they work, the strips are fine on 3V and the problem is in the tracker's code (and the tracker should keep the strip off pin 0, or play with `pin=None`). If MakeCode can't either, it's the hardware.
+  2. **If it's the hardware, try the power:** red needs about 2 V inside each light, green and blue about 3 V, and these strips are made for 5 V. Try one strip on 4.5 V from a 3×AA battery box with wire leads (about £2; we only have the micro:bits' 2×AAA packs, 3 V). The box's + to the strip's red wire, its − to the strip's black wire, the strip's black also to the micro:bit's GND, yellow to pin 0 as now. Never join the box's + to the micro:bit: 4.5 V would damage it.
+  3. **Which are the older strips that work?** If the new ones can't be made to work, buying those instead may be the simplest fix.
+  4. **Then update everything** the fix changes: the BOM (and its totals), KIT, PURCHASES, CUPBOARD, the wiring diagrams, the light strip guide (it says the lights "run fine on 3 V, just a little dimmer", and its first test shows red), Weeks 2 and 5, and Python Hackers' KIT and BOM.
 - [ ] **Enough to do every week?** Refining is done (first full version 13 December 2026; reshaped 14 December; every tutorial reviewed and made standalone 15 to 16 December; Week 6 made partly about measuring and tuning the radio, 17 December). The open question: does each week have enough for a whole hour, for the fastest students too? Counted on 17 December 2026 (Today steps, More, challenges):
   - Week 1: 3 Today, 6 More (MakeCode's quick games). Week 3: 5, 1, and 7 challenges. Week 4: 4, 3, 6 challenges. Week 5: 5, 5, 6 challenges. Week 6: 5, 5, 9 challenges (and the fullest Today, now it has measuring).
   - Week 2 was the thinnest (3 Today, 2 More pages): its More now also has the light strip guide's Steps 3 and 4 and its stretch ideas (17 December 2026; not Step 5, flip it to Python, which would spoil Week 3).
