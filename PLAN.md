@@ -7,7 +7,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 **[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**: a first full version is done (13 December), and all the kit's here and counted (the light strip tested, 17 December): it's refined, and nothing more needs testing first: now check every week has **enough to do** for a whole hour: see [its to-do list](#microbit-1-blocks-to-python). Buy about £4 of fruit before Week 2.
 
 **Scratch 2026-11, Class 6 (19 December):** students make a winter tune in the Techno:bit tracker alongside their Scratch scene ([handout](Scratch%202026-11/class_6_handout.md)). Nothing can be tried before the class, so on the day:
-- [ ] Get the micro:bits, cables and battery packs out of the cupboard, and see whether the tracker's **Send to micro:bit** and **Share…** work on the school's laptops (does a phone read the QR code off the school's screen, play the song, and send the link on?). Add what happened to [learnings.md](Scratch%202026-11/learnings.md).
+- [ ] Get the micro:bits and cables out of the cupboard, and see whether the tracker's **Send to micro:bit** works on the school's laptops. Count the micro:bits back in before students leave. Add what happened to [learnings.md](Scratch%202026-11/learnings.md).
 
 Parked until then: micro:bit 2 and 3 (still taking new ideas, but no building, testing or ordering), everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
 
