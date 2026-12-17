@@ -38,4 +38,4 @@ Each pair shares one light strip and one set of fruit in Week 2 (a pair week), p
 **Fruit:** buy it the day before Week 2, so it's fresh and firm. Students mustn't eat it afterwards: it's had crocodile clips on it, and been handled by the whole class (and ask the Club Manager about allergies first). Take it home, or compost it.
 
 ## When it arrived
-All unpacked and counted on 17 December 2026: everything was there (see [CUPBOARD.md](../../CUPBOARD.md)). One strip was tested the same day, and works with male-to-male jumper wires pushed into its converter. The rest of the checks are in [device_tests.md](device_tests.md), on the to-do list in [PLAN.md](../../PLAN.md).
+All unpacked and counted on 17 December 2026: everything was there (see [CUPBOARD.md](../../CUPBOARD.md)). One strip was tested the same day, and works with male-to-male jumper wires pushed into its converter. Nothing else needs testing before the course (see [device_tests.md](device_tests.md)).
