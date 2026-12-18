@@ -1,0 +1,179 @@
+# Week 5 · micro:bits: Blocks to Python
+## Finished code: Real Python
+> **Only for a class you missed, or to play with at home.** In class, don't copy and paste: you learn by typing the code and fixing it. Stuck? Ask an assistant.
+
+Every program from Week 5's tutorials, finished, ready to copy and paste. (Not the challenges: they're yours to work out.)
+
+**How to use it:**
+1. Open the micro:bit Python editor: https://python.microbit.org/
+2. Click in the code, select it all (**Ctrl+A**) and paste over it (**Ctrl+V**).
+3. Try it in the simulator, then [send it to your micro:bit](../week_5.md#send-it-to-your-microbit).
+
+### Start here: make it talk
+From: [Week 5's page](../week_5.md)
+
+```python
+from microbit import *
+import speech
+
+speech.say("Hello! I am a micro:bit")
+```
+
+### What's different: the button loop
+From: [its tutorial](w5_whats_different.md)
+
+```python
+from microbit import *
+
+while True:
+    if button_a.was_pressed():
+        display.show(Image.HEART)
+    sleep(100)
+```
+
+### A talking magic 8-ball
+From: [its tutorial](w5_talking_8ball.md)
+
+```python
+from microbit import *
+import speech
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask me later", "Definitely",
+           "No way", "Of course", "I don't think so"]
+
+while True:
+    if accelerometer.was_gesture('shake'):
+        display.show(Image.SURPRISED)
+        speech.say(random.choice(answers))
+        display.clear()
+    sleep(100)
+```
+
+### When it goes wrong: the 8-ball with print
+From: [its tutorial](w5_when_it_goes_wrong.md)
+
+```python
+from microbit import *
+import speech
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask me later", "Definitely",
+           "No way", "Of course", "I don't think so"]
+
+while True:
+    if accelerometer.was_gesture('shake'):
+        display.show(Image.SURPRISED)
+        answer = random.choice(answers)
+        print("Shaken! Picked:", answer)
+        speech.say(answer)
+        display.clear()
+    sleep(100)
+```
+
+### The light strip, in Python
+From: [its tutorial](w5_light_strip.md). Needs the light strip clipped on, as its tutorial shows.
+
+```python
+from microbit import *
+import neopixel
+
+np = neopixel.NeoPixel(pin0, 30)
+
+def fill(colour):
+    for i in range(len(np)):
+        np[i] = colour
+    np.show()
+
+while True:
+    fill((40, 0, 0))   # red
+    sleep(500)
+    fill((0, 0, 40))   # blue
+    sleep(500)
+```
+
+### Real Python: ready-made animations
+From: [its tutorial](w5_real_python_tricks.md)
+
+```python
+from microbit import *
+display.show(Image.ALL_CLOCKS, loop=True, delay=100)
+```
+
+### Real Python: pictures with brightness
+From: [its tutorial](w5_real_python_tricks.md)
+
+```python
+from microbit import *
+ghost = Image("09990:90909:99999:99999:90909")
+display.show(ghost)
+ghost2 = Image("09990:95959:99999:99999:90909")
+display.show([ghost, ghost2], delay=300, loop=True)
+```
+
+### Real Python: enormous numbers
+From: [its tutorial](w5_real_python_tricks.md)
+
+```python
+from microbit import *
+display.scroll(2 ** 100)
+display.scroll(9 ** 50)
+```
+
+### Real Python: word tricks
+From: [its tutorial](w5_real_python_tricks.md)
+
+```python
+from microbit import *
+import speech
+word = "hello"
+display.scroll("".join(reversed(word)))
+speech.say(word.upper())
+display.scroll("".join(reversed("racecar")))
+```
+
+### Real Python: a dictionary
+From: [its tutorial](w5_real_python_tricks.md)
+
+```python
+from microbit import *
+import speech
+sounds = {"cat": "meow", "dog": "woof", "cow": "moo"}
+speech.say(sounds["dog"])
+import random
+while True:
+    if button_a.was_pressed():
+        name = random.choice(list(sounds))
+        speech.say(sounds[name])
+    sleep(100)
+```
+
+### Make it sing
+From: [its tutorial](w5_sing.md)
+
+```python
+from microbit import *
+import music
+
+music.play(music.NYAN)
+music.play(["C4:4", "D4", "E4", "C4", "C4", "D4", "E4", "C4"])
+```
+
+### Log data like a scientist
+From: [its tutorial](w5_data_log.md)
+
+```python
+from microbit import *
+import log
+
+log.set_labels("temperature", "light", timestamp=log.SECONDS)
+
+while True:
+    log.add({"temperature": temperature(), "light": display.read_light_level()})
+    display.show(Image.YES)
+    sleep(10000)
+```
+
+---
+
+Back to [Week 5's page](../week_5.md).

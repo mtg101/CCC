@@ -89,6 +89,7 @@ The test is [Microbit/tools/code_tests/test_code.js](Microbit/tools/code_tests/t
 
 ## What it checks
 - **Every code block on the course's pages has a test.** It finds every ` ```python ` block on the pages, and fails if one has no case in `cases.js` (so new code can't go untested), or if a case names a block that's gone.
+- **The finished code pages match.** Weeks 3 to 6's finished code pages (`tutorials/w3_finished_code.md` to `w6_`: each tutorial's program, to copy and paste) are written by `make_finished_code.js` from the tested cases listed in `finished.js`. Their code isn't tested again: the test checks each page is exactly what the script would write now.
 - **MakeCode (Weeks 3 and 4):** each program gets no red squiggle, then flips to Blocks with nothing left as a grey `<python code>` block. Where a page shows the Python MakeCode writes from blocks (the dice, Guess the Python), flipping back must give the same lines. The bug hunt's broken programs must get a red squiggle.
 - **python.microbit.org (Weeks 5 and 6):** each program gets no red underline in the editor, and runs in its simulator without stopping on an error.
 - **The answers:** where a page says what code will do, it runs it and checks: Week 4's read-the-code answers (10; 0, 1, 2; fish; 10; 25), the combo score, `2 ** 100`, the talking 8-ball's answers, `All tests passed` in Week 6, and so on. It presses the simulator's buttons, shakes it, and sends it radio messages. What a program would show on the lights is written to serial instead, so the test can read it.
@@ -107,7 +108,8 @@ It can't check the real micro:bit (sensors, sound, radio range, the light strip)
 1. **Open the failed run** and read the `FAILED` list at the end: each line names the case and what went wrong (a squiggle's message, what the program showed and what was expected). If a case got stuck, a screenshot of the editor is kept under **Artifacts** (**stuck**).
 2. **"the editor didn't respond":** run it again by hand. A website being slow is a blip; every case already gets two tries.
 3. **A code block with no test:** someone added code to a page. Add a case for it to `cases.js` (copy one like it).
-4. **Anything else:** either the page's code is wrong (fix the page: that's what the test is for), or an editor changed how it works (fix the case, or `editors.js` if the editor's buttons moved). Claude Code can do this: ask it to "find out why the micro:bit code tests are failing".
+4. **A finished code page out of date:** a tutorial's code changed. Run `node make_finished_code.js` in `Microbit/tools/code_tests/` and commit the pages it rewrites.
+5. **Anything else:** either the page's code is wrong (fix the page: that's what the test is for), or an editor changed how it works (fix the case, or `editors.js` if the editor's buttons moved). Claude Code can do this: ask it to "find out why the micro:bit code tests are failing".
 
 ## Running it on your own computer
 With Node installed, from `Microbit/tools/code_tests/`: `npm install` once, then `node test_code.js` (every case) or `node test_code.js "Week 4"` (only the cases whose name has "Week 4" in it). It uses Edge or Chrome, hidden. It ends with `OK`, or `FAILED` and the list.

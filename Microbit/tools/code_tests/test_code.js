@@ -9,6 +9,8 @@ const path = require("path");
 const { codeBlocks } = require("./pages.js");
 const { launch, newPage, MakeCode, PythonEditor, sleep } = require("./editors.js");
 const { course, cases } = require("./cases.js");
+const fs = require("fs");
+const { build, isFinishedPage } = require("./make_finished_code.js");
 
 const COURSE = path.resolve(__dirname, "..", "..", course);
 
@@ -126,7 +128,15 @@ async function micropythonCase(py, c, code) {
 
   // Every block on the pages has a test, and every test's block is still there.
   const used = new Set(cases.flatMap((c) => [c.block, ...(c.uses || [])].filter(Boolean)));
-  for (const id of Object.keys(blocks)) if (!used.has(id)) failures.push(`${id}: a code block with no test (add one to cases.js)`);
+  for (const id of Object.keys(blocks)) if (!used.has(id) && !isFinishedPage(id)) failures.push(`${id}: a code block with no test (add one to cases.js)`);
+  // The finished code pages are copies of tested cases (finished.js): they only have to match.
+  try {
+    for (const [rel, text] of Object.entries(build())) {
+      const file = path.join(COURSE, rel);
+      const now = fs.existsSync(file) ? fs.readFileSync(file, "utf8").replace(/\r/g, "") : null;
+      if (now !== text) failures.push(`${rel}: out of date with the tutorials (run: node make_finished_code.js)`);
+    }
+  } catch (e) { failures.push(`the finished code pages: ${e.message}`); }
   for (const id of used) if (!(id in blocks)) failures.push(`cases.js names ${id}, but there's no such code block (moved, or taken out?)`);
 
   const todo = cases.filter((c) => !filter || c.name.includes(filter));

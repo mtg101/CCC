@@ -55,6 +55,7 @@ Try your code in the editor's simulator first. Then plug your micro:bit in with 
 - Leave your best program running on your micro:bit, and show your family what you made when they pick you up!
 - Unclip the strip and put it and the clips back where an assistant says.
 - python.microbit.org has no share links. Everything on this week's pages is there to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
+- **Missed this class, or want to play at home?** [The finished code](tutorials/w5_finished_code.md): every program from this week's tutorials, ready to copy and paste. **Not in class:** you learn by typing it and fixing it, so if you're stuck, ask an assistant.
 
 ---
 
