@@ -13,6 +13,7 @@ Make your own music on a web page, the **Techno:bit tracker**, and play it on yo
 
 ### Change it
 - Make it faster or slower, try a different instrument, add a second part that plays after the first.
+- **Light it up:** clip on the light strip (on **pin 1** this time, not pin 0) and pick an effect under **LED strip** in the tracker: the lights play along. Or clip on a louder speaker. How: [Techno:bit extras](../../techno_bit_extras.md).
 - **With a friend:** take turns on one laptop: one of you makes the drums and bass, the other adds the tune on top.
 - **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask an assistant to show you.
 

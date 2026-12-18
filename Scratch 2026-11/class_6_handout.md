@@ -38,7 +38,7 @@ Remember the music demo last week using lots of micro:bits? Now you can make you
     - The light on the back of the micro:bit flashes while your song downloads, then it plays straight away (**A** pauses it, **B** stops it).
     - Changed your song? Press **Send to micro:bit** again: no box this time.
     - **Doesn't work?** Check the cable's pushed in at both ends, and you're in Chrome or Edge. Still stuck? Press **Download .hex**, open the laptop's file explorer, and drag the file onto the **MICROBIT** drive. Ask an assistant if you're not sure how. (More help: [connecting your micro:bit](../Microbit/connecting.md#if-it-doesnt-work).)
-6. **Teacher extras:** once you've made your own tune, the teacher might have other parts to connect to your micro:bit:
+6. **Teacher extras:** once you've made your own tune, the teacher might have other parts to connect to your micro:bit. Want to try them yourself, here or at home? **[How to wire them up](../Microbit/techno_bit_extras.md)**.
     - **A loudspeaker:** four notes at once on the micro:bit's tiny speaker is very quiet
         - if the teacher has a loudspeaker or headphones they can show you how to connect it to the micro:bit with crocodile clips
     - **A tiny screen:** the tracker can show the four sounds as moving pictures on a tiny screen

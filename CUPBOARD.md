@@ -12,6 +12,8 @@ For [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%
 - **Strip clips: 25 on order** (DFRobot FIT0865, 5 packs of 5, ordered 17 December 2026): 14 for cutting the strips, the rest spares.
 - **Crocodile leads: 60** (Kitronik 2485, 150 mm, 6 packs of 10).
 - **Jumper wires: 1 mixed pack** (10 cm, male/male, male/female and female/female): 21 male-to-male go in the strips' converters, the rest are spares.
+- **USB to crocodile clip cables: 10** (The Pi Hut, 5 packs of 2, December 2026): 5V power from a USB port or charger.
+- **3-pin JST leads: 10 pairs** (male and female ends, with wires; Amazon, December 2026): a male end plugs straight into a light strip's input plug.
 - **Grove to male jumper cables: 15** (3 packs of 5). They don't fit the strips (two plugs); kept for anything with a Grove socket.
 
 ## Raspberry Pi Pico kits: 10 (counted 12 December 2026)

@@ -38,6 +38,12 @@ Each one opens in a new tab. Go in order.
 - **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.
 - **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a choose-your-path story...
 - **[Your own techno track](tutorials/w5_techno.md):** make music in the Techno:bit tracker, and play it on your micro:bit.
+- **Official micro:bit projects** (from the Micro:bit Educational Foundation): on each page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas.
+  - [Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python): a different tune on each button.
+  - [Frère Jacques loops](https://microbit.org/projects/make-it-code-it/frere-jacques-tune/?editor=python): a tune, with loops.
+  - [Clap lights](https://microbit.org/projects/make-it-code-it/clap-lights/?editor=python): clap to turn the lights on and off.
+  - [Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python): how noisy is it? A bar chart from the microphone.
+  - [Sound logger](https://microbit.org/projects/make-it-code-it/sound-logger/?editor=python): log how loud it gets, over time.
 
 ### Send it to your micro:bit
 Try your code in the editor's simulator first. Then plug your micro:bit in with the USB cable and click **Send to micro:bit**.

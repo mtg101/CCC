@@ -125,6 +125,8 @@ Whatever the class decides to make, it's published on **GitHub Pages**, from the
 
 So some tickets will hit a wall: "a world high-score table" gets "not on GitHub Pages: here's why, and here's what we could do instead". Working out what fits the platform, or what a bigger platform would cost, is real product and developer thinking. It's the same at work for grown-up developers: in Kuro's job, the company's platform decides which traffic director (a Kubernetes "ingress controller") his team can use, and the only way it can share players out between servers is taking turns ("round robin"). You build the best thing you can inside the limits you're given, and argue for better ones when it matters.
 
+**What we could do instead:** keep the game on GitHub Pages and add a separate backend service it calls, like Supabase for a shared high-score table. That brings its own lessons: keys in public code, locking the data down, and strangers being able to send things to the club's game, not just see it. Options, free plans and rules: [backends.md](backends.md). Not decided for this course: a stretch, or the start of a later one.
+
 **2. Everyone can see it, as it's made.** Families can watch the game grow, release by release, at its link. So can anyone else on the internet, and the code too. So, as a group, in week 1 and whenever a ticket raises it:
 - **What should never go in?** Anything personal: real names, photos, voices, where we live or go to school. Anything we wouldn't want a stranger (or a future employer) to see: it's public, and copies can last even after we delete it.
 - **It speaks for us:** the club's name is on it. Is everything in it kind, and OK for anyone of any age to see?

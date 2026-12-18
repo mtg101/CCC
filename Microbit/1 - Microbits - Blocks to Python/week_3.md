@@ -42,6 +42,11 @@ Each one opens in a new tab. Go in order: each one uses the one before.
 
 ### More
 - **[Challenges: Python first](tutorials/w3_challenges.md):** seven to try, getting harder. Type them in Python, and only flip to Blocks at the end: a thermometer with opinions, a rocket launch, your own `def`, a stopwatch, higher or lower...
+- **Official micro:bit projects** (from the Micro:bit Educational Foundation): build each one in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
+  - [Counter](https://microbit.org/projects/make-it-code-it/counter/): count anything with the buttons: a variable.
+  - [Graphical dice](https://microbit.org/projects/make-it-code-it/graphical-dice/): Week 1's dice, with dots instead of numbers.
+  - [Rock, paper, scissors](https://microbit.org/projects/make-it-code-it/rock-paper-scissors/): the classic game, for two players with two micro:bits.
+  - [micro:bit pet](https://microbit.org/projects/make-it-code-it/microbit-pet/): a pet that needs looking after, with sounds.
 
 ### Download it to your micro:bit
 Try it in the simulator first. Then plug your micro:bit in with the USB cable and click **Download**.

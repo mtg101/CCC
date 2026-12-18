@@ -43,6 +43,8 @@ If the micro:bit keeps restarting, or acts strangely when the lights come on, th
 
 If the colours come out wrong (red shows as green), your strip uses a different colour order. Try the other formats in the dropdown.
 
+**Only red, or only some lights?** A crocodile clip isn't gripping well: clip each one on again, firmly, right round the micro:bit's rings. Red needs the least power, so it's the colour left when a clip loses some.
+
 ## Step 2: Rainbow chase
 Keep the **set strip** and **set brightness** blocks, and swap **show color** for **strip show rainbow from 1 to 360**. Then:
 - **forever** → **strip rotate pixels by 1** → **strip show** → **pause 100 ms**

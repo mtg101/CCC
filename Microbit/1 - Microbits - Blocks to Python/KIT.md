@@ -29,7 +29,7 @@ No headphones needed, in any week: the micro:bits beep out loud, and that's fine
 | Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
 | Sticky notes + marker | 1 note | 1 pad | Each pair's radio group number. Stops the class flooding each other's micro:bits. |
-| Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with its converter plugged in and 3 male-to-male jumper wires pushed into the converter's plug, for the crocodile clips to grip | 1 | 7 | Kept whole (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. **Only shows red on 3V for now** (see [PLAN](../../PLAN.md)). |
+| Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with its converter plugged in and 3 male-to-male jumper wires pushed into the converter's plug, for the crocodile clips to grip | 1 | 7 | Kept whole (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. Clip on firmly: a loose clip shows only red. |
 | Crocodile clip leads | 7 | 49 | 3 for the strip's jumper wires (pin 0 to the yellow one, 3V to red, GND to black), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
 | Optional: a speaker with an aux lead | | 1 | Kuro's own: plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
 | Optional: wired headphones | | a few | The club's (see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |

@@ -8,6 +8,8 @@ micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
     xmas_microbit_power     Light strip: 30 lights on crocodile clips, powered by the micro:bit (Weeks 2 and 5)
     fruit_piano             Week 2: the fruit piano: crocodile clips from pins 1, 2 and GND onto fruit
     strip_test              Testing a whole strip: its converter, and male-to-male jumpers in the Grove plug (device tests)
+    techno_bit_strip        The Techno:bit tracker's light strip: the same strip, data on pin 1 (techno_bit_extras.md)
+    techno_bit_speaker      The Techno:bit tracker's louder speaker: pin 0 and GND onto an aux plug (techno_bit_extras.md)
 
 micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     breadboard_inside       Week 1: which holes are joined inside a breadboard
@@ -338,6 +340,52 @@ FRUIT_PIANO = {
         ("black", "GND to an orange you hold in one hand. Tap a fruit with the other: the circuit goes through you."),
         (None, "The clips only bite the skin (a pinched-up fold of peel): nothing goes into the fruit."),
         (None, "A third note needs no clip: the gold logo feels your finger (on logo pressed)."),
+    ],
+}
+
+# The Techno:bit tracker's light strip (Microbit/techno_bit_extras.md): the tree lights' strip, but data on pin 1,
+# because the tracker's player sends its sound out of pin 0 too.
+TECHNO_BIT_STRIP = {
+    "title": "Techno:bit: a light strip that plays along",
+    "breadboard": False,
+    "strip": {"x": 190, "y": 900, "leds": 6, "converter": {"gap": 160},
+              "cable": {"CABLE_DIN": ("DIN", "yellow", "1"), "CABLE_5V": ("5V", "red", "3V"),
+                        "CABLE_GND": ("GND", "black", "GND")},
+              "more": True, "label": "Light strip: up to 30 lights"},
+    "wires": [
+        {"from": "1", "to": "CABLE_DIN", "colour": "green", "clip": "both"},
+        {"from": "3V", "to": "CABLE_5V", "colour": "red", "clip": "both"},
+        {"from": "GND", "to": "CABLE_GND", "colour": "black", "clip": "both"},
+    ],
+    "notes_head": "The crocodile clips",
+    "notes": [
+        (None, "Jumper wires in the converter's yellow, red and black holes (white stays empty)."),
+        ("green", "Pin 1 to the yellow one (DIN). Not pin 0: the music comes out of pin 0."),
+        ("red", "3V to the red one (5V)."),
+        ("black", "GND to the black one (GND)."),
+        ("warn", "Clip on firmly, right round the rings: a loose clip makes the lights show only red."),
+        (None, "The tracker's player keeps the lights dim, so the micro:bit can power them."),
+    ],
+}
+
+# The Techno:bit tracker's louder speaker (Microbit/techno_bit_extras.md): the micro:bit sends its sound out of pin 0
+# as well as its own speaker, so two crocodile clips onto an aux cable's plug take it to a speaker's AUX IN.
+TECHNO_BIT_SPEAKER = {
+    "title": "Techno:bit: a louder speaker on two crocodile clips",
+    "breadboard": False,
+    "aux": {"x": 220, "y": 640},
+    "wires": [
+        {"from": "0", "to": "AUX_TIP", "colour": "green", "clip": "both"},
+        {"from": "GND", "to": "AUX_SLEEVE", "colour": "black", "clip": "both"},
+    ],
+    "notes_head": "The crocodile clips",
+    "notes": [
+        ("warn", "Turn the speaker's volume right down first, and switch it to AUX."),
+        ("black", "GND to the plug's sleeve (the long metal part by the handle). Clip GND first."),
+        ("green", "Pin 0 to the plug's tip (the very end): the sound."),
+        (None, "The ring in between isn't used. Don't let the two clips touch."),
+        (None, "Play the song, then turn the speaker up slowly. The micro:bit's own speaker plays too."),
+        (None, "Headphones clip on the same way (one ear only). Hold them away from your ears at first."),
     ],
 }
 
@@ -727,6 +775,8 @@ DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
     "fruit_piano": (BLOCKS, FRUIT_PIANO),
     "strip_test": (BLOCKS, STRIP_TEST),
+    "techno_bit_strip": (BLOCKS, TECHNO_BIT_STRIP),
+    "techno_bit_speaker": (BLOCKS, TECHNO_BIT_SPEAKER),
     "breadboard_inside": (HACKERS, BREADBOARD_INSIDE),
     "one_led": (HACKERS, ONE_LED),
     "traffic_lights": (HACKERS, TRAFFIC_LIGHTS),
@@ -853,6 +903,9 @@ def where(spot, circuit):
     if spot.startswith("CABLE_"):
         st = circuit["strip"]
         return PIN_X[st["cable"][spot][2]], st["y"] - CABLE_UP      # the tip of the wire's pin
+    if spot.startswith("AUX_"):
+        ax, ay = circuit["aux"]["x"], circuit["aux"]["y"]
+        return (ax + 22, ay - 14) if spot == "AUX_TIP" else (ax + 170, ay - 16)
     if spot.startswith("FRUIT"):
         fr = circuit["fruits"][int(spot[5:])]
         return (fr["x"], fr["y"] - 52) if fr["kind"] == "orange" else (fr["x"] - 58, fr["y"] - 34)
@@ -1349,6 +1402,35 @@ def svg_fruits(out, circuit):
         out.append(label(x, y + 92, fr["label"]))
 
 
+def svg_aux(out, circuit):
+    """A 3.5 mm aux cable's plug, lying flat, tip to the left, its cable running to a speaker on the right."""
+    a = circuit.get("aux")
+    if not a:
+        return
+    x, y = a["x"], a["y"]
+    metal, dark = "#c9c9c9", "#888"
+    out.append(f'<path d="M{x + 30},{y - 12} L{x + 12},{y - 12} Q{x},{y} {x + 12},{y + 12} L{x + 30},{y + 12} Z" '
+               f'fill="{metal}" stroke="{dark}" stroke-width="2"/>')                              # the tip
+    out.append(f'<rect x="{x + 30}" y="{y - 12}" width="8" height="24" fill="#222"/>')           # black rings between
+    out.append(f'<rect x="{x + 38}" y="{y - 12}" width="34" height="24" fill="{metal}" stroke="{dark}" stroke-width="2"/>')
+    out.append(f'<rect x="{x + 72}" y="{y - 12}" width="8" height="24" fill="#222"/>')
+    out.append(f'<rect x="{x + 80}" y="{y - 14}" width="150" height="28" fill="{metal}" stroke="{dark}" stroke-width="2"/>')
+    out.append(f'<rect x="{x + 230}" y="{y - 22}" width="110" height="44" rx="10" fill="#333"/>')  # the handle
+    sx, sy = 700, y - 70                                                                          # the speaker
+    out.append(f'<path d="M{x + 340},{y} C{x + 420},{y} {sx - 80},{sy + 80} {sx},{sy + 80}" fill="none" '
+               f'stroke="#333" stroke-width="10" stroke-linecap="round"/>')
+    out.append(f'<rect x="{sx}" y="{sy}" width="150" height="190" rx="14" fill="#444" stroke="#222" stroke-width="2"/>')
+    out.append(f'<circle cx="{sx + 75}" cy="{sy + 75}" r="50" fill="#2b2b2b" stroke="#666" stroke-width="4"/>')
+    out.append(f'<circle cx="{sx + 75}" cy="{sy + 75}" r="16" fill="#555"/>')
+    out.append(f'<circle cx="{sx + 30}" cy="{sy + 160}" r="7" fill="#111" stroke="#999" stroke-width="2"/>')
+    out.append(f'<text x="{sx + 44}" y="{sy + 165}" class="tiny2 left" fill="#eee">AUX IN</text>')
+    out.append(label(x + 22, y + 46, "tip"))
+    out.append(label(x + 55, y + 76, "ring: not used"))
+    out.append(label(x + 155, y + 46, "sleeve"))
+    out.append(label(x + 285, y + 52, "aux cable (3.5 mm)"))
+    out.append(label(sx + 75, sy + 222, "a speaker with an AUX IN socket"))
+
+
 def svg_cable(out, circuit):
     """The strip's converter: the Grove plug, with three male-to-male jumper wires pushed in for the crocodile clips."""
     st = circuit["strip"]
@@ -1510,6 +1592,9 @@ def build_svg(circuit):
     svg_free_leds(out, circuit)
     if circuit.get("free_leds"):
         bottom = max(bottom, max(l["at"][1] for l in circuit["free_leds"]) + 250)
+    svg_aux(out, circuit)
+    if circuit.get("aux"):
+        bottom = max(bottom, circuit["aux"]["y"] + 160)
     svg_fruits(out, circuit)
     if circuit.get("fruits"):
         bottom = max(bottom, max(fr["y"] for fr in circuit["fruits"]) + 100)

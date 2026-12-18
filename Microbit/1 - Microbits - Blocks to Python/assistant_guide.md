@@ -111,7 +111,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 
 ## Week 3: Blocks Are Python Too
 - **Today:** flip the dice (the Start here step), read your first Python, type one yourself, bug hunt, guess the Python, then a hungry pet (variables, by typing).
-- **More:** Challenges: Python first (seven, getting harder).
+- **More:** Challenges: Python first (seven, getting harder), and official micro:bit projects (built from their MakeCode code, then flipped).
 - **Watch for:**
   - The switch shows **Blocks | JavaScript** until someone on that laptop picks **Python** from the arrow ▾; then the browser remembers. A student seeing `{ }` and `;` is in JavaScript.
   - Flipping doesn't change the program, only how it's shown: make sure everyone gets that ("a clock with hands and a digital clock").
@@ -123,7 +123,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 
 ## Week 4: Why Type? Blocks vs Python (pairs)
 - **Today:** what's a list (the Start here step), a magic 8-ball two ways, two races (twice as fast with find and replace, then the 7 times table), loops and lists, then finding two bugs with the debugger. Finish with "talk about it".
-- **More:** Read the code, More jobs two ways (a stick person, a combo score, renaming a variable, sparkles), Challenges: lists and loops.
+- **More:** Read the code, More jobs two ways (a stick person, a combo score, renaming a variable, sparkles), Challenges: lists and loops, and official micro:bit projects.
 - **Watch for:**
   - Before the 8-ball, check every pair has tried `answers[3]` on a 3-item list and seen why it fails (in the simulator it scrolls **undefined**: there's nothing at number 3): the `- 1` in `randint(0, len(answers) - 1)` depends on it.
   - In the 8-ball and the races, one partner does Blocks and one Python: make sure they **swap** for the races. From loops and lists on, both are in Python: one types, one checks.
@@ -135,7 +135,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 ## Week 5: Real Python
 - **Set up:** the strips and crocodile leads, one strip between two neighbours (we have 7).
 - **Today:** make it talk (the Start here step), find your way round the editor, what's different from MakeCode, a talking magic 8-ball, when it goes wrong (error line numbers and `print`), then the light strip with their first function of their own (`fill`: ask "what would you call a function that does *this*?").
-- **More:** things only real Python can do, make it sing, log data like a scientist, Challenges: more Python, and the Techno:bit tracker.
+- **More:** things only real Python can do, make it sing, log data like a scientist, Challenges: more Python, the Techno:bit tracker, and official micro:bit projects (Open in Python).
 - **Watch for:**
   - **What's different from MakeCode is the step that matters most.** MicroPython has no events: instead of "on button pressed", the program is a `while True:` loop that keeps checking, with an `if` for each thing. Make sure everyone has typed the button program and added B before the 8-ball, or the 8-ball's loop is a mystery.
   - Missing `from microbit import *` or `import speech` at the top.
@@ -150,7 +150,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 - **Set up:** two micro:bits per pair (a beacon and a detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. Agree which rooms are ours before class.
 - **Today:** the beacon (the Start here step), build the detector (strength, then smoothing), **measure and tune it** (pairs write down the strength in five places, then choose their own `NEAR` and `FAR` for the 0 to 9 levels), then the hunt, then tune again and hunt again. **Nobody leaves the classroom** until their detector's level goes up and down as they walk to and from their own beacon. For the hunt, two pairs team up and each sets its detector to the other pair's number.
 - **Measuring:** pairs leave the beacon in the classroom and walk the detector to each place on the [tutorial](tutorials/w6_detector.md#step-3-measure-it)'s list, standing still a few seconds at each. An assistant goes with pairs measuring in the next room and further (the same rules as the hunt). Before class, draw the **class board** on the whiteboard: the five places down the side, a column per pair. Pairs add their numbers, and you ask: are they the same? Why not? (Walls, people standing in the way, which way the micro:bit faces, batteries.) Then they choose `NEAR` and `FAR` from their own numbers, or the class's middle ones. Rough timing: beacon and Steps 1 and 2 by 20 minutes in, measuring and tuning by 35, hunting from 35 to 50, then back for the chat.
-- **More:** make it harder (on the page), Challenges: more radio, Tests that check your code for you.
+- **More:** make it harder (on the page), Challenges: more radio, Tests that check your code for you, and official micro:bit projects (radio ones, including their own treasure hunt).
 - **Last few minutes:** gather everyone back, then a 2-minute chat on [how real programmers work](tutorials/w6_how_programmers_work.md): read out a few of the habits and ask "which of these did you do on this course?" (all of them). Then mention the club's Python course, and [christmas_lights.md](christmas_lights.md) for anyone getting a micro:bit as a present.
 - **Watch for:**
   - The simulator can't show distance: test on real micro:bits.

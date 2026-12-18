@@ -1,6 +1,6 @@
 # What we bought: micro:bits: Blocks to Python
 
-The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
+The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). Two later orders, for the light strips, aren't in the course's main steps yet: see [the end](#extras-for-the-light-strips). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
 
 ## In total: £160.41
 Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
@@ -43,6 +43,16 @@ Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bou
 | Postage | | | £14.88 |
 
 Kuro bought a sixth pack for himself in the same order (£2.01): it isn't counted here, and the club's share carries all the postage. They were out of stock at The Pi Hut, so ordering from DFRobot directly cost more in postage than the clips.
+
+## Extras for the light strips
+Bought in December 2026, after the strips arrived: not in the course's main steps yet, so not in the total above or on the BOM. To try (see [PLAN](../../PLAN.md)).
+
+| Shop | What | For | How many | Cost |
+|---|---|---|---|---|
+| [The Pi Hut](https://thepihut.com/) | [USB to crocodile clip cable, 2-pack](https://thepihut.com/products/usb-to-crocodile-clip-cable-2-pack?variant=41798877642947) | 5V power from a USB port or charger, for a strip if the micro:bit's 3V isn't enough, and for later courses | 5 packs (10 cables) | £13.50 (£2.70 a pack), plus postage (to add) |
+| [Amazon](https://www.amazon.co.uk/) | [3-pin JST leads, male and female, 10 pairs](https://www.amazon.co.uk/dp/B01DC0KIT2) | The male end plugs straight into a strip's input plug, with wires for the crocodile clips: instead of jumper wires poked into the converter | 1 pack (10 pairs) | £11.99 |
+
+**So far: £25.49**, plus The Pi Hut's postage.
 
 ## What the club keeps afterwards
 Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables, strip clips and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.

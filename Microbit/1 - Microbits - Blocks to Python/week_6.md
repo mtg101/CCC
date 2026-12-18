@@ -51,6 +51,13 @@ while True:
 - **Found it!** When the level gets to 9, the detector plays a tune and shows a happy face.
 - **[Challenges: more radio](tutorials/w6_challenges.md):** for while the other pair is hiding, after the hunt, or if you finish early. Which way is it? Signal bars, a secret word, warmer and colder out loud, a beacon that knows it's been found...
 - **[Tests that check your code for you](tutorials/w6_tests.md):** how real programmers stop old bugs coming back.
+- **Official micro:bit projects** (from the Micro:bit Educational Foundation): on each page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas.
+  - [Send a smile](https://microbit.org/projects/make-it-code-it/send-a-smile/?editor=python): the simplest radio message.
+  - [Tell me a secret](https://microbit.org/projects/make-it-code-it/tell-me-a-secret/?editor=python): answer questions in secret, by radio.
+  - [Teleporting duck](https://microbit.org/projects/make-it-code-it/teleporting-duck/?editor=python): a duck that flies from one micro:bit to the other.
+  - [Hot and cold game](https://microbit.org/projects/make-it-code-it/hot-and-cold-game/?editor=python): "warmer", "colder" and "hot", sent by radio.
+  - [Proximity beacon](https://microbit.org/projects/make-it-code-it/proximity-beacon/?editor=python): sense how close another micro:bit is.
+  - [Treasure hunt](https://microbit.org/projects/make-it-code-it/treasure-hunt/?editor=python): the official hunt, with several beacons.
 
 ### Last few minutes: you're a programmer now
 An assistant will talk about [how real programmers work](tutorials/w6_how_programmers_work.md). You've been doing it all course: small steps, working in pairs, debugging, reading the docs.

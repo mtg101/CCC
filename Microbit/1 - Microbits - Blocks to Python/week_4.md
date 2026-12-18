@@ -38,6 +38,11 @@ Which was quicker, and which was easier? When would you still use Blocks? (There
 - **[Read the code](tutorials/w4_read_the_code.md):** five short programs. What will each one show? Work it out before you type it.
 - **[More jobs, two ways](tutorials/w4_more_jobs.md):** a waving stick person, a combo score, renaming a variable (Blocks might win!), and sparkles.
 - **[Challenges: lists and loops](tutorials/w4_challenges.md):** an excuse machine, a tune with rhythm, an edge runner, and more.
+- **Official micro:bit projects** (from the Micro:bit Educational Foundation): build each one in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
+  - [Magic 8-ball](https://microbit.org/projects/make-it-code-it/magic-8ball/): the official one: how is it different from yours?
+  - [Activity picker](https://microbit.org/projects/make-it-code-it/activity-picker/): the micro:bit decides what to do.
+  - [Times tables tester](https://microbit.org/projects/make-it-code-it/times-tables-tester/): test your times tables.
+  - [Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/): random phrases for a poem or a story.
 
 ### Download it to your micro:bit
 Try it in the simulator first. Then plug your micro:bit in with the USB cable and click **Download**.
