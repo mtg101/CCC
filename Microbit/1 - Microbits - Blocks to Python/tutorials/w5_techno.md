@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Your own techno track
-Make your own music on a web page, the **Techno:bit tracker**, and play it on your micro:bit: drums, bass and a tune all at once (it's the music from Week 1's demos). Blocks can't do that: they're stuck with one sound at a time. The player that runs your song on the micro:bit is written in real **MicroPython**, which can mix sounds together. No Python editor needed for this one, and no code to type. There's no wrong answer: only what sounds good to you.
+Make your own music on a web page, the **Techno:bit tracker**, and play it on your micro:bit: drums, bass and a tune all at once (it's the music from Week 1's demos). Blocks can't do that: they're stuck with one sound at a time. The player that runs your song on the micro:bit is written in real **MicroPython**, which mixes **4 sounds** together, so one micro:bit plays all the parts (the tracks) of your song at once. No Python editor needed for this one, and no code to type. There's no wrong answer: only what sounds good to you.
 
 ![The Techno:bit tracker as it opens, with a tune: its notes in rows down four tracks, the instruments (lead, bass, kick, snare...) on the right, and ▶ Song and Send to micro:bit along the top.](../images/week_5/techno.png)
 

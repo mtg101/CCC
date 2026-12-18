@@ -276,7 +276,7 @@ If you get stuck, ask for help. And remember to try and ask good questions so yo
     - can people in the scene say things when you click on them?
 
 ### Goal 2: Make a winter tune: the Techno:bit tracker
-Remember the music demo last week using lots of micro:bits? Now you can make your own winter tune on a web page, and play it on a single micro:bit!
+Remember the music demo last week using lots of micro:bits? Now you can make your own winter tune on a web page, and play it on a single micro:bit! When you code a micro:bit with blocks (like MakeCode last week), it can only play one sound at a time. The tracker's player is written in **MicroPython**, a kind of Python, which can mix **4 sounds** together: so one micro:bit plays all the parts of your song at once, the drums, the bass and the tune.
 1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)** in a new tab.
 2. Click **Examples** at the top and pick a winter song: **Jingle Bells**, **Deck the Halls**, **We Wish You a Merry Christmas**, **Carol of the Bells**, **The Skaters' Waltz** or **Maoz Tzur** (a Hanukkah song). Press **▶ Song** to hear it.
 3. **Want to make your own?** Press **▶ Show me** (top left) and watch it make a little song in front of you, key by key. Your song is safe: it comes back afterwards.

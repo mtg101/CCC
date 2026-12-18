@@ -1,5 +1,5 @@
 # Techno:bit extras: a louder speaker, a light strip and a tiny screen
-Made a song in the **[Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/)** and sent it to a micro:bit? These extras make it louder, or light it up. The teacher may have one to show you in class, or you can try them at home if you've got the parts.
+Made a song in the **[Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/)** and sent it to a micro:bit? (Blocks can only play one sound at a time; the tracker's player is written in MicroPython, which mixes 4 sounds, so one micro:bit plays every part of your song at once.) These extras make it louder, or light it up. The teacher may have one to show you in class, or you can try them at home if you've got the parts.
 
 - **One at a time:** the light strip *or* the screen, not both (both at once is too much for the micro:bit). The speaker works with either.
 - In the tracker, pick the strip or the screen on the left, **before** you press **Send to micro:bit**. The page shows a pretend one, so you can see what yours will do.
