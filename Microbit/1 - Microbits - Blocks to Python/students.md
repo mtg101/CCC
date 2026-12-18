@@ -1,6 +1,8 @@
 # micro:bits: Blocks to Python
 Make a tiny real computer do what you tell it! Start with blocks, and finish writing real Python.
 
+It's called the **BBC micro:bit**: BBC is the British Broadcasting Corporation, the TV and radio people. They designed it with lots of partners, and in 2016 gave one to every Year 7 student in the UK, partly paid for by everyone's TV licence ([more](../README.md#why-bbc)).
+
 - MakeCode (where we write the code): https://makecode.microbit.org/
 - The micro:bit Python editor (Weeks 5 and 6): https://python.microbit.org/
 - Blocks and Python side by side: the [cheat sheet](cheatsheet.md)

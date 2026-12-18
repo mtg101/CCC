@@ -2,7 +2,7 @@
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp](https://mtg101.github.io/CCC/mb-btp)** ([TV version](https://mtg101.github.io/CCC/mb-btp/tv))
 
-A 6-week course. Students make a tiny real computer do what they tell it: its lights, buttons and sensors, quick games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython: making the micro:bit talk and sing, then a radio treasure hunt.
+A 6-week course on the **BBC micro:bit**: BBC as in the British Broadcasting Corporation, which designed it, partly paid for by the UK's TV licence fee payers ([more](../README.md#why-bbc)). Students make this tiny real computer do what they tell it: its lights, buttons and sensors, quick games, radio messages between micro:bits, a fruit piano and a strip of colour-changing lights on crocodile clips. Then they find out that their blocks were Python all along, discover why programmers type, and finish in real MicroPython: making the micro:bit talk and sing, then a radio treasure hunt.
 
 ## The six weeks
 | Week | Handout (web page) | Big idea | Pairs? |

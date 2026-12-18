@@ -3,6 +3,9 @@
 
 The [BBC micro:bit](https://microbit.org/) is a tiny computer with an LED screen, buttons, sensors, a speaker and radio. Students program it in [MakeCode](https://makecode.microbit.org/), which shows the same code as Blocks or Python, so it's a great way to move from blocks to typing real code.
 
+## Why BBC?
+**BBC** is the **British Broadcasting Corporation**, the UK's public TV and radio broadcaster, which is paid for by the TV licence fee. The BBC led the micro:bit's design with about 30 partners (Microsoft made MakeCode), and in 2016 gave one free to every Year 7 student in the UK: so the UK's TV licence fee payers helped pay for it. It's now run by a UK charity, the [Micro:bit Educational Foundation](https://microbit.org/), which also makes python.microbit.org and the official projects our courses link to. The name is a nod to the **BBC Micro**, the BBC's 1981 home computer that a generation of British programmers learned on.
+
 Three 6-week courses, one after the other:
 
 1. **[micro:bits: Blocks to Python](1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)**: the intro. Two weeks of Blocks (a tour of the sensors with quick games, then radio between pairs, a fruit piano and a light strip on crocodile clips), then four of Python: blocks are Python too, why programmers type, and real MicroPython that makes the micro:bit talk and sing, then a radio treasure hunt. Needs micro:bits, plus light strips and crocodile clips ([kit list](1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md), about £96, bought December 2026, plus about £4 of fruit each run).

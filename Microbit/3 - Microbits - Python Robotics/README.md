@@ -3,7 +3,7 @@
 
 > **A sketch, not a course yet.** There's a [course sketch](course_sketch.md) that works with whichever robots (or drones) we pick. Handouts wait until we've chosen and tried the kit, and that waits on the cost and the open questions in [PLAN.md](../../PLAN.md#microbit-3-python-robotics).
 
-Robots that move, sense the world and react: drive around maps they've drawn themselves, follow roads, stop before walls, see colours, signs and objects with an AI camera, and do things (grab, unlock, act like a pet). Maybe drones too. Very cool, and the most "wow" of any micro:bit course. The catch is the kit.
+Robots, steered by a **BBC micro:bit** (BBC as in the British Broadcasting Corporation: [why](../README.md#why-bbc)), that move, sense the world and react: drive around maps they've drawn themselves, follow roads, stop before walls, see colours, signs and objects with an AI camera, and do things (grab, unlock, act like a pet). Maybe drones too. Very cool, and the most "wow" of any micro:bit course. The catch is the kit.
 
 ## Who it's for, and where it fits
 **Ages:** 10+. The third micro:bit course, coded in Python: after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md), and ideally [micro:bits: Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), whose students will know distance sensing already (with sound): the robot measures with a laser. Anyone stuck can flip to Blocks in MakeCode.

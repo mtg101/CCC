@@ -3,7 +3,7 @@
 
 > **Work in progress.** Reshaped on 13 December 2026: not yet tried in class, and none of the code or circuits has been tested (see [PLAN.md](../../PLAN.md)).
 
-A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md), in **Python**, on a breadboard. Hackers in the good sense:
+A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md), in **Python**, on a breadboard, with the **BBC micro:bit** (BBC as in the British Broadcasting Corporation: [why](../README.md#why-bbc)). Hackers in the good sense:
 - **Exploring:** understanding how stuff really works is cool. What's inside a lock? How does an alarm know you're there? What does a key fob say over the radio? Then making hardware do cool things it wasn't built for.
 - **White hats:** breaking in **with permission**, to find the holes and fix them before the crooks do. Only your own things, or ones you've been asked to test.
 

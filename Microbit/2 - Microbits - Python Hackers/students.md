@@ -1,5 +1,5 @@
 # micro:bits: Python Hackers
-Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen, a distance sensor and a game controller, and a micro:bit that copies remote controls. Then hacking the way you hear about on the news: how locks, radios and computers get broken into, and how to stop it: alarms, locks and safe-cracking, radio spies, secret codes, and red team against blue team, where you build a vault and try to break into someone else's.
+Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen, a distance sensor and a game controller, and a micro:bit that copies remote controls. Then hacking the way you hear about on the news: how locks, radios and computers get broken into, and how to stop it: alarms, locks and safe-cracking, radio spies, secret codes, and red team against blue team, where you build a vault and try to break into someone else's. All on the **BBC micro:bit** (BBC is the British Broadcasting Corporation, the TV and radio people: [why](../README.md#why-bbc)).
 
 - MakeCode (where we write the code): https://makecode.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
