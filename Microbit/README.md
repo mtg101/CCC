@@ -11,7 +11,7 @@ Three 6-week courses, one after the other:
 
 After Blocks to Python, students can also go on to the club's Python course (algorithms and data structures, on a laptop), run by another teacher.
 
-Every course uses the same step-by-step guide to pairing a micro:bit and downloading code, with screenshots: [connecting.md](connecting.md). And one guide to keeping projects (no logins: Share links, scanned as a QR code or copied onto paper, so students carry on at home), for students and families: [saving.md](saving.md).
+Every course uses the same step-by-step guide to pairing a micro:bit and downloading code, with screenshots: [connecting.md](connecting.md). And one guide to keeping projects (no logins: Share links, scanned as a QR code or copied onto paper, so students carry on at home), for students and families: [saving.md](saving.md). And wiring for the [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/)'s extras (a louder speaker, a light strip and a tiny screen): [techno_bit_extras.md](techno_bit_extras.md).
 
 The pictures in the handouts are made by scripts in [tools/](tools/), never by hand, so they're easy to change and redo:
 - **Wiring diagrams** (and the same circuits step by step, a few wires at a time): [tools/draw_wiring.py](tools/draw_wiring.py), into each course's `diagrams/`.
