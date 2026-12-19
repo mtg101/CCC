@@ -44,8 +44,8 @@ module.exports = {
     ["Week 5 Log data like a scientist", "Log data like a scientist", "tutorials/w5_data_log.md"],
   ] },
   6: { editor: "micropython", entries: [
-    ["Week 6 Start here: the beacon", "Start here: the beacon", "week_6.md"],
-    ["Week 6 Detector steps 1 to 5, put together as the tutorial says", "Your detector, finished (Steps 1 to 5)", "tutorials/w6_detector.md", "Needs a beacon (Start here, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements."],
+    ["Week 6 The beacon", "The beacon", "tutorials/w6_beacon.md"],
+    ["Week 6 Detector steps 1 to 5, put together as the tutorial says", "Your detector, finished (Steps 1 to 5)", "tutorials/w6_detector.md", "Needs a beacon (The beacon, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements."],
     ["Week 6 Tests: they pass", "Tests that check your code for you", "tutorials/w6_tests.md"],
   ] },
 };

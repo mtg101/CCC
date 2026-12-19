@@ -561,9 +561,11 @@ while True:
     run: { wait: 6000, expect: (l) => (said(l)[0] === "say: You wave your sword, and the dragon flies away!" && said(l)[1] === "say: You are carrying 2 things.") || `got ${JSON.stringify(l)}` } },
 
   // ---------------- Week 6: MicroPython ----------------
-  { name: "Week 6 Start here: the beacon", editor: "micropython", block: "week_6.md#1" },
-  { name: "Week 6 The beacon: a quieter one (power=1)", editor: "micropython", uses: ["week_6.md#1"],
-    code: (b) => b["week_6.md#1"].replace("radio.config(group=7)", "radio.config(group=7, power=1)") },
+  { name: "Week 6 The beacon", editor: "micropython", block: "tutorials/w6_beacon.md#1" },
+  { name: "Week 6 The beacon: your own animation (built-in images)", editor: "micropython", uses: ["tutorials/w6_beacon.md#1", "tutorials/w6_beacon.md#2"],
+    code: (b) => swap(b["tutorials/w6_beacon.md#1"], "    display.show(beep, delay=100)\n", b["tutorials/w6_beacon.md#2"]) },
+  { name: "Week 6 The beacon: a quieter one (power=1)", editor: "micropython", uses: ["tutorials/w6_beacon.md#1"],
+    code: (b) => swap(b["tutorials/w6_beacon.md#1"], "radio.config(group=7)", "radio.config(group=7, power=1)") },
   { name: "Week 6 Detector step 1", editor: "micropython", block: "tutorials/w6_detector.md#1" },
   { name: "Week 6 Detector steps 1 to 5, put together as the tutorial says", editor: "micropython",
     uses: ["tutorials/w6_detector.md#1", "tutorials/w6_detector.md#2", "tutorials/w6_detector.md#3", "tutorials/w6_detector.md#4", "tutorials/w6_detector.md#5", "tutorials/w6_detector.md#6"],

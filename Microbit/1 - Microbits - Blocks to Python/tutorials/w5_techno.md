@@ -1,20 +1,30 @@
 # Week 5 · micro:bits: Blocks to Python
 ## The Techno:bit tracker: four sounds at once
-Hear what real **MicroPython** can do. The **Techno:bit tracker** is a web page that plays songs on your micro:bit: drums, bass and a tune all at once (it's the music from Week 1's demos). Blocks can't do that: they're stuck with one sound at a time (like MakeCode's **melody** block: one note, then the next). The player that runs a song on the micro:bit is written in MicroPython, which mixes **4 sounds** together, so one micro:bit plays all the parts (the tracks) of a song at once. No Python editor needed, and no code to type.
+Blocks can only play **one sound at a time**. Real **MicroPython** can mix several: that, and talking, are things only it can do. First you'll find the blocks' limit for yourself, then hear what MicroPython does with the same kind of melody grid.
 
-![The Techno:bit tracker as it opens, with a tune: its notes in rows down four tracks, the instruments (lead, bass, kick, snare...) on the right, and ▶ Song and Send to micro:bit along the top.](../images/week_5/techno.png)
+![The Techno:bit tracker's Beat maker: a grid of 16 beats by 8 notes, like MakeCode's melody editor, with tabs for Melody, Bass, Harmony and Drums, and Song and Send to micro:bit along the top.](../images/week_5/techno.png)
 
-1. Open the **Techno:bit tracker: [mtg101.github.io/Techno-bit/tracker](https://mtg101.github.io/Techno-bit/tracker/)**. It opens with a tune: press **▶ Song** to hear it. **Examples** at the top has more songs: try a few.
-2. **Put one on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect** (like [connecting in MakeCode](../../connecting.md)). It plays straight away (**B** stops it).
+1. **Two tunes at once, in blocks?** In [MakeCode](https://makecode.microbit.org/), start a **New Project** (Blocks). From **Input**, drag in **on button A pressed**, and from **Music**, put **play melody ... until done** inside it. Click the little melody to open its grid, and click squares to make a tune.
+   - **Two tunes on A?** Right-click your **on button A pressed** block and pick **Duplicate**, and give the copy a different tune. The copy goes grey and stripy: it's **switched off**. MakeCode only lets a button have one.
+
+     ![Two on button A pressed blocks, each playing a melody: the second one is grey and stripy, switched off.](../images/week_5/two_a.png)
+   - **A tune on A, another on B:** change the copy to **on button B pressed**, so it comes back on. Change both **until done** to **in background**. Press **A**, then **B** straight away, on the simulator. Do you hear both tunes **at the same time**? You don't: the button you just pressed **stops** the other tune, then plays its own. Blocks have **one voice**.
+
+     ![on button A pressed plays one melody in background, and on button B pressed plays a different melody in background.](../images/week_5/a_and_b.png)
+2. **Now the same kind of grid, in MicroPython.** Open the **Techno:bit tracker's Beat maker: [mtg101.github.io/Techno-bit/tracker/?fresh](https://mtg101.github.io/Techno-bit/tracker/?fresh)**. It looks like MakeCode's melody grid, but with 16 beats, and **four tabs**: **Melody**, **Bass**, **Harmony** and **Drums**. Press **▶ Song**: all four play **at once**. The dots on the grid are the other tracks' notes, playing at the same time. The player that runs it on the micro:bit is written in MicroPython, which mixes **4 sounds** together.
+3. **Put it on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect** (like [connecting in MakeCode](../../connecting.md)). It plays straight away (**B** stops it).
    **Send to micro:bit** doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
    **Too quiet?** The micro:bit's speaker is small, and a classroom's noisy. Ask an assistant for a pair of wired headphones (or a speaker) on crocodile clips: pin 0 to the plug's tip, GND to the part nearest the cable. How: [Techno:bit extras](../../techno_bit_extras.md).
-3. **Want to make your own?** It takes a while to get the hang of, so it's best tried at home, with time to play. Press **▶ Show me** (top left) and watch it make a little song, key by key (your song comes back afterwards). Then press **New**: time runs down the page, and there are 4 tracks side by side. Pick an instrument on the right, click a square, and type a note: the bottom row of letters (**Z X C V**...) plays like a piano. Start with the drums (a kick every 4 rows, a snare in between), then a bass line, then a tune on top.
-4. **Take a song home:** press **Share…** at the top, and the song turns into a QR code. Scan it with a phone (yours, or your family's at pickup) and tap the link: the phone plays the song, and **Send this link to your computer** sends it on, by email or a message. At home, the link opens it in the tracker, ready to play and change. Keep the link safe: the whole song is inside it, and it's the only copy.
+4. **Make your own beats:** press **▶ Show me** and watch it build a song, beat by beat (your song comes back afterwards). Then press **New**. Click a square to put a note on a beat, and again to take it off: one note a beat on each tab. Start with the **Drums**, then a **Bass** line, then a **Melody** on top. **M** mutes a tab, and **S** plays it on its own. **Scale** changes the notes you can pick from (the same tune in a minor scale sounds sadder).
+5. **Take your song home:** press **Share…** at the top, and your song turns into a QR code. Scan it with a phone (yours, or your family's at pickup) and tap the link: the phone plays your song, and **Send this link to your computer** sends it on, by email or a message. At home, the link opens your song in the tracker, ready to play and change. Keep the link safe: your whole song is inside it, and it's the only copy.
+
+Opened the **?fresh** link again by mistake? It starts a new song: **Undo** brings yours back.
 
 ### Change it
-- Take an example apart: make it faster or slower, or try a different instrument on one of its tracks.
-- **Light it up:** clip on the light strip (on **pin 1** this time, not pin 0) and pick an effect under **LED strip** in the tracker: the lights play along. How: [Techno:bit extras](../../techno_bit_extras.md).
-- **With a friend:** take turns on one laptop: one of you makes the drums and bass, the other adds the tune on top.
+- **More examples:** **Examples** at the top has more songs: the **Beat maker songs** play on the grid. Make one faster or slower (**bpm**), or change its scale.
+- **The full Tracker** (the **Tracker** switch at the top): every note in rows down four tracks, notes between the beats, any instrument, and effects. It takes a while to get the hang of: try it at home, with **Show me** there too.
+- **Light it up:** clip on the light strip (on **pin 1** this time, not pin 0) and pick an effect under **LED strip**: the lights play along. How: [Techno:bit extras](../../techno_bit_extras.md).
+- **With a friend:** take turns on one laptop: one of you makes the drums and bass, the other adds the melody on top.
 - **Curious how it works?** Your song is saved as text (**Save song.py** shows you), the page packs it small, and a Python program on the micro:bit reads it and turns it into sound. Ask an assistant to show you.
 
 ---

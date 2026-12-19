@@ -432,13 +432,49 @@ const SHOTS = [
     },
   },
   {
-    // Week 5's techno track: the Techno:bit tracker, as it opens, with its example tune.
+    // Week 5: the Techno:bit tracker's Beat maker (a MakeCode-style grid), opened fresh with its first example, the
+    // club's link (?fresh forgets anything a laptop kept, and opens the Beat maker).
     name: "btp5-techno", out: [BTP, "images/week_5/techno.png"],
     async run(mc) {
       const p = mc.page;
-      await p.goto("https://mtg101.github.io/Techno-bit/tracker/", { waitUntil: "networkidle", timeout: 120000 });
+      await p.goto("https://mtg101.github.io/Techno-bit/tracker/?fresh", { waitUntil: "networkidle", timeout: 120000 });
       await sleep(2000);
       return { x: 0, y: 0, width: 1280, height: 800 };
+    },
+  },
+  {
+    // Week 5: two "on button A pressed" blocks, each with a melody: MakeCode greys out the second.
+    name: "btp5-two-a", out: [BTP, "images/week_5/two_a.png"],
+    async run(mc) {
+      // One A block, then copied in Blocks (as a student would): typed in as Python, the second turns to grey <python code>.
+      await mc.newProject("python");
+      await mc.setPython(TWO_A.split("\n\n")[0] + "\n");
+      await mc.toBlocks();
+      const p = mc.page;
+      const hat = p.locator(".blocklyBlockCanvas > g.blocklyDraggable").first();
+      await hat.click({ button: "right", position: { x: 40, y: 20 } });
+      await sleep(600);
+      await p.getByText("Duplicate", { exact: true }).filter({ visible: true }).first().click();
+      await sleep(800);
+      const copy = p.locator(".blocklyBlockCanvas > g.blocklyDraggable").last();
+      const box = await copy.boundingBox();
+      await p.mouse.move(box.x + 40, box.y + 20);
+      await p.mouse.down();
+      await p.mouse.move(box.x + 40, box.y + 200, { steps: 10 });
+      await p.mouse.move(box.x + 20, box.y + 330, { steps: 10 });
+      await p.mouse.up();
+      await sleep(1500);
+      return mc.blocksRect();
+    },
+  },
+  {
+    // Week 5: A and B each play a melody in the background: pressing one stops the other's.
+    name: "btp5-a-and-b", out: [BTP, "images/week_5/a_and_b.png"],
+    async run(mc) {
+      await mc.newProject("python");
+      await mc.setPython(A_AND_B);
+      await mc.toBlocks();
+      return mc.blocksRect();
     },
   },
   {
@@ -661,6 +697,7 @@ while True:
       return grow({ x: head.x - 4, y: head.y - 4, width: save.x + save.width - head.x + 4, height: save.y + save.height - head.y + 4 }, 8);
     },
   },
+  pySim("btp6-beacon", "images/week_6/beacon.gif", finishedCode(6, "The beacon"), null, { gif: 2400 }),
   pySim("btp5-clocks", "images/week_5/clocks.gif", `from microbit import *
 
 display.show(Image.ALL_CLOCKS, loop=True, delay=100)
@@ -894,6 +931,25 @@ function simShot(name, file, code, act, opts = {}) {
   return { name, out: [opts.course || BTP, file],
     async run(mc) { await prepare(mc); if (act) await act(mc); return mc.boardsRect(); } };
 }
+
+// Week 5: two tunes at once in blocks. First two "on button A pressed" blocks (MakeCode disables the second),
+// then A and B, each playing its own tune in the background (a new one stops the one playing).
+const TWO_A = `def on_button_pressed_a():
+    music.play(music.string_playable("C D E F G A B C5 ", 120), music.PlaybackMode.UNTIL_DONE)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_a2():
+    music.play(music.string_playable("C C G G A A G - ", 120), music.PlaybackMode.UNTIL_DONE)
+input.on_button_pressed(Button.A, on_button_pressed_a2)
+`;
+const A_AND_B = `def on_button_pressed_a():
+    music.play(music.string_playable("C D E F G A B C5 ", 120), music.PlaybackMode.IN_BACKGROUND)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    music.play(music.string_playable("C C G G A A G - ", 120), music.PlaybackMode.IN_BACKGROUND)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+`;
 
 const SIM_SHOTS = [
   simShot("btp1-heart", "images/week_1/heart.png", SIM.heart),

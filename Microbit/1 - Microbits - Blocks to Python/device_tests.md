@@ -14,7 +14,7 @@ Three sessions, by what's on the table:
 **You need:** 2 micro:bit V2s, 2 battery packs with fresh batteries, a USB data cable, a laptop with Chrome or Edge, and a phone.
 
 Students measure the real levels in class and choose their own numbers (the [detector](tutorials/w6_detector.md)'s Steps 3 and 4), so this only checks the code works, and that the strength changes enough with distance for that to be worth doing.
-- [ ] **The beacon** ([Week 6](week_6.md#start-here-the-beacon)) on one micro:bit, battery on.
+- [ ] **The beacon** ([Make your beacon](tutorials/w6_beacon.md)): does the tower's wave play each time it beeps? on one micro:bit, battery on.
 - [ ] **Detector Steps 1 and 2** ([tutorial](tutorials/w6_detector.md)): does the strength change as you walk away and back? Is it steadier after Step 2's average?
 - [ ] **Step 3's measuring:** write down the strength right next to it, across a room, one room away and two rooms away. Different enough to tell apart (at least 10 or so between each)? If they're all about the same, the measuring part of the class won't work: tell Claude.
 - [ ] **Step 4's levels**, with your own `NEAR` and `FAR`: does the level go up as you walk closer? Does changing `NEAR` change where it reaches 9?

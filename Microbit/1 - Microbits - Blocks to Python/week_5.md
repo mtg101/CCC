@@ -1,6 +1,6 @@
 # micro:bits: Blocks to Python
 ## Week 5: Real Python
-Week 5 of 6. No blocks today! The micro:bit Python editor: https://python.microbit.org/
+Week 5 of 6. Real Python today (blocks only once, to find what they can't do). The micro:bit Python editor: https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-5](https://mtg101.github.io/CCC/mb-btp-5)** ([TV version](https://mtg101.github.io/CCC/mb-btp-5/tv))
 
@@ -8,7 +8,9 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit scrolls an error about line 7, but line 7 looks right to me", not just "it's broken".
 
-Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't: like **talk**.
+Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't: like **talk**, and play **four sounds at once**.
+
+**Coming up, at the end:** this week's big project, a talking adventure: a story your micro:bit tells out loud, where you choose what happens. First, a warm up, to get you there.
 
 ### Start here: make it talk
 Open https://python.microbit.org/, delete what's there, and type:
@@ -22,31 +24,33 @@ speech.say("Hello! I am a micro:bit")
 
 Press **▶** on the simulator to try it, then [send it to your micro:bit](#send-it-to-your-microbit). Make it say your name. Make it say something silly.
 
-![Today's main build, the talking magic 8-ball, in python.microbit.org's simulator: shaken, it shows a surprised face while it says the answer.](images/week_5/8ball.png)
-
 ### Today
 Each one opens in a new tab. Go in order.
 
 **Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): on its page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas.
 
 **Warm up:**
-1. **[Find your way round the editor](tutorials/w5_editor.md):** where the help is, the simulator, and the popup list.
-2. **[What's different from MakeCode](tutorials/w5_whats_different.md):** no "on button pressed" here: a loop that keeps checking instead.
+1. **Things only MicroPython can do:** you've made it talk. Now **[four sounds at once](tutorials/w5_techno.md)**: try to play two tunes at once in MakeCode's blocks (you can't), then make beats in the Techno:bit tracker's Beat maker, where MicroPython plays four, and send them to your micro:bit.
+2. **[Find your way round the editor](tutorials/w5_editor.md):** where the help is, the simulator, and the popup list.
+   - Then **[what's different from MakeCode](tutorials/w5_whats_different.md):** no "on button pressed" here: a loop that keeps checking instead.
    - Then the official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop.
 3. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
    - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
 4. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
 
-**This week's big project:**
+**This week's big project: a talking adventure**
 
-5. **[A talking adventure](tutorials/w5_story.md):** a story it tells out loud, where A or B chooses what happens: places, gold and a dragon. Then make it your own.
+Everything from the warm up, in one program: your micro:bit tells a story out loud, waits for **A** or **B** at every turn (a loop that keeps checking, in your own function, `choose()`), and plays a sound when you find gold. About 50 lines, built a step at a time, then made your own.
+
+![Today's big project, a talking adventure: from a dark cave, A walks outside to a forest and B lights a torch in a tunnel full of gold; the forest's A climbs a tree to home, and you win; the tunnel's A goes deeper, to a dragon, which lets you past to the forest if you give it your gold.](ideas/choose_story.png)
+
+5. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
 
 ### More
 - **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
 - **[Things only real Python can do](tutorials/w5_real_python_tricks.md):** ready-made animations, pictures with brightness, enormous numbers, backwards words and a dictionary.
 - **[Make it sing](tutorials/w5_sing.md):** tunes as lists of notes, and the micro:bit singing words.
   - Then the official **[Frère Jacques loops](https://microbit.org/projects/make-it-code-it/frere-jacques-tune/?editor=python)**: a tune, with loops.
-- **[The Techno:bit tracker](tutorials/w5_techno.md):** four sounds at once, only possible in real MicroPython: play its songs on your micro:bit (and make your own at home).
 - The official **[Clap lights](https://microbit.org/projects/make-it-code-it/clap-lights/?editor=python)**: clap to turn the lights on and off.
 - The official **[Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python)**: how noisy is it? A bar chart from the microphone.
 - **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.

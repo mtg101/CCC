@@ -14,34 +14,12 @@ Agree the plan and the test, one of you builds while the other tests, then swap.
 
 ![The treasure hunt: a beacon micro:bit hidden in the room sends radio beeps; the hunting pair's detector shows a bigger number the closer they get.](ideas/treasure_hunt.png)
 
-### Start here: the beacon
-Ask an assistant for your pair's **radio group number**. On one micro:bit:
-
-```python
-from microbit import *
-import radio
-
-radio.on()
-radio.config(group=7)   # your pair's number
-
-display.show(Image.HEART)
-while True:
-    radio.send("beep")
-    sleep(200)
-```
-
-[Send it to the micro:bit](#send-it-to-your-microbit), and put the battery pack on. It's beeping (by radio: you can't hear it).
-
 ### Today
-**Warm up:**
-1. **[Build your detector](tutorials/w6_detector.md) (Steps 1 and 2):** on the other micro:bit: the signal's strength, then smoothing it out. Test it on your own beacon in the classroom.
-2. **[Measure it and tune it](tutorials/w6_detector.md#step-3-measure-it) (Steps 3 to 5):** nobody knows how far the radio reaches in our rooms until you measure it. Write down the strength in different places, add your numbers to the class board, then choose the numbers that turn it into warmer and colder (0 to 9), and add a beep.
-
-**This week's big project: the hunt**
-
-3. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. Change your detector's group to **their** number, and [send it](#send-it-to-your-microbit) again.
-4. **The hunt:** hide your beacon while they hide theirs, then swap over and hunt for theirs. Stay with your partner the whole time (the rules are below).
-5. **Tune it again:** back in the classroom, did 9 mean "it's right here"? Change your `NEAR` and `FAR`, then hide it somewhere harder and hunt again.
+1. **[Make your beacon](tutorials/w6_beacon.md):** ask an assistant for your pair's **radio group number**, then make one micro:bit beep by radio, with an animation on its lights each time it does: a radio tower sending out waves, then your own design.
+2. **[Build and tune your detector](tutorials/w6_detector.md):** on your other micro:bit, a detector that shows how strong your beacon's signal is. Then measure it: nobody knows how far the radio reaches in our rooms until you do. Write down the strength in different places, add your numbers to the class board, and use them to turn it into warmer and colder (0 to 9).
+3. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. In your detector's code, change the group number to **their beacon's** number, so your detector listens for their beacon instead of yours. Then [send your code to the detector micro:bit](#send-it-to-your-microbit) again.
+4. **The hunt:** choose which pair hunts first. The other pair goes and hides their beacon, while the hunters wait in the classroom (no peeking!). Then the hunters find it with their detector. Then swap: the pair that hid it hunts, and the hunters hide theirs. Stay with your partner the whole time (the rules are below).
+5. **Tune it again:** back in the classroom, did 9 mean "it's right here"? Change your `NEAR` and `FAR`, [send your code to the detector micro:bit](#send-it-to-your-microbit) again, then hide your beacon somewhere harder and hunt again.
 
 **The rules:**
 - **Stay on our floor**, and **don't cross the bridge** over the entrance. Only go into the rooms an assistant says are ours.

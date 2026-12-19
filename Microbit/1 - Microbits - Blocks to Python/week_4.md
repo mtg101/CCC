@@ -10,6 +10,8 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 Blocks and Python can do the same things in MakeCode. So why do programmers type? Today you find out for yourselves, **in pairs**: first a couple of races, **one of you in Blocks, the other in Python**, then both of you in Python together.
 
+**Coming up, at the end:** this week's big project, Copy me: a memory game, built with a list that grows. First, a warm up, to get you there.
+
 **Getting to Python:** use the switch at the top of MakeCode. If its second half says **JavaScript**, click the arrow ▾ next to it and pick **Python** (code with `{ }` and `;` is JavaScript).
 
 ### Start here: what's a list?
@@ -36,7 +38,9 @@ Each one opens in a new tab. Go in order.
    - Then the official **[Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/)**: random phrases for a poem or a story. Find its lists.
 4. **[Find the bugs, with the debugger](tutorials/w4_debugger.md):** watch your code run one line at a time, and catch two bugs that get no red squiggle.
 
-**This week's big project:**
+**This week's big project: Copy me, a memory game**
+
+![Copy me in the simulator: it shows a left arrow and a right arrow, then A and B are pressed to copy them, and it shows a tick.](images/week_4/copy_me.gif)
 
 5. **[Copy me: a memory game](tutorials/w4_copy_me.md):** a list that grows, and a loop that shows it: this week's ideas in one real game. Then flip it to Blocks: which would you rather build?
 

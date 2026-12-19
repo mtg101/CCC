@@ -2,7 +2,7 @@
 ## A talking adventure: you choose what happens
 The micro:bit tells a story out loud, and at every turn you choose: **A** or **B**. Walk outside or light a torch? Run from the dragon, or hand over your gold? Build it a step at a time in https://python.microbit.org/, then make the story your own.
 
-![A story where you choose: the micro:bit tells the story, and A or B picks what happens at every turn, to treasure or a dragon.](../ideas/choose_story.png)
+![The talking adventure you'll build: from a dark cave, A walks outside to a forest and B lights a torch in a tunnel full of gold; the forest's A climbs a tree to home, and you win; the tunnel's A goes deeper, to a dragon, which lets you past to the forest if you give it your gold.](../ideas/choose_story.png)
 
 By the end it's about 50 lines, with places to go, gold to find and a dragon. Test each step in the simulator before the next: press **▶**, then the buttons under the micro:bit. The speech is quiet: hold the micro:bit near your ear.
 

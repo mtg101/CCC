@@ -38,7 +38,7 @@ The tests use your own `NEAR` and `FAR`, so they still work when you tune them.
 **Test it:** press **▶** on the simulator and click **Show serial** under it. You should see `All tests passed`.
 
 ### Try it
-- **Break it on purpose:** change the `9` in `min(9, ...)` to `8`, and run it in the simulator (or [send it](../week_6.md#send-it-to-your-microbit)). Which test catches it? Put it back.
+- **Break it on purpose:** change the `9` in `min(9, ...)` to `8`, and run it in the simulator (or [send your code to the micro:bit](../week_6.md#send-it-to-your-microbit)). Which test catches it? Put it back.
 - **Add a test of your own:** with `NEAR` -46 and `FAR` -100, what should `level_for(-73)` be? Work it out on paper first, then add a test. (Halfway between should be about halfway up.)
 - **Tuning `NEAR` and `FAR`?** The tests above follow them. But a test with a fixed number, like your `-73` one, needs changing to match: the tests are where you write down what you *want* the code to do.
 

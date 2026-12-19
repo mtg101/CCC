@@ -1,6 +1,6 @@
 # Week 6 · micro:bits: Blocks to Python
 ## Build and tune your detector
-A **detector** is a micro:bit that shows how strong a beacon's radio signal is: the stronger, the closer you are. Make it on your pair's second micro:bit, as a new program in https://python.microbit.org/. You need a beacon to test it on: if you haven't made yours, do [Start here: the beacon](../week_6.md#start-here-the-beacon) first.
+A **detector** is a micro:bit that shows how strong a beacon's radio signal is: the stronger, the closer you are. Make it on your pair's second micro:bit, as a new program in https://python.microbit.org/. You need a beacon to test it on: if you haven't made yours, [make your beacon](w6_beacon.md) first.
 
 Nobody knows how far radio reaches in our rooms until it's measured, so **you** measure it, and choose the numbers your detector uses. That's what engineers do: test the real thing, then tune it.
 
@@ -26,7 +26,7 @@ while True:
     sleep(50)
 ```
 
-[Send it](../week_6.md#send-it-to-your-microbit) to the micro:bit, battery pack on. Test it: walk the detector away from your beacon, then back. Watch the number change. Nothing shows? Check the beacon's showing its heart, and both have the same group number. It's slow to read, and a bit behind (the beacon's messages pile up while the number scrolls): Step 4 fixes that.
+[Send your code](../week_6.md#send-it-to-your-microbit) to the micro:bit, battery pack on. Test it: walk the detector away from your beacon, then back. Watch the number change. Nothing shows? Check the beacon's animation is playing, and both have the same group number. It's slow to read, and a bit behind (the beacon's messages pile up while the number scrolls): Step 4 fixes that.
 
 ### Step 2: smooth it out
 Stand still and watch: the number jumps about, even when nothing moves. Smooth it by taking the **average** of the last 5 readings, with a list. Before the `while True:`, add:
@@ -44,7 +44,7 @@ Then, just after `message, strength, time = details`, pushed in as far as that l
         strength = sum(readings) // len(readings)
 ```
 
-`append` adds to the end of the list, `pop(0)` takes the oldest one off the front (it's item 0!), and `sum` adds them all up. `//` divides and throws away the remainder. [Send it](../week_6.md#send-it-to-your-microbit) again, stand still: steadier?
+`append` adds to the end of the list, `pop(0)` takes the oldest one off the front (it's item 0!), and `sum` adds them all up. `//` divides and throws away the remainder. [Send your code to the micro:bit](../week_6.md#send-it-to-your-microbit) again, stand still: steadier?
 
 ### Step 3: measure it
 Now find out what the numbers really are, in **our** rooms. Leave your beacon on a table in the classroom. Take the detector to each place below, stand still for a few seconds, and write down the number it settles on (on your sticky note, or paper):
@@ -75,7 +75,7 @@ FAR = -100   # your "as far as you're allowed" number: shows 0
         display.show(level)
 ```
 
-The first line works out how far your strength is between `FAR` and `NEAR`, as a number from 0 to 9. `min` and `max` keep it from going below 0 or above 9. [Send it](../week_6.md#send-it-to-your-microbit) again: you should see a single digit that goes up as you walk closer.
+The first line works out how far your strength is between `FAR` and `NEAR`, as a number from 0 to 9. `min` and `max` keep it from going below 0 or above 9. [Send your code to the micro:bit](../week_6.md#send-it-to-your-microbit) again: you should see a single digit that goes up as you walk closer.
 
 **Test it:** walk back to each place you measured. Does it show about the level you'd expect? Does it hit 9 too soon, when you're still across the room? Then make `NEAR` closer to 0 (try -40). Does it stay at 0 in the next room? Then make `FAR` further below 0. Change one number at a time, and test again.
 
@@ -86,7 +86,7 @@ Find it with your ears as well as your eyes: add `import music` at the top, and 
         music.pitch(200 + level * 100, 50)
 ```
 
-[Send it](../week_6.md#send-it-to-your-microbit) again. The closer you get, the higher the beep.
+[Send your code to the micro:bit](../week_6.md#send-it-to-your-microbit) again. The closer you get, the higher the beep.
 
 ### Ready for the hunt
 Walk to the other side of the classroom and back. Does the level go down, then up again? Then you're ready: go back to the tab with [Week 6's page](../week_6.md) for the hunt. (For the hunt, you change the group number to the other pair's.) After the first hunt, tune it again: did 9 mean "it's right here"?

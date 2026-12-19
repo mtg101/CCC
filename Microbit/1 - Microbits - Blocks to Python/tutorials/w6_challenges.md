@@ -1,6 +1,6 @@
 # Week 6 · micro:bits: Blocks to Python
 ## Challenges: more radio
-For while the other pair is hiding, after the hunt, or if you finish early. They get harder as you go down. Most change your detector or your beacon, in https://python.microbit.org/: no detector yet? Make it first with [Build your detector](w6_detector.md) (the beacon is on [Week 6's page](../week_6.md#start-here-the-beacon)).
+For while the other pair is hiding, after the hunt, or if you finish early. They get harder as you go down. Most change your detector or your beacon, in https://python.microbit.org/: no detector yet? Make it first with [Build your detector](w6_detector.md) (and the beacon with [Make your beacon](w6_beacon.md)).
 
 ![Challenge 3, signal bars: three rows lit from the bottom of the simulator's lights, like a phone's signal.](../images/week_6/bars.png)
 

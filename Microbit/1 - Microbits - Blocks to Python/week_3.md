@@ -10,6 +10,8 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 Here's a secret: **your blocks have been Python all along.** Today you flip between the two, learn to read Python, and type your first program.
 
+**Coming up, at the end:** this week's big project, a pet to look after: your first big program. First, a warm up, to get you there.
+
 ### Start here: Week 1's dice, flipped to Python
 1. Start a **New Project**. Build the dice from Week 1 again: it's three blocks. **on shake** → **show number**, with **pick random 1 to 6** inside it. Test it: click **SHAKE** on the simulator.
 
@@ -44,7 +46,9 @@ Each one opens in a new tab. Go in order: each one uses the one before.
 4. **Variables:** the official **[Counter](https://microbit.org/projects/make-it-code-it/counter/)**: count with the buttons. Build it, flip it, find the variable.
    - Then **[a hungry pet](tutorials/w3_hungry_pet.md)**: variables, by typing.
 
-**This week's big project:**
+**This week's big project: a pet to look after**
+
+![The pet in the simulator: it starts in a "meh" mood; A feeds it, B plays with it, and once it's had both it's happy.](images/week_3/pet_project.gif)
 
 5. **[A pet to look after](tutorials/w3_pet_project.md):** grow your hungry pet into your first big program, with food, fun, moods, sleep and sounds.
 

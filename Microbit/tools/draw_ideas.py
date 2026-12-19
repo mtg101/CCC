@@ -16,7 +16,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         rubber_duck      Week 6: explain your code out loud, and spot the bug
         data_log         Week 5: on battery, the micro:bit writes a row of readings every 10 seconds
         tune_as_text     Week 5: a tune is text: "C4:4" is the note, which C, and how many beats
-        choose_story     Week 5: a story where you choose: A or B at every turn
+        choose_story     Week 5: the talking adventure: its places, and where A and B go
     micro:bits: Python Hackers, ideas/:
         echo             Week 2: how the distance sensor measures, with an echo
         record_replay    Week 3: record a remote's code, then play it back
@@ -480,22 +480,28 @@ def tune_as_text():
 
 
 def choose_story():
-    p = Pic("A story where you choose: A or B, at every turn", 470)
-    def box(x, y, t, colour, fill):
-        w = len(t) * 9 + 30
+    # The talking adventure as Week 5's tutorial builds it (tutorials/w5_story.md): the places, and where A and B go.
+    p = Pic("A talking adventure: A or B, at every turn", 520)
+    def box(x, y, t, colour="#495057", fill="#f1f3f5"):
+        w = len(t) * 9 + 34
         p.add(f'<rect x="{x - w / 2}" y="{y - 24}" width="{w}" height="40" rx="10" fill="{fill}" stroke="{colour}" stroke-width="2"/>')
         p.text(x, y + 2, t, "name", font_size="16px")
-    box(500, 100, "You find a door.", "#495057", "#f1f3f5")
-    for x, key, t in ((270, "A", "It creaks open..."), (730, "B", "You run into a forest...")):
-        p.arrow(500 + (x - 500) * 0.25, 122, x, 200, BLUE if key == "A" else ORANGE)
-        p.text((500 + x) / 2 + (-70 if key == "A" else 70), 150, "press " + key, "name", fill=BLUE if key == "A" else ORANGE)
-        box(x, 226, t, "#495057", "#f1f3f5")
-    for x, key, t, ok in ((150, "A", "Treasure!", True), (390, "B", "A dragon...", False),
-                          (620, "A", "Lost in the trees", False), (860, "B", "A secret path!", True)):
-        parent = 270 if x < 500 else 730
-        p.arrow(parent + (x - parent) * 0.3, 248, x, 318, BLUE if key == "A" else ORANGE, width=3)
-        box(x, 344, t, "#2f9e44" if ok else "#c92a2a", "#ebfbee" if ok else "#fff5f5")
-    p.notes(420, ["The micro:bit says each part out loud, then waits for a button. Can your neighbour reach the treasure?"])
+    def go(x1, y1, x2, y2, key, label, lx, ly):
+        colour = BLUE if key == "A" else ORANGE
+        p.arrow(x1, y1, x2, y2, colour)
+        p.text(lx, ly, label, "name", fill=colour, font_size="15px")
+    box(500, 100, "A dark cave")
+    box(230, 250, "A forest")
+    box(770, 250, "A tunnel: gold!", "#e67700", "#fff9db")
+    box(230, 400, "Home: you win!", "#2f9e44", "#ebfbee")
+    box(770, 400, "A dragon!", "#c92a2a", "#fff5f5")
+    go(440, 124, 260, 222, "A", "A: walk outside", 290, 160)
+    go(560, 124, 740, 222, "B", "B: light a torch", 715, 160)
+    go(230, 274, 230, 372, "A", "A: climb a tree", 310, 330)
+    go(770, 274, 770, 372, "A", "A: go deeper", 845, 330)
+    go(715, 392, 290, 268, "B", "B: give it your gold", 500, 300)
+    p.notes(470, ["The micro:bit says each place out loud, then waits for A or B. Every other choice goes back to the cave.",
+                  "How much gold will you get home with?"])
     return p
 
 

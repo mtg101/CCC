@@ -9,8 +9,8 @@ Every program from Week 6's tutorials, finished, ready to copy and paste. (Not t
 2. Click in the code, select it all (**Ctrl+A**) and paste over it (**Ctrl+V**).
 3. Try it in the simulator, then [send it to your micro:bit](../week_6.md#send-it-to-your-microbit).
 
-### Start here: the beacon
-From: [Week 6's page](../week_6.md)
+### The beacon
+From: [its tutorial](w6_beacon.md)
 
 ```python
 from microbit import *
@@ -19,14 +19,30 @@ import radio
 radio.on()
 radio.config(group=7)   # your pair's number
 
-display.show(Image.HEART)
+tower = Image("00000:"
+              "00000:"
+              "00900:"
+              "00900:"
+              "09990")
+wave1 = Image("00000:"
+              "09090:"
+              "00900:"
+              "00900:"
+              "09990")
+wave2 = Image("90009:"
+              "04040:"
+              "00900:"
+              "00900:"
+              "09990")
+beep = [wave1, wave2, tower]
+
 while True:
     radio.send("beep")
-    sleep(200)
+    display.show(beep, delay=100)
 ```
 
 ### Your detector, finished (Steps 1 to 5)
-From: [its tutorial](w6_detector.md). Needs a beacon (Start here, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements.
+From: [its tutorial](w6_detector.md). Needs a beacon (The beacon, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements.
 
 ```python
 from microbit import *
