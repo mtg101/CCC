@@ -96,4 +96,5 @@ The same as the other courses (see the [Intro Scratch Course](../../Intro%20Scra
 Set up the laptops before students arrive. They're the school's, and live in the charging trolley, which can't come to the tables, so a laptop that runs out in class can't go back in.
 1. **Check each laptop's battery.** If one is low, leave it in the trolley to charge and take another.
 2. **Log in** and open this week's page in Chrome or Edge.
-3. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
+3. **Put the club's USB-C laptop chargers out** (see [CUPBOARD.md](../../CUPBOARD.md#usb-c-power-supplies)), ready for any laptop that runs low during class.
+4. **The big TV is a touchscreen**, handy for showing things, but the touch only works when your laptop's screen is **mirrored** (duplicated) to it, not **extended** onto it (on Windows: **Windows key + P**, then **Duplicate**). Showing a demo on it? Mirror the screen first.

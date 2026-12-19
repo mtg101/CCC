@@ -12,7 +12,7 @@ For [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%
 - **Strip clips: 25 on order** (DFRobot FIT0865, 5 packs of 5, ordered 17 December 2026): 14 for cutting the strips, the rest spares.
 - **Crocodile leads: 60** (Kitronik 2485, 150 mm, 6 packs of 10).
 - **Jumper wires: 1 mixed pack** (10 cm, male/male, male/female and female/female): spares (the strips use JST leads now), and for Python Hackers' breadboards.
-- **USB to crocodile clip cables: 10** (The Pi Hut, 5 packs of 2, December 2026): 5V power from a USB port or charger.
+- **USB to crocodile clip cables: 10** (The Pi Hut, 5 packs of 2, arrived 19 December 2026; Kuro's bringing them to the cupboard): 5V power from a USB port or charger. The laptops have two USB-A ports, so one can power the micro:bit and the other a strip.
 - **3-pin JST leads: 10 pairs** (male and female ends, with wires; Amazon, December 2026): a male end plugs straight onto a light strip's input plug, for the crocodile clips (tried 18 December 2026; the strips' leads, their ends stripped by Kuro). 7 go on the strips, the rest are spares.
 - **Grove to male jumper cables: 15** (3 packs of 5). They don't fit the strips (two plugs); kept for anything with a Grove socket.
 
@@ -30,24 +30,31 @@ Each kit, in its own clear plastic box with blue handles:
 (Listed from a photo of one kit. Still to check: exactly what's in the bag of small parts, and that all 10 kits match.)
 
 ## Raspberry Pis: at least 8
-Raspberry Pi computers, each with its own screen, keyboard and mouse, running some sort of Linux. Still to check: how many exactly, which model, which Linux, and what's installed.
+Raspberry Pi computers, each with its own screen, keyboard and mouse, running some sort of Linux. They take up most of the cupboard: the other teachers use them for their Python courses. Still to check: how many exactly, which model, which Linux, and what's installed.
+
+## USB-C power supplies
+A few (found 19 December 2026: still to count). The school's laptops charge in their trolley, which can't come to the tables, so these keep a laptop that runs low going until the student has saved their work.
+
+## Webcams: a box
+Not much use to the micro:bit courses.
 
 ## Headphones and microphones
-Cheap ones. Still to check: how many, and how they plug in (a headphone jack or USB). Ones with a headphone jack can go on crocodile clips in Week 2 of [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_2.md), for students who want to try (optional).
+Cheap ones. Still to check: how many, and how they plug in (a headphone jack or USB). (Wired headphones can also be borrowed from the classroom: below.)
 
 ## Board games
-Including Settlers of Catan. Still to list the rest.
+Including Settlers of Catan, Ticket to Ride and Carcassonne. Still to list the rest.
 
 ## Still to check
 There's probably more in the cupboard: list it here as it turns up. Especially any older **crocodile clip leads**, on top of the 60 bought in December 2026.
 
-## To buy for the club
-- **USB-C laptop chargers: 2 or 3.** The school's laptops charge in their trolley, which can't come to the tables, so a laptop that runs low in class has nowhere to plug in. We don't need one per student, just a couple per class. Before buying, check:
-  - what power the school's laptops need (it's on their own chargers' labels, in watts), so ours are strong enough;
-  - whether there's a wall socket near the tables, or we need an extension lead too.
+## Can borrow from the classroom
+Not ours: the school lets us use them, every class.
 
-## Wish list
-- **Ticket to Ride** (Kuro's view: the cupboard's missing it).
+### Touchscreen laptops
+They have **two USB-A ports**: a micro:bit in one, and a second micro:bit or a USB to crocodile clip cable (5V power) in the other. **Their screens are tiny**, so Scratch and MakeCode don't quite fit: students have to scroll to see things like the full instructions in a MakeCode tutorial, or Scratch's **Choose a Sprite** button (bottom right). Tips for assistants are in the [Scratch assistant's guide](Intro%20Scratch%20Course/assistant_guide.md#common-bugs-to-check-first) and the [micro:bit assistants' checklist](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#its-not-working-checklist).
 
-## Borrowed from the school: touchscreen laptops
-Not ours: the school lets us use them. **Their screens are tiny**, so Scratch and MakeCode don't quite fit: students have to scroll to see things like the full instructions in a MakeCode tutorial, or Scratch's **Choose a Sprite** button (bottom right). Tips for assistants are in the [Scratch assistant's guide](Intro%20Scratch%20Course/assistant_guide.md#common-bugs-to-check-first) and the [micro:bit assistants' checklist](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#its-not-working-checklist).
+### Wired headphones
+Always there to borrow. With a headphone jack, they go on crocodile clips: pin 0 to the plug's tip, GND to the part nearest the cable. A micro:bit's own speaker is too quiet to hear in a busy class (Scratch 2026-11's Class 6 had to hold the Techno:bit tracker to their ears), and clipping headphones on worked well: it shows how clipping wires onto things just works, and leads into mono and stereo (the plug's tip and ring are left and right). Always optional for students: nobody has to wear them.
+
+### The big TV
+A **touchscreen**, handy for showing things, but the touch only works when your laptop's screen is **mirrored** (duplicated) to it. If you **extend** your desktop onto it, the touch doesn't work.

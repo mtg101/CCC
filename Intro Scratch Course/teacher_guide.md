@@ -34,6 +34,7 @@ Same shape every week. Your job is **the whole room**: keep an eye on time, on w
 ## Before students arrive
 - Put the week's tutorial link up on the big screen, plus the handout's short link, [mtg101.github.io/CCC/scratch](https://mtg101.github.io/CCC/scratch) (or put its [TV version](https://mtg101.github.io/CCC/scratch/tv) on the big screen). Your own course's handout has its own short link.
 - Assistants set up the laptops: charged, logged in, open on the week's tutorial link, and the club's USB-C chargers out for any that run low (see [Set up the laptops](assistant_guide.md#set-up-the-laptops)). Give them the laptop login.
+- **The big TV is a touchscreen**, handy for showing things, but the touch only works when your laptop's screen is **mirrored** (duplicated) to it, not **extended** onto it (on Windows: **Windows key + P**, then **Duplicate**).
 - Quick word with the assistants: what we're making, and this week's **Change it** questions (they're in the library entry).
 
 ## As each student arrives (30 seconds, not 3 minutes)

@@ -46,7 +46,7 @@ Each one opens in a new tab. Go in order.
 - **[Things only real Python can do](tutorials/w5_real_python_tricks.md):** ready-made animations, pictures with brightness, enormous numbers, backwards words and a dictionary.
 - **[Make it sing](tutorials/w5_sing.md):** tunes as lists of notes, and the micro:bit singing words.
   - Then the official **[Frère Jacques loops](https://microbit.org/projects/make-it-code-it/frere-jacques-tune/?editor=python)**: a tune, with loops.
-- **[Your own techno track](tutorials/w5_techno.md):** make music in the Techno:bit tracker, and play it on your micro:bit.
+- **[The Techno:bit tracker](tutorials/w5_techno.md):** four sounds at once, only possible in real MicroPython: play its songs on your micro:bit (and make your own at home).
 - The official **[Clap lights](https://microbit.org/projects/make-it-code-it/clap-lights/?editor=python)**: clap to turn the lights on and off.
 - The official **[Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python)**: how noisy is it? A bar chart from the microphone.
 - **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.

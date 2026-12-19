@@ -16,7 +16,8 @@ Do this before students arrive, so they can start as soon as they sit down:
 3. **Close any windows** that pop up after logging in.
 4. **Open the browser** (Edge on our laptops), go to this week's tutorial link, and check it loads.
 5. **Check nobody is logged in to Scratch:** open https://scratch.mit.edu/ in another tab. If someone's name is showing at the top right, sign them out. Then close that tab.
-6. **Put the club's USB-C laptop chargers out** (once we have them: see [CUPBOARD.md](../CUPBOARD.md#to-buy-for-the-club)), ready for any laptop that runs low during class.
+6. **Put the club's USB-C laptop chargers out** (see [CUPBOARD.md](../CUPBOARD.md#usb-c-power-supplies)), ready for any laptop that runs low during class.
+7. **The big TV is a touchscreen**, handy for showing things, but the touch only works when your laptop's screen is **mirrored** (duplicated) to it, not **extended** onto it (on Windows: **Windows key + P**, then **Duplicate**). Showing a student something on it? Mirror the screen first.
 
 # As students arrive
 - Help them settle: "Hi, grab a seat, here's the link, start from step 1."

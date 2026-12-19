@@ -92,6 +92,17 @@ The one fix: the handout's download steps need to show the two cases clearly. **
 
 An assistant spotted that "buttons and sounds" (item 3) links to the **Smiley Buttons** tutorial, which has faces but **no sounds**: the sound was a separate step on our handout, easy to miss. Now noted wherever we link Smiley Buttons. When a handout's heading promises something, check the tutorial actually does it.
 
+## The Techno:bit tracker (Class 6, 19 December): great to show, too hard to make music in
+[Class 6](class_6_handout.md) played tunes in the [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/) on the micro:bits, alongside a winter Scratch scene.
+
+**The tracker went down well, but making your own music in it was too hard**, even with its **Show me** help. Even the assistants didn't get it, and analogies (an organ grinder's music roll) didn't land. What students **did** get was making a simple melody with MakeCode's **melody** block.
+
+So the tracker is best used as a **show**: blocks can only play one sound at a time, and here's what MicroPython can do (four sounds at once, so one micro:bit plays every part of a song). Making your own music in it is for anyone who wants to try, and needs time at home to get the hang of it. (In the Techno:bit project, Kuro's looking at reusing the melody block's idea: in blocks, one note at a time; in MicroPython, more.)
+
+**The micro:bit is too quiet for a classroom.** In a quiet room at home you can hear it; in a class you have to hold it to your ear. So we borrowed the classroom's wired headphones and put them on crocodile clips (pin 0 to the plug's tip, GND to the part nearest the cable). It worked great, and was a good way to show students that clipping wires onto things just works, and to explain mono and stereo. The headphones are always there to borrow (see [CUPBOARD.md](../CUPBOARD.md#can-borrow-from-the-classroom)).
+
+**The big TV is a touchscreen**, but the touch only works when the laptop's screen is **mirrored** to it, not extended. Now in every teacher's and assistant's guide.
+
 
 # Changes
 

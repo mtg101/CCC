@@ -30,6 +30,7 @@ To do, in this order:
 - [ ] **Then refine the course by hand** with what the testing showed: each week's warm up and big project (the order, the size, enough for the hour), the official projects' lines, and anything that broke.
 
 Later:
+- [ ] **The tracker's melody idea:** if the Techno:bit tracker gets a melody-block-style mode (in blocks, one note at a time; in MicroPython, more), use it on Week 5's [tracker page](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_techno.md) (Scratch 2026-11's Class 6 found students got MakeCode's melody block, but not making music in the tracker).
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If we cut, Claude changes the pages from 30 lights to 10.
 
 ## micro:bit 2: Python Hackers
