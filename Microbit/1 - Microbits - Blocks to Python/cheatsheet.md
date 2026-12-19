@@ -38,7 +38,9 @@ Can't remember something? Drag the block into your code and see what it writes.
 | change score by 1 | `score += 1` |
 | if ... else | `if score > 5:`<br>`    ...`<br>`else:`<br>`    ...` |
 | else if | `elif score > 2:` |
-| = (compare) | `==` |
+| = (compare) | `==` (two equals asks "the same?"; one `=` puts in a box) |
+| < (less than), ≥ (at least) | `score < 5`, `score >= 5` |
+| smaller / bigger of two | `min(a, b)` / `max(a, b)` |
 | repeat 4 times | `for index in range(4):` |
 | list | `notes = [262, 294, 330]` |
 | for each value in list | `for note in notes:` |
@@ -64,6 +66,26 @@ Changing a variable inside a Python `def`? Put `global score` as the first line 
 | radio send string "hi" | `radio.send_string("hi")` |
 | radio send number 3 | `radio.send_number(3)` |
 | on radio received receivedString | `def on_received_string(receivedString):`<br>`    ...`<br>`radio.on_received_string(on_received_string)` |
+
+## Python words
+| Word | What it means | Like |
+|---|---|---|
+| `:` and indent | a line ending in `:` starts a block; the lines pushed in (4 spaces) under it are inside it | `if food == 0:` |
+| variable | a box with a name, holding one thing | `food = 3` |
+| string | words, in quotes | `"Biscuit"` |
+| integer | a whole number | `3` |
+| boolean | yes or no: `True` or `False` | `asleep = False` |
+| `None` | nothing at all | `radio.receive()` when no message has come |
+| list | lots of things in order, in `[ ]` | `answers = ["Yes", "No"]` |
+| index | a thing's place in a list, counting from 0 | `answers[0]` |
+| tuple | a few things kept together, in `( )` | a colour, `(40, 0, 0)` |
+| function | instructions with a name, after `def`, run when you **call** it | `show_mood()` |
+| parameter | a box a function is handed when it's called | `def check(button):` |
+| `return` | hands an answer back, and leaves the function | `return "A"` |
+| comment | a note after `#`: Python ignores it | `# red` |
+| module | an extra part of Python you `import` | `import speech` |
+| setting by name | a setting's name, `=`, its value, in the brackets | `radio.config(group=7)` |
+| constant | a number set once, at the top, in CAPITALS | `NEAR = -46` |
 
 ## Spot the difference
 - **Python** uses `snake_case` names, a `:` at the end of lines that start a block, and **indenting** to show what's inside

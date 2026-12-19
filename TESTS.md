@@ -85,7 +85,7 @@ GitHub pauses scheduled runs in a public repo after **60 days with no commits**,
 # micro:bit code tests
 Checks **every piece of Python** on [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)'s pages still works, in the real editors students use: [MakeCode](https://makecode.microbit.org/) (Weeks 3 and 4) and [python.microbit.org](https://python.microbit.org/) (Weeks 5 and 6), in a hidden browser. Week 6's [tests page](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w6_tests.md) tells students about it: the course's own code gets automated tests, like real programs do.
 
-The test is [Microbit/tools/code_tests/test_code.js](Microbit/tools/code_tests/test_code.js), its cases are in [cases.js](Microbit/tools/code_tests/cases.js), and the workflow is [.github/workflows/microbit-code.yml](.github/workflows/microbit-code.yml). About 90 cases, about 15 minutes.
+The test is [Microbit/tools/code_tests/test_code.js](Microbit/tools/code_tests/test_code.js), its cases are in [cases.js](Microbit/tools/code_tests/cases.js), and the workflow is [.github/workflows/microbit-code.yml](.github/workflows/microbit-code.yml). About 110 cases, about 7 minutes on Kuro's PC (December 2026): each editor page is loaded once and reused, and it waits for the editors' own signals rather than fixed pauses.
 
 ## What it checks
 - **Every code block on the course's pages has a test.** It finds every ` ```python ` block on the pages, and fails if one has no case in `cases.js` (so new code can't go untested), or if a case names a block that's gone.
@@ -112,7 +112,9 @@ It can't check the real micro:bit (sensors, sound, radio range, the light strip)
 5. **Anything else:** either the page's code is wrong (fix the page: that's what the test is for), or an editor changed how it works (fix the case, or `editors.js` if the editor's buttons moved). Claude Code can do this: ask it to "find out why the micro:bit code tests are failing".
 
 ## Running it on your own computer
-With Node installed, from `Microbit/tools/code_tests/`: `npm install` once, then `node test_code.js` (every case) or `node test_code.js "Week 4"` (only the cases whose name has "Week 4" in it). It uses Edge or Chrome, hidden. It ends with `OK`, or `FAILED` and the list.
+With Node installed, from `Microbit/tools/code_tests/`: `npm install` once, then `node test_code.js` or `node test_code.js "Week 4"` (only the cases whose name has "Week 4" in it). It uses Edge or Chrome, hidden, with three MakeCode pages and two python.microbit.org pages working side by side. It ends with `OK`, or `FAILED` and the list.
+
+**It only runs what changed.** On your computer, each case that passes is remembered (in `_passed.json`, which git ignores), with its code and its checks. Next time it's skipped, unless its code or checks changed, or the test tools did (`test_code.js`, `editors.js`). So after changing a page's wording, nothing runs; after changing one program, only its cases do. `node test_code.js --all` runs every case anyway (do that if you think an editor's website has changed). On GitHub, every case always runs.
 
 # Short links
 Publishes the short links in [SHORT_LINKS.md](SHORT_LINKS.md) (like mtg101.github.io/CCC/nov26-5) on GitHub Pages: each handout as a web page, where every link opens in a new tab, plus its `/tv` page. Pages a handout links to (a course's student page, a guide) are built too, with their pictures. Not really a test, but it does check every link: it goes red if a short link points at a file that doesn't exist (moved or renamed), a short name is used twice, or a handout (or a page it links to) links to a file that doesn't exist.

@@ -40,14 +40,17 @@ const bug = (name, from, to) => ({ name: `Week 3 bug hunt: ${name}`, editor: "ma
 function detector(b) {
   const d = "tutorials/w6_detector.md#";
   // Code block 1 (Step 1), then: blocks 2 (readings = []) and 4 (NEAR and FAR) before the loop, block 3 (smoothing)
-  // after the details line, block 5 (the level lines) in place of the scroll, and block 6 (the beep, with import music)
-  // after display.show(level).
+  // after the details line, block 5 (the level lines) in place of the scroll; Step 5: block 6 (dim) before the loop,
+  // block 7 (sleep and dim) after display.show(level); Step 6: block 8 (the beep, with import music) just after
+  // display.show(level), before the sleep.
+  const line = (n) => b[d + n].replace(/\n+$/, "\n");
   let code = b[d + 1];
   code = code.replace("        display.scroll(strength)", b[d + 5].trimEnd());
-  code = code.replace("while True:", b[d + 2].trim() + "\n" + b[d + 4].trim() + "\nwhile True:");
-  code = code.replace("        message, strength, time = details\n", "        message, strength, time = details\n" + b[d + 3].replace(/\n+$/, "\n"));
+  code = code.replace("while True:", b[d + 2].trim() + "\n" + b[d + 4].trim() + "\n" + b[d + 6].trimEnd() + "\nwhile True:");
+  code = code.replace("        message, strength, time = details\n", "        message, strength, time = details\n" + line(3));
+  code = code.replace("        display.show(level)\n", "        display.show(level)\n" + line(7));
   code = code.replace("import radio\n", "import radio\nimport music\n");
-  code = code.replace("        display.show(level)\n", "        display.show(level)\n" + b[d + 6].replace(/\n+$/, "\n"));
+  code = code.replace("        display.show(level)\n", "        display.show(level)\n" + line(8));
   return code;
 }
 const tidy = (c) => c.split("\n").map((l) => l.trimEnd()).filter((l) => l.trim()).join("\n");
@@ -563,12 +566,12 @@ while True:
   // ---------------- Week 6: MicroPython ----------------
   { name: "Week 6 The beacon", editor: "micropython", block: "tutorials/w6_beacon.md#1" },
   { name: "Week 6 The beacon: your own animation (built-in images)", editor: "micropython", uses: ["tutorials/w6_beacon.md#1", "tutorials/w6_beacon.md#2"],
-    code: (b) => swap(b["tutorials/w6_beacon.md#1"], "    display.show(beep, delay=100)\n", b["tutorials/w6_beacon.md#2"]) },
+    code: (b) => swap(b["tutorials/w6_beacon.md#1"], "    display.show(beep, delay=100, wait=False)\n", b["tutorials/w6_beacon.md#2"]) },
   { name: "Week 6 The beacon: a quieter one (power=1)", editor: "micropython", uses: ["tutorials/w6_beacon.md#1"],
     code: (b) => swap(b["tutorials/w6_beacon.md#1"], "radio.config(group=7)", "radio.config(group=7, power=1)") },
   { name: "Week 6 Detector step 1", editor: "micropython", block: "tutorials/w6_detector.md#1" },
-  { name: "Week 6 Detector steps 1 to 5, put together as the tutorial says", editor: "micropython",
-    uses: ["tutorials/w6_detector.md#1", "tutorials/w6_detector.md#2", "tutorials/w6_detector.md#3", "tutorials/w6_detector.md#4", "tutorials/w6_detector.md#5", "tutorials/w6_detector.md#6"],
+  { name: "Week 6 Detector steps 1 to 6, put together as the tutorial says", editor: "micropython",
+    uses: ["tutorials/w6_detector.md#1", "tutorials/w6_detector.md#2", "tutorials/w6_detector.md#3", "tutorials/w6_detector.md#4", "tutorials/w6_detector.md#5", "tutorials/w6_detector.md#6", "tutorials/w6_detector.md#7", "tutorials/w6_detector.md#8"],
     code: detector },
   { name: "Week 6 The finished detector in the assistant guide matches the tutorial's steps", editor: "micropython",
     block: "assistant_guide.md#1", check: (b) => tidy(detector(b)) === tidy(b["assistant_guide.md#1"])
@@ -598,7 +601,7 @@ while True:
             display.scroll(str(message[3:], "utf8"))
         if level == 9:
             radio.send("found")
-    if running_time() - last > 1000:
+    if running_time() - last > 3000:
         level = 0
     display.clear()
     for y in range(5):

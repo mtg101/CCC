@@ -26,12 +26,12 @@ while True:
 ![The simulator's Data log: a table with Time (seconds), temperature and light, a row every 10 seconds, and a Save log button.](../images/week_5/data_log_sim.png)
 
 ### Leave it somewhere
-[Send it](../week_5.md#send-it-to-your-microbit), put the battery pack on, unplug it, and leave it somewhere **in the classroom**: by the window, by the radiator, under a coat, in a bag. Come back for it in 10 minutes.
+[Send your code to the micro:bit](../week_5.md#send-it-to-your-microbit), put the battery pack on, unplug it, and leave it somewhere **in the classroom**: by the window, by the radiator, under a coat, in a bag. Come back for it in 10 minutes.
 
 ### Read your table
 Plug it into the laptop with the USB cable. Open the **MICROBIT** drive (it shows up like a USB stick) and open the file **MY_DATA**: there's your table, and a graph. Where's warmest? Where's darkest?
 
-Want a fresh, empty log? Put `log.delete()` near the top of your program, [send it](../week_5.md#send-it-to-your-microbit) once, then take that line out.
+Want a fresh, empty log? Put `log.delete()` near the top of your program, [send your code to the micro:bit](../week_5.md#send-it-to-your-microbit) once, then take that line out.
 
 ---
 

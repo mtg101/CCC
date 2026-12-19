@@ -38,10 +38,11 @@ beep = [wave1, wave2, tower]
 
 while True:
     radio.send("beep")
-    display.show(beep, delay=100)
+    display.show(beep, delay=100, wait=False)
+    sleep(1000)
 ```
 
-### Your detector, finished (Steps 1 to 5)
+### Your detector, finished (Steps 1 to 6)
 From: [its tutorial](w6_detector.md). Needs a beacon (The beacon, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements.
 
 ```python
@@ -55,18 +56,25 @@ radio.config(group=7)   # your beacon's number to test; the other pair's to hunt
 readings = []
 NEAR = -46   # your "right next to it" number: shows 9
 FAR = -100   # your "as far as you're allowed" number: shows 0
+def dim():
+    for x in range(5):
+        for y in range(5):
+            if display.get_pixel(x, y) == 9:
+                display.set_pixel(x, y, 4)   # about half as bright
 while True:
     details = radio.receive_full()
     if details:
         message, strength, time = details
         readings.append(strength)
-        if len(readings) > 5:
+        if len(readings) > 3:
             readings.pop(0)
         strength = sum(readings) // len(readings)
         level = (strength - FAR) * 9 // (NEAR - FAR)
         level = min(9, max(0, level))
         display.show(level)
         music.pitch(200 + level * 100, 50)
+        sleep(150)
+        dim()
     sleep(50)
 ```
 

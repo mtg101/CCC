@@ -1,3 +1,4 @@
 node_modules/
 _video/
 _failed.png
+_passed.json

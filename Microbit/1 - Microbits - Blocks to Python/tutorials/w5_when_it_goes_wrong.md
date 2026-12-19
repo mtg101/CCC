@@ -11,7 +11,7 @@ In Blocks, lots of mistakes were impossible: a block only clicks in where it fit
 ### Errors: read the line number
 When a running program hits an error, the micro:bit **scrolls a message across its lights**, like `line 12 NameError`. The message can be confusing, but the **line number** tells you where to look: the editor numbers every line down the left. Check that line, and the one above it.
 
-**Try it:** in your 8-ball, misspell `answers` as `anwsers` on the `random.choice` line. [Send it](../week_5.md#send-it-to-your-microbit), shake it, and watch. Which line does it say? (`NameError` means "I don't know that name".) Fix it.
+**Try it:** in your 8-ball, misspell `answers` as `anwsers` on the `random.choice` line. [Send your code to the micro:bit](../week_5.md#send-it-to-your-microbit), shake it, and watch. Which line does it say? (`NameError` means "I don't know that name".) Fix it.
 
 ### Wrong answers: make it tell you, with `print`
 In Week 4, MakeCode's **debugger** let you run your code one line at a time and watch the variables. This editor doesn't have one. So programmers use the oldest trick there is, and it works on every computer: make the program **tell you what it's doing**.
@@ -28,7 +28,7 @@ In Week 4, MakeCode's **debugger** let you run your code one line at a time and 
 
    Now the answer goes into a variable first, so you can both `print` it and say it.
 2. **In the simulator:** press **▶**, click **Show serial** under the micro:bit, then press the **▷** next to **shake** a few times. Each shake writes a line, like `Shaken! Picked: Maybe`. Nothing there? Press **▶** first, then shake.
-3. **On a real micro:bit:** [send it](../week_5.md#send-it-to-your-microbit), keep the cable plugged in, and click **Show serial**. Shake it, and watch the lines arrive.
+3. **On a real micro:bit:** [send your code to it](../week_5.md#send-it-to-your-microbit), keep the cable plugged in, and click **Show serial**. Shake it, and watch the lines arrive.
 
 ### How to use it to find a bug
 Pick the variable you're unsure about, `print` it just before the line that goes wrong, and run it. Is the number or word what you expected? If not, the bug is earlier: move your `print` up, and try again. Once it's fixed, take the `print` lines out (or leave them: they don't show on the lights).

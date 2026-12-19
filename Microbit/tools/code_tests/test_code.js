@@ -1,8 +1,13 @@
 // Tests every piece of Python on micro:bits: Blocks to Python's pages, in the real editors
 // (MakeCode and python.microbit.org), in a hidden browser. The cases are in cases.js.
 //
-//   node test_code.js              every case
-//   node test_code.js "Week 4"     only the cases whose name contains "Week 4"
+//   node test_code.js              every case that changed since it last passed here (see below)
+//   node test_code.js "Week 4"     the same, only for cases whose name contains "Week 4"
+//   node test_code.js --all        every case, even the ones that passed before
+//
+// On this PC, a case that passed is remembered (in _passed.json, which git ignores), with its code and checks.
+// Next time, it's skipped unless its code, its checks or the test tools changed. On GitHub (CI) every case
+// always runs: the editors are other people's websites, and can change without us changing anything.
 //
 // Ends with OK, or FAILED and what went wrong. See TESTS.md.
 const path = require("path");
@@ -11,6 +16,15 @@ const { launch, newPage, MakeCode, PythonEditor, sleep } = require("./editors.js
 const { course, cases } = require("./cases.js");
 const fs = require("fs");
 const { build, isFinishedPage } = require("./make_finished_code.js");
+const crypto = require("crypto");
+
+// ---- Remembering what passed (local runs only) ----
+const PASSED = path.join(__dirname, "_passed.json");
+const hash = (text) => crypto.createHash("sha256").update(text).digest("hex").slice(0, 16);
+// The test tools themselves: change any of them and everything runs again.
+const TOOLS = hash(["test_code.js", "editors.js"].map((f) => fs.readFileSync(path.join(__dirname, f), "utf8")).join("\n"));
+// One case: its code and everything it checks (functions included, as their text).
+const fingerprint = (c, code) => hash(TOOLS + JSON.stringify({ ...c, code }, (k, v) => (typeof v === "function" ? v.toString() : v instanceof RegExp ? v.toString() : v)));
 
 const COURSE = path.resolve(__dirname, "..", "..", course);
 
@@ -74,8 +88,7 @@ function checkOutput(run, out, code) {
 
 async function makecodeCase(mc, c, code) {
   const problems = [], notes = [];
-  await mc.newProject();
-  if (c.extension) await mc.addExtension(c.extension);
+  await mc.ready(c.extension);
   await mc.setCode(code);
   const errors = await mc.errors();
   if (c.errors) {
@@ -122,7 +135,7 @@ async function micropythonCase(py, c, code) {
 // ---- Running them all ----
 
 (async () => {
-  const filter = process.argv.slice(2).join(" ");
+  const filter = process.argv.slice(2).filter((a) => !a.startsWith("--")).join(" ");
   const blocks = Object.fromEntries(codeBlocks(COURSE).map((b) => [b.id, b.code]));
   const failures = [];
 
@@ -139,8 +152,16 @@ async function micropythonCase(py, c, code) {
   } catch (e) { failures.push(`the finished code pages: ${e.message}`); }
   for (const id of used) if (!(id in blocks)) failures.push(`cases.js names ${id}, but there's no such code block (moved, or taken out?)`);
 
-  const todo = cases.filter((c) => !filter || c.name.includes(filter));
-  console.log(`${Object.keys(blocks).length} code blocks on the pages; running ${todo.length} of ${cases.length} cases.`);
+  const all = process.argv.includes("--all") || !!process.env.CI;
+  const remember = !process.env.CI;
+  const passed = remember && fs.existsSync(PASSED) ? JSON.parse(fs.readFileSync(PASSED, "utf8")) : {};
+  const codeOf = (c) => { try { return c.block && !c.code ? blocks[c.block] : c.code ? c.code(blocks) : null; } catch (e) { return null; } };
+  const named = cases.filter((c) => !filter || c.name.includes(filter));
+  for (const c of named) c.print = fingerprint(c, codeOf(c));
+  const todo = named.filter((c) => all || passed[c.name] !== c.print);
+  const skipped = named.length - todo.length;
+  console.log(`${Object.keys(blocks).length} code blocks on the pages; running ${todo.length} of ${cases.length} cases` +
+    (skipped ? ` (${skipped} skipped: unchanged since they passed here; --all runs them too).` : "."));
   const browser = await launch();
   let done = 0;
 
@@ -165,7 +186,7 @@ async function micropythonCase(py, c, code) {
     }
   }
 
-  // Three MakeCode pages and one python.microbit.org page, working through the cases side by side.
+  // Three MakeCode pages and two python.microbit.org pages, working through the cases side by side.
   async function worker(kind) {
     const page = await newPage(browser);
     const editor = kind === "makecode" ? new MakeCode(page) : new PythonEditor(page);
@@ -181,11 +202,15 @@ async function micropythonCase(py, c, code) {
       console.log(`${mark} [${done}/${todo.length}] ${c.name} (${Math.round((Date.now() - t0) / 1000)}s)`);
       if (result.problems.length || c.report) for (const n of result.notes) console.log(`       ${n}`);
       for (const p of result.problems) { console.log(`       ${p}`); failures.push(`${c.name}: ${p}`); }
+      if (remember) {
+        if (result.problems.length) delete passed[c.name]; else passed[c.name] = c.print;
+        fs.writeFileSync(PASSED, JSON.stringify(passed, null, 1));
+      }
     }
     await page.context().close().catch(() => {});
   }
 
-  await Promise.all([worker("makecode"), worker("makecode"), worker("makecode"), worker("micropython")]);
+  await Promise.all([worker("makecode"), worker("makecode"), worker("makecode"), worker("micropython"), worker("micropython")]);
   await browser.close();
 
   if (failures.length) {

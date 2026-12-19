@@ -7,7 +7,7 @@ Jobs for a pair, each on your own laptop, in a **New Project** in MakeCode: http
 ### A waving stick person
 Make an animation of a stick person waving, with **6 frames** (pictures), one after the other, in a **forever**.
 - **Blocks:** 6 **show leds** blocks inside **forever**, clicking the dots of each one.
-- **Python:** type the first frame, then **copy** it (select it, **Ctrl+C**), **paste** it 5 times (**Ctrl+V**), and change a few `#`s (on) and `.`s (off) in each, so the arms go down, out and up. (Tip: flip to **Blocks**, drag in a **forever**, and flip back: MakeCode types its first and last lines for you.) One way:
+- **Python:** type the first frame, then **copy** it (select it, **Ctrl+C**), **paste** it 5 times (**Ctrl+V**), and change a few `#`s (on) and `.`s (off) in each, so the arms go down, out and up. (The three quotes, `"""`, start and end words that go over several lines: here each line is one row of lights.) (Tip: flip to **Blocks**, drag in a **forever**, and flip back: MakeCode types its first and last lines for you.) One way:
 
 ```python
 def on_forever():

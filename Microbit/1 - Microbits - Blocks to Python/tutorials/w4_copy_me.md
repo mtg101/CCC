@@ -52,7 +52,7 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
-`check` is a function that's handed something: the `button` in its brackets is `0` when A calls it, and `1` when B does. One function does the checking for both buttons.
+`check` is a function that's handed something: the `button` in its brackets is `0` when A calls it, and `1` when B does (programmers call `button` a **parameter**: a box that's filled in each time the function's called). One function does the checking for both buttons.
 
 **Did it work?** Press **A, B, B, A**: four ticks. Press the wrong one: a cross.
 
@@ -72,6 +72,8 @@ def new_round():
     position = 0
     show_sequence()
 ```
+
+`sequence` isn't in the `global` line: `append` adds to the list that's already in the box, so it doesn't need it. `global` is only needed to put something **new** in a box, like `position = 0`.
 
 And **replace** your `check`, so that when you've copied the whole list, a new round starts. `len(sequence)` is how many moves are in the list:
 
@@ -118,7 +120,7 @@ def check(button):
 
 Why `len(sequence) - 1`? The list you got wrong is one longer than the last one you copied all the way through. And `sequence` is now in the `global` line, because `check` puts a whole new list in it.
 
-**Did it work?** Play until you get one wrong: a cross, your score, and a new game. **[Download it](../../connecting.md)**, and challenge your partner. How far can you get?
+**Did it work?** Play until you get one wrong: a cross, your score, and a new game. **[Download your code to the micro:bit](../../connecting.md)**, and challenge your partner. How far can you get?
 
 ### Now flip it to Blocks
 Flip to **Blocks** and look at it. Every line you typed is a block, and the list and the loop are all there. Which would you rather build, and which would you rather change? That's this week's question.

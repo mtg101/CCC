@@ -30,8 +30,33 @@ async function newPage(browser) {
 
 // ---------- MakeCode ----------
 
+// Waits until check() gives the same answer for steadyMs, checking every 100 ms: at least minMs, at most maxMs
+// (the old fixed wait, so a slow editor is never cut short).
+async function settle(check, { minMs = 0, steadyMs = 500, maxMs = 3000 } = {}) {
+  const t0 = Date.now();
+  let last = await check(), since = Date.now();
+  while (Date.now() - t0 < maxMs) {
+    await sleep(100);
+    const now = await check();
+    if (now !== last) { last = now; since = Date.now(); }
+    else if (Date.now() - t0 >= minMs && Date.now() - since >= steadyMs) break;
+  }
+  return last;
+}
+
 class MakeCode {
-  constructor(page) { this.page = page; }
+  constructor(page) { this.page = page; this.opened = false; this.extended = false; }
+
+  // A clean editor for the next case. Loading MakeCode takes about 9 seconds, so it's done once per page and
+  // reused (each case replaces all the code): again only when a case needs an extension, or after one had one.
+  async ready(extension) {
+    if (!this.opened || extension || this.extended) {
+      await this.newProject();
+      this.opened = true;
+      this.extended = false;
+    }
+    if (extension) { await this.addExtension(extension); this.extended = true; }
+  }
 
   // A New Project, switched to Python (from the switch's arrow, as on a laptop that's never used it).
   async newProject() {
@@ -51,6 +76,24 @@ class MakeCode {
     await p.getByText("Python", { exact: true }).filter({ visible: true }).last().click();
     await p.waitForSelector(".monaco-editor .view-lines", { state: "attached", timeout: 60000 });
     await sleep(2000);
+    // Counts MakeCode's checks of main.py: each one ends by setting its squiggles, about 0.7 s after typing stops.
+    await p.evaluate(() => {
+      window.__checks = 0;
+      monaco.editor.onDidChangeMarkers((uris) => { if (uris.some((u) => String(u).endsWith("main.py"))) window.__checks++; });
+    });
+  }
+
+  // Waits for MakeCode to check the code: its squiggles arrive, then half a second more in case a second check
+  // follows. At most 3.5 seconds, the old fixed wait (when nothing changes, it may not say so).
+  async checked(before) {
+    const p = this.page, t0 = Date.now();
+    while (Date.now() - t0 < 3500) {
+      await sleep(100);
+      if (await p.evaluate(() => window.__checks || 0) !== before) {
+        await settle(() => p.evaluate(() => window.__checks), { steadyMs: 500, maxMs: Math.max(0, 3500 - (Date.now() - t0)) });
+        return;
+      }
+    }
   }
 
   // Replaces the whole program. Typed in as one piece (not pasted: the cases run side by side,
@@ -59,16 +102,19 @@ class MakeCode {
     const p = this.page;
     // Forced: after a long program the editor can be scrolled to one empty line, with nothing to click on
     // (Week 3's pet, December 2026). The code's read back below, so a click in the wrong spot still shows.
+    await this.stopSimulator();
     await p.click(".monaco-editor .view-lines", { force: true });
     await p.keyboard.press("Control+A");
     await p.keyboard.press("Delete");
+    let before = await p.evaluate(() => window.__checks || 0);
     await p.keyboard.insertText(code);
-    await sleep(3500); // MakeCode checks the code a moment after typing stops
+    await this.checked(before); // MakeCode checks the code a moment after typing stops
     const got = await this.code();
     if (got.replace(/\r/g, "").trimEnd() !== code.trimEnd()) {
       // The editor tidied it as it went in (an indent, a bracket): put it in whole, as the code is the point.
+      before = await p.evaluate(() => window.__checks || 0);
       await p.evaluate((t) => monaco.editor.getModels().find((m) => m.uri.toString().endsWith("main.py")).setValue(t), code);
-      await sleep(3500);
+      await this.checked(before);
     }
   }
 
@@ -118,6 +164,22 @@ class MakeCode {
     return lines;
   }
 
+  // Leaves the simulator stopped before new code goes in, so a page can be reused for the next case. MakeCode
+  // starts it by itself after a run and after flipping to Blocks (about 3 s to start), and new code arriving while
+  // it's starting leaves it stuck on "Starting the simulator".
+  async stopSimulator() {
+    const p = this.page;
+    const button = p.locator(".simtoolbar .play-button").filter({ visible: true }).first();
+    const title = () => button.getAttribute("title", { timeout: 2000 }).catch(() => "");
+    const t0 = Date.now();
+    while (Date.now() - t0 < 10000 && (await title()).startsWith("Starting")) await sleep(200);
+    if ((await title()).startsWith("Stop")) {
+      await button.click({ timeout: 5000 }).catch(() => {});
+      const t1 = Date.now();
+      while (Date.now() - t1 < 5000 && !(await title()).startsWith("Start the")) await sleep(200);
+    }
+  }
+
   // An extension, the way a student adds one: Extensions, search, pick it.
   async addExtension(name) {
     const p = this.page;
@@ -138,12 +200,15 @@ class MakeCode {
     const p = this.page;
     await p.getByText("Blocks", { exact: true }).filter({ visible: true }).first().click();
     await p.waitForSelector(".blocklyBlockCanvas", { state: "attached", timeout: 60000 });
-    await sleep(2500);
+    // The blocks are drawn about 0.6 s later: wait until the canvas stops changing (at least 1 s, at most 2.5 s).
+    await settle(() => p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")].map((c) => c.textContent.length).join("/")),
+      { minMs: 1000, steadyMs: 700, maxMs: 2500 });
     const grey = await p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")]
       .some((c) => c.textContent.includes("<python code>")));
     await p.getByText("Python", { exact: true }).filter({ visible: true }).first().click();
     await p.waitForSelector(".monaco-editor .view-lines", { state: "attached", timeout: 60000 });
-    await sleep(2500);
+    // The Python's there straight away: wait until it stops changing (at most 2.5 s).
+    await settle(() => this.code().catch(() => ""), { minMs: 300, steadyMs: 400, maxMs: 2500 });
     return { grey, code: await this.code() };
   }
 }

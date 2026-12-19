@@ -4,7 +4,7 @@ Ask it a question, shake it, and it says an answer out loud (like Week 4's 8-bal
 
 ![The talking 8-ball in python.microbit.org's simulator: shaken, it shows a surprised face while it says the answer.](../images/week_5/8ball.png)
 
-`answers` is a **list**: lots of things in one variable, in square brackets. `random.choice` picks one of them. The loop keeps checking for a shake (more on that loop in [What's different from MakeCode](w5_whats_different.md)).
+`answers` is a **list**: lots of things in one variable, in square brackets. `random.choice` picks one of them. A long list can carry on onto the next line: Python knows it isn't finished until the `]`. The loop keeps checking for a shake (more on that loop in [What's different from MakeCode](w5_whats_different.md)).
 
 ```python
 from microbit import *

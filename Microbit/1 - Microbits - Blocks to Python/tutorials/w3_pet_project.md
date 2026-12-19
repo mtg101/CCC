@@ -24,6 +24,10 @@ def show_mood():
 show_mood()
 ```
 
+- **A function** is a set of instructions with a name you choose, after `def`. Unlike `on_button_pressed_a`, nothing joins `show_mood` to a button: it only runs when you **call** it, by writing its name with brackets, `show_mood()`, like the last line. Write it once, and call it from anywhere: soon every button calls it.
+- **`:` and indents work for `if` and `else` just as for `def`:** a line ending in `:` says "what's inside comes next", and the lines pushed in under it are inside it. This `if` is inside a `def`, so what's inside the `if` is pushed in twice. (Each push is 4 spaces: press Enter after a `:` and the editor does it for you.)
+- **`==` (two equals) asks a question:** "are these the same?" One `=` puts something in a box; two `==` compares. So `food == 0` asks "is `food` 0?"
+- **`>=`** means "more than, or the same as": `food >= 4` asks "is `food` 4 or more?" (`<` is "less than" and `>` is "more than", like in maths.)
 - **`or`** means either one will do: no food **or** no fun makes it sad.
 - **`and`** means both: it's only happy with lots of food **and** lots of fun.
 - **`elif`** means "else if": checked only if the ones above it weren't true. **`else`** catches everything left.
@@ -49,7 +53,7 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
-**Did it work?** Click **A**, then **B**: happy! `global` is back from the hungry pet: the `food` inside the `def` is the same box as the one at the top.
+**Did it work?** Click **A**, then **B**: happy! `food < 5` asks "is `food` less than 5?", and `food += 1` is the hungry pet's shortcut for `food = food + 1`. `global` is back from the hungry pet too: the `food` inside the `def` is the same box as the one at the top.
 
 ### Step 3: time passes
 Real pets get hungry and bored on their own. Every 5 seconds, both go down by 1 (but not below 0). Add this at the end:
@@ -66,7 +70,7 @@ def on_forever():
 basic.forever(on_forever)
 ```
 
-**Did it work?** Leave it alone and watch: it goes from happy to "meh" to sad. Now it needs you!
+`food -= 1` takes 1 away: the opposite of `+=`. **Did it work?** Leave it alone and watch: it goes from happy to "meh" to sad. Now it needs you!
 
 ### Step 4: bedtime
 Touch the **logo** (the gold oval on the front) to put it to sleep, and again to wake it. Asleep, it doesn't get hungry or bored. Make these changes:
@@ -77,7 +81,7 @@ At the top, under `fun = 3`:
 asleep = False
 ```
 
-`False` and `True` (with capital letters) are Python's "no" and "yes". Then **replace** your `show_mood` with this one, which checks for sleep first:
+`False` and `True` (with capital letters) are Python's "no" and "yes" (programmers call them **booleans**: a box that's only ever yes or no). Then **replace** your `show_mood` with this one, which checks for sleep first:
 
 ```python
 def show_mood():
@@ -90,6 +94,8 @@ def show_mood():
     else:
         basic.show_icon(IconNames.MEH)
 ```
+
+`if asleep:` is short for "if `asleep` is `True`": no `==` needed, because `asleep` is already a yes or a no.
 
 Add the logo. `not` turns `True` into `False`, and `False` into `True`:
 
@@ -126,7 +132,7 @@ The micro:bit V2 has a speaker. Add a giggle when it's fed, and a happy sound wh
         music.play(music.builtin_playable_sound_effect(soundExpression.happy), music.PlaybackMode.IN_BACKGROUND)
 ```
 
-That's a long line to type: flip to **Blocks**, find **play sound giggle** in **Music**, and flip back to see where MakeCode puts it. **Then [download it](../../connecting.md)** and look after your pet on a real micro:bit, on battery.
+That's a long line to type: flip to **Blocks**, find **play sound giggle** in **Music**, and flip back to see where MakeCode puts it. **Then [download your code to the micro:bit](../../connecting.md)** and look after your pet on a real micro:bit, on battery.
 
 ### Change it
 - **A sleeping pet can't eat:** pressing A while it's asleep does nothing. (Hint: `if food < 5 and not asleep:`.)

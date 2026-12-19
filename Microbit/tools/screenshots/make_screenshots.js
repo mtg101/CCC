@@ -663,7 +663,7 @@ function pySim(name, file, code, act, opts = {}) {
     await sleep(2500);
   };
   if (opts.gif) {
-    return { name, out: [BTP, file], gif: true, editor: "python", setup: prepare,
+    return { name, out: [BTP, file], gif: true, editor: "python", setup: prepare, fps: opts.fps, hold: opts.hold, length: opts.length,
       async run(ed) { const b = await box(ed); if (act) await act(ed); else await sleep(opts.gif); return b; } };
   }
   return { name, out: [BTP, file], editor: "python",
@@ -697,7 +697,7 @@ while True:
       return grow({ x: head.x - 4, y: head.y - 4, width: save.x + save.width - head.x + 4, height: save.y + save.height - head.y + 4 }, 8);
     },
   },
-  pySim("btp6-beacon", "images/week_6/beacon.gif", finishedCode(6, "The beacon"), null, { gif: 2400 }),
+  pySim("btp6-beacon", "images/week_6/beacon.gif", finishedCode(6, "The beacon"), null, { gif: 4000, fps: 20, hold: 0, length: 3 }), // 20 a second: the waves change every 100 ms; exactly 3 beeps (one a second), no hold, so it loops smoothly
   pySim("btp5-clocks", "images/week_5/clocks.gif", `from microbit import *
 
 display.show(Image.ALL_CLOCKS, loop=True, delay=100)
@@ -1193,8 +1193,8 @@ async function gif(browser, shot, file) {
   } finally { await ctx.close(); }
   const video = await page.video().path();
   const c = `${Math.round(clip.width)}:${Math.round(clip.height)}:${Math.round(clip.x)}:${Math.round(clip.y)}`;
-  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", String(start), "-i", video, "-vf",
-    `crop=${c},fps=6,tpad=stop_mode=clone:stop_duration=1.5,split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle`,
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", String(start), ...(shot.length ? ["-t", String(shot.length)] : []), "-i", video, "-vf",
+    `crop=${c},fps=${shot.fps || 6},tpad=stop_mode=clone:stop_duration=${shot.hold ?? 1.5},split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle`,
     "-loop", "0", file]);
   fs.rmSync(videoDir, { recursive: true, force: true });
 }

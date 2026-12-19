@@ -35,10 +35,17 @@ beep = [wave1, wave2, tower]
 
 while True:
     radio.send("beep")
-    display.show(beep, delay=100)
+    display.show(beep, delay=100, wait=False)
+    sleep(1000)
 ```
 
-An `Image` is the 25 lights, a row at a time from the top. Each number is how bright that light is, from `0` (off) to `9` (brightest): look at the `9`s in `tower` and you can see the tower. `beep` is a **list** of images, and `display.show` plays a list like a cartoon, one picture every 100 milliseconds. Each time round the loop it sends a beep, then plays the waves going out.
+- **`radio.on()`** switches the radio on: it's off until you ask, to save battery. **`group=7`** is a **setting by name** (the setting's name, `=`, its value): only micro:bits on the same group hear each other. You'll see more settings like this below: `delay=100` and `wait=False`.
+- **`#`** starts a comment: a note for you. Python ignores the rest of that line.
+- Each picture is **one string over five lines**: strings written next to each other, inside the brackets, join into one. Splitting it into rows lets you see the picture.
+
+An `Image` is the 25 lights, a row at a time from the top. Each number is how bright that light is, from `0` (off) to `9` (brightest): look at the `9`s in `tower` and you can see the tower. `beep` is a **list** of images, and `display.show` plays a list like a cartoon, one picture every 100 milliseconds.
+
+**How often does it beep?** Each time round the loop it sends one beep, starts the waves, and then `sleep(1000)` waits 1000 milliseconds (a second) before the next one: **one beep a second**. `wait=False` plays the waves **in the background**, like the MakeCode melodies on Week 5's [four sounds at once](w5_techno.md) page, so the program doesn't wait for them: the `sleep` alone decides how often it beeps, and the animation just plays along.
 
 Try it in the simulator, then [send it to your micro:bit](../week_6.md#send-it-to-your-microbit) and put the battery pack on.
 
@@ -52,10 +59,10 @@ Design your own animation for when it beeps. Draw it first on squared paper: 5 s
 Make an `Image` for each picture, and put them in the `beep` list in the order they play. Quickest of all: the built-in images. In place of the `display.show` line:
 
 ```python
-    display.show([Image.HEART_SMALL, Image.HEART], delay=150)
+    display.show([Image.HEART_SMALL, Image.HEART], delay=150, wait=False)
 ```
 
-**Keep it short.** The beacon only sends its next beep once the animation's finished, so a long animation means fewer beeps, and a slower detector. Keep it under half a second: 3 pictures of 100 milliseconds, or 5 of 100 at the most.
+**Keep it short:** under half a second (like 4 pictures of 100 milliseconds) looks like a beep, and it must finish before the next beep starts it again. Leave the `sleep` at 1000: fewer beeps make the detector slower to change as you walk.
 
 [Send your code to the micro:bit](../week_6.md#send-it-to-your-microbit) again. Next: [build your detector](w6_detector.md), on your other micro:bit.
 

@@ -16,7 +16,7 @@ Agree the plan and the test, one of you builds while the other tests, then swap.
 
 ### Today
 1. **[Make your beacon](tutorials/w6_beacon.md):** ask an assistant for your pair's **radio group number**, then make one micro:bit beep by radio, with an animation on its lights each time it does: a radio tower sending out waves, then your own design.
-2. **[Build and tune your detector](tutorials/w6_detector.md):** on your other micro:bit, a detector that shows how strong your beacon's signal is. Then measure it: nobody knows how far the radio reaches in our rooms until you do. Write down the strength in different places, add your numbers to the class board, and use them to turn it into warmer and colder (0 to 9).
+2. **[Build and tune your detector](tutorials/w6_detector.md):** on your other micro:bit, a detector that shows how strong your beacon's signal is. Then measure it: nobody knows how far the radio reaches in our rooms until you do. Write down the strength in different places, add your numbers to the class board, and use them to turn it into warmer and colder (0 to 9), with a pulse of light and a beep each time your beacon's signal arrives.
 3. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. In your detector's code, change the group number to **their beacon's** number, so your detector listens for their beacon instead of yours. Then [send your code to the detector micro:bit](#send-it-to-your-microbit) again.
 4. **The hunt:** choose which pair hunts first. The other pair goes and hides their beacon, while the hunters wait in the classroom (no peeking!). Then the hunters find it with their detector. Then swap: the pair that hid it hunts, and the hunters hide theirs. Stay with your partner the whole time (the rules are below).
 5. **Tune it again:** back in the classroom, did 9 mean "it's right here"? Change your `NEAR` and `FAR`, [send your code to the detector micro:bit](#send-it-to-your-microbit) again, then hide your beacon somewhere harder and hunt again.
@@ -44,7 +44,7 @@ For while the other pair is hiding, after the hunt, or if you finish early. **Of
 ### Last few minutes: you're a programmer now
 An assistant will talk about [how real programmers work](tutorials/w6_how_programmers_work.md). You've been doing it all course: small steps, working in pairs, debugging, reading the docs.
 
-**The same Python runs everywhere.** The Python you've learned (variables, `if`, `while`, `for` loops, lists, `random.choice`, your own functions) works the same on a laptop, a Raspberry Pi, a website or a games server. Only the micro:bit bits (`display`, `button_a`, `speech`) are special. Want more Python? Ask an assistant which club course is next.
+**The same Python runs everywhere.** The Python you've learned (variables, `if`, `while`, `for` loops, lists, `random.choice`, your own functions) works the same on a laptop, a Raspberry Pi (a small, cheap computer for learning to code), a website or a games server. Only the micro:bit bits (`display`, `button_a`, `speech`) are special. Want more Python? Ask an assistant which club course is next.
 
 ### Send it to your micro:bit
 Try your code in the editor's simulator first (but the simulator can't show distance: test the detector on real micro:bits). Then plug your micro:bit in with the USB cable and click **Send to micro:bit**.

@@ -28,7 +28,11 @@ while True:
     sleep(500)
 ```
 
-`fill` is **your own function**: a few lines with a name you made up (after `def`), that run whenever you use the name. Here it's used twice.
+`fill` is **your own function**: a few lines with a name you made up (after `def`), that run whenever you use the name. Here it's used twice. It goes above the `while True:`, like everything that sets things up: the loop never ends, so nothing under it would run.
+- **`(40, 0, 0)`** is a colour: three numbers kept together in round brackets (programmers say a **tuple**). That's why `fill((40, 0, 0))` has two lots of brackets: the outer ones hold what you hand to `fill`, and the inner ones are the colour.
+- **`for i in range(len(np))`:** `len(np)` is how many lights there are (30), so `i` goes 0, 1, 2... up to 29: every light in turn.
+- **`np.show()`:** changing `np` doesn't light anything yet. You set all 30, then `np.show()` lights them all at once.
+- **`#`** starts a **comment**: a note for people reading the code. Python ignores everything after it on that line.
 
 [Send it to your micro:bit](../week_5.md#send-it-to-your-microbit), with the strip clipped on. It should flash red, then blue. Nothing lights? Check each clip is on the right wire and gripping the metal.
 
@@ -36,7 +40,7 @@ while True:
 - Write a function `chase(colour)` that lights one light at a time along the strip.
 - Or `twinkle()`, that lights a random light (`random.randint(0, 29)`, with `import random` at the top).
 - **Challenge:** button A and B change between your patterns. Keep whole-strip flashes slower than 3 a second (a `sleep` of 300 or more).
-- **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`.
+- **Sound and lights together?** Sound comes out of pin 0 as well as the speaker, which upsets the strip. Add `pin=None` to keep sound on the speaker only: `music.play(music.NYAN, pin=None)`. (`pin=None` is a **setting by name**: the setting's name, `=`, then its value. `None` is Python's word for "nothing": no pin.)
 
 ---
 

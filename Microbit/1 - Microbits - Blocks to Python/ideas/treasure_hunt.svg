@@ -12,30 +12,30 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="770" y="80" width="190" height="230" rx="16" fill="#fff4e6" stroke="#ffa94d" stroke-width="2"/>
 <rect x="810" y="130" width="110" height="86" rx="10" fill="#1f1f1f"/>
 <rect x="810" y="200" width="110" height="16" rx="3" fill="#c9a227"/>
-<rect x="839" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
-<rect x="850" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="839" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="850" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="861" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
-<rect x="872" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="883" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
-<rect x="839" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="872" y="140" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="883" y="140" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="839" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="850" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="861" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="861" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="872" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="883" y="151" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="839" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="850" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="883" y="151" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="839" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="850" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="861" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="872" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="883" y="162" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="872" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="883" y="162" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="839" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
-<rect x="850" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="850" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="861" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="872" y="173" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="872" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="883" y="173" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="839" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
-<rect x="850" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="850" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
 <rect x="861" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
-<rect x="872" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="872" y="184" width="5" height="8" rx="1" fill="#ff3b3b"/>
 <rect x="883" y="184" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <circle cx="823" cy="166" r="7" fill="#777"/><circle cx="907" cy="166" r="7" fill="#777"/>
 <text x="865" y="242" class="name">the beacon</text>

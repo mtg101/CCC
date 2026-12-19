@@ -354,12 +354,13 @@ DIGITS = {
 }
 TICK = [".....", "....#", "...#.", "#.#..", ".#..."]
 QUESTION = [".###.", "#...#", "..##.", ".....", "..#.."]
+TOWER = ["#...#", ".#.#.", "..#..", "..#..", ".###."]  # the beacon's radio tower, sending a wave (w6_beacon.md)
 
 
 def treasure_hunt():
     p = Pic("The treasure hunt: the closer you get, the stronger the signal", 430)
     p.add('<rect x="770" y="80" width="190" height="230" rx="16" fill="#fff4e6" stroke="#ffa94d" stroke-width="2"/>')
-    p.microbit(865, 130, "the beacon", "hidden, beeping\nby radio", face=HEART)
+    p.microbit(865, 130, "the beacon", "hidden, beeping\nby radio", face=TOWER)
     for r in (100, 140):
         p.add(f'<path d="M{865 - r * 1.1},{173 - r * 0.8} A{r * 1.4},{r * 1.4} 0 0 0 {865 - r * 1.1},{173 + r * 0.8}" '
               f'fill="none" stroke="{ORANGE}" stroke-width="3" stroke-dasharray="6 8" opacity="0.7"/>')

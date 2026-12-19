@@ -43,6 +43,9 @@ else:
     speech.say("Zzzzz.")
 ```
 
+- **`return`** hands back the answer and leaves the function straight away, so it stops the `while True` inside it too.
+- **`def choose` goes at the top**, above the story: Python runs from the top down, so a function has to be written before the line that uses it.
+
 **Did it work?** Wait for the `?`, then press **A** or **B**. A choice inside a choice inside a choice would soon get very indented, though. Step 3 has a better way.
 
 ### Step 3: places to go
@@ -122,7 +125,7 @@ Add the two new places, just above `elif place == "home":`. `random.randint(1, 1
             place = "cave"
 ```
 
-And when you get home, it tells you how much gold you've got. Speech needs words, so `str()` turns the number into words. **Replace** the `speech.say` line under `home` with:
+And when you get home, it tells you how much gold you've got. Speech needs words, so `str()` turns the number into words, and `+` sticks the pieces of words together (only words: that's why the number goes through `str()` first). **Replace** the `speech.say` line under `home` with:
 
 ```python
         speech.say("From the top of the tree, you can see your way home. You win, with " + str(gold) + " gold coins!")

@@ -15,7 +15,7 @@ The course is built on the lessons in [Scratch 2026-11/learnings.md](../../Scrat
 
 Weeks 1 and 2 are Blocks, and get everyone hooked on what the micro:bit can do: the built-in sensors in Week 1, then radio and things clipped on in Week 2. Week 3 shows that blocks *are* Python. Week 4 is the "why would you type?" lesson: students find out for themselves where text wins (long lists, repeating things, find and replace, sharing code) and where blocks are still nice. Weeks 5 and 6 are real Python, with no blocks to fall back on: talking, a loop instead of events, finding bugs with `print`, and the light strips on your own, then a radio treasure hunt in pairs, across the floor.
 
-We don't go deep into Python: that's for the club's own Python course (algorithms and data structures, run by another teacher). Here the aim is "these blocks can be written like this, and look how much easier some things are in text".
+We don't go deep into Python: that's for the club's own Python course (algorithms and data structures, on Raspberry Pis: small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse; run by another teacher). Here the aim is "these blocks can be written like this, and look how much easier some things are in text".
 
 # The class template (every week)
 
@@ -153,7 +153,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 
 ## Week 6: Radio Treasure Hunt (pairs)
 - **Set up:** two micro:bits per pair (a beacon and a detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. Agree which rooms are ours before class.
-- **Today:** the beacon (step 1: no separate Start here this week; it shows each beep with an animation, our radio tower and then their own, kept under half a second so the detector stays quick), build the detector (strength, then smoothing), **measure and tune it** (pairs write down the strength in five places, then choose their own `NEAR` and `FAR` for the 0 to 9 levels), then the hunt, then tune again and hunt again. **Nobody leaves the classroom** until their detector's level goes up and down as they walk to and from their own beacon. For the hunt, two pairs team up and each sets its detector's group to the other pair's beacon number. One pair hides its beacon while the other waits in the classroom and doesn't watch, then the hunters hunt; then they swap.
+- **Today:** the beacon (step 1: no separate Start here this week; one beep a second, set by `sleep(1000)`, each shown with an animation played in the background with `wait=False`: our radio tower, then their own, kept short), build the detector (strength, then smoothing, then a pulse: the lights flash bright when a beep arrives, then dim, so a stopped beacon shows; then the sound), **measure and tune it** (pairs write down the strength in five places, then choose their own `NEAR` and `FAR` for the 0 to 9 levels), then the hunt, then tune again and hunt again. **Nobody leaves the classroom** until their detector's level goes up and down as they walk to and from their own beacon. For the hunt, two pairs team up and each sets its detector's group to the other pair's beacon number. One pair hides its beacon while the other waits in the classroom and doesn't watch, then the hunters hunt; then they swap.
 - **Measuring:** pairs leave the beacon in the classroom and walk the detector to each place on the [tutorial](tutorials/w6_detector.md#step-3-measure-it)'s list, standing still a few seconds at each. An assistant goes with pairs measuring in the next room and further (the same rules as the hunt). Before class, draw the **class board** on the whiteboard: the five places down the side, a column per pair. Pairs add their numbers, and you ask: are they the same? Why not? (Walls, people standing in the way, which way the micro:bit faces, batteries.) Then they choose `NEAR` and `FAR` from their own numbers, or the class's middle ones. Rough timing: beacon and Steps 1 and 2 by 20 minutes in, measuring and tuning by 35, hunting from 35 to 50, then back for the chat.
 - **More:** in two groups. Your hunt, better: make it harder (on the page), Challenges: more radio, and the official Hot and cold game, Proximity beacon and Treasure hunt. More radio and more Python: the official Send a smile, Tell me a secret and Teleporting duck, and Tests that check your code for you. Official ones need the pair's group number added, so they don't pick up the rest of the class.
 - **Last few minutes:** gather everyone back, then a 2-minute chat on [how real programmers work](tutorials/w6_how_programmers_work.md): read out a few of the habits and ask "which of these did you do on this course?" (all of them). Then mention the club's Python course, and [christmas_lights.md](christmas_lights.md) for anyone getting a micro:bit as a present.
@@ -183,18 +183,25 @@ radio.config(group=7)   # your beacon's number to test; the other pair's to hunt
 readings = []
 NEAR = -46   # your "right next to it" number: shows 9
 FAR = -100   # your "as far as you're allowed" number: shows 0
+def dim():
+    for x in range(5):
+        for y in range(5):
+            if display.get_pixel(x, y) == 9:
+                display.set_pixel(x, y, 4)   # about half as bright
 while True:
     details = radio.receive_full()
     if details:
         message, strength, time = details
         readings.append(strength)
-        if len(readings) > 5:
+        if len(readings) > 3:
             readings.pop(0)
         strength = sum(readings) // len(readings)
         level = (strength - FAR) * 9 // (NEAR - FAR)
         level = min(9, max(0, level))
         display.show(level)
         music.pitch(200 + level * 100, 50)
+        sleep(150)
+        dim()
     sleep(50)
 ```
 
@@ -204,7 +211,7 @@ MakeCode's Python (Weeks 3 and 4) is a special version that maps exactly onto bl
 - **Imports:** `from microbit import *`, `import speech` and so on, at the top.
 - **Different names** (`display.show` for `basic.show_icon`, `sleep` for `basic.pause`). A useful lesson in itself: **different libraries name things differently, and you can look them up.**
 
-We end in MicroPython because it's the real thing: what students learn there works in Python on a laptop, which is where the club's Python course goes next.
+We end in MicroPython because it's the real thing: what students learn there works the same in Python on a Raspberry Pi, which is what the club's Python course uses next.
 
 ## Saving work: no logins
 **No accounts, no logins** (decided 13 December 2026): nobody signs in to MakeCode on the club's laptops, and we don't ask families to set up Microsoft or Google accounts. The full guide, for students and families: [Keeping your projects](../saving.md).

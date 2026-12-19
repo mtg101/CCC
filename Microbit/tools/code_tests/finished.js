@@ -45,7 +45,7 @@ module.exports = {
   ] },
   6: { editor: "micropython", entries: [
     ["Week 6 The beacon", "The beacon", "tutorials/w6_beacon.md"],
-    ["Week 6 Detector steps 1 to 5, put together as the tutorial says", "Your detector, finished (Steps 1 to 5)", "tutorials/w6_detector.md", "Needs a beacon (The beacon, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements."],
+    ["Week 6 Detector steps 1 to 6, put together as the tutorial says", "Your detector, finished (Steps 1 to 6)", "tutorials/w6_detector.md", "Needs a beacon (The beacon, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements."],
     ["Week 6 Tests: they pass", "Tests that check your code for you", "tutorials/w6_tests.md"],
   ] },
 };

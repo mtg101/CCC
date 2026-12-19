@@ -22,6 +22,8 @@ import speech
 speech.say("Hello! I am a micro:bit")
 ```
 
+The first two lines ask for the parts of Python you need: `from microbit import *` gets everything for the micro:bit (the `*` means "all of it"), and `import speech` adds the talking part (programmers call a part like that a **module**). More on that in [what's different](tutorials/w5_whats_different.md).
+
 Press **▶** on the simulator to try it, then [send it to your micro:bit](#send-it-to-your-microbit). Make it say your name. Make it say something silly.
 
 ### Today

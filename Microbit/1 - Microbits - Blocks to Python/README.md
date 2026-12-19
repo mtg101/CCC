@@ -36,6 +36,6 @@ Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (th
 Built on [the one-off micro:bit class we ran in December 2026](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it), where students raced through a page of tutorials in an hour, so it moves fast: something lights up or beeps in the first 5 minutes, every week has more than anyone can finish, and every class runs the same way. The details are in the [assistant's guide](assistant_guide.md).
 
 ## After this course
-- **The club's Python course** (run by another teacher): algorithms and data structures, in Python on a laptop. Week 6's "the same Python runs everywhere" leads into it.
+- **The club's Python course** (run by another teacher): algorithms and data structures, in Python on Raspberry Pis (small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse). Week 6's "the same Python runs everywhere" leads into it.
 - **[micro:bits: Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)**: real circuits on a breadboard (knobs, screens, distance sensors, infrared, card readers and alarms), coded in Python, and how security works.
 - **[micro:bits: Python Robotics](../3%20-%20Microbits%20-%20Python%20Robotics/README.md)** (a sketch, not a course yet): robots that drive and see.

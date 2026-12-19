@@ -23,7 +23,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 **Did it work?** The simulator scrolls **Biscuit**. Click **A**: it shows 4, then 5, then 6...
 
 - **`=` doesn't mean "equals"** here. It means "put this in the box". So `food = food + 1` means "take what's in `food`, add 1, and put it back".
-- **Quotes or no quotes?** `"Biscuit"` has quotes: it's words (programmers say a **string**). `3` has none: it's a number, so you can do maths with it.
+- **Quotes or no quotes?** `"Biscuit"` has quotes: it's words (programmers say a **string**). `3` has none: it's a number, so you can do maths with it (a whole number: programmers say an **integer**).
 - **`global food`** means "the `food` inside this `def` is the same box as the one at the top". Delete it and see what happens.
 - **Names** can't have spaces. Use `_` instead: `pet_name`, `high_score`.
 

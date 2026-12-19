@@ -18,7 +18,7 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.A, on_button_pressed_a)
 ```
 
-MicroPython has no "when this happens". Your program runs from top to bottom, and then it's finished. So to react to a button, you write a **loop** that keeps checking, many times a second. Here's the same program in MicroPython. Open https://python.microbit.org/, delete what's there, and type it in:
+MicroPython has no "when this happens". Your program runs from top to bottom, and then it's finished. (That's why your own functions, and anything that sets things up, go **above** the `while True:` loop: the loop never ends, so nothing under it would ever run.) So to react to a button, you write a **loop** that keeps checking, many times a second. Here's the same program in MicroPython. Open https://python.microbit.org/, delete what's there, and type it in:
 
 ```python
 from microbit import *
@@ -35,7 +35,7 @@ while True:
 
 **Test it:** press **▶** on the simulator, then click its **A** button. A heart? It works. An error instead? Check the line it names for a typo, a missing `:` or a line not pushed in.
 
-**Try it:** add button B, with its own `if button_b.was_pressed():` inside the same loop, showing a different picture. Then shaking: `if accelerometer.was_gesture('shake'):`. Everything your program reacts to goes in the one loop, with an `if` for each.
+**Try it:** add button B, with its own `if button_b.was_pressed():` inside the same loop, showing a different picture. Then shaking: `if accelerometer.was_gesture('shake'):` (`'shake'` and `"shake"` are the same: Python lets you use either kind of quote, as long as both ends match). Everything your program reacts to goes in the one loop, with an `if` for each.
 
 ### 3. Different names
 MakeCode and MicroPython use different names for the same things:
