@@ -12,7 +12,7 @@ Parked until then: micro:bit 2 and 3 (still taking new ideas, but no building, t
 | Course | Next step |
 |---|---|
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Iterate when feedback comes in from the club |
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test every tutorial (Weeks 3 to 6, then 1 and 2), then refine it by hand, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test every tutorial (Week 1 to Week 6, in order), then refine it by hand, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Parked, still taking ideas. Then build each week's circuit with a test kit, then order the class kit (about £404 with the test kit) |
 | [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Parked, still taking ideas. Then answer the kit questions (which robots, camera, drones); check the draft BOM |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
@@ -26,8 +26,7 @@ To do, when feedback comes in from the teachers, assistants and students who use
 Start at the [course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link **mb-btp**). The kit's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md) is mb-btp-bom.
 
 To do, in this order:
-- [ ] **Test every tutorial in Weeks 3 to 6** on a real micro:bit: ours, the official ones we link to, and each week's big project. Note what's too hard, too easy, too long or broken.
-- [ ] **Then test Weeks 1 and 2** the same way: the tour, the games, the fruit piano and the light strip tutorials ([device_tests.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md)).
+- [ ] **Test every week's tutorials, Week 1 to Week 6 in order**, on a real micro:bit: ours, the official ones we link to, each week's big project, the fruit piano and the light strip tutorials ([device_tests.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md)). Note what's too hard, too easy, too long or broken.
 - [ ] **Then refine the course by hand** with what the testing showed: each week's warm up and big project (the order, the size, enough for the hour), the official projects' lines, and anything that broke.
 
 Later:
