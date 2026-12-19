@@ -663,10 +663,10 @@ function pySim(name, file, code, act, opts = {}) {
     await sleep(2500);
   };
   if (opts.gif) {
-    return { name, out: [BTP, file], gif: true, editor: "python", setup: prepare, fps: opts.fps, hold: opts.hold, length: opts.length,
+    return { name, out: [opts.course || BTP, file], gif: true, editor: "python", setup: prepare, fps: opts.fps, hold: opts.hold, length: opts.length,
       async run(ed) { const b = await box(ed); if (act) await act(ed); else await sleep(opts.gif); return b; } };
   }
-  return { name, out: [BTP, file], editor: "python",
+  return { name, out: [opts.course || BTP, file], editor: "python",
     async run(ed) { await prepare(ed); if (act) await act(ed); return opts.clip || box(ed); } };
 }
 
@@ -698,6 +698,17 @@ while True:
     },
   },
   pySim("btp6-beacon", "images/week_6/beacon.gif", finishedCode(6, "The beacon"), null, { gif: 4000, fps: 20, hold: 0, length: 3 }), // 20 a second: the waves change every 100 ms; exactly 3 beeps (one a second), no hold, so it loops smoothly
+  // Python Hackers, Week 4's Start here: the safe. A, B, B, A opens it (a tick).
+  pySim("hack4-safe", "images/week_4/safe.gif", fs.readFileSync(path.join(__dirname, "..", "..", HACK, "week_4.md"), "utf8")
+    .match(/```python\n([\s\S]*?)```/)[1], async (ed) => {
+    for (const b of ["A", "B", "B", "A"]) {
+      const btn = ed.page.frameLocator("iframe").first().locator(`[aria-label="Button ${b}"]`);
+      await btn.focus();
+      await ed.page.keyboard.down("Space"); await sleep(150); await ed.page.keyboard.up("Space");
+      await sleep(900);
+    }
+    await sleep(1800);
+  }, { gif: 6000, course: HACK }),
   pySim("btp5-clocks", "images/week_5/clocks.gif", `from microbit import *
 
 display.show(Image.ALL_CLOCKS, loop=True, delay=100)
@@ -960,37 +971,6 @@ const SIM_SHOTS = [
     { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => { await mc.press("A", 0); await sleep(3500); } }),
   simShot("btp2-rainbow", "images/week_2/rainbow.gif", SIM.rainbow, () => sleep(4000), { gif: 4000, extension: "neopixel", withParts: true }),
   simShot("btp2-morse", "images/week_2/morse.png", SIM.morse, async (mc) => { await mc.press("B", 0); await sleep(800); }),
-  // Python Hackers, Week 4's Start here: the safe. A, B, B, A opens it (a tick).
-  simShot("hack4-safe", "images/week_4/safe.gif", `secret = "ABBA"
-typed = ""
-
-def press(letter):
-    global typed
-    typed = typed + letter
-    basic.show_string(letter)
-    basic.clear_screen()
-    if len(typed) == len(secret):
-        if typed == secret:
-            basic.show_icon(IconNames.YES)
-            music.play_tone(1047, 500)
-        else:
-            basic.show_icon(IconNames.NO)
-            music.play_tone(131, 500)
-        typed = ""
-        basic.pause(1000)
-        basic.clear_screen()
-
-def on_button_pressed_a():
-    press("A")
-input.on_button_pressed(Button.A, on_button_pressed_a)
-
-def on_button_pressed_b():
-    press("B")
-input.on_button_pressed(Button.B, on_button_pressed_b)
-`, async (mc) => {
-    for (const b of ["A", "B", "B", "A"]) { await mc.press(b, 0); await sleep(900); }
-    await sleep(1800);
-  }, { gif: 6000, course: HACK }),
   simShot("btp1-machine", "images/week_1/mood_dice.gif", `def on_gesture_shake():
     face = randint(1, 3)
     if face == 1:

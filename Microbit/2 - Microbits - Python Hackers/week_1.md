@@ -1,6 +1,6 @@
 # micro:bits: Python Hackers
 ## Week 1: Lights, Buttons and Knobs
-Week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+Week 1 of 6. The micro:bit Python editor (where we write the code): https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-1](https://mtg101.github.io/CCC/mb-hack-1)** ([TV version](https://mtg101.github.io/CCC/mb-hack-1/tv))
 
@@ -27,20 +27,21 @@ In Blocks to Python you clipped a fruit piano and a light strip onto the micro:b
 ![Wiring diagram: the micro:bit plugged into the Kitronik breakout. A jumper wire from pin 0 to j3, next to the red LED's long leg in h3, and one from 0V to the minus line. A resistor goes from i4 up to the minus line.](diagrams/one_led.png)
 
 1. **Build:** the red LED's long leg in **h3**, short leg in **h4**. A resistor from **i4** up to the **− line**. Jumper wires: pin **0** → **j3**, and **0V** → the **− line**.
-2. **Code:** start a **New Project**, and switch to **Python** at the top (if the switch says **JavaScript**, click the arrow ▾ next to it and pick **Python**). Type:
+2. **Code:** open https://python.microbit.org/, the real MicroPython you met at the end of Blocks to Python. Delete the example code, and type:
 
 ```python
-def on_forever():
-    pins.digital_write_pin(DigitalPin.P0, 1)
-    basic.pause(500)
-    pins.digital_write_pin(DigitalPin.P0, 0)
-    basic.pause(500)
-basic.forever(on_forever)
+from microbit import *
+
+while True:
+    pin0.write_digital(1)
+    sleep(500)
+    pin0.write_digital(0)
+    sleep(500)
 ```
 
-3. Try it in the simulator: pin 0 lights up on and off. Then download it (steps at the [bottom of the page](#download-it-to-your-microbit)). Your LED blinks!
+3. Send it to your micro:bit (steps at the [bottom of the page](#send-it-to-your-microbit)). Your LED blinks! (The simulator has no LED on pin 0, so there's nothing to see there this time.)
 
-`1` is on, `0` is off. In Blocks, that's the **digital write** block. Click **Blocks** at the top to check.
+`pin0.write_digital(1)` switches pin 0 on, and `0` switches it off. Every pin has a name like that: `pin1`, `pin2`, up to `pin20`.
 
 ### Today
 Each one opens in a new tab.
@@ -52,15 +53,16 @@ Each one opens in a new tab.
 ### More
 - **[Change it, and challenges: more lights](tutorials/w1_challenges.md):** SOS in Morse, a mood light, a breathing light, find the secret colour, count in binary, and more.
 
-### Download it to your micro:bit
-Try your code in the simulator first (it lights up the pins your code switches on). Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Download**.
-- **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps, click your micro:bit in the list, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
-- **After that,** **Download** puts it straight on, and your circuit comes to life. Changed your code? Download it again.
+### Send it to your micro:bit
+Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.
+- **The first time** (and whenever you swap laptop or micro:bit), follow the steps and pick your micro:bit from the list (like [connecting in MakeCode](../connecting.md)). It's slow the first time, because it puts MicroPython onto your micro:bit.
+- **After that,** it goes straight on, and your circuit comes to life. Changed your code? Send it again.
+- **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 
 ### Before you go
 - Unplug the USB cable, then put every part back in the kit box (count the LEDs!), so it's all there next week.
-- **Show your family** at pickup: tell them what you built, and open your **Share** link at home to show them your code running in the simulator.
-- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- **Show your family** at pickup: tell them what you built, and how a pin switches a light.
+- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home, so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 
 ---
 

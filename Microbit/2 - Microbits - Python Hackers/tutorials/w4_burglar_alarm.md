@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Python Hackers
 ## Add a burglar alarm, and test it
-Keep the card reader in, and add two sensors. MakeCode: https://makecode.microbit.org/
+Keep the card reader in, and add two sensors. The Python editor: https://python.microbit.org/
 
 ![The finished alarmed door: the card reader and the screen, the PIR motion sensor in f16 to f18 on pin 8, and the reed switch lying along row i on pin 12.](../diagrams/door_alarm.png)
 
@@ -16,38 +16,41 @@ Now your card turns the alarm **on** as you leave, and **off** as you come in.
 
    ![Step 2 of 2: the reed switch lying along row i, its legs in i19 and i23: pin 12 to j19, and j23 to the minus line. This is the finished alarmed door.](../diagrams/door_alarm_step2.png)
 
-3. **Code:** add these near the top:
+3. **Code:** add these near the top, under the imports:
 
 ```python
-pins.set_pull(DigitalPin.P12, PinPullMode.PULL_UP)
+pin12.set_pull(pin12.PULL_UP)
 mode = "OFF"
 
 def door_open():
-    return pins.digital_read_pin(DigitalPin.P12) == 1
+    return pin12.read_digital() == 1
 
 def someone_moving():
-    return pins.digital_read_pin(DigitalPin.P8) == 1
+    return pin8.read_digital() == 1
 ```
 
-4. In `on_forever`, add `global mode` as its first line, and change the `if` so a card turns the alarm on or off:
+4. In `swipe()`, add `global mode` as its first line, and change the `if` so a card turns the alarm on or off:
 
 ```python
     if name == "":
         add_to_log("DENIED " + str(card))
-        OLED.write_string_new_line("ACCESS DENIED")
-        music.play_tone(131, 600)
+        oled.text("ACCESS DENIED", 0, 0)
+        oled.show()
+        music.pitch(131, 600, pin=None)
     elif mode == "OFF":
         mode = "ARMED"
         add_to_log("ARMED by " + name)
-        OLED.write_string_new_line("Alarm on. Bye, " + name)
+        oled.text("Alarm on. Bye, " + name, 0, 0)
+        oled.show()
     else:
         mode = "OFF"
         add_to_log("OFF by " + name)
-        OLED.write_string_new_line("Welcome, " + name + "!")
-        music.play_tone(1047, 200)
+        oled.text("Welcome, " + name + "!", 0, 0)
+        oled.show()
+        music.pitch(1047, 200, pin=None)
 ```
 
-5. And a **second** forever loop, at the bottom, that watches the sensors:
+5. And a function that watches the sensors, above the loop. Then add `watch()` as the last line inside the loop, so it runs every time round:
 
 ```python
 def watch():
@@ -58,17 +61,15 @@ def watch():
             add_to_log("ALARM: door")
         else:
             add_to_log("ALARM: movement")
-        OLED.clear()
-        OLED.write_string_new_line("INTRUDER!")
+        oled.clear()
+        oled.text("INTRUDER!", 0, 0, size=2)
+        oled.show()
     if mode == "ALARM":
-        music.play_tone(880, 300)
-        music.play_tone(587, 300)
-    else:
-        basic.pause(100)
-basic.forever(watch)
+        music.pitch(880, 300, pin=None)
+        music.pitch(587, 300, pin=None)
 ```
 
-- **Two forevers run side by side:** one waits for a card, the other watches the sensors. That's how the alarm can go off while the card reader's waiting.
+- **One loop, two jobs:** each time round, it asks the card reader "any card?", then checks the sensors, ten times a second. Neither job ever waits for the other, so the alarm can go off while nobody's swiping.
 - The alarm has **modes**: OFF, ARMED (watching) and ALARM (going off). A variable remembers which.
 - `door_open()` and `someone_moving()` **return** True or False, so the `if` reads like a sentence: "if it's armed, and the door's open or someone's moving".
 - **Give the PIR 30 seconds** after you plug in: it's getting used to the room. And it sees **you**: after you swipe out, keep very still, or point it away. Real alarms give you time to leave ([Challenge 3](w4_challenges.md#challenges)).

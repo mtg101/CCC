@@ -1,6 +1,6 @@
 # Week 6 · micro:bits: Python Hackers
 ## Finished early?
-MakeCode: https://makecode.microbit.org/
+The Python editor: https://python.microbit.org/
 
 ![Defence in depth: the secret inside three layers, an alarm, inside a safe, inside a door. Beat one, and the next still stands.](../ideas/defence_in_depth.png)
 

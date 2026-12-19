@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Python Hackers
 ## Why keep a log?
-MakeCode: https://makecode.microbit.org/
+The Python editor: https://python.microbit.org/
 
 ![The log on the screen: 23:58 ARMED by Ada, 2:14 ALARM: movement, 7:30 OFF by Ada. Was it a burglar, or the cat?](../ideas/log_alarm.png)
 

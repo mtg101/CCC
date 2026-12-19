@@ -35,7 +35,7 @@ Your lead's colours different? Go by the labels printed on the strip (5V, DIN, G
 If the micro:bit keeps restarting, or acts strangely when the lights come on, the lights want more power than it can give: turn the brightness down.
 
 ## Step 1: Light it up
-1. In MakeCode, click **Extensions** (under the blocks list, or in the ⚙ menu) and search **neopixel**. Add it. A new **Neopixel** drawer appears.
+1. In MakeCode, click **Extensions** (under the blocks list, or in the ⚙ menu) and search **neopixel**. Add it. A new **Neopixel** drawer appears. An extension like this is a **driver**: code someone else wrote that knows how to talk to one kind of part (here, the tiny chip on each light), so your blocks only have to say which colours.
 2. Build this in **on start**:
    - **set strip to NeoPixel at pin P0 with 30 leds as RGB (GRB format)** (the number of lights on your strip)
    - **strip set brightness 40**

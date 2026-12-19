@@ -126,7 +126,7 @@ const storyUses = (n) => Array.from({ length: n }, (_, i) => STORY + (i + 1));
 const storySteps = [1, 2, 3, 8];
 const said = (l) => l.filter((x) => x.startsWith("say: "));
 
-module.exports = { course: BTP, cases: [
+module.exports = { course: BTP, file: "cases.js", cases: [
   // ---------------- Week 3: MakeCode Python ----------------
   { name: "Week 3 Start here: the dice", editor: "makecode", roundtrip: true, block: "week_3.md#1",
     run: { actions: ["shake", "shake", "shake"], expect: between(1, 6) } },

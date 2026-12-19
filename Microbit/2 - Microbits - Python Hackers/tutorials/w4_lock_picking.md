@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Python Hackers
 ## How a real lock is picked
-Your teacher shows you a see-through lock: read this while you watch. MakeCode: https://makecode.microbit.org/
+Your teacher shows you a see-through lock: read this while you watch. The Python editor: https://python.microbit.org/
 
 ![Inside a lock, with the right key in: five pairs of pins pushed down by springs, and every gap between a pair sits exactly on the line where the middle meets the outside, so the middle can turn.](../ideas/lock_pins.png)
 

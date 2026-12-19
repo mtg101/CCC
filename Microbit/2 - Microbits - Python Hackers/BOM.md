@@ -124,14 +124,14 @@ Plus, from the cupboard: a micro:bit V2, battery pack and USB cable (see [Alread
 | **Hammer headers, for pins 19 and 20:** [starter pack (a 40-pin male header, a female one, and the jig)](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950933073) | 2 pins | 1 pack = **~£7** (its 40 male pins do 20 kits) | 1 pack = **~£7** (28 pins) | **~**£6–7 a starter pack (The Pi Hut: check; it showed sold out, £6 at Coretec Robotics) | The 5609 has no header on pins 19 and 20 (the screen's I2C pins), just holes. Hammer headers are tapped in with a hammer and the jig: no soldering. Tried on Kuro's 5609, and they work. **An assistant job, before the course.** The pins left over are spares for mishaps (no extra male headers needed). |
 | **Subtotal** | | **about £35** | **about £63** | | |
 
-**Screen software:** in MakeCode, the **SSD1306_OLED** extension (https://makecode.microbit.org/pkg/tinkertanker/pxt-oled-ssd1306); Kitronik's own OLED extension should also work. MakeCode's Python view shows extension blocks as Python too (not tested yet). For real MicroPython on https://python.microbit.org/, add Kitronik's `ssd1306.py` files to the project (https://github.com/KitronikLtd/micropython-microbit-kitronik-oled). Wiring diagram: [diagrams/oled.png](diagrams/oled.png).
+**Screen software:** the course's own MicroPython driver, [drivers/oled.py](drivers/oled.py), for any 128 × 64 SSD1306 screen on I2C address 0x3C (the usual one), in the starter students open. Not yet tried on a real screen. Wiring diagram: [diagrams/oled.png](diagrams/oled.png).
 
 ### 5. Sensors
 Week 4's alarmed door, and Week 6's vaults. (The distance sensor is Week 2's: how far away, and a parking sensor. It comes back in Week 4's tripwire challenge and Week 6's vaults.) **Every one must run on 3 V and come with its pins fitted:** check the exact part before ordering lots.
 
 | Item | Per kit | 7 kits (pairs) | 14 kits (each) | Price | Notes |
 |---|---|---|---|---|---|
-| **Ultrasonic distance sensor, 3 V:** [Adafruit RCWL-1601 (4007)](https://thepihut.com/collections/adafruit-sensors/products/ultrasonic-distance-sensor-3v-or-5v-hc-sr04-compatible), The Pi Hut | 1 | 7 = **~£25.50** | 14 = **~£51** | **~**£3.64 each (8 left on 9 December 2026) | How far away things are (Week 2). MakeCode's **sonar** extension reads it. More below. |
+| **Ultrasonic distance sensor, 3 V:** [Adafruit RCWL-1601 (4007)](https://thepihut.com/collections/adafruit-sensors/products/ultrasonic-distance-sensor-3v-or-5v-hc-sr04-compatible), The Pi Hut | 1 | 7 = **~£25.50** | 14 = **~£51** | **~**£3.64 each (8 left on 9 December 2026) | How far away things are (Week 2). Students' own MicroPython times its echo (`time_pulse_us`): no driver. More below. |
 | [**Mini PIR motion sensor**](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header), The Pi Hut | 1 | 7 = **~£24.50** | 14 = **~£49** | **~**£3.50 each (£3 to £3.50 seen) | Sees people moving. Breadboard friendly, with a 3-pin header; runs on 3 to 12 V. No extension: a plain digital read. (Not the common HC-SR501: it wants 5 V.) |
 | [**Reed switch**, glass, normally open (Comus GR100, Rapid 78-1010)](https://www.rapidonline.com/comus-gr100-standard-dry-contact-reed-sw-78-1010) | 1 | 10 = **~£7.20** | 20 = **~£14.40** | **~**72p each (60p + VAT; 30 in stock, 14 December 2026) | A door sensor: a magnet closes it. Check its legs are plain wires that push in (the page says "PCB"). **The glass is thin:** bend the legs well away from it, and the 3 extra are spares. |
 | [**Neodymium disc magnets**, 10 × 4 mm, pack of 10 (Rapid 06-6014)](https://www.rapidonline.com/shaw-magnets-neodymium-disc-magnets-10-x-4mm-pack-of-10-06-6014) | 1 | 1 pack = **~£9.44** | 2 packs = **~£18.88** | **~**£9.44 a pack (£7.87, to check whether that's before VAT; 14 December 2026) | Closes the reed switch from a little way off. Keep them away from bank cards and phones, and count them back into the box. |
@@ -146,11 +146,11 @@ Week 4's alarmed door, and Week 6's vaults. (The distance sensor is Week 2's: ho
 ### 6. The card reader
 | Item | Per kit | 7 kits (pairs) | 14 kits (each) | Price | Notes |
 |---|---|---|---|---|---|
-| [**Joy-it SBC-RFID-RC522** card reader](https://www.rapidonline.com/joy-it-rfid-module-00-0843) (13.56 MHz), Rapid | 1 | 7 = **~£53.20** | 14 = **~£106.40** | **~**£7.60 (£6.33 + VAT) | Week 4's card-reader door, and Week 6's vaults. Joy-it make the **MFRC522** extension for it (approved in MakeCode). Must come with a card and a key fob (the door needs both): check, and check its **pins come fitted**. Runs on 3.3 V. |
+| [**Joy-it SBC-RFID-RC522** card reader](https://www.rapidonline.com/joy-it-rfid-module-00-0843) (13.56 MHz), Rapid | 1 | 7 = **~£53.20** | 14 = **~£106.40** | **~**£7.60 (£6.33 + VAT) | Week 4's card-reader door, and Week 6's vaults. Read by the course's own MicroPython driver, [drivers/cards.py](drivers/cards.py) (not yet tried on a real reader). Must come with a card and a key fob (the door needs both): check, and check its **pins come fitted**. Runs on 3.3 V. |
 | **Subtotal** | | **about £53** | **about £106** | | |
 
 **About the card reader:**
-- **Its pins are fixed:** the extension always uses pins 13 (SCK), 14 (MISO), 15 (MOSI) and 16 (SDA), plus 3V and 0V. (Joy-it's own instructions swap the MISO and MOSI labels; the extension's code uses 15 for MOSI. Test it.)
+- **Its pins are fixed:** the driver always uses pins 13 (SCK), 14 (MISO), 15 (MOSI) and 16 (SDA), plus 3V and 0V: the micro:bit's SPI pins. (Joy-it's English MakeCode instructions swap the MISO and MOSI labels; its German manual and MicroPython's defaults use 15 for MOSI. Test it.)
 - **Other card readers** (the cheap unbranded RC522s) are the same chip, but often come with loose pins to solder: avoid.
 
 ### 7. Infrared
@@ -158,13 +158,13 @@ Week 3's remote control hacking, and an option for Week 6's vaults.
 
 | Item | Per kit | 7 kits (pairs) | 14 kits (each) | Price | Notes |
 |---|---|---|---|---|---|
-| [**Infrared receiver, Vishay TSOP38238**](https://thepihut.com/products/ir-infrared-receiver-tsop38238), The Pi Hut | 1 | 10 (with spares) = **~£12** | 16 = **~£19** | **~**£1.20 (£1 + VAT) | Hears a remote control's 38 kHz flashes. Three plain legs that push straight in (no board, nothing to solder); runs on 3 V. Leg order, looking at the dome: OUT, GND, VCC. Read by the **makerbit-ir-receiver** extension (approved in MakeCode, NEC remotes). |
-| [**Super-bright 5 mm infrared LED, 940 nm** (25 pack)](https://thepihut.com/products/super-bright-5mm-ir-led-25-pack), The Pi Hut | 1 | 1 pack = **£7.90** | 1 pack = **£7.90** | £7.90 a pack | The micro:bit's own remote: sent by the **makerbit-ir-transmitter** extension, on pin 0, 1 or 2. Wired like Week 1's LED, with a 220 Ω resistor. Spares for the bent ones. |
+| [**Infrared receiver, Vishay TSOP38238**](https://thepihut.com/products/ir-infrared-receiver-tsop38238), The Pi Hut | 1 | 10 (with spares) = **~£12** | 16 = **~£19** | **~**£1.20 (£1 + VAT) | Hears a remote control's 38 kHz flashes. Three plain legs that push straight in (no board, nothing to solder); runs on 3 V. Leg order, looking at the dome: OUT, GND, VCC. Read by the course's own MicroPython driver, [drivers/ir.py](drivers/ir.py): NEC, Samsung and Sony codes, or any remote's raw flashes. |
+| [**Super-bright 5 mm infrared LED, 940 nm** (25 pack)](https://thepihut.com/products/super-bright-5mm-ir-led-25-pack), The Pi Hut | 1 | 1 pack = **£7.90** | 1 pack = **£7.90** | £7.90 a pack | The micro:bit's own remote: sent by the `ir` driver, on pin 0 (38 kHz from the pin's PWM). Wired like Week 1's LED, with a 220 Ω resistor. Spares for the bent ones. |
 | **A small infrared remote** that speaks **NEC**: [Adafruit's Mini Remote Control (389)](https://uk.pi-supply.com/products/adafruit-mini-remote-control), or a cheap "car MP3" remote | 1 | 7 = **~£31.50** | 14 = **~£63** | **~**£4.50 (Adafruit, to check; cheap ones about £1.50) | Something to hack. It must use the **NEC** code (most cheap ones do; many TV remotes don't). Each needs a coin battery: check they come with one. |
 | **Subtotal** | | **about £51** | **about £90** | | |
 
 **About infrared:**
-- **Test one first:** that the receiver extension reads the remote in Python, and that the sender extension and the receiver extension work in one project (both are called `makerbit`).
+- **Test one first:** that `ir.receive()` reads the remote, that `ir.send()` and `ir.replay()` reach another micro:bit's receiver (the 38 kHz from pin 0, and the timing from Python), and from how far.
 - **Range:** a pin drives the infrared LED gently (220 Ω), so it may only reach a metre or so. That's fine on a table: test it.
 
 ### 8. The lock-picking demo
@@ -189,7 +189,7 @@ Not on this list (see [CUPBOARD.md](../../CUPBOARD.md)):
 - **Servos:** a servo can draw enough power to make the micro:bit restart, and giving it its own batteries is a lot of wiring for a lifting sign. They're left for [micro:bits: Python Robotics](../3%20-%20Microbits%20-%20Python%20Robotics/README.md).
 - **Spare cards** (MIFARE Classic 1K): Week 4's door only needs two badges, one allowed and one not, and each reader comes with a card and a key fob. Extra cards were only for a More to try, and cost £1.80 each ([The Pi Hut](https://thepihut.com/products/rfid-card-13-56mhz)) or about £60 for 100 with delivery ([Digital ID](https://digitalid.co.uk/product/blank-mifare-classic-1k-cards-97)). Taken off 14 December 2026.
 - **A joystick:** the four-button controller is built from parts we already have, and teaches more.
-- **A keypad:** a bare membrane keypad needs 7 pins and has no MakeCode extension. Codes are typed on buttons instead.
+- **A keypad:** a bare membrane keypad needs 7 pins. Codes are typed on buttons instead.
 - **Humidity and soil sensors:** fun, but they don't fit the course's security theme, and the alarm's three senses are plenty for one week.
 - **A camera at the door:** real security systems photograph people as they swipe in, but we never take or keep photos of students.
 - **4tronix Bit:170** (about £6.30, a cheaper breakout): its headers need soldering, and the micro:bit stands up rather than lying flat.
@@ -197,7 +197,7 @@ Not on this list (see [CUPBOARD.md](../../CUPBOARD.md)):
 
 ## Check before ordering
 - [ ] Cupboard count (micro:bits, battery packs, cables, crocodile clips, any leftover LEDs, resistors, buttons and jumper wires).
-- [ ] **A test kit first:** one of each exact part on this list (not a near match from a starter pack), built into every week's circuit on the test kit's 5609 (see [PLAN.md](../../PLAN.md)). Especially the screen; the button across the gap; the knob's leg spacing; the RGB LED's leg order; the distance sensor, on USB and on batteries; each new sensor at 3 V; and the card reader with its extension.
+- [ ] **A test kit first:** one of each exact part on this list (not a near match from a starter pack), built into every week's circuit on the test kit's 5609 (see [PLAN.md](../../PLAN.md)). Especially the screen; the button across the gap; the knob's leg spacing; the RGB LED's leg order; the distance sensor, on USB and on batteries; each new sensor at 3 V; and the screen, card reader and infrared with the course's drivers.
 - [ ] Check the reed switches' legs push into the breadboard, and whether the magnets' price includes VAT.
 - [ ] Prices still right, and postage included.
 - [ ] Then update KIT.md to match this list.

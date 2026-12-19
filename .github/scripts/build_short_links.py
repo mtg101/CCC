@@ -41,7 +41,7 @@ HOME = "https://github.com/mtg101/CCC"
 SHORT = "mtg101.github.io/CCC/"
 NAME_OK = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 EXTRA = "p"  # folder for pages without a short link, so never a short name
-SERVED = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp"}  # copied onto the site
+SERVED = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".hex"}  # copied onto the site (.hex: starter projects to download)
 
 REDIRECT = """<!DOCTYPE html>
 <html lang="en">

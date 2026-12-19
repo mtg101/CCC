@@ -28,6 +28,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         screen_button    Week 3: the remote's button number on the screen, and a face
         circuit_or_code  Week 1: find out whether the bug's in the circuit or the code
         binary_count     Week 1: three LEDs count in binary
+        drivers          Week 2: your program, the driver, the part; and where drivers come from
         screen_dashboard Week 2: the micro:bit's sensors as words and numbers on the screen
         screen_etch      Week 2: the Etch-a-Sketch's line on the screen
         screen_house     Week 2: a house drawn on the screen (a challenge)
@@ -554,18 +555,53 @@ def screen_button():
 
 def circuit_or_code():
     p = Pic("Circuit or code? Find out which, before you change anything", 470)
-    boxes = [(250, "1. Is the code right?", "Run it in the simulator.", "Does the pin light up there?", BLUE, "#e7f5ff"),
-             (750, "2. Is the circuit right?", "Download the blink program", "to that pin. Does it blink?", GREEN, "#ebfbee")]
+    boxes = [(250, "1. Is the code right?", "Make it print what it's doing.", "Does it say the pin's on?", BLUE, "#e7f5ff"),
+             (750, "2. Is the circuit right?", "Send the blink program", "to that pin. Does it blink?", GREEN, "#ebfbee")]
     for x, big, a, b, colour, fill in boxes:
         p.add(f'<rect x="{x - 210}" y="80" width="420" height="140" rx="16" fill="{fill}" stroke="{colour}" stroke-width="2"/>')
         p.text(x, 122, big, "big", fill=colour)
         p.text(x, 158, a, "sub", font_size="16px")
         p.text(x, 182, b, "sub", font_size="16px")
-    p.bubble(250, 280, "lights in the simulator, not for real?", BLUE)
+    p.bubble(250, 280, "says it's on, but the LED isn't lit?", BLUE)
     p.text(250, 320, "the code's fine: check the circuit", "name")
     p.bubble(750, 280, "the blink works?", GREEN)
     p.text(750, 320, "the circuit's fine: check your code", "name")
     p.notes(400, ["Test one thing at a time, and you know where the bug is. Guess, and you might \"fix\" the bit that was right."])
+    return p
+
+
+def drivers():
+    p = Pic("A driver talks to the part, so your program doesn't have to", 560)
+    # Your program, then the driver, then the part.
+    p.add('<rect x="40" y="80" width="260" height="120" rx="12" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>')
+    p.text(170, 120, "import oled", "msg")
+    p.text(170, 148, 'oled.text("Hi", 0, 0)', "msg")
+    p.text(170, 176, "oled.show()", "msg")
+    p._names(170, 228, "your program", "says what it wants")
+    p.arrow(306, 140, 384, 140)
+    p.add(f'<rect x="390" y="80" width="250" height="120" rx="12" fill="#f3f0ff" stroke="#b197fc" stroke-width="2"/>')
+    p.text(515, 122, "oled.py", "big", fill=PURPLE)
+    p.text(515, 154, "turns words into dots, and", "sub", font_size="15px")
+    p.text(515, 176, "sends them the screen's way", "sub", font_size="15px")
+    p._names(515, 228, "the driver", "knows how the part works")
+    p.arrow(646, 140, 712, 140, PURPLE)
+    def hi(p, sx, sy, k):
+        for x, y in ((0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (2, 2), (3, 0), (3, 1), (3, 2), (3, 3), (3, 4),
+                     (5, 0), (5, 2), (5, 3), (5, 4)):
+            d = k * 7  # big dots: the real screen's are tiny
+            p.add(f'<rect x="{sx + 50 + x * d}" y="{sy + 30 + y * d}" width="{d - 2}" height="{d - 2}" fill="#cfe8ff"/>')
+    screen(p, 845, 90, w=200, h=100, title="the part", sub="the screen", draw=hi)
+    p.add('<line x1="40" y1="300" x2="960" y2="300" stroke="#dee2e6" stroke-width="2"/>')
+    p.text(500, 340, "Where drivers come from", "name", font_size="20px")
+    ways = [(180, "Built into MicroPython", ["import neopixel (light strips),", "music, radio, speech"], BLUE, "#e7f5ff"),
+            (500, "A MakeCode extension", ["you add it: the light strip", "in Blocks to Python, Week 2"], ORANGE, "#fff4e6"),
+            (820, "A file in your project", ["oled, ir and cards (the starter),", "or one you write yourself"], GREEN, "#ebfbee")]
+    for x, big, lines, colour, fill in ways:
+        p.add(f'<rect x="{x - 150}" y="365" width="300" height="120" rx="14" fill="{fill}" stroke="{colour}" stroke-width="2"/>')
+        p.text(x, 400, big, "name", fill=colour)
+        for i, line in enumerate(lines):
+            p.text(x, 432 + i * 22, line, "sub", font_size="15px")
+    p.notes(530, ["However it arrives, your program only uses its blocks or functions: the driver does the hard part."])
     return p
 
 
@@ -793,6 +829,7 @@ PICTURES = {
     "screen_button": (HACKERS, screen_button),
     "circuit_or_code": (HACKERS, circuit_or_code),
     "binary_count": (HACKERS, binary_count),
+    "drivers": (HACKERS, drivers),
     "screen_dashboard": (HACKERS, screen_dashboard),
     "screen_etch": (HACKERS, screen_etch),
     "screen_house": (HACKERS, screen_house),

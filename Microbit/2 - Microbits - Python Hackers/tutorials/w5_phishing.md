@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Python Hackers
 ## Spot the phish, and a family password
-MakeCode: https://makecode.microbit.org/
+The Python editor: https://python.microbit.org/
 
 ![A phishing message on a phone, with its signs pointed out: too good to be true (you've won 10,000 free gems), hurry (in the next 10 minutes), it asks you to log in, and b1ockworld has a number 1, not an L.](../ideas/phishing.png)
 

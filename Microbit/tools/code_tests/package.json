@@ -4,8 +4,11 @@
   "description": "Tests every piece of Python on the micro:bit course pages in the real editors: see test_code.js",
   "private": true,
   "type": "commonjs",
-  "scripts": { "test": "node test_code.js" },
+  "scripts": {
+    "test": "node test_code.js"
+  },
   "dependencies": {
+    "@microbit/microbit-fs": "^0.11.0",
     "playwright-core": "^1.59.1"
   }
 }

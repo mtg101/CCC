@@ -31,6 +31,7 @@ while True:
 `fill` is **your own function**: a few lines with a name you made up (after `def`), that run whenever you use the name. Here it's used twice. It goes above the `while True:`, like everything that sets things up: the loop never ends, so nothing under it would run.
 - **`(40, 0, 0)`** is a colour: three numbers kept together in round brackets (programmers say a **tuple**). That's why `fill((40, 0, 0))` has two lots of brackets: the outer ones hold what you hand to `fill`, and the inner ones are the colour.
 - **`for i in range(len(np))`:** `len(np)` is how many lights there are (30), so `i` goes 0, 1, 2... up to 29: every light in turn.
+- **`import neopixel`** brings in the strip's **driver**: code that knows how to talk to the chip on each light. It sends each light's colour as 24 on-and-off pulses, 800,000 a second: far too fast to do yourself. In Week 2, MakeCode needed it added as an **extension**; MicroPython has it built in, so one line does it, and you only say the colours.
 - **`np.show()`:** changing `np` doesn't light anything yet. You set all 30, then `np.show()` lights them all at once.
 - **`#`** starts a **comment**: a note for people reading the code. Python ignores everything after it on that line.
 

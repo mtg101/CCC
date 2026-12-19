@@ -11,14 +11,14 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 </style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">Circuit or code? Find out which, before you change anything</text>
 <rect x="40" y="80" width="420" height="140" rx="16" fill="#e7f5ff" stroke="#3b6fd8" stroke-width="2"/>
 <text x="250" y="122" class="big" style="fill:#3b6fd8">1. Is the code right?</text>
-<text x="250" y="158" class="sub" style="font-size:16px">Run it in the simulator.</text>
-<text x="250" y="182" class="sub" style="font-size:16px">Does the pin light up there?</text>
+<text x="250" y="158" class="sub" style="font-size:16px">Make it print what it's doing.</text>
+<text x="250" y="182" class="sub" style="font-size:16px">Does it say the pin's on?</text>
 <rect x="540" y="80" width="420" height="140" rx="16" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
 <text x="750" y="122" class="big" style="fill:#2f9e44">2. Is the circuit right?</text>
-<text x="750" y="158" class="sub" style="font-size:16px">Download the blink program</text>
+<text x="750" y="158" class="sub" style="font-size:16px">Send the blink program</text>
 <text x="750" y="182" class="sub" style="font-size:16px">to that pin. Does it blink?</text>
-<rect x="48.0" y="260" width="404" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
-<text x="250" y="280" class="msg" style="fill:#3b6fd8">lights in the simulator, not for real?</text>
+<rect x="58.0" y="260" width="384" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="250" y="280" class="msg" style="fill:#3b6fd8">says it's on, but the LED isn't lit?</text>
 <text x="250" y="320" class="name">the code's fine: check the circuit</text>
 <rect x="658.0" y="260" width="184" height="30" rx="8" fill="#fff" stroke="#2f9e44" stroke-width="2"/>
 <text x="750" y="280" class="msg" style="fill:#2f9e44">the blink works?</text>

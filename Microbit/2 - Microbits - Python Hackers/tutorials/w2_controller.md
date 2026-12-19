@@ -1,6 +1,6 @@
 # Week 2 · micro:bits: Python Hackers
 ## Build a game controller
-MakeCode: https://makecode.microbit.org/
+The Python editor: https://python.microbit.org/
 
 ![The finished game controller: the screen, and four buttons across the middle gap, wired to pins 13, 14, 15 and 16, with short wires from their other sides to the minus line.](../diagrams/controller.png)
 
@@ -21,31 +21,33 @@ Every games controller is just buttons, each wired to its own pin. Build one wit
 4. **Code:** test every button before you make a game with them:
 
 ```python
-OLED.init(128, 64)
-for p in [DigitalPin.P13, DigitalPin.P14, DigitalPin.P15, DigitalPin.P16]:
-    pins.set_pull(p, PinPullMode.PULL_UP)
+from microbit import *
+
+for p in [pin13, pin14, pin15, pin16]:
+    p.set_pull(p.PULL_UP)
 
 def pressed(pin):
-    return pins.digital_read_pin(pin) == 0
+    return pin.read_digital() == 0
 
-def on_forever():
-    if pressed(DigitalPin.P13):
-        basic.show_arrow(ArrowNames.WEST)
-    elif pressed(DigitalPin.P14):
-        basic.show_arrow(ArrowNames.NORTH)
-    elif pressed(DigitalPin.P15):
-        basic.show_arrow(ArrowNames.SOUTH)
-    elif pressed(DigitalPin.P16):
-        basic.show_arrow(ArrowNames.EAST)
+while True:
+    if pressed(pin13):
+        display.show(Image.ARROW_W)
+    elif pressed(pin14):
+        display.show(Image.ARROW_N)
+    elif pressed(pin15):
+        display.show(Image.ARROW_S)
+    elif pressed(pin16):
+        display.show(Image.ARROW_E)
     else:
-        basic.clear_screen()
-basic.forever(on_forever)
+        display.clear()
+    sleep(50)
 ```
 
-Press each button: the micro:bit shows its arrow. One doesn't? Circuit or code: check that button's two wires, hole by hole.
+Press each button: the micro:bit shows its arrow. One doesn't? Circuit or code: check that button's two wires, hole by hole. (In the simulator, every pin reads 0, so it always shows left.)
 
 - **Pull up**, like the crossing button last week: each pin reads **1**, and **0** while you press.
-- `pressed()` is your own function that **returns** an answer, `True` or `False`, so `if pressed(DigitalPin.P13):` reads like English.
+- The `for` loop sets all four pins in turn: `p` is `pin13`, then `pin14`, and so on. A pin can go in a list like anything else.
+- `pressed()` is your own function that **returns** an answer, `True` or `False`, so `if pressed(pin13):` reads like English.
 
 ---
 

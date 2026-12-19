@@ -145,6 +145,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - Missing `from microbit import *` or `import speech` at the top.
   - The speaker is quiet and speech is robotic: hold the micro:bit near your ear.
   - Push `print` whenever someone says "it doesn't work": "what's in that variable? Print it." It shows under **Show serial**.
+  - **Drivers:** `import neopixel` is the light strip's driver, the same thing as Week 2's MakeCode extension but built into MicroPython (the light strip page says so). Worth a sentence: Python Hackers builds on it, with its own drivers for a screen, infrared and a card reader.
   - The strip flickers when there's sound: sound goes out of pin 0 too, so add `pin=None` (`music.play(music.NYAN, pin=None)`). `twinkle` needs `import random` at the top.
   - The data log: micro:bits left to log stay **in the classroom**.
   - The talking adventure: an indent off by one level puts a place's lines in the wrong `if`; `place = "Forest"` with a capital never matches `"forest"`; and `speech.say` needs words, so the gold needs `str(gold)`.

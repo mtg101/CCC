@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Python Hackers
 ## Fool the sensors
-Try these on your own alarm. MakeCode: https://makecode.microbit.org/
+Try these on your own alarm. The Python editor: https://python.microbit.org/
 
 ![Every sensor sees just one thing. The PIR only sees warmth that moves: move very slowly, or hide behind card. The reed switch only feels a magnet: hold a second magnet against it. The card reader only reads a number: a copied card with the same number.](../ideas/fool_sensors.png)
 

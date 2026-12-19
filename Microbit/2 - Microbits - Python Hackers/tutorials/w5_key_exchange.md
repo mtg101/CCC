@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Python Hackers
 ## End-to-end encryption, and the paint trick
-MakeCode: https://makecode.microbit.org/
+The Python editor: https://python.microbit.org/
 
 ![Without end-to-end encryption, the company's servers in the middle can read MEET AT 4. With it, they only see scramble: x7#Qp!9&. Only Alice's and Bob's phones can read it.](../ideas/end_to_end.png)
 
@@ -21,10 +21,14 @@ Real encryption uses maths with so many possible keys that every computer in the
 
 Real end-to-end encryption does this with maths that's easy one way and very hard to undo, like mixing paint. (It's called a **Diffie-Hellman key exchange**, after two of the people who invented it in 1976.)
 
-**Try it with numbers.** Alice and Bob both run this (a new project), each with a **different** secret number between 2 and 20, and don't tell anyone:
+**Try it with numbers.** Alice and Bob both run this (from [the starter](../drivers/hackers.hex)), each with a **different** secret number between 2 and 20, and don't tell anyone:
 
 ```python
-radio.set_group(7)
+from microbit import *
+import radio
+
+radio.on()
+radio.config(group=7)
 my_secret = 6
 
 def mix(number, secret):
@@ -33,17 +37,17 @@ def mix(number, secret):
         result = (result * number) % 23
     return result
 
-def on_button_pressed_a():
-    radio.send_value("mix", mix(5, my_secret))
-input.on_button_pressed(Button.A, on_button_pressed_a)
-
-def on_received_value(name, value):
-    if name == "mix":
-        basic.show_number(mix(value, my_secret))
-radio.on_received_value(on_received_value)
+while True:
+    if button_a.was_pressed():
+        radio.send("mix " + str(mix(5, my_secret)))
+    message = radio.receive()
+    if message and message.startswith("mix "):
+        value = int(message[4:])
+        display.scroll(mix(value, my_secret))
 ```
 
-Both press **A**. Each micro:bit shows a number: **the same number on both**, though neither ever sent it! That's the key. Eve (with `on_received_value` showing what she hears) sees only the two mixed numbers.
+Both press **A**. Each micro:bit shows a number: **the same number on both**, though neither ever sent it! That's the key. Eve (printing every message she hears) sees only the two mixed numbers.
+- `message[4:]` is the message from its 5th letter on: the number after `mix `. `int()` turns that text back into a number you can do maths with.
 - `5` and `23` are the yellow paint: everyone knows them. `my_secret` is your own colour. `mix` is the mixing.
 - **Can Eve crack it?** With numbers this small, yes: there are only 22 possible secrets, so she can try them all ([More to try](w5_challenges.md#more-to-try)). Real keys use numbers hundreds of digits long.
 - **Put it together:** use the key as your Caesar shift ([More to try](w5_challenges.md#more-to-try)). Now Alice and Bob never said the key out loud.

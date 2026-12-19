@@ -1,6 +1,6 @@
 # Week 2 · micro:bits: Python Hackers
 ## Big challenge: the Game of Life
-MakeCode: https://makecode.microbit.org/
+The Python editor: https://python.microbit.org/
 
 ![A glider in the Game of Life: four steps of a five-square shape that ends up the same shape, one square down and to the right, so it crawls across the screen.](../ideas/game_of_life.png)
 
@@ -12,9 +12,13 @@ The screen is a grid of 16 squares across and 8 down. Each square is either aliv
 That's all the rules there are, but watch what happens: shapes that wobble, shapes that crawl across the screen, and whole cities that grow and die. A mathematician called John Conway invented it in 1970. **A** starts again with a new random screen.
 
 ```python
+from microbit import *
+from random import randint
+import oled
+
 W = 16
 H = 8
-cells: List[number] = []
+cells = []
 
 def random_start():
     global cells
@@ -22,7 +26,7 @@ def random_start():
     for i in range(W * H):
         cells.append(randint(0, 1))
 
-def neighbours(x: number, y: number):
+def neighbours(x, y):
     count = 0
     for dy in range(3):
         for dx in range(3):
@@ -34,7 +38,7 @@ def neighbours(x: number, y: number):
 
 def next_step():
     global cells
-    new_cells: List[number] = []
+    new_cells = []
     for y in range(H):
         for x in range(W):
             n = neighbours(x, y)
@@ -45,27 +49,24 @@ def next_step():
     cells = new_cells
 
 def draw():
-    OLED.clear()
+    oled.clear()
     for y in range(H):
         for x in range(W):
             if cells[y * W + x] == 1:
-                OLED.draw_filled_circle(x * 8 + 3, y * 8 + 3, 3)
+                oled.rect(x * 8 + 1, y * 8 + 1, 6, 6, fill=True)
+    oled.show()
 
-def on_button_pressed_a():
-    random_start()
-input.on_button_pressed(Button.A, on_button_pressed_a)
-
-OLED.init(128, 64)
 random_start()
 
-def on_forever():
+while True:
+    if button_a.was_pressed():
+        random_start()
     draw()
     next_step()
-    basic.pause(200)
-basic.forever(on_forever)
+    sleep(200)
 ```
 
-- All the squares live in one long list, `cells`: square (x, y) is at `y * W + x`. Each live square is drawn as a dot, 8 screen dots across.
+- All the squares live in one long list, `cells`: square (x, y) is at `y * W + x`. Each live square is drawn as a filled square, 8 screen dots across.
 - The `% W` makes the edges wrap round: a shape that crawls off the right comes back on the left.
 - **Change it:** start with fewer squares alive (hint: `randint(0, 3)`, and only append 1 when it's 0). Does it last longer?
 - **Change it:** make the rules different. What if a square is born with 3 **or 6** neighbours?

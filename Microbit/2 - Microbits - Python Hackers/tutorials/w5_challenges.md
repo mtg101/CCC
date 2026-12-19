@@ -1,12 +1,12 @@
 # Week 5 · micro:bits: Python Hackers
 ## Change it, and challenges: more spying, more codes
-Start with a quick change, then pick a challenge: they get harder as you go down. MakeCode: https://makecode.microbit.org/
+Start with a quick change, then pick a challenge: they get harder as you go down. The Python editor: https://python.microbit.org/
 
 ![Alice sends Bob a scrambled message, and Eve hears only scramble. Several of these make the scrambling harder to crack.](../ideas/alice_bob_eve.png)
 
 - Change the fob's secret word, and see how quickly the spy has it.
 - Make the door show who opened it, and when, in a log (Week 4's `add_to_log`).
-- Send your own scrambled messages (19 letters at most, in CAPITALS).
+- Send your own scrambled messages (29 letters at most, in CAPITALS).
 - Change the key to 13. What's special about 13? (Hint: scramble it twice.)
 
 ### Challenges
@@ -25,7 +25,7 @@ Still going? Pick any of these: they're not in order.
 - **Eve cracks the key exchange:** Eve heard Alice's mixed number. Try every secret from 1 to 22 with `mix(5, secret)` until one matches. Why doesn't this work on real keys?
 - **A password checker:** a function that takes a password and says "too short" (under 8 letters), "OK", or "strong" (three words or more: count the spaces).
 - **How far does it reach?** Walk away from the door with the key fob (stay in the room, or ask an assistant), and find out where it stops working. Is a weaker fob safer? Why?
-- **Signal strength:** `radio.received_packet(RadioPacketProperty.SIGNAL_STRENGTH)` says how strong each message was. Make the door only open if the fob is close.
+- **Signal strength:** `details = radio.receive_full()` gives back each message with how strong it was, like Blocks to Python's treasure hunt detector: `message, strength, time = details` (strength from about −98, far, to −42, close; the message is bytes, so `str(message[3:], "utf8")` turns it into text). Make the door only open if the fob is close.
 - **A secret message hunt:** hide a scrambled clue on the screen of a micro:bit somewhere in the room (ask an assistant where's OK). Another pair has to find it and crack it.
 - **Write your own phish:** make up a phishing message for a made-up company, with three signs hidden in it. Can your partner spot all three?
 

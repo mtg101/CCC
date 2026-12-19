@@ -1,6 +1,6 @@
 # micro:bits: Python Hackers
 ## Week 2: A Screen of Your Own
-Week 2 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+Week 2 of 6. The micro:bit Python editor (where we write the code): https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-2](https://mtg101.github.io/CCC/mb-hack-2)** ([TV version](https://mtg101.github.io/CCC/mb-hack-2/tv))
 
@@ -17,21 +17,26 @@ An assistant has already fitted pins 19 and 20 on your breakout: the screen need
 
 1. **Build:** take everything else off the breadboard. **Read the labels on your screen's pins first:** the order here is GND, VCC, SCL, SDA. If yours is different, ask an assistant: GND and VCC the wrong way round can break the screen.
 2. Push the screen's pins into **f24** to **f27**. **0V** → **j24** (GND), **3V** → **j25** (VCC), pin **19** → **j26** (SCL), pin **20** → **j27** (SDA).
-3. **Code:** click **Extensions**, search **oled**, and add **SSD1306_OLED**. Then:
+3. **Get the starter:** download **[the Python Hackers starter](drivers/hackers.hex)** (a file called `hackers.hex`). In the editor, click **Open...**, pick `hackers.hex` (it's in **Downloads**), and click **Confirm**. Your project now has three **drivers** in it: click **Project** on the left to see them. A driver is code that knows how to talk to a part, so your program doesn't have to. Last week's lights and buttons didn't need one (on or off, through a pin), but the screen does. You've used one before, if you did Blocks to Python: the light strip's, `import neopixel`, which comes built into MicroPython. Ours don't, so they come in the starter: `oled` for the screen, `ir` for infrared (next week) and `cards` for the card reader (Week 4). **Open the starter at the start of every class from now on.**
+4. **Code:** replace what's in `main.py` with:
 
 ```python
-OLED.init(128, 64)
-OLED.write_string_new_line("Hello!")
+from microbit import *
+import oled
+
+oled.text("Hello!", 0, 0)
+oled.show()
 ```
 
-4. [Download it](#download-it-to-your-microbit). **The simulator won't show the screen,** so download after every change today.
+5. [Send it](#send-it-to-your-microbit). Hello! **The simulator can't show the screen:** it prints what would be on it instead (click **Show serial** under the simulator), so you can check your code there first.
 
-**Nothing on the screen?** Circuit or code? Add `basic.show_icon(IconNames.YES)` after `OLED.init`: if the tick shows but the screen stays dark, your code is running, so check the screen's four wires against its labels. No tick? The code stopped: look for a red line.
+- `import oled` brings in the screen's driver. `oled.text("Hello!", 0, 0)` writes at **0** across and **0** down: the top left corner. `oled.show()` puts it on the screen: nothing appears until you show it.
+- **Nothing on the screen?** Circuit or code? Leave the cable in and click **Show serial**. **No screen found** means the micro:bit can't hear the screen: check its four wires against its labels. Not that? Look for a red line in your code.
 
 ### Today
 Each one opens in a new tab.
 1. **[Words and numbers](tutorials/w2_words_and_numbers.md):** a dashboard of the micro:bit's own sensors, on your screen.
-2. **[How far away?](tutorials/w2_distance.md)** A distance sensor that measures with an echo, and a parking sensor that beeps.
+2. **[How far away?](tutorials/w2_distance.md)** A distance sensor that measures with an echo, and a parking sensor that beeps. Then make it **your own driver**, like `oled`.
 3. **[Build a game controller](tutorials/w2_controller.md):** four buttons, like arrow keys, step by step.
 4. **[An Etch-a-Sketch](tutorials/w2_etch_a_sketch.md):** the buttons draw on the screen. Then tilt to draw.
 
@@ -39,15 +44,15 @@ Each one opens in a new tab.
 - **[Change it, and challenges: more on the screen](tutorials/w2_challenges.md):** draw a picture, a menu, catch, a maze, snake, a spirit level, a clock, and more.
 - **[Big challenge: the Game of Life](tutorials/w2_game_of_life.md):** shapes that wobble, crawl and grow, from four simple rules.
 
-### Download it to your micro:bit
-**The simulator can't show the screen or the sensors,** so download after every change today. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Download**.
-- **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps, click your micro:bit in the list, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
-- **After that,** **Download** puts it straight on, and your circuit comes to life. Changed your code? Download it again.
-
+### Send it to your micro:bit
+Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts: it prints what would be on the screen instead. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.
+- **The first time** (and whenever you swap laptop or micro:bit), follow the steps and pick your micro:bit from the list (like [connecting in MakeCode](../connecting.md)). It's slow the first time, because it puts MicroPython onto your micro:bit.
+- **After that,** it goes straight on, and your circuit comes to life. Changed your code? Send it again.
+- **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 ### Before you go
 - Unplug the USB cable, then put every part back in the kit box (count the buttons!), so it's all there next week.
-- **Show your family** at pickup: tell them what you built, and open your **Share** link at home to show them your code.
-- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- **Show your family** at pickup: tell them what you built.
+- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 
 ---
 

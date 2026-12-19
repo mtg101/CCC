@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Python Hackers
 ## What's my card's number?
-MakeCode: https://makecode.microbit.org/
+The Python editor: https://python.microbit.org/
 
 ![The card reader and the screen: the reader's eight pins in f3 to f10, wired to pins 16, 13, 15 and 14, and to the plus and minus lines. The screen and power lines are as last week.](../diagrams/rfid_oled.png)
 
@@ -15,26 +15,33 @@ Office doors, hotel rooms, bus passes and contactless bank cards all work the sa
 
    ![Step 2 of 2: pin 16 to j3, pin 13 to j4, pin 15 to j5, pin 14 to j6, j8 to the minus line, and the plus line to j10. IRQ and RST aren't used. The earlier wires are faded.](../diagrams/rfid_oled_step2.png)
 
-4. **Code:** start a new project. Click **Extensions**, search **rfid**, and add **MFRC522**. Add **SSD1306_OLED** too. Then:
+4. **Code:** open [the starter](../drivers/hackers.hex) again (**Open...**, `hackers.hex`, **Confirm**). This week's driver is `cards`: it sends the reader commands down four wires ("is a card there?", then "what's your number?") and checks the answer arrived whole. Then:
 
 ```python
-MFRC522.init()
-OLED.init(128, 64)
+from microbit import *
+import music
+import oled
+import cards
 
-def on_forever():
-    OLED.clear()
-    OLED.write_string_new_line("Swipe a card...")
-    card = MFRC522.get_id()
-    OLED.clear()
-    OLED.write_string_new_line("Card: " + str(card))
-    music.play_tone(988, 100)
-    basic.pause(2000)
-basic.forever(on_forever)
+while True:
+    oled.clear()
+    oled.text("Swipe a card...", 0, 0)
+    oled.show()
+    card = cards.read()
+    if card:
+        oled.clear()
+        oled.text("Card: " + str(card), 0, 0)
+        oled.show()
+        music.pitch(988, 100, pin=None)
+        sleep(2000)
+    sleep(100)
 ```
 
-5. [Download it](../week_4.md#download-it-to-your-microbit), and hold a card or key fob flat against the reader. Its number appears! **Write down the number of every card and fob in your kit,** on paper: you need them next.
+5. [Send it](../week_4.md#send-it-to-your-microbit), and hold a card or key fob flat against the reader. Its number appears! **Write down the number of every card and fob in your kit,** on paper: you need them next.
 
-`MFRC522.get_id()` **waits** until a card comes near, then hands back its number. Every card has its own number, set when it was made: no two the same.
+- `cards.read()` asks the reader once: it gives back the number of the card on it, or `None` if there isn't one. So the loop keeps asking, ten times a second.
+- Every card has its own number, set when it was made: no two the same.
+- **Nothing happens?** Leave the cable in and click **Show serial**. **No card reader found** means the micro:bit can't hear it: check its wires against its labels.
 
 ---
 

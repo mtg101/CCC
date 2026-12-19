@@ -84,6 +84,7 @@ Changing a variable inside a Python `def`? Put `global score` as the first line 
 | `return` | hands an answer back, and leaves the function | `return "A"` |
 | comment | a note after `#`: Python ignores it | `# red` |
 | module | an extra part of Python you `import` | `import speech` |
+| driver | code that knows how to talk to one kind of part, so your program doesn't have to (in MakeCode, an extension) | `import neopixel` |
 | setting by name | a setting's name, `=`, its value, in the brackets | `radio.config(group=7)` |
 | constant | a number set once, at the top, in CAPITALS | `NEAR = -46` |
 

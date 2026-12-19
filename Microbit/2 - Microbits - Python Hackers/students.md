@@ -1,14 +1,15 @@
 # micro:bits: Python Hackers
 Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen, a distance sensor and a game controller, and a micro:bit that copies remote controls. Then hacking the way you hear about on the news: how locks, radios and computers get broken into, and how to stop it: alarms, locks and safe-cracking, radio spies, secret codes, and red team against blue team, where you build a vault and try to break into someone else's. All on the **BBC micro:bit** (BBC is the British Broadcasting Corporation, the TV and radio people: [why](../README.md#why-bbc)).
 
-- MakeCode (where we write the code): https://makecode.microbit.org/
+- The micro:bit Python editor (where we write the code): https://python.microbit.org/, the real Python you met at the end of Blocks to Python
+- The starter, with the drivers for the screen, infrared and card reader (from Week 2): [hackers.hex](drivers/hackers.hex)
 - Quick top link: https://github.com/mtg101/CCC
 
 ## How every class works
 1. **Start here:** build this week's first circuit and type its code as soon as you sit down. It's on this week's page.
 2. **Today:** work through this week's Today list, in order. Each step opens its own page, and builds on the last.
 3. **Change it, then More:** when it works, change the *code* to make it do something different. Then try the week's More page: challenges, getting harder as you go down, and more than anyone can finish.
-4. **Try it in the simulator** on the left of MakeCode first, then **Download** to your micro:bit.
+4. **Try it in the simulator** on the right of the editor first, then **Send to micro:bit**.
 
 ### Working in pairs
 1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the colour change".
@@ -20,19 +21,19 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 - **White-hat hacking:** breaking into things **with permission**, to find the holes and fix them before the crooks do. From Week 4 you learn how break-ins work, so you can stop them, like the white hats companies pay to test their security. (The crooks are the "black hats".) The one rule: **only ever break into your own things, or ones you've been asked to test.** Breaking into anyone else's lock, computer or messages is a crime, even "just to see".
 
 ## Python tips
-- **Spaces at the start of a line matter.** Everything inside a `def`, `if` or `for` is pushed in by the same amount. MakeCode does it for you when you press Enter after a `:`.
-- **Type a dot** after `pins`, `basic` or `OLED`, and a list of everything it can do pops up.
+- **Spaces at the start of a line matter.** Everything inside a `def`, `if` or `for` is pushed in by the same amount. The editor does it for you when you press Enter after a `:`.
+- **Type a dot** after `pin0`, `oled` or `radio`, and a list of everything it can do pops up.
 - **A red line under your code?** Hover over it to see what's wrong. Usually it's a missing `:` or `)`, or a capital letter.
-- **Stuck?** Click **Blocks** at the top to see your Python as blocks, then flip back.
-- **The switch says JavaScript, not Python?** Click the arrow ▾ next to it and pick **Python**.
-- **See what the micro:bit sees:** `serial.write_value("knob", knob)` sends a number to the laptop. Click **Show data** under the simulator to see it as a graph.
+- **It stopped with an error?** The simulator (or **Show serial**, with the cable in) says which line. Read the last line of the message first.
+- **"No module named oled"?** Open [the starter](drivers/hackers.hex) first (**Open...**, `hackers.hex`, **Confirm**), then type your code. **"No module named distance"** (your own driver)? Check its file is called exactly `distance`, under **Project**.
+- **See what the micro:bit sees:** `print("knob", knob)` sends it to the laptop. Click **Show serial** under the simulator to see it, from the simulator or your real micro:bit (cable in).
 
 ## Breadboard tips
 - **Unplug the USB cable before you change any wires.** Plug it back in when you're done.
 - **LEDs only work one way round.** Long leg towards the pin, short leg (the flat side) towards 0V.
 - **One hole out is the most common mistake.** Check each leg and wire against the diagram, hole by hole: **h3** means row h, column 3. Big circuits are drawn step by step: the faded wires are already in, and the glowing ones are this step's.
 - **Never wire 3V straight to 0V** with nothing in between.
-- **Not working? Circuit or code?** Check the code in the simulator (it lights up the pins). Check the circuit with a tiny program you know works, like the Week 1 blink. Then you know where to look.
+- **Not working? Circuit or code?** Check the code with `print` in the simulator. Check the circuit with a tiny program you know works, like the Week 1 blink. Then you know where to look.
 - At the end, put every part back in the kit box, so it's all there next week.
 
 ### How to ask for help
@@ -53,8 +54,8 @@ Each week has its own page. Open this week's one in class (an assistant will sho
 ---
 
 ## Want to keep going at home?
-- **Carry on with your class projects:** before you go, click **Share** in MakeCode, then scan the **QR code** with a phone or copy the **link** onto paper. It opens at home, no account needed: [Keeping your projects](../saving.md).
-- You don't need your own micro:bit: the **simulators** on https://makecode.microbit.org/ and https://python.microbit.org/ are free.
+- **Carry on with your class projects:** python.microbit.org has no share links, so before you go, copy **your own changes** onto paper. At home, open [the starter](drivers/hackers.hex) and type it in again from the week's page: [Keeping your projects](../saving.md).
+- You don't need your own micro:bit: the **simulator** on https://python.microbit.org/ is free (it prints what would be on the screen).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 - For circuits too, add a breakout board and a starter pack of LEDs, resistors and buttons:
   - https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit

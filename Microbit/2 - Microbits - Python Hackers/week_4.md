@@ -1,6 +1,6 @@
 # micro:bits: Python Hackers
 ## Week 4: Alarms, Locks and Safes
-Week 4 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
+Week 4 of 6. The micro:bit Python editor (where we write the code): https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-4](https://mtg101.github.io/CCC/mb-hack-4)** ([TV version](https://mtg101.github.io/CCC/mb-hack-4/tv))
 
@@ -18,38 +18,42 @@ Last week you hacked remote controls. Now you're **white-hat hackers** for real:
 No wiring: the micro:bit's own buttons are the keypad. The secret code is four presses of **A** and **B**:
 
 ```python
+from microbit import *
+import music
+
 secret = "ABBA"
 typed = ""
 
 def press(letter):
     global typed
     typed = typed + letter
-    basic.show_string(letter)
-    basic.clear_screen()
+    display.show(letter)
+    sleep(300)
+    display.clear()
     if len(typed) == len(secret):
         if typed == secret:
-            basic.show_icon(IconNames.YES)
-            music.play_tone(1047, 500)
+            display.show(Image.YES)
+            music.pitch(1047, 500, pin=None)
         else:
-            basic.show_icon(IconNames.NO)
-            music.play_tone(131, 500)
+            display.show(Image.NO)
+            music.pitch(131, 500, pin=None)
         typed = ""
-        basic.pause(1000)
-        basic.clear_screen()
+        sleep(1000)
+        display.clear()
 
-def on_button_pressed_a():
-    press("A")
-input.on_button_pressed(Button.A, on_button_pressed_a)
-
-def on_button_pressed_b():
-    press("B")
-input.on_button_pressed(Button.B, on_button_pressed_b)
+while True:
+    if button_a.was_pressed():
+        press("A")
+    if button_b.was_pressed():
+        press("B")
 ```
 
-[Download it](#download-it-to-your-microbit), and type **A, B, B, A**: a tick! Type anything else: a cross.
+[Send it](#send-it-to-your-microbit), and type **A, B, B, A**: a tick! Type anything else: a cross.
 
 - `typed` collects the presses. When it's as long as the secret, the safe checks it, then empties `typed` for the next try.
 - `len()` is how long a string is: `len("ABBA")` is 4.
+- `global typed` lets `press()` change the `typed` up at the top: without it, Python would make a new `typed` just inside the function, and forget it each time.
+- `button_a.was_pressed()` is true once for each press, even if it happened while the micro:bit was busy showing a letter.
 
 ### Today
 Each one opens in a new tab.
@@ -68,15 +72,15 @@ Your teacher shows you a see-through lock, between the safe and the card reader.
 ### More
 - **[Change it, and challenges: better locks, better alarms](tutorials/w4_challenges.md):** lock them out, a leaky safe, time to leave, two-factor, a tripwire, a robot burglar, and more.
 
-### Download it to your micro:bit
-The simulator can run the safe, but not the card reader, the screen or the sensors: download after every change. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Download**.
-- **The first time** (and whenever you swap laptop or micro:bit), MakeCode pairs with your micro:bit: follow its steps, click your micro:bit in the list, then **Connect**. Step by step, with pictures: [Connecting your micro:bit](../connecting.md).
-- **After that,** **Download** puts it straight on, and your circuit comes to life. Changed your code? Download it again.
-
+### Send it to your micro:bit
+Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts: it prints what would be on the screen instead. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.
+- **The first time** (and whenever you swap laptop or micro:bit), follow the steps and pick your micro:bit from the list (like [connecting in MakeCode](../connecting.md)). It's slow the first time, because it puts MicroPython onto your micro:bit.
+- **After that,** it goes straight on, and your circuit comes to life. Changed your code? Send it again.
+- **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 ### Before you go
 - Unplug the USB cable, then put every part back in the kit box (count the cards and fobs, and the magnet!), so it's all there next week. Keep your paper with the card numbers in the box too.
 - **Show your family** at pickup: let them try to crack your safe, and tell them what a log is for.
-- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 
 ---
 

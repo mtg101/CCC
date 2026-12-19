@@ -1,5 +1,5 @@
 // Drives the two real editors in a hidden browser: MakeCode (Weeks 3 and 4's Python)
-// and python.microbit.org (Weeks 5 and 6's MicroPython).
+// and python.microbit.org (Weeks 5 and 6's MicroPython, and all of Python Hackers).
 const { chromium } = require("playwright-core");
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -216,7 +216,9 @@ class MakeCode {
 // ---------- python.microbit.org ----------
 
 class PythonEditor {
-  constructor(page) { this.page = page; this.opened = false; }
+  // modules: files to add to the project as it opens (Python Hackers' drivers), each starting with
+  // "# microbit-module:", so the editor adds them beside main.py.
+  constructor(page, modules = []) { this.page = page; this.opened = false; this.modules = modules; }
 
   async open() {
     const p = this.page;
@@ -228,6 +230,11 @@ class PythonEditor {
     await p.getByRole("button", { name: "Start coding" }).click({ timeout: 20000 }).catch(() => {});
     await p.waitForSelector(".cm-content", { timeout: 60000 });
     await sleep(1500);
+    if (this.modules.length) {
+      await p.locator("input[type=file]").first().setInputFiles(this.modules);
+      await p.getByRole("button", { name: "Confirm" }).click({ timeout: 20000 });
+      await sleep(1500);
+    }
     this.opened = true;
   }
 

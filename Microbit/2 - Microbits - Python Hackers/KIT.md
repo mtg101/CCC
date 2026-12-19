@@ -13,6 +13,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 | Battery pack (2 × AAA) and batteries | 1 per pair | For Week 5's key fobs and Week 6's vaults, away from the laptop. (Test the distance sensor on batteries before the course: see the BOM.) |
 | Laptops with Chrome or Edge | 1 per pair (2 is better) | One builds, one codes. Chrome/Edge download straight to the micro:bit (WebUSB). |
 | Projector or big screen | 1 | For this week's short link and the wiring diagram. |
+| **The classroom TV's own remote** | 1 | Week 3's class demo: hack the TV. Ask the school where it's kept. |
 | **Kit box** (one per pair, plus a spare) | 7, plus the assistants' demo kit (the test kit) | See below. |
 
 ## In each kit box

@@ -1,5 +1,6 @@
-// Tests every piece of Python on micro:bits: Blocks to Python's pages, in the real editors
-// (MakeCode and python.microbit.org), in a hidden browser. The cases are in cases.js.
+// Tests every piece of Python on micro:bits: Blocks to Python's and Python Hackers' pages, in the real
+// editors (MakeCode and python.microbit.org), in a hidden browser. The cases are in cases.js (Blocks to
+// Python) and hackers_cases.js (Python Hackers, run with its drivers added to the project).
 //
 //   node test_code.js              every case that changed since it last passed here (see below)
 //   node test_code.js "Week 4"     the same, only for cases whose name contains "Week 4"
@@ -13,7 +14,8 @@
 const path = require("path");
 const { codeBlocks } = require("./pages.js");
 const { launch, newPage, MakeCode, PythonEditor, sleep } = require("./editors.js");
-const { course, cases } = require("./cases.js");
+const SUITES = [require("./cases.js"), require("./hackers_cases.js")];
+const { PATHS: DRIVERS } = require("./make_starter.js");
 const fs = require("fs");
 const { build, isFinishedPage } = require("./make_finished_code.js");
 const crypto = require("crypto");
@@ -22,11 +24,13 @@ const crypto = require("crypto");
 const PASSED = path.join(__dirname, "_passed.json");
 const hash = (text) => crypto.createHash("sha256").update(text).digest("hex").slice(0, 16);
 // The test tools themselves: change any of them and everything runs again.
-const TOOLS = hash(["test_code.js", "editors.js"].map((f) => fs.readFileSync(path.join(__dirname, f), "utf8")).join("\n"));
+// Python Hackers' drivers too: they're part of every Hackers program.
+const TOOLS = hash([...["test_code.js", "editors.js"].map((f) => path.join(__dirname, f)), ...DRIVERS]
+  .map((f) => fs.readFileSync(f, "utf8")).join("\n"));
 // One case: its code and everything it checks (functions included, as their text).
-const fingerprint = (c, code) => hash(TOOLS + JSON.stringify({ ...c, code }, (k, v) => (typeof v === "function" ? v.toString() : v instanceof RegExp ? v.toString() : v)));
+const fingerprint = (c, code) => hash(TOOLS + JSON.stringify({ ...c, blocks: undefined, code }, (k, v) => (typeof v === "function" ? v.toString() : v instanceof RegExp ? v.toString() : v)));
 
-const COURSE = path.resolve(__dirname, "..", "..", course);
+const courseDir = (suite) => path.resolve(__dirname, "..", "..", suite.course);
 
 // ---- What the lights would show, written to serial instead, so the test can read it ----
 
@@ -136,39 +140,45 @@ async function micropythonCase(py, c, code) {
 
 (async () => {
   const filter = process.argv.slice(2).filter((a) => !a.startsWith("--")).join(" ");
-  const blocks = Object.fromEntries(codeBlocks(COURSE).map((b) => [b.id, b.code]));
   const failures = [];
-
-  // Every block on the pages has a test, and every test's block is still there.
-  const used = new Set(cases.flatMap((c) => [c.block, ...(c.uses || [])].filter(Boolean)));
-  for (const id of Object.keys(blocks)) if (!used.has(id) && !isFinishedPage(id)) failures.push(`${id}: a code block with no test (add one to cases.js)`);
-  // The finished code pages are copies of tested cases (finished.js): they only have to match.
+  const cases = [];
+  let blockCount = 0;
+  for (const suite of SUITES) {
+    const blocks = Object.fromEntries(codeBlocks(courseDir(suite)).map((b) => [b.id, b.code]));
+    blockCount += Object.keys(blocks).length;
+    for (const c of suite.cases) { c.blocks = blocks; cases.push(c); }
+    // Every block on the pages has a test, and every test's block is still there.
+    const used = new Set(suite.cases.flatMap((c) => [c.block, ...(c.uses || [])].filter(Boolean)));
+    for (const id of Object.keys(blocks)) if (!used.has(id) && !isFinishedPage(id) && !(suite.skip && suite.skip(id))) failures.push(`${suite.course}/${id}: a code block with no test (add one to ${suite.file})`);
+    for (const id of used) if (!(id in blocks)) failures.push(`${suite.file} names ${id}, but there's no such code block in ${suite.course} (moved, or taken out?)`);
+    for (const f of suite.checks ? suite.checks() : []) failures.push(f);
+  }
+  // Blocks to Python's finished code pages are copies of tested cases (finished.js): they only have to match.
   try {
     for (const [rel, text] of Object.entries(build())) {
-      const file = path.join(COURSE, rel);
+      const file = path.join(courseDir(SUITES[0]), rel);
       const now = fs.existsSync(file) ? fs.readFileSync(file, "utf8").replace(/\r/g, "") : null;
       if (now !== text) failures.push(`${rel}: out of date with the tutorials (run: node make_finished_code.js)`);
     }
   } catch (e) { failures.push(`the finished code pages: ${e.message}`); }
-  for (const id of used) if (!(id in blocks)) failures.push(`cases.js names ${id}, but there's no such code block (moved, or taken out?)`);
 
   const all = process.argv.includes("--all") || !!process.env.CI;
   const remember = !process.env.CI;
   const passed = remember && fs.existsSync(PASSED) ? JSON.parse(fs.readFileSync(PASSED, "utf8")) : {};
-  const codeOf = (c) => { try { return c.block && !c.code ? blocks[c.block] : c.code ? c.code(blocks) : null; } catch (e) { return null; } };
+  const codeOf = (c) => { try { return c.block && !c.code ? c.blocks[c.block] : c.code ? c.code(c.blocks) : null; } catch (e) { return null; } };
   const named = cases.filter((c) => !filter || c.name.includes(filter));
   for (const c of named) c.print = fingerprint(c, codeOf(c));
   const todo = named.filter((c) => all || passed[c.name] !== c.print);
   const skipped = named.length - todo.length;
-  console.log(`${Object.keys(blocks).length} code blocks on the pages; running ${todo.length} of ${cases.length} cases` +
+  console.log(`${blockCount} code blocks on the pages; running ${todo.length} of ${cases.length} cases` +
     (skipped ? ` (${skipped} skipped: unchanged since they passed here; --all runs them too).` : "."));
   const browser = await launch();
   let done = 0;
 
   async function runCase(c, editor) {
     let code;
-    try { code = c.block && !c.code ? blocks[c.block] : c.code ? c.code(blocks) : null; } catch (e) { return [`can't build it: ${e.message}`]; }
-    if (c.check) { const r = c.check(blocks); return { problems: r === true ? [] : [String(r)], notes: [] }; }
+    try { code = c.block && !c.code ? c.blocks[c.block] : c.code ? c.code(c.blocks) : null; } catch (e) { return [`can't build it: ${e.message}`]; }
+    if (c.check) { const r = c.check(c.blocks); return { problems: r === true ? [] : [String(r)], notes: [] }; }
     for (let attempt = 1; ; attempt++) {
       try {
         return await (c.editor === "makecode" ? makecodeCase(editor, c, code) : micropythonCase(editor, c, code));
@@ -189,7 +199,7 @@ async function micropythonCase(py, c, code) {
   // Three MakeCode pages and two python.microbit.org pages, working through the cases side by side.
   async function worker(kind) {
     const page = await newPage(browser);
-    const editor = kind === "makecode" ? new MakeCode(page) : new PythonEditor(page);
+    const editor = kind === "makecode" ? new MakeCode(page) : new PythonEditor(page, DRIVERS);
     for (;;) {
       const c = todo.find((x) => !x.taken && (x.editor === kind || (x.check && kind === "micropython")));
       if (!c) break;

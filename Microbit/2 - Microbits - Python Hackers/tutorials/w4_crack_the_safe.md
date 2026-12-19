@@ -1,10 +1,10 @@
 # Week 4 · micro:bits: Python Hackers
 ## Crack your partner's safe
-Use your safe from Start here. MakeCode: https://makecode.microbit.org/
+Use your safe from Start here. The Python editor: https://python.microbit.org/
 
 ![All 16 possible codes for the safe, from AAAA to BBBB: one of them, ABBA, opens it. So 16 tries is the most it can ever take.](../ideas/brute_force.png)
 
-1. Each of you changes `secret` to a new four-letter code of **A**s and **B**s, without the other seeing. [Download it](../week_4.md#download-it-to-your-microbit).
+1. Each of you changes `secret` to a new four-letter code of **A**s and **B**s, without the other seeing. [Send it](../week_4.md#send-it-to-your-microbit).
 2. Swap micro:bits. Try to open your partner's safe. **Count your tries** on paper. Take your time: it's about counting, not speed. (Be gentle with the buttons.)
 3. **The maths:** each press is A or B: 2 choices. Four presses: 2 × 2 × 2 × 2 = **16** possible codes. So the most tries it can ever take is 16. How many did you need?
 

@@ -1,5 +1,5 @@
 # micro:bit
-> **Blocks to Python** is a first full version, being refined and its code tested before it runs. **Python Hackers** is still a first draft, and much of its code and circuits hasn't been tested. Python Robotics is only a sketch. Where every course has got to: [PLAN.md](../PLAN.md).
+> **Blocks to Python** is a first full version, being refined and its code tested before it runs. **Python Hackers** is still a first draft (in MicroPython since 19 December 2026): all its code runs in the simulator (tested), but its circuits and its drivers for the screen, infrared and card reader haven't been tried on real parts. Python Robotics is only a sketch. Where every course has got to: [PLAN.md](../PLAN.md).
 
 The [BBC micro:bit](https://microbit.org/) is a tiny computer with an LED screen, buttons, sensors, a speaker and radio. Students program it in [MakeCode](https://makecode.microbit.org/), which shows the same code as Blocks or Python, so it's a great way to move from blocks to typing real code.
 

@@ -7,7 +7,7 @@ The Python in Weeks 3 and 4 was **MakeCode's** Python, made to match its blocks.
 ![python.microbit.org's simulator: button A pressed, and the loop has shown a heart.](../images/week_5/button_heart.png)
 
 ### 1. Ask for things before you use them
-`from microbit import *` at the top gets you the micro:bit's screen, buttons and sensors. Extras need asking for too: `import speech`, `import music`, `import radio`, `import random`.
+`from microbit import *` at the top gets you the micro:bit's screen, buttons and sensors. Extras need asking for too: `import speech`, `import music`, `import radio`, `import random`. Each is a **module**, built into MicroPython: no extensions to add. Some are **drivers**, code that talks to a part for you: `music` drives the speaker, and `neopixel` drives the light strip.
 
 ### 2. No "on button pressed": a loop that keeps checking
 In MakeCode, you wrote a `def`, then a line that said when to run it, and MakeCode watched the button for you. Here's a button program in MakeCode's Python (just read this one, don't type it):

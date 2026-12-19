@@ -1,6 +1,6 @@
 # Week 6 · micro:bits: Python Hackers
 ## Break in (15 minutes)
-Remember the rules on the [week's page](../week_6.md#the-rules-read-these-first). MakeCode: https://makecode.microbit.org/
+Remember the rules on the [week's page](../week_6.md#the-rules-read-these-first). The Python editor: https://python.microbit.org/
 
 ![A vulnerability report: the vault (Ada and Sam's safe), what's wrong (no lockout), how we did it (tried all 16 codes in 3 minutes), how bad (high) and how to fix it (lock it for 30 seconds after 3 wrong codes). On the board, it's CCC-2026-001.](../ideas/vuln_report.png)
 

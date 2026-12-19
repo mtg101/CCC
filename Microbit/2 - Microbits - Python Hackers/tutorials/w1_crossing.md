@@ -1,6 +1,6 @@
 # Week 1 · micro:bits: Python Hackers
 ## A crossing button
-Keep your traffic lights in, and add a button. MakeCode: https://makecode.microbit.org/
+Keep your traffic lights in, and add a button. The Python editor: https://python.microbit.org/
 
 ![Wiring diagram: the three traffic light LEDs as before, plus a button across the middle gap in e20, f20, e22 and f22. A jumper wire from pin 8 to j20, a short wire from j22 to the minus line, and 0V to the minus line.](../diagrams/crossing.png)
 
@@ -8,25 +8,33 @@ Keep your traffic lights in, and add a button. MakeCode: https://makecode.microb
 2. **Code:** keep your `lights` function, and change the rest:
 
 ```python
-pins.set_pull(DigitalPin.P8, PinPullMode.PULL_UP)
-pins.set_audio_pin_enabled(False)
+from microbit import *
+import music
 
-def on_forever():
+def lights(red, amber, green, wait):
+    pin0.write_digital(red)
+    pin1.write_digital(amber)
+    pin2.write_digital(green)
+    sleep(wait)
+
+pin8.set_pull(pin8.PULL_UP)
+
+while True:
     lights(0, 0, 1, 0)
-    if pins.digital_read_pin(DigitalPin.P8) == 0:
+    if pin8.read_digital() == 0:
         lights(0, 1, 0, 2000)
         lights(1, 0, 0, 0)
-        basic.show_icon(IconNames.STICK_FIGURE)
+        display.show(Image.STICKFIGURE)
         for i in range(5):
-            music.play_tone(880, 200)
-            basic.pause(300)
-        basic.clear_screen()
+            music.pitch(880, 200, pin=None)
+            sleep(300)
+        display.clear()
         lights(1, 1, 0, 1000)
-basic.forever(on_forever)
 ```
 
 - **Pull up** means pin 8 reads **1** until you press the button, which joins it to 0V: then it reads **0**. So `== 0` means "pressed".
-- `set_audio_pin_enabled(False)` keeps the beeps on the speaker, not on pin 0, so the red LED doesn't flicker.
+- `music.pitch(880, 200, pin=None)` beeps a note (880 vibrations a second) for 200 milliseconds. `pin=None` keeps the beep on the speaker only: without it, the sound comes out of pin 0 too, and your red LED flickers.
+- **In the simulator,** pin 8 always reads 0 (it has no button there), so it acts as if the button's held down. Send it to your micro:bit to try it properly.
 
 ---
 

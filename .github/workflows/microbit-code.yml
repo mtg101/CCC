@@ -1,4 +1,4 @@
-# Tests every piece of Python on micro:bits: Blocks to Python's pages, in the real editors
+# Tests every piece of Python on micro:bits: Blocks to Python's and Python Hackers' pages, in the real editors
 # (MakeCode and python.microbit.org), in a hidden browser: see TESTS.md.
 # The editors are other people's websites, so they can change without us pushing anything:
 # this runs once a week (Monday 6:30am UTC). It also runs when a push changes the course's pages,
@@ -11,6 +11,8 @@ on:
   push:
     paths:
       - 'Microbit/1 - Microbits - Blocks to Python/**.md'
+      - 'Microbit/2 - Microbits - Python Hackers/**.md'
+      - 'Microbit/2 - Microbits - Python Hackers/drivers/**'
       - 'Microbit/tools/code_tests/**'
       - '.github/workflows/microbit-code.yml'
   workflow_dispatch:
