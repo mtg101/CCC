@@ -31,7 +31,6 @@ To do, in this order:
 
 Later:
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If we cut, Claude changes the pages from 30 lights to 10.
-- [ ] Add The Pi Hut's postage for the USB to crocodile clip cables to [PURCHASES](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/PURCHASES.md#extras-for-the-light-strips).
 
 ## micro:bit 2: Python Hackers
 Start at the [course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to mb-hack-6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £404 in pairs with the test kit; the lock-picking demo set is Kuro's own).
