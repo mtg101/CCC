@@ -49,10 +49,10 @@ Bought in December 2026, after the strips arrived, so not in the total above. Th
 
 | Shop | What | For | How many | Cost |
 |---|---|---|---|---|
-| [The Pi Hut](https://thepihut.com/) | [USB to crocodile clip cable, 2-pack](https://thepihut.com/products/usb-to-crocodile-clip-cable-2-pack?variant=41798877642947) | 5V power from a USB port or charger, for a strip if the micro:bit's 3V isn't enough, and for later courses | 5 packs (10 cables) | £13.50 (£2.70 a pack), plus postage (to add) |
+| [The Pi Hut](https://thepihut.com/) | [USB to crocodile clip cable, 2-pack](https://thepihut.com/products/usb-to-crocodile-clip-cable-2-pack?variant=41798877642947) | 5V power from a USB port or charger, for a strip if the micro:bit's 3V isn't enough, and for later courses | 5 packs (10 cables) | £13.50 (£2.70 a pack) |
 | [Amazon](https://www.amazon.co.uk/) | [3-pin JST leads, male and female, 10 pairs](https://www.amazon.co.uk/dp/B01DC0KIT2) | The male end plugs straight into a strip's input plug, with wires for the crocodile clips: instead of jumper wires poked into the converter | 1 pack (10 pairs) | £11.99 |
 
-**So far: £25.49**, plus The Pi Hut's postage.
+**In all: £25.49**
 
 ## What the club keeps afterwards
 Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables, strip clips and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.
