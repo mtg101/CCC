@@ -10,9 +10,9 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 
 A TV remote talks to the TV with flashes of **infrared** light: a colour too red for our eyes to see. Every button sends its own pattern of flashes, a **code**. Today you build a receiver that reads those codes, make the remote control your micro:bit, then turn your micro:bit into a remote of its own, and copy any remote you like. That's hacking in both senses: finding out how something really works, then making it do something new.
 
-![Record: the remote sends its code, 0x00FF30CF, and your micro:bit's receiver remembers it. Replay: your micro:bit's infrared LED sends the same code to your partner's micro:bit, which can't tell the copy from the real remote.](ideas/record_replay.png)
+**The rule:** only ever control your own gadgets, and the next pair's if they say yes. The classroom's big TV only at the end, all together, when the teacher says so (the school lets us). Never anyone else's at home.
 
-**The rule:** only ever control your own gadgets, and your partner's if they say yes. The classroom's big TV only at the end, all together, when the teacher says so (the school lets us). Never anyone else's at home.
+**Coming up, at the end:** this week's big project: copy any remote's buttons, then hack the classroom TV, all together. First, a warm up, to get you there.
 
 ### Start here: read the remote
 1. **Build:** take the buttons out, and leave the screen in **f24** to **f27**. Lots of parts need power now, and the breakout has only one 3V pin, so power goes along the lines: **3V** → the top **+ line**, **0V** → the top **− line**. Then the screen takes its power from the lines: the **+ line** → **j25** (VCC), and **j24** (GND) → the **− line**. Pins **19** → **j26** and **20** → **j27**, as before.
@@ -46,11 +46,24 @@ while True:
 - `ir.receive()` listens for a tenth of a second. It gives back the code it heard, or `None` (nothing) if no code came. `if code:` is only true when there's a code, so the screen only changes when you press a button.
 
 ### Today
-Each one opens in a new tab.
+Each one opens in a new tab. Go in order: each one builds on the last.
+
+**Warm up:**
 1. **[The remote controls your micro:bit](tutorials/w3_remote_controls.md):** every button has a number. Make them do something nobody built the remote for.
-2. **[Be the remote](tutorials/w3_be_the_remote.md):** an infrared LED turns your micro:bit into a remote control.
-3. **[Record and replay](tutorials/w3_record_replay.md):** copy any button without knowing its code: a **replay attack**. Why is that hacking?
+   - **Talk about:** that's hacking in the good sense: making a thing do something it wasn't built for. What else could a spare remote control?
+2. **[Be the remote](tutorials/w3_be_the_remote.md):** an infrared LED turns your micro:bit into a remote control. Point it at the next pair's receiver.
+   - **Talk about:** how does their micro:bit know it's a real remote? (Hold that thought.)
+
+**This week's big project: record and replay**
+
+Copy any button of any remote, without ever knowing its code: record its flashes, then play them back. Then, at the end, the whole class hacks the classroom's big TV.
+
+![Record: the remote sends its code, 0x00FF30CF, and your micro:bit's receiver remembers it. Replay: your micro:bit's infrared LED sends the same code to the next pair's micro:bit, which can't tell the copy from the real remote.](ideas/record_replay.png)
+
+3. **[Record and replay](tutorials/w3_record_replay.md):** copy a button, and replay it at the next pair's receiver: a **replay attack**.
+   - **Talk about:** [why is this hacking?](tutorials/w3_record_replay.md#why-is-this-hacking) A remote has no secret, so a copy **is** the remote. Fine for a TV, but what if it opened a door?
 4. **Hack the classroom TV, all together:** at the end, the teacher brings the TV's own remote. Record its mute button, walk up to the TV, press **B**... [what happens, and why it works](tutorials/w3_record_replay.md#the-big-one-the-classroom-tv).
+   - **Talk about:** the rule. The school said yes, so it's allowed: only mute or volume, and only with the teacher. Why never a TV at a friend's house, or in a shop?
 
 ### More
 - **[Change it, and challenges: more remote hacking](tutorials/w3_challenges.md):** remote-controlled lights, a learning remote, an infrared tripwire, infrared chat, what blocks infrared, and more.

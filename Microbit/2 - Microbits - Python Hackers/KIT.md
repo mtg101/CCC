@@ -1,22 +1,22 @@
 # Kit list: micro:bits: Python Hackers
-Back to the [course plan](README.md). What we still need to buy, with costs: [BOM.md](BOM.md) (draft).
+Back to the [course plan](README.md). Everything the course uses: what we still have to buy (**Buy**, on the [BOM](BOM.md), bought before the course starts), and what's already ours (**Ours**: in the [cupboard](../../CUPBOARD.md), Kuro's, or the school's).
 
-The kit is bought before the course starts ([BOM.md](BOM.md)).
-
-Numbers assume a class of **12 students in pairs** (the most safeguarding allows), so 6 kits on the tables plus a spare. Each kit lives in its own box, with small pots or bags for the loose parts, and **everything goes back in the box at the end of every class**.
+Numbers assume a class of **12 students in pairs** (the most safeguarding allows; Week 5 in 4 teams of 3, a micro:bit each), so 6 kits on the tables plus a spare. Each kit lives in its own box, with small pots or bags for the loose parts, and **everything goes back in the box at the end of every class**.
 
 ## Every week
-| Item | How many | Notes |
-|---|---|---|
-| BBC micro:bit **V2** | 1 per pair + 2 spare | V2 for the speaker and the touch logo. All the club's are V2. |
-| Micro-USB **data** cable | 1 per micro:bit + spares | Charge-only cables look identical and won't download. Test them before Week 1. |
-| Battery pack (2 × AAA) and batteries | 1 per pair | For Week 5's key fobs and Week 6's vaults, away from the laptop. (Test the distance sensor on batteries before the course: see the BOM.) |
-| Laptops with Chrome or Edge | 1 per pair (2 is better) | One builds, one codes. Chrome/Edge download straight to the micro:bit (WebUSB). |
-| Projector or big screen | 1 | For this week's short link and the wiring diagram. |
-| **The classroom TV's own remote** | 1 | Week 3's class demo: hack the TV. Ask the school where it's kept. |
-| **Kit box** (one per pair, plus a spare) | 7, plus the assistants' demo kit (the test kit) | See below. |
+| Item | How many | Where from | Notes |
+|---|---|---|---|
+| BBC micro:bit **V2** | 1 per student (12) + 2 spare (one for the demo kit): 14, the club's own | Ours (cupboard; another club: [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack), £18 with its cable and battery pack, Kitronik, 14 December 2026) | V2 for the speaker and the touch logo. All the club's are V2. Each pair has two: one in the breadboard, and one free, for cracking each other's safe (Week 4). In Week 5's teams of 3, everyone has their own. |
+| Micro-USB **data** cable | 1 per micro:bit + spares | Ours (one with each micro:bit) | Charge-only cables look identical and won't download. Test them before Week 1. |
+| Battery pack (2 × AAA) and batteries | 1 per micro:bit | Ours (one with each micro:bit) | For Week 5's key fobs and Week 6's vaults, away from the laptop. (Test the distance sensor on batteries before the course: see the BOM.) |
+| Laptops with Chrome or Edge | 1 per pair (2 is better) | Ours (borrowed from the school: see [CUPBOARD](../../CUPBOARD.md)) | One builds, one codes. Chrome/Edge download straight to the micro:bit (WebUSB). |
+| Projector or big screen | 1 | Ours (the classroom's TV) | For this week's short link and the wiring diagram. |
+| **The classroom TV's own remote** | 1 | Ours (the school's) | Week 3's class demo: hack the TV. Ask the school where it's kept. |
+| **Kit box** (one per pair, plus a spare) | 7, plus the assistants' demo kit (the test kit) | Ours (cupboard's storage boxes) | See below. |
 
 ## In each kit box
+All **Buy**, on the [BOM](BOM.md), except the slip of paper.
+
 | Item | How many | First used |
 |---|---|---|
 | Kitronik 5609 prototyping system (breakout and breadboard on one base), with **hammer headers on pins 19 and 20** | 1 | Week 1 (pins 19 and 20 in Week 2) |
@@ -38,7 +38,7 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 ## For the class
 | Item | How many | Notes |
 |---|---|---|
-| See-through practice locks and lock picks | 1 set | Week 4's demo, by the teacher. Kuro's own (other clubs: [BOM](BOM.md#8-the-lock-picking-demo)). **The picks stay with the teacher,** never in the kit boxes. Students only touch the see-through locks, if the teacher says so. |
+| See-through practice locks and lock picks | 1 set | Week 4's demo, by the teacher. **Ours** (Kuro's own; another club would buy [a set like his](https://www.amazon.co.uk/Diyife-Transparent-Extractors-Lockpicking-Locksmith/dp/B0FMF5RLB1), about £25). **The picks stay with the teacher,** never in the kit boxes. Students only touch the see-through locks, if the teacher says so. |
 | Paper and pens | plenty | Test tables (Weeks 4 to 6), the safe-cracking tally (Week 4), vulnerability reports (Week 6). |
 | The whiteboard | 1 | Week 6: each hole found gets a number (CCC-2026-001, and so on). |
 
@@ -55,5 +55,5 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 - **Before Week 3:** check every infrared remote has a battery and shows its codes (the Start here step's code), and every receiver's legs are straight.
 - **Before Week 4:** check each sensor's pin labels against the diagrams the same way, and that every reed switch's glass is whole. Bring the see-through locks and picks, and practise the demo (5 to 10 minutes: the pins, the shear line, picking one pin at a time).
 - **Before Week 4, too:** check every card reader reads its card (the "What's my card's number?" code), and label each kit's cards with a number on a sticker, so they go back in the right box.
-- **Before Week 5:** split the class into teams of 3 pairs (2 pairs plus a spare micro:bit works too), and give each team its own radio group number (2 to 9). Write them on the board.
+- **Before Week 5:** split the class into 4 teams of 3, and give each team a radio group number (2 to 9). Write them on the board. Everyone has their own micro:bit; each team has one kit (the breadboard with the screen), at least one laptop, and a battery pack for the key fob.
 - **Before Week 6:** have an idea which pairs could swap vaults (similar levels attack each other), knowing some pairs will choose to be locksmiths instead, and leave room on the board for the hole numbers.

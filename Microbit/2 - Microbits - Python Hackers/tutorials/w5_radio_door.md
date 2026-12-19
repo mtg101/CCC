@@ -1,10 +1,10 @@
 # Week 5 · micro:bits: Python Hackers
 ## A radio door, and break in
-In your team of three pairs, with your team's radio group. The Python editor: https://python.microbit.org/
+In your team of 3, with your team's radio group. The Python editor: https://python.microbit.org/
 
 ![A replay attack: the key fob sends open swordfish to the door. Eve, the spy, hears it and copies it, then sends the same message herself, and the door opens.](../ideas/replay_attack.png)
 
-Your team splits into three jobs. Swap jobs each time you move on down the page, so everyone does each one.
+Three jobs, one each, on your own micro:bits. Swap jobs each time you move on down the page, so everyone does each one. The **spy** gets the breadboard with the screen, if you can: the others read theirs under **Show serial**.
 - **The door:** it opens when it hears the right message.
 - **The key fob:** its owner presses **A** to open the door.
 - **The spy:** listens, and tries to get in without the key. Security people always call the spy **Eve** (she eavesdrops), and the two who want to talk safely **Alice** and **Bob**.

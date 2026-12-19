@@ -12,6 +12,8 @@ You work in pairs: one of you builds the circuit, the other types the Python, th
 
 In Blocks to Python you clipped a fruit piano and a light strip onto the micro:bit's **pins**. Now you build your own circuits for them, on a **breadboard**: for **prototyping**, trying an idea out quickly. Nothing is glued or soldered, so you can pull it apart and try again. Your code switches a pin **on** (1) or **off** (0), and whatever is wired to it switches with it. Lights, buzzers, motors, robots: they all work like this.
 
+**Coming up, at the end:** this week's big project, a pedestrian crossing: traffic lights that stop for you when you press a button. First, a warm up, to get you there.
+
 ### Your kit
 - **The breakout board.** The micro:bit plugs into its slot, and every pin comes out on a metal pin, labelled with its number. GND is called **0V** on ours.
 - **The breadboard.** Metal strips inside join the holes: every **numbered line of five** (f to j at the top, a to e at the bottom), and the long **+** and **−** lines along the edges, all the way along. Every hole has a name, like **h3**.
@@ -44,11 +46,24 @@ while True:
 `pin0.write_digital(1)` switches pin 0 on, and `0` switches it off. Every pin has a name like that: `pin1`, `pin2`, up to `pin20`.
 
 ### Today
-Each one opens in a new tab.
-1. **[Traffic lights, with a function](tutorials/w1_traffic_lights.md):** red, red and amber, green, amber, with a command you make yourself.
-2. **[A crossing button](tutorials/w1_crossing.md):** press it, and the green man beeps.
-3. **[Circuit or code?](tutorials/w1_circuit_or_code.md)** How to find where a bug is, before you change anything.
-4. **[A knob that mixes colours](tutorials/w1_knob.md):** turn it, and an RGB LED fades from red to blue.
+Each one opens in a new tab. Go in order: each one builds on the last.
+
+**Warm up:**
+1. **[A knob that mixes colours](tutorials/w1_knob.md):** turn it, and an RGB LED fades from red to blue. Pins that go **in between** on and off, and your own command, a **function**.
+   - **Talk about:** every dot on a phone, laptop or TV is three tiny lights like this one. What colour do red and green make together? Guess, then try it.
+2. **[Traffic lights, with a function](tutorials/w1_traffic_lights.md):** red, red and amber, green, amber: one function, four lines.
+   - **Talk about:** the amber has to last longer. How many lines do you change? And without the function?
+
+**This week's big project: a pedestrian crossing**
+
+Your traffic lights, plus a button: press it, the lights go red, and the green man beeps. Then, when something doesn't work, find out whether the bug's in the circuit or the code: the trick you'll use every week.
+
+![Wiring diagram: the three traffic light LEDs as before, plus a button across the middle gap in e20, f20, e22 and f22. A jumper wire from pin 8 to j20, a short wire from j22 to the minus line, and 0V to the minus line.](diagrams/crossing.png)
+
+3. **[A crossing button](tutorials/w1_crossing.md):** press it, and the green man beeps.
+   - **Talk about:** pressed reads **0**, not 1. So in the simulator, where every pin reads 0, what does your crossing think is happening?
+4. **[Circuit or code?](tutorials/w1_circuit_or_code.md)** Find where a bug is, before you change anything.
+   - **Talk about:** don't guess, test one thing at a time. Why might guessing make it worse?
 
 ### More
 - **[Change it, and challenges: more lights](tutorials/w1_challenges.md):** SOS in Morse, a mood light, a breathing light, find the secret colour, count in binary, and more.

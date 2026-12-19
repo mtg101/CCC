@@ -6,7 +6,7 @@ Start with a quick change, then pick a challenge: they get harder as you go down
 
 - Change the safe's code to six presses. How many codes are there now?
 - Make the siren sound different: faster, higher, or a tune.
-- Add your partner's card to the door's list.
+- Add the next pair's card to your door's list.
 - Show the time as `2:07`, not `2:7`. (Hint: if the seconds are less than 10, add a `"0"` first.)
 
 ### Challenges

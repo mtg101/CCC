@@ -125,6 +125,6 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="727" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <rect x="738" y="414" width="5" height="8" rx="1" fill="#3a3a3a"/>
 <circle cx="678" cy="396" r="7" fill="#777"/><circle cx="762" cy="396" r="7" fill="#777"/>
-<text x="720" y="472" class="name">your partner's micro:bit</text>
+<text x="720" y="472" class="name">the next pair's micro:bit</text>
 <text x="720" y="494" class="sub">it can't tell the copy</text>
 <text x="720" y="513" class="sub">from the real remote</text></svg>

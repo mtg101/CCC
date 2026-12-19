@@ -1,5 +1,5 @@
 # Kit list: micro:bits: Python Robotics
-A first draft (13 December 2026), for the [course sketch](course_sketch.md). What it costs, and the choices still open: [BOM.md](BOM.md). Back to the [README](README.md).
+A first draft (13 December 2026), for the [course sketch](course_sketch.md). Everything the course uses, bought or already ours (marked **Ours**). What we'd still buy, and the choices still open: [BOM.md](BOM.md). Back to the [README](README.md).
 
 Numbers assume a class of **12 students** (the most safeguarding allows) in **teams of 3**, our first pick (14 December 2026): 4 teams, so **4 robots on the floor, 1 spare and 1 demo robot = 6 robots**. In **teams of 2** it's 6 teams and **8 robots**; in **teams of 4**, 3 teams and **5 robots**. Anything "per team" or "per robot" below scales the same way. (Costs for each: [BOM.md](BOM.md#at-a-glance-what-it-costs).) The cheapest: **1 robot for the whole class**, with one gripper and one camera, teams plugging in their own micro:bit for their turn ([how it works](BOM.md#the-cheapest-one-robot-for-the-whole-class)).
 
@@ -7,7 +7,7 @@ Numbers assume a class of **12 students** (the most safeguarding allows) in **te
 | Item | How many | Notes |
 |---|---|---|
 | Robot buggy, with its micro:bit plugged in | 1 per team + 1 spare + 1 demo (6) | Our pick is DFRobot's Maqueen Plus V3 robot, AA version (see [BOM.md](BOM.md)), carrying one of our micro:bit V2s (V3 is the robot's version, not the micro:bit's): 5 line sensors, an 8 × 8 laser distance sensor and lights built in, and sockets for a camera. The demo one is the teacher's, for showing each week's Start here step. |
-| BBC micro:bit **V2** | 1 per robot (6), plus 1 per team as a remote (4) | From the cupboard: 14 after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)). The remote one is for radio control and robots talking to each other. |
+| BBC micro:bit **V2** | 1 per robot (6), plus 1 per team as a remote (4) | **Ours**, from the cupboard: 14 after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)); another club: [micro:bit V2 Go pack](https://thepihut.com/products/micro-bit-v2-go-starter-kit), £18 with its cable and battery pack, The Pi Hut, 14 December 2026. The remote one is for radio control and robots talking to each other. |
 | Micro-USB **data** cables | 1 per team + spares | To download to the robot's micro:bit (it stays plugged into the robot). |
 | Rechargeable AA batteries | 4 per robot, plus a full spare set per robot | Flat batteries end a class. Charged the day before, by a grown-up. |
 | Laptops with Chrome or Edge | 1 per team (2 is better) | MakeCode, in Python. |

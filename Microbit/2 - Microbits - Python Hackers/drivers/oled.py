@@ -11,7 +11,7 @@
 # Also: oled.clear(), oled.pixel(x, y), oled.line(x1, y1, x2, y2),
 # oled.rect(x, y, width, height), oled.rect(..., fill=True), oled.circle(x, y, r),
 # and oled.text(words, x, y, size=2) for big letters. Every one takes on=0 to rub out.
-# In the simulator there's no screen: show() prints the screen's words instead.
+# In the simulator, or on a micro:bit with no screen, show() prints the screen's words instead (Show serial).
 #
 # How it talks to the screen (the same way as the club's first breadboard screen demo, which ran on a real
 # screen in December 2026): the screen's dots come in 8 PAGES, each 8 rows tall and 128 columns wide, and one
@@ -143,12 +143,13 @@ def _setup():
 
 def show():
     """Send the picture to the screen. A wobbly wire can make the screen miss it: then it sets the screen
-    up again and tries again, up to 3 times, before giving up on this picture (rather than stopping)."""
+    up again and tries again, up to 3 times, before giving up on this picture (rather than stopping).
+    No screen at all? It prints the screen's words instead, like the simulator: see them under Show serial."""
     global _set_up, _found
     if _simulator:
         print("Screen: " + " | ".join(_words))
         return
-    for attempt in range(3):
+    for attempt in range(3 if _found else 1):    # no screen last time: just one quick try
         try:
             if not _set_up:
                 _setup()
@@ -161,10 +162,12 @@ def show():
             return
         except OSError:
             _set_up = False
-            sleep(10)
+            if _found:
+                sleep(10)
     if _found:
-        print("No screen found: check its 4 wires")
+        print("No screen found: check its 4 wires. Until then, what it would show comes here:")
     _found = False
+    print("Screen: " + " | ".join(_words))
 
 
 clear()

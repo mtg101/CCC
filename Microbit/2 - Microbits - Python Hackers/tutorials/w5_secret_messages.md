@@ -28,7 +28,7 @@ display.scroll(caesar("ADA", 3))
 - `ord()` turns a letter into its number (A is 65, B is 66…), and `chr()` turns a number back into a letter. `% 26` wraps round: one after Z is A again.
 - Anything that isn't a capital letter (a space, a !) stays as it is.
 
-Then swap the `display.scroll` line for this, with your team's radio group:
+Then swap the `display.scroll` line for this, with your team's radio group. One of you is **Alice**, one **Bob**, and one **Eve**, each on your own micro:bit. Then swap, so everyone's Eve once.
 
 ```python
 radio.on()

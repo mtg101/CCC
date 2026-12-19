@@ -17,7 +17,7 @@ They get harder as you go down.
 4. **A learning remote:** press **A** to record up to three codes into a list, then the micro:bit's buttons play them back: **A** the first, **B** the second, and the logo the third.
 5. **One press, lots of codes:** a "macro" that sends several codes in a row, with a short pause between, like "TV on, channel 4, volume up". (Hint: a list of codes and a `for` loop.)
 6. **An infrared tripwire,** like a bank in a film (with another pair): your LED sends a code every tenth of a second across a gap to their receiver. If their receiver hears nothing for half a second, something's broken the beam: sound the alarm. (Hint: remember `running_time()` when each code arrives.)
-7. **Infrared chat:** send numbers to your partner's micro:bit by infrared, not radio. (Hint: `ir.send()` sends any 8 hexadecimal digits, and `"0x%08X" % number` turns a number into them. `int(code, 16)` turns them back.) Which is better for secrets, infrared or radio? Why?
+7. **Infrared chat:** send numbers to the next pair's micro:bit by infrared, not radio. (Hint: `ir.send()` sends any 8 hexadecimal digits, and `"0x%08X" % number` turns a number into them. `int(code, 16)` turns them back.) Which is better for secrets, infrared or radio? Why?
 
 ### More to try
 Still going? Pick any of these: they're not in order.

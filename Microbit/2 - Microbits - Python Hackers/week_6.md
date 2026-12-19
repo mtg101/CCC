@@ -32,9 +32,13 @@ In the UK, breaking into a computer without permission is against the law, even 
 ### Today
 Each one opens in a new tab. There's no Start here this week: plan first.
 1. **[Plan your vault](tutorials/w6_plan.md)** (10 minutes): a way in, a defence, a log, and your test table. Show it to an assistant.
+   - **Talk about:** what's your secret, and who are you keeping it from? How would **you** break in?
 2. **[Build it one part at a time](tutorials/w6_build.md):** every part's pins, and what to do when it doesn't work.
+   - **Talk about:** it worked before you added the last part? Then where's the bug?
 3. **[Break in](tutorials/w6_break_in.md)** (15 minutes): think like an attacker, and write a report for every hole.
+   - **Talk about:** the rules, before you start. And what makes a report useful to the owners, not just a boast?
 4. **Fix it** (10 minutes): read the reports about your vault. Fix the worst hole first. Then try it again (or ask the red team to): did your fix work? (Testing the fix is part of the job.) Check your log too: does it show their attack?
+   - **Talk about:** which hole was worst, and why? Would your log have caught a real burglar?
 
 ### More
 - **[Finished early?](tutorials/w6_finished_early.md)** Defence in depth, a security desk, and tidying your code.

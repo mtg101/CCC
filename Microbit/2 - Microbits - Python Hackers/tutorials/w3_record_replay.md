@@ -2,7 +2,7 @@
 ## Record and replay
 The Python editor: https://python.microbit.org/
 
-![Record: the remote sends its code, 0x00FF30CF, and your micro:bit's receiver remembers it. Replay: your micro:bit's infrared LED sends the same code to your partner's micro:bit, which can't tell the copy from the real remote.](../ideas/record_replay.png)
+![Record: the remote sends its code, 0x00FF30CF, and your micro:bit's receiver remembers it. Replay: your micro:bit's infrared LED sends the same code to the next pair's micro:bit, which can't tell the copy from the real remote.](../ideas/record_replay.png)
 
 Why type the codes in? Let the micro:bit **record** the flashes it sees, and **replay** them on **B**. It doesn't even try to read the code: it just times every flash and every gap, like copying a song by ear without knowing what the words mean.
 
@@ -27,7 +27,7 @@ while True:
         oled.show()
 ```
 
-Press a button on your remote, then point your breadboard at your partner's receiver and press **B**. It's a copy of the remote, and you never had to know what the code was. This is a **replay attack**.
+Press a button on your remote, then point your breadboard at the next pair's receiver and press **B**. It's a copy of the remote, and you never had to know what the code was. This is a **replay attack**.
 
 - `flashes` is a **list** of times, in microseconds: flash, gap, flash, gap... The screen shows how many it timed (`len(flashes)`: 67 for the kit's remote). Leave the cable in and click **Show serial** to see them all. Your remote's start with about 9000 and 4500: the long flash and gap at the start of every code.
 - **It copies any remote,** even one that speaks a code "language" (a **protocol**) `ir.receive()` can't read (it reads three: NEC, Samsung's and Sony's): it copies the flashes, not the meaning.

@@ -255,7 +255,7 @@ def record_replay():
     p.microbit(300, 360, "your micro:bit", "its infrared LED\nplays it back")
     p.arrow(365, 400, 650, 400, RED, wave=True)
     p.bubble(507, 375, "0x00FF30CF", RED)
-    p.microbit(720, 360, "your partner's micro:bit", "it can't tell the copy\nfrom the real remote")
+    p.microbit(720, 360, "the next pair's micro:bit", "it can't tell the copy\nfrom the real remote")
     return p
 
 

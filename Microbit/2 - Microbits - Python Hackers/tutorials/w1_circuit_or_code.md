@@ -19,10 +19,10 @@ When something doesn't work, there are two places the bug can be: the **circuit*
        print("button", pin8.read_digital())
    ```
 
-   [Send it](../week_1.md#send-it-to-your-microbit), leave the cable in, and click **Show serial**: what your real micro:bit prints appears there. Press the button and watch it go from 1 to 0. No change? The button's not wired to pin 8 and 0V. (This is the same `print` as in Blocks to Python: make the program tell you what it's doing.)
+   [Send it](../week_1.md#send-it-to-your-microbit), leave the cable in, and click **Show serial**: what your real micro:bit prints appears there. Press the button and watch it go from 1 to 0. No change? The button's not wired to pin 8 and 0V. (The same `print` as the knob's: make the program tell you what it's doing.)
 
 Programmers call this **debugging**, and it's most of the job. The trick is the same every time: don't guess, **test one thing at a time**.
 
 ---
 
-Done? Go back to the tab with [Week 1's page](../week_1.md) for the next one: [a knob that mixes colours](w1_knob.md).
+Done? Go back to the tab with [Week 1's page](../week_1.md), and pick something from **More**.

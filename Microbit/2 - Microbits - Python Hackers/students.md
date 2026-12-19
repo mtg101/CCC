@@ -7,11 +7,12 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 
 ## How every class works
 1. **Start here:** build this week's first circuit and type its code as soon as you sit down. It's on this week's page.
-2. **Today:** work through this week's Today list, in order. Each step opens its own page, and builds on the last.
+2. **Today:** a warm up, then the week's **big project**, in order. Each step opens its own page, and builds on the last. Under each step, **Talk about** is something to talk over with your partner before you move on: it's how you find out why it matters.
 3. **Change it, then More:** when it works, change the *code* to make it do something different. Then try the week's More page: challenges, getting harder as you go down, and more than anyone can finish.
 4. **Try it in the simulator** on the right of the editor first, then **Send to micro:bit**.
 
 ### Working in pairs
+Every week but Week 5, which is teams of 3, each with your own micro:bit.
 1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the colour change".
 2. **One of you builds, the other types.** Then swap for the next step.
 3. **Stuck?** Talk to each other first, then ask an assistant together.

@@ -15,7 +15,7 @@ The other part on your breadboard is an **infrared LED**: it looks like a normal
         ir.send("0x00FF30CF")
 ```
 
-3. Point your breadboard at your **partner's** receiver (close: it's not as bright as a real remote), and press **A**. Their micro:bit does whatever that button does on their remote. Your micro:bit **is** a remote now!
+3. Point your breadboard at the **next pair's** receiver (close: it's not as bright as a real remote), and press **A**. Their micro:bit does whatever that button does on their remote. Your micro:bit **is** a remote now!
 4. Check with the phone camera: does your infrared LED flash when you press **A**?
 
 Inside each flash, the infrared LED flickers 38,000 times a second. The receiver only listens for that flicker, so sunlight and lamps don't set it off. `ir.send()` makes the code's flashes: a long one to start, then 32 short ones, with a short gap after each for a 0 and a long gap for a 1 ([how the driver does it](../drivers/ir.py)).
