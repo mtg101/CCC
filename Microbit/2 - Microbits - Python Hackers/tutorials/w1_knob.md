@@ -2,6 +2,8 @@
 ## A knob that mixes colours
 The Python editor: https://python.microbit.org/
 
+**You need:** a [knob](../BOM.md#3-buttons-and-a-knob), an [RGB LED and 3 resistors](../BOM.md#2-lights-and-resistors), and [jumper wires and short wires](../BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
+
 ![Wiring diagram: an RGB LED with its four legs in d8 to d11, in the order red, minus (the longest), green, blue. Pin 13 to j8, pin 14 to j10 and pin 15 to j11, each with a resistor jumping the gap to the colour's leg. A short wire from a9 to the bottom minus line, and a long one joining the bottom minus line to the top one. A knob with its three legs in f19, f21 and f23: 3V to j19, pin 1 to j21 (the middle leg), and j23 to the minus line.](../diagrams/rgb_knob.png)
 
 So far your pins have been on (1) or off (0). Now they go in between, from **0** to **1023**, and you mix any colour you like with a **knob** and an **RGB LED**: three tiny lights in one, **r**ed, **g**reen and **b**lue.

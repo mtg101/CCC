@@ -575,8 +575,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <circle cx="804.0" cy="726" r="7" fill="#f2f2ef" stroke="#163a72"/>
 <circle cx="804.0" cy="954" r="7" fill="#f2f2ef" stroke="#163a72"/>
 <rect x="576.0" y="776" width="228" height="146" fill="#0b0b0b"/>
-<text x="590.0" y="810" class="oled left">Hello!</text>
-<text x="590.0" y="838" class="oled left">score: 12</text>
+<text x="590.0" y="810" class="oled left">Welcome, Ada!</text>
 <rect x="650" y="724" width="8" height="8" fill="#c9a227"/>
 <text x="654" y="758" class="oledpin">GND</text>
 <rect x="674" y="724" width="8" height="8" fill="#c9a227"/>

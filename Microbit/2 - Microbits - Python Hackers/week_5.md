@@ -84,7 +84,7 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 - **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 ### Before you go
 - Unplug the USB cables, then put every part back in the kit box, and every micro:bit back where an assistant says, so it's all there next week.
-- **Show your family** at pickup: try the spot-the-phish messages on them, and **choose a family password** together.
+- **Show your family** at pickup: try the spot-the-phish messages on them, and **choose a family password** together. Read [Staying safe](staying_safe.md) with them: more scams to watch for, and where to get help.
 - **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 
 ---

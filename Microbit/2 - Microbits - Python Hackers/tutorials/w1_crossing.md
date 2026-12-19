@@ -2,6 +2,8 @@
 ## A crossing button
 Keep your traffic lights in, and add a button. The Python editor: https://python.microbit.org/
 
+**You need:** a [tall button](../BOM.md#3-buttons-and-a-knob), and a [jumper wire and a short wire](../BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
+
 ![Wiring diagram: the three traffic light LEDs as before, plus a button across the middle gap in e20, f20, e22 and f22. A jumper wire from pin 8 to j20, a short wire from j22 to the minus line, and 0V to the minus line.](../diagrams/crossing.png)
 
 1. **Build:** the button across the middle gap, in **e20**, **f20**, **e22** and **f22**. Pin **8** → **j20**, and a short wire from **j22** to the **− line**.

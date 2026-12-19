@@ -2,6 +2,8 @@
 ## How far away? A parking sensor
 Keep the screen in, and add the distance sensor. The Python editor: https://python.microbit.org/
 
+**You need:** the [distance sensor](../BOM.md#5-sensors), and [jumper wires](../BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
+
 ![Wiring diagram: the screen as before in f24 to f27. The distance sensor stands up in f10 to f13 (VCC, TRIG, ECHO, GND), facing out over the bottom half. A wire from i25 to j10, pin 1 to j11, pin 2 to j12, and the breakout's second 0V pin to j13.](../diagrams/distance_screen.png)
 
 A **distance sensor** works like a bat: it sends out a click of sound too high for you to hear (**ultrasound**), and times how long the echo takes to come back. Parking sensors on cars, automatic doors and robots all do this.

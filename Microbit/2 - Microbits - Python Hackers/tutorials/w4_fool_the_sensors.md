@@ -9,7 +9,26 @@ Every sensor only sees **one thing**, and a hacker's first question is: what exa
 - **The door sensor only feels a magnet.** Hold a second magnet against the reed switch (borrow one), then take the "door's" magnet away. The switch still feels a magnet, so it thinks the door's shut.
 - **The card reader only knows numbers.** A copied card with the same number gets straight in, and the log says it was Ada.
 
-**Real ones get fooled too.** Many office doors have a motion sensor above them on the inside, so the door unlocks by itself when someone walks up to leave. Red teamers (white-hat hackers paid to break in) have opened doors like that from the **outside**, by pushing a helium balloon or a puff of smoke through the gap round the door, or spraying cold air from a can: the sensor sees something move, and lets them in. (Don't try those here: just know they happen.) The fix: the door also needs a button pushed, or a card swiped, to open.
+### The door that opens itself: a REX sensor
+Your PIR is an alarm: it shouts when something moves. But lots of office doors have a PIR used the other way round. It sits above the door, **on the inside**, and unlocks the door by itself when someone walks up to leave, so nobody needs a card to get **out**. It's called a **REX** sensor: **R**equest to **EX**it.
+
+Put one in the wrong place, and it lets people **in**. Red teamers (white-hat hackers paid to break in) have opened doors like that from the **outside**:
+- **It can see the gap.** Aimed at the door, not straight down, it sees the gap round the door. Push a helium balloon or a puff of smoke through the gap, or spray cold air from a can through it: the sensor sees something move, and unlocks.
+- **It's too far forward.** If someone on the outside can reach over or round to where it's looking, they're "inside" as far as it knows.
+
+(Don't try those on a real door: just know they happen.) **The fix:** point it straight down, at the floor just inside the door, away from the gaps, and make the door also need a button pushed, or a card swiped, to open. Sound the alarm if it's held open too long.
+
+### Or just ask: social engineering
+Of course, you don't need to fool the REX sensor if you can talk your way in. Hackers call it **social engineering**: hacking people instead of machines. It's often the easiest way in, because most people are kind, busy and don't want to be rude:
+- **Tailgating:** walk in right behind someone who's swiped their card. Most people hold the door.
+- **"I've forgotten my card":** look a bit stressed, carry a coffee and a laptop, and someone lets you in.
+- **Dress the part:** a hi-vis jacket and a clipboard, a delivery parcel, or "I'm here to fix the printer".
+- **Ring up:** "Hi, it's IT. We're fixing your account: what's your password?"
+
+No alarm, no log, no sensor can stop someone who's let in. **The fix is people:** at a door with a card reader, it's fine (and kind to everyone inside) to say "Sorry, you'll need to sign in at reception". Nobody real needs your password, ever.
+
+**Crooks do this to everyone, online and off.** A message that says it's from your bank, a game, a friend or your mum, or someone at the school gate who says "your dad sent me", is social engineering too. Never let a stranger in, never go with one, and fetch a grown-up you trust. In Week 5 you'll [spot the phish](w5_phishing.md) and set up a family password that beats it.
+
 
 **How to make it harder to fool:** use **two different senses** that watch the same thing, like your PIR and your door sensor. A trick that fools one usually doesn't fool the other. That's why real alarms have more than one sensor in each room.
 

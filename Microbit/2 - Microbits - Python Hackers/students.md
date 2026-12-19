@@ -52,6 +52,8 @@ Each week has its own page. Open this week's one in class (an assistant will sho
 5. [Radio Spies and Secret Codes](week_5.md): **mtg101.github.io/CCC/mb-hack-5**
 6. [Red Team, Blue Team](week_6.md): **mtg101.github.io/CCC/mb-hack-6**
 
+**[Staying safe: scams, tricks and a family password](staying_safe.md)** (**mtg101.github.io/CCC/mb-hack-safe**): the tricks crooks use on people, online and off, how to spot them, who to tell, and how to set up a family password. Read it with your family.
+
 ---
 
 ## Want to keep going at home?

@@ -100,8 +100,12 @@ module.exports = { course: HACK, file: "hackers_cases.js",
   { name: "Hackers Week 2 A game controller", editor: "micropython", block: P("w2_controller.md#1"),
     run: { wait: 1500, expect: has("Image.ARROW_W") } }, // every pin reads 0: left looks pressed
   { name: "Hackers Week 2 An Etch-a-Sketch", editor: "micropython", block: P("w2_etch_a_sketch.md#1"), run: { wait: 2000 } },
-  { name: "Hackers Week 2 Tilt to draw", editor: "micropython", uses: [P("w2_etch_a_sketch.md#1"), P("w2_etch_a_sketch.md#2")],
-    code: (b) => swap(b[P("w2_etch_a_sketch.md#1")], "    x = min(max(x, 0), 127)\n", b[P("w2_etch_a_sketch.md#2")] + "    x = min(max(x, 0), 127)\n"),
+  { name: "Hackers Week 2 Shake to erase", editor: "micropython", uses: [P("w2_etch_a_sketch.md#1"), P("w2_etch_a_sketch.md#2")],
+    code: (b) => swap(b[P("w2_etch_a_sketch.md#1")], "    oled.pixel(x, y)\n", b[P("w2_etch_a_sketch.md#2")] + "    oled.pixel(x, y)\n"),
+    run: { wait: 2000, expect: has(/^Screen:/) } },
+  { name: "Hackers Week 2 Tilt to draw", editor: "micropython", uses: [P("w2_etch_a_sketch.md#1"), P("w2_etch_a_sketch.md#2"), P("w2_etch_a_sketch.md#3")],
+    code: (b) => swap(swap(b[P("w2_etch_a_sketch.md#1")], "    oled.pixel(x, y)\n", b[P("w2_etch_a_sketch.md#2")] + "    oled.pixel(x, y)\n"),
+      "    x = min(max(x, 0), 127)\n", b[P("w2_etch_a_sketch.md#3")] + "    x = min(max(x, 0), 127)\n"),
     run: { wait: 2000 } },
   { name: "Hackers Week 2 The Game of Life", editor: "micropython", block: P("w2_game_of_life.md#1"),
     run: { wait: 4000, expect: has(/^Screen:/) } },
@@ -114,6 +118,8 @@ module.exports = { course: HACK, file: "hackers_cases.js",
     run: { actions: ["A"], wait: 1500 } },
   { name: "Hackers Week 3 Record and replay", editor: "micropython", block: P("w3_record_replay.md#1"),
     run: { actions: ["B"], wait: 1500 } },
+  { name: "Hackers Week 3 A light show: record lots of buttons", editor: "micropython", block: P("w3_record_replay.md#2"),
+    run: { actions: ["A", "B"], wait: 1500, expect: has(/^Screen:/) } },
 
   // The ir driver's three protocols: each code sent, its flashes fed back into ir.receive() (the simulator
   // has no infrared, so the test stands in for the receiver), and the same code must come out.

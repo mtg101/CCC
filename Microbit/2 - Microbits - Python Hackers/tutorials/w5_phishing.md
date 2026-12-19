@@ -21,7 +21,7 @@ Which of these are phishing, and how can you tell? (The companies are made up.)
 - **A strange web address:** `b1ockworld` has a number 1, not an L. Real companies use their own address.
 - **"Don't call":** they don't want you to check.
 
-**What to do:** don't click, and don't reply. Tell a grown-up. To check, go to the app or website yourself, or ring the person on the number you **already** have, not one in the message. And for number 3: a **family password** stops it (next).
+**What to do:** don't click, and don't reply. Tell a grown-up, even if you already clicked or replied: crooks count on you being too embarrassed to say, and the sooner a grown-up knows, the more they can fix. To check, go to the app or website yourself, or ring the person on the number you **already** have, not one in the message. And for number 3: a **family password** stops it (next).
 
 (Answers: 1, 2, 3 and 6 are phishing. 4 and 5 ask for nothing and don't hurry you, and 5 sends you to a number you already have: probably real, but check in the app if you're not sure.)
 
@@ -32,7 +32,7 @@ A password is a key you keep in your head. Remember the maths table from Week 4?
 - **Secret:** never tell anyone your password, not even a friend, except the grown-up who looks after you.
 - **A family password:** agree a secret word with your family, at home, out loud. If someone ever says "your mum sent me to pick you up", or a message says "it's Dad, I've lost my phone, send me…" (like phishing message 3), ask for the family password. A crook won't know it. (Computers can copy voices now, so a phone call that sounds like someone you know isn't proof.) Never type it into anything online, and never use it as a password.
 
-**Tonight:** ask your family to choose a family password with you.
+**Tonight:** ask your family to choose a family password with you. More scams to watch for, how to pick a good family password, and where to get help: [Staying safe](../staying_safe.md).
 
 ---
 

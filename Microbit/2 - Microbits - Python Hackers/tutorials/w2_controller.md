@@ -2,6 +2,8 @@
 ## Build a game controller
 The Python editor: https://python.microbit.org/
 
+**You need:** 4 [tall buttons](../BOM.md#3-buttons-and-a-knob), and [short wires and jumper wires](../BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
+
 ![The finished game controller: the screen, and four buttons across the middle gap, wired to pins 13, 14, 15 and 16, with short wires from their other sides to the minus line.](../diagrams/controller.png)
 
 Every games controller is just buttons, each wired to its own pin. Build one with four, like arrow keys.

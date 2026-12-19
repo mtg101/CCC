@@ -409,6 +409,7 @@ BREADBOARD_INSIDE = {
 # Python Hackers Week 2 (and 5): a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen lies over the
 # bottom half. Pins 19 (SCL) and 20 (SDA) need hammer headers tapped into the breakout first: no soldering, ever.
 OLED = {
+    "screen": ["Hello!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "The OLED screen",
     "breadboard": True,
     "breakout": True,
@@ -454,6 +455,7 @@ def _button(col, name):
 
 
 CONTROLLER = {
+    "screen": "sketch",     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "A game controller: the screen and four buttons",
     "breadboard": True,
     "breakout": True,
@@ -493,6 +495,7 @@ SENSOR_WARN = ("warn", "Read the labels on your sensor's pins: if the order's di
 # Python Hackers Weeks 4 and 6: the screen, plus one sensor standing up in row f from column 10, facing out over the
 # bottom half. Everything's powered from the top rails.
 DISTANCE_OLED = {
+    "screen": ["Distance: 42 cm"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "How far? The distance sensor and the screen",
     "breadboard": True,
     "breakout": True,
@@ -520,6 +523,7 @@ DISTANCE_OLED = {
 # row f from column 10. Its power comes from the screen's VCC line (a short wire from i25), and its GND from the
 # breakout's second 0V pin.
 DISTANCE_SCREEN = {
+    "screen": ["Distance: 42 cm"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "How far away? The distance sensor and the screen",
     "breadboard": True,
     "breakout": True,
@@ -544,6 +548,7 @@ DISTANCE_SCREEN = {
 }
 
 PIR_OLED = {
+    "screen": ["Movement!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "Motion: a PIR sensor and the screen",
     "breadboard": True,
     "breakout": True,
@@ -566,6 +571,7 @@ PIR_OLED = {
 }
 
 REED_OLED = {
+    "screen": ["Door: open"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "A door sensor: a reed switch and the screen",
     "breadboard": True,
     "breakout": True,
@@ -588,6 +594,7 @@ REED_OLED = {
 
 # The intruder alarm: the PIR and the reed switch together, with the screen.
 ALARM_OLED = {
+    "screen": ["INTRUDER!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "The intruder alarm: a PIR, a door sensor and the screen",
     "breadboard": True,
     "breakout": True,
@@ -615,6 +622,7 @@ ALARM_OLED = {
 }
 
 RFID_OLED = {
+    "screen": ["Card: 123456789"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "A swipe-card lock: a card reader and the screen",
     "breadboard": True,
     "breakout": True,
@@ -649,6 +657,7 @@ RFID_OLED = {
 # it reaches column 14): the PIR stands just past it, in f16 to f18, and the reed switch lies in row i of the top
 # half (i19 to i23), clear of both boards and the screen.
 DOOR_ALARM = {
+    "screen": ["Welcome, Ada!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "The alarmed door: a card reader, a PIR, a door sensor and the screen",
     "breadboard": True,
     "breakout": True,
@@ -682,6 +691,7 @@ DOOR_ALARM = {
 # Week 3, remote control hacking: the screen, an infrared receiver (Vishay TSOP38238, standing up, its dome facing
 # out), and an infrared LED wired like Week 1's single LED, on pin 0 (sending needs an analog pin).
 IR_OLED = {
+    "screen": ["0x00F7C03F"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "Remote control hacking: an infrared receiver, an infrared LED and the screen",
     "breakout_name_x": 460,       # pin 0's wire crosses the usual corner, so the board's name moves along
     "breadboard": True,
@@ -1157,8 +1167,15 @@ def svg_oled(out, circuit):
             out.append(f'<circle cx="{hx}" cy="{hy}" r="7" fill="#f2f2ef" stroke="#163a72"/>')
     sx, sy = x0 + 14, y0 + 64
     out.append(f'<rect x="{sx}" y="{sy}" width="{OLED_SIZE - 28}" height="{OLED_SIZE - 110}" fill="#0b0b0b"/>')
-    out.append(f'<text x="{sx + 14}" y="{sy + 34}" class="oled left">Hello!</text>')
-    out.append(f'<text x="{sx + 14}" y="{sy + 62}" class="oled left">score: 12</text>')
+    screen = circuit.get("screen", ["Hello!"])
+    if screen == "sketch":
+        # Week 2's Etch-a-Sketch: a line drawn with the controller's buttons.
+        pts = [(20, 110), (20, 40), (90, 40), (90, 80), (150, 80), (150, 30), (205, 30)]
+        path = " ".join(f"{sx + x},{sy + y}" for x, y in pts)
+        out.append(f'<polyline points="{path}" fill="none" stroke="#8fd3ff" stroke-width="5"/>')
+    else:
+        for i, line in enumerate(screen):
+            out.append(f'<text x="{sx + 14}" y="{sy + 34 + i * 28}" class="oled left">{line}</text>')
     for x, name in zip(xs, o["names"]):
         out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#c9a227"/>')
         out.append(f'<text x="{x}" y="{py + 30}" class="oledpin">{name}</text>')

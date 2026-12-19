@@ -13,6 +13,8 @@ The micro:bit's screen is 25 lights. Today you add a real screen, 128 dots acros
 **Coming up, at the end:** this week's big project, a game controller you build out of buttons, and an Etch-a-Sketch to draw with it. First, a warm up, to get you there.
 
 ### Start here: say hello
+
+**You need:** the [little screen](BOM.md#4-the-screen) (with [pins fitted](BOM.md#4-the-screen) on 19 and 20), and 4 [jumper wires](BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
 An assistant has already fitted pins 19 and 20 on your breakout: the screen needs those two.
 
 ![Wiring diagram: the micro:bit in the Kitronik breakout. 0V to j24 (the screen's GND), 3V to j25 (VCC), pin 19 to j26 (SCL) and pin 20 to j27 (SDA). The screen's pins are in f24 to f27, with the screen lying over the bottom half of the breadboard.](diagrams/oled.png)
@@ -33,6 +35,7 @@ oled.show()
 5. [Send it](#send-it-to-your-microbit). Hello! **The simulator can't show the screen:** it prints what would be on it instead (click **Show serial** under the simulator), so you can check your code there first.
 
 - `import oled` brings in the screen's driver. `oled.text("Hello!", 0, 0)` writes at **0** across and **0** down: the top left corner. `oled.show()` puts it on the screen: nothing appears until you show it.
+- **A screen shows whatever its code says.** You made yours say Hello!. Somebody else's code can make a screen say anything: "You've won a prize!", or "Your computer has a virus: ring this number now". A pop-up like that is just somebody's code, usually a crook's. Don't ring, don't click: close it, and tell a grown-up.
 - **Nothing on the screen?** Circuit or code? Leave the cable in and click **Show serial**. **No screen found** means the micro:bit can't hear the screen: check its four wires against its labels. Not that? Look for a red line in your code.
 
 ### Today
@@ -46,12 +49,12 @@ Each one opens in a new tab. Go in order: each one builds on the last.
 
 **This week's big project: a game controller, and an Etch-a-Sketch**
 
-Every games controller is just buttons, each wired to its own pin. Build one with four, like arrow keys, then use it to draw on your screen, like the toy with two knobs.
+Every games controller is just buttons, each wired to its own pin. Build one with four, like arrow keys, then use it to draw on your screen, like an Etch-a-Sketch: a hugely popular drawing toy from long before phones, where two knobs draw one long line, and you shake it to wipe it clean.
 
 ![The Etch-a-Sketch on the screen: a line the pen has drawn as the buttons moved it, and the pen at its end.](ideas/screen_etch.png)
 
 3. **[Build a game controller](tutorials/w2_controller.md):** four buttons, step by step, and a test that checks every one.
-4. **[An Etch-a-Sketch](tutorials/w2_etch_a_sketch.md):** the buttons draw on the screen. Then tilt to draw.
+4. **[An Etch-a-Sketch](tutorials/w2_etch_a_sketch.md):** the buttons draw on the screen. Shake to erase, like the real one, then tilt to draw.
    - **Talk about:** on the screen, **y** goes **down**, not up like in maths. Why might screens count from the top?
 
 ### More

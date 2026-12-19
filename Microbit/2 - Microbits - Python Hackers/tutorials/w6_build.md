@@ -9,21 +9,23 @@ Start from [the starter](../drivers/hackers.hex) (**Open...**, `hackers.hex`, **
 **Make each part its own function**, like `who()` and `add_to_log()`. Then the main code reads like your plan. When it's done, run your test table, every row.
 
 ### The parts, and their pins
+Each part's name links to where to buy one, to build it at home.
+
 | Part | Pins | Wiring diagram | Code |
 |---|---|---|---|
-| LEDs (traffic lights) | 0, 1, 2 | [Week 1](../diagrams/traffic_lights.png) | none |
-| A button | 8 | [Week 1](../diagrams/crossing.png) | none |
-| Knob | 1 | [Week 1](../diagrams/rgb_knob.png) | none |
-| RGB LED | 13, 14, 15 | [Week 1](../diagrams/rgb_knob.png) | none |
-| Screen | 19 and 20 | [Week 2](../diagrams/oled.png) (or from the + and − lines: [Week 3](../diagrams/ir_oled.png)) | `import oled` |
-| Controller (4 buttons) | 13, 14, 15, 16 | [Week 2](../diagrams/controller.png) | none |
-| Distance sensor | 1 (TRIG) and 2 (ECHO) | [Week 4's tripwire](../diagrams/distance_oled.png) | Week 2's `distance()` |
-| PIR (motion) | 8 | [Week 4](../diagrams/door_alarm.png) (without the card reader: [this one](../diagrams/alarm_oled.png); on its own: [this one](../diagrams/pir_oled.png)) | none |
-| Reed switch (door) | 12 | [Week 4](../diagrams/door_alarm.png) (without the card reader: [this one](../diagrams/alarm_oled.png); on its own: [this one](../diagrams/reed_oled.png)) | none |
-| Card reader | 13, 14, 15, 16 | [Week 4](../diagrams/rfid_oled.png) | `import cards` |
-| Infrared receiver | 8 | [Week 3](../diagrams/ir_oled.png) | `import ir` |
-| Infrared LED | 0 | [Week 3](../diagrams/ir_oled.png) | `import ir` |
-| Light strip (a flashing alarm light) | 0 | [this diagram](../diagrams/strip_distance.png) | `import neopixel` |
+| [LEDs](../BOM.md#2-lights-and-resistors) (traffic lights) | 0, 1, 2 | [Week 1](../diagrams/traffic_lights.png) | none |
+| A [button](../BOM.md#3-buttons-and-a-knob) | 8 | [Week 1](../diagrams/crossing.png) | none |
+| [Knob](../BOM.md#3-buttons-and-a-knob) | 1 | [Week 1](../diagrams/rgb_knob.png) | none |
+| [RGB LED](../BOM.md#2-lights-and-resistors) | 13, 14, 15 | [Week 1](../diagrams/rgb_knob.png) | none |
+| [Screen](../BOM.md#4-the-screen) | 19 and 20 | [Week 2](../diagrams/oled.png) (or from the + and − lines: [Week 3](../diagrams/ir_oled.png)) | `import oled` |
+| Controller (4 [buttons](../BOM.md#3-buttons-and-a-knob)) | 13, 14, 15, 16 | [Week 2](../diagrams/controller.png) | none |
+| [Distance sensor](../BOM.md#5-sensors) | 1 (TRIG) and 2 (ECHO) | [Week 4's tripwire](../diagrams/distance_oled.png) | Week 2's `distance()` |
+| [PIR](../BOM.md#5-sensors) (motion) | 8 | [Week 4](../diagrams/door_alarm.png) (without the card reader: [this one](../diagrams/alarm_oled.png); on its own: [this one](../diagrams/pir_oled.png)) | none |
+| [Reed switch](../BOM.md#5-sensors) (door) | 12 | [Week 4](../diagrams/door_alarm.png) (without the card reader: [this one](../diagrams/alarm_oled.png); on its own: [this one](../diagrams/reed_oled.png)) | none |
+| [Card reader](../BOM.md#6-the-card-reader) | 13, 14, 15, 16 | [Week 4](../diagrams/rfid_oled.png) | `import cards` |
+| [Infrared receiver](../BOM.md#7-infrared) | 8 | [Week 3](../diagrams/ir_oled.png) | `import ir` |
+| [Infrared LED](../BOM.md#7-infrared) | 0 | [Week 3](../diagrams/ir_oled.png) | `import ir` |
+| [Light strip](../KIT.md#from-blocks-to-pythons-kit) (a flashing alarm light) | 0 | [this diagram](../diagrams/strip_distance.png) | `import neopixel` |
 
 **Two parts on the same pin?** Move one:
 - The **card reader** can't move: its driver always uses pins 13 to 16. Move the other part. (So the card reader and the controller can't both be in one vault: pick one, or use **A** and **B** for a PIN.)

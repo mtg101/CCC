@@ -117,6 +117,27 @@ class Pic:
                 self.add(f'<circle cx="{x - 12 + c * 12}" cy="{y + 32 + r * 16}" r="4" fill="#aaa"/>')
         self._names(x, y + 124, name, sub)
 
+    def light_strip(self, x, y, name="the light strip", sub=None, lit=True, n=9):
+        """A USB light strip, centred on x, its top at y: the strip, its little infrared receiver box, and the USB plug."""
+        colours = ["#ff3b3b", "#ffd43b", "#51cf66", "#4dabf7", "#cc5de8"]
+        w = n * 26
+        self.add(f'<rect x="{x - w / 2}" y="{y + 20}" width="{w}" height="26" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/>')
+        for i in range(n):
+            cx = x - w / 2 + 13 + i * 26
+            if lit:
+                c = colours[i % len(colours)]
+                self.add(f'<circle cx="{cx}" cy="{y + 33}" r="11" fill="{c}" opacity="0.35"/>')
+                self.add(f'<circle cx="{cx}" cy="{y + 33}" r="6" fill="{c}"/>')
+            else:
+                self.add(f'<circle cx="{cx}" cy="{y + 33}" r="6" fill="#ced4da"/>')
+        bx = x - w / 2 - 44
+        self.add(f'<path d="M{bx + 30},{y + 33} L{x - w / 2},{y + 33}" stroke="#333" stroke-width="3"/>')
+        self.add(f'<rect x="{bx}" y="{y + 18}" width="30" height="30" rx="5" fill="#333"/>')
+        self.add(f'<circle cx="{bx}" cy="{y + 33}" r="6" fill="#555"/>')
+        self.add(f'<path d="M{bx + 15},{y + 48} Q{bx + 15},{y + 80} {bx - 10},{y + 84}" stroke="#333" stroke-width="3" fill="none"/>')
+        self.add(f'<rect x="{bx - 28}" y="{y + 78}" width="20" height="12" rx="2" fill="#868e96"/>')
+        self._names(x - 22, y + 112, name, sub)
+
     def door(self, x, y, name="door", sub=None, open_=False):
         self.add(f'<rect x="{x - 40}" y="{y}" width="80" height="110" fill="#e9ecef" stroke="#555" stroke-width="3"/>')
         if open_:
@@ -247,15 +268,15 @@ def echo():
 def record_replay():
     p = Pic("Record and replay: the remote has no secret", 560)
     p.text(80, 100, "1. Record", "big", text_anchor="start")
-    p.remote(160, 130, "the remote", "you press a button")
+    p.remote(160, 130, "the light strip's remote", "you press ON")
     p.arrow(200, 170, 450, 170, RED, wave=True)
-    p.bubble(325, 145, "0x00FF30CF", RED)
+    p.bubble(325, 145, "0x00F7C03F", RED)
     p.microbit(520, 130, "your micro:bit", "the receiver hears it,\nand remembers it")
     p.text(80, 330, "2. Replay", "big", text_anchor="start")
-    p.microbit(300, 360, "your micro:bit", "its infrared LED\nplays it back")
-    p.arrow(365, 400, 650, 400, RED, wave=True)
-    p.bubble(507, 375, "0x00FF30CF", RED)
-    p.microbit(720, 360, "the next pair's micro:bit", "it can't tell the copy\nfrom the real remote")
+    p.microbit(240, 360, "your micro:bit", "its infrared LED\nplays it back")
+    p.arrow(305, 400, 560, 400, RED, wave=True)
+    p.bubble(432, 375, "0x00F7C03F", RED)
+    p.light_strip(780, 370, "your light strip", "it switches on: it can't tell\nthe copy from the real remote")
     return p
 
 
@@ -545,10 +566,10 @@ def screen(p, x, y, lines=(), w=320, h=170, title=None, sub=None, draw=None):
 
 def screen_button():
     p = Pic("The remote controls your micro:bit", 400)
-    p.remote(140, 110, "the remote", "you press a button")
+    p.remote(140, 110, "the light strip's remote", "you press ON")
     p.arrow(190, 160, 300, 160, RED, wave=True)
-    screen(p, 500, 110, ["Button 48"], w=300, h=90)
-    p.microbit(830, 105, "your micro:bit", "button 48: a happy face", face=[".....", ".#.#.", ".....", "#...#", ".###."])
+    screen(p, 500, 110, ["Button 192"], w=300, h=90)
+    p.microbit(830, 105, "your micro:bit", "button 192: a happy face", face=[".....", ".#.#.", ".....", "#...#", ".###."])
     p.notes(370, ["Each button has its own number. Your code decides what each one does: nobody built the remote for this."])
     return p
 

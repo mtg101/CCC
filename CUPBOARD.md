@@ -36,7 +36,7 @@ Raspberry Pi computers, each with its own screen, keyboard and mouse, running so
 A few (found 19 December 2026: still to count). The school's laptops charge in their trolley, which can't come to the tables, so these keep a laptop that runs low going until the student has saved their work.
 
 ## Webcams: a box
-Not much use to the micro:bit courses.
+One shows the lock-picking demo close up on the big TV, in [Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/KIT.md)' Week 4. Still to check: which ones focus close up (autofocus).
 
 ## Headphones and microphones
 Cheap ones. Still to check: how many, and how they plug in (a headphone jack or USB). (Wired headphones can also be borrowed from the classroom: below.)

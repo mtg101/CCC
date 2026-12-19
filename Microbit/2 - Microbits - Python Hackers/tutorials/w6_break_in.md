@@ -9,7 +9,7 @@ Remember the rules on the [week's page](../week_6.md#the-rules-read-these-first)
 - **Watching:** can you see the code being typed? Does it make a different sound for right and wrong?
 - **Radio:** can you hear its messages, and replay them? What group is it in? (Week 5's spy.)
 - **Sensors:** can you get past the alarm slowly, or from the side? Fool the reed switch with a magnet of your own?
-- **People:** will the owners tell you something useful if you ask nicely? Real attackers try this first. (This is how phishing works.)
+- **People:** will the owners tell you something useful if you ask nicely? Real attackers try this first. (This is how phishing works, and [talking your way in](w4_fool_the_sensors.md#or-just-ask-social-engineering).) Only on the vault's owners, in the game: never on anyone else.
 
 Every way in you find (or nearly find) goes on a **vulnerability report**, one for each hole:
 

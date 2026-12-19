@@ -12,7 +12,7 @@ Last week you hacked remote controls. Now you're **white-hat hackers** for real:
 
 **The one rule of lock picking, and of hacking:** only ever pick a lock you own, or one the owner has said you can. Computers are the same: only ever try to break into your own, or one you've been asked to test. Breaking into anyone else's is a crime, even "just to see".
 
-**Coming up, at the end:** this week's big project, a door that only opens for the right card, keeps a log of everyone who swipes, and has a burglar alarm. Then you try to fool it. First, a warm up, to get you there.
+**Coming up, at the end:** this week's big project, a door that only opens for the right card, keeps a log of everyone who swipes, and has a burglar alarm. Then you try to fool it. First, a warm up, to get you there, and a real lock picked on the big TV.
 
 ### Start here: a safe
 ![The safe in the simulator: A, B, B, A pressed, each letter shown in turn, then a tick: it's open.](images/week_4/safe.gif)
@@ -63,10 +63,13 @@ Each one opens in a new tab. Go in order: each one builds on the last.
 **Warm up:**
 1. **[Crack your partner's safe](tutorials/w4_crack_the_safe.md):** your pair has two micro:bits, so each of you makes a safe, then you swap, and count your tries. Brute force, and how long a password needs to be.
    - **Talk about:** your safe has 16 codes; a phone PIN has 10,000. Why does three random words beat `P4ssw0rd`?
-   - **Then watch:** once most pairs have cracked a safe, your teacher shows the class a see-through lock. Read along: **[how a real lock is picked](tutorials/w4_lock_picking.md)**.
-   - **Talk about:** the lock gives its secret away one pin at a time. Why is that much easier to crack than guessing the whole key?
 2. **[What's my card's number?](tutorials/w4_card_number.md)** Wire up a card reader, and read your card and key fob.
    - **Talk about:** a card only says its number, the same every time. Where else do you tap a card? What would a crook need to copy one?
+
+**Watch, all together: a real lock picked**
+
+3. **[How a real lock is picked](tutorials/w4_lock_picking.md):** when the teacher calls everyone, stop where you are (hands off the breadboard) and watch the big TV: a camera shows a see-through lock, close up, while your teacher picks it. Read along on the page.
+   - **Talk about:** the lock gives its secret away one pin at a time. Why is that much easier to crack than guessing the whole key? And which of your safes did the same?
 
 **This week's big project: a door with an alarm**
 
@@ -74,12 +77,13 @@ A door that only opens for the cards on its list, and keeps a log of every swipe
 
 ![Wiring diagram of the alarmed door, the big project's whole circuit: the card reader standing up in f3 to f10, the PIR in f16 to f18 on pin 8, the reed switch lying along row i on pin 12, and the screen on pins 19 and 20, all powered from the top plus and minus lines.](diagrams/door_alarm.png)
 
-3. **[A door with an audit trail](tutorials/w4_audit_trail.md):** only the cards on the list get in, and a log of every swipe.
+4. **[A door with an audit trail](tutorials/w4_audit_trail.md):** only the cards on the list get in, and a log of every swipe.
    - **Talk about:** your log keeps the cards that **didn't** get in, too. Why?
-4. **[Add a burglar alarm, and test it](tutorials/w4_burglar_alarm.md):** a motion sensor and a door sensor, step by step, then a test table, then one of you is the burglar.
+5. **[Add a burglar alarm, and test it](tutorials/w4_burglar_alarm.md):** a motion sensor and a door sensor, step by step, then a test table, then one of you is the burglar.
    - **Talk about: [why keep a log?](tutorials/w4_why_keep_a_log.md)** A burglar or the cat, a fire register, a lost card, wiping the evidence, and who should be allowed to read it.
-5. **[Fool the sensors](tutorials/w4_fool_the_sensors.md):** try the tricks on your own alarm.
-   - **Talk about:** every sensor sees just one thing. Why do real alarms use two different ones? And how do websites get fooled the same way?
+6. **[Fool the sensors](tutorials/w4_fool_the_sensors.md):** try the tricks on your own alarm. Then how real doors get opened from the outside: a badly placed **REX** sensor (**R**equest to **EX**it: a motion sensor like your PIR, above the inside of a door, that unlocks it when someone walks up to leave), or just asking.
+   - **Talk about:** every sensor sees just one thing. Why do real alarms use two different ones? [Where should a REX sensor go](tutorials/w4_fool_the_sensors.md#the-door-that-opens-itself-a-rex-sensor), so a balloon through the gap can't open the door?
+   - **Talk about:** [why fool a sensor at all, when you can ask](tutorials/w4_fool_the_sensors.md#or-just-ask-social-engineering)? Someone at the door says they've forgotten their card: what do you do? And a stranger at the school gate who says "your mum sent me"?
 
 ### More
 - **[Change it, and challenges: better locks, better alarms](tutorials/w4_challenges.md):** lock them out, a leaky safe, time to leave, two-factor, a tripwire, a robot burglar, and more.

@@ -2,6 +2,8 @@
 ## Add a burglar alarm, and test it
 Keep the card reader in, and add two sensors. The Python editor: https://python.microbit.org/
 
+**You need:** a [PIR motion sensor, a reed switch and a magnet](../BOM.md#5-sensors), and [jumper wires](../BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
+
 ![The finished alarmed door: the card reader and the screen, the PIR motion sensor in f16 to f18 on pin 8, and the reed switch lying along row i on pin 12.](../diagrams/door_alarm.png)
 
 A **PIR** (passive infrared) sensor sees the warmth of a moving body: it's the thing in the corner of a room that turns the lights on, or sets off the alarm. A **reed switch** is two thin metal strips in a glass tube: bring a magnet close and they snap together, like a button pressed by a magnet. Real burglar alarms have one on every door and window, with the magnet on the door.
