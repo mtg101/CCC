@@ -2,7 +2,7 @@
 ## Challenges: more Python
 Six programs to make on your own, in https://python.microbit.org/. They get harder as you go down. Each starts from a few lines: the rest is up to you. Start each as a new program with `from microbit import *` at the top. Programs that react to buttons need the "keep checking" loop from [What's different from MakeCode](w5_whats_different.md). The [cheat sheet](../cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the editor's **Reference** tab have the names.
 
-![Challenge 6, a story where you choose: the micro:bit tells the story, and A or B picks what happens at every turn, to treasure or a dragon.](../ideas/choose_story.png)
+![Challenge 6 adds to your talking adventure: the micro:bit tells the story, and A or B picks what happens at every turn, to treasure or a dragon.](../ideas/choose_story.png)
 
 1. **A talking thermometer:** press A, and it says the temperature out loud. Speech needs words, so turn the number into words with `str()`:
 
@@ -38,23 +38,18 @@ Six programs to make on your own, in https://python.microbit.org/. They get hard
 
    `return` hands an answer back: `how_many(100)` gives 11 (and the loudest, 255, gives 28). Light that many lights in green, the rest off, in a `while True:`. Sing, clap and whisper at it. (Setting up the strip, and keeping its colour numbers at 40 or less: [the light strip, in Python](w5_light_strip.md).)
 
-6. **A talking story where you choose:** the micro:bit tells a story, and at each turn says "Press A to open the door, or B to run away". Make at least three choices before the end. Can your neighbour reach the treasure? This function waits for a button, and hands back which one: use it at every choice. (Put `import speech` at the top.)
+6. **A bag of things, for your adventure:** in your [talking adventure](w5_story.md), keep a **list** of what you're carrying. Start with `items = []` (an empty list), `items.append("sword")` when you find one, and at the dragon, `if "sword" in items:` lets you fight it. Try the idea on its own first (put `import speech` at the top):
 
    ```python
-   def choose():
-       while True:
-           if button_a.was_pressed():
-               return "A"
-           if button_b.was_pressed():
-               return "B"
-           sleep(50)
-
-   speech.say("You find a door. Press A to open it, or B to run away.")
-   if choose() == "A":
-       speech.say("It creaks open...")
-   else:
-       speech.say("You run into a forest...")
+   items = []
+   items.append("torch")
+   items.append("sword")
+   if "sword" in items:
+       speech.say("You wave your sword, and the dragon flies away!")
+   speech.say("You are carrying " + str(len(items)) + " things.")
    ```
+
+   Then put it in your story: where do you find the sword? What else could you carry?
 
 ---
 

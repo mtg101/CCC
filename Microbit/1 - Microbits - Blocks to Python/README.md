@@ -9,9 +9,9 @@ A 6-week course on the **BBC micro:bit**: BBC as in the British Broadcasting Cor
 |---|---|---|---|
 | 1 | [**Hello micro:bit**](https://mtg101.github.io/CCC/mb-btp-1) ([Markdown](week_1.md)) | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
 | 2 | [**Radio and Clips**](https://mtg101.github.io/CCC/mb-btp-2) ([Markdown](week_2.md)) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip | **Pairs** |
-| 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | What a typed language is. Flip Week 1's dice to Python, read it line by line against the blocks, then type your first program | On your own |
-| 4 | [**Why Type? Blocks vs Python**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace | **Pairs** |
-| 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk, a loop instead of events, finding bugs with `print`, the light strip with your own function | On your own |
+| 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | What a typed language is. Flip Week 1's dice to Python, read it line by line against the blocks, type your first program, then a pet to look after: your first big program | On your own |
+| 4 | [**Why Type? Blocks vs Python**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace, then Copy me, a memory game | **Pairs** |
+| 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk, a loop instead of events, finding bugs with `print`, the light strip with your own function, then a talking adventure where you choose | On your own |
 | 6 | [**Radio Treasure Hunt**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | Hide a beacon, and find the other pair's with a detector you write in Python: measure the radio signal around our rooms, tune your detector's levels to match, then hunt | **Pairs** |
 
 Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
@@ -23,7 +23,7 @@ Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (th
 - **Assistant's guide** (how each class runs, helping in class, downloading, before the course, a card for each week): [assistant_guide.md](assistant_guide.md)
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
-- Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £96 for a class of 12, bought December 2026** (plus a micro:bit each; what we bought: [PURCHASES.md](PURCHASES.md)), plus about £4 of fruit each time it runs
+- Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £98 for a class of 12, bought December 2026** (plus a micro:bit each; what we bought: [PURCHASES.md](PURCHASES.md)), plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 2 and 5, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/) (the light strip and the fruit piano), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
 - Pictures: each handout has one of what the week makes, and each tutorial starts with one, then its step pictures. Simulator pictures, editor screenshots and GIFs are in [images/](images/), made by [../tools/screenshots/](../tools/screenshots/make_screenshots.js) from the real editors; idea pictures (radio groups, what conducts, reading code, the treasure hunt, a rubber duck) are in [ideas/](ideas/), drawn by [../tools/draw_ideas.py](../tools/draw_ideas.py)
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)

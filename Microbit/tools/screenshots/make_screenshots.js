@@ -105,7 +105,8 @@ class MakeCode {
   simFrames() { return this.page.frames().filter((f) => f.url().includes("---simulator")); }
 
   async press(button = "A", board = 0) {
-    const b = this.simFrames()[board].locator(".sim-button-outer").nth({ A: 0, B: 1, AB: 2 }[button]);
+    // By name, not by place: a program that uses the logo gets a "logo touch" button first (December 2026).
+    const b = this.simFrames()[board].locator(`g[aria-label="${{ A: "A", B: "B", AB: "A+B" }[button]}"] .sim-button-outer`).first();
     await b.dispatchEvent("pointerdown");
     await sleep(150);
     await b.dispatchEvent("pointerup");
@@ -866,6 +867,15 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 };
 
 // A MakeCode program, running in the simulator: then act(mc) (press a button...), and crop to the micro:bit(s).
+// A program from a finished code page (made from the tested cases: see code_tests/finished.js), by its heading.
+function finishedCode(week, heading) {
+  const md = require("fs").readFileSync(require("path").join(__dirname, "..", "..", BTP, "tutorials", `w${week}_finished_code.md`), "utf8").replace(/\r/g, "");
+  const at = md.indexOf(`### ${heading}`);
+  if (at < 0) throw new Error(`no "${heading}" on Week ${week}'s finished code page`);
+  const start = md.indexOf("```python\n", at) + "```python\n".length;
+  return md.slice(start, md.indexOf("\n```", start)) + "\n";
+}
+
 function simShot(name, file, code, act, opts = {}) {
   const prepare = async (mc) => {
     mc.withParts = !!opts.withParts;
@@ -944,6 +954,18 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.A, on_button_pressed_a)
 `, async (mc) => { await sleep(5500); await mc.press("A", 0); await sleep(1500); }, { gif: 7000 }),
   simShot("btp3-pet", "images/week_3/pet.png", SIM.pet, async (mc) => { await mc.press("A"); await sleep(900); }),
+  // Week 3's pet project: "meh", then A feeds it and B plays with it, until it's happy.
+  simShot("btp3-pet-project", "images/week_3/pet_project.gif", finishedCode(3, "A pet to look after"), async (mc) => {
+    // Twice each: the simulator's already been running a few seconds, so food and fun may have dropped to 2.
+    await sleep(1200);
+    for (const b of ["A", "A", "B", "B"]) { await mc.press(b, 0); await sleep(1100); }
+    await sleep(1500);
+  }, { gif: 7000 }),
+  // Week 4's Copy me, starting from a known list (left, right) so the picture shows two arrows: copied with A, B, then a tick.
+  simShot("btp4-copy-me", "images/week_4/copy_me.gif",
+    finishedCode(4, "Copy me").replace("sequence = [randint(0, 1)]", "sequence = [0, 1]").replace(/^show_sequence\(\)$/m, "basic.pause(2500)\nshow_sequence()"), async (mc) => {
+      await sleep(4000); await mc.press("A", 0); await sleep(700); await mc.press("B", 0); await sleep(2500);
+    }, { gif: 8000 }),
   simShot("btp3-rocket", "images/week_3/rocket.png", SIM.rocket, () => sleep(800)),
   simShot("btp4-list", "images/week_4/list.gif", SIM.list, () => sleep(3500), { gif: 3500 }),
   simShot("btp4-loop", "images/week_4/loop.gif", SIM.loop, async (mc) => {

@@ -33,7 +33,7 @@ Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bou
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [Jumper wires, 10 cm, mixed pack](https://www.amazon.co.uk/dp/B0BRMHXMPX) (male/male, male/female, female/female) | Weeks 2 and 5: 3 pushed into each strip's plug, for the crocodile clips to grip. The rest are spares for the club | 1 pack | £9.99 |
+| [Jumper wires, 10 cm, mixed pack](https://www.amazon.co.uk/dp/B0BRMHXMPX) (male/male, male/female, female/female) | Weeks 2 and 5: 3 pushed into each strip's plug, for the crocodile clips to grip (replaced by the JST leads, 18 December 2026: now spares, and for Python Hackers' breadboards) | 1 pack | £9.99 |
 
 **[DFRobot](https://www.dfrobot.com/): £24.93 for the club** (£26.94 paid in all, with £14.88 postage)
 
@@ -45,7 +45,7 @@ Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bou
 Kuro bought a sixth pack for himself in the same order (£2.01): it isn't counted here, and the club's share carries all the postage. They were out of stock at The Pi Hut, so ordering from DFRobot directly cost more in postage than the clips.
 
 ## Extras for the light strips
-Bought in December 2026, after the strips arrived: not in the course's main steps yet, so not in the total above or on the BOM. To try (see [PLAN](../../PLAN.md)).
+Bought in December 2026, after the strips arrived, so not in the total above. The JST leads were tried with a strip on 18 December 2026 and work (their wires stripped first): they're now on the BOM, in place of the jumper wires in the converters. The USB cables aren't needed for the strips: the micro:bit's 3V shows every colour when the crocodile clips are on firmly.
 
 | Shop | What | For | How many | Cost |
 |---|---|---|---|---|

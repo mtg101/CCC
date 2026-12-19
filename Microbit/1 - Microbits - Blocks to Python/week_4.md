@@ -25,24 +25,31 @@ Type it in a **New Project** in Python. Which word shows? Every thing in a list 
 ![The simulator's micro:bit scrolling the word "No": answers[1] is the second thing in the list, because the numbers start at 0.](images/week_4/list.gif)
 
 ### Today
-Each one opens in a new tab.
+Each one opens in a new tab. Go in order.
+
+**Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): build it in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
+
+**Warm up:**
 1. **[A magic 8-ball, two ways](tutorials/w4_magic_8ball.md):** one of you in Blocks, one in Python. Which is quicker with 20 answers?
 2. **[Two races](tutorials/w4_two_races.md):** make everything twice as fast, and the 7 times table. **Swap** who does Blocks and who does Python.
 3. **[Loops and lists](tutorials/w4_loops_and_lists.md):** where Python really wins. Both of you in Python now: one types, one checks, then swap.
+   - Then the official **[Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/)**: random phrases for a poem or a story. Find its lists.
 4. **[Find the bugs, with the debugger](tutorials/w4_debugger.md):** watch your code run one line at a time, and catch two bugs that get no red squiggle.
+
+**This week's big project:**
+
+5. **[Copy me: a memory game](tutorials/w4_copy_me.md):** a list that grows, and a loop that shows it: this week's ideas in one real game. Then flip it to Blocks: which would you rather build?
 
 ### Talk about it
 Which was quicker, and which was easier? When would you still use Blocks? (There are good answers! Blocks are great for starting out, and for seeing the shape of a program.) When would you rather type?
 
 ### More
 - **[Read the code](tutorials/w4_read_the_code.md):** five short programs. What will each one show? Work it out before you type it.
+- The official **[Magic 8-ball](https://microbit.org/projects/make-it-code-it/magic-8ball/)**: how is it different from yours?
+- The official **[Activity picker](https://microbit.org/projects/make-it-code-it/activity-picker/)**: the micro:bit decides what to do.
 - **[More jobs, two ways](tutorials/w4_more_jobs.md):** a waving stick person, a combo score, renaming a variable (Blocks might win!), and sparkles.
+- The official **[Times tables tester](https://microbit.org/projects/make-it-code-it/times-tables-tester/)**: test your times tables.
 - **[Challenges: lists and loops](tutorials/w4_challenges.md):** an excuse machine, a tune with rhythm, an edge runner, and more.
-- **Official micro:bit projects** (from the Micro:bit Educational Foundation): build each one in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
-  - [Magic 8-ball](https://microbit.org/projects/make-it-code-it/magic-8ball/): the official one: how is it different from yours?
-  - [Activity picker](https://microbit.org/projects/make-it-code-it/activity-picker/): the micro:bit decides what to do.
-  - [Times tables tester](https://microbit.org/projects/make-it-code-it/times-tables-tester/): test your times tables.
-  - [Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/): random phrases for a poem or a story.
 
 ### Download it to your micro:bit
 Try it in the simulator first. Then plug your micro:bit in with the USB cable and click **Download**.

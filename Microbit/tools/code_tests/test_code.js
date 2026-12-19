@@ -154,8 +154,9 @@ async function micropythonCase(py, c, code) {
       } catch (e) {
         await editor.page.screenshot({ path: path.join(__dirname, "_failed.png") }).catch(() => {});
         console.log(`       (try ${attempt}: ${e.message.split("\n")[0]})`);
-        // The editors are websites: one slow load shouldn't fail the test. Two tries, on a fresh page.
-        if (attempt >= 2) return { problems: [`the editor didn't respond: ${e.message.split("\n")[0]}`], notes: [] };
+        // The editors are websites: one slow load shouldn't fail the test. Three tries, each on a fresh page
+        // (MakeCode's simulator sometimes sticks on "Starting the simulator" until the page is new).
+        if (attempt >= 3) return { problems: [`the editor didn't respond: ${e.message.split("\n")[0]}`], notes: [] };
         await editor.page.context().close().catch(() => {});
         const page = await newPage(browser);
         editor.page = page;

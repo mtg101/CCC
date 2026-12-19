@@ -23,4 +23,4 @@ When you get a squiggle: read it, look at that line (and the one above it), and 
 
 ---
 
-Done? Go back to the tab with [Week 3's page](../week_3.md) for the next one: [guess the Python](w3_guess_the_python.md).
+Done? Go back to the tab with [Week 3's page](../week_3.md) for the next one: variables, with the official [Counter](https://microbit.org/projects/make-it-code-it/counter/), then [a hungry pet](w3_hungry_pet.md).

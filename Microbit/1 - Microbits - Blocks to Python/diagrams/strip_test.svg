@@ -22,7 +22,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .end { text-anchor: end; }
 </style>
 <rect width="900" height="1244" fill="#fff"/>
-<text x="450.0" y="40" class="title">Testing a strip: the converter and jumper wires</text>
+<text x="450.0" y="40" class="title">Testing a strip: the JST lead</text>
 <rect x="220.0" y="70" width="460" height="300" rx="14" fill="#1b1b1b"/>
 <polygon points="220.0,84 234.0,70 290.0,70 220.0,140" fill="#2bb5a0"/>
 <polygon points="300.0,70 340.0,70 300.0,110" fill="#2bb5a0"/>
@@ -133,27 +133,22 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="260" y="876" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
 <path d="M304,900 C360,900 420,900 476,900" fill="none" stroke="#333" stroke-width="12" stroke-linecap="round"/>
 <rect x="474" y="884" width="36" height="32" rx="4" fill="#444" stroke="#222"/>
-<text x="282" y="952" class="tiny2">Grove plug</text>
-<text x="420.0" text-anchor="middle" y="854" class="tiny2">converter</text>
-<text x="420.0" text-anchor="middle" y="874" class="tiny2">(came with the strip)</text>
-<text x="210" y="750" class="tiny2">male-to-male</text>
-<text x="210" y="770" class="tiny2">jumper wires,</text>
-<text x="210" y="790" class="tiny2">pushed into</text>
-<text x="210" y="810" class="tiny2">the Grove plug</text>
+<text x="282" y="952" class="tiny2">JST plug</text>
+<text x="420.0" text-anchor="middle" y="854" class="tiny2">the strip’s own plug</text>
+<text x="210" y="750" class="tiny2">a 3-pin JST lead,</text>
+<text x="210" y="770" class="tiny2">its wires' ends</text>
+<text x="210" y="790" class="tiny2">stripped bare</text>
 <path d="M268,876 C268,730 266.0,744 266.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M268,876 C268,730 266.0,744 266.0,614" fill="none" stroke="#f2c600" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="259.0" y="580" width="14" height="34" rx="2" fill="#222"/>
-<rect x="263.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
+<path d="M268,876 C268,730 266.0,744 266.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="263.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="282.0" y="604" class="tiny2 left">data</text>
 <path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
 <path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="535.0" y="580" width="14" height="34" rx="2" fill="#222"/>
-<rect x="539.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
+<rect x="539.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="558.0" y="604" class="tiny2 left">power</text>
 <path d="M296,876 C296,730 634.0,744 634.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M296,876 C296,730 634.0,744 634.0,614" fill="none" stroke="#222222" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="627.0" y="580" width="14" height="34" rx="2" fill="#222"/>
-<rect x="631.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
+<path d="M296,876 C296,730 634.0,744 634.0,614" fill="none" stroke="#f4f4f4" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="631.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="650.0" y="604" class="tiny2 left">GND</text>
 <circle cx="550" cy="922" r="20" fill="#d93030" opacity="0.25"/>
 <rect x="538" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
@@ -198,19 +193,19 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <path d="M625.0,536 L627.0,576 L634.0,582 L641.0,576 L643.0,536 Z" fill="#222222" stroke="#222" stroke-width="2"/>
 <line x1="634.0" y1="580" x2="634.0" y2="540" stroke="#222" stroke-width="1.5"/>
 <text x="72" y="1040" class="head left">Putting it together</text>
-<text x="122" y="1060" class="note left">1. Plug the converter into the strip's input end (the arrows on the strip point away from it).</text>
-<text x="122" y="1080" class="note left">2. Push a male-to-male jumper wire into the holes of the converter's Grove plug that have wires.</text>
+<text x="122" y="1060" class="note left">1. Plug the JST lead onto the strip's input plug (the arrows on the strip point away from it).</text>
+<text x="122" y="1080" class="note left">2. The lead's wire ends are stripped bare, ready for the clips.</text>
 <line x1="72" y1="1101" x2="106" y2="1101" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1101" x2="106" y2="1101" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1106" class="note left">3. Pin 0 to the jumper in the yellow wire's hole (data).</text>
+<text x="122" y="1106" class="note left">3. Pin 0 to the green wire (data).</text>
 <line x1="72" y1="1127" x2="106" y2="1127" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1127" x2="106" y2="1127" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1132" class="note left">4. 3V to the jumper in the red wire's hole (power).</text>
+<text x="122" y="1132" class="note left">4. 3V to the red wire (power).</text>
 <line x1="72" y1="1153" x2="106" y2="1153" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1153" x2="106" y2="1153" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1158" class="note left">5. GND to the jumper in the black wire's hole. The white wire's hole stays empty.</text>
+<text x="122" y="1158" class="note left">5. GND to the white wire.</text>
 <polygon points="89,1164 106,1188 72,1188" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
 <text x="89" y="1185" class="tiny">!</text>
-<text x="122" y="1184" class="note left warn">Check the converter's colours first: yellow data, red power, black GND, white not used.</text>
+<text x="122" y="1184" class="note left warn">Go by the strip's labels if your lead's colours differ. Clip on firmly.</text>
 <text x="122" y="1204" class="note left">Brightness 40 or less: the micro:bit's 3V powers the lights.</text>
 </svg>

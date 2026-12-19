@@ -1,0 +1,143 @@
+# Week 5 · micro:bits: Blocks to Python
+## A talking adventure: you choose what happens
+The micro:bit tells a story out loud, and at every turn you choose: **A** or **B**. Walk outside or light a torch? Run from the dragon, or hand over your gold? Build it a step at a time in https://python.microbit.org/, then make the story your own.
+
+![A story where you choose: the micro:bit tells the story, and A or B picks what happens at every turn, to treasure or a dragon.](../ideas/choose_story.png)
+
+By the end it's about 50 lines, with places to go, gold to find and a dragon. Test each step in the simulator before the next: press **▶**, then the buttons under the micro:bit. The speech is quiet: hold the micro:bit near your ear.
+
+### Step 1: tell it
+A new program: delete what's there, and type:
+
+```python
+from microbit import *
+import speech
+
+speech.say("You wake up in a dark cave.")
+```
+
+**Did it work?** It talks! Change the words to start your own story.
+
+### Step 2: a choice
+`choose()` is a function that shows a `?` and waits for a button, then hands back (`return`s) which one: `"A"` or `"B"`. You'll use it at every choice. **Replace** your program with this:
+
+```python
+from microbit import *
+import speech
+
+def choose():
+    display.show("?")
+    while True:
+        if button_a.was_pressed():
+            display.clear()
+            return "A"
+        if button_b.was_pressed():
+            display.clear()
+            return "B"
+        sleep(50)
+
+speech.say("You wake up in a dark cave. Press A to walk outside, or B to go back to sleep.")
+if choose() == "A":
+    speech.say("You step out into a forest.")
+else:
+    speech.say("Zzzzz.")
+```
+
+**Did it work?** Wait for the `?`, then press **A** or **B**. A choice inside a choice inside a choice would soon get very indented, though. Step 3 has a better way.
+
+### Step 3: places to go
+Each place in the story gets a name, and a variable, `place`, remembers where you are. A loop keeps going: say what's here, let them choose, and change `place` to where they go next. The story can go back to a place, so you can go round in circles, like a real adventure. **Replace** everything under `choose()` with this:
+
+```python
+place = "cave"
+while True:
+    if place == "cave":
+        speech.say("You are in a dark cave. Press A to walk outside, or B to go back to sleep.")
+        if choose() == "A":
+            place = "forest"
+    elif place == "forest":
+        speech.say("You are in a forest. Press A to climb a tree, or B to go back into the cave.")
+        if choose() == "A":
+            place = "home"
+        else:
+            place = "cave"
+    elif place == "home":
+        display.show(Image.HAPPY)
+        speech.say("From the top of the tree, you can see your way home. You win!")
+        break
+```
+
+- **`if`, `elif`, `elif`:** only one place's part runs each time round the loop: the one whose name is in `place`.
+- **`break`** stops the loop: the end of the story.
+- In the cave, B doesn't change `place`, so you're still in the cave next time round.
+
+**Did it work?** Find your way home: A, then A. Then try B in the cave, and B in the forest.
+
+### Step 4: gold, and a dragon
+Two new places, a tunnel and a dragon, and gold to carry. At the top, under `import speech`:
+
+```python
+import music
+import random
+```
+
+Above `place = "cave"`, a variable for your gold:
+
+```python
+gold = 0
+```
+
+**Replace** the cave, so B lights a torch instead of going back to sleep:
+
+```python
+    if place == "cave":
+        speech.say("You are in a dark cave. Press A to walk outside, or B to light a torch.")
+        if choose() == "A":
+            place = "forest"
+        else:
+            place = "tunnel"
+```
+
+Add the two new places, just above `elif place == "home":`. `random.randint(1, 10)` picks a number from 1 to 10: how much gold you find.
+
+```python
+    elif place == "tunnel":
+        speech.say("Your torch lights up a tunnel full of gold!")
+        gold = gold + random.randint(1, 10)
+        music.play(music.POWER_UP)
+        speech.say("Press A to go deeper, or B to go back.")
+        if choose() == "A":
+            place = "dragon"
+        else:
+            place = "cave"
+    elif place == "dragon":
+        display.show(Image.ANGRY)
+        speech.say("A dragon! Press A to run, or B to give it your gold.")
+        if choose() == "B" and gold > 0:
+            speech.say("The dragon takes the gold, and lets you past.")
+            gold = 0
+            place = "forest"
+        else:
+            speech.say("The dragon chases you all the way back to the cave!")
+            place = "cave"
+```
+
+And when you get home, it tells you how much gold you've got. Speech needs words, so `str()` turns the number into words. **Replace** the `speech.say` line under `home` with:
+
+```python
+        speech.say("From the top of the tree, you can see your way home. You win, with " + str(gold) + " gold coins!")
+```
+
+**Did it work?** Get to the tunnel, then past the dragon. Then **[send it to your micro:bit](../week_5.md#send-it-to-your-microbit)**, and let someone else play your story.
+
+### Step 5: make it yours
+It's your story now. Some ideas:
+- **New places:** a river, a castle, a shop that sells a sword for 5 gold. Each one is another `elif place == ...:`, and a way in from somewhere else.
+- **Pictures:** a picture for each place (`display.show(Image.DUCK)`, or your own: `Image("09090:...")`).
+- **Sounds:** `music.play(music.DADADADUM)` for the dragon. The built-in tunes are in the editor's **Reference** tab, under Music.
+- **Luck:** `random.choice(["left", "right"])`: does the dragon go left or right?
+- **Swap with your partner:** play each other's stories. Can they get home?
+
+---
+
+Done? Go back to the tab with [Week 5's page](../week_5.md), and try **More**.

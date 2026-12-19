@@ -34,19 +34,26 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 
 ### Today
 Each one opens in a new tab. Go in order: each one uses the one before.
+
+**Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): build it in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
+
+**Warm up:**
 1. **[Read your first Python](tutorials/w3_read_python.md):** what each of those three lines means, and which block it came from.
 2. **[Type one yourself](tutorials/w3_type_your_own.md):** your first typed program, with a few tricks that save typing.
 3. **[Bug hunt](tutorials/w3_bug_hunt.md):** break your code on purpose, and learn what the red squiggles mean.
-4. **[Guess the Python](tutorials/w3_guess_the_python.md):** build some blocks, guess what the Python looks like, then flip and check.
-5. **[A hungry pet](tutorials/w3_hungry_pet.md):** variables, by typing.
+4. **Variables:** the official **[Counter](https://microbit.org/projects/make-it-code-it/counter/)**: count with the buttons. Build it, flip it, find the variable.
+   - Then **[a hungry pet](tutorials/w3_hungry_pet.md)**: variables, by typing.
+
+**This week's big project:**
+
+5. **[A pet to look after](tutorials/w3_pet_project.md):** grow your hungry pet into your first big program, with food, fun, moods, sleep and sounds.
 
 ### More
+- **[Guess the Python](tutorials/w3_guess_the_python.md):** build some blocks, guess what the Python looks like, then flip and check.
+- The official **[micro:bit pet](https://microbit.org/projects/make-it-code-it/microbit-pet/)**: another pet that needs looking after. How is it different from yours? Borrow an idea.
 - **[Challenges: Python first](tutorials/w3_challenges.md):** seven to try, getting harder. Type them in Python, and only flip to Blocks at the end: a thermometer with opinions, a rocket launch, your own `def`, a stopwatch, higher or lower...
-- **Official micro:bit projects** (from the Micro:bit Educational Foundation): build each one in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
-  - [Counter](https://microbit.org/projects/make-it-code-it/counter/): count anything with the buttons: a variable.
-  - [Graphical dice](https://microbit.org/projects/make-it-code-it/graphical-dice/): Week 1's dice, with dots instead of numbers.
-  - [Rock, paper, scissors](https://microbit.org/projects/make-it-code-it/rock-paper-scissors/): the classic game, for two players with two micro:bits.
-  - [micro:bit pet](https://microbit.org/projects/make-it-code-it/microbit-pet/): a pet that needs looking after, with sounds.
+- The official **[Graphical dice](https://microbit.org/projects/make-it-code-it/graphical-dice/)**: Week 1's dice, with dots instead of numbers.
+- The official **[Rock, paper, scissors](https://microbit.org/projects/make-it-code-it/rock-paper-scissors/)**: the classic game, for two players with two micro:bits.
 
 ### Download it to your micro:bit
 Try it in the simulator first. Then plug your micro:bit in with the USB cable and click **Download**.

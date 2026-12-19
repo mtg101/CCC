@@ -26,24 +26,31 @@ Press **▶** on the simulator to try it, then [send it to your micro:bit](#send
 
 ### Today
 Each one opens in a new tab. Go in order.
+
+**Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): on its page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas.
+
+**Warm up:**
 1. **[Find your way round the editor](tutorials/w5_editor.md):** where the help is, the simulator, and the popup list.
 2. **[What's different from MakeCode](tutorials/w5_whats_different.md):** no "on button pressed" here: a loop that keeps checking instead.
+   - Then the official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop.
 3. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
-4. **[When it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
-5. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
+   - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
+4. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
+
+**This week's big project:**
+
+5. **[A talking adventure](tutorials/w5_story.md):** a story it tells out loud, where A or B chooses what happens: places, gold and a dragon. Then make it your own.
 
 ### More
+- **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
 - **[Things only real Python can do](tutorials/w5_real_python_tricks.md):** ready-made animations, pictures with brightness, enormous numbers, backwards words and a dictionary.
 - **[Make it sing](tutorials/w5_sing.md):** tunes as lists of notes, and the micro:bit singing words.
-- **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.
-- **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a choose-your-path story...
+  - Then the official **[Frère Jacques loops](https://microbit.org/projects/make-it-code-it/frere-jacques-tune/?editor=python)**: a tune, with loops.
 - **[Your own techno track](tutorials/w5_techno.md):** make music in the Techno:bit tracker, and play it on your micro:bit.
-- **Official micro:bit projects** (from the Micro:bit Educational Foundation): on each page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas.
-  - [Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python): a different tune on each button.
-  - [Frère Jacques loops](https://microbit.org/projects/make-it-code-it/frere-jacques-tune/?editor=python): a tune, with loops.
-  - [Clap lights](https://microbit.org/projects/make-it-code-it/clap-lights/?editor=python): clap to turn the lights on and off.
-  - [Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python): how noisy is it? A bar chart from the microphone.
-  - [Sound logger](https://microbit.org/projects/make-it-code-it/sound-logger/?editor=python): log how loud it gets, over time.
+- The official **[Clap lights](https://microbit.org/projects/make-it-code-it/clap-lights/?editor=python)**: clap to turn the lights on and off.
+- The official **[Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python)**: how noisy is it? A bar chart from the microphone.
+- **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.
+  - Then the official **[Sound logger](https://microbit.org/projects/make-it-code-it/sound-logger/?editor=python)**: log how loud it gets, over time.
 
 ### Send it to your micro:bit
 Try your code in the editor's simulator first. Then plug your micro:bit in with the USB cable and click **Send to micro:bit**.

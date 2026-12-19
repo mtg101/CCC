@@ -12,6 +12,7 @@ module.exports = {
     ["Week 3 Start here: the dice", "Start here: the dice", "week_3.md"],
     ["Week 3 Type one yourself", "Type one yourself", "tutorials/w3_type_your_own.md"],
     ["Week 3 A hungry pet", "A hungry pet", "tutorials/w3_hungry_pet.md"],
+    ["Week 3 Pet project: step 5", "A pet to look after (all five steps)", "tutorials/w3_pet_project.md"],
   ] },
   4: { editor: "makecode", entries: [
     ["Week 4 Start here: answers[1]", "Start here: a list", "week_4.md"],
@@ -22,6 +23,7 @@ module.exports = {
     ["Week 4 Loops and lists: a tune from a list", "Loops and lists: a tune from a list", "tutorials/w4_loops_and_lists.md"],
     ["Week 4 Loops and lists: a loop inside a loop", "Loops and lists: a loop inside a loop", "tutorials/w4_loops_and_lists.md"],
     ["Week 4 Loops and lists: a list of pictures (IconNames.DUCK)", "Loops and lists: a list of pictures", "tutorials/w4_loops_and_lists.md"],
+    ["Week 4 Copy me: step 4", "Copy me: a memory game (all four steps)", "tutorials/w4_copy_me.md"],
     ["Week 4 More jobs: a waving stick person", "More jobs: a waving stick person", "tutorials/w4_more_jobs.md"],
     ["Week 4 More jobs: a combo score", "More jobs: a combo score", "tutorials/w4_more_jobs.md"],
     ["Week 4 More jobs: sparkle (led.toggle)", "More jobs: sparkles", "tutorials/w4_more_jobs.md"],
@@ -32,6 +34,7 @@ module.exports = {
     ["Week 5 A talking magic 8-ball", "A talking magic 8-ball", "tutorials/w5_talking_8ball.md"],
     ["Week 5 When it goes wrong: print", "When it goes wrong: the 8-ball with print", "tutorials/w5_when_it_goes_wrong.md"],
     ["Week 5 The light strip, in Python", "The light strip, in Python", "tutorials/w5_light_strip.md", "Needs the light strip clipped on, as its tutorial shows."],
+    ["Week 5 Talking adventure: step 4", "A talking adventure (Steps 1 to 4)", "tutorials/w5_story.md"],
     ["Week 5 Real Python: ready-made animations", "Real Python: ready-made animations", "tutorials/w5_real_python_tricks.md"],
     ["Week 5 Real Python: pictures with brightness", "Real Python: pictures with brightness", "tutorials/w5_real_python_tricks.md"],
     ["Week 5 Real Python: enormous numbers", "Real Python: enormous numbers", "tutorials/w5_real_python_tricks.md"],

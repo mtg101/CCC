@@ -133,27 +133,22 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="150" y="876" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
 <path d="M194,900 C250,900 260,900 316,900" fill="none" stroke="#333" stroke-width="12" stroke-linecap="round"/>
 <rect x="314" y="884" width="36" height="32" rx="4" fill="#444" stroke="#222"/>
-<text x="172" y="952" class="tiny2">Grove plug</text>
-<text x="285.0" text-anchor="middle" y="854" class="tiny2">converter</text>
-<text x="285.0" text-anchor="middle" y="874" class="tiny2">(came with the strip)</text>
-<text x="100" y="750" class="tiny2">male-to-male</text>
-<text x="100" y="770" class="tiny2">jumper wires,</text>
-<text x="100" y="790" class="tiny2">pushed into</text>
-<text x="100" y="810" class="tiny2">the Grove plug</text>
+<text x="172" y="952" class="tiny2">JST plug</text>
+<text x="285.0" text-anchor="middle" y="854" class="tiny2">the strip’s own plug</text>
+<text x="100" y="750" class="tiny2">a 3-pin JST lead,</text>
+<text x="100" y="770" class="tiny2">its wires' ends</text>
+<text x="100" y="790" class="tiny2">stripped bare</text>
 <path d="M158,876 C158,730 358.0,744 358.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M158,876 C158,730 358.0,744 358.0,614" fill="none" stroke="#f2c600" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="351.0" y="580" width="14" height="34" rx="2" fill="#222"/>
-<rect x="355.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
+<path d="M158,876 C158,730 358.0,744 358.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="355.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="374.0" y="604" class="tiny2 left">DIN</text>
 <path d="M172,876 C172,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
 <path d="M172,876 C172,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="535.0" y="580" width="14" height="34" rx="2" fill="#222"/>
-<rect x="539.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
+<rect x="539.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="558.0" y="604" class="tiny2 left">5V</text>
 <path d="M186,876 C186,730 634.0,744 634.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M186,876 C186,730 634.0,744 634.0,614" fill="none" stroke="#222222" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="627.0" y="580" width="14" height="34" rx="2" fill="#222"/>
-<rect x="631.5" y="556" width="5" height="26" fill="#c9c9c9" stroke="#888"/>
+<path d="M186,876 C186,730 634.0,744 634.0,614" fill="none" stroke="#f4f4f4" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="631.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="650.0" y="604" class="tiny2 left">GND</text>
 <circle cx="390" cy="922" r="20" fill="#d93030" opacity="0.25"/>
 <rect x="378" y="910" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>
@@ -202,16 +197,16 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <path d="M625.0,536 L627.0,576 L634.0,582 L641.0,576 L643.0,536 Z" fill="#222222" stroke="#222" stroke-width="2"/>
 <line x1="634.0" y1="580" x2="634.0" y2="540" stroke="#222" stroke-width="1.5"/>
 <text x="72" y="1040" class="head left">The crocodile clips</text>
-<text x="122" y="1060" class="note left">Jumper wires in the converter's yellow, red and black holes (white stays empty).</text>
+<text x="122" y="1060" class="note left">A JST lead plugged onto the strip's input plug, its wires' ends stripped bare.</text>
 <line x1="72" y1="1081" x2="106" y2="1081" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1081" x2="106" y2="1081" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1086" class="note left">Pin 1 to the yellow one (DIN). Not pin 0: the music comes out of pin 0.</text>
+<text x="122" y="1086" class="note left">Pin 1 to the green wire (DIN). Not pin 0: the music comes out of pin 0.</text>
 <line x1="72" y1="1107" x2="106" y2="1107" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1107" x2="106" y2="1107" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1112" class="note left">3V to the red one (5V).</text>
+<text x="122" y="1112" class="note left">3V to the red wire (5V).</text>
 <line x1="72" y1="1133" x2="106" y2="1133" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1133" x2="106" y2="1133" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1138" class="note left">GND to the black one (GND).</text>
+<text x="122" y="1138" class="note left">GND to the white wire (GND).</text>
 <polygon points="89,1144 106,1168 72,1168" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
 <text x="89" y="1165" class="tiny">!</text>
 <text x="122" y="1164" class="note left warn">Clip on firmly, right round the rings: a loose clip makes the lights show only red.</text>

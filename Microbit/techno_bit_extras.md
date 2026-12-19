@@ -23,9 +23,9 @@ No sound? Check the speaker's on AUX, and the GND clip hasn't slipped off. A lou
 ## A light strip
 A strip of coloured lights can flash and change colour along with the song: a level meter, a rainbow of notes, or a colour for each track.
 
-You need: a light strip (NeoPixel or WS2812, up to 30 lights; ours comes with a converter plug) and 3 crocodile clips.
+You need: a light strip (NeoPixel or WS2812, up to 30 lights; ours has a 3-pin plug, with a JST lead plugged onto it: its wires' ends stripped bare, green data, red 5V and white GND) and 3 crocodile clips. Clip on firmly: a loose clip makes the lights show only red.
 
-![Wiring diagram: crocodile clips from the micro:bit's pin 1 to the strip's DIN, 3V to its 5V and GND to its GND, onto jumper wires pushed into the strip's converter plug.](1%20-%20Microbits%20-%20Blocks%20to%20Python/diagrams/techno_bit_strip.png)
+![Wiring diagram: crocodile clips from the micro:bit's pin 1 to the strip's DIN, 3V to its 5V and GND to its GND, onto the wires of a JST lead plugged onto the strip.](1%20-%20Microbits%20-%20Blocks%20to%20Python/diagrams/techno_bit_strip.png)
 
 1. Clip onto the strip's **input** end (the little arrows on the strip point away from it): **pin 1** to DIN (data in), **3V** to 5V (power) and **GND** to GND.
 2. **Pin 1, not pin 0:** the music comes out of pin 0 too, and it would muddle the lights.

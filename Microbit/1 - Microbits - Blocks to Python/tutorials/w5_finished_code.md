@@ -92,6 +92,66 @@ while True:
     sleep(500)
 ```
 
+### A talking adventure (Steps 1 to 4)
+From: [its tutorial](w5_story.md)
+
+```python
+from microbit import *
+import speech
+import music
+import random
+
+def choose():
+    display.show("?")
+    while True:
+        if button_a.was_pressed():
+            display.clear()
+            return "A"
+        if button_b.was_pressed():
+            display.clear()
+            return "B"
+        sleep(50)
+
+gold = 0
+place = "cave"
+while True:
+    if place == "cave":
+        speech.say("You are in a dark cave. Press A to walk outside, or B to light a torch.")
+        if choose() == "A":
+            place = "forest"
+        else:
+            place = "tunnel"
+    elif place == "forest":
+        speech.say("You are in a forest. Press A to climb a tree, or B to go back into the cave.")
+        if choose() == "A":
+            place = "home"
+        else:
+            place = "cave"
+    elif place == "tunnel":
+        speech.say("Your torch lights up a tunnel full of gold!")
+        gold = gold + random.randint(1, 10)
+        music.play(music.POWER_UP)
+        speech.say("Press A to go deeper, or B to go back.")
+        if choose() == "A":
+            place = "dragon"
+        else:
+            place = "cave"
+    elif place == "dragon":
+        display.show(Image.ANGRY)
+        speech.say("A dragon! Press A to run, or B to give it your gold.")
+        if choose() == "B" and gold > 0:
+            speech.say("The dragon takes the gold, and lets you past.")
+            gold = 0
+            place = "forest"
+        else:
+            speech.say("The dragon chases you all the way back to the cave!")
+            place = "cave"
+    elif place == "home":
+        display.show(Image.HAPPY)
+        speech.say("From the top of the tree, you can see your way home. You win, with " + str(gold) + " gold coins!")
+        break
+```
+
 ### Real Python: ready-made animations
 From: [its tutorial](w5_real_python_tricks.md)
 

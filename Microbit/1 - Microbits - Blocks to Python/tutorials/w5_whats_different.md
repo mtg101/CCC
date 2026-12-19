@@ -53,4 +53,4 @@ Programmers look things up all the time: use the [cheat sheet](../cheatsheet.md#
 
 ---
 
-Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: [a talking magic 8-ball](w5_talking_8ball.md).
+Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: the official [Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python), then [a talking magic 8-ball](w5_talking_8ball.md).

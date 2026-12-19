@@ -104,6 +104,59 @@ def on_forever():
 basic.forever(on_forever)
 ```
 
+### Copy me: a memory game (all four steps)
+From: [its tutorial](w4_copy_me.md)
+
+```python
+sequence = [randint(0, 1)]
+
+def show_sequence():
+    for move in sequence:
+        if move == 0:
+            basic.show_arrow(ArrowNames.WEST)
+        else:
+            basic.show_arrow(ArrowNames.EAST)
+        basic.pause(300)
+        basic.clear_screen()
+        basic.pause(200)
+
+show_sequence()
+
+position = 0
+
+def new_round():
+    global position
+    sequence.append(randint(0, 1))
+    position = 0
+    show_sequence()
+
+def check(button):
+    global position, sequence
+    if button == sequence[position]:
+        position += 1
+        if position == len(sequence):
+            basic.show_icon(IconNames.YES)
+            basic.pause(500)
+            basic.clear_screen()
+            new_round()
+    else:
+        basic.show_icon(IconNames.NO)
+        basic.pause(500)
+        basic.show_number(len(sequence) - 1)
+        sequence = [randint(0, 1)]
+        position = 0
+        basic.pause(1000)
+        show_sequence()
+
+def on_button_pressed_a():
+    check(0)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    check(1)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+```
+
 ### More jobs: a waving stick person
 From: [its tutorial](w4_more_jobs.md)
 

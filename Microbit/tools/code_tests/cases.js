@@ -55,6 +55,74 @@ const tidy = (c) => c.split("\n").map((l) => l.trimEnd()).filter((l) => l.trim()
 // The tests page's function and tests, as one program.
 const levelTests = (b) => MP + b["tutorials/w6_tests.md#1"] + "\n" + b["tutorials/w6_tests.md#2"];
 
+
+// Replaces one piece of a program with another, and fails loudly if the piece isn't there (the page changed).
+function swap(code, from, to) {
+  if (!code.includes(from)) throw new Error(`can't find ${JSON.stringify(from.slice(0, 40))} to replace`);
+  return code.replace(from, to);
+}
+// The part of a program from one line up to (not including) another.
+function cut(code, start, end) {
+  const a = code.indexOf(start), z = end ? code.indexOf(end, a + 1) : code.length;
+  if (a < 0 || z < 0) throw new Error(`can't find ${JSON.stringify(start.slice(0, 40))}`);
+  return code.slice(a, z);
+}
+
+// Week 3's pet project, put together the way its page says, up to a step (1 to 5).
+const PET = "tutorials/w3_pet_project.md#";
+function petProject(b, step) {
+  let code = b[PET + 1];
+  if (step >= 2) code += "\n" + b[PET + 2];
+  if (step >= 3) code += "\n" + b[PET + 3];
+  if (step >= 4) {
+    code = swap(code, "fun = 3\n", "fun = 3\n" + b[PET + 4]);
+    code = swap(code, cut(b[PET + 1], "def show_mood():", "\nshow_mood()"), b[PET + 5]);
+    code = swap(code, b[PET + 3], b[PET + 7]) + "\n" + b[PET + 6];
+  }
+  if (step >= 5) {
+    const [fed, played] = b[PET + 8].split("\n").filter((l) => l.trim());
+    code = swap(code, "        food += 1\n", "        food += 1\n" + fed + "\n");
+    code = swap(code, "        fun += 1\n", "        fun += 1\n" + played + "\n");
+  }
+  return code;
+}
+const petUses = (n) => Array.from({ length: n }, (_, i) => PET + (i + 1));
+const petSteps = [1, 2, 3, 7, 8];   // the last block each step uses
+
+// Week 4's Copy me, put together the way its page says, up to a step (1 to 4).
+const COPY = "tutorials/w4_copy_me.md#";
+function copyMe(b, step) {
+  let code = b[COPY + 1];
+  if (step >= 2) code += "\n" + b[COPY + 2];
+  if (step >= 3) {
+    code = swap(code, "sequence = [0, 1, 1, 0]\n", b[COPY + 3]);
+    code = swap(code, cut(b[COPY + 2], "def check(button):", "def on_button_pressed_a"), b[COPY + 4] + "\n" + b[COPY + 5] + "\n");
+  }
+  if (step >= 4) code = swap(code, b[COPY + 5], b[COPY + 6]);
+  return code;
+}
+const copyUses = (n) => Array.from({ length: n }, (_, i) => COPY + (i + 1));
+const copySteps = [1, 2, 5, 6];
+
+// Week 5's talking adventure, put together the way its page says, up to a step (1 to 4).
+const STORY = "tutorials/w5_story.md#";
+function story(b, step) {
+  if (step === 1) return b[STORY + 1];
+  if (step === 2) return b[STORY + 2];
+  let code = cut(b[STORY + 2], "from microbit", "speech.say(") + b[STORY + 3];
+  if (step >= 4) {
+    code = swap(code, "import speech\n", "import speech\n" + b[STORY + 4]);
+    code = swap(code, 'place = "cave"\n', b[STORY + 5] + 'place = "cave"\n');
+    code = swap(code, cut(b[STORY + 3], '    if place == "cave":', '    elif place == "forest":'), b[STORY + 6]);
+    code = swap(code, '    elif place == "home":', b[STORY + 7] + '    elif place == "home":');
+    code = swap(code, cut(b[STORY + 3], '        speech.say("From the top', "        break"), b[STORY + 8]);
+  }
+  return code;
+}
+const storyUses = (n) => Array.from({ length: n }, (_, i) => STORY + (i + 1));
+const storySteps = [1, 2, 3, 8];
+const said = (l) => l.filter((x) => x.startsWith("say: "));
+
 module.exports = { course: BTP, cases: [
   // ---------------- Week 3: MakeCode Python ----------------
   { name: "Week 3 Start here: the dice", editor: "makecode", roundtrip: true, block: "week_3.md#1",
@@ -163,6 +231,11 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 `, run: { actions: ["B", "B", "B"], expect: ["Biscuit", "2", "1", "0", "SAD"] } },
   // Week 3's challenges: typed in Python, then flipped to Blocks at the end.
+  ...[1, 2, 3, 4, 5].map((step) => ({ name: `Week 3 Pet project: step ${step}`, editor: "makecode",
+    uses: petUses(petSteps[step - 1]), code: (b) => petProject(b, step) })),
+  { name: "Week 3 Pet project: finished (meh, then fed and played with: happy)", editor: "makecode",
+    uses: petUses(8), code: (b) => petProject(b, 5),
+    run: { actions: ["A", "B"], expect: (l) => (l[0] === "MEH" && l.includes("HAPPY")) || `expected MEH then HAPPY, got ${JSON.stringify(l)}` } },
   { name: "Week 3 challenge 1: a thermometer with opinions (elif)", editor: "makecode", code: () =>
 `def on_forever():
     if input.temperature() < 18:
@@ -272,6 +345,13 @@ basic.forever(on_forever)
   { name: "Week 4 Read the code 3", editor: "makecode", block: "tutorials/w4_read_the_code.md#3", run: { expect: ["fish"] } },
   { name: "Week 4 Read the code 4", editor: "makecode", block: "tutorials/w4_read_the_code.md#4", run: { expect: ["10"] } },
   { name: "Week 4 Read the code 5", editor: "makecode", block: "tutorials/w4_read_the_code.md#5", run: { expect: ["25"] } },
+  ...[1, 2, 3, 4].map((step) => ({ name: `Week 4 Copy me: step ${step}`, editor: "makecode",
+    uses: copyUses(copySteps[step - 1]), code: (b) => copyMe(b, step) })),
+  { name: "Week 4 Copy me: step 2 (A, B, B, A all right)", editor: "makecode", uses: copyUses(2),
+    code: (b) => copyMe(b, 2), run: { actions: [3000, "A", "B", "B", "A"], expect: ["YES", "YES", "YES", "YES"] } },
+  { name: "Week 4 Copy me: finished (a wrong press shows the score, 0)", editor: "makecode", uses: copyUses(6),
+    code: (b) => swap(copyMe(b, 4), "sequence = [randint(0, 1)]", "sequence = [0]"),
+    run: { actions: [2000, "B"], expect: (l) => (l[0] === "NO" && l[1] === "0") || `expected NO then 0, got ${JSON.stringify(l)}` } },
   { name: "Week 4 More jobs: a waving stick person", editor: "makecode", roundtrip: true, block: "tutorials/w4_more_jobs.md#1" },
   { name: "Week 4 More jobs: a combo score", editor: "makecode", block: "tutorials/w4_more_jobs.md#2",
     run: { actions: ["A", "A", "A", "B", "A"], expect: ["10", "30", "60", "NO", "70"] } },
@@ -402,6 +482,14 @@ while True:
     twinkle()
 ` },
   { name: "Week 5 Sound with the strip: pin=None", editor: "micropython", code: () => MP + "import music\nmusic.play(music.NYAN, pin=None)\n" },
+  ...[1, 2, 3, 4].map((step) => ({ name: `Week 5 Talking adventure: step ${step}`, editor: "micropython",
+    uses: storyUses(storySteps[step - 1]), code: (b) => story(b, step) })),
+  { name: "Week 5 Talking adventure: step 3, home by A then A", editor: "micropython", uses: storyUses(3),
+    code: (b) => story(b, 3), run: { actions: [7000, "A", 7000, "A"], wait: 9000,
+      expect: (l) => said(l).some((x) => x.includes("You win!")) || `never got home: ${JSON.stringify(l)}` } },
+  { name: "Week 5 Talking adventure: finished (torch, deeper, give the gold, climb: home with 0)", editor: "micropython",
+    uses: storyUses(8), code: (b) => story(b, 4), run: { actions: [7000, "B", 9000, "A", 7000, "B", 7000, "A"], wait: 10000,
+      expect: (l) => said(l).some((x) => x.includes("You win, with 0 gold coins!")) || `never got home with 0 gold: ${JSON.stringify(l)}` } },
   { name: "Week 5 Real Python: ready-made animations", editor: "micropython", uses: ["tutorials/w5_real_python_tricks.md#1"],
     code: (b) => MP + b["tutorials/w5_real_python_tricks.md#1"] },
   { name: "Week 5 Real Python: ALL_ARROWS", editor: "micropython", code: () => MP + "display.show(Image.ALL_ARROWS, loop=True, delay=50)\n" },
@@ -468,9 +556,9 @@ while True:
     np.show()
     sleep(50)
 `, run: { expect: ["11"] } },
-  { name: "Week 5 challenge 6: a talking story where you choose", editor: "micropython", uses: ["tutorials/w5_challenges.md#4"],
+  { name: "Week 5 challenge 6: a bag of things (items = [], in)", editor: "micropython", uses: ["tutorials/w5_challenges.md#4"],
     code: (b) => MP + "import speech\n" + b["tutorials/w5_challenges.md#4"],
-    run: { actions: [4000, "A"], wait: 3000, expect: (l) => (l[0].startsWith("say: You find a door") && l[1] === "say: It creaks open...") || `got ${JSON.stringify(l)}` } },
+    run: { wait: 6000, expect: (l) => (said(l)[0] === "say: You wave your sword, and the dragon flies away!" && said(l)[1] === "say: You are carrying 2 things.") || `got ${JSON.stringify(l)}` } },
 
   // ---------------- Week 6: MicroPython ----------------
   { name: "Week 6 Start here: the beacon", editor: "micropython", block: "week_6.md#1" },

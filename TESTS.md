@@ -106,7 +106,7 @@ It can't check the real micro:bit (sensors, sound, radio range, the light strip)
 
 ## If it fails
 1. **Open the failed run** and read the `FAILED` list at the end: each line names the case and what went wrong (a squiggle's message, what the program showed and what was expected). If a case got stuck, a screenshot of the editor is kept under **Artifacts** (**stuck**).
-2. **"the editor didn't respond":** run it again by hand. A website being slow is a blip; every case already gets two tries.
+2. **"the editor didn't respond":** run it again by hand. A website being slow is a blip; every case already gets three tries, each on a fresh page (MakeCode's simulator sometimes sticks on "Starting the simulator"; the test gives up on a stuck one after 30 seconds).
 3. **A code block with no test:** someone added code to a page. Add a case for it to `cases.js` (copy one like it).
 4. **A finished code page out of date:** a tutorial's code changed. Run `node make_finished_code.js` in `Microbit/tools/code_tests/` and commit the pages it rewrites.
 5. **Anything else:** either the page's code is wrong (fix the page: that's what the test is for), or an editor changed how it works (fix the case, or `editors.js` if the editor's buttons moved). Claude Code can do this: ask it to "find out why the micro:bit code tests are failing".

@@ -33,8 +33,12 @@ while True:
 [Send it to the micro:bit](#send-it-to-your-microbit), and put the battery pack on. It's beeping (by radio: you can't hear it).
 
 ### Today
+**Warm up:**
 1. **[Build your detector](tutorials/w6_detector.md) (Steps 1 and 2):** on the other micro:bit: the signal's strength, then smoothing it out. Test it on your own beacon in the classroom.
 2. **[Measure it and tune it](tutorials/w6_detector.md#step-3-measure-it) (Steps 3 to 5):** nobody knows how far the radio reaches in our rooms until you measure it. Write down the strength in different places, add your numbers to the class board, then choose the numbers that turn it into warmer and colder (0 to 9), and add a beep.
+
+**This week's big project: the hunt**
+
 3. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. Change your detector's group to **their** number, and [send it](#send-it-to-your-microbit) again.
 4. **The hunt:** hide your beacon while they hide theirs, then swap over and hunt for theirs. Stay with your partner the whole time (the rules are below).
 5. **Tune it again:** back in the classroom, did 9 mean "it's right here"? Change your `NEAR` and `FAR`, then hide it somewhere harder and hunt again.
@@ -46,18 +50,18 @@ while True:
 - Come back to the classroom when an assistant calls time.
 
 ### More
+For while the other pair is hiding, after the hunt, or if you finish early. **Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): on its page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas. In class, give them your pair's group number (`radio.config(group=7)`, after `radio.on()`), so they don't pick up everyone else's.
+
+**Your hunt, better:**
 - **A quieter beacon:** add `power=1` to the beacon's `radio.config` (it goes from 0 to 7, normally 6). Now the signal's weaker, so you have to get closer.
 - **Two beacons** on the same group: which one are you getting closer to?
 - **Found it!** When the level gets to 9, the detector plays a tune and shows a happy face.
-- **[Challenges: more radio](tutorials/w6_challenges.md):** for while the other pair is hiding, after the hunt, or if you finish early. Which way is it? Signal bars, a secret word, warmer and colder out loud, a beacon that knows it's been found...
+- **[Challenges: more radio](tutorials/w6_challenges.md):** which way is it? Signal bars, a secret word, warmer and colder out loud, a beacon that knows it's been found...
+- The official **[Hot and cold game](https://microbit.org/projects/make-it-code-it/hot-and-cold-game/?editor=python)**, **[Proximity beacon](https://microbit.org/projects/make-it-code-it/proximity-beacon/?editor=python)** and **[Treasure hunt](https://microbit.org/projects/make-it-code-it/treasure-hunt/?editor=python)** (with several beacons): other ways to do what you just did. Borrow an idea.
+
+**More radio, and more Python:**
+- The official **[Send a smile](https://microbit.org/projects/make-it-code-it/send-a-smile/?editor=python)** (the simplest radio message), **[Tell me a secret](https://microbit.org/projects/make-it-code-it/tell-me-a-secret/?editor=python)** (answer questions in secret) and **[Teleporting duck](https://microbit.org/projects/make-it-code-it/teleporting-duck/?editor=python)** (a duck that flies from one micro:bit to the other).
 - **[Tests that check your code for you](tutorials/w6_tests.md):** how real programmers stop old bugs coming back.
-- **Official micro:bit projects** (from the Micro:bit Educational Foundation): on each page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas.
-  - [Send a smile](https://microbit.org/projects/make-it-code-it/send-a-smile/?editor=python): the simplest radio message.
-  - [Tell me a secret](https://microbit.org/projects/make-it-code-it/tell-me-a-secret/?editor=python): answer questions in secret, by radio.
-  - [Teleporting duck](https://microbit.org/projects/make-it-code-it/teleporting-duck/?editor=python): a duck that flies from one micro:bit to the other.
-  - [Hot and cold game](https://microbit.org/projects/make-it-code-it/hot-and-cold-game/?editor=python): "warmer", "colder" and "hot", sent by radio.
-  - [Proximity beacon](https://microbit.org/projects/make-it-code-it/proximity-beacon/?editor=python): sense how close another micro:bit is.
-  - [Treasure hunt](https://microbit.org/projects/make-it-code-it/treasure-hunt/?editor=python): the official hunt, with several beacons.
 
 ### Last few minutes: you're a programmer now
 An assistant will talk about [how real programmers work](tutorials/w6_how_programmers_work.md). You've been doing it all course: small steps, working in pairs, debugging, reading the docs.

@@ -57,7 +57,9 @@ class MakeCode {
   // and a browser has one clipboard), then read back to check it arrived as it was.
   async setCode(code) {
     const p = this.page;
-    await p.click(".monaco-editor .view-lines");
+    // Forced: after a long program the editor can be scrolled to one empty line, with nothing to click on
+    // (Week 3's pet, December 2026). The code's read back below, so a click in the wrong spot still shows.
+    await p.click(".monaco-editor .view-lines", { force: true });
     await p.keyboard.press("Control+A");
     await p.keyboard.press("Delete");
     await p.keyboard.insertText(code);
@@ -83,7 +85,9 @@ class MakeCode {
   // Runs it in the simulator, does each action, and returns the lines it wrote to serial (Show data).
   async run(actions = [], wait = 2500) {
     const p = this.page;
-    await p.locator(".simtoolbar .play-button").filter({ visible: true }).first().click({ timeout: 90000 });
+    // A healthy simulator is ready in seconds; a stuck one ("Starting the simulator") never is, and
+    // a fresh page fixes it. So give up after 30 seconds and let the test try again on a new page.
+    await p.locator(".simtoolbar .play-button").filter({ visible: true }).first().click({ timeout: 30000 });
     await sleep(3000);
     // The simulator doesn't feel the first SHAKE after it starts (December 2026): shake it once first.
     if (actions.includes("shake")) {
@@ -95,7 +99,8 @@ class MakeCode {
       const sim = p.frames().find((f) => f.url().includes("---simulator"));
       if (a === "shake") await sim.locator(".sim-shake").first().click({ force: true });
       else {
-        const b = sim.locator(".sim-button-outer").nth({ A: 0, B: 1, AB: 2 }[a]);
+        // By name, not by place: a program that uses the logo gets a "logo touch" button first (December 2026).
+        const b = sim.locator(`g[aria-label="${{ A: "A", B: "B", AB: "A+B" }[a]}"] .sim-button-outer`).first();
         await b.dispatchEvent("pointerdown");
         await sleep(150);
         await b.dispatchEvent("pointerup");

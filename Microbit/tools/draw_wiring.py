@@ -7,7 +7,7 @@ Each diagram goes in its own course's diagrams/ folder:
 micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
     xmas_microbit_power     Light strip: 30 lights on crocodile clips, powered by the micro:bit (Weeks 2 and 5)
     fruit_piano             Week 2: the fruit piano: crocodile clips from pins 1, 2 and GND onto fruit
-    strip_test              Testing a whole strip: its converter, and male-to-male jumpers in the Grove plug (device tests)
+    strip_test              Testing a whole strip: a JST lead on its plug, the wires' ends stripped (device tests)
     techno_bit_strip        The Techno:bit tracker's light strip: the same strip, data on pin 1 (techno_bit_extras.md)
     techno_bit_speaker      The Techno:bit tracker's louder speaker: pin 0 and GND onto an aux plug (techno_bit_extras.md)
 
@@ -265,15 +265,16 @@ STRIP_DISTANCE = {
 }
 
 
-# Tree lights: a whole strip (30 lights; 6 drawn, then dots), its converter (3-pin to a Grove plug, in the strip's box), and male-to-male
-# jumper wires pushed into the converter's yellow, red and black holes, for the crocodile clips. Powered by the micro:bit itself, from its 3V pin: no breakout, no extra power supply.
+# Tree lights: a whole strip (30 lights; 6 drawn, then dots), with a 3-pin JST lead plugged onto its own plug (December 2026: in place of
+# the converter and jumper wires), the lead's wires stripped at the ends for the crocodile clips. Our strip's lead: red power, white GND,
+# green data. Powered by the micro:bit itself, from its 3V pin: no breakout, no extra power supply.
 # Each wire's pin sits right under the micro:bit pin it's clipped to.
 XMAS_3V = {
     "title": "Tree lights: a light strip on crocodile clips",
     "breadboard": False,
-    "strip": {"x": 190, "y": 900, "leds": 6, "converter": {"gap": 160},
-              "cable": {"CABLE_DIN": ("DIN", "yellow", "0"), "CABLE_5V": ("5V", "red", "3V"),
-                        "CABLE_GND": ("GND", "black", "GND")},
+    "strip": {"x": 190, "y": 900, "leds": 6, "jst": {"gap": 160},
+              "cable": {"CABLE_DIN": ("DIN", "green", "0"), "CABLE_5V": ("5V", "red", "3V"),
+                        "CABLE_GND": ("GND", "white", "GND")},
               "more": True, "label": "Light strip: 30 lights"},
     "wires": [
         {"from": "0", "to": "CABLE_DIN", "colour": "green", "clip": "both"},
@@ -282,24 +283,24 @@ XMAS_3V = {
     ],
     "notes_head": "The crocodile clips",
     "notes": [
-        (None, "Jumper wires in the converter's yellow, red and black holes (white stays empty)."),
-        ("green", "Pin 0 to the yellow one (DIN: data in, where your code talks to the lights)."),
-        ("red", "3V to the red one (5V). The lights run happily on 3 V, just a bit dimmer."),
-        ("black", "GND to the black one (GND)."),
+        (None, "A JST lead plugged onto the strip's input plug, its wires' ends stripped bare."),
+        ("green", "Pin 0 to the green wire (DIN: data in, where your code talks to the lights)."),
+        ("red", "3V to the red wire (5V). The lights run happily on 3 V, just a bit dimmer."),
+        ("black", "GND to the white wire (GND)."),
         (None, "No extra power: the micro:bit's USB cable or battery pack powers the lights too."),
         (None, "All 30 lights, at brightness 40 or less."),
-        ("warn", "Check the converter's colours: yellow data, red power, black GND. The white one isn't used."),
+        ("warn", "Clip on firmly, right round the rings: a loose clip makes the lights show only red."),
     ],
 }
 
-# Testing a whole strip, as it came: the strip's own 3-pin plug, the converter that came with it (3-pin to a Grove
-# plug), and male-to-male jumper wires pushed into the Grove plug's holes, for the crocodile clips to grip.
+# Testing a whole strip: the strip's own 3-pin plug, a 3-pin JST lead plugged onto it, and the lead's wires,
+# stripped at the ends, for the crocodile clips to grip.
 STRIP_TEST = {
-    "title": "Testing a strip: the converter and jumper wires",
+    "title": "Testing a strip: the JST lead",
     "breadboard": False,
-    "strip": {"x": 300, "y": 900, "leds": 5, "converter": {"gap": 210}, "more": True,
-              "cable": {"CABLE_DIN": ("data", "yellow", "0"), "CABLE_5V": ("power", "red", "3V"),
-                        "CABLE_GND": ("GND", "black", "GND")},
+    "strip": {"x": 300, "y": 900, "leds": 5, "jst": {"gap": 210}, "more": True,
+              "cable": {"CABLE_DIN": ("data", "green", "0"), "CABLE_5V": ("power", "red", "3V"),
+                        "CABLE_GND": ("GND", "white", "GND")},
               "label": "The light strip, still whole (30 lights)"},
     "wires": [
         {"from": "0", "to": "CABLE_DIN", "colour": "green", "clip": "both"},
@@ -308,12 +309,12 @@ STRIP_TEST = {
     ],
     "notes_head": "Putting it together",
     "notes": [
-        (None, "1. Plug the converter into the strip's input end (the arrows on the strip point away from it)."),
-        (None, "2. Push a male-to-male jumper wire into the holes of the converter's Grove plug that have wires."),
-        ("green", "3. Pin 0 to the jumper in the yellow wire's hole (data)."),
-        ("red", "4. 3V to the jumper in the red wire's hole (power)."),
-        ("black", "5. GND to the jumper in the black wire's hole. The white wire's hole stays empty."),
-        ("warn", "Check the converter's colours first: yellow data, red power, black GND, white not used."),
+        (None, "1. Plug the JST lead onto the strip's input plug (the arrows on the strip point away from it)."),
+        (None, "2. The lead's wire ends are stripped bare, ready for the clips."),
+        ("green", "3. Pin 0 to the green wire (data)."),
+        ("red", "4. 3V to the red wire (power)."),
+        ("black", "5. GND to the white wire."),
+        ("warn", "Go by the strip's labels if your lead's colours differ. Clip on firmly."),
         (None, "Brightness 40 or less: the micro:bit's 3V powers the lights."),
     ],
 }
@@ -348,9 +349,9 @@ FRUIT_PIANO = {
 TECHNO_BIT_STRIP = {
     "title": "Techno:bit: a light strip that plays along",
     "breadboard": False,
-    "strip": {"x": 190, "y": 900, "leds": 6, "converter": {"gap": 160},
-              "cable": {"CABLE_DIN": ("DIN", "yellow", "1"), "CABLE_5V": ("5V", "red", "3V"),
-                        "CABLE_GND": ("GND", "black", "GND")},
+    "strip": {"x": 190, "y": 900, "leds": 6, "jst": {"gap": 160},
+              "cable": {"CABLE_DIN": ("DIN", "green", "1"), "CABLE_5V": ("5V", "red", "3V"),
+                        "CABLE_GND": ("GND", "white", "GND")},
               "more": True, "label": "Light strip: up to 30 lights"},
     "wires": [
         {"from": "1", "to": "CABLE_DIN", "colour": "green", "clip": "both"},
@@ -359,10 +360,10 @@ TECHNO_BIT_STRIP = {
     ],
     "notes_head": "The crocodile clips",
     "notes": [
-        (None, "Jumper wires in the converter's yellow, red and black holes (white stays empty)."),
-        ("green", "Pin 1 to the yellow one (DIN). Not pin 0: the music comes out of pin 0."),
-        ("red", "3V to the red one (5V)."),
-        ("black", "GND to the black one (GND)."),
+        (None, "A JST lead plugged onto the strip's input plug, its wires' ends stripped bare."),
+        ("green", "Pin 1 to the green wire (DIN). Not pin 0: the music comes out of pin 0."),
+        ("red", "3V to the red wire (5V)."),
+        ("black", "GND to the white wire (GND)."),
         ("warn", "Clip on firmly, right round the rings: a loose clip makes the lights show only red."),
         (None, "The tracker's player keeps the lights dim, so the micro:bit can power them."),
     ],
@@ -1356,7 +1357,7 @@ def svg_strip(out, circuit):
     if not st:
         return
     y = st["y"]
-    x = st["x"] + st.get("converter", {}).get("gap", 0)   # with a converter, the strip sits further along
+    x = st["x"] + st.get("converter", st.get("jst", {})).get("gap", 0)   # with a converter or lead, the strip sits further along
     length = 40 + (st["leds"] + (1 if st.get("more") else 0)) * STRIP_PITCH   # "more": a ... for the lights not drawn
     out.append(f'<rect x="{x}" y="{y - 50}" width="{length}" height="100" rx="6" fill="#f7f7f7" stroke="#bbb" '
                f'stroke-width="1.5"/>')
@@ -1432,13 +1433,24 @@ def svg_aux(out, circuit):
 
 
 def svg_cable(out, circuit):
-    """The strip's converter: the Grove plug, with three male-to-male jumper wires pushed in for the crocodile clips."""
+    """How the crocodile clips reach the strip. With "jst": a 3-pin JST lead plugged onto the strip's own plug, its three
+    wires stripped at the ends for the clips. With "converter": the Grove plug, with male-to-male jumper wires pushed in."""
     st = circuit["strip"]
     x, y = st["x"], st["y"]
     out.append(f'<rect x="{x - 40}" y="{y - 24}" width="44" height="48" rx="5" fill="#f4f4f4" stroke="#888" '
                f'stroke-width="1.5"/>')
     conv = st.get("converter")
-    if conv:
+    jst = st.get("jst")
+    if jst:
+        sx = x + jst["gap"]                           # where the strip starts
+        out.append(f'<path d="M{x + 4},{y} C{x + 60},{y} {sx - 90},{y} {sx - 34},{y}" fill="none" stroke="#333" '
+                   f'stroke-width="12" stroke-linecap="round"/>')
+        out.append(f'<rect x="{sx - 36}" y="{y - 16}" width="36" height="32" rx="4" fill="#444" stroke="#222"/>')
+        out.append(f'<text x="{x - 18}" y="{y + 52}" class="tiny2">JST plug</text>')
+        out.append(f'<text x="{(x + sx) / 2 + 15}" text-anchor="middle" y="{y - 46}" class="tiny2">the strip’s own plug</text>')
+        for i, line in enumerate(("a 3-pin JST lead,", "its wires' ends", "stripped bare")):
+            out.append(f'<text x="{x - 90}" y="{y - 150 + i * 20}" class="tiny2">{line}</text>')
+    elif conv:
         sx = x + conv["gap"]                          # where the strip starts
         out.append(f'<path d="M{x + 4},{y} C{x + 60},{y} {sx - 90},{y} {sx - 34},{y}" fill="none" stroke="#333" '
                    f'stroke-width="12" stroke-linecap="round"/>')
@@ -1456,8 +1468,11 @@ def svg_cable(out, circuit):
         d = f"M{wx},{y - 24} C{wx},{y - 170} {tx},{by + 130} {tx},{by}"
         out.append(f'<path d="{d}" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>')
         out.append(f'<path d="{d}" fill="none" stroke="{COLOURS[colour]}" stroke-width="4.5" stroke-linecap="round"/>')
-        out.append(f'<rect x="{tx - 7}" y="{ty + 10}" width="14" height="34" rx="2" fill="#222"/>')
-        out.append(f'<rect x="{tx - 2.5}" y="{ty - 14}" width="5" height="26" fill="#c9c9c9" stroke="#888"/>')
+        if jst:                                      # a stripped end: bare copper strands
+            out.append(f'<rect x="{tx - 3}" y="{ty - 14}" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>')
+        else:                                        # a jumper wire's plastic and pin
+            out.append(f'<rect x="{tx - 7}" y="{ty + 10}" width="14" height="34" rx="2" fill="#222"/>')
+            out.append(f'<rect x="{tx - 2.5}" y="{ty - 14}" width="5" height="26" fill="#c9c9c9" stroke="#888"/>')
         out.append(f'<text x="{tx + 16}" y="{ty + 34}" class="tiny2 left">{name}</text>')
 
 

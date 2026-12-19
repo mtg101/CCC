@@ -57,4 +57,4 @@ Anything you made in Weeks 1 or 2. Open it and flip it: it's under **My Projects
 
 ---
 
-Done? Go back to the tab with [Week 3's page](../week_3.md) for the next one: [a hungry pet](w3_hungry_pet.md).
+Done? Go back to the tab with [Week 3's page](../week_3.md) for the next one.

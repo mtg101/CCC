@@ -4,7 +4,7 @@ A pet that gets hungry, typed in Python. In MakeCode: https://makecode.microbit.
 
 ![The hungry pet in the simulator: button A pressed, and it shows how much food it has, 4.](../images/week_3/pet.png)
 
-A **variable** is a box with a name that holds something (like `score` in [Guess the Python](w3_guess_the_python.md)'s counter). In Python you make one just by typing its name, `=`, and what goes in it.
+A **variable** is a box with a name that holds something (like the count in the official [Counter](https://microbit.org/projects/make-it-code-it/counter/)). In Python you make one just by typing its name, `=`, and what goes in it.
 
 Start a **New Project** and switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Type this:
 
