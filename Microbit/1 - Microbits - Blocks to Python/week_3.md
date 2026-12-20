@@ -13,7 +13,7 @@ Here's a secret: **your blocks have been Python all along.** Today you flip betw
 **Coming up, at the end:** this week's big project, a pet to look after: your first big program. First, a warm up, to get you there.
 
 ### Start here: Week 1's dice, flipped to Python
-1. Start a **New Project**. Build the dice from Week 1 again: it's three blocks. **on shake** → **show number**, with **pick random 1 to 6** inside it. Test it: click **SHAKE** on the simulator.
+1. Open MakeCode, https://makecode.microbit.org/ (it opens in a new tab), and click **New Project**. Build the dice from Week 1 again: it's three blocks. **on shake** → **show number**, with **pick random 1 to 6** inside it. Test it: click **SHAKE** on the simulator.
 
    ![The dice in Blocks: on shake, show number, with pick random 1 to 6 inside it.](images/week_3/dice_blocks.png)
 

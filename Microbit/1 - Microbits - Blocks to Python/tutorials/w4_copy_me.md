@@ -7,7 +7,7 @@ It's built on a **list**, and a **loop** that goes through it: this week's two b
 ![Copy me in the simulator: it shows a left arrow and a right arrow, then A and B are pressed to copy them, and it shows a tick.](../images/week_4/copy_me.gif)
 
 ### Step 1: show a list of moves
-Each move is a number: `0` for left, `1` for right. A loop shows them one at a time. Start a **New Project**, switch to **Python**, and type:
+Each move is a number: `0` for left, `1` for right. A loop shows them one at a time. Start a **[New Project](https://makecode.microbit.org/)**, switch to **Python**, and type:
 
 ```python
 sequence = [0, 1, 1, 0]

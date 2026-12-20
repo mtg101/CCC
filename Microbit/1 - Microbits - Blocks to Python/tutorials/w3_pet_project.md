@@ -4,7 +4,7 @@ Your [hungry pet](w3_hungry_pet.md) only ever gets fuller. A real pet gets hungr
 
 ![The pet in the simulator: it starts in a "meh" mood; A feeds it, B plays with it, and when it's had both it's happy.](../images/week_3/pet_project.gif)
 
-By the end it's about 40 lines: the biggest program you've written. Test each step in the simulator before the next. Start a **New Project**, and switch to **Python**.
+By the end it's about 40 lines: the biggest program you've written. Test each step in the simulator before the next. Start a **[New Project](https://makecode.microbit.org/)**, and switch to **Python**.
 
 ### Step 1: two needs and a mood
 Your pet needs **food** and **fun**, each from 0 to 5. A function, `show_mood`, looks at both and shows a face:

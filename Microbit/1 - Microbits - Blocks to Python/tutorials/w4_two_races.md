@@ -5,7 +5,7 @@ Two quick jobs, in pairs: one of you in **Blocks**, the other in **Python**, eac
 ![Race 1's program in the simulator: press A, and a heart, a small heart, a smiley, a surprised face, a diamond and a small diamond show one after another.](../images/week_4/races.gif)
 
 ### Race 1: make everything twice as fast
-1. The **Python** partner: start a **New Project**, switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**), and **copy** this in (copying is fine for this one): pictures one after another, with lots of **pause**s.
+1. The **Python** partner: start a **[New Project](https://makecode.microbit.org/)**, switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**), and **copy** this in (copying is fine for this one): pictures one after another, with lots of **pause**s.
 
    ```python
    def on_button_pressed_a():
@@ -39,7 +39,7 @@ Now look at the whole program in **Blocks**, then **Python**. Which one fits on 
 ### Race 2: the 7 times table
 Show 7, 14, 21... all the way to 84 (7 × 12), one after another, when you press A. **Swap** again.
 - **Blocks:** you could use 12 **show number** blocks, or find a loop that does it.
-- **Python:** type this in a **New Project**:
+- **Python:** type this in a **[New Project](https://makecode.microbit.org/)**:
 
 ```python
 def on_button_pressed_a():

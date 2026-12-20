@@ -6,7 +6,7 @@ A pet that gets hungry, typed in Python. In MakeCode: https://makecode.microbit.
 
 A **variable** is a box with a name that holds something (like the count in the official [Counter](https://microbit.org/projects/make-it-code-it/counter/)). In Python you make one just by typing its name, `=`, and what goes in it.
 
-Start a **New Project** and switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Type this:
+Start a **[New Project](https://makecode.microbit.org/)** and switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Type this:
 
 ```python
 pet = "Biscuit"

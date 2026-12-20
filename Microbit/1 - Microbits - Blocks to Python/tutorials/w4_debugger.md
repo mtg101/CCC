@@ -7,7 +7,7 @@ Watch your code run one line at a time, then use that to catch two bugs. Both of
 When code runs but does the wrong thing, it helps to slow it right down. MakeCode has a **debugger**: a tool that runs your code **one line at a time**, and shows you what's in every variable as it goes. You're in charge of when it moves on.
 
 ### Watch a loop run, step by step
-1. Open the first loop from [Loops and lists](w4_loops_and_lists.md), the one that lights the middle row (`for x in range(5):`). Not got it? Type its three lines in a **New Project**.
+1. Open the first loop from [Loops and lists](w4_loops_and_lists.md), the one that lights the middle row (`for x in range(5):`). Not got it? Type its three lines in a **[New Project](https://makecode.microbit.org/)**.
 2. Click the **bug button** under the simulator. The debugger's buttons appear above your code, and a **Variables** panel.
 3. Add a **breakpoint**, a place where the code will stop and wait: click just to the left of the line number of `led.plot(x, 2)`. A red dot appears.
 4. Click the green **restart** arrows in the debugger's buttons above your code (the simulator's own restart is greyed out while you're debugging): the code runs again from the top, and stops at the red dot. That line is highlighted: it's the next one to run. The **Variables** panel shows `x` is 0.
@@ -16,7 +16,7 @@ When code runs but does the wrong thing, it helps to slow it right down. MakeCod
 **Step over or step into?** When the highlighted line uses a `def` of your own, **Step into** goes inside it, one line at a time. **Step over** runs the whole thing in one go and stops on the next line. **Continue** runs until the next red dot. To stop debugging, click the **bug button** again.
 
 ### Now find two bugs
-This should be a dice: shake it for a number from **1 to 6**, and press **A** for a smile. But it has **two bugs**, and neither gets a red squiggle. Both of you copy it into a **New Project**. Read it first: can you spot them? Then test it.
+This should be a dice: shake it for a number from **1 to 6**, and press **A** for a smile. But it has **two bugs**, and neither gets a red squiggle. Both of you copy it into a **[New Project](https://makecode.microbit.org/)**. Read it first: can you spot them? Then test it.
 
 ```python
 def on_gesture_shake():

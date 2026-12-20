@@ -7,7 +7,7 @@ Both of you in **Python** now: one types, the other checks every line, then swap
 Python really wins when you do the same thing lots of times. A **loop** does it for you.
 
 ### A loop
-Start a **New Project** and switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Type this:
+Start a **[New Project](https://makecode.microbit.org/)** and switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Type this:
 
 ```python
 for x in range(5):

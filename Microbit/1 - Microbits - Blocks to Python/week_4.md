@@ -22,7 +22,7 @@ answers = ["Yes", "No", "Maybe"]
 basic.show_string(answers[1])
 ```
 
-Type it in a **New Project** in Python. Which word shows? Every thing in a list has a **number** saying where it is (programmers say its **index**), and the numbers **start at 0**, like floors in a UK building: the ground floor is floor 0. So `answers[0]` is `"Yes"`. Change the `1` to `0`, then `2`. What happens with `3`?
+Type it in a **New Project** in Python, in MakeCode: https://makecode.microbit.org/ Which word shows? Every thing in a list has a **number** saying where it is (programmers say its **index**), and the numbers **start at 0**, like floors in a UK building: the ground floor is floor 0. So `answers[0]` is `"Yes"`. Change the `1` to `0`, then `2`. What happens with `3`?
 
 ![The simulator's micro:bit scrolling the word "No": answers[1] is the second thing in the list, because the numbers start at 0.](images/week_4/list.gif)
 

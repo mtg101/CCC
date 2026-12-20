@@ -4,7 +4,7 @@ Your first typed program: it says hello, shows a heart on button A, and your nam
 
 ![What you'll make, in the simulator: it scrolls Hello!, then shows a heart when button A is pressed.](../images/week_3/hello.gif)
 
-1. Start a **New Project**.
+1. Start a **[New Project](https://makecode.microbit.org/)**.
 2. Switch to **Python** before adding anything: use the switch at the top. If it says **JavaScript**, click the arrow ▾ next to it and pick **Python**.
 3. Delete anything already there, and type this (no copy and paste!), with your own name instead of Sam.
 

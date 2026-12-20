@@ -4,7 +4,7 @@ MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](.
 
 ![Challenge 3's rocket, drawn on the simulator's lights at the end of its countdown.](../images/week_3/rocket.png)
 
-Seven challenges, getting harder as you go down. Type each one in **Python** in a **New Project** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Only flip to **Blocks** at the end, to see what you made. Stuck on one line? Flip to Blocks, add that one block, and flip back: MakeCode writes the Python for you.
+Seven challenges, getting harder as you go down. Type each one in **Python** in a **[New Project](https://makecode.microbit.org/)** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**). Only flip to **Blocks** at the end, to see what you made. Stuck on one line? Flip to Blocks, add that one block, and flip back: MakeCode writes the Python for you.
 
 1. **A thermometer with opinions:** **if** it's below 18, show "COLD", **elif** (Python's short for "else if") below 24, a happy face, **else** "HOT". Use `input.temperature()`, and test it with the simulator's thermometer. Flip to Blocks: what did `elif` turn into?
 2. **Both buttons:** add something for A and B pressed together (hint: `Button.AB`).

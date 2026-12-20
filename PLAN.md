@@ -12,7 +12,7 @@ Parked until then: micro:bit 2 and 3 (still taking new ideas, but no building, t
 | Course | Next step |
 |---|---|
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Iterate when feedback comes in from the club |
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test every tutorial (Week 3 to Week 6, in order; Weeks 1 and 2 done), then refine it by hand, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test every tutorial (Week 4 to Week 6, in order; Weeks 1 to 3 done), then refine it by hand, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Parked, still taking ideas. Then build each week's circuit with a test kit, then order the class kit (about £401 with the test kit) |
 | [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Parked, still taking ideas. Then answer the kit questions (which robots, camera, drones); check the draft BOM |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
@@ -26,8 +26,8 @@ To do, when feedback comes in from the teachers, assistants and students who use
 Start at the [course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link **mb-btp**). The kit's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md) is mb-btp-bom.
 
 To do, in this order:
-- [ ] **Test every week's tutorials, Week 3 to Week 6 in order**, on a real micro:bit (Weeks 1 and 2 are done: Kuro reviewed them on 20 December 2026, and their tutorials, the radio, the light strips and the headphones on crocodile clips were tried for real in the 2026 classes): ours, the official ones we link to, and Weeks 3 to 5's big projects ([device_tests.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md)). Note what's too hard, too easy, too long or broken.
-- [ ] **Then refine the course by hand** with what the testing showed: Weeks 3 to 5's warm ups and big projects (the order, the size, enough for the hour), the official projects' lines, and anything that broke.
+- [ ] **Test every week's tutorials, Week 4 to Week 6 in order**, on a real micro:bit (Weeks 1 to 3 are done: Kuro reviewed them on 20 December 2026. Weeks 1 and 2's tutorials, the radio, the light strips and the headphones on crocodile clips were tried for real in the 2026 classes; Week 3 is official projects and simple blocks flipped to Python): ours, the official ones we link to, and Weeks 4 and 5's big projects ([device_tests.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md)). Note what's too hard, too easy, too long or broken.
+- [ ] **Then refine the course by hand** with what the testing showed: Weeks 4 and 5's warm ups and big projects (the order, the size, enough for the hour), the official projects' lines, and anything that broke.
 
 Later:
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If we cut, Claude changes the pages from 30 lights to 10.
@@ -102,4 +102,4 @@ A [sketch](Other%20Courses/Vibe%20Coding%20and%20Proper%20Development/course_ske
 
 ## All courses
 - [ ] **Licences** (the repo is now GPL-3.0 for code and CC BY-SA 4.0 for everything else, 15 December 2026): ask Tom to put his OK for the Scratch checkpoints skill in writing (a message is fine: he's said informally we can use it for classes and others can use it too, and he keeps the copyright), and to pick a licence (GPL-3.0, to match, would be ideal, and would cover our changes too); until then it's marked as shared with his permission; and check where these pictures came from (ours, or someone else's with a licence that allows it?): `Other Courses/Butlerian Jihad/chat_mesh.jpg`, `country_mesh.jpg` and `local_mesh.jpg`, `Scratch 2026-11/noits.png`, and Python Hackers' `leds_breadboard.jpg` and `.gif`.
-- **Kuro reviews every course Claude helped write, before it runs:** read each page as a student and as an assistant, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: micro:bit 1 (Blocks to Python: the shape of the classes is agreed, 13 December 2026, and Weeks 1 and 2 are reviewed, 20 December 2026; Weeks 3 to 6's code and tutorials still need trying for real), micro:bit 2 (Python Hackers), and each new course as it's written.
+- **Kuro reviews every course Claude helped write, before it runs:** read each page as a student and as an assistant, check it follows [learnings.md](Scratch%202026-11/learnings.md) and the conventions in [CLAUDE.md](CLAUDE.md), and try the code and tutorials for real. Still to review: micro:bit 1 (Blocks to Python: the shape of the classes is agreed, 13 December 2026, and Weeks 1 to 3 are reviewed, 20 December 2026; Weeks 4 to 6's code and tutorials still need trying for real), micro:bit 2 (Python Hackers), and each new course as it's written.
