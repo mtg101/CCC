@@ -141,6 +141,7 @@ And when you get home, it tells you how much gold you've got. Speech needs words
 ### Step 5: make it yours
 It's your story now. Some ideas:
 - **New places:** a river, a castle, a shop that sells a sword for 5 gold. Each one is another `elif place == ...:`, and a way in from somewhere else.
+  - **An `elif` for every place?** After a few, does it feel like there must be a simpler way? There is, if you know the trick: write every place down in one list: what it says, and where A and B go. That's your **data**. Then one short piece of code works for every place. Clever recipes like that (programmers call them **algorithms**), and good ways to lay out your ingredients (your data), are what the club's **Python course** teaches, with another teacher, on Raspberry Pis (small, cheap computers for learning to code).
 - **Pictures:** a picture for each place: a ready-made one (`display.show(Image.DUCK)`), or your own, with a number from 0 (off) to 9 (brightest) for each light, five rows of five, with `:` between the rows: `display.show(Image("09090:99999:99999:09990:00900"))` is a heart.
 - **Sounds:** `music.play(music.DADADADUM)` for the dragon. The built-in tunes are in the editor's **Reference** tab, under Music.
 - **Luck:** `random.choice(["left", "right"])`: does the dragon go left or right?
