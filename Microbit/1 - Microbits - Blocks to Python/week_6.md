@@ -28,7 +28,7 @@ Agree the plan and the test, one of you builds while the other tests, then swap.
 - Come back to the classroom when an assistant calls time.
 
 ### More
-For while the other pair is hiding, after the hunt, or if you finish early. **Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): on its page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas. In class, give them your pair's group number (`radio.config(group=7)`, after `radio.on()`), so they don't pick up everyone else's.
+For while the other pair is hiding, after the hunt, or if you finish early. For the official projects, press **Open in Python** on the project's page. In class, give them your pair's group number (`radio.config(group=7)`, after `radio.on()`), so they don't pick up everyone else's.
 
 **Your hunt, better:**
 - **A quieter beacon:** add `power=1` to the beacon's `radio.config` (it goes from 0 to 7, normally 6). Now the signal's weaker, so you have to get closer.

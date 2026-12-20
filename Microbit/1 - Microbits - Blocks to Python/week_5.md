@@ -29,13 +29,11 @@ Press **▶** on the simulator to try it, then [send it to your micro:bit](#send
 ### Today
 Each one opens in a new tab. Go in order.
 
-**Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): on its page, pick the **Python** tab and press **Open in Python**: it opens in python.microbit.org, ready to send. Then try its **Improve it** ideas.
-
 **Warm up:**
 1. **Things only MicroPython can do:** you've made it talk. Now **[four sounds at once](tutorials/w5_techno.md)**: try to play two tunes at once in MakeCode's blocks (you can't), then make beats in the Techno:bit tracker's Beat maker, where MicroPython plays four, and send them to your micro:bit.
 2. **[Find your way round the editor](tutorials/w5_editor.md):** where the help is, the simulator, and the popup list.
    - Then **[what's different from MakeCode](tutorials/w5_whats_different.md):** no "on button pressed" here: a loop that keeps checking instead.
-   - Then the official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop.
+   - Then the official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop. Press **Open in Python** on its page to open it here.
 3. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
    - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
 4. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.

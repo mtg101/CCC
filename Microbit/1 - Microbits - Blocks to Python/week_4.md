@@ -29,13 +29,11 @@ Type it in a **New Project** in Python. Which word shows? Every thing in a list 
 ### Today
 Each one opens in a new tab. Go in order.
 
-**Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): build it in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
-
 **Warm up:**
 1. **[A magic 8-ball, two ways](tutorials/w4_magic_8ball.md):** one of you in Blocks, one in Python. Which is quicker with 20 answers?
 2. **[Two races](tutorials/w4_two_races.md):** make everything twice as fast, and the 7 times table. **Swap** who does Blocks and who does Python.
 3. **[Loops and lists](tutorials/w4_loops_and_lists.md):** where Python really wins. Both of you in Python now: one types, one checks, then swap.
-   - Then the official **[Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/)**: random phrases for a poem or a story. Find its lists.
+   - Then the official **[Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/)**: random phrases for a poem or a story. Build it from its page's **MakeCode** code, flip it, find its lists.
 4. **[Find the bugs, with the debugger](tutorials/w4_debugger.md):** watch your code run one line at a time, and catch two bugs that get no red squiggle.
 
 **This week's big project: Copy me, a memory game**

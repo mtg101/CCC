@@ -37,13 +37,11 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 ### Today
 Each one opens in a new tab. Go in order: each one uses the one before.
 
-**Official** ones are the micro:bit makers' own projects (from the Micro:bit Educational Foundation): build it in Blocks from its page's **MakeCode** code, then flip to Python and read it. (The page's own **Python** tab is the other Python, the one we meet in Week 5.)
-
 **Warm up:**
 1. **[Read your first Python](tutorials/w3_read_python.md):** what each of those three lines means, and which block it came from.
 2. **[Type one yourself](tutorials/w3_type_your_own.md):** your first typed program, with a few tricks that save typing.
 3. **[Bug hunt](tutorials/w3_bug_hunt.md):** break your code on purpose, and learn what the red squiggles mean.
-4. **Variables:** the official **[Counter](https://microbit.org/projects/make-it-code-it/counter/)**: count with the buttons. Build it, flip it, find the variable.
+4. **Variables:** the official **[Counter](https://microbit.org/projects/make-it-code-it/counter/)**: count with the buttons. Build it in Blocks from its page's **MakeCode** code (not its Python tab: that's Week 5's Python), flip it, find the variable.
    - Then **[a hungry pet](tutorials/w3_hungry_pet.md)**: variables, by typing.
 
 **This week's big project: a pet to look after**
