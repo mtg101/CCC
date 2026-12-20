@@ -487,6 +487,10 @@ while True:
   { name: "Week 5 Sound with the strip: pin=None", editor: "micropython", code: () => MP + "import music\nmusic.play(music.NYAN, pin=None)\n" },
   ...[1, 2, 3, 4].map((step) => ({ name: `Week 5 Talking adventure: step ${step}`, editor: "micropython",
     uses: storyUses(storySteps[step - 1]), code: (b) => story(b, step) })),
+  { name: "Week 5 Talking adventure: step 2, a press while it talks is forgotten", editor: "micropython", uses: storyUses(2),
+    // In the tests the talking is instant (it's printed), so a sleep stands in for it, and A is pressed during it.
+    code: (b) => swap(story(b, 2), 'if choose() == "A":', 'sleep(4000)\nif choose() == "A":'), run: { actions: [500, "A"], wait: 6000,
+      expect: (l) => !said(l).some((x) => x.includes("forest") && !x.includes("walk outside")) || `answered before the question: ${JSON.stringify(l)}` } },
   { name: "Week 5 Talking adventure: step 3, home by A then A", editor: "micropython", uses: storyUses(3),
     code: (b) => story(b, 3), run: { actions: [7000, "A", 7000, "A"], wait: 9000,
       expect: (l) => said(l).some((x) => x.includes("You win!")) || `never got home: ${JSON.stringify(l)}` } },

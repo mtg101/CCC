@@ -4,7 +4,7 @@ The micro:bit tells a story out loud, and at every turn you choose: **A** or **B
 
 ![The talking adventure you'll build: from a dark cave, A walks outside to a forest and B lights a torch in a tunnel full of gold; the forest's A climbs a tree to home, and you win; the tunnel's A goes deeper, to a dragon, which lets you past to the forest if you give it your gold.](../ideas/choose_story.png)
 
-By the end it's about 50 lines, with places to go, gold to find and a dragon. Test each step in the simulator before the next: press **▶**, then the buttons under the micro:bit. The speech is quiet: hold the micro:bit near your ear.
+By the end it's about 50 lines, with places to go, gold to find and a dragon. Test each step in the simulator before the next: press **▶**, then the buttons under the micro:bit.
 
 ### Step 1: tell it
 A new program: delete what's there, and type:
@@ -26,6 +26,8 @@ from microbit import *
 import speech
 
 def choose():
+    button_a.was_pressed()
+    button_b.was_pressed()
     display.show("?")
     while True:
         if button_a.was_pressed():
@@ -43,6 +45,7 @@ else:
     speech.say("Zzzzz.")
 ```
 
+- **The first two lines forget any presses from before.** `was_pressed()` remembers a press until something asks, so a press made while it was still talking would answer straight away, before you'd heard the choice. Asking once, and ignoring the answer, wipes it.
 - **`return`** hands back the answer and leaves the function straight away, so it stops the `while True` inside it too.
 - **`def choose` goes at the top**, above the story: Python runs from the top down, so a function has to be written before the line that uses it.
 
@@ -75,6 +78,8 @@ while True:
 - In the cave, B doesn't change `place`, so you're still in the cave next time round.
 
 **Did it work?** Find your way home: A, then A. Then try B in the cave, and B in the forest.
+
+**That's a whole game already.** Out of time? Stop here, and you've made an adventure. Steps 4 and 5 add more if you have time.
 
 ### Step 4: gold, and a dragon
 Two new places, a tunnel and a dragon, and gold to carry. At the top, under `import speech`:
@@ -131,12 +136,12 @@ And when you get home, it tells you how much gold you've got. Speech needs words
         speech.say("From the top of the tree, you can see your way home. You win, with " + str(gold) + " gold coins!")
 ```
 
-**Did it work?** Get to the tunnel, then past the dragon. Then **[send it to your micro:bit](../week_5.md#send-it-to-your-microbit)**, and let someone else play your story.
+**Did it work?** Get to the tunnel, then past the dragon. Then the puzzle: can you get home **with** your gold? Then **[send it to your micro:bit](../week_5.md#send-it-to-your-microbit)**, and let someone else play your story. The micro:bit's speech is quiet: hold it near your ear.
 
 ### Step 5: make it yours
 It's your story now. Some ideas:
 - **New places:** a river, a castle, a shop that sells a sword for 5 gold. Each one is another `elif place == ...:`, and a way in from somewhere else.
-- **Pictures:** a picture for each place (`display.show(Image.DUCK)`, or your own: `Image("09090:...")`).
+- **Pictures:** a picture for each place: a ready-made one (`display.show(Image.DUCK)`), or your own, with a number from 0 (off) to 9 (brightest) for each light, five rows of five, with `:` between the rows: `display.show(Image("09090:99999:99999:09990:00900"))` is a heart.
 - **Sounds:** `music.play(music.DADADADUM)` for the dragon. The built-in tunes are in the editor's **Reference** tab, under Music.
 - **Luck:** `random.choice(["left", "right"])`: does the dragon go left or right?
 - **Swap with your partner:** play each other's stories. Can they get home?

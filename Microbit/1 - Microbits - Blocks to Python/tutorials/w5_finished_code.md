@@ -102,6 +102,8 @@ import music
 import random
 
 def choose():
+    button_a.was_pressed()
+    button_b.was_pressed()
     display.show("?")
     while True:
         if button_a.was_pressed():

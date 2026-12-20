@@ -12,7 +12,7 @@ Parked until then: micro:bit 2 and 3 (still taking new ideas, but no building, t
 | Course | Next step |
 |---|---|
 | [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Iterate when feedback comes in from the club |
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5 (Weeks 1, 3, 4 and 6 done), then refine it by hand, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5 (Weeks 1, 3, 4 and 6 done), then refine it with Claude, then Kuro's final review of each week, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Parked, still taking ideas. Then build each week's circuit with a test kit, then order the class kit (about £401 with the test kit) |
 | [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Parked, still taking ideas. Then answer the kit questions (which robots, camera, drones); check the draft BOM |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
@@ -33,7 +33,8 @@ To do, in this order. Weeks 1, 3, 4 and 6 are done (Kuro reviewed Weeks 1 to 4 o
   - **Learn the basics, as a student would:** Kuro hasn't used MakeCode's Python or python.microbit.org yet. First flip [Week 3](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_3.md)'s dice to Python and type a program in MakeCode. Then [Week 5](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_5.md)'s Start here (make it talk), [Find your way round the editor](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_editor.md), [what's different from MakeCode](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_whats_different.md) and [when it goes wrong](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_when_it_goes_wrong.md).
   - **The big project, [A talking adventure](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_story.md):** is it the right size for the hour?
   - **On a real micro:bit:** **Send to micro:bit** the first time (it puts MicroPython on); the talking (loud enough to hear in class?); [the light strip, in Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md) on crocodile clips, from python.microbit.org; and beats from the Techno:bit tracker sent to a micro:bit ([four sounds at once](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_techno.md)).
-- [ ] **Then refine the course by hand** with what the testing showed: Week 5's warm up and big project (the order, the size, enough for the hour), a read over Week 6, the official projects' lines, and anything that broke.
+- [ ] **Then refine the course with Claude**, page by page, with what the testing showed (like the talking adventure, 20 December 2026: Claude reviews a page, Kuro picks the changes): Week 5's warm up (the order, the size, enough for the hour), Week 6, the official projects' lines, and anything that broke.
+- [ ] **Then Kuro's final review of each week, by hand**, Week 1 to Week 6: read each handout and its tutorials as a student and as an assistant.
 
 Later:
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If we cut, Claude changes the pages from 30 lights to 10.
