@@ -73,7 +73,7 @@ Everyone should try their code in the **simulator** first. It's faster than down
 - Radio: is the pair on the **same radio group number**, and nobody else on it?
 - Light strip: is pin 0 on the JST lead's **green** wire, 3V on **red** and GND on **white**? Is the lead pushed fully onto the strip's plug, and does each clip grip bare wire, firmly (a loose clip shows only red)? Nothing lights: check the brightness isn't 0, then the clips. A micro:bit that keeps restarting when the lights come on: fewer lights, or lower brightness.
 - Light strip flickers when there's sound (Week 5)? Sound goes out of pin 0 too: add `pin=None` to the sound (`music.play(music.NYAN, pin=None)`).
-- Fruit piano does nothing? The student must hold the GND fruit (or the GND clip) with one hand while tapping the others.
+- Fruit piano does nothing? The student must hold the GND fruit (or the GND clip) with one hand while tapping the others. Still nothing? Work through the tutorial's [Nothing plays?](tutorials/w2_fruit_piano.md#code-it) steps: clip to clip first, then the GND orange, then each fruit, to find the broken bit.
 - Python won't run? Look at the red underline: usually indentation (the spaces at the start of a line), a missing `:` or bracket, or a capital letter in the wrong place.
 - Can't see all of MakeCode? The school's touchscreen laptops have tiny screens: zoom the browser out (**Ctrl** and **-**; **Ctrl** and **0** puts it back), or press **F11** for full screen.
 
@@ -107,7 +107,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 - **More:** More with clips (a human chain, what conducts, a speaker or headphones on clips), More with radio (Morse code, a guard alarm, a spy sensor, steering a light, a double pair), and More with the light strip (the light strip guide's Steps 3 and 4 and its stretch ideas). Not its Step 5 (flip it to Python): that's Week 3's surprise.
 - **Watch for:**
   - Messages going missing, or strangers' messages appearing: always the group number.
-  - Fruit piano silent: the student must hold the GND fruit while tapping the others. The clips bite the peel (a pinched-up fold of orange peel, or banana peel near the stalk); nothing goes into the fruit.
+  - Fruit piano silent: the student must hold the GND fruit while tapping the others. Still silent? Find the broken bit with the tutorial's [Nothing plays?](tutorials/w2_fruit_piano.md#code-it) steps: touch the two clips together first, then the GND orange and a clip, then each fruit. The clips bite the peel (a pinched-up fold of orange peel, or banana peel near the stalk); nothing goes into the fruit.
   - The strip: **pin 0** to the JST lead's **green** wire, **3V** to **red**, **GND** to **white**, clipped on firmly. Brightness 40 or less, and whole-strip flashes slower than about 3 a second. A micro:bit that keeps restarting: lower the brightness.
   - Speaker or headphones: unclip the strip first (both use pin 0). Pin 0 to the plug's tip, GND to the part nearest the cable (on headsets with a microphone, the next part along). Headphones away from ears for the first try, and wiped before they go back.
 

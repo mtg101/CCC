@@ -22,7 +22,13 @@ Try it in the simulator first: click the simulator's **P1** and **P2** pins, and
 
 Then [download it](../../connecting.md), hold the GND orange and tap the banana or the other orange. Music!
 
-**Nothing plays?** Are you holding the GND orange? Are the clips on the right pins, and biting the skin? Did you download your latest code?
+**Nothing plays?** Are you holding the GND orange? Did you download your latest code? Then find the broken bit, one step at a time, starting with no fruit at all:
+1. **Clip to clip:** touch the metal of the GND clip onto the metal of the pin 1 clip. A note should play. Nothing? Check that lead is on **GND** and the other is on **pin 1** (the gold strips, not the gaps between them), then try a different lead: one might be broken.
+2. **Orange on GND:** clip the GND lead back onto the orange and hold the orange in one hand. With your other hand, touch the metal of the pin 1 clip. A note? The orange works. Nothing? Move the GND clip to a different bit of peel, so its teeth bite in.
+3. **Banana on pin 1:** clip the pin 1 lead back onto the banana, keep holding the orange, and tap the banana. Nothing? Move that clip to a different bit of peel.
+4. Do the same for pin 2 and the other orange.
+
+Whichever step stops working is the broken bit.
 
 ### Why does it work? You're part of the circuit!
 A tiny electric current goes from the pin into the banana, through your finger, up your arm, across your body, down your other arm, into the GND orange and back to the micro:bit. It's far too small to feel. Let go of the GND orange and the circuit is broken, so nothing plays. (The gold logo is different: it feels your finger without needing GND.)
