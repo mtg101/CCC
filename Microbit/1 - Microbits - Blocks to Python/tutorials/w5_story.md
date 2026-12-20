@@ -52,7 +52,7 @@ else:
 **Did it work?** Wait for the `?`, then press **A** or **B**. A choice inside a choice inside a choice would soon get very indented, though. Step 3 has a better way.
 
 ### Step 3: places to go
-Each place in the story gets a name, and a variable, `place`, remembers where you are. A loop keeps going: say what's here, let them choose, and change `place` to where they go next. The story can go back to a place, so you can go round in circles, like a real adventure. **Replace** everything under `choose()` with this:
+Each place in the story gets a name, and a variable, `place`, remembers where you are. A loop keeps going: say what's here, let them choose, and change `place` to where they go next. The story can go back to a place, so you can go round in circles, like a real adventure. Keep `def choose():` and its lines, and **replace** everything **below** it (the `speech.say` and the `if`/`else`) with this:
 
 ```python
 place = "cave"
@@ -145,7 +145,7 @@ It's your story now. Some ideas:
 - **Pictures:** a picture for each place: a ready-made one (`display.show(Image.DUCK)`), or your own, with a number from 0 (off) to 9 (brightest) for each light, five rows of five, with `:` between the rows: `display.show(Image("09090:99999:99999:09990:00900"))` is a heart.
 - **Sounds:** `music.play(music.DADADADUM)` for the dragon. The built-in tunes are in the editor's **Reference** tab, under Music.
 - **Luck:** `random.choice(["left", "right"])`: does the dragon go left or right?
-- **Swap with your partner:** play each other's stories. Can they get home?
+- **Swap with the person next to you:** play each other's stories. Can they get home?
 
 ---
 

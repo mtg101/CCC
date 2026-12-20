@@ -14,7 +14,7 @@ display.show(Image.ALL_CLOCKS, loop=True, delay=100)
 Change it to `Image.ALL_ARROWS`. Make it spin faster.
 
 ### Pictures with brightness
-In MakeCode each light is on or off. Here it's **0** (off) to **9** (full brightness), one number per light, five per row, with `:` between the rows:
+In MakeCode's pictures each light is on or off. Here a picture can have a brightness for every light: it's **0** (off) to **9** (full brightness), one number per light, five per row, with `:` between the rows:
 
 ```python
 ghost = Image("09990:90909:99999:99999:90909")

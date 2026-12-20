@@ -876,7 +876,7 @@ basic.forever(on_forever)
         led.unplot(0, y2)
 basic.forever(on_forever)
 `,
-  rainbow: `strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)
+  rainbow: `strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_brightness(40)
 strip.show_rainbow(1, 360)
 def on_forever():

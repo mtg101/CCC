@@ -1,6 +1,6 @@
 # What we bought: micro:bits: Blocks to Python
 
-The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). Two later orders, for the light strips, aren't in the course's main steps yet: see [the end](#extras-for-the-light-strips). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
+The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). Two later orders for the light strips are at the end: the JST leads (now used in Weeks 2 and 5) and USB to crocodile clip cables (not needed yet). see [the end](#extras-for-the-light-strips). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
 
 ## In total: £160.41
 Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
@@ -25,7 +25,7 @@ Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bou
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) | Weeks 2 and 5: one strip per pair, plus a spare. Kept whole for now; once we have strip clips, each is cut into three 10-light pieces (21 strips) | 7 | £39.90 (£5.70 each) |
+| [M5Stack SK6812 light strip, 50 cm](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) | Weeks 2 and 5: one strip per pair, plus a spare. Kept whole for now; if we cut them (decided when the strip clips arrive: see PLAN), each makes three 10-light pieces (21 pieces) | 7 | £39.90 (£5.70 each) |
 | [Grove to male jumper cables, pack of 5](https://thepihut.com/collections/new-products-maker/products/grove-4-pin-male-jumper-to-grove-4-pin-conversion-cable-5-pcs-per-pack) | Meant to connect the strips, but they **don't fit** (found 16 December 2026): the jumper wires below replace them. Kept in the cupboard for anything with a Grove socket | 3 packs (15 cables) | £6.00 (£2 a pack) |
 | Postage | | | £3.99 |
 
@@ -39,7 +39,7 @@ Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bou
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [Strip clips: DFRobot FIT0865 3-pin LED strip connector cables, pack of 5](https://www.dfrobot.com/product-2470.html) | Weeks 2 and 5: to cut each strip into three 10-light pieces, so there's one per student. 14 needed, the rest spares | 5 packs (25 clips) for the club | £10.05 (£2.01 a pack) |
+| [Strip clips: DFRobot FIT0865 3-pin LED strip connector cables, pack of 5](https://www.dfrobot.com/product-2470.html) | Weeks 2 and 5, if we cut the strips: each into three 10-light pieces, so there's one per student. 14 needed, the rest spares | 5 packs (25 clips) for the club | £10.05 (£2.01 a pack) |
 | Postage | | | £14.88 |
 
 Kuro bought a sixth pack for himself in the same order (£2.01): it isn't counted here, and the club's share carries all the postage. They were out of stock at The Pi Hut, so ordering from DFRobot directly cost more in postage than the clips.

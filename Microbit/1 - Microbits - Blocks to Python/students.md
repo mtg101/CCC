@@ -12,7 +12,7 @@ It's called the **BBC micro:bit**: BBC is the British Broadcasting Corporation, 
 1. **Start here:** do this week's **Start here** step as soon as you sit down. It takes 5 minutes.
 2. **Today:** work through this week's **Today** list. Each one opens its own page in a new tab: your week's page stays open in the tab behind it. Finished? Pick anything from **More**.
 3. **Change it:** when something works, change the *code* to make it do something different. Then try the next one!
-4. **Try it in the simulator** first, then **Download** to your micro:bit.
+4. **Try it in the simulator** first, then **Download** to your micro:bit (Weeks 5 and 6: **Send to micro:bit**).
 
 ### Working in pairs (Weeks 2, 4 and 6)
 1. **Agree the plan and the test.**

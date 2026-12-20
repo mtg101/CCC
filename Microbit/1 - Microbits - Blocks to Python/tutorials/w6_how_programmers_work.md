@@ -3,7 +3,7 @@
 ![Explaining code to a rubber duck, line by line, out loud: halfway through, you spot the bug.](../ideas/rubber_duck.png)
 
 Nothing to make: an assistant talks this through at the end of Week 6, and you can read it any time. On this course you've already used lots of the habits professional programmers use every day:
-- **Small steps, tested as you go.** In Week 6: beacon, then detector, then levels, then smoothing, testing each one before the next. Never write a lot of code and test it all at the end.
+- **Small steps, tested as you go.** In Week 6: the beacon, then the detector's strength, then smoothing, then measuring, then levels, testing each one before the next. Never write a lot of code and test it all at the end.
 - **Working in pairs** (Weeks 2, 4 and 6). Professionals call it **pair programming**, and lots of teams work this way: one types, one checks, then swap.
 - **Debugging:** red squiggles (Week 3), the debugger (Week 4), `print` (Week 5), and reading error messages.
 - **Tests that run themselves** ([tests that check your code](w6_tests.md)). This course's own code is tested that way, every week.

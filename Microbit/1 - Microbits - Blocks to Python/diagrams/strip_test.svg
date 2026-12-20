@@ -109,11 +109,11 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="236.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
 <circle cx="266.0" cy="348" r="9" fill="#1b1b1b"/>
 <rect x="242.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
-<text x="266.0" y="311" class="pin on">0</text>
+<text x="266.0" y="311" class="pin">0</text>
 <rect x="328.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
 <circle cx="358.0" cy="348" r="9" fill="#1b1b1b"/>
 <rect x="334.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
-<text x="358.0" y="311" class="pin">1</text>
+<text x="358.0" y="311" class="pin on">1</text>
 <rect x="420.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
 <circle cx="450.0" cy="348" r="9" fill="#1b1b1b"/>
 <rect x="426.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
@@ -138,10 +138,10 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="210" y="750" class="tiny2">a 3-pin JST lead,</text>
 <text x="210" y="770" class="tiny2">its wires' ends</text>
 <text x="210" y="790" class="tiny2">stripped bare</text>
-<path d="M268,876 C268,730 266.0,744 266.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M268,876 C268,730 266.0,744 266.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="263.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
-<text x="282.0" y="604" class="tiny2 left">data</text>
+<path d="M268,876 C268,730 358.0,744 358.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M268,876 C268,730 358.0,744 358.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="355.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
+<text x="374.0" y="604" class="tiny2 left">data</text>
 <path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
 <path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="539.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
@@ -174,12 +174,12 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <circle cx="860" cy="922" r="4" fill="#777"/>
 <circle cx="874" cy="922" r="4" fill="#777"/>
 <rect x="565.0" y="962" width="302.0" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="716.0" y="976" class="label">The light strip, still whole (30 lights)</text>
-<path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
-<path d="M266.0,348 C266.0,459.0 266.0,459.0 266.0,570" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<path d="M257.0,382 L259.0,342 L266.0,336 L273.0,342 L275.0,382 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
-<line x1="266.0" y1="338" x2="266.0" y2="378" stroke="#222" stroke-width="1.5"/>
-<path d="M257.0,536 L259.0,576 L266.0,582 L273.0,576 L275.0,536 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
-<line x1="266.0" y1="580" x2="266.0" y2="540" stroke="#222" stroke-width="1.5"/>
+<path d="M358.0,348 C358.0,459.0 358.0,459.0 358.0,570" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M358.0,348 C358.0,459.0 358.0,459.0 358.0,570" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<path d="M349.0,382 L351.0,342 L358.0,336 L365.0,342 L367.0,382 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
+<line x1="358.0" y1="338" x2="358.0" y2="378" stroke="#222" stroke-width="1.5"/>
+<path d="M349.0,536 L351.0,576 L358.0,582 L365.0,576 L367.0,536 Z" fill="#2f9e44" stroke="#222" stroke-width="2"/>
+<line x1="358.0" y1="580" x2="358.0" y2="540" stroke="#222" stroke-width="1.5"/>
 <path d="M542.0,348 C542.0,459.0 542.0,459.0 542.0,570" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
 <path d="M542.0,348 C542.0,459.0 542.0,459.0 542.0,570" fill="none" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
 <path d="M533.0,382 L535.0,342 L542.0,336 L549.0,342 L551.0,382 Z" fill="#d93030" stroke="#222" stroke-width="2"/>
@@ -197,7 +197,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="122" y="1080" class="note left">2. The lead's wire ends are stripped bare, ready for the clips.</text>
 <line x1="72" y1="1101" x2="106" y2="1101" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1101" x2="106" y2="1101" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1106" class="note left">3. Pin 0 to the green wire (data).</text>
+<text x="122" y="1106" class="note left">3. Pin 1 to the green wire (data).</text>
 <line x1="72" y1="1127" x2="106" y2="1127" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1127" x2="106" y2="1127" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
 <text x="122" y="1132" class="note left">4. 3V to the red wire (power).</text>

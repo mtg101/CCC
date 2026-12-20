@@ -467,7 +467,7 @@ for y2 in range(4, -1, -1):
   { name: "Week 5 The light strip: chase and twinkle", editor: "micropython", code: () => MP +
 `import neopixel
 import random
-np = neopixel.NeoPixel(pin0, 30)
+np = neopixel.NeoPixel(pin1, 30)
 def chase(colour):
     for i in range(len(np)):
         np.clear()
@@ -484,7 +484,6 @@ while True:
         chase((0, 40, 0))
     twinkle()
 ` },
-  { name: "Week 5 Sound with the strip: pin=None", editor: "micropython", code: () => MP + "import music\nmusic.play(music.NYAN, pin=None)\n" },
   ...[1, 2, 3, 4].map((step) => ({ name: `Week 5 Talking adventure: step ${step}`, editor: "micropython",
     uses: storyUses(storySteps[step - 1]), code: (b) => story(b, step) })),
   { name: "Week 5 Talking adventure: step 2, a press while it talks is forgotten", editor: "micropython", uses: storyUses(2),
@@ -551,7 +550,7 @@ sleep(5000)
 display.scroll(a * b)
 `, run: { wait: 7000, expect: (l) => (l.length === 2 && /^say: What is \d+ times \d+\?$/.test(l[0]) && /^\d+$/.test(l[1])) || `got ${JSON.stringify(l)}` } },
   { name: "Week 5 challenge 5: a sound meter on the strip", editor: "micropython", uses: ["tutorials/w5_challenges.md#3"],
-    code: (b) => MP + "import neopixel\nnp = neopixel.NeoPixel(pin0, 30)\n" + b["tutorials/w5_challenges.md#3"] +
+    code: (b) => MP + "import neopixel\nnp = neopixel.NeoPixel(pin1, 30)\n" + b["tutorials/w5_challenges.md#3"] +
 `print(how_many(100))
 while True:
     lit = how_many(microphone.sound_level())
@@ -659,6 +658,8 @@ def on_forever():
         music.play_tone(262, 300)
     for note in notes:
         basic.show_number(len(notes) + notes[0] + note)
+    if score > 0 and not score > 100 or score < -5:
+        notes.append(392)
 basic.forever(on_forever)
 def on_button_pressed_a():
     basic.show_number(randint(1, 6) + input.temperature() + input.light_level() + input.running_time())
@@ -678,7 +679,7 @@ def on_received_string(receivedString):
     basic.show_string(receivedString)
 radio.on_received_string(on_received_string)
 radio.set_group(7)
-strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)
+strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_pixel_color(0, neopixel.colors(NeoPixelColors.RED))
 strip.show()
 ` },
@@ -709,7 +710,7 @@ log.add({"temperature": temperature()})
 music.pitch(262, 300)
 music.play(["C4:4", "D4", "E4"])
 speech.say("Hello")
-np = neopixel.NeoPixel(pin0, 30)
+np = neopixel.NeoPixel(pin1, 30)
 np[0] = (40, 0, 0)
 np.show()
 while True:

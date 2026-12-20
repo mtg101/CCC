@@ -2,16 +2,30 @@
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-bom](https://mtg101.github.io/CCC/mb-btp-bom)** ([TV version](https://mtg101.github.io/CCC/mb-btp-bom/tv))
 
-> **All bought** (from Kitronik and The Pi Hut, delivered by 15 December 2026; Amazon's JST leads, by 18 December 2026; DFRobot's strip clips, ordered 17 December 2026). This page is what we bought and why, for the next time we run the course, or another club. The fruit is bought each time. What we bought, and what it cost: [PURCHASES.md](PURCHASES.md).
-
 ## At a glance: what it costs
-**About £98, bought once, plus about £4 of fruit each time the course runs**, for a class of 12: light strips £43.89 (with postage), strip clips £20.91 (with postage), JST leads £11.99 and crocodile leads £21.60. Kuro strips the leads' wires once, before the course, with his own wire stripper (on the [kit list](KIT.md)).
+**For us: nothing left to buy but about £4 of fruit each time the course runs.** The rest was bought in December 2026 (what it cost: [PURCHASES.md](PURCHASES.md)).
+
+**For another club: about £77, bought once, plus the fruit**, for a class of 12: light strips £43.89 (with postage), JST leads £11.99 and crocodile leads £21.60. Kuro strips the leads' wires once, before the course, with his own wire stripper (on the [kit list](KIT.md)).
 
 Not on it, because we have them: **a micro:bit for each student, plus 2 spares** (14, each with a USB cable and battery pack). They're on the [kit list](KIT.md), with a link for a club that needs to buy them.
 
-Prices inc VAT. Kitronik's prices, postage and stock checked 13 December 2026 (all in stock). The Pi Hut's prices and stock checked 13 December 2026 (the strips: 11 left). DFRobot's strip clips checked 17 December 2026; Amazon's JST leads bought December 2026.
+## Click to buy
+**The Pi Hut: £43.89 for the light strips** (with £3.99 postage)
+- [ ] **Light strips** (one per pair, plus a spare): 7 × [M5Stack SK6812 strip, 50 cm, 30 lights](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812), £39.90
 
-Back to the [course plan](README.md) · What each week uses in class: [KIT.md](KIT.md)
+**Amazon: £11.99 for the strips' plugs**
+- [ ] **JST leads** (plug onto each strip, for the crocodile clips to grip): 1 × [3-pin JST leads, 10 pairs](https://www.amazon.co.uk/dp/B01DC0KIT2), £11.99
+
+**Kitronik: £21.60 for the crocodile leads** (free postage)
+- [ ] **Crocodile leads** (7 per pair, for the strip and the fruit piano): 6 × [Kitronik 2485 crocodile leads, 150 mm, pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), £21.60
+
+**Any supermarket: about £4 of fruit, the day before Week 2, each time**
+- [ ] **Bananas** (one per pair, for the fruit piano): 7 × [loose bananas](https://www.tesco.com/groceries/en-GB/products/275280804), about £1.12
+- [ ] **Easy peelers** (two per pair, for the fruit piano): 2 × [600 g bag](https://www.tesco.com/shop/en-GB/products/316925730), about £3
+
+**In all: about £77 bought once, plus about £4 of fruit each time.**
+
+Prices inc VAT, checked on the dates on each line below. Back to the [course summary](README.md) · What each week uses in class: [KIT.md](KIT.md)
 
 **How this fits with KIT.md:** KIT.md says what goes on the tables each week. This page is what anyone running the course needs to **buy**, with quantities and costs. Keep the two matching.
 
@@ -21,21 +35,27 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 - **Not counted: the club's 10 Pico kits.** They stay whole, in case we run a Pico course (see [CUPBOARD.md](../../CUPBOARD.md)). Nothing on this list is left off because of them.
 - A class of **12** (the most safeguarding allows). The strips, JST leads and fruit are for **pairs**: 6 pairs + 1 spare set = **7 sets**.
 - **Not on this list: the micro:bits.** One per student plus 2 spares (an assistant's demo, and cover for one broken or taken home by accident): 14, all V2, each with a USB cable (a data cable, not charge-only), battery pack and batteries. We had 11 (counted 12 December 2026) and bought 3 more Go packs in December 2026 (see [CUPBOARD.md](../../CUPBOARD.md)).
-- Prices are **inc VAT**, as ordered on 13 December 2026.
+- Prices are **inc VAT**, as ordered (the date is on each line).
 
 ## Weeks 2 and 5: light strips and fruit piano (7 sets: one per pair, plus a spare)
 Each pair shares one light strip and one set of fruit in Week 2 (a pair week), plugged into one of their two micro:bits, and neighbours share a strip in Week 5. So it's one set per two students, not per micro:bit: 12 students make 6 pairs, plus 1 spare set, so **7 sets**.
 
 | Item | Per pair | For 7 sets | Price | Notes |
 |---|---|---|---|---|
-| [**M5Stack SK6812 light strip**, 50 cm, 30 LEDs, weatherproof](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) (M5Stack A093) | 1 whole strip, until it's cut; then one 10-light piece each | 7 strips = **£39.90** | £5.70 each (The Pi Hut, 13 December 2026: only 11 left) | **Used in:** [Week 2](week_2.md) (the [light strip guide](christmas_lights.md)) and [Week 5: the light strip in Python](tutorials/w5_light_strip.md). Works like a WS2812 (NeoPixel) strip: MakeCode's **neopixel** blocks drive it. It has a **3-pin plug** fitted at its **input** end: a JST lead (below) plugs onto it. No soldering. (Its box also has a converter to a Grove plug: not used.) Runs from the micro:bit's 3V at brightness 40, with no resistor. **Clip on firmly:** with a loose clip it shows only red. Kept whole for now: whether to cut it into 10-light pieces with the strip clips (below) is decided when they arrive (see [PLAN](../../PLAN.md)). |
-| [**Strip clips**: DFRobot FIT0865 3-pin LED strip connector cables, single head, pack of 5](https://www.dfrobot.com/product-2470.html) | | 14 clips + spare = **3 packs** = **£6.03**, plus **£14.88** postage | £2.01 a pack when buying 6 (DFRobot, 17 December 2026) | **Used in:** only if the strips are cut into pieces (see [the light strip guide](christmas_lights.md)): not yet. If we cut each strip into **three 10-light pieces**: the first keeps the strip's plug, and the other two each need a clip (10 mm wide, 3 pins, wires already on). 7 strips make 21 pieces, one per student plus spares. Test one cut piece before cutting the rest: the strip's silicone coating may need peeling back from the cut end. Search for the part number, **FIT0865**: the name matches lots of other wires. |
+| [**M5Stack SK6812 light strip**, 50 cm, 30 LEDs, weatherproof](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) (M5Stack A093) | 1 whole strip | 7 strips = **£39.90** | £5.70 each (The Pi Hut, 13 December 2026) | **Used in:** [Week 2](week_2.md) (the [light strip guide](christmas_lights.md)) and [Week 5: the light strip in Python](tutorials/w5_light_strip.md). Works like a WS2812 (NeoPixel) strip: MakeCode's **neopixel** blocks drive it. It has a **3-pin plug** fitted at its **input** end: a JST lead (below) plugs onto it. No soldering. (Its box also has a converter to a Grove plug: not used.) Runs from the micro:bit's 3V at brightness 40, with no resistor. **Clip on firmly:** with a loose clip it shows only red. Kept whole for now: whether to cut it into 10-light pieces is decided when the strip clips arrive (see [Waiting on a decision](#waiting-on-a-decision-the-strip-clips)). |
 | [**3-pin JST leads**, male and female, 10 pairs](https://www.amazon.co.uk/dp/B01DC0KIT2) | 1 male lead | 7 + spares = **1 pack** = **£11.99** | £11.99 (Amazon, December 2026) | **Used in:** [Week 2](week_2.md) and [Week 5](tutorials/w5_light_strip.md): the strip's plug, for the crocodile clips. The male end plugs onto the strip's input plug; its three wires (on ours: green data, red power, white GND) are what the crocodile clips grip. Their ends come covered: strip the last 1 cm of each before the course (with Kuro's wire stripper: see the [kit list](KIT.md#assistant-prep)). Tested 18 December 2026: every colour, clipped on firmly. The female ends are spares. |
 | [Kitronik 2485 crocodile leads](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), 150 mm, pack of 10 in 5 colours | 7 | 49 leads + spares = 6 packs of 10 = **£21.60** (60 leads: 11 spare) | £3.60 a pack (Kitronik, 13 December 2026; the discount starts at 10 packs) | **Used in:** [Week 2: the fruit piano](tutorials/w2_fruit_piano.md) and the light strip, and [Week 5: the light strip in Python](tutorials/w5_light_strip.md). 3 for the strip's wires, 3 for the fruit piano, 1 spare. 150 mm, because the 100 mm ones ([2484](https://kitronik.co.uk/products/2484-crocodile-leads-10pk-alligator-clips-with-100mm-leads)) are too short to reach the strip comfortably. Check the cupboard first. |
 | [**Bananas**, loose](https://www.tesco.com/groceries/en-GB/products/275280804) | 1 | 7 bananas = **~£1.12** | ~16p each (Tesco, 12 December 2026) | **Used in:** [Week 2: the fruit piano](tutorials/w2_fruit_piano.md). Week 2's fruit piano, on pin 1. One per pair, plus a spare set. Any supermarket's will do. |
 | [**Easy peelers**](https://www.tesco.com/shop/en-GB/products/316925730) (clementines or satsumas), 600 g bag | 2 | 14 = 2 bags = **~£3** | ~£1.50 a bag (Tesco, 12 December 2026) | **Used in:** [Week 2: the fruit piano](tutorials/w2_fruit_piano.md). One the student holds, clipped to GND, and one on pin 2. A 600 g bag is usually 7 or 8 small ones: count them. Any orange will do. |
 
-**Fruit:** buy it the day before Week 2, so it's fresh and firm. Students mustn't eat it afterwards: it's had crocodile clips on it, and been handled by the whole class (and ask the Club Manager about allergies first). Take it home, or compost it.
+**Fruit:** buy it the day before Week 2, so it's fresh and firm. Students mustn't eat it afterwards: it's had crocodile clips on it, and been handled by the whole class. Take it home, or compost it.
+
+## Waiting on a decision: the strip clips
+Bought (ordered 17 December 2026: see [PURCHASES.md](PURCHASES.md)), but not used in any week yet, so not in the totals above. If we decide to cut the strips into 10-light pieces when they arrive (see [PLAN](../../PLAN.md)), they come into Weeks 2 and 5 and go back in the table and totals; if not, they go to Ruled out.
+
+| Item | Per pair | For 7 sets | Price | Notes |
+|---|---|---|---|---|
+| [**Strip clips**: DFRobot FIT0865 3-pin LED strip connector cables, single head, pack of 5](https://www.dfrobot.com/product-2470.html) | | 14 clips + spare = **3 packs** = **£6.03**, plus **£14.88** postage | £2.01 a pack when buying 6 (DFRobot, 17 December 2026) | **Used in:** only if the strips are cut into pieces (see [the light strip guide](christmas_lights.md)): not yet. If we cut each strip into **three 10-light pieces**: the first keeps the strip's plug, and the other two each need a clip (10 mm wide, 3 pins, wires already on). 7 strips make 21 pieces, one per student plus spares. Test one cut piece before cutting the rest: the strip's silicone coating may need peeling back from the cut end. Search for the part number, **FIT0865**: the name matches lots of other wires. |
 
 ## When it arrived
 All unpacked and counted on 17 December 2026: everything was there (see [CUPBOARD.md](../../CUPBOARD.md)). One strip was tried the same day, and lights up on the micro:bit's 3V. It showed only red at first: clipped on again, it showed every colour. On 18 December 2026 the JST leads were tried in place of the converter and jumper wires: they plug straight onto the strip, and the clips grip their stripped wires. Nothing else needs testing before the course (see [device_tests.md](device_tests.md)).

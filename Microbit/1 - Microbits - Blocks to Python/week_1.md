@@ -25,7 +25,7 @@ A micro:bit is a tiny real computer, with lights, buttons, sensors, a speaker an
 
 ### Today
 Each one opens in a new tab.
-1. **[The tour](tutorials/w1_tour.md):** names, buttons, sounds, a dice, sensors that hear and feel, and radio messages to a friend. **Done a micro:bit class with us before?** You've done the tour: skip to step 2.
+1. **[The tour](tutorials/w1_tour.md):** names, buttons, sounds, a dice, sensors that see, hear and feel, and radio messages to a friend. **Done a micro:bit class with us before?** You've done the tour: skip to step 2.
 2. **[Invent a machine](tutorials/w1_invent_a_machine.md):** join three things together with an **if**. What will yours do?
 3. **Change it:** whatever you made, what happens if you change *that number*? Can you make it happen on a *different* button? Only *sometimes*?
 
@@ -40,6 +40,7 @@ Quick games: pick any, and **change it** once it works.
 
 ### Before you go
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
+- **Missed this class, or want to play at home?** [The finished projects](tutorials/w1_finished_projects.md): every project from this week, finished, to open in MakeCode. **Not in class:** you learn by building it, so if you're stuck, ask an assistant.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 

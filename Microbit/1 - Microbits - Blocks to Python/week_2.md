@@ -19,23 +19,27 @@ Today you work **in pairs**: two micro:bits talking by radio, and things clipped
 Ask an assistant for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
 - **on start** → **radio set group** (your number)
 - **on button A pressed** → **radio send string** "hi"
-- **on radio received** receivedString → **show string** receivedString
+- **on radio received** receivedString → **show string** receivedString (drag the orange `receivedString` out of the **on radio received** block)
+
+The radio blocks are in **Radio**; **on button A pressed** is in **Input**, and **show string** in **Basic**.
 
 ![Two simulated micro:bits: pressing A on the top one sends "hi", and it scrolls across the other one's lights.](images/week_1/chat.gif)
 
 ![Two boxes. Group 1: you and your partner, whose micro:bits send each other messages. Group 2: another pair, who only hear each other.](ideas/radio_groups.png)
 
-Put the same code on both micro:bits and press A. Then send pictures, or numbers, instead.
+[Download](#download-it-to-your-microbit) the same code to both micro:bits, and press A. Then send numbers instead (**radio send number**), and show a different picture for each number.
 
 ### Today
-Each one opens in a new tab. Take turns: one builds, one tests.
+Each one opens in a new tab. Take turns: one builds, one tests. **One of your micro:bits gets the fruit, the other the light strip:** they both use pin 1, so they can't share.
 1. **[A fruit piano](tutorials/w2_fruit_piano.md):** fruit on crocodile clips becomes a piano, and you're part of the circuit.
 2. **A light strip:** clip on a strip of 30 colour-changing lights. In the [light strip guide](christmas_lights.md#wiring-it-up), do **Wiring it up**, then **Step 1** (the whole strip red) and **Step 2** (a rainbow chase). An assistant will show you the three clips. Keep the **brightness at 40 or less**.
 3. **Join them together:** use the radio to connect one partner's micro:bit to the other's lights or fruit.
    - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
-   - **Lights that hear a message:** the strip flashes when a message arrives.
-   - **A long-distance piano:** tapping your fruit sends the note number, and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
+   - **Lights that hear a message:** the strip flashes when a message arrives (no faster than 3 flashes a second).
+   - **A long-distance piano:** tapping your fruit sends the note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
    - Your own idea!
+
+![The light strip in MakeCode's simulator: crocodile clips from pin 1, 3V and GND, and a rainbow moving along the lights.](images/week_2/rainbow.gif)
 
 ### More
 - **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), and a speaker or headphones on crocodile clips.
@@ -49,8 +53,9 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 
 ### Before you go
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
+- **Missed this class, or want to play at home?** [The finished projects](tutorials/w2_finished_projects.md): every project from this week, finished, to open in MakeCode. **Not in class:** you learn by building it, so if you're stuck, ask an assistant.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
-- Unclip everything and put the strip, crocodile clips, headphones and fruit back where an assistant says. Don't eat the fruit: it's had crocodile clips in it!
+- Unclip everything and put the strip, crocodile clips, headphones and fruit back where an assistant says. Don't eat the fruit: lots of hands and clips have been on it!
 
 ---
 

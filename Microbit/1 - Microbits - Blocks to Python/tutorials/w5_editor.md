@@ -21,4 +21,4 @@ Find three things in **API** you didn't know the micro:bit could do. Try one: ty
 
 ---
 
-Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: [what's different from MakeCode](w5_whats_different.md).
+Done? Go back to the tab with [Week 5's page](../week_5.md), and try something else from **More**.

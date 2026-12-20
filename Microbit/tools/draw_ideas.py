@@ -15,7 +15,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
         rubber_duck      Week 6: explain your code out loud, and spot the bug
         data_log         Week 5: on battery, the micro:bit writes a row of readings every 10 seconds
-        tune_as_text     Week 5: a tune is text: "C4:4" is the note, which C, and how many beats
+        tune_as_text     Week 5: a tune is text: "C4:4" is the note, which C, and how long (in ticks)
         choose_story     Week 5: the talking adventure: its places, and where A and B go
     micro:bits: Python Hackers, ideas/:
         echo             Week 2: how the distance sensor measures, with an echo
@@ -493,12 +493,12 @@ def tune_as_text():
     p = Pic("A tune is text: each note says which note, and how long", 420)
     p.text(500, 130, '"C4:4"', "big", font_size="54px", font_family="Consolas, Menlo, monospace")
     for x, tx, label, sub, colour in ((432, 260, "C", "the note", RED), (480, 500, "4", "which C: the\nmiddle one", BLUE),
-                                       (552, 740, ":4", "4 beats long", GREEN)):
+                                       (552, 740, ":4", "4 ticks long:\none beat", GREEN)):
         p.arrow(x, 150, tx, 225, colour, width=3)
         p.text(tx, 258, label, "name", fill=colour)
         for i, line in enumerate(sub.split("\n")):
             p.text(tx, 280 + i * 19, line)
-    p.notes(360, ['"D4" after it has no beats: it keeps the last one. A list of these in order is a whole tune.'])
+    p.notes(360, ['"D4" after it has no length: it keeps the last one. A list of these in order is a whole tune.'])
     return p
 
 

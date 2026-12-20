@@ -54,14 +54,14 @@ Then, just after `message, strength, time = details`, pushed in as far as that l
 `readings = []` goes **before** the loop, so the list starts empty once and then keeps its readings: inside the loop, it would be emptied every time round. `append` adds to the end of the list, `pop(0)` takes the oldest one off the front (it's item 0!), and `sum` adds them all up. `//` divides and throws away the remainder. `len(readings)` is how many there are, so you divide by that: at the start, there are fewer than 3. [Send your code to the micro:bit](../week_6.md#send-it-to-your-microbit) again, stand still: steadier?
 
 ### Step 3: measure it
-Now find out what the numbers really are, in **our** rooms. Leave your beacon on a table in the classroom. Take the detector to each place below, stand still for a few seconds, and write down the number it settles on (on your sticky note, or paper):
+Now find out what the numbers really are, in **our** rooms. Leave your beacon on a table in the classroom. Take the detector to each place below (outside the classroom, follow the hunt's rules on [Week 6's page](../week_6.md)), stand still for a few seconds, and write down the number it settles on (on paper):
 
 | Where | Strength |
 |---|---|
 | Right next to the beacon | |
 | The other side of the classroom | |
 | At the classroom door | |
-| In the next room (with an assistant) | |
+| In the next room | |
 | As far away as you're allowed to go | |
 
 Then **add your numbers to the class board**: an assistant will draw this table on the whiteboard. Are other pairs' numbers the same as yours? What could make them different?
@@ -121,3 +121,7 @@ The first number is the note (higher numbers are higher notes: 200 at level 0, u
 
 ### Ready for the hunt
 Walk to the other side of the classroom and back. Does the level go down, then up again, with a pulse every second? Then you're ready: go back to the tab with [Week 6's page](../week_6.md) for the hunt. (For the hunt, you change the group number to the other pair's.) After the first hunt, tune it again: did 9 mean "it's right here"?
+
+---
+
+[← Week 6](../week_6.md)

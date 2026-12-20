@@ -94,7 +94,7 @@ Which was easier? (Blocks might win this one! That's fine: it's good at some thi
 
 ### Sparkle
 Shake it, and 100 random LEDs flicker on and off, really fast, like sparkles.
-- **Blocks:** **on shake** → **repeat** 100 times: **toggle x** (**pick random** 0 to 4) **y** (**pick random** 0 to 4) (in **Led**, under **more**), then **pause** 20.
+- **Blocks:** **on shake** → **repeat** 100 times: **toggle x** (**pick random** 0 to 4) **y** (**pick random** 0 to 4) (in **Led**), then **pause** 20.
 - **Python:**
 
 ```python

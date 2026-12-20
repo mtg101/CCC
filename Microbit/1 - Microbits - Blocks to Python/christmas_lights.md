@@ -24,27 +24,27 @@ You can do all of this in the **simulator** first, with no strip at all. MakeCod
 
 ## Wiring it up
 Plug the JST lead onto the strip's plug, on its input end, where its little printed **arrows** point **away** from it. Then three crocodile clips, from the micro:bit's big pins to the lead's three bare wire ends:
-- **Pin 0** to the **green** wire: **DIN**, data in, where your code talks to the lights.
+- **Pin 1** to the **green** wire: **DIN**, data in, where your code talks to the lights. (Not pin 0: the micro:bit's sound comes out of pin 0 too, and would upset the lights.)
 - **3V** to the **red** wire: **5V**, the power. The lights run fine on 3 V, just a little dimmer.
 - **GND** to the **white** wire: **GND**. This is the one people forget.
 
 Your lead's colours different? Go by the labels printed on the strip (5V, DIN, GND), and follow each wire.
 
-![Wiring diagram: a JST lead plugged onto the strip's input plug, and crocodile clips from micro:bit pin 0 to its green wire (DIN), from 3V to the red wire (5V), and from GND to the white wire (GND).](diagrams/xmas_microbit_power.png)
+![Wiring diagram: a JST lead plugged onto the strip's input plug, and crocodile clips from micro:bit pin 1 to its green wire (DIN), from 3V to the red wire (5V), and from GND to the white wire (GND).](diagrams/xmas_microbit_power.png)
 
 If the micro:bit keeps restarting, or acts strangely when the lights come on, the lights want more power than it can give: turn the brightness down.
 
 ## Step 1: Light it up
 1. In MakeCode, click **Extensions** (under the blocks list, or in the ⚙ menu) and search **neopixel**. Add it. A new **Neopixel** drawer appears. An extension like this is a **driver**: code someone else wrote that knows how to talk to one kind of part (here, the tiny chip on each light), so your blocks only have to say which colours.
 2. Build this in **on start**:
-   - **set strip to NeoPixel at pin P0 with 30 leds as RGB (GRB format)** (the number of lights on your strip)
+   - **set strip to NeoPixel at pin P1 with 30 leds as RGB (GRB format)** (the number of lights on your strip)
    - **strip set brightness 40**
    - **strip show color red**
 3. Look at the simulator: you should see a red strip. [Download it](../connecting.md). Red lights? You've done the hard bit!
 
 If the colours come out wrong (red shows as green), your strip uses a different colour order. Try the other formats in the dropdown.
 
-**Only red, or only some lights?** A crocodile clip isn't gripping well: clip each one on again, firmly, right round the micro:bit's rings. Red needs the least power, so it's the colour left when a clip loses some.
+**Only red, or only some lights?** A crocodile clip isn't gripping well: clip each one on again, firmly, onto the gold strip (through its hole, if you can). Red is the easiest colour to light, so it's the one left when a clip loses some.
 
 ## Step 2: Rainbow chase
 Keep the **set strip** and **set brightness** blocks, and swap **show color** for **strip show rainbow from 1 to 360**. Then:
@@ -52,12 +52,13 @@ Keep the **set strip** and **set brightness** blocks, and swap **show color** fo
 
 Each time round the loop, every colour moves one light along, and the last one wraps back to the start.
 
-![The light strip in MakeCode's simulator: crocodile clips from pin 0, 3V and GND, and a rainbow moving along the lights.](images/week_2/rainbow.gif)
+![The light strip in MakeCode's simulator: crocodile clips from pin 1, 3V and GND, and a rainbow moving along the lights.](images/week_2/rainbow.gif)
 
 **Change it:** make it faster or slower. Rotate by -1 to go the other way. What does **show rainbow from 1 to 120** look like?
 
 ## Step 3: More patterns to try
 **Twinkle:** green tree, white sparkles.
+- Make a variable called `spot` first, in **Variables**.
 - **on start**: set up the strip as before, then **strip show color green**
 - **forever**:
   - **set** `spot` **to pick random 0 to (strip length - 1)**
@@ -71,6 +72,7 @@ Each time round the loop, every colour moves one light along, and the last one w
 - **forever** → **strip rotate pixels by 1** → **strip show** → **pause 300 ms**
 
 **Fill up:** lights come on one at a time, then all go off and it starts again.
+- **on start**: set up the strip as before.
 - **forever** → **for index from 0 to (strip length - 1)** → **strip set pixel color at** index **to gold** (use **red green blue** with 255, 180, 0) → **strip show** → **pause 80 ms**. After the loop: **pause 1000** → **strip clear** → **strip show**.
 
 **Change it:** pick your own colours with the **red green blue** block, or use **hue saturation luminosity** for smooth colour changes. Make the twinkle pick a random colour each time. Can you make three-colour stripes?
@@ -90,10 +92,12 @@ Make one program with all your patterns, and switch between them:
 "One step" is important: each time round **forever**, do just one move of the pattern, not the whole thing. Then your buttons still work straight away.
 
 ## Step 5: Flip it to Python
+*In class, this one's for Week 3: save it till then.*
+
 Click **Python** at the top of MakeCode. Here's the rainbow chase:
 
 ```python
-strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)
+strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_brightness(40)
 strip.show_rainbow(1, 360)
 
@@ -107,7 +111,7 @@ basic.forever(on_forever)
 And the twinkle, typed straight into Python:
 
 ```python
-strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)
+strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_brightness(40)
 strip.show_color(neopixel.colors(NeoPixelColors.GREEN))
 
@@ -130,7 +134,7 @@ from microbit import *
 import neopixel
 import random
 
-np = neopixel.NeoPixel(pin0, 30)
+np = neopixel.NeoPixel(pin1, 30)
 
 while True:
     spot = random.randint(0, len(np) - 1)
@@ -144,11 +148,11 @@ while True:
 (Brightness is done by keeping the numbers small: **40 or less** out of 255.)
 
 ## Sound and lights
-The micro:bit sends sound out of pin 0 as well as its speaker. If you add music and the lights go crazy, add **set audio pin enabled false** in **on start** (in MicroPython, add `pin=None` to the sound: `music.play(music.NYAN, pin=None)`).
+The micro:bit sends its sound out of pin 0 as well as its speaker. That's why the strip's on pin 1: music and lights work together. (Moved the strip to pin 0? Then add **set audio pin enabled false** in **on start**, or the lights go crazy when music plays.)
 
 ## Not working?
-- Nothing lights at all: is **pin 0** on the **yellow** wire, **3V** on **red** and **GND** on **black**? Are the clips biting the wires' metal pins? Is the brightness more than 0?
-- Only the first light works, or random flickering: check the GND clip again, and keep the clip leads short.
+- Nothing lights at all: is **pin 1** on the **green** wire, **3V** on **red** and **GND** on **white**? Is each clip biting the bare metal end of its wire? Is the brightness more than 0?
+- Only the first light works, or random flickering: check the GND clip again, or try a different lead.
 - Wrong colours: try a different format in the **set strip** block (RGB (GRB format), RGB (RGB format), RGB+W).
 - Works in the simulator but not for real: did you actually **download** it? And does **set strip** say how many lights your strip really has (**30** for ours)?
 
@@ -160,4 +164,4 @@ The micro:bit sends sound out of pin 0 as well as its speaker. If you add music 
 - **Snow falling:** hang the strip straight down and make white dots drop from top to bottom.
 - **Countdown:** one more light comes on each time you press A, for the last 8 days before your celebration.
 - **Other celebrations:** an 8-candle **menorah** for Hanukkah (A adds one candle each night, and the micro:bit's own screen can be the shamash), 7 lights in red, black and green for a Kwanzaa **kinara**, rows of warm flickering diyas for Diwali, or red and gold for Lunar New Year.
-- **Show us!** Bring a photo or video to club. We'd love to see it.
+- **Show your family!** Switch them on for them, and teach them to change a colour.

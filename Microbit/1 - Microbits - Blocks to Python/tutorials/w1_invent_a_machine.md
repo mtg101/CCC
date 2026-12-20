@@ -1,6 +1,6 @@
 # Week 1 · micro:bits: Blocks to Python
 ## Invent a machine
-Invent your own machine by joining **three** things together with an **if**: a block that only runs what's inside it when something is true. One class invented this: cover the light sensor, then shout at it, and it rolls a dice. If you get a 6, it plays a tune! What will yours do?
+Invent your own machine by joining **three** things together with an **if**: a block that only runs what's inside it when something is true. One class invented this: cover the light sensor (the lights on the front: they sense light too), then shout at it, and it rolls a dice. If you get a 6, it plays a tune! What will yours do?
 
 Start a **New Project** in MakeCode: https://makecode.microbit.org/
 

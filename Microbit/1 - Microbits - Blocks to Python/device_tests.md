@@ -1,16 +1,42 @@
 # Testing on real micro:bits: micro:bits: Blocks to Python
-Back to the [course plan](README.md). **None of this has to be done before the course** (decided 17 December 2026): if the fruit won't work, students hold and touch the crocodile clips' metal instead (and working out fruit against fingers is part of the fun), and students measure the treasure hunt's levels themselves. It's here as a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
+Back to the [course summary](README.md). **None of this has to be done before the course** (decided 17 December 2026): if the fruit won't work, students hold and touch the crocodile clips' metal instead (and working out fruit against fingers is part of the fun), and students measure the treasure hunt's levels themselves. It's here as a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026, all but the strip clips), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
 
-**Only the parts that really need testing** are here: the fruit piano, crocodile clips, and sound and radio with the light strip (Week 2), and the radio treasure hunt (Week 6). The small tutorials aren't: they're still being refined, they're short, and Class 5 of the Scratch course already tried the sensors, radio and downloading on real micro:bits with students. Code that only needs the editor (does it compile, flip to Blocks, give the answer the page says) is tested automatically instead: see [the end of this page](#checked-in-the-simulator-instead).
+**Only the parts that really need testing** are here, matching [PLAN](../../PLAN.md): the fruit piano and the light strip in Blocks (Week 2), and what only a real micro:bit shows in Week 5 (sending, how loud the talking is, the strip in Python, tracker beats). Week 6 needs no testing (students work things out themselves, and if the hunt goes wrong, that's good learning too), but its checks are kept, as optional, for when something goes wrong. The small tutorials aren't: they're still being refined, they're short, and Class 5 of the Scratch course already tried the sensors, radio and downloading on real micro:bits with students. Code that only needs the editor (does it compile, flip to Blocks, give the answer the page says) is tested automatically instead: see [the end of this page](#checked-in-the-simulator-instead).
 
 **How to use it:** tick each box as you go, and jot what really happened next to anything that didn't match (a number, an error message, "too quiet"). Then hand the page back to Claude: each test names the page to change if it fails.
 
-Three sessions, by what's on the table:
-1. [At home: the treasure hunt, on two micro:bits](#session-1-at-home-the-treasure-hunt-on-two-microbits) (about 30 minutes). Can be done now.
-2. [At home with the kit: the strip, clips and fruit](#session-2-at-home-with-the-kit-the-strip-clips-and-fruit) (about 1 hour). Can be done now.
-3. [At the club: our rooms, for the treasure hunt](#session-3-at-the-club-our-rooms-for-the-treasure-hunt) (about 10 minutes): which rooms, and a quick check the signal changes from room to room.
+Four sessions, by what's on the table:
+1. [At home with the kit: Week 2's strip, clips and fruit](#session-1-at-home-with-the-kit-week-2s-strip-clips-and-fruit) (about 1 hour).
+2. [At home: Week 5 on a real micro:bit](#session-2-at-home-week-5-on-a-real-microbit) (about 45 minutes).
+3. [Optional, at home: the treasure hunt, on two micro:bits](#session-3-optional-at-home-the-treasure-hunt-on-two-microbits) (about 30 minutes).
+4. [At the club: our rooms, for the treasure hunt](#session-4-at-the-club-our-rooms-for-the-treasure-hunt) (about 10 minutes): which rooms are ours (needed), and a quick check the signal changes from room to room (optional).
 
-## Session 1: at home: the treasure hunt, on two micro:bits
+## Session 1: at home with the kit: Week 2's strip, clips and fruit
+**You need:** 2 micro:bit V2s, 2 battery packs with fresh batteries, a USB data cable and a laptop with Chrome or Edge, plus **one** light strip with a JST lead plugged on (its wires' ends stripped), 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one.
+
+### Week 2's fruit piano and clips
+- [ ] **The fruit piano** ([tutorial](tutorials/w2_fruit_piano.md)): GND to an easy peeler held in one hand, pin 1 to the banana, pin 2 to the other easy peeler. Do the clips hold when they bite the peel? Does tapping each fruit play its note, every time? Does letting go of the GND orange stop it? Does the logo's note play?
+- [ ] **What conducts?** The spoon and foil (should work), paper and a plastic ruler (shouldn't). Then the **pencil line**: does a thick 2B line set off pin 1? (If not, the pencil comes off the page and out of [KIT.md](KIT.md).)
+- [ ] **Sound on crocodile clips:** pin 0 to the plug's tip, GND to the part nearest the cable. Your speaker: loud? The headset: loud or quiet (hold it away from your ears first), and does GND need the next part along? Then **set built-in speaker OFF**: only the clips play?
+- [ ] **Sound and the strip together:** a tune while the strip's lit, on pin 1. Does the strip stay steady? (It's on pin 1 so the sound, which also goes out of pin 0, can't upset it.)
+
+### Week 2's light strip, in Blocks
+The strips have only been tried with MicroPython so far.
+- [ ] **The [light strip guide](christmas_lights.md)'s Blocks:** Wiring it up, then Step 1 (the whole strip red), Step 2 (a rainbow), Step 3 (twinkle, candy cane, fill up) and Step 4 (switch patterns with the buttons). Do they all work as the guide says, at brightness 40?
+
+### Radio and the strip, with both micro:bits
+- [ ] **A remote control** ([Week 2's Today](week_2.md#today), step 3): A on one micro:bit sends 1, the other's strip goes red.
+- [ ] **Lights that hear a message** ([Week 2's Today](week_2.md#today), step 3): the strip flashes when a message arrives.
+- [ ] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
+
+## Session 2: at home: Week 5 on a real micro:bit
+**You need:** a micro:bit V2, a USB data cable, a laptop with Chrome or Edge, one light strip with its JST lead and 4 crocodile leads, and your speaker or a headset if you have one. Learning the editor as a student would (Week 3's flip to Python, Week 5's first pages) is on PLAN too: do it first, then these.
+- [ ] **Send to micro:bit, the first time** ([Week 5's Send it](week_5.md#send-it-to-your-microbit)): it puts MicroPython on, so it's slow. Does pairing work as the page says? Then send again: quicker?
+- [ ] **The talking** ([Start here](week_5.md)): loud enough to hear in a classroom? Near your ear? With headphones or your speaker on crocodile clips?
+- [ ] **[The light strip, in Python](tutorials/w5_light_strip.md)**, on crocodile clips, sent from python.microbit.org: does it light as the page says?
+- [ ] **[Four sounds at once](tutorials/w5_techno.md):** make beats in the Techno:bit tracker's Beat maker and send them to the micro:bit. Do all four tracks play?
+
+## Session 3: optional, at home: the treasure hunt, on two micro:bits
 **You need:** 2 micro:bit V2s, 2 battery packs with fresh batteries, a USB data cable, a laptop with Chrome or Edge, and a phone.
 
 Students measure the real levels in class and choose their own numbers (the [detector](tutorials/w6_detector.md)'s Steps 3 and 4), so this only checks the code works, and that the strength changes enough with distance for that to be worth doing.
@@ -25,23 +51,10 @@ Students measure the real levels in class and choose their own numbers (the [det
 - [ ] **Which way is it?** ([challenge 1](tutorials/w6_challenges.md)): detector against your chest, turn round slowly. Does the level change enough to tell which way the beacon is?
 - [ ] **Found it, both ends** ([challenge 7](tutorials/w6_challenges.md)): does the beacon hear `"found"` with `radio.receive()` between its beeps, and play its tune?
 
-## Session 2: at home with the kit: the strip, clips and fruit
-**You need:** the same 2 micro:bits, battery packs, cable and laptop as session 1, plus **one** light strip with a JST lead plugged on (its wires' ends stripped), 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one.
-
-### Week 2's fruit piano and clips
-- [ ] **The fruit piano** ([tutorial](tutorials/w2_fruit_piano.md)): GND to an easy peeler held in one hand, pin 1 to the banana, pin 2 to the other easy peeler. Do the clips hold when they bite the peel? Does tapping each fruit play its note, every time? Does letting go of the GND orange stop it? Does the logo's note play?
-- [ ] **What conducts?** The spoon and foil (should work), paper and a plastic ruler (shouldn't). Then the **pencil line**: does a thick 2B line set off pin 1? (If not, the pencil comes off the page and out of [KIT.md](KIT.md).)
-- [ ] **Sound on crocodile clips:** pin 0 to the plug's tip, GND to the part nearest the cable. Your speaker: loud? The headset: loud or quiet (hold it away from your ears first), and does GND need the next part along? Then **set built-in speaker OFF**: only the clips play?
-- [ ] **Sound and the strip together:** a tune while the strip's lit. Does the strip flicker or go wrong colours? If so, does **set audio pin enabled false** (in MakeCode) and `pin=None` (in MicroPython) fix it? (If it flickers, the fix goes on Week 2's handout.)
-
-### Radio and the strip, with both micro:bits
-- [ ] **A remote control** ([Week 2's Today](week_2.md#today), step 3): A on one micro:bit sends 1, the other's strip goes red.
-- [ ] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
-
-## Session 3: at the club: our rooms, for the treasure hunt
+## Session 4: at the club: our rooms, for the treasure hunt
 **You need:** 2 micro:bits with battery packs, after class on any Saturday before Week 6 (about 10 minutes).
 - [ ] **Agree which rooms are ours** for the hunt, and whether students can use them, with the Club Manager or the school.
-- [ ] **A quick walk:** the beacon in the classroom, the detector (Steps 1 and 2) in each of our rooms. Does the strength still change from room to room on our floor? (Students do the real measuring in class.)
+- [ ] **Optional, a quick walk:** the beacon in the classroom, the detector (Steps 1 and 2) in each of our rooms. Does the strength still change from room to room on our floor? (Students do the real measuring in class.)
 
 ## Checked in the simulator instead
 Code that only needs the editor is tested **automatically**, every week, by the [micro:bit code tests](../../TESTS.md#microbit-code-tests): every piece of Python on this course's pages (and an answer to each challenge) runs in the real MakeCode and python.microbit.org, headless, checking for red squiggles, that it flips to Blocks, and that it shows what the page says. So `range(4, -1, -1)`, the read-the-code answers, `2 ** 100`, the bug hunt's squiggles, the tests page's `AssertionError` and the rest need no micro:bit.

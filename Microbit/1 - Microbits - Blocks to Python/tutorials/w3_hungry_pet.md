@@ -30,10 +30,10 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 ### Change it
 Flip to Blocks: where did your variables go? Then flip back and change the Python:
 - Give your pet your own name for it.
-- Button B: the pet eats, so `food` goes down by 1. When `food` gets to 0, show a sad face. (Stuck on a line? Flip to **Blocks**, add the block you need, and flip back: MakeCode writes the Python for you.)
+- Button B: the pet eats, so `food` goes down by 1. When `food` gets to 0, show a sad face (hint: `if food == 0:`: two equals asks a question, more on that in the next project). (Stuck on a line? Flip to **Blocks**, add the block you need, and flip back: MakeCode writes the Python for you.)
 - A shortcut: `food += 1` does the same as `food = food + 1`. Try it.
 - Try `food = "3"` (with quotes) at the top. What goes wrong, and why?
 
 ---
 
-Done? Go back to the tab with [Week 3's page](../week_3.md), and try the [challenges](w3_challenges.md).
+Done? Go back to the tab with [Week 3's page](../week_3.md) for this week's big project: [a pet to look after](w3_pet_project.md), which grows this pet.

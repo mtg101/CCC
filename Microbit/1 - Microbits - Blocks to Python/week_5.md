@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit scrolls an error about line 7, but line 7 looks right to me", not just "it's broken".
 
-Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't: like **talk**, and play **four sounds at once**.
+Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't, like **talk** and play **four sounds at once**.
 
 **Coming up, at the end:** this week's big project, a talking adventure: a story your micro:bit tells out loud, where you choose what happens. First, a warm up, to get you there.
 
@@ -31,9 +31,7 @@ Each one opens in a new tab. Go in order.
 
 **Warm up:**
 1. **Things only MicroPython can do:** you've made it talk. Now **[four sounds at once](tutorials/w5_techno.md)**: try to play two tunes at once in MakeCode's blocks (you can't), then make beats in the Techno:bit tracker's Beat maker, where MicroPython plays four, and send them to your micro:bit.
-2. **[Find your way round the editor](tutorials/w5_editor.md):** where the help is, the simulator, and the popup list.
-   - Then **[what's different from MakeCode](tutorials/w5_whats_different.md):** no "on button pressed" here: a loop that keeps checking instead.
-   - Then the official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop. Press **Open in Python** on its page to open it here.
+2. **[What's different from MakeCode](tutorials/w5_whats_different.md):** a quick look round the editor, then no "on button pressed" here: a loop that keeps checking instead.
 3. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
    - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
 4. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
@@ -47,6 +45,8 @@ Everything from the warm up, in one program: your micro:bit tells a story out lo
 5. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
 
 ### More
+- **[Find your way round the editor](tutorials/w5_editor.md):** the full tour: where the help is, the hidden extras in **API**, the sensors and the popup list.
+- The official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop as the adventure. Press **Open in Python** on its page to open it in the editor.
 - **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
 - **[Things only real Python can do](tutorials/w5_real_python_tricks.md):** ready-made animations, pictures with brightness, enormous numbers, backwards words and a dictionary.
 - **[Make it sing](tutorials/w5_sing.md):** tunes as lists of notes, and the micro:bit singing words.
@@ -63,7 +63,8 @@ Try your code in the editor's simulator first. Then plug your micro:bit in with 
 - **Send to micro:bit** doesn't work? Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 
 ### Before you go
-- Leave your best program running on your micro:bit, and show your family what you made when they pick you up!
+- **Show your family** what you made at pickup: leave your best program running on your micro:bit.
+- **Made a song in the Techno:bit tracker?** Press **Share…** and scan its QR code with a phone (your family's, at pickup): [how](../saving.md#songs-from-the-technobit-tracker).
 - Unclip the strip and put it and the clips back where an assistant says.
 - python.microbit.org has no share links. Everything on this week's pages is there to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 - **Missed this class, or want to play at home?** [The finished code](tutorials/w5_finished_code.md): every program from this week's tutorials, ready to copy and paste. **Not in class:** you learn by typing it and fixing it, so if you're stuck, ask an assistant.

@@ -1,4 +1,6 @@
 # micro:bit Cheat Sheet
+Back to the [course page](students.md).
+
 The same instructions as blocks and as MakeCode Python (Weeks 3 and 4), then MakeCode Python and MicroPython side by side (Weeks 5 and 6). If something here looks different from your editor, trust the editor!
 
 Can't remember something? Drag the block into your code and see what it writes.
@@ -40,12 +42,14 @@ Can't remember something? Drag the block into your code and see what it writes.
 | else if | `elif score > 2:` |
 | = (compare) | `==` (two equals asks "the same?"; one `=` puts in a box) |
 | < (less than), ≥ (at least) | `score < 5`, `score >= 5` |
+| and / or / not | `if food > 0 and fun > 0:`, `if a or b:`, `not asleep` |
 | smaller / bigger of two | `min(a, b)` / `max(a, b)` |
 | repeat 4 times | `for index in range(4):` |
 | list | `notes = [262, 294, 330]` |
 | for each value in list | `for note in notes:` |
 | length of array | `len(notes)` |
 | get value at 0 | `notes[0]` (the first one is number 0!) |
+| add value to end | `notes.append(392)` |
 | join "Hi " and name | `"Hi " + name` |
 | divide, whole number only | `7 // 2` (gives 3) |
 
@@ -123,7 +127,7 @@ Same ideas, different names. Always start with `from microbit import *`. And the
 | keep a log of readings (V2) | (datalogger extension) | `import log`, `log.set_labels("temperature")`, `log.add({"temperature": temperature()})`, then open **MY_DATA** on the MICROBIT drive |
 | talk | (can't!) | `import speech` then `speech.say("Hello")` |
 | a tune as text | (one note at a time) | `music.play(["C4:4", "D4", "E4"])` or `music.play(music.NYAN)` |
-| light strip, 30 lights | `strip = neopixel.create(DigitalPin.P0, 30, NeoPixelMode.RGB)` | `import neopixel` then `np = neopixel.NeoPixel(pin0, 30)` |
+| light strip, 30 lights | `strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)` | `import neopixel` then `np = neopixel.NeoPixel(pin1, 30)` |
 | one light red | `strip.set_pixel_color(0, neopixel.colors(NeoPixelColors.RED))`, `strip.show()` | `np[0] = (40, 0, 0)`, `np.show()` |
 
 More: https://microbit-micropython.readthedocs.io/

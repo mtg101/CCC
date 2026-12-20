@@ -29,10 +29,10 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.B, on_button_pressed_a)
 ```
 
-**Use the debugger:** put a red dot on the `show_number` line, click the green **restart** arrows, then click **SHAKE** a few times. Each time it stops, look at `roll` in **Variables**. Is it always a number a dice could roll? Then press A, and B. Which one smiles?
+**Use the debugger:** put a red dot on the `show_number` line, click the green **restart** arrows, then click **SHAKE**. When it stops, look at `roll` in **Variables**, then click **Continue** and shake again. Do it a few times. Is it always a number a dice could roll? Then press A, and B. Which one smiles?
 
 Fix both bugs, and test it again.
 
 ---
 
-Done? Go back to the tab with [Week 4's page](../week_4.md), and talk about it.
+Done? Go back to the tab with [Week 4's page](../week_4.md) for this week's big project: [Copy me, a memory game](w4_copy_me.md).

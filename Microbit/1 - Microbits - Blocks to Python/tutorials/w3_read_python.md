@@ -1,6 +1,6 @@
 # Week 3 · micro:bits: Blocks to Python
 ## Read your first Python
-You'll read the dice's Python line by line, then change it by typing. Use the dice from [Week 3's Start here](../week_3.md#start-here-week-1s-dice-flipped-to-python), in [MakeCode](https://makecode.microbit.org/), flipped to Python. Not got it? Start a **New Project**, switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**), and type the three lines below. Stuck on a name? The [cheat sheet](../cheatsheet.md) has blocks and Python side by side.
+You'll read the dice's Python line by line, then change it by typing. Use the dice from [Week 3's Start here](../week_3.md#start-here-week-1s-dice-flipped-to-python), in [MakeCode](https://makecode.microbit.org/), flipped to Python. Not got it? Start a **New Project**, switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**), delete anything that's already there, and type the three lines below. Stuck on a name? The [cheat sheet](../cheatsheet.md) has blocks and Python side by side.
 
 So far you've coded by snapping blocks together. Most programmers **type** their code instead, in a **programming language**. **Python** is one of the most popular: it runs websites, science experiments, games and AI. MakeCode can show the same program as blocks or as Python.
 

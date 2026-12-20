@@ -22,5 +22,6 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <path d="M552,150 L727.0,219.8" fill="none" stroke="#2f9e44" stroke-width="3" stroke-linecap="round"/>
 <polygon points="740,225 724.0,226.1 729.2,213.2" fill="#2f9e44"/>
 <text x="740" y="258" class="name" style="fill:#2f9e44">:4</text>
-<text x="740" y="280" class="sub">4 beats long</text>
-<text x="60" y="360" class="note">"D4" after it has no beats: it keeps the last one. A list of these in order is a whole tune.</text></svg>
+<text x="740" y="280" class="sub">4 ticks long:</text>
+<text x="740" y="299" class="sub">one beat</text>
+<text x="60" y="360" class="note">"D4" after it has no length: it keeps the last one. A list of these in order is a whole tune.</text></svg>

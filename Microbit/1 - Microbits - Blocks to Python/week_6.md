@@ -10,7 +10,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 Today you work **in pairs**, and your pair plays against another pair. Each pair makes a **beacon**: a micro:bit that beeps by radio, over and over. Then you make a **detector**: a micro:bit that shows how strong the signal is (the stronger, the closer you are), measure how strong it really is around our rooms, and tune your detector to match. Then you hide your beacon, and hunt for the other pair's.
 
-Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test everything in the classroom first:** the hunt starts when an assistant says.
+Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test in the classroom first.** The only time you leave it before the hunt is to measure (Step 3 of the detector), following the rules below. The hunt starts when an assistant says.
 
 ![The treasure hunt: a beacon micro:bit hidden in the room sends radio beeps; the hunting pair's detector shows a bigger number the closer they get.](ideas/treasure_hunt.png)
 
@@ -19,12 +19,13 @@ Agree the plan and the test, one of you builds while the other tests, then swap.
 2. **[Build and tune your detector](tutorials/w6_detector.md):** on your other micro:bit, a detector that shows how strong your beacon's signal is. Then measure it: nobody knows how far the radio reaches in our rooms until you do. Write down the strength in different places, add your numbers to the class board, and use them to turn it into warmer and colder (0 to 9), with a pulse of light and a beep each time your beacon's signal arrives.
 3. **Team up with another pair**, and tell them your beacon's group number. They tell you theirs. In your detector's code, change the group number to **their beacon's** number, so your detector listens for their beacon instead of yours. Then [send your code to the detector micro:bit](#send-it-to-your-microbit) again.
 4. **The hunt:** choose which pair hunts first. The other pair goes and hides their beacon, while the hunters wait in the classroom (no peeking!). Then the hunters find it with their detector. Then swap: the pair that hid it hunts, and the hunters hide theirs. Stay with your partner the whole time (the rules are below).
-5. **Tune it again:** back in the classroom, did 9 mean "it's right here"? Change your `NEAR` and `FAR`, [send your code to the detector micro:bit](#send-it-to-your-microbit) again, then hide your beacon somewhere harder and hunt again.
+5. **Time left? Tune it again:** back in the classroom, did 9 mean "it's right here"? Change your `NEAR` and `FAR`, [send your code to the detector micro:bit](#send-it-to-your-microbit) again, then hide your beacon somewhere harder and hunt again.
 
-**The rules:**
-- **Stay on our floor**, and **don't cross the bridge** over the entrance. Only go into the rooms an assistant says are ours.
+**The rules** (for measuring too):
+- **Stay with your partner** the whole time.
+- **Stay on our floor**, and **don't cross the bridge** over the entrance. Only go into the rooms an assistant says are ours, and never into a classroom that's being used.
 - **Walk**, don't run.
-- Hide it where people can see it if they look: not inside bags, cupboards or anything that closes, and nowhere you have to climb.
+- Hide it where people can see it if they look: not inside bags, cupboards or anything that closes, not on the floor (someone could tread on it or trip), and nowhere you have to climb.
 - Come back to the classroom when an assistant calls time.
 
 ### More

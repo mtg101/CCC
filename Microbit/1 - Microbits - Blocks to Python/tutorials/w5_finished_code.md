@@ -78,7 +78,7 @@ From: [its tutorial](w5_light_strip.md). Needs the light strip clipped on, as it
 from microbit import *
 import neopixel
 
-np = neopixel.NeoPixel(pin0, 30)
+np = neopixel.NeoPixel(pin1, 30)
 
 def fill(colour):
     for i in range(len(np)):

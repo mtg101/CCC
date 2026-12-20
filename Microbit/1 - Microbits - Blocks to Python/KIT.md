@@ -1,11 +1,11 @@
 # Kit list: micro:bits: Blocks to Python
-Back to the [course plan](README.md). What we bought, with costs: [BOM.md](BOM.md) (ordered 13 December 2026, delivered by 15 December).
+Back to the [course summary](README.md). What to buy: [BOM.md](BOM.md). What we bought, December 2026: [PURCHASES.md](PURCHASES.md).
 
-Weeks 2 and 5 use the light strips and crocodile clips (delivered December 2026: see [BOM.md](BOM.md)).
+Weeks 2 and 5 use the light strips and crocodile clips (bought December 2026: see [PURCHASES.md](PURCHASES.md)).
 
 **Reusable with the club's Raspberry Pi Picos:** the crocodile clips and light strips work with a Pico too.
 
-Numbers assume a class of **12 students** (the most safeguarding allows). We have **14 micro:bits** (all V2, each with a USB cable, battery pack and batteries: see [CUPBOARD.md](../../CUPBOARD.md)): one each for 12 students, plus 2 spares. Everything here is either bought for the course (the [BOM](BOM.md)) or already ours (marked **Ours**).
+Numbers assume a class of **12 students** (the most safeguarding allows). We have **14 micro:bits** (all V2, each with a USB cable, battery pack and batteries: see [CUPBOARD.md](../../CUPBOARD.md)): one each for 12 students, plus 2 spares. Every item is marked **Buy** (on the [BOM](BOM.md): we bought ours in December 2026) or **Ours** (the club's, the school's or Kuro's, already here).
 
 ## Every week
 Used in: every week's handout, [Week 1](week_1.md) to [Week 6](week_6.md).
@@ -13,44 +13,44 @@ Used in: every week's handout, [Week 1](week_1.md) to [Week 6](week_6.md).
 | Item | How many | Notes |
 |---|---|---|
 | BBC micro:bit **V2** | 1 per student + 2 spare | **Ours** (another club: [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack), £18 with its cable and battery pack, Kitronik, 13 December 2026). Week 1's tour, Week 5's speech and the fruit piano's logo note need a V2's speaker, microphone and touch logo. All ours are V2. |
-| Micro-USB **data** cable | 1 per micro:bit + spares | Charge-only cables look identical and won't download. Our 11 are all data cables (checked 13 December 2026): test any new or borrowed one before it's used. |
-| Battery pack (2 × AAA, JST plug) | 1 per micro:bit | For shaking, step counting, Hot Potato and radio. |
-| AAA batteries | 2 per pack + a spare set | Rechargeables are fine. Switch packs off at the end of class! |
-| Laptops with Chrome or Edge | 1 per student | Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [assistant's guide's checklist](assistant_guide.md#its-not-working-checklist)). |
-| Projector or big screen | 1 | For this week's short link (the TV page), so students can start as they arrive. |
+| Micro-USB **data** cable | 1 per micro:bit + spares | **Ours** (one comes with each micro:bit; another club: in the Go pack above). Charge-only cables look identical and won't download. Our 14 are all data cables (the first 11 checked 13 December 2026, the other 3 from Go packs): test any new or borrowed one before it's used. |
+| Battery pack (2 × AAA, JST plug) | 1 per micro:bit | **Ours** (one comes with each micro:bit; another club: in the Go pack above). For shaking, step counting, Hot Potato and radio. |
+| AAA batteries | 2 per pack + a spare set | **Ours** (any shop's). Rechargeables are fine. Switch packs off at the end of class! |
+| Laptops with Chrome or Edge | 1 per student | **Ours** (the school's). Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [assistant's guide's checklist](assistant_guide.md#its-not-working-checklist)). |
+| The classroom's big TV | 1 | **Ours** (the school's). For this week's short link (the TV page), so students can start as they arrive. It's a touchscreen, but touch only works when the laptop's screen is mirrored to it, not extended. |
+| Sticky notes + marker | 1 pad | **Ours**. Radio group numbers: each student's in Week 1 (Micro Chat), each pair's in Weeks 2 and 6. Stops the class flooding each other's micro:bits. |
 
-No headphones needed, in any week: the micro:bits beep out loud, and that's fine. (In Week 2 students *may* try headphones on crocodile clips: see below.)
+No headphones needed, in any week: the micro:bits beep out loud, and that's fine. (In Weeks 2 and 5 students *may* try headphones on crocodile clips: see below.)
 
 ## Week 1: demos
 Used in: [Week 1](week_1.md), at the start.
 
 | Item | How many | Notes |
 |---|---|---|
-| [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | Several micro:bits playing together. Kuro's own, or run before the class micro:bits are handed out. |
-| Breadboard with OLED screen and light strips | 1 | Kuro's, from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). |
+| [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | **Ours** (Kuro's). Several micro:bits playing together. Kuro's own, or run before the class micro:bits are handed out. |
+| Breadboard with OLED screen and light strips | 1 | **Ours** (Kuro's), from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). |
 
 ## Week 2: Radio and Clips (per pair, so 6 sets for 12 students, plus a spare set)
 Used in: [Week 2](week_2.md): [the fruit piano](tutorials/w2_fruit_piano.md), the light strip ([the guide](christmas_lights.md)), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, speaker and headphones).
 
 | Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
-| Sticky notes + marker | 1 note | 1 pad | Each pair's radio group number. Stops the class flooding each other's micro:bits. |
-| Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with a 3-pin JST lead plugged onto its input plug, the lead's wires' ends stripped for the crocodile clips to grip | 1 | 7 | Kept whole (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. Clip on firmly: a loose clip shows only red. |
-| Crocodile clip leads | 7 | 49 | 3 for the strip's JST lead (pin 0 to the green wire, 3V to red, GND to white), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
-| Optional: a speaker with an aux lead | | 1 | Kuro's own: plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
-| Optional: wired headphones | | a few | The club's (see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |
-| Soft pencil (2B or darker) and paper | | a few | For "What conducts?": a thick pencil line conducts. Bits of foil, spoons and coins are good to test too. |
-| Fruit | 1 banana and 2 easy peelers | 7 bananas and 14 easy peelers (one set per pair, plus a spare set) | Bought the day before (see [BOM.md](BOM.md)). Not for eating afterwards. Spoons or bits of foil work too, if the fruit runs out. |
+| Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with a 3-pin JST lead plugged onto its input plug, the lead's wires' ends stripped for the crocodile clips to grip | 1 | 7 | **Buy** (strip and lead). Kept whole (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. Clip on firmly: a loose clip shows only red. |
+| Crocodile clip leads | 7 | 49 | **Buy**. 3 for the strip's JST lead (pin 1 to the green wire, 3V to red, GND to white), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
+| Optional: a speaker with an aux lead | | 1 | **Ours** (Kuro's): plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
+| Optional: wired headphones | | a few | **Ours** (the club's: see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |
+| Soft pencil (2B or darker) and paper | | a few | **Ours**. For "What conducts?": a thick pencil line conducts. Bits of foil, spoons and coins are good to test too. |
+| Fruit | 1 banana and 2 easy peelers | 7 bananas and 14 easy peelers (one set per pair, plus a spare set) | **Buy**, each time: the day before (see [BOM.md](BOM.md)). Not for eating afterwards. Spoons or bits of foil work too, if the fruit runs out. |
 
 ## Week 5: Real Python (one strip between two)
-Used in: [Week 5: the light strip in Python](tutorials/w5_light_strip.md).
+Used in: [Week 5: the light strip in Python](tutorials/w5_light_strip.md), and [four sounds at once](tutorials/w5_techno.md) (the optional headphones and speaker).
 
-The same strips and crocodile leads as Week 2, shared between neighbours, 4 leads each (strip plus a spare). No fruit.
+The same strips and crocodile leads as Week 2, shared between neighbours: 4 crocodile leads per strip (3 for the strip, 1 spare). No fruit. Optional, for the Techno:bit tracker: Week 2's speaker and wired headphones (**Ours**), with 2 crocodile leads each, and wipes.
 
 ## Week 6: Radio Treasure Hunt (per pair)
 Used in: [Week 6](week_6.md): [the beacon](tutorials/w6_beacon.md) and [the detector](tutorials/w6_detector.md).
 
-Two micro:bits per pair (one beacon, one detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. No strips.
+Two micro:bits per pair (one beacon, one detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. No strips. The whiteboard and a marker (**Ours**: the classroom's), for the class board of signal strengths.
 
 ### Assistant prep
 - Plug a 3-pin JST lead onto each strip's **input** plug (the arrows on the strip point away from it). Kuro strips the last 1 cm of each lead's three wires beforehand. On ours: **green** data, **red** power, **white** GND. **Don't cut the strips:** they stay whole until we decide whether to cut them, once the strip clips arrive (see [PLAN](../../PLAN.md)).

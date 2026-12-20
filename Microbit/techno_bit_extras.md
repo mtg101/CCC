@@ -18,7 +18,7 @@ You need: a speaker with an **AUX IN** socket (one with its own power, like a Bl
 
 No sound? Check the speaker's on AUX, and the GND clip hasn't slipped off. A loud buzz means GND isn't clipped on.
 
-**Headphones** clip on the same way, onto their own plug (you'll only hear it in one ear). They can't be turned down, so hold them away from your ears until you know how loud it is.
+**Headphones** clip on the same way, onto their own plug (you'll only hear it in one ear). On headsets with a microphone, GND goes on the next part along, not the one nearest the cable. They can't be turned down, so hold them away from your ears until you know how loud it is.
 
 ## A light strip
 A strip of coloured lights can flash and change colour along with the song: a level meter, a rainbow of notes, or a colour for each track.

@@ -4,7 +4,7 @@ A tour of what the micro:bit can do, using MakeCode's own tutorials (MakeCode: h
 
 ![Shaking the simulator's micro:bit: it shows a random number from 1 to 6 each time, like a dice.](../images/week_1/dice.gif)
 
-1. **A name badge:** [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag). Scroll your name across the lights.
+1. **A name badge:** [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag). Scroll your **first name** (or a nickname) across the lights.
 2. **Buttons and sounds:** [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons) shows a different face for each button. It has no sounds, so add them yourself: put a **play sound** or **play melody** block (in **Music**) with each face.
 3. **Shake it:** [Dice](https://makecode.microbit.org/#tutorial:/projects/dice). Shaking is spotted by the **accelerometer**, a sensor that feels movement. In the simulator, click **SHAKE**.
 4. **More sensors:** pick any you like. In the simulator, each sensor gets a slider or button next to the micro:bit once your code uses it.

@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Blocks to Python
 ## Two races
-Two quick jobs, in pairs: one of you in **Blocks**, the other in **Python**, each on your own laptop. Did the [8-ball](w4_magic_8ball.md) first? **Swap** who does which. Time yourselves if you like. MakeCode: https://makecode.microbit.org/
+Two quick jobs, in pairs: one of you in **Blocks**, the other in **Python**, each on your own laptop. **Swap** who does Blocks and who does Python from the [8-ball](w4_magic_8ball.md). Time yourselves if you like. MakeCode: https://makecode.microbit.org/
 
 ![Race 1's program in the simulator: press A, and a heart, a small heart, a smiley, a surprised face, a diamond and a small diamond show one after another.](../images/week_4/races.gif)
 
@@ -48,7 +48,7 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.A, on_button_pressed_a)
 ```
 
-`range(1, 13)` is the numbers from 1 up to 12 (it stops just *before* 13). Now change it to the 9 times table. Which was quicker to change?
+`for n in range(1, 13):` runs the pushed-in line once for each number, with `n` being 1, then 2, then 3... (more on loops in the next step). `range(1, 13)` is the numbers from 1 up to 12 (it stops just *before* 13). Now change it to the 9 times table. Which was quicker to change?
 
 ---
 

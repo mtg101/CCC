@@ -6,6 +6,16 @@ The Python in Weeks 3 and 4 was **MakeCode's** Python, made to match its blocks.
 
 ![python.microbit.org's simulator: button A pressed, and the loop has shown a heart.](../images/week_5/button_heart.png)
 
+### First, a look round the editor
+![The python.microbit.org editor, with its parts numbered: 1 Reference and 2 API on the left, 3 your code in the middle, 4 the simulator and its ▶ button top right, 5 the sensors under it, and 6 the Send to micro:bit button at the bottom](../images/week_5/editor.png)
+
+- **Reference**, on the left: everything the micro:bit can do, with examples you can drag into your code.
+- **The simulator**, on the right: press **▶** to run your code. The sliders under it pretend to be the sensors.
+- **Type a dot** (`display.`) and a list pops up of what comes next, like MakeCode's in Week 3.
+- **Red squiggles** mean a bug: hover over one to read what's wrong.
+
+Want more? The [full tour](w5_editor.md) is in **More**.
+
 ### 1. Ask for things before you use them
 `from microbit import *` at the top gets you the micro:bit's screen, buttons and sensors. Extras need asking for too: `import speech`, `import music`, `import radio`, `import random`. Each is a **module**, built into MicroPython: no extensions to add. Some are **drivers**, code that talks to a part for you: `music` drives the speaker, and `neopixel` drives the light strip.
 
@@ -53,4 +63,4 @@ Programmers look things up all the time: use the [cheat sheet](../cheatsheet.md#
 
 ---
 
-Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: the official [Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python), then [a talking magic 8-ball](w5_talking_8ball.md).
+Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: [a talking magic 8-ball](w5_talking_8ball.md).

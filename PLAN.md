@@ -11,28 +11,22 @@ Parked until then: micro:bit 2 and 3 (still taking new ideas, but no building, t
 ## At a glance
 | Course | Next step |
 |---|---|
-| [Intro Scratch Course](Intro%20Scratch%20Course/README.md) | Iterate when feedback comes in from the club |
 | [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5 (Weeks 1, 3, 4 and 6 done), then refine it with Claude, then Kuro's final review of each week, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Parked, still taking ideas. Then build each week's circuit with a test kit, then order the class kit (about £401 with the test kit) |
 | [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Parked, still taking ideas. Then answer the kit questions (which robots, camera, drones); check the draft BOM |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
-## Intro Scratch Course
-To do, when feedback comes in from the teachers, assistants and students who use it:
-- [ ] Iterate on the guides, library and example course.
-- [ ] **Find more lessons for the library:** look for good tutorials elsewhere (Scratch's own tutorials at https://scratch.mit.edu/ideas, and others), and recheck the Raspberry Pi catalogue for new **one screen** (`editor-`) projects.
-
 ## micro:bit 1: Blocks to Python
 Start at the [course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link **mb-btp**). The kit's [BOM](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/BOM.md) is mb-btp-bom.
 
-To do, in this order. Weeks 1, 3, 4 and 6 are done (Kuro reviewed Weeks 1 to 4 on 20 December 2026): Weeks 1 and 2 were tried for real in the 2026 classes, and Weeks 3 and 4 are official projects and our own simple Python, and Week 6 is for students to work things out, so it needs no testing (if the hunt goes wrong, that's good learning too; Kuro still reads it over when refining). No need to try the official projects (microbit.org's own) or our own small programs in any week: every piece of Python on the pages already runs in the real editors on GitHub every week ([the code tests](TESTS.md#microbit-code-tests)). What's left, week by week:
-- [ ] **Week 2, on a real micro:bit:**
+To do, in this order. Weeks 1, 3, 4 and 6 are done (Kuro read Weeks 1 to 4 on 20 December 2026; Week 2 still needs its real-micro:bit checks, below): Weeks 1 and 2 were tried for real in the 2026 classes, and Weeks 3 and 4 are official projects and our own simple Python, and Week 6 is for students to work things out, so it needs no testing (if the hunt goes wrong, that's good learning too; Kuro still reads it over when refining). No need to try the official projects (microbit.org's own) or our own small programs in any week: every piece of Python on the pages already runs in the real editors on GitHub every week ([the code tests](TESTS.md#microbit-code-tests)). What's left, week by week:
+- [ ] **Week 2, on a real micro:bit** ([device_tests.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md), session 1):
   - **The light strip, in Blocks:** the strips have only been tried with MicroPython so far. Try the [light strip guide](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/christmas_lights.md)'s Blocks on a real strip on crocodile clips: Wiring it up, Steps 1 to 4, and Week 2's radio remote control and lights that hear a message.
   - **The [fruit piano](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w2_fruit_piano.md):** with fruit if there's some in, or at least without: touch the GND and pin 1 clips together (the first of its **Nothing plays?** steps), then hold the GND clip in one hand and touch the pin 1 clip with the other.
-- [ ] **Week 5:**
+- [ ] **Week 5** (the real-micro:bit checks are [device_tests.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md)'s session 2):
   - **Learn the basics, as a student would:** Kuro hasn't used MakeCode's Python or python.microbit.org yet. First flip [Week 3](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_3.md)'s dice to Python and type a program in MakeCode. Then [Week 5](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_5.md)'s Start here (make it talk), [Find your way round the editor](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_editor.md), [what's different from MakeCode](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_whats_different.md) and [when it goes wrong](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_when_it_goes_wrong.md).
   - **On a real micro:bit:** **Send to micro:bit** the first time (it puts MicroPython on); the talking (loud enough to hear in class?); [the light strip, in Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md) on crocodile clips, from python.microbit.org; and beats from the Techno:bit tracker sent to a micro:bit ([four sounds at once](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_techno.md)).
-- [ ] **Then refine the course with Claude**, page by page, with what the testing showed (like the talking adventure, 20 December 2026: Claude reviews a page, Kuro picks the changes): Week 5's warm up (the order, the size, enough for the hour), Week 6, the official projects' lines, and anything that broke.
+- [ ] **Then refine the course with Claude**, page by page. Claude's review of the whole course, [review_2026-12-20.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_2026-12-20.md) (20 December 2026): its fixes, Kuro's decisions, suggestions and nits are all done (20 December 2026), but for 11 small ones left as they are (listed at its top). Then, with what the testing showed (like the talking adventure, 20 December 2026: Claude reviews a page, Kuro picks the changes): Week 5's warm up (the order, the size, enough for the hour), Week 6, the official projects' lines, and anything that broke.
 - [ ] **Then Kuro's final review of each week, by hand**, Week 1 to Week 6: read each handout and its tutorials as a student and as an assistant.
 
 Later:

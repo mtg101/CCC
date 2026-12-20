@@ -43,7 +43,7 @@ while True:
 - **`#`** starts a comment: a note for you. Python ignores the rest of that line.
 - Each picture is **one string over five lines**: strings written next to each other, inside the brackets, join into one. Splitting it into rows lets you see the picture.
 
-An `Image` is the 25 lights, a row at a time from the top. Each number is how bright that light is, from `0` (off) to `9` (brightest): look at the `9`s in `tower` and you can see the tower. `beep` is a **list** of images, and `display.show` plays a list like a cartoon, one picture every 100 milliseconds.
+An `Image` is the 25 lights, a row at a time from the top, with a `:` after each row. Each number is how bright that light is, from `0` (off) to `9` (brightest): look at the `9`s in `tower` and you can see the tower. `beep` is a **list** of images, and `display.show` plays a list like a cartoon, one picture every 100 milliseconds.
 
 **How often does it beep?** Each time round the loop it sends one beep, starts the waves, and then `sleep(1000)` waits 1000 milliseconds (a second) before the next one: **one beep a second**. `wait=False` plays the waves **in the background**, like the MakeCode melodies on Week 5's [four sounds at once](w5_techno.md) page, so the program doesn't wait for them: the `sleep` alone decides how often it beeps, and the animation just plays along.
 

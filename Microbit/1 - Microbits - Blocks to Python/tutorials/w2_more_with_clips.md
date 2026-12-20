@@ -6,7 +6,7 @@ Three things to try with crocodile clips, in any order. They carry on from the [
 One partner holds the orange clipped to **GND**, the other taps the banana, and you **hold hands**. Does it still play? The current goes through both of you! Join up with another pair and try a chain of 4.
 
 ### What conducts?
-1. Add this to your code: **on pin P1 pressed** → **show icon** (the tick) → **pause** → **clear screen** (all in **Basic**). If your piano already has an **on pin P1 pressed**, put these blocks inside that one.
+1. Add this to your code: **on pin P1 pressed** → **show icon** (the tick) → **pause** → **clear screen** (**show icon** and **pause** are in **Basic**, and **clear screen** is under its **more**). If your piano already has an **on pin P1 pressed**, put these blocks inside that one.
 2. Unclip the banana and the GND orange, but leave the leads on pin 1 and GND.
 3. Touch both clips onto the same thing: a spoon, a coin, foil, a plastic ruler, paper, a damp tissue, a leaf. Hold the plastic, not the metal: you conduct too, so touching the metal spoils the test.
 4. Guess first, then test, and make a list of what works. A tick means it conducts.
@@ -20,7 +20,7 @@ The micro:bit sends its sound out of **pin 0** as well as its own little speaker
 
 ![A headphone plug lying flat: the cable, then the long metal part nearest it (clip GND here), black rings splitting the metal into parts, and the tip at the end (clip pin 0 here).](../ideas/headphone_plug.png)
 
-1. **Unclip the light strip first,** if you have one on: it uses pin 0 too.
+1. **Got the light strip on?** It can stay: it's on pin 1, and the sound comes out of pin 0.
 2. Look at the metal plug on the end of the speaker's or headphones' cable: thin black rings split it into parts. Clip a crocodile lead from **pin 0** to the **tip**, and one from **GND** to the long metal part nearest the cable.
 3. Play a tune, or tap your fruit piano. **Headphones: hold them away from your ears first**, as it can be loud. Only hearing it in one ear is normal.
 4. Can't hear anything, or it's very quiet? Move the **GND** lead to the next metal part along, towards the tip (headphones with a microphone are wired differently).

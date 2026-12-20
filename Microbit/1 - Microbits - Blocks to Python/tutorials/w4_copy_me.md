@@ -93,7 +93,7 @@ def check(button):
         basic.clear_screen()
 ```
 
-**Did it work?** One arrow. Copy it: a tick, then two arrows. Copy those: three...
+**Did it work?** One arrow. Copy it: a tick, then two arrows. Copy those: three... (Now the tick only comes once you've copied the whole row: a right press in the middle shows nothing.)
 
 ### Step 4: game over
 When you get one wrong, show your score (how many moves you remembered), then start again with a fresh list. **Replace** `check` one last time:
@@ -126,7 +126,7 @@ Why `len(sequence) - 1`? The list you got wrong is one longer than the last one 
 Flip to **Blocks** and look at it. Every line you typed is a block, and the list and the loop are all there. Which would you rather build, and which would you rather change? That's this week's question.
 
 ### Change it
-- **Four directions:** `randint(0, 3)`, with `ArrowNames.NORTH` and `ArrowNames.SOUTH` too. Copy them by tilting? (Too hard for two buttons: up and down could be shaking, or touching the logo.)
+- **Four directions:** `randint(0, 3)`, with `ArrowNames.NORTH` and `ArrowNames.SOUTH` too. Two buttons aren't enough for four directions: copy them by tilting, or use shake and the logo for up and down. Your `show_sequence` needs an arrow for 2 and 3 too.
 - **Faster as you go:** the longer the list, the shorter the pause in `show_sequence`.
 - **A best score:** keep the highest score in its own variable, and show it at the start of each new game.
 - **Sounds:** a different note for left and right, so you can play it by ear.
