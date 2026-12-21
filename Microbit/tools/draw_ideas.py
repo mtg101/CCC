@@ -23,7 +23,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
     micro:bits: Python Hackers, ideas/:
         circuit_or_code  Week 1: find out whether the bug's in the circuit or the code
         binary_count     Week 1: three LEDs count in binary
-        echo             Week 2: how the distance sensor measures, with an echo
+        echo             Week 3: how the robot's distance sensor measures, with an echo
         drivers          Week 2: your program, the driver, the part; and where drivers come from
         screen_dashboard Week 2: the micro:bit's sensors as words and numbers on the screen
         screen_etch      Week 2: the Etch-a-Sketch's line on the screen

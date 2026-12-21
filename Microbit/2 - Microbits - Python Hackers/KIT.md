@@ -28,7 +28,6 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 | Knob (10K potentiometer) | 1 | [Week 1: the colour knob](tutorials/w1_knob.md) |
 | RGB LED (common cathode, diffused) | 1 | [Week 1: the colour knob](tutorials/w1_knob.md) |
 | OLED screen, 128 × 64, I2C | 1 | Every breadboard week from [Week 2](week_2.md) |
-| Ultrasonic distance sensor (3 V) | 1 | [Week 2: how far away?](tutorials/w2_distance.md) |
 | Mini PIR motion sensor | 1 | [Week 6: the burglar alarm](tutorials/w6_burglar_alarm.md), [fool the sensors](tutorials/w6_fool_the_sensors.md) |
 | Infrared receiver (TSOP38238) and an infrared LED | 1 of each | [Week 5: Start here](week_5.md), [be the remote](tutorials/w5_be_the_remote.md), [record and replay](tutorials/w5_record_replay.md) |
 | [USB light strip with its own infrared remote](https://www.diy.com/departments/1m-rgb-led-strip-lights-usb-powered-and-remote-controlled/5056747731115_BQ.prd) (NEC), the remote's battery in | 1 | [Week 5: Start here](week_5.md), [the remote controls your micro:bit](tutorials/w5_remote_controls.md), [be the remote](tutorials/w5_be_the_remote.md), [the light show](tutorials/w5_record_replay.md#a-light-show-record-lots-of-buttons). Plugs into the laptop's second USB port |
@@ -58,7 +57,7 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 - **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Snap a new pair off the header strip: the pack has plenty spare. Check every LED lights, and every button clicks.
 - **Before Week 1, too:** split the big box of breadboard wires into a small bag per kit, a mix of every length.
 - **Every week:** count the parts back into each box at the end. Top up LEDs, resistors and buttons from the spares.
-- **Before Week 2:** check every screen's pin labels. If any are in a different order from the diagram (GND, VCC, SCL, SDA), mark them, and tell those pairs. Check every distance sensor's labels too (VCC, TRIG, ECHO, GND), and that each one reads a distance (the "How far away?" code).
+- **Before Week 2:** check every screen's pin labels. If any are in a different order from the diagram (GND, VCC, SCL, SDA), mark them, and tell those pairs.
 - **Before Week 3:** build the 3 robots (about 30 minutes each: [Kuro's guide](robot/keyestudio_robot.md#build-it-about-half-an-hour)), number them 1 to 3 on a sticker, and run Week 3's Start here on each. Charge the batteries, and a second set for each robot. Decide which two pairs share each robot, and find 3 clear bits of floor.
 - **Before Week 4:** a road on paper for each robot, or the paper and tape ready for the pairs to make one, and the floor to stick it to. Check each robot follows a taped road (Week 4's Start here shows its line sensors).
 - **Before Week 5:** check every light strip works from its own remote, every remote has a battery and shows its codes (the Start here step's code), and every receiver's legs are straight. Check every laptop has a second USB port for the strip (or bring USB chargers and an extension lead). Give each robot's two pairs a radio group number (2 to 9) for the hijack: write them on the board.

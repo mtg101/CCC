@@ -4,7 +4,9 @@ On the robot, with your pair's spare micro:bit. The Python editor: https://pytho
 
 ![Three boxes in a loop: Sense (what's around me? a wall, 8 cm ahead), Think (what should I do? closer than 10 cm?), Act (do it: back off), then a dashed arrow back to Sense: sense again, many times a second, which is your while True loop.](../ideas/sense_think_act.png)
 
-The robot's two round "eyes" at the front are a **distance sensor**, the same kind you built in Week 2: one sends a "ping!" of sound too high to hear, the other listens for the echo, and the time it takes says how far away things are. Your Week 2 driver used pins 1 and 2; the robot's sensor is wired to pins 14 and 15, so its driver does the same job on those: `robot.distance()` gives the distance in cm, or **0** if no echo came back, just like yours did.
+The robot's two round "eyes" at the front are a **distance sensor**. It works like a bat: one eye sends out a "ping!" of sound too high for you to hear (**ultrasound**), the other listens for the echo, and the time it takes says how far away things are. Parking sensors on cars and automatic doors do the same. `robot.distance()` gives the distance in cm, or **0** if no echo came back (too far, or something soft and fluffy).
+
+![The distance sensor clicks out a ping of ultrasound towards your hand, and times how long the echo takes to come back. Twice as long means twice as far.](../ideas/echo.png)
 
 ### Stop before the wall
 A new program (from [the starter](../drivers/hackers.hex)):

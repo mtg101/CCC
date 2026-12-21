@@ -8,7 +8,7 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit shows the tick, but the screen stays blank", not just "it's broken".
 
-The micro:bit's screen is 25 lights. Today you add a real screen, 128 dots across and 64 down, a **distance sensor** that measures with sound, and a **game controller** built out of buttons: then you draw, and make games.
+The micro:bit's screen is 25 lights. Today you add a real screen, 128 dots across and 64 down, and a **game controller** built out of buttons: then you draw, and make games.
 
 **Coming up, at the end:** this week's big project, a game controller you build out of buttons, and an Etch-a-Sketch to draw with it. First, a warm up, to get you there.
 
@@ -43,9 +43,7 @@ Each one opens in a new tab. Go in order: each one builds on the last.
 
 **Warm up:**
 1. **[Words and numbers](tutorials/w2_words_and_numbers.md):** a dashboard of the micro:bit's own sensors, on your screen.
-2. **[How far away?](tutorials/w2_distance.md)** A distance sensor that measures with an echo, and a parking sensor that beeps. Then make it **your own driver**, like `oled`.
-   - **Talk about:** hands, books and walls echo, but what about a jumper, or a fluffy cushion? Why might a robot vacuum bump into a sofa?
-   - **And:** what's a driver, and where do they come from? (The picture on the page shows three ways.)
+   - **Talk about:** what's a driver, and where do they come from? (The picture on the page shows three ways.)
 
 **This week's big project: a game controller, and an Etch-a-Sketch**
 
@@ -53,8 +51,8 @@ Every games controller is just buttons, each wired to its own pin. Build one wit
 
 ![The Etch-a-Sketch on the screen: a line the pen has drawn as the buttons moved it, and the pen at its end.](ideas/screen_etch.png)
 
-3. **[Build a game controller](tutorials/w2_controller.md):** four buttons, step by step, and a test that checks every one.
-4. **[An Etch-a-Sketch](tutorials/w2_etch_a_sketch.md):** the buttons draw on the screen. Shake to erase, like the real one, then tilt to draw.
+2. **[Build a game controller](tutorials/w2_controller.md):** four buttons, step by step, and a test that checks every one.
+3. **[An Etch-a-Sketch](tutorials/w2_etch_a_sketch.md):** the buttons draw on the screen. Shake to erase, like the real one, then tilt to draw.
    - **Talk about:** on the screen, **y** goes **down**, not up like in maths. Why might screens count from the top?
 
 ### More

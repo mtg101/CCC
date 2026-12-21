@@ -16,15 +16,15 @@ A class of **12** (the most safeguarding allows) **in pairs**: 6 kits on the tab
 | [2. Lights and resistors](#2-lights-and-resistors) | £17 |
 | [3. Buttons and a knob](#3-buttons-and-a-knob) | £10 |
 | [4. The screen](#4-the-screen) | £35 |
-| [5. Sensors](#5-sensors) | £50 |
+| [5. Sensors](#5-sensors) | £25 |
 | [6. Infrared](#6-infrared) | £49 |
-| **The kits** | **about £288** |
+| **The kits** | **about £263** |
 | [7. The robots](#7-the-robots): 3, with rechargeable batteries and a charger | £117 |
 | [8. The maps](#8-the-maps): paper, black tape and pens, for the robots' roads | £34 |
-| [The test kit](#the-test-kit-one-of-each-first), tried first, then the assistants' demo kit: an 8th kit, less the packs it saves the class order | £34 |
-| **What we buy** | **about £473** |
+| [The test kit](#the-test-kit-one-of-each-first), tried first, then the assistants' demo kit: an 8th kit, less the packs it saves the class order | £30 |
+| **What we buy** | **about £444** |
 
-Ask for a little more (say £520), as some prices are guesses.
+Ask for a little more (say £490), as some prices are guesses.
 
 ## Click to buy
 For pairs (7 kits) and 3 robots, checked 14 and 21 December 2026 (prices marked ~ in the [shopping list](#the-shopping-list) still to confirm). One order per shop. Each item says where it's used, so you can check it against the lessons. Postage: Kitronik's is free over £50 before VAT, and Rapid's over £30 before VAT. The pens and masking tape are cheap: buy them in one local shop if it's easier than two deliveries. The details and reasons for each are [in the shopping list](#the-shopping-list); one of each to try first: [the test kit](#the-test-kit-one-of-each-first).
@@ -37,11 +37,10 @@ For pairs (7 kits) and 3 robots, checked 14 and 21 December 2026 (prices marked 
 - [ ] **Resistors**, one for every light: 1 × [resistors, 220R, pack of 100](https://kitronik.co.uk/products/resistor-pack-of-100). Used in: [Week 1](week_1.md)'s lights, and [Week 5: be the remote](tutorials/w5_be_the_remote.md)'s infrared light
 - [ ] **Buttons:** 2 × [tall buttons 3414, pack of 25](https://kitronik.co.uk/products/3414-6mm-pcb-mount-tactile-switch-95mm-height). Used in: [Week 1: the crossing](tutorials/w1_crossing.md), [Week 2: the game controller](tutorials/w2_controller.md)
 
-**[The Pi Hut](https://thepihut.com/): £109.78 for knobs, screens and sensors** (plus postage if any)
+**[The Pi Hut](https://thepihut.com/): £84.30 for knobs, screens and sensors** (plus postage if any)
 - [ ] **Knobs:** 7 × [knob, 10K](https://thepihut.com/products/panel-mount-10k-potentiometer-breadboard-friendly). Used in: [Week 1: the colour knob](tutorials/w1_knob.md)
 - [ ] **Little screens:** 7 × [OLED screen, 0.96", I2C](https://thepihut.com/products/0-96-oled-display-module-128x64). Used in: every week from [Week 2](week_2.md)
 - [ ] **Pins for the screen's two holes** (tapped in, no soldering): 1 × [hammer header starter pack](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950933073) (its 40 pins do every kit). Used in: fitted before [Week 2](week_2.md), for the screen
-- [ ] **Distance sensors:** 7 × [distance sensor, 3 V (Adafruit 4007)](https://thepihut.com/collections/adafruit-sensors/products/ultrasonic-distance-sensor-3v-or-5v-hc-sr04-compatible). Used in: [Week 2: how far away?](tutorials/w2_distance.md)
 - [ ] **Motion sensors** (for the alarm): 7 × [mini PIR motion sensor](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header). Used in: [Week 6: the burglar alarm](tutorials/w6_burglar_alarm.md) and [fool the sensors](tutorials/w6_fool_the_sensors.md)
 - [ ] **Remote control receivers:** 10 × [infrared receiver TSOP38238](https://thepihut.com/products/ir-infrared-receiver-tsop38238). Used in: [Week 5: Start here](week_5.md), [the remote controls your micro:bit](tutorials/w5_remote_controls.md), [record and replay](tutorials/w5_record_replay.md)
 - [ ] **Remote control senders** (infrared lights): 1 × [infrared LEDs, pack of 25](https://thepihut.com/products/super-bright-5mm-ir-led-25-pack). Used in: [Week 5: be the remote](tutorials/w5_be_the_remote.md) and [record and replay](tutorials/w5_record_replay.md)
@@ -67,7 +66,7 @@ For pairs (7 kits) and 3 robots, checked 14 and 21 December 2026 (prices marked 
 **[Wickes](https://www.wickes.co.uk/): £7 for masking tape for the maps**
 - [ ] **Masking tape**, to stick the maps to the floor: 1 × [masking tape, pack of 4](https://www.wickes.co.uk/Wickes-Multi-Surface-Cream-Masking-Tape---24mm-x-50m---Pack-of-4/p/154825) (£7, not confirmed on the page). Used in: [Week 4: follow the road](week_4.md)
 
-**Total: about £440.** **Bought [the test kit](#the-test-kit-one-of-each-first) first?** Its packs cover these, so leave them off (about £33 less): the resistors, 1 pack of buttons, the infrared LEDs, the breadboard wire box, the hammer headers (its 40 pins do every kit), and 2 packs of the jumper wires. With the test kit (about £66), **about £473**.
+**Total: about £414.** **Bought [the test kit](#the-test-kit-one-of-each-first) first?** Its packs cover these, so leave them off (about £33 less): the resistors, 1 pack of buttons, the infrared LEDs, the breadboard wire box, the hammer headers (its 40 pins do every kit), and 2 packs of the jumper wires. With the test kit (about £63), **about £444**.
 
 ## The test kit: one of each first
 Buy one of each exact part and build every week's circuit with them before ordering for the class (see [PLAN.md](../../PLAN.md)): legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match. Everything one kit needs (its micro:bit comes from the cupboard). Some parts only come in packs: the rest goes in the class kit, and the test kit itself becomes the assistants' demo kit.
@@ -75,10 +74,10 @@ Buy one of each exact part and build every week's circuit with them before order
 | Where from | What | Cost |
 |---|---|---|
 | [Kitronik](https://kitronik.co.uk/) | 1 **breadboard** with a micro:bit slot, the [Kitronik 5609 prototyping system](https://kitronik.co.uk/products/5609-prototyping-system-for-the-bbc-microbit) (£15.30, with its jumper wires); 2 packs of [female-to-male jumper wires](https://kitronik.co.uk/products/jumper-wires-premium-mf) (£6); 2 each of the [red](https://kitronik.co.uk/products/3504-red-5mm-diffused-led-275mcd), [yellow](https://kitronik.co.uk/products/3506-yellow-5mm-diffused-led-125mcd) and [green](https://kitronik.co.uk/products/3505-green-5mm-diffused-led-35mcd) LEDs (about £1); 1 colour-mixing [RGB LED](https://kitronik.co.uk/products/35125-rgb-5mm-diffused-led-60deg-1000mcd-cmn-cathode) (about 50p); a [pack of 100 × 220 Ω resistors](https://kitronik.co.uk/products/resistor-pack-of-100) (£1.56); a [pack of 25 tall buttons](https://kitronik.co.uk/products/3414-6mm-pcb-mount-tactile-switch-95mm-height) (£2.70) | **about £27.06**, plus postage (under £50 before VAT, so not free) |
-| [The Pi Hut](https://thepihut.com/) | 1 [knob](https://thepihut.com/products/panel-mount-10k-potentiometer-breadboard-friendly) (about 70p); 1 [OLED screen](https://thepihut.com/products/0-96-oled-display-module-128x64) (£4); a [hammer header starter pack](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950933073) (about £7, for pins 19 and 20); 1 [distance sensor](https://thepihut.com/collections/adafruit-sensors/products/ultrasonic-distance-sensor-3v-or-5v-hc-sr04-compatible) (£3.64); 1 [PIR motion sensor](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header) (£3.50); 1 [infrared receiver](https://thepihut.com/products/ir-infrared-receiver-tsop38238) (£1.20); a [pack of 25 infrared LEDs](https://thepihut.com/products/super-bright-5mm-ir-led-25-pack) (£7.90) | **about £27.94**, plus postage if any |
+| [The Pi Hut](https://thepihut.com/) | 1 [knob](https://thepihut.com/products/panel-mount-10k-potentiometer-breadboard-friendly) (about 70p); 1 [OLED screen](https://thepihut.com/products/0-96-oled-display-module-128x64) (£4); a [hammer header starter pack](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950933073) (about £7, for pins 19 and 20); 1 [PIR motion sensor](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header) (£3.50); 1 [infrared receiver](https://thepihut.com/products/ir-infrared-receiver-tsop38238) (£1.20); a [pack of 25 infrared LEDs](https://thepihut.com/products/super-bright-5mm-ir-led-25-pack) (£7.90) | **about £24.30**, plus postage if any |
 | [B&Q](https://www.diy.com/) | 1 [USB light strip with its remote control](https://www.diy.com/departments/1m-rgb-led-strip-lights-usb-powered-and-remote-controlled/5056747731115_BQ.prd) (£4.19): check its remote is infrared and speaks NEC before buying 7 | **about £4.19**, plus delivery |
 | [Amazon](https://www.amazon.co.uk/) | 1 [box of breadboard wires](https://www.amazon.co.uk/Breadboard-Electronic-Bridges-Different-Assorted/dp/B09YXPM1TL/) (£7.49; the class needs it anyway) | **about £7.49** |
-| **Test kit total** | Plus a micro:bit from the cupboard, a door sensor and 2 crocodile leads from Blocks to Python's kit, and a laptop with Chrome or Edge. The robot weeks are tried on Kuro's own robot | **about £66**, plus postage |
+| **Test kit total** | Plus a micro:bit from the cupboard, a door sensor and 2 crocodile leads from Blocks to Python's kit, and a laptop with Chrome or Edge. The robot weeks are tried on Kuro's own robot | **about £63**, plus postage |
 
 ## What's in one kit
 One box per pair, all push-in (**no soldering, ever**: Kuro can't solder, and students never use hot soldering irons; anything with header pins comes with them fitted, or uses hammer headers).
@@ -90,7 +89,7 @@ One box per pair, all push-in (**no soldering, ever**: Kuro can't solder, and st
 - 4 tall push buttons (the crossing, then the game controller)
 - 1 knob (potentiometer)
 - 1 OLED screen
-- Sensors: ultrasonic distance and PIR motion (the door sensor and its 2 crocodile leads come from Blocks to Python's kit: not bought)
+- A PIR motion sensor (the door sensor and its 2 crocodile leads come from Blocks to Python's kit: not bought)
 - 1 infrared receiver, 1 infrared LED, and a USB light strip with its infrared remote
 
 Plus, from the cupboard: two micro:bit V2s and their USB cables (see [Already ours](#already-ours-not-bought)). The robots aren't in the boxes: there are 3 for the class.
@@ -129,21 +128,14 @@ Plus, from the cupboard: two micro:bit V2s and their USB cables (see [Already ou
 **Screen software:** the course's own MicroPython driver, [drivers/oled.py](drivers/oled.py), for any 128 × 64 SSD1306 screen on I2C address 0x3C (the usual one), in the starter students open. Not yet tried on a real screen. Wiring diagram: [diagrams/oled.png](diagrams/oled.png).
 
 ### 5. Sensors
-The distance sensor is [Week 2's: how far away, and a parking sensor](tutorials/w2_distance.md); the PIR is [Week 6's burglar alarm](tutorials/w6_burglar_alarm.md). **Every one must run on 3 V and come with its pins fitted:** check the exact part before ordering lots.
+The PIR is [Week 6's burglar alarm](tutorials/w6_burglar_alarm.md). **It must run on 3 V and come with its pins fitted:** check the exact part before ordering lots. **No distance sensor** (dropped on 21 December 2026): the robots have one built in, and Week 3's robot pet uses it.
 
 | Item | Per kit | 7 kits | Price | Notes |
 |---|---|---|---|---|
-| **Ultrasonic distance sensor, 3 V:** [Adafruit RCWL-1601 (4007)](https://thepihut.com/collections/adafruit-sensors/products/ultrasonic-distance-sensor-3v-or-5v-hc-sr04-compatible), The Pi Hut | 1 | 7 = **~£25.50** | **~**£3.64 each (8 left on 9 December 2026) | How far away things are ([Week 2](tutorials/w2_distance.md)). Students' own MicroPython times its echo (`time_pulse_us`): no driver. More below. |
 | [**Mini PIR motion sensor**](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header), The Pi Hut | 1 | 7 = **~£24.50** | **~**£3.50 each (£3 to £3.50 seen) | Sees people moving. Breadboard friendly, with a 3-pin header; runs on 3 to 12 V. No extension: a plain digital read. (Not the common HC-SR501: it wants 5 V.) |
-| **Subtotal** | | **about £50** | | |
+| **Subtotal** | | **about £25** | | |
 
 **The door sensor isn't bought:** it's Blocks to Python's (its [Week 2 door alarm](../1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w2_door_alarm.md)), an MC-38 normally open magnetic door switch: a reed switch sealed in a white plastic block (about 27 × 14 × 8 mm) and its magnet in a second block, so no glass to snap and no small magnet to swallow. Its two leads end in bare stranded wire, which won't stay in a breadboard, so each goes in a crocodile clip (2 of Blocks to Python's crocodile leads per kit), the lead's other clip on a male-to-male jumper wire pushed into the breadboard. See the [kit list](KIT.md).
-
-**About the distance sensor:**
-- **It must run on 3 V:** the ordinary HC-SR04 needs 5 V. The RCWL-1601 is made for 3 V, so it should work on batteries too.
-- **Check:** its pins come fitted (no soldering), and its size and pin order, which differ from the HC-SR04 (fix the diagram if needed).
-- **Backups:** the same sensor from [DigiKey UK](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/4007/9857020) (£3.64, 373 in stock on 9 December 2026; may add delivery), or CPC's [Multicomp Pro PSG04176](https://cpc.farnell.com/multicomp-pro/psg04176/ultrasonic-distance-sensor/dp/SN36937) (£4.21, "works down to 3V", out of stock on 9 December 2026).
-- **Not Kitronik's:** the 46114 is discontinued and doesn't work with a micro:bit on batteries; the [46130](https://kitronik.co.uk/products/46130-ultrasonic-distance-sensor-hc-sr04-5v-version)'s title says "3-5V", but its specs say 5 V and it needs a separate 5 V supply.
 
 ### 6. Infrared
 [Week 5's remote control hacking](week_5.md).
@@ -190,6 +182,7 @@ On the [kit list](KIT.md), not here (counts in [CUPBOARD.md](../../CUPBOARD.md))
 
 ## Ruled out, and why
 - **Glass reed switches and loose magnets** (the Comus GR100 and 10 × 4 mm neodymium discs, on this list until 21 December 2026): a bare glass reed switch snaps in students' hands, and small strong magnets are dangerous if a child swallows one. Never in any course: the door sensor is sealed in plastic, and its magnet is in a block too big to swallow.
+- **Distance sensors on the breadboard** (Adafruit 4007, 7 at about £3.64, for Week 2 until 21 December 2026): the robots have one built in, so Week 2's parking sensor went, and the echo is taught on the robot in Week 3.
 - **Servos:** a servo can draw enough power to make the micro:bit restart, and giving it its own batteries is a lot of wiring for a lifting sign. The robots move things instead.
 - **Card readers** (Joy-it RC522, £7.60 each, £53 for 7) and **lock picks:** a card-reader door and a lock-picking demo were Week 4 until 21 December 2026, when the course made room for robots. The burglar alarm uses the safe's code instead.
 - **A robot for every pair:** 6 robots and the batteries for them; two pairs to a robot works, as short turns, and keeps the cost down. Pricier robots (with cameras or grippers) were ruled out on 21 December 2026.
@@ -202,7 +195,7 @@ On the [kit list](KIT.md), not here (counts in [CUPBOARD.md](../../CUPBOARD.md))
 
 ## Check before ordering
 - [ ] Cupboard count (micro:bits, cables, crocodile clips, any leftover LEDs, resistors, buttons and jumper wires).
-- [ ] **A test kit first:** one of each exact part on this list (not a near match from a starter pack), built into every week's circuit on the test kit's 5609 (see [PLAN.md](../../PLAN.md)). Especially the screen; the button across the gap; the knob's leg spacing; the RGB LED's leg order; the distance sensor, on USB and on batteries; each new sensor at 3 V; and the screen and infrared with the course's drivers (and the robot's driver on Kuro's robot).
+- [ ] **A test kit first:** one of each exact part on this list (not a near match from a starter pack), built into every week's circuit on the test kit's 5609 (see [PLAN.md](../../PLAN.md)). Especially the screen; the button across the gap; the knob's leg spacing; the RGB LED's leg order; each new sensor at 3 V; and the screen and infrared with the course's drivers (and the robot's driver on Kuro's robot).
 - [ ] Try one of Blocks to Python's door sensors on the test kit: each bare lead in a crocodile clip, its other clip on a male-to-male jumper wire pushed into the breadboard, and pin 12 reads 0 with the magnet near.
 - [ ] Prices still right, and postage included.
 - [ ] Then update KIT.md to match this list.

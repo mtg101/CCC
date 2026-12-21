@@ -8,7 +8,7 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "it drives forward, but it doesn't stop at my hand", not just "it's broken".
 
-Last week you built a distance sensor on the breadboard. Today it's on wheels. A robot is just a micro:bit that can move: your micro:bit is its brain, and the robot is its body, with two motors, a distance sensor on the front, line sensors underneath and coloured headlights. Every robot, from a robot vacuum to a Mars rover, does the same three things over and over: **sense, think, act**.
+Today your micro:bit gets wheels. A robot is just a micro:bit that can move: your micro:bit is its brain, and the robot is its body, with two motors, a distance sensor on the front, line sensors underneath and coloured headlights. Every robot, from a robot vacuum to a Mars rover, does the same three things over and over: **sense, think, act**.
 
 ![Three boxes in a loop: Sense (what's around me? a wall, 8 cm ahead), Think (what should I do? closer than 10 cm?), Act (do it: back off), then a dashed arrow back to Sense: sense again, many times a second, which is your while True loop.](ideas/sense_think_act.png)
 
@@ -59,10 +59,10 @@ Each one opens in a new tab. Go in order: each one builds on the last.
 
 **This week's big project: a robot pet**
 
-A pet that comes up to your hand, stops to say hello, and backs away if you come too close. It uses the same distance sensor as last week's parking sensor, now on the robot's front.
+A pet that comes up to your hand, stops to say hello, and backs away if you come too close. It uses the robot's distance sensor, on its front: it measures with an echo, like a bat.
 
 2. **[Stop before the wall](tutorials/w3_robot_pet.md):** creep forward until something's close, then stop. Sense, think, act, in a loop.
-   - **Talk about:** your parking sensor beeped; this one stops the wheels. Where else does a machine stop by itself before it hits something?
+   - **Talk about:** hands, books and walls echo, but what about a jumper, or a fluffy cushion? Where else does a machine stop by itself before it hits something?
 3. **[A robot pet](tutorials/w3_robot_pet.md#a-robot-pet):** it follows your hand, says hello, and gets scared if you come too close, with headlights to show how it feels.
    - **Talk about:** what if something soft is in front, like a jumper? Try it. Why does a robot vacuum have bumpers as well?
 

@@ -37,4 +37,4 @@ Built on [the one-off micro:bit class we ran in December 2026](../../Scratch%202
 
 ## After this course
 - **The club's Python course** (run by another teacher): algorithms and data structures, in Python on Raspberry Pis (small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse). Week 6's "the same Python runs everywhere" leads into it.
-- **[micro:bits: Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)**: real circuits on a breadboard (knobs, screens, distance sensors, infrared and alarms), robots that drive, follow roads and sense the world, all coded in Python, and how security works.
+- **[micro:bits: Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)**: real circuits on a breadboard (knobs, screens, game controllers, infrared and alarms), robots that drive, follow roads and sense the world, all coded in Python, and how security works.

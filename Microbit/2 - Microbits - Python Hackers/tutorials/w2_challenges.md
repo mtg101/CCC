@@ -6,7 +6,6 @@ Start with a quick change, then pick a challenge: they get harder as you go down
 - Press **A** to clear the screen (`oled.clear()`) and start a new drawing.
 - Show a fourth line on the dashboard: how long the micro:bit's been on, `running_time() // 1000`, in seconds.
 - Make the tilt gentler or stronger. Which number?
-- Make the parking sensor show **STOP!** when you're closer than 5 cm.
 
 ### Challenges
 They get harder as you go down.

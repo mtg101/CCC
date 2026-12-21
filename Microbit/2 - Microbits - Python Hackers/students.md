@@ -1,5 +1,5 @@
 # micro:bits: Python Hackers
-Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen, a distance sensor and a game controller. Then a robot that drives, follows roads and stops before it crashes. Then hacking the way you hear about on the news, and how to stop it: copying remote controls, hijacking a robot by radio, safe-cracking, a burglar alarm, secret codes, and spotting scams. All on the **BBC micro:bit** (BBC is the British Broadcasting Corporation, the TV and radio people: [why](../README.md#why-bbc)).
+Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen and a game controller. Then a robot that drives, follows roads and stops before it crashes. Then hacking the way you hear about on the news, and how to stop it: copying remote controls, hijacking a robot by radio, safe-cracking, a burglar alarm, secret codes, and spotting scams. All on the **BBC micro:bit** (BBC is the British Broadcasting Corporation, the TV and radio people: [why](../README.md#why-bbc)).
 
 - The micro:bit Python editor (where we write the code): https://python.microbit.org/, the real Python you met at the end of Blocks to Python
 - The starter, with the drivers for the screen, the robot and infrared (from Week 2): [hackers.hex](drivers/hackers.hex)
@@ -26,7 +26,7 @@ Every week. In Weeks 3 and 4 two pairs share a robot, taking turns.
 - **Type a dot** after `pin0`, `oled` or `radio`, and a list of everything it can do pops up.
 - **A red line under your code?** Hover over it to see what's wrong. Usually it's a missing `:` or `)`, or a capital letter.
 - **It stopped with an error?** The simulator (or **Show serial**, with the cable in) says which line. Read the last line of the message first.
-- **"No module named oled"?** Open [the starter](drivers/hackers.hex) first (**Open...**, `hackers.hex`, **Confirm**), then type your code. **"No module named distance"** (your own driver)? Check its file is called exactly `distance`, under **Project**.
+- **"No module named oled"?** Open [the starter](drivers/hackers.hex) first (**Open...**, `hackers.hex`, **Confirm**), then type your code.
 - **See what the micro:bit sees:** `print("knob", knob)` sends it to the laptop. Click **Show serial** under the simulator to see it, from the simulator or your real micro:bit (cable in).
 
 ## Breadboard tips

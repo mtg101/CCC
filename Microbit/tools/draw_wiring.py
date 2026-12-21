@@ -23,7 +23,7 @@ micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     oled                    Week 2 (and 5 and 6): an I2C OLED screen
     strip_distance          The light strip on the breadboard, drawn with the distance sensor (not on a page now)
     controller              Week 2: a game controller: the screen and four buttons (built in steps)
-    distance_screen         Week 2: how far away? The distance sensor and the screen
+    distance_screen         How far away? The distance sensor and the screen (not on a page now: dropped 21 December 2026)
     distance_oled           How far? The distance sensor and the screen, on the rails (not on a page now)
     pir_oled                Motion: a PIR sensor and the screen (not on a page now)
     alarm_oled              Week 6: the burglar alarm: a PIR, a door sensor and the screen (built in steps)
@@ -547,7 +547,7 @@ DISTANCE_OLED = {
 }
 
 
-# Python Hackers Week 2: the screen as in the quick win (no rails yet), plus the distance sensor standing up in
+# Not on a page now (Python Hackers Week 2 until 21 December 2026): the screen as in the quick win (no rails yet), plus the distance sensor standing up in
 # row f from column 10. Its power comes from the screen's VCC line (a short wire from i25), and its GND from the
 # breakout's second 0V pin.
 DISTANCE_SCREEN = {

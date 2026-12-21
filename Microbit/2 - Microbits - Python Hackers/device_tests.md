@@ -1,5 +1,5 @@
 # Testing on real parts: micro:bits: Python Hackers
-Back to the [course summary](README.md). What to try with the **test kit** (one of each exact part on the [BOM](BOM.md#the-test-kit-one-of-each-first), about £66 plus postage, and Kuro's own robot) before ordering for the class: legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match what's in the students' boxes. Fix the handouts and diagrams to match what really works. The to-dos are in [PLAN](../../PLAN.md#microbit-2-python-hackers).
+Back to the [course summary](README.md). What to try with the **test kit** (one of each exact part on the [BOM](BOM.md#the-test-kit-one-of-each-first), about £63 plus postage, and Kuro's own robot) before ordering for the class: legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match what's in the students' boxes. Fix the handouts and diagrams to match what really works. The to-dos are in [PLAN](../../PLAN.md#microbit-2-python-hackers).
 
 Every program on the pages already runs in python.microbit.org's simulator in the [code tests](../../TESTS.md#microbit-code-tests); what's here is what only real parts can show.
 
@@ -19,7 +19,7 @@ Written 19 December 2026 from the data sheets, tried only in the simulator.
 ## Every week's circuit, on the test kit's 5609
 Build each one and run its code, in the simulator and for real, **with the test kit's parts**.
 - [ ] **Week 1:** `pin8.set_pull(pin8.PULL_UP)` reading 0 when pressed; the tall button across the gap (e20, f20, e22, f22); `pin=None` stopping the red LED flickering; the knob's leg spacing (f19, f21, f23); the RGB LED's leg order (red, −, green, blue) and `write_analog` on 13, 14 and 15 at once. Time it: is blink, traffic lights, crossing and colour knob too much for one hour? (Fine if slower pairs stop at the crossing.)
-- [ ] **Week 2:** the screen with hammer headers on 19 and 20 and `oled.py`; its pin order. The distance sensor: Week 2's `distance()` (`time_pulse_us` on pin 2, a 10 µs ping on pin 1), powered from i25 alongside the screen (enough 3V for both?), and the parking sensor's `music.pitch` in the loop (does it slow the readings?). The controller: four buttons on 13 to 16 with pull-ups . The Etch-a-Sketch and the Game of Life on a real screen: fast enough?
+- [ ] **Week 2:** the screen with hammer headers on 19 and 20 and `oled.py`; its pin order. The controller: four buttons on 13 to 16 with pull-ups . The Etch-a-Sketch and the Game of Life on a real screen: fast enough?
 - [ ] **Week 3 (Kuro's robot):** Start here drives for a second on **A**. Is `TURN = 450` near a quarter turn on our floor, and does the square close up? Does the robot pet stop before a hand, and back off? How long does a set of batteries last? Two pairs to a robot: does each pair get enough turns in an hour?
 - [ ] **Week 4 (Kuro's robot):** Start here's line sensors on the screen; the follower on a taped road on lining paper: how sharp a bend can it take at `SPEED = 35`? Does remembering the last turn find the line again? Does the self-driving car stop for a hand and a pencil case?
 - [ ] **Week 5:** the TSOP38238 receiver at 3 V on pin 8 with `ir.py` (see the drivers above); does a micro:bit hear its own LED? Can a phone camera see the remote and the LED? The hijack: does the robot hear the remote by radio across the room, and does Eve's replay drive it? The rolling code's window of 5. Is infrared plus the hijack too much for one hour?
@@ -31,7 +31,6 @@ As you build the test kit, for the handouts: just the kit, never students; plain
 - [ ] an LED's long and short legs (`led_legs.jpg`)
 - [ ] a button across the middle gap (`button_gap.jpg`)
 - [ ] the screen's pin labels (`screen_labels.jpg`)
-- [ ] the distance sensor's labels (`distance_labels.jpg`)
 - [ ] the infrared receiver's dome and legs (`ir_receiver.jpg`)
 - [ ] a built robot, from the front and underneath, showing the line sensors (`robot.jpg`, `robot_under.jpg`)
 - [ ] a taped road on lining paper (`road.jpg`)

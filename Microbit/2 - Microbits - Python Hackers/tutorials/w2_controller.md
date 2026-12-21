@@ -8,7 +8,7 @@ The Python editor: https://python.microbit.org/
 
 Every games controller is just buttons, each wired to its own pin. Build one with four, like arrow keys.
 
-1. **Build:** leave the screen in (the distance sensor's out). Four buttons across the middle gap, each with its legs in rows **e** and **f**: **left** in columns **2** and **4**, **up** in **7** and **9**, **down** in **12** and **14**, **right** in **17** and **19**. Press them firmly in.
+1. **Build:** leave the screen in. Four buttons across the middle gap, each with its legs in rows **e** and **f**: **left** in columns **2** and **4**, **up** in **7** and **9**, **down** in **12** and **14**, **right** in **17** and **19**. Press them firmly in.
 
    ![Step 1 of 3: the screen as before, and four buttons across the middle gap: left in columns 2 and 4, up in 7 and 9, down in 12 and 14, right in 17 and 19.](../diagrams/controller_step1.png)
 

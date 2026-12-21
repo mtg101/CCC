@@ -93,18 +93,6 @@ module.exports = { course: HACK, file: "hackers_cases.js",
     run: { wait: 1500, expect: has("Screen: Hello!") } },
   { name: "Hackers Week 2 Words and numbers", editor: "micropython", block: P("w2_words_and_numbers.md#1"),
     run: { wait: 1500, expect: has(/^Screen: Temp: -?\d+ C \| Light: \d+ \| Tilt: -?\d+$/) } },
-  { name: "Hackers Week 2 How far away", editor: "micropython", block: P("w2_distance.md#1"),
-    run: { wait: 1500, expect: has("Screen: Distance: 0 cm") } }, // no echo in the simulator
-  { name: "Hackers Week 2 A parking sensor", editor: "micropython", uses: [P("w2_distance.md#1"), P("w2_distance.md#2")],
-    code: (b) => swap(swap(b[P("w2_distance.md#1")], "import oled\n", "import oled\nimport music\n"),
-      "    oled.show()\n", "    oled.show()\n" + b[P("w2_distance.md#2")]),
-    run: { wait: 1500, expect: has("Screen: Distance: 0 cm") } },
-  // Your own driver: the file distance.py, then main.py importing it. The test joins them into one program:
-  // the driver's code, then main.py with distance.read() called as read().
-  { name: "Hackers Week 2 Your own driver: distance.py and main.py", editor: "micropython",
-    uses: [P("w2_distance.md#3"), P("w2_distance.md#4")],
-    code: (b) => b[P("w2_distance.md#3")] + "\n" + swap(swap(b[P("w2_distance.md#4")], "import distance\n", ""), "distance.read()", "read()"),
-    run: { wait: 1500, expect: has("Screen: Distance: 0 cm") } },
   { name: "Hackers Week 2 A game controller", editor: "micropython", block: P("w2_controller.md#1"),
     run: { wait: 1500, expect: has("Image.ARROW_W") } }, // every pin reads 0: left looks pressed
   { name: "Hackers Week 2 An Etch-a-Sketch", editor: "micropython", block: P("w2_etch_a_sketch.md#1"), run: { wait: 2000 } },
