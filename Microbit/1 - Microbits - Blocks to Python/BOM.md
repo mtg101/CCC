@@ -3,9 +3,9 @@
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-bom](https://mtg101.github.io/CCC/mb-btp-bom)** ([TV version](https://mtg101.github.io/CCC/mb-btp-bom/tv))
 
 ## At a glance: what it costs
-**For us: nothing left to buy but about £4 of fruit each time the course runs.** The rest was bought in December 2026 (what it cost: [PURCHASES.md](PURCHASES.md)).
+**For us: £23.96 of door sensors (4 packs, Kuro buying them for the club, 21 December 2026), then nothing but about £4 of fruit each time the course runs.** The rest was bought in December 2026 (what it cost: [PURCHASES.md](PURCHASES.md)).
 
-**For another club: about £77, bought once, plus the fruit**, for a class of 12: light strips £43.89 (with postage), JST leads £11.99 and crocodile leads £21.60. Kuro strips the leads' wires once, before the course, with his own wire stripper (on the [kit list](KIT.md)).
+**For another club: about £101, bought once, plus the fruit**, for a class of 12: light strips £43.89 (with postage), JST leads £11.99, crocodile leads £21.60 and door sensors £23.96 (we bought 4 packs, 20 sensors: a class needs 14, so 3 packs will do). Kuro strips the leads' wires once, before the course, with his own wire stripper (on the [kit list](KIT.md)).
 
 Not on it, because we have them: **a micro:bit for each student, plus 2 spares** (14, each with a USB cable and battery pack). They're on the [kit list](KIT.md), with a link for a club that needs to buy them.
 
@@ -13,17 +13,18 @@ Not on it, because we have them: **a micro:bit for each student, plus 2 spares**
 **The Pi Hut: £43.89 for the light strips** (with £3.99 postage)
 - [ ] **Light strips** (one per pair, plus a spare): 7 × [M5Stack SK6812 strip, 50 cm, 30 lights](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812), £39.90
 
-**Amazon: £11.99 for the strips' plugs**
+**Amazon: £35.95 for the strips' plugs and the door sensors**
 - [ ] **JST leads** (plug onto each strip, for the crocodile clips to grip): 1 × [3-pin JST leads, 10 pairs](https://www.amazon.co.uk/dp/B01DC0KIT2), £11.99
+- [ ] **Door sensors** (one each, for Week 2's door alarm; Python Hackers reuses them): 4 × [Hailege MC-38 magnetic door switch, normally open, 5 pairs](https://www.amazon.co.uk/dp/B07Z63MFYC), £23.96
 
 **Kitronik: £21.60 for the crocodile leads** (free postage)
-- [ ] **Crocodile leads** (7 per pair, for the strip and the fruit piano): 6 × [Kitronik 2485 crocodile leads, 150 mm, pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), £21.60
+- [ ] **Crocodile leads** (8 per pair, for the strip, the fruit piano and the door sensors): 6 × [Kitronik 2485 crocodile leads, 150 mm, pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), £21.60
 
 **Any supermarket: about £4 of fruit, the day before Week 2, each time**
 - [ ] **Bananas** (one per pair, for the fruit piano): 7 × [loose bananas](https://www.tesco.com/groceries/en-GB/products/275280804), about £1.12
 - [ ] **Easy peelers** (two per pair, for the fruit piano): 2 × [600 g bag](https://www.tesco.com/shop/en-GB/products/316925730), about £3
 
-**In all: about £77 bought once, plus about £4 of fruit each time.**
+**In all: about £101 bought once, plus about £4 of fruit each time.**
 
 Prices inc VAT, checked on the dates on each line below. Back to the [course summary](README.md) · What each week uses in class: [KIT.md](KIT.md)
 
@@ -37,14 +38,15 @@ Prices inc VAT, checked on the dates on each line below. Back to the [course sum
 - **Not on this list: the micro:bits.** One per student plus 2 spares (an assistant's demo, and cover for one broken or taken home by accident): 14, all V2, each with a USB cable (a data cable, not charge-only), battery pack and batteries. We had 11 (counted 12 December 2026) and bought 3 more Go packs in December 2026 (see [CUPBOARD.md](../../CUPBOARD.md)).
 - Prices are **inc VAT**, as ordered (the date is on each line).
 
-## Weeks 2 and 5: light strips and fruit piano (7 sets: one per pair, plus a spare)
+## Weeks 2 and 5: light strips, fruit piano and door sensors (7 sets: one per pair, plus a spare)
 Each pair shares one light strip and one set of fruit in Week 2 (a pair week), plugged into one of their two micro:bits, and neighbours share a strip in Week 5. So it's one set per two students, not per micro:bit: 12 students make 6 pairs, plus 1 spare set, so **7 sets**.
 
 | Item | Per pair | For 7 sets | Price | Notes |
 |---|---|---|---|---|
 | [**M5Stack SK6812 light strip**, 50 cm, 30 LEDs, weatherproof](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) (M5Stack A093) | 1 whole strip | 7 strips = **£39.90** | £5.70 each (The Pi Hut, 13 December 2026) | **Used in:** [Week 2](week_2.md) (the [light strip guide](christmas_lights.md)) and [Week 5: the light strip in Python](tutorials/w5_light_strip.md). Works like a WS2812 (NeoPixel) strip: MakeCode's **neopixel** blocks drive it. It has a **3-pin plug** fitted at its **input** end: a JST lead (below) plugs onto it. No soldering. (Its box also has a converter to a Grove plug: not used.) Runs from the micro:bit's 3V at brightness 40, with no resistor. **Clip on firmly:** with a loose clip it shows only red. Kept whole for now: whether to cut it into 10-light pieces is decided when the strip clips arrive (see [Waiting on a decision](#waiting-on-a-decision-the-strip-clips)). |
 | [**3-pin JST leads**, male and female, 10 pairs](https://www.amazon.co.uk/dp/B01DC0KIT2) | 1 male lead | 7 + spares = **1 pack** = **£11.99** | £11.99 (Amazon, December 2026) | **Used in:** [Week 2](week_2.md) and [Week 5](tutorials/w5_light_strip.md): the strip's plug, for the crocodile clips. The male end plugs onto the strip's input plug; its three wires (on ours: green data, red power, white GND) are what the crocodile clips grip. Their ends come covered: strip the last 1 cm of each before the course (with Kuro's wire stripper: see the [kit list](KIT.md#assistant-prep)). Tested 18 December 2026: every colour, clipped on firmly. The female ends are spares. |
-| [Kitronik 2485 crocodile leads](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), 150 mm, pack of 10 in 5 colours | 7 | 49 leads + spares = 6 packs of 10 = **£21.60** (60 leads: 11 spare) | £3.60 a pack (Kitronik, 13 December 2026; the discount starts at 10 packs) | **Used in:** [Week 2: the fruit piano](tutorials/w2_fruit_piano.md) and the light strip, and [Week 5: the light strip in Python](tutorials/w5_light_strip.md). 3 for the strip's wires, 3 for the fruit piano, 1 spare. 150 mm, because the 100 mm ones ([2484](https://kitronik.co.uk/products/2484-crocodile-leads-10pk-alligator-clips-with-100mm-leads)) are too short to reach the strip comfortably. Check the cupboard first. |
+| [Kitronik 2485 crocodile leads](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), 150 mm, pack of 10 in 5 colours | 8 | 56 leads + spares = 6 packs of 10 = **£21.60** (60 leads: 4 spare) | £3.60 a pack (Kitronik, 13 December 2026; the discount starts at 10 packs) | **Used in:** [Week 2: the fruit piano](tutorials/w2_fruit_piano.md) and the light strip, and [Week 5: the light strip in Python](tutorials/w5_light_strip.md). 3 for the strip's wires, 3 for the fruit piano, 1 spare. 150 mm, because the 100 mm ones ([2484](https://kitronik.co.uk/products/2484-crocodile-leads-10pk-alligator-clips-with-100mm-leads)) are too short to reach the strip comfortably. Check the cupboard first. |
+| [**Door sensor**: Hailege MC-38 magnetic door switch, normally open, 5 pairs](https://www.amazon.co.uk/dp/B07Z63MFYC) | 2 (one each) | 14 + spares = **4 packs** (20) = **£23.96** | £5.99 a pack of 5 (Amazon, 21 December 2026) | **Used in:** [Week 2: a door alarm](tutorials/w2_door_alarm.md), and Week 5's [challenges](tutorials/w5_challenges.md). A reed switch sealed in a plastic block (about 27 × 14 × 8 mm) with two wires, and its magnet in a second block: no glass, no loose magnets. 20 is 14 for the class, Kuro's own and 5 spare. Python Hackers reuses them. |
 | [**Bananas**, loose](https://www.tesco.com/groceries/en-GB/products/275280804) | 1 | 7 bananas = **~£1.12** | ~16p each (Tesco, 12 December 2026) | **Used in:** [Week 2: the fruit piano](tutorials/w2_fruit_piano.md). Week 2's fruit piano, on pin 1. One per pair, plus a spare set. Any supermarket's will do. |
 | [**Easy peelers**](https://www.tesco.com/shop/en-GB/products/316925730) (clementines or satsumas), 600 g bag | 2 | 14 = 2 bags = **~£3** | ~£1.50 a bag (Tesco, 12 December 2026) | **Used in:** [Week 2: the fruit piano](tutorials/w2_fruit_piano.md). One the student holds, clipped to GND, and one on pin 2. A 600 g bag is usually 7 or 8 small ones: count them. Any orange will do. |
 

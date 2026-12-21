@@ -2,11 +2,11 @@
 ## Add a burglar alarm, and test it
 Keep the card reader in, and add two sensors. The Python editor: https://python.microbit.org/
 
-**You need:** a [PIR motion sensor, a reed switch and a magnet](../BOM.md#5-sensors), and [jumper wires](../BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
+**You need:** a [PIR motion sensor](../BOM.md#5-sensors), a [door sensor with its magnet, and 2 crocodile leads](../KIT.md#from-blocks-to-pythons-kit) (the ones from Blocks to Python), and [jumper wires](../BOM.md#1-the-board-and-wires), 2 of them male-to-male. Each part links to where to buy one, to build it at home.
 
-![The finished alarmed door: the card reader and the screen, the PIR motion sensor in f16 to f18 on pin 8, and the reed switch lying along row i on pin 12.](../diagrams/door_alarm.png)
+![The finished alarmed door: the card reader and the screen, the PIR motion sensor in f16 to f18 on pin 8, and the door sensor on pin 12: a jumper wire in i19 and one in i23, each with a crocodile clip on its end holding one of the sensor's leads, and its magnet beside it.](../diagrams/door_alarm.png)
 
-A **PIR** (passive infrared) sensor sees the warmth of a moving body: it's the thing in the corner of a room that turns the lights on, or sets off the alarm. A **reed switch** is two thin metal strips in a glass tube: bring a magnet close and they snap together, like a button pressed by a magnet. Real burglar alarms have one on every door and window, with the magnet on the door.
+A **PIR** (passive infrared) sensor sees the warmth of a moving body: it's the thing in the corner of a room that turns the lights on, or sets off the alarm. The **door sensor** (the one from Blocks to Python) is a real burglar alarm's: two plastic blocks. Inside one is a **reed switch**, two thin metal strips that snap together when a magnet comes close, like a button pressed by a magnet; the other block is the magnet. Real alarms have one on every door and window: the sensor on the frame, the magnet on the door.
 
 Now your card turns the alarm **on** as you leave, and **off** as you come in.
 
@@ -14,9 +14,9 @@ Now your card turns the alarm **on** as you leave, and **off** as you come in.
 
    ![Step 1 of 2: the card reader and the screen as before. The PIR's three pins in f16 to f18 (VCC, OUT, GND), next to the card reader: the plus line to j16, pin 8 to j17, and j18 to the minus line.](../diagrams/door_alarm_step1.png)
 
-2. **The reed switch:** its legs in **i19** and **i23**, lying along row **i** (row f has no room). **Careful: the glass is thin.** Bend the legs gently, near the ends, not at the glass. Pin **12** → **j19**, **j23** → the **− line**.
+2. **The door sensor:** its leads end in bare wire, which won't stay in a breadboard, so push a **male-to-male jumper wire** into **i19** and another into **i23**, in row **i** (row f has no room). Clip a **crocodile clip** onto each lead's bare end, and the other end of each crocodile lead onto a jumper's free end (either lead to either jumper). Pin **12** → **j19**, **j23** → the **− line**. Put the magnet block against the sensor block: that's the door shut.
 
-   ![Step 2 of 2: the reed switch lying along row i, its legs in i19 and i23: pin 12 to j19, and j23 to the minus line. This is the finished alarmed door.](../diagrams/door_alarm_step2.png)
+   ![Step 2 of 2: jumper wires in i19 and i23, each with a crocodile clip on its end holding one of the door sensor's leads, its magnet block beside it: pin 12 to j19, and j23 to the minus line. This is the finished alarmed door.](../diagrams/door_alarm_step2.png)
 
 3. **Code:** add these near the top, under the imports:
 

@@ -2,7 +2,7 @@
 ## Plan your vault (10 minutes)
 Together, on paper, before you build anything. The Python editor: https://python.microbit.org/
 
-![One vault a pair could build: Week 4's card reader door, with the PIR and the reed switch as its alarm.](../diagrams/door_alarm.png)
+![One vault a pair could build: Week 4's card reader door, with the PIR and the door sensor as its alarm.](../diagrams/door_alarm.png)
 
 Your vault guards a **secret**: a word that shows on the screen only when someone gets in properly. Pick a way in, and at least one defence, from what you've built (or invent your own):
 
@@ -15,7 +15,7 @@ Your vault guards a **secret**: a word that shows on the screen only when someon
 | A combination dial: the knob (Week 1), like a real safe (the code's below) | Don't beep when a number's right; more numbers; a lockout |
 | A secret knock: the micro:bit's microphone (`microphone.sound_level()`) hears a pattern of knocks | Check the gaps between knocks too, not just how many |
 | A secret move: tilt the micro:bit in a pattern (`accelerometer.was_gesture("up")`, then `"shake"`) | A longer pattern; a lockout |
-| Any of these, plus an alarm (Week 4) | The reed switch on the vault's lid, or the PIR watching it, sets off a siren |
+| Any of these, plus an alarm (Week 4) | The door sensor on the vault's lid (its magnet on the lid, the sensor on the box), or the PIR watching it, sets off a siren |
 
 **Every vault keeps a log** (Week 4's `add_to_log`): every try, right or wrong, with the time. A real blue team watches its logs, so it knows how it was attacked.
 

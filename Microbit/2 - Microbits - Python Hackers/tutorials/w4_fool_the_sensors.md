@@ -2,11 +2,11 @@
 ## Fool the sensors
 Try these on your own alarm. The Python editor: https://python.microbit.org/
 
-![Every sensor sees just one thing. The PIR only sees warmth that moves: move very slowly, or hide behind card. The reed switch only feels a magnet: hold a second magnet against it. The card reader only reads a number: a copied card with the same number.](../ideas/fool_sensors.png)
+![Every sensor sees just one thing. The PIR only sees warmth that moves: move very slowly, or hide behind card. The door sensor only feels a magnet: hold a second magnet against it. The card reader only reads a number: a copied card with the same number.](../ideas/fool_sensors.png)
 
 Every sensor only sees **one thing**, and a hacker's first question is: what exactly does it see? Fool it, and the alarm never knows. Try these on **your own** alarm:
 - **The PIR sees warmth that moves.** Move very, very slowly. Or hide behind something that blocks warmth (a big sheet of cardboard, a thick coat): it can't see through it, just like it can't see through glass.
-- **The door sensor only feels a magnet.** Hold a second magnet against the reed switch (borrow one), then take the "door's" magnet away. The switch still feels a magnet, so it thinks the door's shut.
+- **The door sensor only feels a magnet.** Hold a second magnet block against the sensor (borrow another pair's door magnet for a minute), then take the "door's" own magnet away. The sensor still feels a magnet, so it thinks the door's shut.
 - **The card reader only knows numbers.** A copied card with the same number gets straight in, and the log says it was Ada.
 
 ### The door that opens itself: a REX sensor

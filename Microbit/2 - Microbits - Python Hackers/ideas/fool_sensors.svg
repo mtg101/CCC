@@ -18,7 +18,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="180" y="290" class="sub" style="font-size:16px;fill:#8b3fd1">move very slowly,</text>
 <text x="180" y="312" class="sub" style="font-size:16px;fill:#8b3fd1">or hide behind card</text>
 <rect x="360" y="80" width="280" height="110" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
-<text x="500" y="122" class="big">Reed switch</text>
+<text x="500" y="122" class="big">Door sensor</text>
 <text x="500" y="156" class="sub" style="font-size:16px">only feels a magnet</text>
 <path d="M500,196 L500.0,232.0" fill="none" stroke="#8b3fd1" stroke-width="3" stroke-linecap="round"/>
 <polygon points="500,246 493.0,231.6 507.0,231.6" fill="#8b3fd1"/>

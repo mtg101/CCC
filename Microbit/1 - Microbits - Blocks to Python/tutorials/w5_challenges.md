@@ -51,6 +51,8 @@ Six programs to make on your own, in https://python.microbit.org/. They get hard
 
    Then put it in your story: where do you find the sword? What else could you carry?
 
+7. **A talking door alarm:** Week 2's [door sensor](w2_door_alarm.md) on pin 2 and GND, in Python this time, and it speaks: "Who opened my box?". Start with `pin2.set_pull(pin2.PULL_UP)`, before the loop: then `pin2.read_digital()` is `0` when the magnet's close (shut) and `1` when it moves away (open). In your loop, `if pin2.read_digital() == 1:` say it. Then wait until it's shut again (`while pin2.read_digital() == 1:` with a `sleep(100)` inside), or it says it again and again. Then: a different thing to say each time, from a list.
+
 ---
 
 Back to [Week 5's page](../week_5.md).

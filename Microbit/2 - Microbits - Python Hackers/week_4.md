@@ -75,7 +75,7 @@ Each one opens in a new tab. Go in order: each one builds on the last.
 
 A door that only opens for the cards on its list, and keeps a log of every swipe, allowed or not. Then add a burglar alarm with two sensors, test it, and try to fool it.
 
-![Wiring diagram of the alarmed door, the big project's whole circuit: the card reader standing up in f3 to f10, the PIR in f16 to f18 on pin 8, the reed switch lying along row i on pin 12, and the screen on pins 19 and 20, all powered from the top plus and minus lines.](diagrams/door_alarm.png)
+![Wiring diagram of the alarmed door, the big project's whole circuit: the card reader standing up in f3 to f10, the PIR in f16 to f18 on pin 8, the door sensor on pin 12 (its leads on crocodile clips, onto jumper wires in row i), and the screen on pins 19 and 20, all powered from the top plus and minus lines.](diagrams/door_alarm.png)
 
 4. **[A door with an audit trail](tutorials/w4_audit_trail.md):** only the cards on the list get in, and a log of every swipe.
    - **Talk about:** your log keeps the cards that **didn't** get in, too. Why?
@@ -94,7 +94,7 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 - **After that,** it goes straight on, and your circuit comes to life. Changed your code? Send it again.
 - **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 ### Before you go
-- Unplug the USB cable, then put every part back in the kit box (count the cards and fobs, and the magnet!), so it's all there next week. Keep your paper with the card numbers in the box too.
+- Unplug the USB cable, then put every part back in the kit box (count the cards and fobs, the door sensor's magnet and its 2 crocodile leads!), so it's all there next week. Keep your paper with the card numbers in the box too.
 - **Show your family** at pickup: let them try to crack your safe, and tell them what a log is for.
 - **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 

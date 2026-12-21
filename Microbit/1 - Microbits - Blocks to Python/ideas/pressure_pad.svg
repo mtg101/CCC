@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">A pressure pad: two foils that touch when you press</text>
+<rect x="60" y="128" width="300" height="20" rx="4" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/>
+<rect x="60" y="148" width="300" height="8" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<rect x="60" y="156" width="24" height="30" fill="#f1e3c8" stroke="#7a5c2e" stroke-width="1.5"/>
+<rect x="336" y="156" width="24" height="30" fill="#f1e3c8" stroke="#7a5c2e" stroke-width="1.5"/>
+<rect x="60" y="186" width="300" height="8" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<rect x="60" y="194" width="300" height="20" rx="4" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/>
+<rect x="560" y="144" width="300" height="20" rx="4" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/>
+<rect x="560" y="164" width="300" height="8" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<rect x="560" y="172" width="24" height="14" fill="#f1e3c8" stroke="#7a5c2e" stroke-width="1.5"/>
+<rect x="836" y="172" width="24" height="14" fill="#f1e3c8" stroke="#7a5c2e" stroke-width="1.5"/>
+<rect x="560" y="186" width="300" height="8" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<rect x="560" y="194" width="300" height="20" rx="4" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/>
+<path d="M600,172 Q710,206 820,172" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<path d="M710,70 L710.0,122.0" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+<polygon points="710,136 703.0,121.6 717.0,121.6" fill="#333"/>
+<text x="732" y="96" class="name" style="text-anchor:start">press</text>
+<text x="210" y="282" class="sub">Not pressed: the spacers keep the foils apart</text>
+<text x="710" y="282" class="sub">Pressed: the foils touch</text>
+<text x="40" y="112" class="sub" style="text-anchor:start">card, foil underneath</text>
+<text x="40" y="238" class="sub" style="text-anchor:start">foil, card underneath</text>
+<text x="380" y="175" class="sub" style="text-anchor:start">spacer</text>
+<text x="710" y="316" class="name" style="fill:#d93030">pin 1 joins GND: on pin P1 pressed!</text>
+<text x="60" y="380" class="note">Clip pin 1 to one foil and GND to the other. Pressing the pad joins them,</text>
+<text x="60" y="406" class="note">like touching the two clips together: your code's on pin P1 pressed runs.</text></svg>

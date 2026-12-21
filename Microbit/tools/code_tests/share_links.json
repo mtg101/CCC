@@ -94,5 +94,13 @@
   "Light strip: buttons and shake": {
     "hash": "1c0f46979d63c568",
     "url": "https://makecode.microbit.org/_X2JLHT61b0t3"
+  },
+  "Pressure pad: a doormat alarm": {
+    "hash": "47c5da8bdf68ac07",
+    "url": "https://makecode.microbit.org/_gkcT01LMpMK5"
+  },
+  "A door alarm": {
+    "hash": "3f9ac5a85689fd5b",
+    "url": "https://makecode.microbit.org/_VDPgavMLT5dK"
   }
 }

@@ -10,6 +10,8 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
     micro:bits: Blocks to Python, ideas/:
         radio_groups     Week 2: micro:bits only hear their own radio group
         what_conducts    Week 2: testing what conducts with two crocodile clips
+        pressure_pad     Week 2: a pressure pad: two foils that touch when you press
+        door_alarm       Week 2: a door sensor on a box: open it, and the partner's siren goes off
         headphone_plug   Week 2: where the crocodile clips go on a speaker's or headphones' plug
         read_the_code    Week 4: read it, guess, run it, check
         treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
@@ -415,6 +417,60 @@ def what_conducts():
     return p
 
 
+def pressure_pad():
+    p = Pic("A pressure pad: two foils that touch when you press", 470)
+    card, foil, gap = "#c8a26b", "#ced4da", "#f1e3c8"
+    def pad(x, pressed):
+        top = 150 if not pressed else 166
+        p.add(f'<rect x="{x}" y="{top - 22}" width="300" height="20" rx="4" fill="{card}" stroke="#7a5c2e" stroke-width="2"/>')
+        p.add(f'<rect x="{x}" y="{top - 2}" width="300" height="8" fill="{foil}" stroke="#868e96" stroke-width="1.5"/>')
+        for sx in (x, x + 276):                                   # the spacers, at the edges
+            p.add(f'<rect x="{sx}" y="{top + 6}" width="24" height="{30 - (top - 150)}" fill="{gap}" stroke="#7a5c2e" stroke-width="1.5"/>')
+        p.add(f'<rect x="{x}" y="186" width="300" height="8" fill="{foil}" stroke="#868e96" stroke-width="1.5"/>')
+        p.add(f'<rect x="{x}" y="194" width="300" height="20" rx="4" fill="{card}" stroke="#7a5c2e" stroke-width="2"/>')
+        if pressed:   # the middle of the top layer bent down onto the bottom foil
+            p.add(f'<path d="M{x + 40},{top + 6} Q{x + 150},{top + 40} {x + 260},{top + 6}" fill="{foil}" stroke="#868e96" stroke-width="1.5"/>')
+            p.arrow(x + 150, 70, x + 150, top - 30)
+            p.text(x + 172, 96, "press", "name", text_anchor="start")
+    pad(60, False)
+    pad(560, True)
+    p.text(210, 282, "Not pressed: the spacers keep the foils apart", "sub")
+    p.text(710, 282, "Pressed: the foils touch", "sub")
+    p.text(40, 112, "card, foil underneath", "sub", text_anchor="start")
+    p.text(40, 238, "foil, card underneath", "sub", text_anchor="start")
+    p.text(380, 175, "spacer", "sub", text_anchor="start")
+    p.text(710, 316, "pin 1 joins GND: on pin P1 pressed!", "name", fill=RED)
+    p.notes(380, ["Clip pin 1 to one foil and GND to the other. Pressing the pad joins them,",
+                  "like touching the two clips together: your code's on pin P1 pressed runs."])
+    return p
+
+
+CROSS = ["#...#", ".#.#.", "..#..", ".#.#.", "#...#"]
+
+
+def door_alarm():
+    p = Pic("A door alarm: open the lid, and your partner's micro:bit sounds the siren", 470)
+    # The box, its lid swung open, with the sensor on the box and the magnet on the lid.
+    p.add('<rect x="60" y="200" width="200" height="110" rx="6" fill="#c8a26b" stroke="#7a5c2e" stroke-width="3"/>')
+    p.add('<path d="M60,200 L100,90 L300,90 L260,200 Z" fill="#d9b97f" stroke="#7a5c2e" stroke-width="3"/>')
+    p.add('<rect x="226" y="176" width="34" height="18" rx="3" fill="#f8f9fa" stroke="#495057" stroke-width="2"/>')   # the sensor
+    p.add('<rect x="262" y="100" width="34" height="18" rx="3" fill="#f8f9fa" stroke="#495057" stroke-width="2"/>')   # the magnet
+    p.text(320, 104, "magnet, on the lid", "sub", text_anchor="start")
+    p.text(160, 342, "sensor, on the box", "sub")
+    # Its two wires, to pin 2 and GND.
+    p.add(f'<path d="M243,194 C243,260 380,270 425,236" fill="none" stroke="{RED}" stroke-width="4"/>')
+    p.add('<path d="M250,194 C260,250 400,262 442,236" fill="none" stroke="#222" stroke-width="4"/>')
+    p.text(330, 300, "pin 2 and GND", "sub")
+    p.microbit(440, 150, "you", "the lid opened: a cross", face=CROSS)
+    p.arrow(505, 190, 655, 190, BLUE, wave=True)
+    p.text(580, 160, '"OPEN"', "name", fill=BLUE)
+    p.microbit(720, 150, "your partner", "a siren!", face=CROSS)
+    p.text(820, 160, "\u266a \u266b \u266a", "big", text_anchor="start")
+    p.notes(380, ["Lid shut: the magnet's next to the sensor, so its switch joins pin 2 to GND (on pin P2 pressed).",
+                  "Lid open: the magnet moves away, the switch opens (on pin P2 released), and the alarm goes off."])
+    return p
+
+
 def headphone_plug():
     p = Pic("Sound on crocodile clips: where they go on the plug", 400)
     # The plug, lying flat: the cable on the left, the tip on the right.
@@ -747,7 +803,7 @@ def log_alarm():
 def fool_sensors():
     p = Pic("Every sensor sees just one thing. Fool that, and it never knows", 470)
     cols = [("PIR", "sees warmth that moves", "move very slowly,\nor hide behind card"),
-            ("Reed switch", "feels a magnet", "hold a second magnet\nagainst it"),
+            ("Door sensor", "feels a magnet", "hold a second magnet\nagainst it"),
             ("Card reader", "reads a number", "a copied card with\nthe same number")]
     for i, (name, sees, trick) in enumerate(cols):
         x = 180 + i * 320
@@ -832,6 +888,8 @@ def defence_in_depth():
 
 PICTURES = {
     "radio_groups": (BLOCKS, radio_groups),
+    "pressure_pad": (BLOCKS, pressure_pad),
+    "door_alarm": (BLOCKS, door_alarm),
     "what_conducts": (BLOCKS, what_conducts),
     "headphone_plug": (BLOCKS, headphone_plug),
     "read_the_code": (BLOCKS, read_the_code),

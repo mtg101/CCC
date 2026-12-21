@@ -31,15 +31,17 @@ Used in: [Week 1](week_1.md), at the start.
 | Breadboard with OLED screen and light strips | 1 | **Ours** (Kuro's), from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). |
 
 ## Week 2: Radio and Clips (per pair, so 6 sets for 12 students, plus a spare set)
-Used in: [Week 2](week_2.md): [the fruit piano](tutorials/w2_fruit_piano.md), the light strip ([the guide](christmas_lights.md)), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, speaker and headphones).
+Used in: [Week 2](week_2.md): [the fruit piano](tutorials/w2_fruit_piano.md), the light strip ([the guide](christmas_lights.md)), [the door alarm](tutorials/w2_door_alarm.md), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, speaker and headphones).
 
 | Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
 | Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with a 3-pin JST lead plugged onto its input plug, the lead's wires' ends stripped for the crocodile clips to grip | 1 | 7 | **Buy** (strip and lead). Kept whole (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. Clip on firmly: a loose clip shows only red. |
-| Crocodile clip leads | 7 | 49 | **Buy**. 3 for the strip's JST lead (pin 1 to the green wire in the middle, 3V to red, GND to white), 3 for the fruit piano (GND, pin 1, pin 2), plus a spare. |
+| Crocodile clip leads | 8 | 56 | **Buy**. 3 for the strip's JST lead (pin 1 to the green wire in the middle, 3V to red, GND to white), 3 for the fruit piano (GND, pin 1, pin 2), and 2 for the second door sensor (the fruit's micro:bit reuses its pin 2 and GND leads for its own). |
+| Door sensor (MC-38, normally open): a reed switch sealed in a white plastic block, with two wires, and its magnet in a second block | 2 (one each) | 14 | **Buy**. For [the door alarm](tutorials/w2_door_alarm.md): pin 2 and GND, so the strip stays on pin 1. The magnet must be close, lined up side by side. Python Hackers reuses them. |
 | Optional: a speaker with an aux lead | | 1 | **Ours** (Kuro's): plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
 | Optional: wired headphones | | a few | **Ours** (the club's: see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |
 | Soft pencil (2B or darker) and paper | | a few | **Ours**. For "What conducts?": a thick pencil line conducts. Bits of foil, spoons and coins are good to test too. |
+| Card (a cereal box is fine), kitchen foil and sticky tape | | enough for a few pads | **Ours** (stationery and kitchen foil). For the pressure pad in More with clips: two hand-sized pieces of card covered in foil, kept apart by folded card. |
 | Fruit | 1 banana and 2 easy peelers | 7 bananas and 14 easy peelers (one set per pair, plus a spare set) | **Buy**, each time: the day before (see [BOM.md](BOM.md)). Not for eating afterwards. Spoons or bits of foil work too, if the fruit runs out. |
 
 ## Week 5: Real Python (one strip between two)

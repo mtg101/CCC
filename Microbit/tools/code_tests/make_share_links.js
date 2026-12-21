@@ -280,7 +280,36 @@ strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_brightness(bright)
 start_pattern()
 ` },
-  { week: 2, name: "Remote control", what: "A sends 1 and B sends 2, and the micro:bit with the strip turns it red or green. Put it on both.", from: "Today, step 3", extension: "neopixel", code:
+  { week: 2, name: "A door alarm", what: "the door sensor on pin 2 and GND: a tick when the magnet's close, a cross when it opens, and OPEN by radio sets off a siren on your partner's micro:bit. Put it on both.", from: "Today, step 4", code:
+`def on_pin_pressed_p2():
+    basic.show_icon(IconNames.YES)
+input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
+
+def on_pin_released_p2():
+    basic.show_icon(IconNames.NO)
+    radio.send_string("OPEN")
+input.on_pin_released(TouchPin.P2, on_pin_released_p2)
+
+def on_received_string(receivedString):
+    for index in range(4):
+        music.play_tone(880, music.beat(BeatFraction.HALF))
+        music.play_tone(440, music.beat(BeatFraction.HALF))
+radio.on_received_string(on_received_string)
+
+${GROUP}` },
+  { week: 2, name: "Pressure pad: a doormat alarm", what: "press the card and foil pad (pin 1 and GND) and it shows a face and plays a sound, then tells your partner's micro:bit by radio. Put it on both.", from: "More", code:
+`def on_pin_pressed_p1():
+    basic.show_icon(IconNames.SURPRISED)
+    music.play(music.builtin_playable_sound_effect(soundExpression.hello), music.PlaybackMode.IN_BACKGROUND)
+    radio.send_string("Someone's here!")
+input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)
+
+def on_received_string(receivedString):
+    basic.show_string(receivedString)
+radio.on_received_string(on_received_string)
+
+${GROUP}` },
+  { week: 2, name: "Remote control", what: "A sends 1 and B sends 2, and the micro:bit with the strip turns it red or green. Put it on both.", from: "Today, step 4", extension: "neopixel", code:
 `def on_button_pressed_a():
     radio.send_number(1)
 input.on_button_pressed(Button.A, on_button_pressed_a)
@@ -297,7 +326,7 @@ def on_received_number(receivedNumber):
 radio.on_received_number(on_received_number)
 
 ${GROUP}${STRIP}` },
-  { week: 2, name: "Lights that hear a message", what: "A sends a message, and the strip flashes when one arrives. Put it on both.", from: "Today, step 3", extension: "neopixel", code:
+  { week: 2, name: "Lights that hear a message", what: "A sends a message, and the strip flashes when one arrives. Put it on both.", from: "Today, step 4", extension: "neopixel", code:
 `def on_button_pressed_a():
     radio.send_string("hi")
 input.on_button_pressed(Button.A, on_button_pressed_a)
@@ -312,7 +341,7 @@ def on_received_string(receivedString):
 radio.on_received_string(on_received_string)
 
 ${GROUP}${STRIP}` },
-  { week: 2, name: "Long-distance piano", what: "tap a fruit, and your partner's micro:bit plays the note (Middle C is 262, E 330, G 392). Put it on both.", from: "Today, step 3", code:
+  { week: 2, name: "Long-distance piano", what: "tap a fruit, and your partner's micro:bit plays the note (Middle C is 262, E 330, G 392). Put it on both.", from: "Today, step 4", code:
 `def on_pin_pressed_p1():
     radio.send_number(262)
 input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)
@@ -376,7 +405,10 @@ async function share(mc, code) {
 
 function writePages(links) {
   for (const week of [1, 2]) {
-    const items = PROJECTS.filter((x) => x.week === week);
+    // Grouped in the order of the week's page: Start here, then Today's steps in order, then More, then the rest.
+    const rank = (f) => f === "Start here" ? 0 : /^Today, step (\d+)/.test(f) ? Number(f.match(/^Today, step (\d+)/)[1]) : f === "More" ? 100 : 50;
+    const items = PROJECTS.map((x, i) => [x, i]).filter(([x]) => x.week === week)
+      .sort(([a, i], [b, j]) => rank(a.from) - rank(b.from) || i - j).map(([x]) => x);
     const lines = [
       `# Week ${week} · micro:bits: Blocks to Python`,
       `## The finished projects`,

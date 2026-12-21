@@ -25,7 +25,7 @@ micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     distance_oled           How far? The distance sensor and the screen, on the rails (Week 4's tripwire challenge, Week 6's parts table)
     pir_oled                Motion: a PIR sensor and the screen (Week 6's parts table)
     alarm_oled              The intruder alarm: a PIR, a door sensor and the screen (Week 6's parts table)
-    reed_oled               A door sensor: a reed switch and the screen (Week 6's parts table)
+    reed_oled               A door sensor (a magnetic contact switch) and the screen (Week 6's parts table)
     rfid_oled               A swipe-card lock: a card reader and the screen (Week 6's parts table; Week 4 builds it in steps)
     door_alarm              The alarmed door: a card reader, a PIR, a door sensor and the screen (Week 6; Week 4 in steps)
     ir_oled                 Remote control hacking: an infrared receiver, an infrared LED and the screen (Week 6; Week 3 in steps)
@@ -35,7 +35,7 @@ instead of facing the finished tangle at once. Each step shows the wires already
     controller_step1 to 3    Week 2: the buttons, a pin for each, then each one's other side to the − line
     ir_oled_step1 to 3       Week 3: the power moves to the rails, the receiver, then the infrared LED
     rfid_oled_step1 to 2     Week 4: the card reader, then its six wires
-    door_alarm_step1 to 2    Week 4: the PIR, then the reed switch
+    door_alarm_step1 to 2    Week 4: the PIR, then the door sensor
 The handouts show the steps; the finished diagram stays for Week 6's parts table.
 
 Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
@@ -574,7 +574,7 @@ PIR_OLED = {
 
 REED_OLED = {
     "screen": ["Door: open"],     # what the screen shows in the picture: what this circuit's program puts on it
-    "title": "A door sensor: a reed switch and the screen",
+    "title": "A door sensor and the screen",
     "breadboard": True,
     "breakout": True,
     "headers_19_20": True,
@@ -585,16 +585,16 @@ REED_OLED = {
         {"from": "j14", "to": "top-14", "colour": "black", "clip": "none"},
     ],
     "notes": OLED_ON_RAILS_NOTES + [
-        ("green", "Pin 12 to j10, one leg of the reed switch. Its legs go in f10 and f14, lying flat along row f."),
-        ("black", "A short wire from j14, its other leg, to the top − line (0V)."),
-        (None, "A magnet near the switch closes it, joining pin 12 to 0V, like pressing the crossing button."),
+        ("green", "Pin 12 to j10. A jumper wire in f10 and one in f14, for the door sensor's two leads."),
+        ("black", "A short wire from j14 to the top − line (0V)."),
+        (None, "Each lead's bare end goes in a crocodile clip, its other clip on a jumper's end (either way round)."),
+        (None, "Its magnet (the other plastic block) near the sensor closes it, joining pin 12 to 0V, like a button."),
         (None, "The code sets pin 12's pull to up, as for the button: 1 when the magnet's away, 0 when it's near."),
-        ("warn", "The reed switch is glass: bend its legs gently, away from the glass, or it can crack."),
     ],
     "shaded_note": True,
 }
 
-# The intruder alarm: the PIR and the reed switch together, with the screen.
+# The intruder alarm: the PIR and the door sensor together, with the screen.
 ALARM_OLED = {
     "screen": ["INTRUDER!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "The intruder alarm: a PIR, a door sensor and the screen",
@@ -615,9 +615,9 @@ ALARM_OLED = {
     "notes": OLED_ON_RAILS_NOTES + [
         ("red", "A short wire from the top + line to j3, the PIR's VCC (power)."),
         ("green", "Pin 8 to j4, the PIR's OUT: it goes to 1 when something warm moves."),
-        ("black", "Short wires from j5 (the PIR's GND) and j13 (the reed switch's other leg) to the top − line."),
-        ("purple", "Pin 12 to j9, one leg of the reed switch (legs in f9 and f13, lying flat along row f)."),
-        (None, "A magnet near the reed switch closes it: pin 12, pulled up, reads 0 when the door's shut."),
+        ("black", "Short wires from j5 (the PIR's GND) and j13 (the door sensor's other side) to the top − line."),
+        ("purple", "Pin 12 to j9. Jumper wires in f9 and f13; each door sensor lead clips onto one (crocodile clips)."),
+        (None, "Its magnet near the sensor closes it: pin 12, pulled up, reads 0 when the door's shut."),
         ("warn", "Read the labels on the PIR's pins: if the order's different, follow the labels."),
     ],
     "shaded_note": True,
@@ -655,9 +655,9 @@ RFID_OLED = {
 }
 
 # Week 4, the alarmed door: the swipe-card lock (the card reader wired exactly as in RFID_OLED), plus the PIR and
-# the reed switch in the gap between the reader and the screen. The reader is drawn its real width (about 40 mm, so
-# it reaches column 14): the PIR stands just past it, in f16 to f18, and the reed switch lies in row i of the top
-# half (i19 to i23), clear of both boards and the screen.
+# the door sensor in the gap between the reader and the screen. The reader is drawn its real width (about 40 mm, so
+# it reaches column 14): the PIR stands just past it, in f16 to f18, and the door sensor's leads go in row i of
+# the top half (i19 and i23), clear of both boards and the screen.
 DOOR_ALARM = {
     "screen": ["Welcome, Ada!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "The alarmed door: a card reader, a PIR, a door sensor and the screen",
@@ -670,7 +670,7 @@ DOOR_ALARM = {
         {"pins": ["f16", "f17", "f18"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
          "label": "PIR, standing up"},
     ],
-    "reed": {"legs": ["i19", "i23"]},
+    "reed": {"legs": ["i19", "i23"], "label": False},     # no room for the caption above the screen
     "wires": RFID_OLED["wires"] + [
         {"from": "top+15", "to": "j16", "colour": "red", "clip": "none"},
         {"from": "P8", "to": "j17", "colour": "yellow", "clip": "none"},
@@ -683,8 +683,9 @@ DOOR_ALARM = {
         ("black", "Its GND: j8 to the top − line. Its 3.3V: the top + line to j10. IRQ (j7) and RST (j9) stay empty."),
         ("red", "The PIR's pins in f16, f17, f18, just past the card reader: the top + line to j16 (VCC)."),
         ("yellow", "Pin 8 to j17, the PIR's OUT. A short black wire from j18 (its GND) to the top − line."),
-        ("blue", "Pin 12 to j19, one leg of the reed switch (legs in i19 and i23, lying flat along row i)."),
-        ("black", "A short wire from j23, the reed switch's other leg, to the top − line."),
+        ("blue", "Pin 12 to j19. A jumper wire in i19 and one in i23, for the door sensor's two leads."),
+        ("black", "A short wire from j23 to the top − line."),
+        (None, "Each lead's bare end goes in a crocodile clip, its other clip on a jumper's end (either way round)."),
         ("warn", "Read the labels on your reader's and PIR's pins: if the order's different, follow the labels."),
     ],
     "shaded_note": True,
@@ -780,7 +781,7 @@ DOOR_STEPS = steps(DOOR_ALARM, list(range(12)), [
     ("the PIR", [12, 13, 14], [
         (None, "The card reader and the screen stay as they are. The PIR's pins go in f16, f17 and f18."),
     ] + DOOR_ALARM["notes"][5:7], ["reed"]),
-    ("the reed switch", [15, 16], DOOR_ALARM["notes"][7:9], []),
+    ("the door sensor", [15, 16], DOOR_ALARM["notes"][7:10], []),
 ])
 
 
@@ -1320,22 +1321,48 @@ def svg_modules(out, circuit):
 
 
 def svg_reed(out, circuit):
-    """A reed switch lying flat along a row: a small glass tube with two springy metal strips inside that touch
-    when a magnet comes near, and a long leg out of each end."""
+    """The door sensor (an MC-38 magnetic contact switch, like a real burglar alarm's): a sealed white plastic block
+    with the switch inside, and its magnet in a second plastic block of its own. Its two leads end in bare stranded
+    wire, which won't stay in a breadboard, so each one goes to the breadboard through a crocodile lead and a
+    male-to-male jumper wire: the jumper pushed into the hole ("legs"), the clip biting its other end and the bare
+    lead. Drawn below the two holes: each jumper's free end bitten by a clip, a white lead from the clip to the
+    sensor block, and the magnet block just above the sensor, between the jumpers. The crocodile lead's own wire
+    (150 mm) is left out, so the clip sits right on the jumper's end. "label": False leaves the caption off, where
+    there's no room for it (the blocks are named anyway)."""
     rd = circuit.get("reed")
     if not rd:
         return
     (x0, y), (x1, _) = [where(l, circuit) for l in rd["legs"]]
-    t0, t1 = x0 + 16, x1 - 16
-    for x, tx in ((x0, t0), (x1, t1)):
-        out.append(f'<line x1="{x}" y1="{y}" x2="{tx}" y2="{y}" stroke="#9a9a9a" stroke-width="3"/>')
-        out.append(f'<rect x="{x - 4}" y="{y - 4}" width="8" height="8" fill="#9a9a9a"/>')
-    out.append(f'<rect x="{t0}" y="{y - 9}" width="{t1 - t0}" height="18" rx="9" fill="#dff1f7" opacity="0.9" '
-               f'stroke="#7fb3c4" stroke-width="2"/>')
-    mx = (t0 + t1) / 2
-    out.append(f'<line x1="{t0}" y1="{y}" x2="{mx + 8}" y2="{y - 2}" stroke="#777" stroke-width="2.5"/>')
-    out.append(f'<line x1="{mx - 8}" y1="{y + 2}" x2="{t1}" y2="{y}" stroke="#777" stroke-width="2.5"/>')
-    out.append(label(mx, y + 36, "reed switch (glass)"))
+    clips = rd.get("clips", ["green", "yellow"])   # not red and black: either way round
+    s0, s1 = x0 + 17, x1 - 17                    # the sensor block
+    for x, inward, colour in ((x0, 1, clips[0]), (x1, -1, clips[1])):
+        px, py = x + inward * 12, y + 22         # the jumper's free end, where the clip bites
+        d = f"M{x},{y} C{x},{y + 12} {px},{py - 12} {px},{py}"
+        out.append(f'<path d="{d}" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round"/>')
+        out.append(f'<path d="{d}" fill="none" stroke="{COLOURS["grey"]}" stroke-width="4.5" '
+                   f'stroke-linecap="round"/>')
+        out.append(f'<rect x="{x - 5}" y="{y - 5}" width="10" height="10" rx="2" fill="#222"/>')
+        # the bare lead: white wire from the clip's tail to the sensor block's end
+        ex = s0 if inward == 1 else s1
+        lead = f"M{px},{py + 20} C{px},{py + 30} {ex - inward * 8},{y + 40} {ex},{y + 40}"
+        out.append(f'<path d="{lead}" fill="none" stroke="#888" stroke-width="5" stroke-linecap="round"/>')
+        out.append(f'<path d="{lead}" fill="none" stroke="#f4f4f4" stroke-width="3" stroke-linecap="round"/>')
+        # a small crocodile clip, coming from below, its jaws biting the jumper's end
+        c = COLOURS[colour]
+        out.append(f'<path d="M{px - 6},{py + 22} L{px - 5},{py - 3} L{px},{py - 8} L{px + 5},{py - 3} '
+                   f'L{px + 6},{py + 22} Z" fill="{c}" stroke="#222" stroke-width="1.5"/>')
+        out.append(f'<line x1="{px}" y1="{py - 7}" x2="{px}" y2="{py + 18}" stroke="#222" stroke-width="1.2"/>')
+    out.append(f'<rect x="{s0}" y="{y + 31}" width="{s1 - s0}" height="18" rx="4" fill="#fafafa" '
+               f'stroke="#777" stroke-width="2"/>')
+    mx = (x0 + x1) / 2
+    out.append(f'<text x="{mx}" y="{y + 44}" style="font-size: 9px; fill: #444; font-weight: 700; '
+               f'text-anchor: middle">door sensor</text>')
+    out.append(f'<rect x="{x0 + 26}" y="{y + 9}" width="{x1 - x0 - 52}" height="16" rx="4" fill="#fafafa" '
+               f'stroke="#777" stroke-width="2"/>')
+    out.append(f'<text x="{mx}" y="{y + 21}" style="font-size: 9px; fill: #444; font-weight: 700; '
+               f'text-anchor: middle">magnet</text>')
+    if rd.get("label", True):
+        out.append(label(mx, y + 74, "door sensor on crocodile clips"))
 
 
 def svg_resistors(out, circuit):

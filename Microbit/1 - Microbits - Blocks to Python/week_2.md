@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md).
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I touch the banana but my partner's micro:bit doesn't play a note", not just "it's broken".
 
-Today you work **in pairs**: two micro:bits talking by radio, and things clipped onto them with **crocodile clips**: a fruit piano and a strip of colour-changing lights. Then you join them together.
+Today you work **in pairs**: two micro:bits talking by radio, and things clipped onto them with **crocodile clips**: a fruit piano, a strip of colour-changing lights and a door sensor. Then you join them together: a door alarm, a remote control...
 
 ### How to work in pairs
 1. **Agree the plan and the test.** "We'll make button A send a 1, and we'll test it by pressing A and seeing a 1 on the other micro:bit."
@@ -33,7 +33,9 @@ The radio blocks are in **Radio**; **on button A pressed** is in **Input**, and 
 Each one opens in a new tab. Take turns: one builds, one tests. **One of your micro:bits gets the fruit, the other the light strip:** they both use pin 1, so they can't share.
 1. **[A fruit piano](tutorials/w2_fruit_piano.md):** fruit on crocodile clips becomes a piano, and you're part of the circuit.
 2. **A light strip:** clip on a strip of 30 colour-changing lights. In the [light strip guide](christmas_lights.md#wiring-it-up), do **Wiring it up**, then **Step 1** (the whole strip red) and **Step 2** (a rainbow chase). An assistant will show you the three clips. Keep the **brightness at 40 or less**.
-3. **Join them together:** use the radio to connect one partner's micro:bit to the other's lights or fruit.
+3. **[A door sensor](tutorials/w2_door_alarm.md):** a real alarm's door sensor on pin 2 (Steps 1 and 2): a tick when the magnet's close, a cross when it opens.
+4. **Join them together:** use the radio to connect one partner's micro:bit to the other's lights, fruit or door sensor.
+   - **[A door alarm](tutorials/w2_door_alarm.md#step-3-the-alarm):** open the box your sensor guards, and your partner's micro:bit sounds the siren.
    - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
    - **Lights that hear a message:** the strip flashes when a message arrives (no faster than 3 flashes a second).
    - **A long-distance piano:** tapping your fruit sends the note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
@@ -42,7 +44,7 @@ Each one opens in a new tab. Take turns: one builds, one tests. **One of your mi
 ![The light strip in MakeCode's simulator: crocodile clips from pin 1, 3V and GND, and a rainbow moving along the lights.](images/week_2/rainbow.gif)
 
 ### More
-- **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), and a speaker or headphones on crocodile clips.
+- **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), a pressure pad of card and foil (a doormat alarm), and a speaker or headphones on crocodile clips.
 - **[More with radio](tutorials/w2_more_with_radio.md):** secret Morse code, a guard for your pencil case, a spy sensor, steering a light by tilting, and a double pair.
 - **[More with the light strip](christmas_lights.md#step-3-more-patterns-to-try):** in the light strip guide, **Step 3** (twinkle, candy cane, fill up) and **Step 4** (switch between your patterns with the buttons, and a sparkle when you shake it). Then try its [stretch ideas](christmas_lights.md#stretch-ideas): lights that come on at dusk, music lights, a countdown...
 

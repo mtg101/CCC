@@ -2,7 +2,7 @@
 ## Build it one part at a time
 The Python editor: https://python.microbit.org/
 
-![One part at a time: the screen, then the PIR and the reed switch, from the plus and minus lines. Test each part before you add the next.](../diagrams/alarm_oled.png)
+![One part at a time: the screen, then the PIR and the door sensor, from the plus and minus lines. Test each part before you add the next.](../diagrams/alarm_oled.png)
 
 Start from [the starter](../drivers/hackers.hex) (**Open...**, `hackers.hex`, **Confirm**): the screen, infrared and card reader need its drivers. Don't build everything and then hope! Add **one part**, write the code just for that part, and test it. When it works, add the next. One of you builds, the other types, then swap for the next part.
 
@@ -21,7 +21,7 @@ Each part's name links to where to buy one, to build it at home.
 | Controller (4 [buttons](../BOM.md#3-buttons-and-a-knob)) | 13, 14, 15, 16 | [Week 2](../diagrams/controller.png) | none |
 | [Distance sensor](../BOM.md#5-sensors) | 1 (TRIG) and 2 (ECHO) | [Week 4's tripwire](../diagrams/distance_oled.png) | Week 2's `distance()` |
 | [PIR](../BOM.md#5-sensors) (motion) | 8 | [Week 4](../diagrams/door_alarm.png) (without the card reader: [this one](../diagrams/alarm_oled.png); on its own: [this one](../diagrams/pir_oled.png)) | none |
-| [Reed switch](../BOM.md#5-sensors) (door) | 12 | [Week 4](../diagrams/door_alarm.png) (without the card reader: [this one](../diagrams/alarm_oled.png); on its own: [this one](../diagrams/reed_oled.png)) | none |
+| [Door sensor and its magnet](../KIT.md#from-blocks-to-pythons-kit) (its leads on crocodile clips, onto jumper wires) | 12 | [Week 4](../diagrams/door_alarm.png) (without the card reader: [this one](../diagrams/alarm_oled.png); on its own: [this one](../diagrams/reed_oled.png)) | none |
 | [Card reader](../BOM.md#6-the-card-reader) | 13, 14, 15, 16 | [Week 4](../diagrams/rfid_oled.png) | `import cards` |
 | [Infrared receiver](../BOM.md#7-infrared) | 8 | [Week 3](../diagrams/ir_oled.png) | `import ir` |
 | [Infrared LED](../BOM.md#7-infrared) | 0 | [Week 3](../diagrams/ir_oled.png) | `import ir` |
