@@ -89,7 +89,7 @@ Most problems are spaces at the start of a line (indentation), a missing `:` or 
 The same as the other courses (see the [Intro Scratch Course](../../Intro%20Scratch%20Course/teacher_guide.md#a-note-on-words)): say **"they"** about a student, or use their name, and **"your family"** rather than "your mum and dad".
 
 ## Before the course
-- **At most 12 students in a class** (safeguarding rules). In pairs, that's 6 kit boxes, plus a spare, and the assistants' demo kit (the test kit).
+- **At most 12 students in a class** (safeguarding rules). In pairs, that's 6 kit boxes, plus a spare that's also the assistants' demo kit (7 in all; one of them is the test kit, bought first).
 - **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Mention there are no logins: python.microbit.org has no share links, so students copy their own changes onto paper, and retype them at home from the week's pages and the starter ([Keeping your projects](../saving.md)).
 - **Buy the kit** ([BOM.md](BOM.md)) and check every kit box is complete, with hammer headers on pins 19 and 20 (see [KIT.md](KIT.md), which also has the assistant prep for each week).
 - **Tell the Club Manager the course covers hacking**, always with the permission rule, so they can mention it when they send the student page.

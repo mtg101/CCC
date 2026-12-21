@@ -6,12 +6,12 @@ Numbers assume a class of **12 students in pairs** (the most safeguarding allows
 ## Every week
 | Item | How many | Where from | Used in | Notes |
 |---|---|---|---|---|
-| BBC micro:bit **V2** | 1 per student (12) + 2 spare (one for the demo kit): 14, the club's own | Ours (cupboard; another club: [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack), £18 with its cable and battery pack, Kitronik, 14 December 2026) | Every week | V2 for the speaker and the touch logo. All the club's are V2. Each pair has two: one in the breadboard, and one free: the robot's brain ([Weeks 3 and 4](week_3.md)), the other side's safe to crack ([Week 6](tutorials/w6_crack_the_safe.md)), and a micro:bit each for [secret messages](tutorials/w6_secret_messages.md). |
+| BBC micro:bit **V2** | 1 per student (12) + 2 spare (one for the demo kit, the spare kit): 14, the club's own | Ours (cupboard; another club: [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack), £18 with its cable and battery pack, Kitronik, 14 December 2026) | Every week | V2 for the speaker and the touch logo. All the club's are V2. Each pair has two: one in the breadboard, and one free: the robot's brain ([Weeks 3 and 4](week_3.md)), the other side's safe to crack ([Week 6](tutorials/w6_crack_the_safe.md)), and a micro:bit each for [secret messages](tutorials/w6_secret_messages.md). |
 | Micro-USB **data** cable | 1 per micro:bit + spares | Ours (one with each micro:bit) | Every week | Charge-only cables look identical and won't download. Test them before Week 1. |
 | Laptops with Chrome or Edge | 1 per pair (2 is better) | Ours (borrowed from the school: see [CUPBOARD](../../CUPBOARD.md)) | Every week | One builds, one codes. Chrome/Edge download straight to the micro:bit (WebUSB). |
 | Projector or big screen | 1 | Ours (the classroom's TV) | Every week (the short link and TV page) | For this week's short link and the wiring diagram. |
 | **The classroom TV's own remote** | 1 | Ours (the school's) | [Week 5: hack the classroom TV](tutorials/w5_record_replay.md#the-big-one-the-classroom-tv) | Week 5's class demo: hack the TV. Ask the school where it's kept. |
-| **Kit box** (one per pair, plus a spare) | 7, plus the assistants' demo kit (the test kit) | Ours (cupboard's storage boxes) | Every week | See below. |
+| **Kit box** (one per pair, plus a spare) | 7 (the spare is also the assistants' demo kit; one of them is the test kit, bought first) | Ours (cupboard's storage boxes) | Every week | See below. |
 
 ## In each kit box
 All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor and its crocodile leads (**Ours**, from Blocks to Python's kit: see below).
@@ -21,7 +21,7 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 | Kitronik 5609 prototyping system (breakout and breadboard on one base), with **hammer headers on pins 19 and 20** | 1 | Every breadboard week, from [Week 1](week_1.md) (pins 19 and 20 from [Week 2](week_2.md)) |
 | Jumper wires, **female-to-male** (10 in the 5609 box, plus spares): from the breakout's pins (male) to the breadboard | 10 or more ([Week 6's burglar alarm](tutorials/w6_burglar_alarm.md) takes 6) | Every breadboard week, from [Week 1](week_1.md) |
 | Jumper wires, **male-to-male** (10 in the 5609 box): for the door sensor's leads, through crocodile clips | 2 | [Week 6: the burglar alarm](tutorials/w6_burglar_alarm.md) |
-| Bag of breadboard wires (pre-cut, lie flat): for short joins on the breadboard | about 100, a share of the big box (8 kits, with the demo kit) | Every breadboard week, from [Week 1](week_1.md) |
+| Bag of breadboard wires (pre-cut, lie flat): for short joins on the breadboard | about 100, a share of the big box (7 kits) | Every breadboard week, from [Week 1](week_1.md) |
 | Red, yellow (amber) and green LEDs | 2 of each | [Week 1: Start here](week_1.md), [traffic lights](tutorials/w1_traffic_lights.md), [the crossing](tutorials/w1_crossing.md) |
 | 220 Ω resistors (red, red, brown), for the LEDs | 6 | [Week 1](week_1.md)'s lights; [Week 5: be the remote](tutorials/w5_be_the_remote.md)'s infrared LED |
 | Tall buttons (tactile switches) | 4 | [Week 1: the crossing](tutorials/w1_crossing.md) (1); [Week 2: the game controller](tutorials/w2_controller.md) (all 4) |
@@ -37,8 +37,8 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 | Item | How many | Where from | Used in | Notes |
 |---|---|---|---|---|
 | **Keyestudio Smart Robot Car (KS4036F)**, built | 4: one for each two pairs, plus a spare (or 7, one per pair plus a spare: still to decide); Kuro's own for demos | **Buy** 4 ([BOM](BOM.md#7-the-robots)); Kuro's is **Ours** | [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md) | The pair's spare micro:bit plugs in on top. Driven by the course's [robot driver](drivers/robot.py), in the starter. Kuro's guide: [the Keyestudio robot](robot/keyestudio_robot.md). |
-| Rechargeable AAA batteries | 3 in each robot, plus a charged set each (a 24-pack for 4 robots; two for 7) | **Buy** ([BOM](BOM.md#7-the-robots)) | Weeks 3 to 5 | Low batteries make a robot slow and bad at following lines: swap in the charged set. |
-| Battery charger (4 at a time) | 1 | **Buy** ([BOM](BOM.md#7-the-robots)) | Between classes | Kuro charges the batteries at home. |
+| Rechargeable AAA batteries | 3 in each robot, plus a charged set each (2 HiQuick sets, 32, for 4 robots; 3 for 7) | **Buy** ([BOM](BOM.md#7-the-robots)) | Weeks 3 to 5 | Low batteries make a robot slow and bad at following lines: swap in the charged set. |
+| Battery chargers (8 at a time) | 2 (they come with the batteries; 3 for 7 robots) | **Buy** ([BOM](BOM.md#7-the-robots)) | Between classes | Kuro charges the batteries at home. |
 | The maps: lining paper, black PVC tape, markers and felt tips, masking tape | A roll of paper, a pack of tape, pens for the class | **Buy** ([BOM](BOM.md#8-the-maps)) | [Week 4: follow the road](week_4.md) | Each robot's two pairs draw or tape one road, stuck to the floor with masking tape. Rolled up and kept for next time. |
 
 ## For the class
@@ -50,8 +50,8 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 ## From Blocks to Python's kit
 | Item | Per pair | Notes |
 |---|---|---|
-| **Door sensor** (MC-38, normally open: a reed switch sealed in a white plastic block, with two bare-ended leads, and its magnet in a second block) | 1 per kit: 7, plus one for the demo kit (Kuro has his own) | **Ours**: Blocks to Python's 14 ([its KIT](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md); another club: [Hailege MC-38, 5 pairs](https://www.amazon.co.uk/dp/B07Z63MFYC), £5.99 a pack, Amazon UK, 21 December 2026). [Week 6: the burglar alarm](tutorials/w6_burglar_alarm.md), [fool the sensors](tutorials/w6_fool_the_sensors.md). Its bare lead ends don't stay in a breadboard: each goes in a crocodile clip, its other clip on a male-to-male jumper wire in the breadboard. Sealed in plastic, so no glass to snap, and the magnet's block is too big to swallow. |
-| **Crocodile leads** (Kitronik 2485, 150 mm) | 2 per kit: 14, plus 2 for the demo kit | **Ours**: Blocks to Python's (60 in the [cupboard](../../CUPBOARD.md); another club: [Kitronik 2485](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads)). One for each of the door sensor's leads. |
+| **Door sensor** (MC-38, normally open: a reed switch sealed in a white plastic block, with two bare-ended leads, and its magnet in a second block) | 1 per kit: 7 (Kuro has his own) | **Ours**: Blocks to Python's 14 ([its KIT](../1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md); another club: [Hailege MC-38, 5 pairs](https://www.amazon.co.uk/dp/B07Z63MFYC), £5.99 a pack, Amazon UK, 21 December 2026). [Week 6: the burglar alarm](tutorials/w6_burglar_alarm.md), [fool the sensors](tutorials/w6_fool_the_sensors.md). Its bare lead ends don't stay in a breadboard: each goes in a crocodile clip, its other clip on a male-to-male jumper wire in the breadboard. Sealed in plastic, so no glass to snap, and the magnet's block is too big to swallow. |
+| **Crocodile leads** (Kitronik 2485, 150 mm) | 2 per kit: 14 | **Ours**: Blocks to Python's (60 in the [cupboard](../../CUPBOARD.md); another club: [Kitronik 2485](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads)). One for each of the door sensor's leads. |
 
 ## Assistant prep
 - **Before Week 1:** fit hammer headers to pins 19 and 20 on every breakout, with the jig. Bent or snapped one? Snap a new pair off the header strip: the pack has plenty spare. Check every LED lights, and every button clicks.

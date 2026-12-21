@@ -8,35 +8,33 @@ Back to the [course plan](README.md) · What each week uses in class: [KIT.md](K
 ## At a glance: what it costs
 Only what we still have to buy. Everything the course uses, bought or already ours (the micro:bits and cables, the door sensors and crocodile leads from Blocks to Python, Kuro's own robot, laptops, paper), is in the [kit list](KIT.md).
 
-A class of **12** (the most safeguarding allows) **in pairs**: 6 kits on the tables, a spare kit, and the test kit (which becomes the assistants' demo kit). Plus **4 robots** for [Weeks 3 and 4](week_3.md) (and [Week 5's hijack](tutorials/w5_hijack_the_robot.md)): two pairs share each of 3, and the 4th is the class's spare (or 7, one per pair plus a spare: still to decide). Kuro's own robot is for demos. Each pair has two of the club's micro:bits (one per student, plus 2 spares): one in the breadboard, and one free, the robot's brain.
+A class of **12** (the most safeguarding allows) **in pairs**: 7 kits: 6 on the tables, and a spare that's also the assistants' demo kit. One of the 7 is [the test kit](#the-test-kit-one-of-each-first), bought first, so we never buy 7 of a part that turns out wrong: it's part of this cost, not extra. Plus **4 robots** for [Weeks 3 and 4](week_3.md) (and [Week 5's hijack](tutorials/w5_hijack_the_robot.md)): two pairs share each of 3, and the 4th is the class's spare (or 7, one per pair plus a spare: still to decide). Kuro's own robot is for demos. Each pair has two of the club's micro:bits (one per student, plus 2 spares): one in the breadboard, and one free, the robot's brain.
 
 **Still to decide: how many robots** (21 December 2026). Both are costed here to compare: **a robot per two pairs** (4 robots: 3 in use, pairs taking turns, plus a spare; the rest of this page lists this one) or **a robot per pair** (7 robots: 6 in use, no waiting, plus a spare, like the breadboards). Not 3: if one broke, a full class of 12 would share 2. Kuro builds them before the course either way, and there's floor space for 6 in use. Kuro's own robot is for demos, on top.
 
 | | **A robot per two pairs** (4) | **A robot per pair** (7) |
 |---|---|---|
-| [1. The board and wires](#1-the-board-and-wires) | £127 | £127 |
+| [1. The board and wires](#1-the-board-and-wires) | £125 | £125 |
 | [2. Lights and resistors](#2-lights-and-resistors) | £17 | £17 |
 | [3. Buttons and a knob](#3-buttons-and-a-knob) | £10 | £10 |
 | [4. The screen](#4-the-screen) | £35 | £35 |
 | [5. Sensors](#5-sensors) | £25 | £25 |
 | [6. Infrared](#6-infrared) | £49 | £49 |
-| **The kits** (7, the same either way) | **about £263** | **about £263** |
-| [7. The robots](#7-the-robots), with rechargeable batteries and chargers | £145 (4 robots, 1 charger) | £262 (7 robots, 2 chargers) |
+| **The kits** (7, the same either way) | **about £261** | **about £261** |
+| [7. The robots](#7-the-robots), with rechargeable batteries and chargers | £146 (4 robots, 2 battery sets) | £247 (7 robots, 3 battery sets) |
 | [8. The maps](#8-the-maps): paper, black tape and pens, for the robots' roads | £34 (3 roads) | £42 (6 roads: a second roll of paper) |
-| [The test kit](#the-test-kit-one-of-each-first), tried first, then the assistants' demo kit: an 8th kit, less the packs it saves the class order | £30 | £30 |
-| **What we buy** | **about £472** | **about £597** |
-| **Ask for** (some prices are guesses) | **£520** | **£650** |
-| Per student, one run (12 students) | about £39 | about £50 |
-| Per student, over 4 runs (48 students) | about £10 | about £12 |
+| **What we buy** (the test kit first, then the rest) | **about £441** | **about £550** |
+| **Ask for** (some prices are guesses) | **£490** | **£600** |
+| Per student, one run (12 students) | about £37 | about £46 |
+| Per student, over 4 runs (48 students) | about £9 | about £11 |
 
 **Bought once, used every run:** the boards, parts, robots, batteries and chargers all go back in the boxes for the next class, so the cost per student falls each time the course runs. Only small things get topped up: a few LEDs and resistors, and paper and tape for the maps.
 
 ## Click to buy
 For pairs (7 kits) and 4 robots (a robot per two pairs, plus a spare; for a robot per pair, see the end of this list), checked 14 and 21 December 2026 (prices marked ~ in the [shopping list](#the-shopping-list) still to confirm). One order per shop. Each item says where it's used, so you can check it against the lessons. Postage: Kitronik's is free over £50 before VAT, and Rapid's over £30 before VAT. The pens and masking tape are cheap: buy them in one local shop if it's easier than two deliveries. The details and reasons for each are [in the shopping list](#the-shopping-list); one of each to try first: [the test kit](#the-test-kit-one-of-each-first).
 
-**[Kitronik](https://kitronik.co.uk/): £141.56 for breadboards, lights, resistors and buttons** (postage free)
+**[Kitronik](https://kitronik.co.uk/): £129.56 for breadboards, lights, resistors and buttons** (postage free)
 - [ ] **Breadboards** (the micro:bit plugs into one end): 7 × [Kitronik 5609 prototyping system](https://kitronik.co.uk/products/5609-prototyping-system-for-the-bbc-microbit). Used in: every week, from [Week 1](week_1.md)
-- [ ] **Spare jumper wires, female-to-male** (from the breakout's pins to the breadboard): 4 × [jumper wires, male-to-female, 40](https://kitronik.co.uk/products/jumper-wires-premium-mf). Used in: every week; [Week 6's alarm](tutorials/w6_burglar_alarm.md) takes 6
 - [ ] **Lights (LEDs):** 50 × each LED: [red 3504](https://kitronik.co.uk/products/3504-red-5mm-diffused-led-275mcd), [yellow 3506](https://kitronik.co.uk/products/3506-yellow-5mm-diffused-led-125mcd), [green 3505](https://kitronik.co.uk/products/3505-green-5mm-diffused-led-35mcd). Used in: [Week 1: Start here](week_1.md), [traffic lights](tutorials/w1_traffic_lights.md) and [the crossing](tutorials/w1_crossing.md)
 - [ ] **Colour-mixing lights:** 10 × [RGB LED 35125](https://kitronik.co.uk/products/35125-rgb-5mm-diffused-led-60deg-1000mcd-cmn-cathode). Used in: [Week 1: the colour knob](tutorials/w1_knob.md)
 - [ ] **Resistors**, one for every light: 1 × [resistors, 220R, pack of 100](https://kitronik.co.uk/products/resistor-pack-of-100). Used in: [Week 1](week_1.md)'s lights, and [Week 5: be the remote](tutorials/w5_be_the_remote.md)'s infrared light
@@ -50,15 +48,13 @@ For pairs (7 kits) and 4 robots (a robot per two pairs, plus a spare; for a robo
 - [ ] **Remote control receivers:** 10 × [infrared receiver TSOP38238](https://thepihut.com/products/ir-infrared-receiver-tsop38238). Used in: [Week 5: Start here](week_5.md), [the remote controls your micro:bit](tutorials/w5_remote_controls.md), [record and replay](tutorials/w5_record_replay.md)
 - [ ] **Remote control senders** (infrared lights): 1 × [infrared LEDs, pack of 25](https://thepihut.com/products/super-bright-5mm-ir-led-25-pack). Used in: [Week 5: be the remote](tutorials/w5_be_the_remote.md) and [record and replay](tutorials/w5_record_replay.md)
 
-**[Amazon](https://www.amazon.co.uk/): £119.45 for robots and breadboard wires**
-- [ ] **Robots** (each carries a micro:bit; an assistant builds them, about 30 minutes each): 4 × [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F) (£27.99, 21 December 2026). Used in: [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md)
+**[Amazon](https://www.amazon.co.uk/): £163.42 for robots, their batteries and chargers, and wires**
+- [ ] **Robots** (each carries a micro:bit; Kuro builds them before the course, about 30 minutes each): 4 × [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F) (£27.99, 21 December 2026). Used in: [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md)
+- [ ] **Rechargeable batteries and chargers** for the robots (3 batteries in each, plus a charged set to swap in): 2 × [HiQuick 16 AAA rechargeable batteries with an 8-slot charger](https://www.amazon.co.uk/dp/B0BTHNV2BQ) (£16.99 each on 22 December 2026, a deal: usually £24.99). Two sets: 32 batteries for 4 robots' 24, and two chargers. Used in: Weeks 3 to 5's robots
+- [ ] **Spare jumper wires** (female-to-male, from the breakout's pins to the breadboard; the pack also has male-to-male and female-to-female): 1 × [Aypzuke jumper wires, 10 cm and 20 cm, 240 (80 of each kind, half of each length)](https://www.amazon.co.uk/dp/B0BTT48V7P) (£9.99, 22 December 2026). Used in: every week; [Week 6's alarm](tutorials/w6_burglar_alarm.md) takes 6
 - [ ] **Short wires for the breadboards:** 1 × [breadboard wire kit, 840 pieces](https://www.amazon.co.uk/Breadboard-Electronic-Bridges-Different-Assorted/dp/B09YXPM1TL/). Used in: every week, from [Week 1](week_1.md)
 
-**Rechargeable batteries: about £14.35**
-- [ ] **Rechargeable AAA batteries** for the robots (3 each, plus a charged set to swap in: exactly 24 for 4 robots): 1 × [Amazon Basics rechargeable AAA, 24-pack](https://pricespy.co.uk/home-interior/batteries/amazonbasics-aaa-rechargeable-24-pack--p12403793) (from £14.35 at PriceSpy's listed shops on 21 December 2026, not confirmed on a shop's page). Used in: Weeks 3 to 5's robots
-
-**[Rapid Online](https://www.rapidonline.com/): about £28.37 for a battery charger and black tape**
-- [ ] **Battery charger** (AA or AAA, 4 at a time): 1 × [Ansmann Powerline 4 Smart](https://rapidonline.com/10010049uk-powerline-4-smart-18-4304) (about £18.77: £15.64 before VAT in a search result, 14 December 2026, not confirmed on the page). Used in: charging the robots' batteries between classes
+**[Rapid Online](https://www.rapidonline.com/): £9.60 for black tape** (plus postage: free only over £30 before VAT)
 - [ ] **Black tape** for the roads the robots follow: 1 × [black PVC tape, 19 mm, pack of 10](https://www.rapidonline.com/sealey-itblk10-pvc-insulating-tape-19mm-x-20mtr-black-pack-of-10-84-0266) (£9.60). Used in: [Week 4: follow the road](tutorials/w4_follow_the_road.md)
 
 **[B&Q](https://www.diy.com/): £37.09 for light strips with remote controls, and map paper** (plus delivery; the strips are sold online only, by Xpress Components)
@@ -71,20 +67,20 @@ For pairs (7 kits) and 4 robots (a robot per two pairs, plus a spare; for a robo
 **[Wickes](https://www.wickes.co.uk/): £7 for masking tape for the maps**
 - [ ] **Masking tape**, to stick the maps to the floor: 1 × [masking tape, pack of 4](https://www.wickes.co.uk/Wickes-Multi-Surface-Cream-Masking-Tape---24mm-x-50m---Pack-of-4/p/154825) (£7, not confirmed on the page). Used in: [Week 4: follow the road](week_4.md)
 
-**Total: about £442.** **Bought [the test kit](#the-test-kit-one-of-each-first) first?** Its packs cover these, so leave them off (about £33 less): the resistors, 1 pack of buttons, the infrared LEDs, the breadboard wire box, the hammer headers (its 40 pins do every kit), and 2 packs of the jumper wires. With the test kit (about £63), **about £472**.
+**Total: about £441**, for all 7 kits and the robots. **[The test kit](#the-test-kit-one-of-each-first) is one of the 7, bought first** (about £57): when ordering the rest (about £384), leave off what it already bought: one kit's worth of the single parts, and the packs (the resistors, 1 pack of buttons, the infrared LEDs, the breadboard wire box, and the hammer headers: its 40 pins do every kit).
 
-**A robot per pair instead?** Add 3 more robots (7 × in the Amazon order), a second 24-pack of batteries, a second charger (Rapid) and a second roll of lining paper (B&Q): about £125 more, so **about £567**, and with the test kit **about £597**.
+**A robot per pair instead?** Add 3 more robots (7 × in the Amazon order), a third battery set (3 × HiQuick: 48 batteries for 7 robots' 42) and a second roll of lining paper (B&Q): about £109 more, so **about £550**.
 
 ## The test kit: one of each first
-Buy one of each exact part and build every week's circuit with them before ordering for the class (see [PLAN.md](../../PLAN.md)): legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match. Everything one kit needs (its micro:bit comes from the cupboard). Some parts only come in packs: the rest goes in the class kit, and the test kit itself becomes the assistants' demo kit.
+Buy one of each exact part and build every week's circuit with them before ordering for the class (see [PLAN.md](../../PLAN.md)): legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match. **It's one of the 7 kits, not an extra:** everything one kit needs (its micro:bit comes from the cupboard), bought early so we don't buy 7 of something that doesn't work. Some parts only come in packs: the rest of the pack goes in the class kits, and the test kit joins them (as the spare, and the assistants' demo kit).
 
 | Where from | What | Cost |
 |---|---|---|
-| [Kitronik](https://kitronik.co.uk/) | 1 **breadboard** with a micro:bit slot, the [Kitronik 5609 prototyping system](https://kitronik.co.uk/products/5609-prototyping-system-for-the-bbc-microbit) (£15.30, with its jumper wires); 2 packs of [female-to-male jumper wires](https://kitronik.co.uk/products/jumper-wires-premium-mf) (£6); 2 each of the [red](https://kitronik.co.uk/products/3504-red-5mm-diffused-led-275mcd), [yellow](https://kitronik.co.uk/products/3506-yellow-5mm-diffused-led-125mcd) and [green](https://kitronik.co.uk/products/3505-green-5mm-diffused-led-35mcd) LEDs (about £1); 1 colour-mixing [RGB LED](https://kitronik.co.uk/products/35125-rgb-5mm-diffused-led-60deg-1000mcd-cmn-cathode) (about 50p); a [pack of 100 × 220 Ω resistors](https://kitronik.co.uk/products/resistor-pack-of-100) (£1.56); a [pack of 25 tall buttons](https://kitronik.co.uk/products/3414-6mm-pcb-mount-tactile-switch-95mm-height) (£2.70) | **about £27.06**, plus postage (under £50 before VAT, so not free) |
+| [Kitronik](https://kitronik.co.uk/) | 1 **breadboard** with a micro:bit slot, the [Kitronik 5609 prototyping system](https://kitronik.co.uk/products/5609-prototyping-system-for-the-bbc-microbit) (£15.30, with its jumper wires); 2 each of the [red](https://kitronik.co.uk/products/3504-red-5mm-diffused-led-275mcd), [yellow](https://kitronik.co.uk/products/3506-yellow-5mm-diffused-led-125mcd) and [green](https://kitronik.co.uk/products/3505-green-5mm-diffused-led-35mcd) LEDs (about £1); 1 colour-mixing [RGB LED](https://kitronik.co.uk/products/35125-rgb-5mm-diffused-led-60deg-1000mcd-cmn-cathode) (about 50p); a [pack of 100 × 220 Ω resistors](https://kitronik.co.uk/products/resistor-pack-of-100) (£1.56); a [pack of 25 tall buttons](https://kitronik.co.uk/products/3414-6mm-pcb-mount-tactile-switch-95mm-height) (£2.70) | **about £21.06**, plus postage (under £50 before VAT, so not free) |
 | [The Pi Hut](https://thepihut.com/) | 1 [knob](https://thepihut.com/products/panel-mount-10k-potentiometer-breadboard-friendly) (about 70p); 1 [OLED screen](https://thepihut.com/products/0-96-oled-display-module-128x64) (£4); a [hammer header starter pack](https://thepihut.com/products/gpio-hammer-header-solderless?variant=28950933073) (about £7, for pins 19 and 20); 1 [PIR motion sensor](https://thepihut.com/products/breadboard-friendly-mini-pir-motion-sensor-with-3-pin-header) (£3.50); 1 [infrared receiver](https://thepihut.com/products/ir-infrared-receiver-tsop38238) (£1.20); a [pack of 25 infrared LEDs](https://thepihut.com/products/super-bright-5mm-ir-led-25-pack) (£7.90) | **about £24.30**, plus postage if any |
 | [B&Q](https://www.diy.com/) | 1 [USB light strip with its remote control](https://www.diy.com/departments/1m-rgb-led-strip-lights-usb-powered-and-remote-controlled/5056747731115_BQ.prd) (£4.19): check its remote is infrared and speaks NEC before buying 7 | **about £4.19**, plus delivery |
 | [Amazon](https://www.amazon.co.uk/) | 1 [box of breadboard wires](https://www.amazon.co.uk/Breadboard-Electronic-Bridges-Different-Assorted/dp/B09YXPM1TL/) (£7.49; the class needs it anyway) | **about £7.49** |
-| **Test kit total** | Plus a micro:bit from the cupboard, a door sensor and 2 crocodile leads from Blocks to Python's kit, and a laptop with Chrome or Edge. The robot weeks are tried on Kuro's own robot | **about £63**, plus postage |
+| **Test kit total** | Plus a micro:bit and the mixed pack of 10 cm jumper wires from the cupboard, a door sensor and 2 crocodile leads from Blocks to Python's kit, and a laptop with Chrome or Edge. The robot weeks are tried on Kuro's own robot | **about £57**, plus postage |
 
 ## What's in one kit
 One box per pair, all push-in (**no soldering, ever**: Kuro can't solder, and students never use hot soldering irons; anything with header pins comes with them fitted, or uses hammer headers).
@@ -106,9 +102,9 @@ Plus, from the cupboard: two micro:bit V2s and their USB cables (see [Already ou
 | Item | Per kit | 7 kits | Price | Notes |
 |---|---|---|---|---|
 | [**Kitronik 5609 prototyping system**](https://kitronik.co.uk/products/5609-prototyping-system-for-the-bbc-microbit) | 1 | 7 = **£107.10** | £15.30 each, £13.80 for 10+ | An edge-connector breakout and a half-size breadboard on one base, so the micro:bit lies flat. Nothing to solder, and no separate breadboards needed. **Comes with 10 female-to-male jumper wires** (the ones we use: the breakout's pins are male), and 10 male-to-male (2 of them carry the door sensor's leads into the breadboard, through crocodile clips, in [Week 6](tutorials/w6_burglar_alarm.md); short joins on the breadboard use the breadboard wires). Pins 19 and 20 have no header: see [the screen](#4-the-screen). |
-| Spare jumper wires, Kitronik 20 cm, [female-to-male](https://kitronik.co.uk/products/jumper-wires-premium-mf) (Kitronik calls them male-to-female) | - | 4 packs of 40 = **£12** | £3 a pack of 40 | The breakout's pins are male, so every wire from the breakout to the breadboard is female-to-male. The 5609's 10 are enough for the biggest circuit ([Week 6's burglar alarm](tutorials/w6_burglar_alarm.md) takes 6), so these are about 20 more per kit, for lost and broken ones. |
+| **Spare jumper wires:** [Aypzuke, 10 cm and 20 cm, 240 wires](https://www.amazon.co.uk/dp/B0BTT48V7P), Amazon: 80 female-to-male, 80 male-to-male, 80 female-to-female, each 40 at 10 cm and 40 at 20 cm | - | 1 pack = **£9.99** | £9.99 (22 December 2026) | The breakout's pins are male, so every wire from the breakout to the breadboard is female-to-male. The 5609's 10 are enough for the biggest circuit ([Week 6's burglar alarm](tutorials/w6_burglar_alarm.md) takes 6), so these 80 are about 11 more per kit, for ones that get lost or break. Two lengths: 10 cm for short hops, 20 cm (like Kitronik's) to reach across the breadboard. The cupboard's pack (the same maker, all 10 cm, bought 17 December 2026) goes in the test kit. |
 | **Breadboard wire kit:** [840 pieces, 14 lengths (ZHENGYYUU, Amazon)](https://www.amazon.co.uk/Breadboard-Electronic-Bridges-Different-Assorted/dp/B09YXPM1TL/), the same box Kuro has | about 120 (a small bag) | 1 box = **£7.49** | £7.49 a box (9 December 2026) | Short solid wires, pre-cut and bent to lie flat, for joins **on** the breadboard (like a button to the − line). Copper-clad aluminium, so they snap if bent back and forth. If it's gone: [The Pi Hut's 140-piece kit](https://thepihut.com/products/jumper-wire-kit-140-piece) (£4) or [Kitronik 2402](https://kitronik.co.uk/collections/wires-leads-connectors/products/2402-small-wire-kit-140-pieces) (£6.60), one per kit. |
-| **Subtotal** | | **about £127** | | |
+| **Subtotal** | | **about £125** | | |
 
 ### 2. Lights and resistors
 | Item | Per kit | 7 kits | Price | Notes |
@@ -163,10 +159,9 @@ The PIR is [Week 6's burglar alarm](tutorials/w6_burglar_alarm.md). **It must ru
 
 | Item | For the class | Price | Notes |
 |---|---|---|---|
-| [**Keyestudio Smart Robot Car (KS4036F)**](https://www.amazon.co.uk/dp/B0BY43BB3F), Amazon | 4 = **£111.96** (7 = £195.93) | £27.99 each (21 December 2026) | Two motors, an ultrasonic distance sensor, 2 line sensors underneath, 2 light sensors, coloured headlights and an infrared receiver; the micro:bit plugs in on top. An assistant builds each one before the course (about 30 minutes, screws only: no soldering). Driven by the course's own MicroPython driver, [drivers/robot.py](drivers/robot.py), in the starter. Needs 3 AAA batteries, not included. |
-| [**Rechargeable AAA batteries, 24-pack**](https://pricespy.co.uk/home-interior/batteries/amazonbasics-aaa-rechargeable-24-pack--p12403793) (Amazon Basics) | 1 pack = **~£14.35** (2 packs = £28.70) | **~**from £14.35 (PriceSpy, 21 December 2026) | 3 per robot (12; 21 for 7), plus a charged set for each robot to swap in, and spares. Low batteries make a robot slow and bad at following lines. |
-| [**Ansmann Powerline 4 Smart** charger](https://rapidonline.com/10010049uk-powerline-4-smart-18-4304), Rapid | 1 = **~£18.77** (2 = £37.54) | **~**£18.77 (£15.64 + VAT, 14 December 2026) | Charges 4 AA or AAA at a time. Kuro charges them at home between classes. |
-| **Subtotal** | **about £145** (about £262 for 7) | | |
+| [**Keyestudio Smart Robot Car (KS4036F)**](https://www.amazon.co.uk/dp/B0BY43BB3F), Amazon | 4 = **£111.96** (7 = £195.93) | £27.99 each (21 December 2026) | Two motors, an ultrasonic distance sensor, 2 line sensors underneath, 2 light sensors, coloured headlights and an infrared receiver; the micro:bit plugs in on top. Kuro builds each one before the course (about 30 minutes, screws only: no soldering). Driven by the course's own MicroPython driver, [drivers/robot.py](drivers/robot.py), in the starter. Needs 3 AAA batteries, not included. |
+| [**HiQuick 16 AAA rechargeable batteries with an 8-slot charger**](https://www.amazon.co.uk/dp/B0BTHNV2BQ), Amazon | 2 sets = **£33.98** (3 = £50.97) | £16.99 a set (22 December 2026, a deal: usually £24.99, so 2 sets £49.98 at full price) | 16 batteries (1100 mAh) and a charger for 8 at a time, with a USB-C lead. 3 batteries per robot (12; 21 for 7), plus a charged set for each robot to swap in, and spares. Two chargers charge 16 at once. Low batteries make a robot slow and bad at following lines. Kuro charges them at home between classes. |
+| **Subtotal** | **about £146** (about £247 for 7) | | |
 
 ### 8. The maps
 [Week 4: follow the road](week_4.md): each robot's two pairs draw a road on paper, stuck to the floor, and the robot follows it.

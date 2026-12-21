@@ -1,5 +1,5 @@
 # Testing on real parts: micro:bits: Python Hackers
-Back to the [course summary](README.md). What to try with the **test kit** (one of each exact part on the [BOM](BOM.md#the-test-kit-one-of-each-first), about £63 plus postage, and Kuro's own robot) before ordering for the class: legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match what's in the students' boxes. Fix the handouts and diagrams to match what really works. The to-dos are in [PLAN](../../PLAN.md#microbit-2-python-hackers).
+Back to the [course summary](README.md). What to try with the **test kit** (one of each exact part on the [BOM](BOM.md#the-test-kit-one-of-each-first), about £57 plus postage, and Kuro's own robot) before ordering for the class: legs, sizes, pin orders and brightness differ between makers, and the handouts and diagrams have to match what's in the students' boxes. Fix the handouts and diagrams to match what really works. The to-dos are in [PLAN](../../PLAN.md#microbit-2-python-hackers).
 
 Every program on the pages already runs in python.microbit.org's simulator in the [code tests](../../TESTS.md#microbit-code-tests); what's here is what only real parts can show.
 

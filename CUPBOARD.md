@@ -11,7 +11,7 @@ For [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%
 - **Light strips: 7** (M5Stack SK6812, 50 cm, 30 lights each), each with a 3-pin JST lead plugged on (its wires' ends stripped), and its unused converter (3-pin plug to a Grove plug) in the box. Kept whole for now: whether to cut them into 10-light pieces is decided when the strip clips arrive (see PLAN).
 - **Strip clips: 25 on order** (DFRobot FIT0865, 5 packs of 5, ordered 17 December 2026): 14 for cutting the strips, the rest spares.
 - **Crocodile leads: 60** (Kitronik 2485, 150 mm, 6 packs of 10).
-- **Jumper wires: 1 mixed pack** (10 cm, male/male, male/female and female/female): spares (the strips use JST leads now), and for Python Hackers' breadboards.
+- **Jumper wires: 1 mixed pack** (10 cm, male/male, male/female and female/female; Aypzuke, bought 17 December 2026): spares (the strips use JST leads now), and Python Hackers' test kit.
 - **USB to crocodile clip cables: 10** (The Pi Hut, 5 packs of 2, arrived 19 December 2026; Kuro's bringing them to the cupboard): 5V power from a USB port or charger. The laptops have two USB-A ports, so one can power the micro:bit and the other a strip.
 - **3-pin JST leads: 10 pairs** (male and female ends, with wires; Amazon, December 2026): a male end plugs straight onto a light strip's input plug, for the crocodile clips (tried 18 December 2026; the strips' leads, their ends stripped by Kuro). 7 go on the strips, the rest are spares.
 - **Grove to male jumper cables: 15** (3 packs of 5). They don't fit the strips (two plugs); kept for anything with a Grove socket.
