@@ -57,6 +57,6 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="500" y="454" class="sub" style="font-size:15px">in Blocks to Python, Week 2</text>
 <rect x="670" y="365" width="300" height="120" rx="14" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
 <text x="820" y="400" class="name" style="fill:#2f9e44">A file in your project</text>
-<text x="820" y="432" class="sub" style="font-size:15px">oled, ir and cards (the starter),</text>
+<text x="820" y="432" class="sub" style="font-size:15px">oled, ir and robot (the starter),</text>
 <text x="820" y="454" class="sub" style="font-size:15px">or one you write yourself</text>
 <text x="60" y="530" class="note">However it arrives, your program only uses its blocks or functions: the driver does the hard part.</text></svg>

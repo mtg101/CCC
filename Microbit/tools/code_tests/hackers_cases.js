@@ -1,8 +1,9 @@
 // The tests for micro:bits: Python Hackers' code: every ```python block on its pages, run in python.microbit.org
-// with the course's drivers (oled, ir, cards) added to the project, the way students get them from the starter.
+// with the course's drivers (oled, ir, robot) added to the project, the way students get them from the starter.
 // Same case format as cases.js (see the notes at its top). The simulator has none of the course's parts, so:
 // - the screen driver prints what would be on the screen ("Screen: Hello!"), which the tests read;
-// - the card reader says "No card reader found", and cards.read() gives None;
+// - there's no robot: its driver prints what the wheels and headlights would do ("Wheels: 50 50"), the line
+//   sensors see no line, and distance() gives 0 (no echo);
 // - ir.receive() and ir.record() hear nothing (None), and ir.send() runs without a receiver;
 // - every pin reads 0, so a button on a pin with a pull-up looks pressed, and the knob reads 0.
 // So these check that each program runs without an error, and its logic where the simulator can reach it.
@@ -23,24 +24,31 @@ const has = (...wanted) => (lines) => wanted.every((w) => lines.some((l) => (w i
 
 const P = (id) => `tutorials/${id}`;
 const crossing = P("w1_crossing.md#1");
-const audit = P("w4_audit_trail.md#1");
 
-// Week 4's alarmed door, put together the way the burglar alarm page says.
-function alarm(b) {
-  let code = b[audit];
-  code = swap(code, "log = []\n", "log = []\n" + b[P("w4_burglar_alarm.md#1")]);
-  const oldIf = code.slice(code.indexOf('    if name != "":'), code.indexOf("    sleep(2000)\n    ready()"));
-  code = swap(code, oldIf, b[P("w4_burglar_alarm.md#2")]);
-  code = swap(code, "def swipe(card):\n", "def swipe(card):\n    global mode\n");
-  code = swap(code, "ready()\nwhile True:", b[P("w4_burglar_alarm.md#3")] + "\nready()\nwhile True:");
-  return swap(code, "        show_log()\n    sleep(100)\n", "        show_log()\n    sleep(100)\n    watch()\n");
+// Week 3's moves, put together the way the page says: TURN under SPEED, the square in A, the dance, then B.
+const moves = P("w3_moves.md#1");
+const aBody = "    if button_a.was_pressed():\n        forward(1000)\n        right(500)\n        back(1000)\n        left(500)\n";
+function square(b) {
+  return swap(swap(b[moves], "SPEED = 50\n", "SPEED = 50\n" + b[P("w3_moves.md#2")]), aBody, b[P("w3_moves.md#3")]);
+}
+function dancing(b) {
+  return swap(square(b), "display.show(Image.ARROW_N)\n", b[P("w3_moves.md#4")] + "\ndisplay.show(Image.ARROW_N)\n")
+    + b[P("w3_moves.md#5")];
 }
 
-// The radio door, with its loop swapped for the rolling code's.
-const door = P("w5_radio_door.md#1");
-const doorLoop = 'while True:\n    message = radio.receive()\n    if message == "open":\n        open_door()\n';
-const secret = P("w5_secret_messages.md#1");
-const bob = (b) => swap(b[secret], 'display.scroll(caesar("ADA", 3))\n', b[P("w5_secret_messages.md#2")]);
+// Week 4's road follower, with the page's "remember the last turn" put in.
+const road = P("w4_follow_the_road.md#1");
+function remembering(b) {
+  let code = swap(b[road], "going = False\n\nwhile", 'going = False\nlast = "left"\n\nwhile');
+  const oldIf = code.slice(code.indexOf("        if left and right:"), code.indexOf("    sleep(10)"));
+  return swap(code, oldIf, b[P("w4_follow_the_road.md#2")]);
+}
+
+// Week 5's hijacked robot, and its loop swapped for the rolling code's.
+const hijacked = P("w5_hijack_the_robot.md#1");
+const robotLoop = 'while True:\n    message = radio.receive()\n    if message == "F":\n        forward()\n    if message == "L":\n        left()\n';
+const secret = P("w6_secret_messages.md#1");
+const bob = (b) => swap(b[secret], 'display.scroll(caesar("ADA", 3))\n', b[P("w6_secret_messages.md#2")]);
 
 module.exports = { course: HACK, file: "hackers_cases.js",
   // An old planning note, not a page students use: its code is MakeCode's and was never tested.
@@ -55,7 +63,7 @@ module.exports = { course: HACK, file: "hackers_cases.js",
     const problems = [];
     for (const part of uh.separateUniversalHex(fs.readFileSync(hex, "utf8"))) {
       const files = getIntelHexFiles(part.hex);
-      for (const m of ["oled.py", "ir.py", "cards.py"]) {
+      for (const m of ["oled.py", "ir.py", "robot.py"]) {
         const inHex = files[m] ? Buffer.from(files[m]).toString("utf8") : null;
         if (inHex !== fs.readFileSync(path.join(dir, m), "utf8").replace(/\r/g, "")) {
           problems.push(`drivers/hackers.hex: its ${m} doesn't match drivers/${m} (run: node make_starter.js)`);
@@ -111,15 +119,56 @@ module.exports = { course: HACK, file: "hackers_cases.js",
     run: { wait: 4000, expect: has(/^Screen:/) } },
 
   // ---- Week 3 ----
-  { name: "Hackers Week 3 Start here: read the remote", editor: "micropython", block: "week_3.md#1", run: { wait: 1500 } },
-  { name: "Hackers Week 3 The remote controls your micro:bit", editor: "micropython", block: P("w3_remote_controls.md#1"), run: { wait: 1500 } },
-  { name: "Hackers Week 3 Be the remote", editor: "micropython", uses: [P("w3_remote_controls.md#1"), P("w3_be_the_remote.md#1")],
-    code: (b) => b[P("w3_remote_controls.md#1")] + b[P("w3_be_the_remote.md#1")],
+  { name: "Hackers Week 3 Start here: make it move", editor: "micropython", block: "week_3.md#1",
+    run: { actions: ["A"], wait: 2000, expect: has("Wheels: 50 50", "Wheels: 0 0") } },
+  { name: "Hackers Week 3 Moves as functions", editor: "micropython", block: moves,
+    run: { actions: ["A"], wait: 4000, expect: has("Wheels: 50 50", "Wheels: 50 -50", "Wheels: -50 -50", "Wheels: -50 50") } },
+  { name: "Hackers Week 3 A square", editor: "micropython", uses: [moves, P("w3_moves.md#2"), P("w3_moves.md#3")], code: square,
+    run: { actions: ["A"], wait: 7000, expect: (l) => l.filter((x) => x === "Wheels: 50 -50").length === 4
+      || `expected 4 right turns, got ${JSON.stringify(l)}` } },
+  { name: "Hackers Week 3 A dance on B", editor: "micropython",
+    uses: [moves, P("w3_moves.md#2"), P("w3_moves.md#3"), P("w3_moves.md#4"), P("w3_moves.md#5")], code: dancing,
+    run: { actions: ["B"], wait: 3500, expect: has("Lights: (0, 255, 0) (255, 0, 120)", "Lights: (255, 0, 120) (0, 255, 0)", "Lights: (0, 0, 0) (0, 0, 0)") } },
+  { name: "Hackers Week 3 Stop before the wall", editor: "micropython", block: P("w3_robot_pet.md#1"),
+    run: { actions: ["A"], wait: 1500, expect: has("Wheels: 35 35", "Image.ARROW_N") } }, // distance 0: nothing in front
+  { name: "Hackers Week 3 A robot pet", editor: "micropython", block: P("w3_robot_pet.md#2"),
+    run: { actions: ["A", 500, "B"], wait: 1500, expect: has("Wheels: 35 35", "Lights: (0, 0, 255) (0, 0, 255)", "Image.ASLEEP", "Wheels: 0 0") } },
+
+  // ---- Week 4 ----
+  { name: "Hackers Week 4 Start here: what the robot sees", editor: "micropython", block: "week_4.md#1", run: { wait: 1500 } },
+  { name: "Hackers Week 4 Follow the road (no road: it stops)", editor: "micropython", block: road,
+    run: { actions: ["A"], wait: 1500, expect: has("Wheels: 0 0") } },
+  { name: "Hackers Week 4 Remember the last turn (no road: it turns left to look)", editor: "micropython",
+    uses: [road, P("w4_follow_the_road.md#2")], code: remembering,
+    run: { actions: ["A"], wait: 1500, expect: has("Wheels: -30 35") } },
+  { name: "Hackers Week 4 A self-driving car", editor: "micropython", block: P("w4_self_driving.md#1"),
+    run: { actions: ["A", 500, "B"], wait: 1500, expect: has("Image.ARROW_N", "Wheels: -30 35", "Wheels: 0 0", "Lights: (0, 0, 0) (0, 0, 0)") } },
+
+  // ---- Week 5 ----
+  { name: "Hackers Week 5 Start here: read the remote", editor: "micropython", block: "week_5.md#1", run: { wait: 1500 } },
+  { name: "Hackers Week 5 The remote controls your micro:bit", editor: "micropython", block: P("w5_remote_controls.md#1"), run: { wait: 1500 } },
+  { name: "Hackers Week 5 Be the remote", editor: "micropython", uses: [P("w5_remote_controls.md#1"), P("w5_be_the_remote.md#1")],
+    code: (b) => b[P("w5_remote_controls.md#1")] + b[P("w5_be_the_remote.md#1")],
     run: { actions: ["A"], wait: 1500 } },
-  { name: "Hackers Week 3 Record and replay", editor: "micropython", block: P("w3_record_replay.md#1"),
+  { name: "Hackers Week 5 Record and replay", editor: "micropython", block: P("w5_record_replay.md#1"),
     run: { actions: ["B"], wait: 1500 } },
-  { name: "Hackers Week 3 A light show: record lots of buttons", editor: "micropython", block: P("w3_record_replay.md#2"),
+  { name: "Hackers Week 5 A light show: record lots of buttons", editor: "micropython", block: P("w5_record_replay.md#2"),
     run: { actions: ["A", "B"], wait: 1500, expect: has(/^Screen:/) } },
+  { name: "Hackers Week 5 Hijack: the robot drives on F, turns on L", editor: "micropython", block: hijacked,
+    run: { actions: ["radio:F", 1000, "radio:L"], wait: 1500, expect: has("Wheels: 40 40", "Wheels: -40 40", "Image.ARROW_N", "Image.ARROW_W") } },
+  { name: "Hackers Week 5 Hijack: the remote", editor: "micropython", block: P("w5_hijack_the_robot.md#2"), run: { actions: ["A", "B"], wait: 1000 } },
+  { name: "Hackers Week 5 Hijack: Eve, the spy", editor: "micropython", block: P("w5_hijack_the_robot.md#3"),
+    run: { actions: ["radio:F", "B"], wait: 1000, expect: has("Screen: Heard: F", "Screen: Heard: F | Sent it again!") } },
+  { name: "Hackers Week 5 Hijack: a secret word", editor: "micropython", uses: [hijacked, P("w5_hijack_the_robot.md#4")],
+    code: (b) => swap(b[hijacked], '    if message == "F":\n', b[P("w5_hijack_the_robot.md#4")]),
+    run: { actions: ["radio:F", 1000, "radio:F swordfish"], wait: 1500,
+      expect: (l) => l.filter((x) => x === "Wheels: 40 40").length === 1 || `expected it to drive once, got ${JSON.stringify(l)}` } },
+  { name: "Hackers Week 5 The rolling code's remote", editor: "micropython", block: P("w5_rolling_code.md#1"), run: { actions: ["A", "A"], wait: 1000 } },
+  { name: "Hackers Week 5 The rolling code's robot: F1 drives, F1 again doesn't, F3 does", editor: "micropython",
+    uses: [hijacked, P("w5_rolling_code.md#2")],
+    code: (b) => swap(b[hijacked], robotLoop, b[P("w5_rolling_code.md#2")]),
+    run: { actions: ["radio:F1", 1000, "radio:F1", 1000, "radio:F3"], wait: 1500,
+      expect: (l) => l.filter((x) => x === "Wheels: 40 40").length === 2 || `expected it to drive twice, got ${JSON.stringify(l)}` } },
 
   // The ir driver's three protocols: each code sent, its flashes fed back into ir.receive() (the simulator
   // has no infrared, so the test stands in for the receiver), and the same code must come out.
@@ -148,55 +197,25 @@ for code in ["0x00FF30CF", "SAMSUNG 0xE0E0F00F", "SONY 0xA90", "SONY 0x1A90", "S
 `, lintOk: true, run: { wait: 1500, expect: ["0x00FF30CF -> 0x00FF30CF 48", "SAMSUNG 0xE0E0F00F -> SAMSUNG 0xE0E0F00F 240",
     "SONY 0xA90 -> SONY 0xA90 21", "SONY 0x1A90 -> SONY 0x1A90 44", "SONY 0x12345 -> SONY 0x12345 72"] } },
 
-  // ---- Week 4 ----
-  { name: "Hackers Week 4 Start here: the safe (ABBA opens it)", editor: "micropython", block: "week_4.md#1",
-    run: { actions: ["A", "B", "B", "A"], wait: 1500, expect: ["A", "B", "B", "A", "Image.YES"] } },
-  { name: "Hackers Week 4 The safe: a wrong code", editor: "micropython", uses: ["week_4.md#1"], code: (b) => b["week_4.md#1"],
-    run: { actions: ["B", "B", "B", "B"], wait: 1500, expect: ["B", "B", "B", "B", "Image.NO"] } },
-  { name: "Hackers Week 4 What's my card's number", editor: "micropython", block: P("w4_card_number.md#1"),
-    run: { wait: 1500, expect: has("No card reader found: check its wires", "Screen: Swipe a card...") } },
-  { name: "Hackers Week 4 A door with an audit trail", editor: "micropython", block: audit,
-    run: { wait: 1500, expect: has("Screen: Swipe your card") } },
-  { name: "Hackers Week 4 The audit trail: a card on the list, one that isn't, and the log", editor: "micropython", uses: [audit],
-    code: (b) => swap(b[audit], "ready()\nwhile True:", "swipe(123456789)\nswipe(98765)\nshow_log()\nwhile False:"),
-    run: { wait: 9000, expect: has(/^\d+:\d+ IN Ada$/, /^\d+:\d+ DENIED 98765$/, "Screen: Welcome, Ada!",
-      "Screen: ACCESS DENIED", /^Screen: Last 3: \| \d+:\d+ IN Ada \| \d+:\d+ DENIED 98765$/) } },
-  { name: "Hackers Week 4 The burglar alarm", editor: "micropython",
-    uses: [audit, P("w4_burglar_alarm.md#1"), P("w4_burglar_alarm.md#2"), P("w4_burglar_alarm.md#3")],
-    code: alarm, run: { wait: 1500, expect: has("Screen: Swipe your card") } },
-  { name: "Hackers Week 4 The burglar alarm: arm it, nothing moves, then off", editor: "micropython",
-    uses: [audit, P("w4_burglar_alarm.md#1")],
-    code: (b) => swap(alarm(b), "ready()\nwhile True:", "swipe(123456789)\nwatch()\nprint(mode)\nswipe(123456789)\nprint(mode)\nwhile False:"),
-    run: { wait: 6000, expect: has(/ARMED by Ada$/, "Screen: Alarm on. Bye, Ada", "ARMED", /OFF by Ada$/, "OFF") } },
-
-  // ---- Week 5 ----
-  { name: "Hackers Week 5 Start here: a message on their screen", editor: "micropython", block: "week_5.md#1",
-    run: { actions: ["A", "radio:Hi from Bo!"], wait: 1500, expect: has("Screen: Hi from Bo!") } },
-  { name: "Hackers Week 5 The door", editor: "micropython", block: door,
-    run: { actions: ["radio:open"], wait: 4000, expect: has("Screen: DOOR OPEN", "Image.YES", "Screen: Locked") } },
-  { name: "Hackers Week 5 The key fob", editor: "micropython", block: P("w5_radio_door.md#2"), run: { actions: ["A"], wait: 1000 } },
-  { name: "Hackers Week 5 The spy", editor: "micropython", block: P("w5_radio_door.md#3"),
-    run: { actions: ["radio:open", "B"], wait: 1000, expect: has("Screen: Heard: open", "Screen: Heard: open | Sent it again!") } },
-  { name: "Hackers Week 5 A secret word", editor: "micropython", uses: [door, P("w5_radio_door.md#4")],
-    code: (b) => swap(b[door], '    if message == "open":\n', b[P("w5_radio_door.md#4")]),
-    run: { actions: ["radio:open", "radio:open swordfish"], wait: 4000,
-      expect: (l) => l.filter((x) => x === "Screen: DOOR OPEN").length === 1 || `expected the door to open once, got ${JSON.stringify(l)}` } },
-  { name: "Hackers Week 5 The rolling code's fob", editor: "micropython", block: P("w5_rolling_code.md#1"), run: { actions: ["A", "A"], wait: 1000 } },
-  { name: "Hackers Week 5 The rolling code's door: open1 opens, open1 again doesn't, open3 does", editor: "micropython",
-    uses: [door, P("w5_rolling_code.md#2")],
-    code: (b) => swap(b[door], doorLoop, b[P("w5_rolling_code.md#2")]),
-    run: { actions: ["radio:open1", 4000, "radio:open1", 4000, "radio:open3"], wait: 4000,
-      expect: (l) => l.filter((x) => x === "Screen: DOOR OPEN").length === 2 || `expected the door to open twice, got ${JSON.stringify(l)}` } },
-  { name: "Hackers Week 5 Caesar: ADA", editor: "micropython", block: secret, run: { wait: 1500, expect: ["DGD"] } },
-  { name: "Hackers Week 5 Alice and Bob", editor: "micropython", uses: [secret, P("w5_secret_messages.md#2")], code: bob,
-    run: { actions: ["A", "radio:PHHW DW WKH GRRU"], wait: 1500, expect: has("Screen: Heard: PHHW DW WKH GRRU | Means: MEET AT THE DOOR") } },
-  { name: "Hackers Week 5 Be Eve, and crack it", editor: "micropython", uses: [secret, P("w5_secret_messages.md#2"), P("w5_secret_messages.md#3")],
-    code: (b) => swap(bob(b), "        oled.show()\n", "        oled.show()\n" + b[P("w5_secret_messages.md#3")]),
-    run: { actions: ["radio:PHHW DW WKH GRRU"], wait: 1500, expect: has("23: MEET AT THE DOOR", "1: QIIX EX XLI HSSV") } },
-  { name: "Hackers Week 5 The key exchange: Bob's 19, mixed with Alice's 6, is 2", editor: "micropython", block: P("w5_key_exchange.md#1"),
-    run: { actions: ["A", "radio:mix 19"], wait: 2500, expect: ["2"] } },
-
   // ---- Week 6 ----
-  { name: "Hackers Week 6 A combination dial", editor: "micropython", block: P("w6_plan.md#1"),
-    run: { actions: ["A", "B"], wait: 1000, expect: has("0") } }, // the knob reads 0 in the simulator
+  { name: "Hackers Week 6 Start here: the safe (ABBA opens it)", editor: "micropython", block: "week_6.md#1",
+    run: { actions: ["A", "B", "B", "A"], wait: 1500, expect: ["A", "B", "B", "A", "Image.YES"] } },
+  { name: "Hackers Week 6 The safe: a wrong code", editor: "micropython", uses: ["week_6.md#1"], code: (b) => b["week_6.md#1"],
+    run: { actions: ["B", "B", "B", "B"], wait: 1500, expect: ["B", "B", "B", "B", "Image.NO"] } },
+  { name: "Hackers Week 6 The burglar alarm: ABBA arms it, nothing moves, ABBA turns it off", editor: "micropython",
+    block: P("w6_burglar_alarm.md#1"),
+    run: { actions: ["A", "B", "B", "A", 1500, "A", "B", "B", "A"], wait: 2500,
+      expect: (l) => (has("Screen: OFF", "Screen: ARMED")(l) === true && !l.includes("Screen: INTRUDER!")
+        && l.lastIndexOf("Screen: OFF") > l.indexOf("Screen: ARMED")) || `expected OFF, ARMED, OFF, got ${JSON.stringify(l)}` } },
+  { name: "Hackers Week 6 The burglar alarm: a wrong code", editor: "micropython", uses: [P("w6_burglar_alarm.md#1")],
+    code: (b) => b[P("w6_burglar_alarm.md#1")],
+    run: { actions: ["B", "B", "B", "B"], wait: 2000, expect: has("Screen: WRONG CODE") } },
+  { name: "Hackers Week 6 Caesar: ADA", editor: "micropython", block: secret, run: { wait: 1500, expect: ["DGD"] } },
+  { name: "Hackers Week 6 Alice and Bob", editor: "micropython", uses: [secret, P("w6_secret_messages.md#2")], code: bob,
+    run: { actions: ["A", "radio:PHHW DW WKH GRRU"], wait: 1500, expect: has("Screen: Heard: PHHW DW WKH GRRU | Means: MEET AT THE DOOR") } },
+  { name: "Hackers Week 6 Be Eve, and crack it", editor: "micropython", uses: [secret, P("w6_secret_messages.md#2"), P("w6_secret_messages.md#3")],
+    code: (b) => swap(bob(b), "        oled.show()\n", "        oled.show()\n" + b[P("w6_secret_messages.md#3")]),
+    run: { actions: ["radio:PHHW DW WKH GRRU"], wait: 1500, expect: has("23: MEET AT THE DOOR", "1: QIIX EX XLI HSSV") } },
+  { name: "Hackers Week 6 The key exchange: Bob's 19, mixed with Alice's 6, is 2", editor: "micropython", block: P("w6_key_exchange.md#1"),
+    run: { actions: ["A", "radio:mix 19"], wait: 2500, expect: ["2"] } },
 ] };

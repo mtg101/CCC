@@ -1,8 +1,8 @@
 # micro:bits: Python Hackers
-Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen, a distance sensor and a game controller, and a micro:bit that copies remote controls. Then hacking the way you hear about on the news: how locks, radios and computers get broken into, and how to stop it: alarms, locks and safe-cracking, radio spies, secret codes, and red team against blue team, where you build a vault and try to break into someone else's. All on the **BBC micro:bit** (BBC is the British Broadcasting Corporation, the TV and radio people: [why](../README.md#why-bbc)).
+Hacking hardware: real circuits on a breadboard, coded in Python, made to do cool things: lights, buttons and knobs, a screen, a distance sensor and a game controller. Then a robot that drives, follows roads and stops before it crashes. Then hacking the way you hear about on the news, and how to stop it: copying remote controls, hijacking a robot by radio, safe-cracking, a burglar alarm, secret codes, and spotting scams. All on the **BBC micro:bit** (BBC is the British Broadcasting Corporation, the TV and radio people: [why](../README.md#why-bbc)).
 
 - The micro:bit Python editor (where we write the code): https://python.microbit.org/, the real Python you met at the end of Blocks to Python
-- The starter, with the drivers for the screen, infrared and card reader (from Week 2): [hackers.hex](drivers/hackers.hex)
+- The starter, with the drivers for the screen, the robot and infrared (from Week 2): [hackers.hex](drivers/hackers.hex)
 - Quick top link: https://github.com/mtg101/CCC
 
 ## How every class works
@@ -12,14 +12,14 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 4. **Try it in the simulator** on the right of the editor first, then **Send to micro:bit**.
 
 ### Working in pairs
-Every week but Week 5, which is teams of 3, each with your own micro:bit.
+Every week. In Weeks 3 and 4 two pairs share a robot, taking turns.
 1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the colour change".
 2. **One of you builds, the other types.** Then swap for the next step.
 3. **Stuck?** Talk to each other first, then ask an assistant together.
 
 ### Hackers in the good sense
-- **Hacking as exploring:** taking things apart, working out how they really work, and making them do something clever they weren't built for. That's what you do with the breadboard every week. And it's just cool to find out how things work: what's inside a lock, how an alarm knows you're there, what a key fob says over the radio.
-- **White-hat hacking:** breaking into things **with permission**, to find the holes and fix them before the crooks do. From Week 4 you learn how break-ins work, so you can stop them, like the white hats companies pay to test their security. (The crooks are the "black hats".) The one rule: **only ever break into your own things, or ones you've been asked to test.** Breaking into anyone else's lock, computer or messages is a crime, even "just to see".
+- **Hacking as exploring:** taking things apart, working out how they really work, and making them do something clever they weren't built for. That's what you do with the breadboard every week. And it's just cool to find out how things work: how a robot follows a road, how an alarm knows you're there, what a remote control says.
+- **White-hat hacking:** breaking into things **with permission**, to find the holes and fix them before the crooks do. In Weeks 5 and 6 you learn how break-ins work, so you can stop them, like the white hats companies pay to test their security. (The crooks are the "black hats".) The one rule: **only ever break into your own things, or ones you've been asked to test.** Breaking into anyone else's lock, computer or messages is a crime, even "just to see".
 
 ## Python tips
 - **Spaces at the start of a line matter.** Everything inside a `def`, `if` or `for` is pushed in by the same amount. The editor does it for you when you press Enter after a `:`.
@@ -47,10 +47,10 @@ Each week has its own page. Open this week's one in class (an assistant will sho
 
 1. [Lights, Buttons and Knobs](week_1.md): **mtg101.github.io/CCC/mb-hack-1**
 2. [A Screen of Your Own](week_2.md): **mtg101.github.io/CCC/mb-hack-2**
-3. [Remote Control Hacking](week_3.md): **mtg101.github.io/CCC/mb-hack-3**
-4. [Alarms, Locks and Safes](week_4.md): **mtg101.github.io/CCC/mb-hack-4**
-5. [Radio Spies and Secret Codes](week_5.md): **mtg101.github.io/CCC/mb-hack-5**
-6. [Red Team, Blue Team](week_6.md): **mtg101.github.io/CCC/mb-hack-6**
+3. [Robots: Make It Move](week_3.md): **mtg101.github.io/CCC/mb-hack-3**
+4. [Robots: Follow the Road](week_4.md): **mtg101.github.io/CCC/mb-hack-4**
+5. [Remote Control Hacking](week_5.md): **mtg101.github.io/CCC/mb-hack-5**
+6. [Alarms, Scams and Secret Codes](week_6.md): **mtg101.github.io/CCC/mb-hack-6**
 
 **[Staying safe: scams, tricks and a family password](staying_safe.md)** (**mtg101.github.io/CCC/mb-hack-safe**): the tricks crooks use on people, online and off, how to spot them, who to tell, and how to set up a family password. Read it with your family.
 
@@ -63,3 +63,4 @@ Each week has its own page. Open this week's one in class (an assistant will sho
 - For circuits too, add a breakout board and a starter pack of LEDs, resistors and buttons:
   - https://kitronik.co.uk/collections/coding/microbit-and-accessories/accessories-for-the-bbc-micro-bit
   - https://thepihut.com/collections/micro-bit-kits-bundles
+- **A robot of your own:** the one we use is the [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F), about £28 (December 2026), plus 3 AAA batteries. Put [our robot driver](drivers/robot.py) in a project (it's in [the starter](drivers/hackers.hex)) and the Week 3 and 4 code runs on it.

@@ -1,33 +1,29 @@
 # Week 4 · micro:bits: Python Hackers
-## Change it, and challenges: better locks, better alarms
+## Change it, and challenges: more roads
 Start with a quick change, then pick a challenge: they get harder as you go down. The Python editor: https://python.microbit.org/
 
-- Change the safe's code to six presses. How many codes are there now?
-- Make the siren sound different: faster, higher, or a tune.
-- Add the next pair's card to your door's list.
-- Show the time as `2:07`, not `2:7`. (Hint: if the seconds are less than 10, add a `"0"` first.)
+![Following a line: when both sensors see black, it goes straight on; when only the left one does, it turns left; when only the right one does, it turns right.](../ideas/line_follow.png)
+
+- Add a new bend, or a wiggle, to your road. Can your robot still do it?
+- Make the car beep (a horn) when it stops for something in the road.
+- Show a different face for each way it's turning.
+- Let **B** pause it, and **A** carry on, instead of stopping.
 
 ### Challenges
 They get harder as you go down.
-1. **Lock them out:** three wrong codes on the safe, and it locks for 30 seconds. (Hint: count the wrong tries in a variable, and a `locked` variable that makes `press` do nothing.) Now try brute force again: how long could 16 tries take?
-2. **A leaky safe:** make the safe beep high each time a press is right so far, and low when it's wrong. (Hint: `secret[:len(typed)]` is the start of the secret, as long as what's been typed.) Now crack your partner's: how many presses does it take? That's how picking a lock works. Then **fix it**, so it only tells you at the end.
-3. **Time to leave:** after a card arms it, count down 10 seconds on the screen before the alarm starts watching, so you can get out. And when it's armed, give 15 seconds after the door opens to swipe your card, before the siren.
-4. **Two-factor:** after a good card, the person must type a PIN on **A** and **B** within 10 seconds. Card and PIN both right? Welcome!
-5. **A tripwire:** add Week 2's distance sensor, powered from the + and − lines now ([its wiring](../diagrams/distance_oled.png): pins 1 and 2, and Week 2's `distance()` function). Anything closer than 20 cm while it's armed sets the alarm off. It needs holes of its own: plan where it goes first, and move it along. (It reads 0 when it hears no echo, so check `cm > 0`.)
-6. **In or out?** The log says `IN` or `OUT`, and **B** shows who's inside right now: your fire register. (Hint: a list of names who are in; add or remove them.)
-7. **A robot burglar:** make the micro:bit crack a safe by itself. Put the check in a function, `def opens(code):`, then try every code in a loop and count the tries. (Hint: the 16 codes are counting in binary: for each number from 0 to 15, A for every 0 and B for every 1.)
-
-   ![All 16 codes of the four-press safe, from AAAA to BBBB. Challenge 7's robot burglar tries every one.](../ideas/brute_force.png)
+1. **Against the clock:** time three laps with a phone's stopwatch (an assistant's), then tune `SPEED` and `TURN` to beat your time without leaving the road. Write every try in your test table. Then race the other pair's code on the same robot and road: same laps, same rules.
+2. **Smoother:** turn gently at first, and harder the longer it's been off-centre. Count how many times round the loop it's been turning (`turning = turning + 1`, back to 0 when both sensors see black), and make the turn bigger as the count goes up.
+3. **A room it can't escape:** make a "room" with a border of black tape all round, and a box or two inside as furniture. Turn your robot into a robot vacuum that wanders about inside: when a line sensor sees the border, it backs off and turns away; when the distance sensor sees furniture, the same.
+4. **A program written in tape:** lay strips of tape across a straight run on the floor, in groups: one strip, a gap, then two strips close together. The robot drives straight (not following a line), counts the strips in each group, and does what the number says: 1, beep; 2, spin; 3, dance. A program a robot reads off the floor, like a barcode!
+5. **A convoy:** team up with another robot's two pairs, and put both robots on one road. Your self-driving car already stops for things in front: does the second robot follow the first round the road without ever touching it?
+6. **Night driving:** `left, right = robot.light()` says how bright it is on each side, 0 to 1023. Turn the headlights on only when it's dark (cover the robot with a box, or turn off the lights if an assistant says yes).
 
 ### More to try
 Still going? Pick any of these: they're not in order.
-- **A silent alarm:** no siren, just the log, so the burglar doesn't know they've been caught. (Banks have these.)
-- **Night mode:** at night you're asleep upstairs, so the PIR would see you walking about. A mode that only watches the door.
-- **Both must agree:** an alarm that's fooled by a coat moving on a hanger is annoying. Only go off if the PIR **and** the door both see something within 10 seconds. Harder to fool, or easier?
-- **Hide the code:** the safe shows each letter as you type it, so anyone looking over your shoulder sees the code. Show a dot instead. (That's why cash machines tell you to cover the keypad.)
-- **How far can it read?** Move a card slowly towards the reader. Does it read through a book? Your hand? A metal pencil tin? (That's why some people keep bank cards in a metal wallet.)
-- **Treasure chests:** turn your card and fob into treasure chests for an adventure game: gold, a potion or a monster. Keep `hp` and `gold` as the player's **stats**, and a list of chests already `opened`. Hide the cards round your table, and play each other's games. (Or make the loot depend on the card's number: `card % 3` gives 0, 1 or 2.)
-- **A remote-control safe:** type the safe's code on last week's infrared remote. (The receiver used pin 8, and so does the PIR: move one.)
+- **A city:** make your map a city: buildings, a park, parking bays and signs, drawn in pen beside the road. Give the city a name.
+- **Count the laps:** add a strip of tape across the road at the start line, and a bit of the road the robot drives straight over. Can it tell the start line from the road? (With only two sensors, it's hard: why?)
+- **Log the journey:** `print` what the sensors see and what the wheels do, every time round, with the cable in and the robot on a box, wheels up. Slide the road under it by hand. Does what it thinks match what you'd do?
+- **Turn right only:** can you make a road the robot can only follow if it never turns left? What does that teach you about the code?
 
 ---
 

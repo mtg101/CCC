@@ -1,59 +1,104 @@
 # micro:bits: Python Hackers
-## Week 6: Red Team, Blue Team
+## Week 6: Alarms, Scams and Secret Codes
 Week 6 of 6. The micro:bit Python editor (where we write the code): https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-6](https://mtg101.github.io/CCC/mb-hack-6)** ([TV version](https://mtg101.github.io/CCC/mb-hack-6/tv))
 
 How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
 
-**Asking for help?** Say what you're trying to do and what happens instead, like "our vault's alarm works on its own, but nothing goes in the log when it goes off", not just "it's broken".
+**Asking for help?** Say what you're trying to do and what happens instead, like "the code turns the alarm on, but taking the magnet away doesn't set it off", not just "it's broken".
 
-Companies pay people to break into their own buildings and computers, to find the holes before the crooks do. The defenders are the **blue team**, and the attackers are the **red team**. Today your pair builds a **vault** to guard a secret, with everything you've learned. There are no steps to follow: you plan it and build it. Then pick how you want to test it.
+Last week you hijacked a robot. Today you're **white-hat hackers** for real: the people who find out how alarms, passwords and messages get broken into, so they can be kept safe, and who try to break in themselves (with permission!) to find the holes first. Crack a safe, build a burglar alarm and fool it, send secret messages and crack them, then the most useful thing of all: how to spot a crook's message.
 
-![Red team, blue team: the blue team builds a vault that guards a secret word, the red team tries to break in, and every hole they find goes back to the blue team as a report.](ideas/red_blue.png)
+**The one rule of hacking:** only ever try to break into your own things, or ones you've been asked to test. Breaking into anyone else's (a lock, a computer, an account, a message) is a crime, even "just to see".
 
-### Pick how you want to play
-- **Red team, blue team:** you swap with another pair and try to break into each other's vaults. Every way in you find, you write up as a **vulnerability report**, so they can fix it.
-- **Master locksmith:** design your own lock, any kind you like, even one nobody's built before. Then **you're your own red team**: you attack it yourselves, write up the holes, and fix them. Nobody else attacks it (unless you ask them to).
+**Coming up:** this week's big project, a burglar alarm with a door sensor and a motion sensor, switched on and off by your safe's secret code. Then you try to fool it. First, the safe.
 
-Both are real jobs: companies pay red teams to attack them, and locksmiths and security engineers to build things that are hard to break. Not sure? Start as a locksmith: you can always ask for a red team later.
+### Start here: a safe
+![The safe in the simulator: A, B, B, A pressed, each letter shown in turn, then a tick: it's open.](images/week_6/safe.gif)
 
-At pickup, your families get to try.
+No wiring: the micro:bit's own buttons are the keypad. Each of you makes one, on your pair's two micro:bits (the one in the breakout, and the spare). The secret code is four presses of **A** and **B**:
 
-### The rules (read these first)
-Real red teams have written permission, and rules about what they're allowed to do. So do you:
-- **Only the vault you've been given,** in this room, today.
-- **Allowed:** pressing its buttons, swiping any card from your kit, sending radio messages in its group, moving a magnet or your hand near its sensors, watching and listening, and asking its owners questions (they don't have to answer truthfully!).
-- **Not allowed:** touching its wires or breadboard, unplugging anything, looking at its laptop or its code, or breaking anything. If you think you'd need to, write it in your report instead.
-- **Stop** when the owners or an assistant say stop.
+```python
+from microbit import *
+import music
 
-In the UK, breaking into a computer without permission is against the law, even if you don't change anything (the **Computer Misuse Act**). With permission, it's a job.
+secret = "ABBA"
+typed = ""
+
+def press(letter):
+    global typed
+    typed = typed + letter
+    display.show(letter)
+    sleep(300)
+    display.clear()
+    if len(typed) == len(secret):
+        if typed == secret:
+            display.show(Image.YES)
+            music.pitch(1047, 500, pin=None)
+        else:
+            display.show(Image.NO)
+            music.pitch(131, 500, pin=None)
+        typed = ""
+        sleep(1000)
+        display.clear()
+
+while True:
+    if button_a.was_pressed():
+        press("A")
+    if button_b.was_pressed():
+        press("B")
+```
+
+[Send it](#send-it-to-your-microbit), and type **A, B, B, A**: a tick! Type anything else: a cross.
+
+- `typed` collects the presses. When it's as long as the secret, the safe checks it, then empties `typed` for the next try.
+- `len()` is how long a string is: `len("ABBA")` is 4.
+- `global typed` lets `press()` change the `typed` up at the top: without it, Python would make a new `typed` just inside the function, and forget it each time.
+- `button_a.was_pressed()` is true once for each press, even if it happened while the micro:bit was busy showing a letter.
 
 ### Today
-Each one opens in a new tab. There's no Start here this week: plan first.
-1. **[Plan your vault](tutorials/w6_plan.md)** (10 minutes): a way in, a defence, a log, and your test table. Show it to an assistant.
-   - **Talk about:** what's your secret, and who are you keeping it from? How would **you** break in?
-2. **[Build it one part at a time](tutorials/w6_build.md):** every part's pins, and what to do when it doesn't work.
-   - **Talk about:** it worked before you added the last part? Then where's the bug?
-3. **[Break in](tutorials/w6_break_in.md)** (15 minutes): think like an attacker, and write a report for every hole.
-   - **Talk about:** the rules, before you start. And what makes a report useful to the owners, not just a boast?
-4. **Fix it** (10 minutes): read the reports about your vault. Fix the worst hole first. Then try it again (or ask the red team to): did your fix work? (Testing the fix is part of the job.) Check your log too: does it show their attack?
-   - **Talk about:** which hole was worst, and why? Would your log have caught a real burglar?
+Each one opens in a new tab. Go in order: each one builds on the last.
+
+**Warm up:**
+1. **[Crack your partner's safe](tutorials/w6_crack_the_safe.md):** each of you makes a safe, then you swap, and count your tries. Brute force, and how long a password needs to be.
+   - **Talk about:** your safe has 16 codes; a phone PIN has 10,000. Why does three random words beat `P4ssw0rd`?
+
+**This week's big project: a burglar alarm**
+
+A real burglar alarm's two sensors: the door sensor from Blocks to Python (a magnet on the door, a switch on the frame) and a motion sensor that sees warm bodies. Your safe's code turns it on as you leave, and off when you come back. Then try to fool it.
+
+![Wiring diagram of the burglar alarm, the big project's whole circuit: the PIR standing in f3 to f5 on pin 8, the door sensor on pin 12 (its leads on crocodile clips, onto jumper wires in f9 and f13), and the screen on pins 19 and 20, all powered from the top plus and minus lines.](diagrams/alarm_oled.png)
+
+2. **[A burglar alarm](tutorials/w6_burglar_alarm.md):** build it in two steps, then arm it with your code, and test it like a white-hat hacker.
+3. **[Fool the sensors](tutorials/w6_fool_the_sensors.md):** every sensor sees just one thing. Fool it, and the alarm never knows. And the easiest way in of all: just ask.
+   - **Talk about:** why do real alarms have more than one kind of sensor? And why do crooks so often just ask?
+
+**Secret codes, with the pair next to you**
+
+4. **[Secret messages, and crack them](tutorials/w6_secret_messages.md):** two pairs together, with a radio group from an assistant: one of you is Alice, one Bob, and two are Eve, the spy. Swap, so everyone's Eve once.
+   - **Talk about:** Eve tried all 25 keys in a second. Why do real keys need to be enormous?
+
+![Alice and Bob both know the key, shift 3. Alice's MEET AT THE DOOR goes over the radio as PHHW DW WKH GRRU, and Bob turns it back. Eve hears only PHHW DW WKH GRRU.](ideas/alice_bob_eve.png)
+
+### Last 10 minutes: spot the phish
+5. **[Spot the phish, and a family password](tutorials/w6_phishing.md):** six messages: which are crooks?
+   - **Talk about:** the best code in the world can't help if a crook tricks you into handing over the key. Set up a family password at home, and never tell anyone what it is.
 
 ### More
-- **[Finished early?](tutorials/w6_finished_early.md)** Defence in depth, a security desk, and tidying your code.
-
-### Last few minutes: you worked like real white-hat hackers
-Look at what you did today: you designed something to keep a secret safe, tested it, attacked it (or let other people attack it, and listened to what they found without getting cross), and fixed it. And as attackers, you followed the rules, wrote down exactly what you did, and helped fix it rather than showing off. That's how the people who look after banks, hospitals, phones and power stations work. The only difference is the size.
+- **[End-to-end encryption, and the paint trick](tutorials/w6_key_exchange.md):** agree a secret key while Eve listens, the way your phone does.
+- **[Change it, and challenges: better locks, better alarms, better codes](tutorials/w6_challenges.md):** lock them out, a leaky safe, time to leave, a log, a robot burglar, crack it by counting, a one-time pad, and more.
 
 ### Send it to your micro:bit
 Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts: it prints what would be on the screen instead. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.
 - **The first time** (and whenever you swap laptop or micro:bit), follow the steps and pick your micro:bit from the list (like [connecting in MakeCode](../connecting.md)). It's slow the first time, because it puts MicroPython onto your micro:bit.
 - **After that,** it goes straight on, and your circuit comes to life. Changed your code? Send it again.
 - **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
+
 ### Before you go
-- **At pickup:** leave your vault running, and challenge your family to break in. Can they get the secret? Tell them how you'd stop them. Then everything goes back in the kit box.
-- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
+- Unplug the USB cables, then put every part back in the kit box (the door sensor, its magnet and its 2 crocodile leads too), and every micro:bit back where an assistant says.
+- **Show your family** at pickup: let them try to crack your safe, try the spot-the-phish messages on them, and **choose a family password** together. Read [Staying safe](staying_safe.md) with them: more scams to watch for, and where to get help.
+- **Carry on at home:** python.microbit.org has no share links. Everything on this course's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 
 ---
 

@@ -37,7 +37,7 @@ Keyestudio's [assembly page](https://docs.keyestudio.com/projects/KS4036/en/late
 | **Building-block holes** | Fix LEGO-style parts on | A face, a flag, a bulldozer blade |
 | **The micro:bit itself** | Screen, buttons, speaker, microphone, accelerometer, compass, radio, Bluetooth | All still work on the robot |
 
-There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 2, no cameras; see the [course sketch](course_sketch.md#the-six-weeks-a-sketch)).
+There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 3 for [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/week_3.md), no cameras).
 
 ## Golden rules
 - **Power switch OFF while you download.** Otherwise a program that drives sets off as soon as it lands, and the robot leaves the table with its USB lead still in.
@@ -77,7 +77,7 @@ Each one is a project in Keyestudio's [MakeCode tutorial](https://docs.keyestudi
 Blocks to Python's Week 6 shows the first two ([the guide's Week 6 card](../1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo)).
 
 ## And in Python
-**Our demos use our own driver,** [demos/robot.py](demos/robot.py) (speeds -100 to 100, colours with 255 brightest), on python.microbit.org: see [demos/](demos/README.md). Keyestudio's [Python tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/5.MicroPythonTutorial.html) is **MicroPython**, the kind our courses end with, with a driver file, `keyes_MiniCar.py` (in their download), that you put on the micro:bit next to your program:
+**Our demos use our own driver,** [robot.py](../2%20-%20Microbits%20-%20Python%20Hackers/drivers/robot.py) (with Python Hackers' drivers) (speeds -100 to 100, colours with 255 brightest), on python.microbit.org: see [demos/](demos/README.md). Keyestudio's [Python tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/5.MicroPythonTutorial.html) is **MicroPython**, the kind our courses end with, with a driver file, `keyes_MiniCar.py` (in their download), that you put on the micro:bit next to your program:
 
 ```
 from microbit import *

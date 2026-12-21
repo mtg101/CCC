@@ -18,27 +18,24 @@ micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
     one_led                 Week 1: one LED on the breakout's breadboard
     traffic_lights          Week 1: red, amber and green LEDs
     crossing                Week 1: the traffic lights, plus a crossing button
-    knob                    An LED and a knob (potentiometer) (Week 6's combination dial; Week 1 uses rgb_knob)
+    knob                    An LED and a knob (potentiometer) (not on a page now; Week 1 uses rgb_knob)
     rgb_knob                Week 1: an RGB (colour-mixing) LED, plus the knob
-    oled                    Week 2 (and 5): an I2C OLED screen
-    strip_distance          Week 6: the light strip on the breadboard (drawn with the distance sensor)
-    controller              A game controller: the screen and four buttons (Week 6's parts table; Week 2 builds it in steps)
+    oled                    Week 2 (and 5 and 6): an I2C OLED screen
+    strip_distance          The light strip on the breadboard, drawn with the distance sensor (not on a page now)
+    controller              Week 2: a game controller: the screen and four buttons (built in steps)
     distance_screen         Week 2: how far away? The distance sensor and the screen
-    distance_oled           How far? The distance sensor and the screen, on the rails (Week 4's tripwire challenge, Week 6's parts table)
-    pir_oled                Motion: a PIR sensor and the screen (Week 6's parts table)
-    alarm_oled              The intruder alarm: a PIR, a door sensor and the screen (Week 6's parts table)
-    reed_oled               A door sensor (a magnetic contact switch) and the screen (Week 6's parts table)
-    rfid_oled               A swipe-card lock: a card reader and the screen (Week 6's parts table; Week 4 builds it in steps)
-    door_alarm              The alarmed door: a card reader, a PIR, a door sensor and the screen (Week 6; Week 4 in steps)
-    ir_oled                 Remote control hacking: an infrared receiver, an infrared LED and the screen (Week 6; Week 3 in steps)
+    distance_oled           How far? The distance sensor and the screen, on the rails (not on a page now)
+    pir_oled                Motion: a PIR sensor and the screen (not on a page now)
+    alarm_oled              Week 6: the burglar alarm: a PIR, a door sensor and the screen (built in steps)
+    reed_oled               A door sensor (a magnetic contact switch) and the screen (not on a page now)
+    ir_oled                 Week 5: remote control hacking: an infrared receiver, an infrared LED and the screen (built in steps)
 
 Step by step: a big circuit is also drawn as steps (STEPS, below), so students build it a few wires at a time
 instead of facing the finished tangle at once. Each step shows the wires already in faded, and the new ones glowing:
     controller_step1 to 3    Week 2: the buttons, a pin for each, then each one's other side to the − line
-    ir_oled_step1 to 3       Week 3: the power moves to the rails, the receiver, then the infrared LED
-    rfid_oled_step1 to 2     Week 4: the card reader, then its six wires
-    door_alarm_step1 to 2    Week 4: the PIR, then the door sensor
-The handouts show the steps; the finished diagram stays for Week 6's parts table.
+    ir_oled_step1 to 3       Week 5: the power moves to the rails, the receiver, then the infrared LED
+    alarm_oled_step1 to 2    Week 6: the PIR, then the door sensor
+The handouts show the steps, and the finished diagram too.
 
 Why a script: each circuit is a short list of parts and wires (below), so changing a diagram means changing a
 few lines, and git shows exactly what changed. Based on tools/draw_breadboard.py in the first_microbit_breadboard
@@ -230,7 +227,7 @@ SONAR = {"pins": ["f20", "f21", "f22", "f23"], "names": ["VCC", "TRIG", "ECHO", 
 
 STRIP_LEDS = 8
 
-# Python Hackers Week 6, a vault's alarm light: the distance sensor (Week 2, and Week 4's tripwire challenge), plus a short light strip (from Blocks to
+# Not on a page now (it was Python Hackers' Week 6 vault alarm light, until 21 December 2026): the distance sensor, plus a short light strip (from Blocks to
 # Python) on pin 0. The jumper wires in the strip converter's plug push straight into the breadboard (white not used): data into the bottom half, power
 # and GND into the bottom rails. A short wire jumps the middle gap to join pin 0 to the data line, and two long wires
 # at the left-hand end join the bottom rails to the top ones (3V on the top +, 0V on the top −).
@@ -654,75 +651,6 @@ ALARM_OLED = {
     "shaded_note": True,
 }
 
-RFID_OLED = {
-    "screen": ["Card: 123456789"],     # what the screen shows in the picture: what this circuit's program puts on it
-    "title": "A swipe-card lock: a card reader and the screen",
-    "breadboard": True,
-    "breakout": True,
-    "headers_19_20": True,
-    "oled": OLED_PART,
-    "module": {"pins": [f"f{c}" for c in range(3, 11)],
-               "names": ["SDA", "SCK", "MOSI", "MISO", "IRQ", "GND", "RST", "3.3V"], "look": "rfid",
-               "name": "RC522", "label": "card reader (RFID, RC522), standing up, facing out"},
-    "wires": OLED_ON_RAILS + [
-        {"from": "P16", "to": "j3", "colour": "white", "clip": "none"},
-        {"from": "P13", "to": "j4", "colour": "green", "clip": "none"},
-        {"from": "P15", "to": "j5", "colour": "orange", "clip": "none"},
-        {"from": "P14", "to": "j6", "colour": "purple", "clip": "none"},
-        {"from": "j8", "to": "top-9", "colour": "black", "clip": "none"},
-        {"from": "top+11", "to": "j10", "colour": "red", "clip": "none"},
-    ],
-    "notes": OLED_ON_RAILS_NOTES + [
-        ("white", "Pin 16 to j3, the reader's SDA (also called NSS): it picks the reader to talk to."),
-        ("green", "Pin 13 to j4, SCK: the clock that keeps the two in step."),
-        ("orange", "Pin 15 to j5, MOSI: data from the micro:bit to the reader."),
-        ("purple", "Pin 14 to j6, MISO: data from the reader back to the micro:bit."),
-        ("black", "A short wire from j8, the reader's GND, to the top − line."),
-        ("red", "A short wire from the top + line to j10, the reader's 3.3V. 3V is right: never 5V."),
-        (None, "IRQ (j7) and RST (j9) aren't used: nothing goes in those lines."),
-        ("warn", "Read the labels on your reader: if the order's different, follow the labels."),
-    ],
-    "shaded_note": True,
-}
-
-# Week 4, the alarmed door: the swipe-card lock (the card reader wired exactly as in RFID_OLED), plus the PIR and
-# the door sensor in the gap between the reader and the screen. The reader is drawn its real width (about 40 mm, so
-# it reaches column 14): the PIR stands just past it, in f16 to f18, and the door sensor's leads go in row i of
-# the top half (i19 and i23), clear of both boards and the screen.
-DOOR_ALARM = {
-    "width": 1130,     # room on the right for the door sensor (drawn off the breadboard)
-    "screen": ["Welcome, Ada!"],     # what the screen shows in the picture: what this circuit's program puts on it
-    "title": "The alarmed door: a card reader, a PIR, a door sensor and the screen",
-    "breadboard": True,
-    "breakout": True,
-    "headers_19_20": True,
-    "oled": OLED_PART,
-    "modules": [
-        dict(RFID_OLED["module"], label="card reader (RFID, RC522), standing up"),
-        {"pins": ["f16", "f17", "f18"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
-         "label": "PIR, standing up"},
-    ],
-    "reed": {"legs": ["i19", "i23"]},
-    "wires": RFID_OLED["wires"] + [
-        {"from": "top+15", "to": "j16", "colour": "red", "clip": "none"},
-        {"from": "P8", "to": "j17", "colour": "yellow", "clip": "none"},
-        {"from": "j18", "to": "top-19", "colour": "black", "clip": "none"},
-        {"from": "P12", "to": "j19", "colour": "blue", "clip": "none"},
-        {"from": "j23", "to": "top-20", "colour": "black", "clip": "none"},
-    ],
-    "notes": OLED_ON_RAILS_NOTES + [
-        ("white", "The card reader as before: pin 16 to j3 (SDA), 13 to j4 (SCK), 15 to j5 (MOSI), 14 to j6 (MISO)."),
-        ("black", "Its GND: j8 to the top − line. Its 3.3V: the top + line to j10. IRQ (j7) and RST (j9) stay empty."),
-        ("red", "The PIR's pins in f16, f17, f18, just past the card reader: the top + line to j16 (VCC)."),
-        ("yellow", "Pin 8 to j17, the PIR's OUT. A short black wire from j18 (its GND) to the top − line."),
-        ("blue", "Pin 12 to j19. A jumper wire in i19 and one in i23, for the door sensor's two leads."),
-        ("black", "A short wire from j23 to the top − line."),
-        (None, "Each lead's bare end goes in a crocodile clip, its other clip on a jumper's end (either way round)."),
-        ("warn", "Read the labels on your reader's and PIR's pins: if the order's different, follow the labels."),
-    ],
-    "shaded_note": True,
-}
-
 # Week 3, remote control hacking: the screen, an infrared receiver (Vishay TSOP38238, standing up, its dome facing
 # out), and an infrared LED wired like Week 1's single LED, on pin 0 (sending needs an analog pin).
 IR_OLED = {
@@ -800,22 +728,23 @@ IR_STEPS = steps(IR_OLED, [4, 5], [     # the screen's pin 19 and 20 wires stay 
     ("the infrared LED", [6], [IR_OLED["notes"][3], IR_OLED["notes"][4]], []),
 ])
 
-RFID_STEPS = steps(RFID_OLED, [0, 1, 2, 3, 4, 5], [
-    ("the card reader", [], [
-        (None, "The screen and its power stay as they are. Push the card reader's 8 pins into f3 to f10,"),
-        (None, "standing up, facing out over the bottom half."),
-        RFID_OLED["notes"][-1],
-    ], []),
-    ("its six wires", [6, 7, 8, 9, 10, 11], RFID_OLED["notes"][3:10], []),
-])
 
-DOOR_STEPS = steps(DOOR_ALARM, list(range(12)), [
-    ("the PIR", [12, 13, 14], [
-        (None, "The card reader and the screen stay as they are. The PIR's pins go in f16, f17 and f18."),
-    ] + DOOR_ALARM["notes"][5:7], ["reed"]),
-    ("the door sensor", [15, 16], DOOR_ALARM["notes"][7:10], []),
+
+
+ALARM_STEPS = steps(ALARM_OLED, [0, 1, 2, 3, 4, 5], [     # the screen and its power stay from Week 5
+    ("the PIR", [6, 7, 8], [
+        (None, "The screen and its power stay as they are. The PIR's pins go in f3, f4 and f5, standing up, facing out."),
+        ALARM_OLED["notes"][3], ALARM_OLED["notes"][4],
+        ("black", "A short wire from j5, the PIR's GND, to the top − line."),
+        ALARM_OLED["notes"][8],
+    ], ["reed"]),
+    ("the door sensor", [9, 10], [
+        ALARM_OLED["notes"][6],
+        ("black", "A short wire from j13 (the door sensor's other side) to the top − line."),
+        ALARM_OLED["notes"][7],
+    ], []),
 ])
-DOOR_STEPS[1]["reed"] = dict(DOOR_ALARM["reed"], glow=True)     # its jumpers and crocodile leads are new too
+ALARM_STEPS[1]["reed"] = dict(ALARM_OLED["reed"], glow=True)     # its jumpers and crocodile leads are new too
 
 
 DIAGRAMS = {
@@ -840,12 +769,10 @@ DIAGRAMS = {
     "pir_oled": (HACKERS, PIR_OLED),
     "reed_oled": (HACKERS, REED_OLED),
     "alarm_oled": (HACKERS, ALARM_OLED),
-    "rfid_oled": (HACKERS, RFID_OLED),
-    "door_alarm": (HACKERS, DOOR_ALARM),
     "ir_oled": (HACKERS, IR_OLED),
 }
-for _name, _steps in (("controller", CONTROLLER_STEPS), ("ir_oled", IR_STEPS), ("rfid_oled", RFID_STEPS),
-                      ("door_alarm", DOOR_STEPS)):
+for _name, _steps in (("controller", CONTROLLER_STEPS), ("ir_oled", IR_STEPS), 
+                      ("alarm_oled", ALARM_STEPS)):
     for _n, _c in enumerate(_steps, 1):
         DIAGRAMS[f"{_name}_step{_n}"] = (HACKERS, _c)
 

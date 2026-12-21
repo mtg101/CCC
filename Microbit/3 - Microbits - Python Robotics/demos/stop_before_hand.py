@@ -21,12 +21,12 @@ while True:
     stopped = False
     while not button_b.was_pressed():
         cm = robot.distance()
-        if cm is not None and cm < NEAR:      # too close: back off
+        if cm > 0 and cm < NEAR:      # too close: back off
             robot.drive(-SPEED, -SPEED)
             robot.lights(RED, RED)
             display.show(Image.SURPRISED)
             stopped = False
-        elif cm is not None and cm < STOP:    # just right: stop and say hello
+        elif cm > 0 and cm < STOP:    # just right: stop and say hello
             robot.stop()
             robot.lights(GREEN, GREEN)
             display.show(Image.HAPPY)

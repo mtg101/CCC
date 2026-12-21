@@ -21,32 +21,27 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         choose_story     Week 5: the talking adventure: its places, and where A and B go
         story_bag        Week 5: a bag of things for the adventure, a list (Challenge 6)
     micro:bits: Python Hackers, ideas/:
-        echo             Week 2: how the distance sensor measures, with an echo
-        record_replay    Week 3: record a remote's code, then play it back
-        replay_attack    Week 5: the spy copies the key fob's message, and the door opens
-        rolling_code     Week 5: a new message every press, so a copy is no use
-        alice_bob_eve    Week 5: a Caesar-scrambled message: Bob can read it, Eve can't
-        end_to_end       Week 5: what the servers in the middle can see, with and without end-to-end encryption
-        paint            Week 5: the paint trick: agree a secret colour while Eve watches
-        screen_button    Week 3: the remote's button number on the screen, and a face
         circuit_or_code  Week 1: find out whether the bug's in the circuit or the code
         binary_count     Week 1: three LEDs count in binary
+        echo             Week 2: how the distance sensor measures, with an echo
         drivers          Week 2: your program, the driver, the part; and where drivers come from
         screen_dashboard Week 2: the micro:bit's sensors as words and numbers on the screen
         screen_etch      Week 2: the Etch-a-Sketch's line on the screen
         screen_house     Week 2: a house drawn on the screen (a challenge)
         game_of_life     Week 2: a glider in the Game of Life
-        brute_force      Week 4: all 16 safe codes
-        lock_pins        Week 4: inside a lock: the pins and the line
-        audit_log        Week 4: the door's log on the screen
-        log_alarm        Week 4: a burglar, or the cat? The log
-        fool_sensors     Week 4: what each sensor sees, and how it's fooled
-        phishing         Week 5: the signs of a phishing message
-        red_blue         Week 6: red team, blue team
-        vuln_report      Week 6: a vulnerability report
-        defence_in_depth Week 6: layers: door, safe, alarm
-    micro:bits: Python Robotics, ideas/:
-        sense_think_act  the course sketch's big idea: every robot senses, thinks and acts, over and over
+        sense_think_act  Week 3: every robot senses, thinks and acts, over and over
+        tank_steer       Week 3: two wheels, two speeds: straight, a curve, a spin
+        line_follow      Week 4: two line sensors and three ifs
+        screen_button    Week 5: the remote's button number on the screen, and a face
+        record_replay    Week 5: record a remote's code, then play it back
+        replay_attack    Week 5: the spy copies the robot's radio message, and the robot obeys
+        rolling_code     Week 5: a new message every time, so a copy is no use
+        brute_force      Week 6: all 16 safe codes
+        fool_sensors     Week 6: what each sensor sees, and how it's fooled
+        alice_bob_eve    Week 6: a Caesar-scrambled message: Bob can read it, Eve can't
+        end_to_end       Week 6: what the servers in the middle can see, with and without end-to-end encryption
+        paint            Week 6: the paint trick: agree a secret colour while Eve watches
+        phishing         Week 6: the signs of a phishing message
 """
 import shutil
 import subprocess
@@ -59,7 +54,6 @@ from xml.sax.saxutils import escape
 MICROBIT_DIR = Path(__file__).resolve().parent.parent
 BLOCKS = "1 - Microbits - Blocks to Python"
 HACKERS = "2 - Microbits - Python Hackers"
-ROBOTICS = "3 - Microbits - Python Robotics"
 WIDTH = 1000
 
 STYLE = """
@@ -190,6 +184,36 @@ class Pic:
         if name:
             self.text(x, y + r + 24, name)
 
+    def robot(self, x, y, angle=0, name=None, sub=None, left=None, right=None, under=None, lights=None):
+        """The club's robot from above, centred on (x, y), its front pointing up (angle turns it, in degrees).
+        left, right: each wheel's arrow, a number from -100 (backwards) to 100 (forwards), or None for no arrow.
+        under: (left, right) True where a line sensor sees black, drawn as dots at the front underneath.
+        lights: (left, right) headlight colours."""
+        g = []
+        g.append(f'<rect x="{x - 46}" y="{y - 62}" width="92" height="124" rx="18" fill="#2b8a3e" stroke="#1b5e20" stroke-width="2"/>')
+        for dx in (-58, 46):     # the wheels, at the back half
+            g.append(f'<rect x="{x + dx}" y="{y - 6}" width="12" height="48" rx="4" fill="#222"/>')
+        g.append(f'<rect x="{x - 28}" y="{y - 40}" width="56" height="44" rx="5" fill="#1f1f1f"/>')     # the micro:bit
+        g.append(f'<rect x="{x - 28}" y="{y - 4}" width="56" height="8" rx="2" fill="#c9a227"/>')
+        for dx in (-16, 16):     # the ultrasonic sensor's two "eyes", at the front
+            g.append(f'<circle cx="{x + dx}" cy="{y - 70}" r="11" fill="#ccc" stroke="#555" stroke-width="2"/>')
+        if lights:
+            for dx, c in zip((-38, 38), lights):
+                g.append(f'<circle cx="{x + dx}" cy="{y - 54}" r="12" fill="{c}" opacity="0.35"/><circle cx="{x + dx}" cy="{y - 54}" r="6" fill="{c}"/>')
+        if under:
+            for dx, black in zip((-10, 10), under):
+                g.append(f'<circle cx="{x + dx}" cy="{y - 50}" r="6" fill="{"#ffd43b" if black else "#fff"}" stroke="#b08900" stroke-width="2"/>')
+        for dx, speed in ((-52, left), (52, right)):
+            if speed:
+                import math
+                n = abs(speed) * 0.7
+                y0, y1 = (y + 40, y + 40 - n) if speed > 0 else (y - 10, y - 10 + n)
+                g.append(f'<path d="M{x + dx},{y0} L{x + dx},{y1}" stroke="{ORANGE}" stroke-width="6" stroke-linecap="round"/>')
+                tip = y1 - 10 if speed > 0 else y1 + 10
+                g.append(f'<polygon points="{x + dx},{tip} {x + dx - 10},{y1} {x + dx + 10},{y1}" fill="{ORANGE}"/>')
+        self.add(f'<g transform="rotate({angle} {x} {y})">' + "".join(g) + "</g>")
+        self._names(x, y + 110, name, sub)
+
     def _names(self, x, y, name, sub):
         if name:
             self.text(x, y, name, "name")
@@ -286,34 +310,33 @@ def record_replay():
 
 
 def replay_attack():
-    p = Pic("A replay attack: Eve copies the key fob", 560)
-    p.microbit(150, 110, "key fob", "presses A")
-    p.door(820, 100, "the door", "opens for 3 seconds")
-    p.arrow(215, 150, 770, 150, BLUE, wave=True)
-    p.bubble(495, 125, "open swordfish", BLUE)
-    p.person(495, 200, "Eve, the spy", PURPLE, "hears it, and copies it")
-    p.arrow(495, 160, 495, 195, PURPLE, dash="4 6", width=3)
-    p.arrow(550, 270, 772, 205, PURPLE, wave=True)
-    p.bubble(640, 300, "open swordfish", PURPLE)
-    p.text(820, 300, "OPEN!", "big no")
-    p.notes(440, ["The secret word doesn't help: Eve doesn't need to understand the message, only copy it.",
+    p = Pic("Hijack the robot: a replay attack", 560)
+    p.microbit(140, 110, "the robot's remote", "tilted forwards")
+    p.robot(840, 200, name="the robot", sub="drives off again", left=60, right=60)
+    p.arrow(205, 150, 760, 150, BLUE, wave=True)
+    p.bubble(480, 125, "F", BLUE)
+    p.person(480, 200, "Eve, the spy", PURPLE, "hears it, and copies it")
+    p.arrow(480, 160, 480, 195, PURPLE, dash="4 6", width=3)
+    p.arrow(535, 270, 765, 230, PURPLE, wave=True)
+    p.bubble(640, 300, "F", PURPLE)
+    p.notes(440, ["The robot can't tell who sent \"F\": it does what any message says. Eve doesn't need a remote of her own.",
                   "Real car keys and garage doors had exactly this problem."])
     return p
 
 
 def rolling_code():
-    p = Pic("A rolling code: every press sends a new message", 520)
-    p.microbit(130, 110, "key fob", "counts its presses")
-    p.door(840, 100, "the door", "remembers the last one")
-    for i, (t, y) in enumerate((("open1", 120), ("open2", 160), ("open3", 200))):
-        p.arrow(195, y, 790, y, BLUE, width=3)
+    p = Pic("A rolling code: every message is new, so a copy is no use", 540)
+    p.microbit(130, 110, "the remote", "counts its messages")
+    p.robot(850, 190, name="the robot", sub="remembers the last one")
+    for i, (t, y) in enumerate((("F1", 120), ("F2", 160), ("F3", 200))):
+        p.arrow(195, y, 780, y, BLUE, width=3)
         p.bubble(330 + i * 140, y - 6, t, BLUE)
-    p.person(480, 270, "Eve", PURPLE, "replays open2")
-    p.arrow(530, 330, 790, 330, PURPLE, wave=True)
-    p.bubble(660, 305, "open2", PURPLE)
-    p.text(840, 325, "Used already:", "sub")
-    p.text(840, 350, "Stays shut!", "big ok")
-    p.notes(450, ["The door only opens for a number bigger than the last one it saw, so a copy is no use."])
+    p.person(480, 270, "Eve", PURPLE, "replays F2")
+    p.arrow(530, 330, 780, 330, PURPLE, wave=True)
+    p.bubble(660, 305, "F2", PURPLE)
+    p.text(850, 372, "F2? Used already:", "sub")
+    p.text(850, 400, "Stays put!", "big ok")
+    p.notes(470, ["The robot only obeys a number bigger than the last one it heard. Car keys work like this."])
     return p
 
 
@@ -623,9 +646,9 @@ def story_bag():
 
 def sense_think_act():
     p = Pic("Every robot: sense, think, act, over and over", 440)
-    steps = [("Sense", "what's around me?", "laser, lines, camera", "a wall, 8 cm ahead", BLUE, "#e7f5ff", "#74c0fc"),
+    steps = [("Sense", "what's around me?", "distance, lines, light", "a wall, 8 cm ahead", BLUE, "#e7f5ff", "#74c0fc"),
              ("Think", "what should I do?", "the code: if, modes", "closer than 10 cm?", PURPLE, "#f3f0ff", "#b197fc"),
-             ("Act", "do it", "wheels, gripper, lights", "turn left", GREEN, "#ebfbee", "#8ce99a")]
+             ("Act", "do it", "wheels, lights, sound", "back off", GREEN, "#ebfbee", "#8ce99a")]
     for i, (big, a, b, eg, colour, fill, edge) in enumerate(steps):
         x = 180 + i * 320
         p.add(f'<rect x="{x - 120}" y="80" width="240" height="150" rx="16" fill="{fill}" stroke="{edge}" stroke-width="2"/>')
@@ -639,8 +662,38 @@ def sense_think_act():
     p.add('<path d="M820,300 C820,350 820,350 760,350 L240,350 C180,350 180,350 180,300" fill="none" stroke="#333" '
           'stroke-width="4" stroke-dasharray="10 8"/>')
     p.add('<polygon points="180,288 170,306 190,306" fill="#333"/>')
-    p.text(500, 340, "...then sense again, many times a second", "sub", font_size="16px")
-    p.notes(400, ["A robot vacuum, a self-driving car and a Mars rover all do this. Each week adds a new way to sense or act."])
+    p.text(500, 340, "...then sense again, many times a second: that's your while True loop", "sub", font_size="16px")
+    p.notes(400, ["A robot vacuum, a self-driving car and a Mars rover all do this. So does your robot pet."])
+    return p
+
+
+def tank_steer():
+    p = Pic("Your robot steers like a tank: two wheels, two speeds", 520)
+    cases = [(180, 0, 60, 60, "drive(60, 60)", "straight on"),
+             (500, -20, 20, 70, "drive(20, 70)", "curves left"),
+             (820, -45, -50, 50, "drive(-50, 50)", "spins left, on the spot")]
+    for x, angle, l, r, code, says in cases:
+        p.robot(x, 210, angle=angle, left=l, right=r)
+        p.text(x, 350, code, "msg")
+        p.text(x, 378, says, "name")
+    p.notes(440, ["No steering wheel: the wheels' speeds do the steering. The faster wheel goes round the outside.",
+                  "Each speed is -100 (full backwards) to 100 (full forwards): drive(left, right)."])
+    return p
+
+
+def line_follow():
+    p = Pic("Following a line: two eyes underneath, and three ifs", 560)
+    cases = [(180, 0, (True, True), 50, 50, "both see black", "straight on"),
+             (500, -40, (True, False), -30, 50, "only the left one", "turn left"),
+             (820, 40, (False, True), 50, -30, "only the right one", "turn right")]
+    for x, shift, under, l, r, sees, does in cases:
+        # The black tape road, passing under the robot's front (shifted to the side it's drifted to).
+        p.add(f'<rect x="{x + shift * 0.5 - 14}" y="70" width="28" height="300" fill="#222"/>')
+        p.robot(x + 0, 230, under=under, left=l, right=r)
+        p.text(x, 400, sees, "name")
+        p.text(x, 426, does, "sub", font_size="16px")
+    p.notes(480, ["The yellow dots are the line sensors: each only knows \"black\" or \"not black\".",
+                  "Check them many times a second, and the wobbles add up to following the road."])
     return p
 
 # ---- Python Hackers: pictures for the tutorial pages ----
@@ -709,7 +762,7 @@ def drivers():
     p.text(500, 340, "Where drivers come from", "name", font_size="20px")
     ways = [(180, "Built into MicroPython", ["import neopixel (light strips),", "music, radio, speech"], BLUE, "#e7f5ff"),
             (500, "A MakeCode extension", ["you add it: the light strip", "in Blocks to Python, Week 2"], ORANGE, "#fff4e6"),
-            (820, "A file in your project", ["oled, ir and cards (the starter),", "or one you write yourself"], GREEN, "#ebfbee")]
+            (820, "A file in your project", ["oled, ir and robot (the starter),", "or one you write yourself"], GREEN, "#ebfbee")]
     for x, big, lines, colour, fill in ways:
         p.add(f'<rect x="{x - 150}" y="365" width="300" height="120" rx="14" fill="{fill}" stroke="{colour}" stroke-width="2"/>')
         p.text(x, 400, big, "name", fill=colour)
@@ -806,60 +859,11 @@ def brute_force():
     return p
 
 
-def lock_pins():
-    p = Pic("Inside a lock, with the right key in: every gap on the line", 500)
-    lengths = (40, 20, 55, 30, 45)                   # each bottom pin's length: the key's cut under it matches
-    xs = [220 + i * 140 for i in range(5)]
-    p.add('<rect x="120" y="90" width="760" height="280" rx="20" fill="#dee2e6" stroke="#868e96" stroke-width="3"/>')
-    p.add('<rect x="120" y="230" width="760" height="140" rx="20" fill="#ffe8a3" stroke="#d4a017" stroke-width="3"/>')
-    for x, n in zip(xs, lengths):                    # the holes the pins slide in
-        p.add(f'<rect x="{x - 17}" y="96" width="34" height="{136 + n}" fill="#f8f9fa"/>')
-    # The key: its bow outside the lock, its blade in the middle, a cut under every pin at just the right height.
-    pts = [(108, 348), (108, 290)]
-    for x, n in zip(xs, lengths):
-        pts += [(x - 22, 232 + n), (x + 22, 232 + n)]
-    pts += [(845, 300), (868, 348)]
-    p.add('<polygon points="' + " ".join(f"{x},{y}" for x, y in pts) + '" fill="#adb5bd" stroke="#495057" stroke-width="2"/>')
-    p.add('<circle cx="66" cy="319" r="42" fill="#adb5bd" stroke="#495057" stroke-width="2"/>')
-    p.add('<circle cx="56" cy="319" r="11" fill="#fff" stroke="#495057" stroke-width="2"/>')
-    p.text(66, 388, "the key", "name")
-    p.add('<line x1="120" y1="230" x2="880" y2="230" stroke="#e03131" stroke-width="3" stroke-dasharray="10 6"/>')
-    p.text(900, 236, "the line", "name", fill=RED, text_anchor="start")
-    p.text(500, 392, "the middle (the part that turns), with the key in it", "sub", font_size="16px")
-    for i, (x, n) in enumerate(zip(xs, lengths)):
-        top = 150 + (i % 2) * 12
-        # The spring, squashed between the top of the hole and the top pin.
-        zig = " ".join(f"l{8 if k % 2 == 0 else -8},{(top - 98) / 8:.1f}" for k in range(8))
-        p.add(f'<path d="M{x - 4},98 {zig}" fill="none" stroke="#555" stroke-width="2"/>')
-        p.add(f'<rect x="{x - 14}" y="{top}" width="28" height="{230 - top}" rx="4" fill="#4dabf7"/>')
-        p.add(f'<rect x="{x - 14}" y="232" width="28" height="{n}" rx="4" fill="#f59f00"/>')
-    p.text(900, 118, "springs", "sub", font_size="14px", text_anchor="start")
-    p.text(900, 136, "push down", "sub", font_size="14px", text_anchor="start")
-    p.notes(430, ["The right key lifts every pair so the gap sits exactly on the red line: then the middle turns.",
-                  "A picker lifts one pin at a time, and each one clicks when it reaches the line."])
-    return p
-
-
-def audit_log():
-    p = Pic("An audit trail: every swipe, allowed or not, with the time", 360)
-    screen(p, 500, 80, ["Last 3:", "0:12 IN Ada", "0:40 DENIED 98765", "1:15 IN Ada"], w=380, h=140)
-    p.notes(330, ["Touch the logo to see the last three. Show serial shows the whole log, as it happens."])
-    return p
-
-
-def log_alarm():
-    # A real alarm's log, with clock times (ours counts minutes and seconds since it was switched on).
-    p = Pic("Was it a burglar, or the cat? Ask a real alarm's log", 360)
-    screen(p, 500, 80, ["A real alarm's log:", "23:58 ARMED by Ada", "2:14 ALARM: movement", "7:30 OFF by Ada"], w=420, h=140)
-    p.notes(330, ["A real alarm knows the time of day. Movement, not the door, at 2:14 in the morning. What happened?"])
-    return p
-
-
 def fool_sensors():
     p = Pic("Every sensor sees just one thing. Fool that, and it never knows", 470)
     cols = [("PIR", "sees warmth that moves", "move very slowly,\nor hide behind card"),
             ("Door sensor", "feels a magnet", "hold a second magnet\nagainst it"),
-            ("Card reader", "reads a number", "a copied card with\nthe same number")]
+            ("Secret code", "knows the presses", "watch over a shoulder\nas someone types it")]
     for i, (name, sees, trick) in enumerate(cols):
         x = 180 + i * 320
         p.add(f'<rect x="{x - 140}" y="80" width="280" height="110" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>')
@@ -895,52 +899,6 @@ def phishing():
     return p
 
 
-def red_blue():
-    p = Pic("Red team, blue team: build it, break it, fix it", 470)
-    p.person(150, 110, "blue team", BLUE, "builds the vault")
-    p.add('<rect x="410" y="110" width="180" height="140" rx="12" fill="#495057"/>')
-    p.add('<circle cx="500" cy="180" r="38" fill="#868e96" stroke="#dee2e6" stroke-width="4"/>')
-    p.add('<rect x="496" y="146" width="8" height="34" fill="#dee2e6"/>')
-    p.text(500, 280, "the vault", "name")
-    p.text(500, 302, "guards a secret word")
-    p.person(850, 110, "red team", RED, "tries to break in")
-    p.arrow(215, 170, 400, 170, BLUE, width=4)
-    p.arrow(785, 170, 600, 170, RED, width=4)
-    p.add('<path d="M850,300 C850,400 150,400 150,300" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 6"/>')
-    p.add('<polygon points="150,288 140,306 160,306" fill="#333"/>')
-    p.bubble(500, 388, "a report for every hole found", "#333")
-    p.notes(440, ["Then the blue team fixes the worst hole, and tests the fix. Or be a locksmith, and attack your own."])
-    return p
-
-
-def vuln_report():
-    p = Pic("A vulnerability report: one for every hole", 470)
-    rows = [("Vault", "Ada and Sam's safe"), ("What's wrong", "The safe has no lockout"),
-            ("How we did it", "We tried all 16 codes: 3 minutes"), ("How bad", "High: anyone could do it"),
-            ("How to fix it", "Lock it for 30 s after 3 wrong codes")]
-    for i, (k, v) in enumerate(rows):
-        y = 90 + i * 56
-        p.add(f'<rect x="150" y="{y}" width="200" height="56" fill="#e7f5ff" stroke="#adb5bd"/>')
-        p.add(f'<rect x="350" y="{y}" width="500" height="56" fill="#fff" stroke="#adb5bd"/>')
-        p.text(250, y + 34, k, "name")
-        p.text(370, y + 34, v, "sub", font_size="17px", fill="#222", text_anchor="start")
-    p.text(500, 410, "on the board: CCC-2026-001", "msg", font_size="20px", fill=RED)
-    p.notes(450, ["Exact enough that the owners can do it too, and fix it. Real ones get a CVE number on a public list."])
-    return p
-
-
-def defence_in_depth():
-    p = Pic("Defence in depth: if one layer's beaten, the next still stands", 430)
-    layers = [(380, 300, "#e7f5ff", "#74c0fc", "the door: a card"), (290, 210, "#f3f0ff", "#b197fc", "the safe: a code"),
-              (200, 120, "#fff4e6", "#ffa94d", "the alarm: a PIR")]
-    for w, h, fill, edge, label in layers:
-        p.add(f'<rect x="{500 - w}" y="{220 - h / 2}" width="{w * 2}" height="{h}" rx="20" fill="{fill}" stroke="{edge}" stroke-width="3"/>')
-        p.text(500, 220 - h / 2 + 28, label, "name")
-    p.text(500, 236, "the secret", "big")
-    p.notes(400, ["Real banks have all three. A burglar who gets past one still has to beat the next, and the log sees them all."])
-    return p
-
-
 PICTURES = {
     "radio_groups": (BLOCKS, radio_groups),
     "pressure_pad": (BLOCKS, pressure_pad),
@@ -970,15 +928,11 @@ PICTURES = {
     "screen_house": (HACKERS, screen_house),
     "game_of_life": (HACKERS, game_of_life),
     "brute_force": (HACKERS, brute_force),
-    "lock_pins": (HACKERS, lock_pins),
-    "audit_log": (HACKERS, audit_log),
-    "log_alarm": (HACKERS, log_alarm),
     "fool_sensors": (HACKERS, fool_sensors),
     "phishing": (HACKERS, phishing),
-    "red_blue": (HACKERS, red_blue),
-    "vuln_report": (HACKERS, vuln_report),
-    "defence_in_depth": (HACKERS, defence_in_depth),
-    "sense_think_act": (ROBOTICS, sense_think_act),
+    "sense_think_act": (HACKERS, sense_think_act),
+    "tank_steer": (HACKERS, tank_steer),
+    "line_follow": (HACKERS, line_follow),
 }
 
 

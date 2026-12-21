@@ -5,7 +5,7 @@ Demo programs for [Kuro's robot](../keyestudio_robot.md), the Keyestudio Smart R
 
 | File | What it does |
 |---|---|
-| [robot.py](robot.py) | **The driver**, needed by every demo but the remote: `drive`, `stop`, `lights`, `on_line`, `distance`, `light` (how to use them is at its top). Our own, GPL, written from Keyestudio's guide |
+| [robot.py](../../2%20-%20Microbits%20-%20Python%20Hackers/drivers/robot.py) | **The driver**, needed by every demo but the remote: `drive`, `stop`, `lights`, `on_line`, `distance`, `light` (how to use them is at its top). Our own, GPL, written from Keyestudio's guide. It lives with Python Hackers' drivers (its robot weeks use it), and is in their [starter project](../../2%20-%20Microbits%20-%20Python%20Hackers/drivers/hackers.hex) |
 | [check_robot.py](check_robot.py) | **Run this first:** with the wheels in the air, checks each wheel turns the right way and each headlight shows the right colour, then shows the line sensors and distance live (A for each step) |
 | [line_follower.py](line_follower.py) | Follows a black tape road; the headlights show which way it's turning, and it stops if it loses the line |
 | [stop_before_hand.py](stop_before_hand.py) | A robot pet: creeps forward, stops and beeps hello at your hand, backs off if you come too close, follows as you back away |
@@ -32,7 +32,7 @@ All with the robot straight out of the box (the tape program, guard dog and robo
 
 ## Putting a demo on the robot
 1. Open [python.microbit.org](https://python.microbit.org/), then **Open...** and choose the demo's `.py` file (it becomes the program).
-2. **Open...** again and choose **robot.py**: the editor adds it to the project as a module, next to the program (it says so). Not needed for remote.py.
+2. **Open...** again and choose **robot.py** ([download it](../../2%20-%20Microbits%20-%20Python%20Hackers/drivers/robot.py) from Python Hackers' drivers): the editor adds it to the project as a module, next to the program (it says so). Not needed for remote.py.
 3. **Switch the robot off** (or it drives off with the USB lead in), plug the micro:bit in, and **Send to micro:bit**.
 4. Unplug the USB lead, robot on the floor, switch on. An arrow on the screen means it's waiting: **A** to go, **B** to stop.
 
@@ -41,6 +41,6 @@ For the radio remote, send remote.py to a second micro:bit (with a battery pack)
 ## Good to know
 - **Every demo waits for A**, so switching on never sets it off.
 - The music plays on the micro:bit's speaker, and also on pin 0, which the robot uses for its right light sensor. Harmless, as no demo uses the light sensors.
-- The ultrasonic sensor sees in a narrow beam, from about 4 cm. Soft things (a jumper, a cushion) can give no echo at all, and `distance()` gives `None`: the pet treats that as "nothing there".
+- The ultrasonic sensor sees in a narrow beam, from about 4 cm. Soft things (a jumper, a cushion) can give no echo at all, and `distance()` gives `0`: the pet treats that as "nothing there".
 - **Keyestudio's own Python** uses their driver, `keyes_MiniCar.py`, in the Mu editor (see [the guide](../keyestudio_robot.md#and-in-python)). Ours does the same things with friendlier numbers: speeds -100 to 100, colours 255 for brightest.
 - **The infrared remote** isn't in these demos: Keyestudio's Python can't read it, but Python Hackers' [ir.py](../../2%20-%20Microbits%20-%20Python%20Hackers/drivers/ir.py) reads the same kind of remote, with its receiver pin changed to 16 (the robot's). One to try.

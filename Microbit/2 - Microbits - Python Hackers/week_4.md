@@ -1,101 +1,68 @@
 # micro:bits: Python Hackers
-## Week 4: Alarms, Locks and Safes
+## Week 4: Robots: Follow the Road
 Week 4 of 6. The micro:bit Python editor (where we write the code): https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-4](https://mtg101.github.io/CCC/mb-hack-4)** ([TV version](https://mtg101.github.io/CCC/mb-hack-4/tv))
 
 How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
 
-**Asking for help?** Say what you're trying to do and what happens instead, like "my card turns the alarm on, but taking the magnet away doesn't set it off", not just "it's broken".
+**Asking for help?** Say what you're trying to do and what happens instead, like "it follows the straight bit, but drives off at the bend", not just "it's broken".
 
-Last week you hacked remote controls. Now you're **white-hat hackers** for real: the people who find out how buildings, money and computers get broken into, so they can be kept safe, and who try to break in themselves (with permission!) to find the holes first. Today: crack a safe, see how a real lock is picked, then build a door with a card reader and a burglar alarm that logs everything, and find out how to fool it.
+Warehouse robots follow lines on the floor, and self-driving cars keep to their lane. Your robot has two **line sensors** underneath, at the front: each shines invisible infrared light at the floor and sees how much bounces back. White paper bounces lots back; black tape hardly any. Today you and the pair you share a robot with draw a road map, and your robot learns to drive it by itself.
 
-**The one rule of lock picking, and of hacking:** only ever pick a lock you own, or one the owner has said you can. Computers are the same: only ever try to break into your own, or one you've been asked to test. Breaking into anyone else's is a crime, even "just to see".
+**The same two pairs share each robot as last week,** and the same robot rules: on the floor, switched off to swap micro:bits, short turns, fingers away from the wheels. Your two pairs share one map, too.
 
-**Coming up, at the end:** this week's big project, a door that only opens for the right card, keeps a log of everyone who swipes, and has a burglar alarm. Then you try to fool it. First, a warm up, to get you there, and a real lock picked on the big TV.
+**Coming up, at the end:** this week's big project, a self-driving car that follows your road, stops when something's in the way, and indicates at the bends. First, a road, and a warm up, to get you there.
 
-### Start here: a safe
-![The safe in the simulator: A, B, B, A pressed, each letter shown in turn, then a tick: it's open.](images/week_4/safe.gif)
+### Start here: a road, and what the robot sees
 
-No wiring: the micro:bit's own buttons are the keypad. Each of you makes one, on your pair's two micro:bits (the one in the breakout, and the spare). The secret code is four presses of **A** and **B**:
+**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit and its USB cable, a piece of [lining paper](BOM.md#8-the-maps) about a metre long, and [black tape](BOM.md#8-the-maps). Each part links to where to buy one, to build it at home.
+
+1. **The road (both pairs together):** tape your paper to the floor at the corners with masking tape. Make a loop of black tape on it: an oval, or a rounded shape with gentle bends (no sharp corners yet). Press the tape down flat.
+2. **Code:** open [the starter](drivers/hackers.hex), then:
 
 ```python
 from microbit import *
-import music
-
-secret = "ABBA"
-typed = ""
-
-def press(letter):
-    global typed
-    typed = typed + letter
-    display.show(letter)
-    sleep(300)
-    display.clear()
-    if len(typed) == len(secret):
-        if typed == secret:
-            display.show(Image.YES)
-            music.pitch(1047, 500, pin=None)
-        else:
-            display.show(Image.NO)
-            music.pitch(131, 500, pin=None)
-        typed = ""
-        sleep(1000)
-        display.clear()
+import robot
 
 while True:
-    if button_a.was_pressed():
-        press("A")
-    if button_b.was_pressed():
-        press("B")
+    left, right = robot.on_line()
+    display.clear()
+    if left:
+        display.set_pixel(0, 2, 9)
+    if right:
+        display.set_pixel(4, 2, 9)
+    sleep(50)
 ```
 
-[Send it](#send-it-to-your-microbit), and type **A, B, B, A**: a tick! Type anything else: a cross.
+3. [Send it](week_3.md#send-it-to-the-robot), put the micro:bit in the robot, and switch on. **Don't let it drive:** this program doesn't move the wheels. Hold the robot over the road and slide it slowly across the tape. A light on the left of the screen means the left sensor sees black; on the right, the right one.
 
-- `typed` collects the presses. When it's as long as the secret, the safe checks it, then empties `typed` for the next try.
-- `len()` is how long a string is: `len("ABBA")` is 4.
-- `global typed` lets `press()` change the `typed` up at the top: without it, Python would make a new `typed` just inside the function, and forget it each time.
-- `button_a.was_pressed()` is true once for each press, even if it happened while the micro:bit was busy showing a letter.
+- `robot.on_line()` gives back **two** answers at once, left and right, each True (black) or False. `left, right = ...` puts one in each.
+- **Doesn't see the tape?** Hold it closer to the paper, and try out of the sunlight. Each sensor has a tiny adjusting screw: ask an assistant.
+- **Try a marker line too:** draw a thick line with a black marker. Does the robot see it? Some black inks are invisible to infrared!
 
 ### Today
 Each one opens in a new tab. Go in order: each one builds on the last.
 
 **Warm up:**
-1. **[Crack your partner's safe](tutorials/w4_crack_the_safe.md):** your pair has two micro:bits, so each of you makes a safe, then you swap, and count your tries. Brute force, and how long a password needs to be.
-   - **Talk about:** your safe has 16 codes; a phone PIN has 10,000. Why does three random words beat `P4ssw0rd`?
-2. **[What's my card's number?](tutorials/w4_card_number.md)** Wire up a card reader, and read your card and key fob.
-   - **Talk about:** a card only says its number, the same every time. Where else do you tap a card? What would a crook need to copy one?
+1. **[Follow the road](tutorials/w4_follow_the_road.md):** three `if`s, and the robot drives your road by itself.
+   - **Talk about:** going slowly works better. Why? (Think about how often it checks the sensors.)
 
-**Watch, all together: a real lock picked**
+![Following a line: when both sensors see black, it goes straight on; when only the left one does, it turns left; when only the right one does, it turns right.](ideas/line_follow.png)
 
-3. **[How a real lock is picked](tutorials/w4_lock_picking.md):** when the teacher calls everyone, stop where you are (hands off the breadboard) and watch the big TV: a camera shows a see-through lock, close up, while your teacher picks it. Read along on the page.
-   - **Talk about:** the lock gives its secret away one pin at a time. Why is that much easier to crack than guessing the whole key? And which of your safes did the same?
+**This week's big project: a self-driving car**
 
-**This week's big project: a door with an alarm**
+Your robot drives your road by itself, stops when something's in the way and goes again when it's gone, and indicates at the bends.
 
-A door that only opens for the cards on its list, and keeps a log of every swipe, allowed or not. Then add a burglar alarm with two sensors, test it, and try to fool it.
-
-![Wiring diagram of the alarmed door, the big project's whole circuit: the card reader standing up in f3 to f10, the PIR in f16 to f18 on pin 8, the door sensor on pin 12 (its leads on crocodile clips, onto jumper wires in row i), and the screen on pins 19 and 20, all powered from the top plus and minus lines.](diagrams/door_alarm.png)
-
-4. **[A door with an audit trail](tutorials/w4_audit_trail.md):** only the cards on the list get in, and a log of every swipe.
-   - **Talk about:** your log keeps the cards that **didn't** get in, too. Why?
-5. **[Add a burglar alarm, and test it](tutorials/w4_burglar_alarm.md):** a motion sensor and a door sensor, step by step, then a test table, then one of you is the burglar.
-   - **Talk about: [why keep a log?](tutorials/w4_why_keep_a_log.md)** A burglar or the cat, a fire register, a lost card, wiping the evidence, and who should be allowed to read it.
-6. **[Fool the sensors](tutorials/w4_fool_the_sensors.md):** try the tricks on your own alarm. Then how real doors get opened from the outside: a badly placed **REX** sensor (**R**equest to **EX**it: a motion sensor like your PIR, above the inside of a door, that unlocks it when someone walks up to leave), or just asking.
-   - **Talk about:** every sensor sees just one thing. Why do real alarms use two different ones? [Where should a REX sensor go](tutorials/w4_fool_the_sensors.md#the-door-that-opens-itself-a-rex-sensor), so a balloon through the gap can't open the door?
-   - **Talk about:** [why fool a sensor at all, when you can ask](tutorials/w4_fool_the_sensors.md#or-just-ask-social-engineering)? Someone at the door says they've forgotten their card: what do you do? And a stranger at the school gate who says "your mum sent me"?
+2. **[A self-driving car](tutorials/w4_self_driving.md):** line following and the distance sensor, together in one loop.
+   - **Talk about:** a self-driving car hits something. Whose fault is it: the programmer's, the company's, the person in the seat? What would you want it to do if it can't stop in time?
 
 ### More
-- **[Change it, and challenges: better locks, better alarms](tutorials/w4_challenges.md):** lock them out, a leaky safe, time to leave, two-factor, a tripwire, a robot burglar, and more.
+- **[Change it, and challenges: more roads](tutorials/w4_challenges.md):** a race against the clock, a convoy of two robots, a room it can't escape, a program written in tape, and more.
 
-### Send it to your micro:bit
-Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts: it prints what would be on the screen instead. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.
-- **The first time** (and whenever you swap laptop or micro:bit), follow the steps and pick your micro:bit from the list (like [connecting in MakeCode](../connecting.md)). It's slow the first time, because it puts MicroPython onto your micro:bit.
-- **After that,** it goes straight on, and your circuit comes to life. Changed your code? Send it again.
-- **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
 ### Before you go
-- Unplug the USB cable, then put every part back in the kit box (count the cards and fobs, the door sensor's magnet and its 2 crocodile leads!), so it's all there next week. Keep your paper with the card numbers in the box too.
-- **Show your family** at pickup: let them try to crack your safe, and tell them what a log is for.
+- Robot switched off, your micro:bit out of it, and both back where an assistant says. Peel the tape off the paper and roll the paper up (or leave your map where an assistant says, for next time).
+- **Show your family** at pickup: tell them how a robot follows a line with just two eyes that only know black and white.
 - **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 
 ---

@@ -92,9 +92,9 @@ while True:
 
 - **`import distance`** finds your file by its name, and **`distance.read()`** is the file's name, a dot, then the function: just like `oled.show()`. **"No module named distance"?** Check the file's called exactly `distance`, under **Project**.
 - **Where drivers come from** (the picture): some are built into MicroPython, like `neopixel` for the light strip in Blocks to Python. In MakeCode, a driver is an **extension** you add. Ours, and yours, are files in the project. However it arrives, your program just imports it and calls its functions.
-- **Read ours:** the editor locks the starter's drivers, so nobody breaks one by accident (it calls them "third-party modules"). Read them here instead: [oled.py](../drivers/oled.py), [ir.py](../drivers/ir.py) and [cards.py](../drivers/cards.py), each under 200 lines. Whoever writes a driver reads the part's **datasheet**, its maker's instructions, to find out what it expects.
+- **Read ours:** the editor locks the starter's drivers, so nobody breaks one by accident (it calls them "third-party modules"). Read them here instead: [oled.py](../drivers/oled.py), [robot.py](../drivers/robot.py) and [ir.py](../drivers/ir.py), each under 200 lines. Whoever writes a driver reads the part's **datasheet**, its maker's instructions, to find out what it expects.
 
-When it works, **take the distance sensor and its wires out** (keep the screen in): the controller needs those holes. Put the sensor back in the box carefully: it's back in Week 4 as a burglar's tripwire.
+When it works, **take the distance sensor and its wires out** (keep the screen in): the controller needs those holes. Put the sensor back in the box carefully. Next week you'll meet another one: on the front of a robot, its eyes.
 
 ---
 

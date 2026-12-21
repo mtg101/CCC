@@ -8,7 +8,7 @@ All through this course you've seen how hackers break into things: copy a remote
 
 ### Three rules that beat almost every scam
 1. **Stop.** Scams always hurry you: "in the next 10 minutes", "before it's too late", "don't tell anyone". Real people and real companies let you take your time.
-2. **Check another way.** Don't use the link, the number or the person in the message. Open the app yourself, type the website yourself, or ring the person on the number you **already** have. A name, a picture, a phone number or even a voice can all be copied, like your copy of the remote in [Week 3](tutorials/w3_record_replay.md#why-is-this-hacking).
+2. **Check another way.** Don't use the link, the number or the person in the message. Open the app yourself, type the website yourself, or ring the person on the number you **already** have. A name, a picture, a phone number or even a voice can all be copied, like your copy of the remote in [Week 5](tutorials/w5_record_replay.md#why-is-this-hacking).
 3. **Tell a grown-up you trust.** Straight away, **even if you've already clicked, replied, paid or sent something**. Crooks count on you being too embarrassed or scared to say. You won't be in trouble for being tricked: it happens to grown-ups every day, and the sooner someone knows, the more they can fix.
 
 ### The tricks crooks use most
@@ -21,7 +21,7 @@ All through this course you've seen how hackers break into things: copy a remote
 - **Photos, and threats:** if anyone asks for photos of you, or threatens to share a picture or tell people something unless you pay or send more: **it's not your fault, don't pay, don't send anything else, stop replying, and tell a grown-up straight away.** Keep the messages (don't delete them): they help. Childline's [Report Remove](https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/report-remove/) can help get a picture taken down.
 
 **Messages, texts and emails (phishing)**
-- **"Your account will be closed",** "there's a problem with your parcel: pay £1.45", "you've won a prize you never entered". They want a click, a login, or card details. Week 5's [spot the phish](tutorials/w5_phishing.md) has the six signs.
+- **"Your account will be closed",** "there's a problem with your parcel: pay £1.45", "you've won a prize you never entered". They want a click, a login, or card details. Week 6's [spot the phish](tutorials/w6_phishing.md) has the six signs.
 - **"Hi Mum, it's me, I've dropped my phone, this is my new number. Can you send money?"** A crook pretending to be family. The **family password** stops it (below).
 - **QR codes** on stickers (on parking machines, posters, parcels): a sticker can be stuck over the real one, like a copied remote. Check the web address it opens before you type anything.
 
@@ -34,7 +34,7 @@ All through this course you've seen how hackers break into things: copy a remote
 - **Too good to be true:** trainers, consoles or phones at half price, from a shop you've never heard of, or an advert in an app. Often nothing arrives. Buy from shops you know, and ask a grown-up first.
 
 **In person**
-- **Talking their way in:** "I've forgotten my card", a hi-vis jacket and a clipboard, "I'm here to fix the printer". That's **social engineering** ([Week 4](tutorials/w4_fool_the_sensors.md#or-just-ask-social-engineering)): why fool an alarm when someone will hold the door?
+- **Talking their way in:** "I've forgotten my card", a hi-vis jacket and a clipboard, "I'm here to fix the printer". That's **social engineering** ([Week 6](tutorials/w6_fool_the_sensors.md#or-just-ask-social-engineering)): why fool an alarm when someone will hold the door?
 - **"Your dad sent me to pick you up."** Never go with anyone your family hasn't told you about. Ask for the family password, and fetch a grown-up you trust.
 
 ### Your family password
@@ -49,11 +49,11 @@ A family password is a secret word or phrase that only your family knows. If any
 - **Never tell anyone else,** not even your best friend, or a teacher, or an assistant at coding club. Nobody at the club will ever ask for it: if anyone does, that's the lesson.
 
 ### Passwords and accounts
-- **Long beats clever:** three random words (`purple tractor sandwich`) beat `P4ssw0rd!`. Remember the maths from [Week 4's safe](tutorials/w4_crack_the_safe.md).
+- **Long beats clever:** three random words (`purple tractor sandwich`) beat `P4ssw0rd!`. Remember the maths from [Week 6's safe](tutorials/w6_crack_the_safe.md).
 - **A different password for everything that matters.** When one website gets hacked, crooks try the same email and password everywhere else.
-- **Turn on two-step login** (a code on your phone as well as your password) on games, email and anything with money: like Week 4's card **and** PIN. Ask a grown-up to help.
+- **Turn on two-step login** (a code on your phone as well as your password) on games, email and anything with money: like a bank card **and** its PIN. Ask a grown-up to help.
 - **Nobody real ever needs your password:** not your friend, not a game's "staff", not your teacher, not your bank. Only the grown-up who looks after you.
-- **Don't post photos** of a bank card, a ticket's barcode, a door pass or a house key: the photo is enough to copy them ([Week 4](tutorials/w4_card_number.md)).
+- **Don't post photos** of a bank card, a ticket's barcode, a door pass or a house key: the photo is enough to copy them.
 
 ### Where to get help (UK)
 **For students:**
@@ -70,4 +70,4 @@ A family password is a secret word or phrase that only your family knows. If any
 
 ---
 
-[All weeks](students.md) · [Week 5: spot the phish](tutorials/w5_phishing.md)
+[All weeks](students.md) · [Week 6: spot the phish](tutorials/w6_phishing.md)

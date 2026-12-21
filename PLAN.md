@@ -9,8 +9,8 @@ Only future work goes here. Take things off once they're done (git history keeps
 | Course | Next step |
 |---|---|
 | [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5, then Kuro's final review of each week, by 31 December |
-| [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Parked. Then Kuro's review, the test kit, then order the class kit (about £383 with the test kit) |
-| [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Parked: a future course. (Kuro's own robot is for fun and Week 6's demo: under Blocks to Python) |
+| [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and 3 robots (about £473 with the test kit) |
+| [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Robot reference now: the robot weeks are in Python Hackers. (Kuro's own robot: Blocks to Python's Week 6 demo, and Hackers' spare) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
 ## micro:bit 1: Blocks to Python
@@ -33,18 +33,16 @@ Later:
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If cut, Claude changes the pages from 30 lights to 10.
 
 ## micro:bit 2: Python Hackers
-[Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £383 in pairs, with the test kit).
+[Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £473 in pairs, with 3 robots and the test kit).
+Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Week 5), 3 Keyestudio robots for the club, two pairs to each, Kuro's own as the spare. Out: the card reader, the lock-picking demo and the vault week.
 - [ ] **Kuro reviews the course**, every week, as a student and as an assistant.
-- [ ] **Buy the [test kit](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#the-test-kit-one-of-each-first)** (one of each exact part, about £85), then work through [device tests](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/device_tests.md): the drivers on real parts, every week's circuit, and the photos for the handouts. Fix the pages to match what really works.
+- [ ] **Buy the [test kit](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#the-test-kit-one-of-each-first)** (one of each exact part, about £66; the robot weeks are tried on Kuro's robot), then work through [device tests](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/device_tests.md): the drivers on real parts, every week's circuit, and the photos for the handouts. Fix the pages to match what really works.
 - [ ] **Then finalise the BOM and order the kit.**
 - [ ] **Idea: how sound works**, trying headphones and different speakers (USB, plain, piezo) on the micro:bit's pins. It bends the "nothing the micro:bit already has" rule; check what's safe to wire straight to a pin.
-- [ ] **Idea: hacking cheap homemade sensors** (Kuro, 21 December 2026): foil door contacts and foil-and-card pressure pads; build one, then hack it. Fits Week 4.
+- [ ] **Idea: hacking cheap homemade sensors** (Kuro, 21 December 2026): foil door contacts and foil-and-card pressure pads; build one, then hack it. Fits Week 6.
 
 ## micro:bit 3: Python Robotics
-A future course, parked: [README](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md), [course sketch](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/course_sketch.md), draft [KIT](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/KIT.md) and [BOM](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/BOM.md). Not before Blocks to Python is done:
-Decided 21 December 2026: built around Kuro's Keyestudio robot, the club buys 2 (4 teams of 3 sharing them), no cameras.
-- [ ] **With the Club Manager:** the funding (the [BOM](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/BOM.md), about £125).
-- [ ] **Then decide** how it runs (weekly handouts or project teams), and order.
+Not a course now: Kuro's [robot notes](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) (the basics, his guide to the Keyestudio, and the demos). The robot lessons are Python Hackers' Weeks 3 and 4 (decided 21 December 2026). A whole robot course stays an idea in [IDEAS.md](Other%20Courses/IDEAS.md).
 
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).

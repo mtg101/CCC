@@ -56,7 +56,7 @@ while True:
     display.clear()
     display.set_pixel(0, 0, 9 if left else 0)
     display.set_pixel(4, 0, 9 if right else 0)
-    if cm is not None and cm < 50:
+    if cm > 0 and cm < 50:
         rows = 4 - cm // 13          # 1 to 4 rows: more rows, closer
         for y in range(5 - rows, 5):
             for x in range(5):

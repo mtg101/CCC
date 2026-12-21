@@ -748,8 +748,8 @@ while True:
     },
   },
   pySim("btp6-beacon", "images/week_6/beacon.gif", finishedCode(6, "The beacon"), null, { gif: 4000, fps: 20, hold: 0, length: 3 }), // 20 a second: the waves change every 100 ms; exactly 3 beeps (one a second), no hold, so it loops smoothly
-  // Python Hackers, Week 4's Start here: the safe. A, B, B, A opens it (a tick).
-  pySim("hack4-safe", "images/week_4/safe.gif", fs.readFileSync(path.join(__dirname, "..", "..", HACK, "week_4.md"), "utf8")
+  // Python Hackers, Week 6's Start here: the safe. A, B, B, A opens it (a tick).
+  pySim("hack6-safe", "images/week_6/safe.gif", fs.readFileSync(path.join(__dirname, "..", "..", HACK, "week_6.md"), "utf8")
     .match(/```python\n([\s\S]*?)```/)[1], async (ed) => {
     await sleep(1200); // a blank moment first, so the first A is in the picture
     for (const b of ["A", "B", "B", "A"]) {

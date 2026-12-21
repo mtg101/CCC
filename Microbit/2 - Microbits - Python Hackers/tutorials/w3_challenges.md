@@ -1,33 +1,31 @@
 # Week 3 · micro:bits: Python Hackers
-## Change it, and challenges: more remote hacking
+## Change it, and challenges: more robots
 Start with a quick change, then pick a challenge: they get harder as you go down. The Python editor: https://python.microbit.org/
 
-![Today's whole circuit: the screen, the infrared receiver on pin 8 and the infrared LED on pin 0. Most of these start from it.](../diagrams/ir_oled.png)
+![Your robot steers like a tank: drive(60, 60) goes straight on, drive(20, 70) curves left, and drive(-50, 50) spins left on the spot.](../ideas/tank_steer.png)
 
-- Make different buttons play different notes, so the remote's a piano.
-- Count how many times each button's been pressed, and show it on the screen.
-- Make the logo cycle the light strip through its colours: each touch sends the next colour's code.
-- Show the button number in big numbers with `oled.text(button, 0, 20, size=3)`.
+Every one of these runs on the robot: try your code in the simulator first (**Show serial** says what the wheels would do), then take your turn on the robot.
+
+- Make the robot drive a triangle (three sides, a third of a turn each), then a circle (one wheel a little faster than the other, for a few seconds).
+- Give your pet a sound for each mood.
+- Make **A** and **B** together (`button_a.is_pressed() and button_b.is_pressed()`) do a victory spin.
+- Show the distance on the micro:bit's screen as a bar: more lights, closer.
 
 ### Challenges
 They get harder as you go down.
-1. **Remote-controlled lights:** wire up Week 1's red, amber and green LEDs (pin 0's taken: use 1, 2 and 12), and make the strip remote's red, green and blue buttons switch them on and off.
-2. **A remote-controlled Etch-a-Sketch:** Week 2's Etch-a-Sketch, but the remote's arrow buttons move the pen.
-3. **A secret button code:** the micro:bit switches the light strip on only after the remote's buttons are pressed in the right order, like red, blue, red. (Next week you'll build safes properly.)
-4. **A light show in time:** your light show plays one a second. Make it keep the gaps you left between presses on the remote. (Hint: `running_time()` when each one's recorded.)
-5. **One press, lots of codes:** a "macro" that sends several codes in a row, with a short pause between, like "strip on, red, brighter, brighter", from codes you've typed in, not recorded. (Hint: a list of codes and a `for` loop.)
-6. **An infrared tripwire,** like a bank in a film (with another pair): your LED sends a code every tenth of a second across a gap to their receiver. If their receiver hears nothing for half a second, something's broken the beam: sound the alarm. (Hint: remember `running_time()` when each code arrives.)
-7. **Infrared chat:** send numbers to the next pair's micro:bit by infrared, not radio. (Hint: `ir.send()` sends any 8 hexadecimal digits, and `"0x%08X" % number` turns a number into them. `int(code, 16)` turns them back.) Which is better for secrets, infrared or radio? Why?
+1. **Draw with your robot:** tape a felt tip to the back of the robot (an assistant can help), pen down on a sheet of lining paper, and drive a shape: a square, a star, your initial. (Pen marks only on the paper!)
+2. **A robot vacuum:** it drives about, and when something's close, it backs up a little and turns a random amount (`import random`, then `random.randint(300, 900)` milliseconds), then carries on. Count the bumps, and show the count on **B**.
+3. **A guard dog:** it sits still, watching. Anything closer than 30 cm: flash the headlights red and blue, sound a siren, and lunge forward a little, then back. Count the intruders. Give it a countdown at the start, so you can get out of the way.
+4. **Shy:** the pet runs **away** from your hand and hides in a corner. Then make it brave: it charges, but always stops in time.
+5. **Light sensors:** the robot has two more sensors at the front: `left, right = robot.light()` says how bright it is on each side, 0 (dark) to 1023. Shine a phone torch at it (an assistant's), and make it turn towards the brighter side: a **moth**. Then a **cockroach**, which runs from the light.
+6. **Remember the moves:** keep a list of every move you do (`moves.append("F")`), then make the robot drive the whole list back to front, in reverse, so it comes home.
 
 ### More to try
 Still going? Pick any of these: they're not in order.
-- **What blocks infrared?** Put things between the remote and the receiver: paper, your hand, a glass, a plastic bag, a water bottle. Which let it through?
-- **Bank shot:** can you bounce the remote's flashes off the ceiling, or a wall, or a whiteboard, and still reach the receiver?
-- **How far, and what angle?** How far away does the remote still work? From the side? Behind the receiver?
-- **Remotes from home:** do other remotes show codes with the Start here program? Remotes speak different code "languages" (**protocols**). `ir.receive()` understands three: **NEC** (the light strip's remote, and LG's TVs), Samsung's (`SAMSUNG 0xE0E0F00F`) and Sony's (`SONY 0xA90`). Others, like Philips', show nothing. Does Record and replay copy them anyway? Which is longer: their list of times, or the light strip remote's?
-- **Remote-control music:** each button on the remote plays a different note on the micro:bit's speaker. Can you play a tune?
-- **Count the flashes:** each press of a button is 32 flashes, 0 or 1, one after the other. Write your code in binary (each hex digit is four 0s and 1s): can you see a pattern between the buttons?
-- **Sunlight:** does the receiver work by a sunny window? Sunlight is full of infrared.
+- **A dance to music:** `music.play(music.NYAN, wait=False)` starts a tune while the robot dances. Line the moves up with the beat.
+- **Clap to go:** the micro:bit's microphone hears a clap: `microphone.current_event() == SoundEvent.LOUD`. Clap once to start your pet, twice to stop it. (Does it hear claps over its own motors?)
+- **Don't pick me up:** the accelerometer knows when it's lifted (`accelerometer.get_z()` changes). Make it squeal and flash red when someone picks it up.
+- **Slowest wins:** a race to a line on the floor where the **slowest** robot that still keeps moving wins. No crashing, no touching.
 
 ---
 

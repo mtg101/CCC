@@ -18,7 +18,7 @@ OFF = (0, 0, 0)
 
 def close():
     cm = robot.distance()
-    return cm is not None and cm < ALARM_CM
+    return cm > 0 and cm < ALARM_CM
 
 
 def alarm():

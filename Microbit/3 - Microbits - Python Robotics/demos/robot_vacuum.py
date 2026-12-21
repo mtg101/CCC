@@ -42,7 +42,7 @@ while True:
             sleep(BACK_MS)
             turn_random()
             bumps += 1
-        elif cm is not None and cm < WALL_CM:     # furniture ahead: turn away
+        elif cm > 0 and cm < WALL_CM:     # furniture ahead: turn away
             robot.lights(AMBER, AMBER)
             display.show(Image.CONFUSED)
             turn_random()

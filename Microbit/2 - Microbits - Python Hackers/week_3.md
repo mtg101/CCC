@@ -1,85 +1,85 @@
 # micro:bits: Python Hackers
-## Week 3: Remote Control Hacking
+## Week 3: Robots: Make It Move
 Week 3 of 6. The micro:bit Python editor (where we write the code): https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-3](https://mtg101.github.io/CCC/mb-hack-3)** ([TV version](https://mtg101.github.io/CCC/mb-hack-3/tv))
 
 How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
 
-**Asking for help?** Say what you're trying to do and what happens instead, like "the screen shows a code when I press ON on the remote, but nothing when I press OFF", not just "it's broken".
+**Asking for help?** Say what you're trying to do and what happens instead, like "it drives forward, but it doesn't stop at my hand", not just "it's broken".
 
-A TV remote talks to the TV with flashes of **infrared** light: a colour too red for our eyes to see. Every button sends its own pattern of flashes, a **code**. Each pair has a light strip that comes with its own little remote. Today you build a receiver that reads that remote's codes, make the remote control your micro:bit, then turn your micro:bit into a remote of its own that switches the light strip on and off, and copy as many of the remote's buttons as you like. That's hacking in both senses: finding out how something really works, then making it do something new.
+Last week you built a distance sensor on the breadboard. Today it's on wheels. A robot is just a micro:bit that can move: your micro:bit is its brain, and the robot is its body, with two motors, a distance sensor on the front, line sensors underneath and coloured headlights. Every robot, from a robot vacuum to a Mars rover, does the same three things over and over: **sense, think, act**.
 
-**The rule:** only ever control your own gadgets (your light strip), and the next pair's if they say yes. The classroom's big TV only at the end, all together, when the teacher says so (the school lets us). Never anyone else's at home.
+![Three boxes in a loop: Sense (what's around me? a wall, 8 cm ahead), Think (what should I do? closer than 10 cm?), Act (do it: back off), then a dashed arrow back to Sense: sense again, many times a second, which is your while True loop.](ideas/sense_think_act.png)
 
-**Coming up, at the end:** this week's big project: copy the light strip's remote and put on a light show from your micro:bit, then hack the classroom TV, all together. First, a warm up, to get you there.
+**Two pairs share each robot today:** an assistant tells you which robot is yours, and which pair you share it with. Your pair's **spare micro:bit** is your robot's brain: your other one stays in the breakout, as always.
 
-### Start here: read the remote
+**The robot rules:**
+- **Robots on the floor,** never on a table: they drive off the edge.
+- **Switch the robot off** before a micro:bit goes in or comes out.
+- **Short turns:** try your code once, then give the robot to the other pair while you change yours.
+- **Pick it up by its body,** not its wheels, and keep fingers away from the wheels while they turn.
 
-**You need:** a [USB light strip with its remote](BOM.md#7-infrared), an [infrared receiver](BOM.md#7-infrared), the [screen](BOM.md#4-the-screen), and [jumper wires](BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
-1. **Plug in your light strip:** its USB plug goes into the laptop's other USB port. Try its remote: **ON**, **OFF**, a colour. The little black box on its cable is the strip's own infrared receiver.
-2. **Build:** take the buttons out, and leave the screen in **f24** to **f27**. Lots of parts need power now, and the breakout has only one 3V pin, so power goes along the lines: **3V** → the top **+ line**, **0V** → the top **− line**. Then the screen takes its power from the lines: the **+ line** → **j25** (VCC), and **j24** (GND) → the **− line**. Pins **19** → **j26** and **20** → **j27**, as before.
+**Coming up, at the end:** this week's big project, a robot pet that comes up to your hand and stops, and backs off if you come too close. First, a warm up, to get you there.
 
-   ![Step 1 of 3: 3V to the top plus line, 0V to the top minus line, and the screen, still in f24 to f27, takes its power from them: the plus line to j25, j24 to the minus line. Pin 19 to j26 and pin 20 to j27 are faded: they're already in.](diagrams/ir_oled_step1.png)
+### Start here: make it move
 
-3. **The receiver:** the small black part with a bump (a dome). Push its three legs into **f12**, **f13** and **f14**, the dome facing out. Looking at the dome, the legs are **OUT, GND, VCC**. Pin **8** → **j12** (OUT), **j13** (GND) → the **− line**, and the **+ line** → **j14** (VCC).
+**You need:** a [robot](BOM.md#7-the-robots) (shared with another pair), your pair's spare micro:bit, and its USB cable. Each part links to where to buy one, to build it at home.
 
-   ![Step 2 of 3: the infrared receiver standing in f12 to f14 (OUT, GND, VCC): pin 8 to j12, j13 to the minus line, and the plus line to j14. The power and screen wires are faded: they're already in.](diagrams/ir_oled_step2.png)
-
-4. **Code:** open [the starter](drivers/hackers.hex) (**Open...**, pick `hackers.hex`, **Confirm**: [like last week](week_2.md#start-here-say-hello)). This week's driver is `ir`: it times the remote's flashes in millionths of a second (like your distance driver times an echo), and turns them into a code. Then:
+1. **Code:** open [the starter](drivers/hackers.hex) (**Open...**, `hackers.hex`, **Confirm**: [like last week](week_2.md#start-here-say-hello)). It has a driver for the robot, `robot`. Then:
 
 ```python
 from microbit import *
-import oled
-import ir
+import robot
 
+display.show(Image.ARROW_N)
 while True:
-    code = ir.receive()
-    if code:
-        oled.clear()
-        oled.text(code, 0, 0)
-        oled.show()
+    if button_a.was_pressed():
+        robot.drive(50, 50)
+        sleep(1000)
+        robot.stop()
 ```
 
-5. [Send it](#send-it-to-your-microbit), point the light strip's remote at **your breadboard's** receiver, and press **ON**. A code appears, like `0x00F7C03F`! Press another button: a different code.
-6. **Write down the code for each button** on paper, in a table (**ON** and **OFF** at least, and a few colours): you need them later.
+2. **Try it in the simulator first:** press **A** on the simulator, and **Show serial** says what the wheels would do: `Wheels: 50 50`, then `Wheels: 0 0`.
+3. [Send it](#send-it-to-the-robot) to your spare micro:bit, on its cable (not in the breakout).
+4. **Into the robot:** robot **off**. Push the micro:bit into the robot's slot, its screen facing forward. Robot on the floor, switch on, and press **A**. It drives forward for a second, then stops!
+5. Switch off, and give the robot to the other pair. Your turn again soon.
 
-- Every code is a number written in **hexadecimal** (`0x` at the start): counting in 16s, with A to F for 10 to 15. Computers like it because it's short.
-- **See the invisible:** ask an assistant to point their phone's camera at the end of the strip's remote, and press a button. On the phone's screen, it flashes purple! Cameras can see a little infrared; your eyes can't. (Just look: no photos.)
-- `ir.receive()` listens for a tenth of a second. It gives back the code it heard, or `None` (nothing) if no code came. `if code:` is only true when there's a code, so the screen only changes when you press a button.
+- `robot.drive(50, 50)` sets each wheel's speed, the **left** one first: from -100 (full backwards) to 100 (full forwards). `robot.stop()` is `drive(0, 0)`.
+- **Did it go dead straight?** Probably not: no two motors are quite the same. Welcome to robots: the real world is messier than code.
+
+![Your robot steers like a tank: drive(60, 60) goes straight on, drive(20, 70) curves left, and drive(-50, 50) spins left on the spot. The faster wheel goes round the outside.](ideas/tank_steer.png)
 
 ### Today
 Each one opens in a new tab. Go in order: each one builds on the last.
 
 **Warm up:**
-1. **[The remote controls your micro:bit](tutorials/w3_remote_controls.md):** every button has a number. Make them do something nobody built the remote for.
-   - **Talk about:** that's hacking in the good sense: making a thing do something it wasn't built for. What else could a spare remote control?
-2. **[Be the remote](tutorials/w3_be_the_remote.md):** an infrared LED turns your micro:bit into a remote control. Switch your light strip on and off with **A** and **B**.
-   - **Talk about:** how does the light strip know it's a real remote? (Hold that thought.)
+1. **[Moves, a square and a dance](tutorials/w3_moves.md):** turn your moves into functions, drive a square, and put on a dance with the headlights.
+   - **Talk about:** your square wasn't square. Is that a bug in your code? What's different each time: the batteries, the floor, the wheels?
 
-**This week's big project: copy the light strip's remote**
+**This week's big project: a robot pet**
 
-Copy any button of any remote, without ever knowing its code: record its flashes, then play them back. Record lots of the light strip's buttons, and your micro:bit plays them as a light show. Then, at the end, the whole class hacks the classroom's big TV.
+A pet that comes up to your hand, stops to say hello, and backs away if you come too close. It uses the same distance sensor as last week's parking sensor, now on the robot's front.
 
-![Record: the light strip's remote sends its ON code, 0x00F7C03F, and your micro:bit's receiver remembers it. Replay: your micro:bit's infrared LED sends the same code to your light strip, which switches on: it can't tell the copy from the real remote.](ideas/record_replay.png)
-
-3. **[Record and replay](tutorials/w3_record_replay.md):** copy the **ON** button, and switch your strip on without its remote: a **replay attack**. Then record lots of buttons for a [light show](tutorials/w3_record_replay.md#a-light-show-record-lots-of-buttons).
-   - **Talk about:** [why is this hacking?](tutorials/w3_record_replay.md#why-is-this-hacking) A remote has no secret, so a copy **is** the remote. Fine for a TV, but what if it opened a door? And if a remote can be copied, so can the name on a message, or the number on a phone call: how would you know it's really your mum?
-4. **Hack the classroom TV, all together:** at the end, the teacher brings the TV's own remote. Record its mute button, walk up to the TV, press **B**... [what happens, and why it works](tutorials/w3_record_replay.md#the-big-one-the-classroom-tv).
-   - **Talk about:** the rule. The school said yes, so it's allowed: only mute or volume, and only with the teacher. Why never a TV at a friend's house, or in a shop?
+2. **[Stop before the wall](tutorials/w3_robot_pet.md):** creep forward until something's close, then stop. Sense, think, act, in a loop.
+   - **Talk about:** your parking sensor beeped; this one stops the wheels. Where else does a machine stop by itself before it hits something?
+3. **[A robot pet](tutorials/w3_robot_pet.md#a-robot-pet):** it follows your hand, says hello, and gets scared if you come too close, with headlights to show how it feels.
+   - **Talk about:** what if something soft is in front, like a jumper? Try it. Why does a robot vacuum have bumpers as well?
 
 ### More
-- **[Change it, and challenges: more remote hacking](tutorials/w3_challenges.md):** remote-controlled lights, a learning remote, an infrared tripwire, infrared chat, what blocks infrared, and more.
+- **[Change it, and challenges: more robots](tutorials/w3_challenges.md):** a robot vacuum, a guard dog, draw with a pen, a dance to music, and more.
 
-### Send it to your micro:bit
-Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts: it prints what would be on the screen instead. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.
+### Send it to the robot
+Try your code in the simulator first (on the right of the editor): it runs your program, and **Show serial** says what the wheels and headlights would do. Then plug the USB cable into your spare micro:bit, and click **Send to micro:bit**.
 - **The first time** (and whenever you swap laptop or micro:bit), follow the steps and pick your micro:bit from the list (like [connecting in MakeCode](../connecting.md)). It's slow the first time, because it puts MicroPython onto your micro:bit.
-- **After that,** it goes straight on, and your circuit comes to life. Changed your code? Send it again.
+- **Then** unplug it, robot off, micro:bit in (screen forwards), robot on.
 - **Send to micro:bit doesn't work?** Click **Save** instead, and drag the file it downloads onto the **MICROBIT** drive.
+- **Nothing happens?** Is the robot switched on, and the micro:bit pushed fully in? Ask an assistant if the robot's batteries are low: low batteries make it slow and wobbly.
+
 ### Before you go
-- Unplug the USB cables, then put every part back in the kit box (the light strip and its remote too!), so it's all there next week. Keep your paper with the remote's codes in the box.
-- **Show your family** at pickup: tell them how a remote really works, and what a replay attack is.
-- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
+- Robot switched off, your micro:bit out of it, and both back where an assistant says. Unplug the USB cables, and put every part back in the kit box.
+- **Show your family** at pickup: tell them what sense, think, act means, and how a robot steers with no steering wheel.
+- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), and the simulator says what the wheels would do, so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 
 ---
 

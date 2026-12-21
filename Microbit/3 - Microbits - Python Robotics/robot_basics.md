@@ -1,5 +1,5 @@
 # micro:bit robots: the basics
-What a teacher or assistant needs to know about micro:bit robots before playing with one, written 21 December 2026 while we decide on the kit. Back to the [README](README.md) · The [course sketch](course_sketch.md) · The open questions are in [PLAN.md](../../PLAN.md#microbit-3-python-robotics).
+What a teacher or assistant needs to know about micro:bit robots before playing with one, written 21 December 2026, when Kuro bought his first one. Back to the [README](README.md) · The robot lessons: [Python Hackers' Weeks 3 and 4](../2%20-%20Microbits%20-%20Python%20Hackers/week_3.md).
 
 ## What a micro:bit robot is
 **There isn't one micro:bit robot:** there are dozens, from different makers (DFRobot, Elecfreaks, Kitronik, 4tronix, Yahboom and more), each with its own MakeCode extension and its own way of driving the motors and reading the sensors, so code written for one won't run on another. A class set has to be all the same model. "V3" in Maqueen Plus V3 is that robot's version, nothing to do with the micro:bit's own V1 and V2 (ours are V2s).
@@ -13,7 +13,7 @@ Each is a small two-wheeled buggy with a slot the micro:bit plugs into. The **mi
 ## How it follows a map you draw
 This is line following, and it's simpler than it looks: **the robot doesn't see the map, it follows a dark line.**
 - Underneath, the robot has **line sensors**: each shines invisible infrared light at the floor and measures how much bounces back. White paper bounces lots back, a black line very little. So each sensor only ever says "on the line" or "off the line" (or a number from light to dark).
-- **The code does the steering.** With two sensors: both on the line, go straight; only the left one, turn left; only the right one, turn right. That's the wobbly version, and it really works. The smooth version turns more the further off the line it is: that's Week 3 of the [sketch](course_sketch.md#the-six-weeks-a-sketch).
+- **The code does the steering.** With two sensors: both on the line, go straight; only the left one, turn left; only the right one, turn right. That's the wobbly version, and it really works. The smooth version turns more the further off the line it is: a challenge in [Python Hackers' Week 4](../2%20-%20Microbits%20-%20Python%20Hackers/tutorials/w4_challenges.md).
 - **More sensors, more tricks:** the Maqueen Plus V3 has 5, so it can tell a straight road from a junction or a T, and choose which way to go (turn left at the second junction).
 - **What makes a good line:** thick (black PVC tape is 19 mm: about right), **matte** black on white or light paper, smooth curves rather than sharp corners at first. Some black markers are invisible to infrared, and shiny tape can fool the sensors too, so test our tape and markers before class (step 3 of [what to try](#playing-with-your-first-robot-what-to-try)).
 - **Calibrate in the room you'll use:** strong sunlight and different floors change the readings. The Maqueen Plus V3 has a calibration button for it.
@@ -33,8 +33,8 @@ This is line following, and it's simpler than it looks: **the robot doesn't see 
 
 ## How you code it
 - **MakeCode:** each robot has an **extension** (in MakeCode, Extensions, search the maker's name: "dfrobot" for the Maqueen) that adds blocks like "motor left forward speed 100" and "line sensor L1". MakeCode's Python tab shows the same code in Python. This is what every maker supports and documents.
-- **MicroPython on python.microbit.org** (what Blocks to Python and Python Hackers end with) is thinner: makers' examples are almost all MakeCode, and python.microbit.org can't load MakeCode extensions. Instead, a driver is a `.py` file added to the project, as Python Hackers does with its own drivers. Keyestudio's own Python for our robot is for the Mu editor and has no licence, so we wrote our own driver, [robot.py](demos/robot.py), from their guide. Decided 21 December 2026: the course uses python.microbit.org, with that driver.
-- **The loop is sense, think, act,** many times a second: read the sensors, decide with `if`, set the motors. See the [course sketch's big idea](course_sketch.md#the-big-idea).
+- **MicroPython on python.microbit.org** (what Blocks to Python and Python Hackers end with) is thinner: makers' examples are almost all MakeCode, and python.microbit.org can't load MakeCode extensions. Instead, a driver is a `.py` file added to the project, as Python Hackers does with its own drivers. Keyestudio's own Python for our robot is for the Mu editor and has no licence, so we wrote our own driver, [robot.py](../2%20-%20Microbits%20-%20Python%20Hackers/drivers/robot.py), from their guide. Decided 21 December 2026: the course uses python.microbit.org, with that driver.
+- **The loop is sense, think, act,** many times a second: read the sensors, decide with `if`, set the motors. Python Hackers' Week 3 has [a picture of it](../2%20-%20Microbits%20-%20Python%20Hackers/week_3.md).
 
 ## Debugging a robot
 Our other courses debug on the laptop (the simulator, `print`). A robot is harder: it's moving, and away from the laptop.
@@ -63,7 +63,7 @@ Our other courses debug on the laptop (the simulator, `print`). A robot is harde
 | **Smart Cutebot** | Elecfreaks | The cheapest (about £24 at RS): 2 line sensors, ultrasonic, coloured headlights, 2 servo ports and an I2C socket. Fine for moving and lines |
 | **:MOVE Motor**, **:MOVE mini** | Kitronik | Sturdy, with a pen holder for drawing; no socket for a camera |
 
-Why the course uses the Keyestudio and not the pricier ones: the [BOM](BOM.md#ruled-out-a-robot-per-team-cameras-and-grippers-21-december-2026).
+Why the club uses the Keyestudio and not the pricier ones: [below](#ruled-out-for-the-club-a-robot-per-team-cameras-and-grippers-21-december-2026).
 
 ### By budget (one robot to learn on, 21 December 2026)
 Prices are from search results on 21 December 2026, not checked on the shops' pages; none includes a micro:bit (use the club's) or batteries.
@@ -96,6 +96,29 @@ Over budget: Elecfreaks' XGO robot dog for micro:bit (about £352 at RobotShop U
 7. **Debugging:** a radio bridge (the robot sends its line and distance readings, a second micro:bit on the laptop prints them), and the wheels-up `print`.
 8. **Python:** do the same moves in MakeCode's Python tab, then in MicroPython on python.microbit.org. Which one is good enough for a course?
 9. **Batteries:** how long does a set last driving around?
+
+### Ruled out for the club: a robot per team, cameras and grippers (21 December 2026)
+Our first pick (14 December 2026) was a robot for every team, each with an AI camera and a gripper: **about £850** for 6 DFRobot Maqueen Plus V3 robots, 6 grippers and 4 HuskyLens cameras. **Decided 21 December 2026:** too much, and Kuro already has a robot that does most of the course. So Keyestudios (3 for Python Hackers, two pairs to each), and no cameras (which also takes away the worry about cameras and students' faces).
+
+| Robot or add-on | Each | Why not |
+|---|---|---|
+| [DFRobot Maqueen Plus V3](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (The Pi Hut, AA) | £69.60 | 2½ times the Keyestudio. It has encoders (exact moves), 5 line sensors and a laser distance sensor, but its servo and gripper support wasn't documented |
+| [DFRobot HuskyLens AI camera](https://uk.rs-online.com/web/p/stem-electronic-components/2049898) (RS) | about £55 | No cameras (decided 21 December 2026). The Keyestudio has no socket for one anyway |
+| [Maqueen Mechanic Beetle gripper](https://thepihut.com/products/micro-maqueen-mechanic-beetle) (The Pi Hut) | about £15.50 | No grippers: the Keyestudio has no servo ports |
+| [Elecfreaks Smart Cutebot Pro](https://thepihut.com/products/smart-cutebot-pro-for-micro-bit) (The Pi Hut) | £67.10 | The old fallback: servo ports and a camera mount, but an 18650 battery, and we don't need them now |
+| [DFRobot Maqueen Plus V2](https://thepihut.com/products/micro-maqueen-plus-v2-aa-battery-advanced-stem-education-robot-for-micro-bit) | was about £48 | Discontinued (The Pi Hut, 14 December 2026) |
+| [Kitronik :MOVE Motor](https://www.kitronik.co.uk/5683) | £35.70 | Fine, but a different robot from Kuro's, so his demos and our driver wouldn't run on it |
+
+### Ruled out: drones (21 December 2026)
+**Decided 21 December 2026: robots only, no drones.** Kept for a possible later course. A drone costs **about 8 times a Keyestudio robot** (£239 against £28), and a crash costs propellers, batteries and sometimes a motor. **No drone on sale in the UK now has a camera students' code can use** (checked 14 December 2026).
+
+| Drone | Each | Coded with | Senses | Notes |
+|---|---|---|---|---|
+| **[Robolink CoDrone EDU](https://creative-hut.com/products/robolink-codrone-edu)** (**our pick, if drones**) | £238.80 (Creative Hut, in stock) | Python or Blockly on a laptop, through its controller | Range sensors at the front and underneath, a colour sensor underneath, lights. **No camera** | Made for classrooms, still made, spares in stock. Python and its library installed on the laptops beforehand. To check: its propeller guards and weight. |
+| [Robolink CoDrone EDU Plus](https://www.robolink.com/pages/codrone-edu-plus) | no price yet | Python or Blockly | **Front and downward cameras code can use** (markers, colours, machine learning), plus the EDU's sensors | Announced June 2026, shipping "during the 2026-27 school year", for students who've flown before. No UK seller yet. **The one to wait for** if we want drones that see. |
+| LiteBee Wing (no product link found) | £227.99 (Scan, pre-order, no date) | Scratch or Python | An 8 MP camera, propeller guards | Can code use the camera? Not confirmed, and a US seller lists it as closing out. |
+| [MakeKit Air:bit 2](https://uk.robotshop.com/products/airbit-2-programmable-drone-kit-w-2x-microbit) | £106 without micro:bits (RobotShop) | A micro:bit in MakeCode, flown with a second micro:bit | No distance sensors; its optional camera only sends video to a phone: **code can't see** | The best fit with micro:bits (same editor, same radio), and students build it (check: no soldering). Spares: a Fly More kit (£31.48, RobotShop UK). |
+| [Ryze Tello EDU](https://www.dronesdirect.co.uk/p/telloedu/dji-tello-edu-drone) | about £138 to £155 (leftover stock) | Python on a laptop, over the drone's WiFi | A camera Python can use, a downward laser, mission pads | **Discontinued:** DJI stopped selling the Tello and its education range in January 2024. Its propellers are already "no longer available" at UK shops, and batteries are scarce ([Creative Hut](https://creative-hut.com/products/tello-drone-flight-battery), £17.68). Out. |
 
 ## Sources
 - DFRobot's wiki for the [Maqueen Plus V3 (AA)](https://wiki.dfrobot.com/SKU_MBT0050_Maqueen_Plus_V3) and its [getting started](https://wiki.dfrobot.com/mbt0050-aa/docs/23834) page

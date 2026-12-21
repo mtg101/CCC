@@ -26,11 +26,11 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="500" y="290" class="sub" style="font-size:16px;fill:#8b3fd1">hold a second magnet</text>
 <text x="500" y="312" class="sub" style="font-size:16px;fill:#8b3fd1">against it</text>
 <rect x="680" y="80" width="280" height="110" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
-<text x="820" y="122" class="big">Card reader</text>
-<text x="820" y="156" class="sub" style="font-size:16px">only reads a number</text>
+<text x="820" y="122" class="big">Secret code</text>
+<text x="820" y="156" class="sub" style="font-size:16px">only knows the presses</text>
 <path d="M820,196 L820.0,232.0" fill="none" stroke="#8b3fd1" stroke-width="3" stroke-linecap="round"/>
 <polygon points="820,246 813.0,231.6 827.0,231.6" fill="#8b3fd1"/>
 <rect x="680" y="252" width="280" height="90" rx="16" fill="#f3f0ff" stroke="#b197fc" stroke-width="2"/>
-<text x="820" y="290" class="sub" style="font-size:16px;fill:#8b3fd1">a copied card with</text>
-<text x="820" y="312" class="sub" style="font-size:16px;fill:#8b3fd1">the same number</text>
+<text x="820" y="290" class="sub" style="font-size:16px;fill:#8b3fd1">watch over a shoulder</text>
+<text x="820" y="312" class="sub" style="font-size:16px;fill:#8b3fd1">as someone types it</text>
 <text x="60" y="400" class="note">The fix: two different senses watching the same thing. A trick that fools one rarely fools the other.</text></svg>
