@@ -47,10 +47,12 @@ An `Image` is the 25 lights, a row at a time from the top, with a `:` after each
 
 **How often does it beep?** Each time round the loop it sends one beep, starts the waves, and then `sleep(1000)` waits 1000 milliseconds (a second) before the next one: **one beep a second**. `wait=False` plays the waves **in the background**, like the MakeCode melodies on Week 5's [four sounds at once](w5_techno.md) page, so the program doesn't wait for them: the `sleep` alone decides how often it beeps, and the animation just plays along.
 
+**Predict first:** look at the `9`s in `wave1` and `wave2`, the way you found the tower. What do you think each picture will look like? Draw them on paper if you like.
+
 Try it in the simulator, then [send it to your micro:bit](../week_6.md#send-it-to-your-microbit) and put the battery pack on.
 
 ### Step 2: make it your own
-Design your own animation for when it beeps. Draw it first on squared paper: 5 squares by 5, a number from 0 to 9 in each. Some ideas:
+**Your turn:** design your own animation for when it beeps. No code to copy this time: you write the pictures yourself. Draw it first on squared paper: 5 squares by 5, a number from 0 to 9 in each. Some ideas:
 - a ripple that starts as one light in the middle and grows out to the edges
 - a lighthouse beam that sweeps round
 - your pair's initials, flashing
@@ -63,6 +65,8 @@ Make an `Image` for each picture, and put them in the `beep` list in the order t
 ```
 
 **Keep it short:** under half a second (like 4 pictures of 100 milliseconds) looks like a beep, and it must finish before the next beep starts it again. Leave the `sleep` at 1000: fewer beeps make the detector slower to change as you walk.
+
+**Stuck?** Ask your partner first, then an assistant.
 
 [Send your code to the micro:bit](../week_6.md#send-it-to-your-microbit) again. Next: [build your detector](w6_detector.md), on your other micro:bit.
 

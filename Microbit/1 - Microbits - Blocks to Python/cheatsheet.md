@@ -1,7 +1,7 @@
 # micro:bit Cheat Sheet
 Back to the [course page](students.md).
 
-The same instructions as blocks and as MakeCode Python (Weeks 3 and 4), then MakeCode Python and MicroPython side by side (Weeks 5 and 6). If something here looks different from your editor, trust the editor!
+The same instructions as blocks and as MakeCode Python (Weeks 3 and 4), then MakeCode Python and MicroPython side by side (Weeks 5 and 6), then [When it goes wrong](#when-it-goes-wrong): the common error messages and what to do. If something here looks different from your editor, trust the editor!
 
 Can't remember something? Drag the block into your code and see what it writes.
 
@@ -129,5 +129,47 @@ Same ideas, different names. Always start with `from microbit import *`. And the
 | a tune as text | (one note at a time) | `music.play(["C4:4", "D4", "E4"])` or `music.play(music.NYAN)` |
 | light strip, 30 lights | `strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)` | `import neopixel` then `np = neopixel.NeoPixel(pin1, 30)` |
 | one light red | `strip.set_pixel_color(0, neopixel.colors(NeoPixelColors.RED))`, `strip.show()` | `np[0] = (40, 0, 0)`, `np.show()` |
+
+---
+
+# When it goes wrong
+For students and assistants: what the common error messages say, what they usually mean on this course, and what to do. One mistake can give several messages: fix the first one. The line number is where Python noticed, which is often the line **after** the mistake.
+
+**Stuck on an error? Four steps:**
+1. **Read the error out loud** (the student, not you). In Weeks 5 and 6, open **Show serial** to read it in full.
+2. **Look at the line it names, and the one above.**
+3. **Compare with the tutorial a character at a time:** colons, brackets, quotes, capital letters, the spaces at the start.
+4. **Weeks 3 and 4: try flipping to Blocks.** If MakeCode says "Oops, there is a problem converting your code", there's still an error: click **Stay in Python** (never **Discard and go to Blocks**: that throws the Python away). If it flips, the Python's fine, and the blocks show what it does.
+
+## MakeCode Python (Weeks 3 and 4)
+A red squiggle appears as you type: point at it to read the message.
+
+| It says | Usually means | Do this |
+|---|---|---|
+| `expecting ':'` | a `def`, `if`, `else` or `for` line without its `:` at the end | Ask "which lines start a block? Do they all end in `:`?" |
+| `expected an indented block` | the line under a `:` line isn't pushed in | Push it in 4 spaces (**Tab**) |
+| `unexpected indent` | a line pushed in when it shouldn't be | Line it up with the line above |
+| `Block-scoped variable 'score' used before its declaration` (and `'score' implicitly has type 'any'`) | changing a variable inside a `def` without `global` | `global score` as the first line inside the `def` |
+| `name 'scor' is not defined`, `name 'true' is not defined` | a typo, or a missing capital: `True` and `False` have them | Compare it letter by letter |
+| `module 'basic' has no attribute 'show_numbr'` (and `can't find called function`) | a typo after the dot | Type the dot again and pick from the list, or drag the block in and flip back |
+| `expecting ')'` on the line **after** a bracket | a bracket not closed on the line above | Count the `(` and `)` on the line above |
+| `expecting ':' near '='` on an `if` line | `=` (puts in a box) where it needs `==` (asks "the same?") | `if x == 1:` |
+
+## MicroPython (Weeks 5 and 6, python.microbit.org)
+Two places to look: the editor underlines some mistakes in red as you type (point at it to read it), and when the program runs, an error **scrolls across the micro:bit's lights**, in the simulator too. Open **Show serial** under the simulator to read it in full, with its line number.
+
+| It says (Show serial) | The underline says | Usually means | Do this |
+|---|---|---|---|
+| `SyntaxError: invalid syntax` | `Missing closing bracket ")"`, `Expected equality operator, did you mean "=="?`, `Indent missing`, or nothing (a missing `:`) | a missing `:`, a bracket not closed, `=` for `==`, or a line not pushed in under a `:` line | Look at the line named **and the one above** |
+| `IndentationError: unexpected indent` | | a line pushed in when it shouldn't be | Line it up with the line above |
+| `NameError: local variable referenced before assignment` | `"score" is unbound` | changing a variable inside your own `def` without `global` (a `while True:` loop doesn't need it) | `global score` as the first line inside the `def` |
+| `NameError: name 'dispaly' isn't defined` | `"dispaly" is not defined` | a typo | Compare it letter by letter |
+| `NameError: name 'true' isn't defined` | `"true" is not defined, did you mean "True"?` | a missing capital | `True`, `False` |
+| `NameError: name 'basic' isn't defined` (or `'IconNames'`); `input.` gives `AttributeError: 'function' object has no attribute ...` | `"basic" is not defined` | a MakeCode name typed into MicroPython | The [MicroPython table](#micropython-weeks-5-and-6-pythonmicrobitorg) above translates it |
+| `NameError: name 'display' isn't defined`, `name 'speech' isn't defined` | | a missing `from microbit import *` or `import speech` at the top | Add it at the top |
+| `AttributeError: 'MicroBitDisplay' object has no attribute 'scrol'` | | a typo after the dot | Compare it letter by letter |
+| `TypeError: can't convert 'int' object to str implicitly` | `Operator "+" not supported for this combination of types` | a number joined to words with `+` (the adventure's gold) | Put the number through `str()`: `"You have " + str(gold) + " gold"` |
+
+More on finding bugs in MicroPython: Week 5's [When it goes wrong](tutorials/w5_when_it_goes_wrong.md).
 
 More: https://microbit-micropython.readthedocs.io/

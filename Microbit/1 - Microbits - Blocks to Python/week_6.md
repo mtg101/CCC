@@ -60,6 +60,11 @@ Try your code in the editor's simulator first (but the simulator can't show dist
 - **Missed this class, or want to play at home?** [The finished code](tutorials/w6_finished_code.md): every program from this week's tutorials, ready to copy and paste. **Not in class:** you learn by typing it and fixing it, so if you're stuck, ask an assistant.
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). Everything we do in class also works in the simulator at home, for free.
 
+### For families
+- **What we did:** Your child worked in a pair on a radio treasure hunt: one micro:bit hidden as a beacon, the other a detector that reads how strong its signal is, tuned by measuring, as engineers do.
+- **At home:** Copy the programs from [the finished code](tutorials/w6_finished_code.md) at [python.microbit.org](https://python.microbit.org/). The hunt needs two micro:bits; the [Python Hackers course](../2%20-%20Microbits%20-%20Python%20Hackers/README.md) is the club's next step.
+- **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+
 ---
 
 [← Week 5](week_5.md) · [All weeks](students.md)

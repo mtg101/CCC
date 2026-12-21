@@ -138,14 +138,14 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="100" y="750" class="tiny2">a 3-pin JST lead,</text>
 <text x="100" y="770" class="tiny2">its wires' ends</text>
 <text x="100" y="790" class="tiny2">stripped bare</text>
-<path d="M158,876 C158,730 358.0,744 358.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M158,876 C158,730 358.0,744 358.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="355.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
-<text x="374.0" y="604" class="tiny2 left">DIN</text>
-<path d="M172,876 C172,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M172,876 C172,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M158,876 C158,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M158,876 C158,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="539.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="558.0" y="604" class="tiny2 left">5V</text>
+<path d="M172,876 C172,730 358.0,744 358.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M172,876 C172,730 358.0,744 358.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="355.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
+<text x="374.0" y="604" class="tiny2 left">DIN</text>
 <path d="M186,876 C186,730 634.0,744 634.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
 <path d="M186,876 C186,730 634.0,744 634.0,614" fill="none" stroke="#f4f4f4" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="631.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
@@ -200,7 +200,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="122" y="1060" class="note left">A JST lead plugged onto the strip's input plug, its wires' ends stripped bare.</text>
 <line x1="72" y1="1081" x2="106" y2="1081" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1081" x2="106" y2="1081" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1086" class="note left">Pin 1 to the green wire (DIN). Not pin 0: the music comes out of pin 0.</text>
+<text x="122" y="1086" class="note left">Pin 1 to the green wire, the middle one (DIN). Not pin 0: the music comes out of pin 0.</text>
 <line x1="72" y1="1107" x2="106" y2="1107" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1107" x2="106" y2="1107" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
 <text x="122" y="1112" class="note left">3V to the red wire (5V).</text>

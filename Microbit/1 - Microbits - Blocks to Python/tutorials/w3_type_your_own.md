@@ -22,6 +22,8 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 
 **Type it exactly as shown.** Computers are fussy: capital letters, dots, brackets, quotes and colons `:` all matter. So do the **indents**: the lines pushed in, under each `def`. When you press **Enter** after a line ending in `:`, the editor pushes the next line in for you. To come back out for the line after, press **Backspace**. (Pushing a line in by hand? Press **Tab**.)
 
+**Predict first:** what do you think it'll do before you press anything at all? (Look for the line that isn't inside a `def`.)
+
 **Did it work?** The simulator scrolls **Hello!**. Click **A**: a heart. Click **B**: your name. A red squiggly line under something means a typing mistake: hover over it, and check that line against the code above.
 
 ![Typing in MakeCode's Python editor: after the def line and Enter, the next line starts pushed in. After that line, Enter then Backspace comes back out for the line after.](../images/week_3/indent.gif)

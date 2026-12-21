@@ -3,7 +3,7 @@
 Make a strip of 30 coloured lights flash red and blue, then your own patterns. A new program, in https://python.microbit.org/. There's one strip between two: share it with the person next to you, and take turns.
 
 ### Clip it on
-Three crocodile clips: the micro:bit's **pin 1** to the **green** wire, **3V** to **red**, **GND** to **white**, on the JST lead plugged onto the strip (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).
+Three crocodile clips: the micro:bit's **pin 1** to the **green** wire (the middle one), **3V** to **red**, **GND** to **white**, on the JST lead plugged onto the strip (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).
 
 ![Wiring diagram: a JST lead plugged onto the strip, and crocodile clips from the micro:bit's pin 1 to its green wire, 3V to red, and GND to white.](../diagrams/xmas_microbit_power.png)
 
@@ -37,10 +37,13 @@ while True:
 
 [Send it to your micro:bit](../week_5.md#send-it-to-your-microbit), with the strip clipped on. It should flash red, then blue. Nothing lights? Check each clip is on the right wire and gripping the metal.
 
+**Predict first:** what do you think will happen if you put a `#` at the start of the `np.show()` line? Send it and see, then take the `#` out again.
+
 ### Change it
 - Write a function `chase(colour)` that lights one light at a time along the strip.
 - Or `twinkle()`, that lights a random light (`random.randint(0, 29)`, with `import random` at the top).
-- **Challenge:** button A and B change between your patterns. Keep whole-strip flashes slower than 3 a second (a `sleep` of 300 or more).
+- **Keep flashes slow:** no more than 3 whole-strip flashes a second (a `sleep` of 300 or more between them), and don't make a strobe. Fast flashing can make some people ill.
+- **Challenge:** button A and B change between your patterns.
 - **Sound and lights together?** Fine: the strip's on pin 1, and sound comes out of the speaker and pin 0, so add a tune when a pattern starts.
 
 ---

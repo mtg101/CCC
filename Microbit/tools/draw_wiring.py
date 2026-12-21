@@ -56,6 +56,8 @@ The PNG is made by Edge or Chrome in headless mode (no window). Plain Python 3, 
 
 import shutil
 import subprocess
+import tempfile
+import time
 import sys
 from pathlib import Path
 
@@ -266,14 +268,14 @@ STRIP_DISTANCE = {
 
 
 # Tree lights: a whole strip (30 lights; 6 drawn, then dots), with a 3-pin JST lead plugged onto its own plug (December 2026: in place of
-# the converter and jumper wires), the lead's wires stripped at the ends for the crocodile clips. Our strip's lead: red power, white GND,
-# green data. Powered by the micro:bit itself, from its 3V pin: no breakout, no extra power supply.
+# the converter and jumper wires), the lead's wires stripped at the ends for the crocodile clips. Our strip's lead, across its plug: white GND, green data in the middle,
+# red power. Powered by the micro:bit itself, from its 3V pin: no breakout, no extra power supply.
 # Each wire's pin sits right under the micro:bit pin it's clipped to.
 XMAS_3V = {
     "title": "Tree lights: a light strip on crocodile clips",
     "breadboard": False,
-    "strip": {"x": 190, "y": 900, "leds": 6, "jst": {"gap": 160},
-              "cable": {"CABLE_DIN": ("DIN", "green", "1"), "CABLE_5V": ("5V", "red", "3V"),
+    "strip": {"x": 190, "y": 900, "leds": 6, "jst": {"gap": 160, "plug": ["CABLE_5V", "CABLE_DIN", "CABLE_GND"]},
+              "cable": {"CABLE_5V": ("5V", "red", "3V"), "CABLE_DIN": ("DIN", "green", "1"),
                         "CABLE_GND": ("GND", "white", "GND")},
               "more": True, "label": "Light strip: 30 lights"},
     "wires": [
@@ -284,7 +286,7 @@ XMAS_3V = {
     "notes_head": "The crocodile clips",
     "notes": [
         (None, "A JST lead plugged onto the strip's input plug, its wires' ends stripped bare."),
-        ("green", "Pin 1 to the green wire (DIN: data in, where your code talks to the lights). Not pin 0: sound comes out of pin 0."),
+        ("green", "Pin 1 to the green wire, the middle one (DIN: data in, for your code). Not pin 0: sound comes out of pin 0."),
         ("red", "3V to the red wire (5V). The lights run happily on 3 V, just a bit dimmer."),
         ("black", "GND to the white wire (GND)."),
         (None, "No extra power: the micro:bit's USB cable or battery pack powers the lights too."),
@@ -298,8 +300,8 @@ XMAS_3V = {
 STRIP_TEST = {
     "title": "Testing a strip: the JST lead",
     "breadboard": False,
-    "strip": {"x": 300, "y": 900, "leds": 5, "jst": {"gap": 210}, "more": True,
-              "cable": {"CABLE_DIN": ("data", "green", "1"), "CABLE_5V": ("power", "red", "3V"),
+    "strip": {"x": 300, "y": 900, "leds": 5, "jst": {"gap": 210, "plug": ["CABLE_5V", "CABLE_DIN", "CABLE_GND"]}, "more": True,
+              "cable": {"CABLE_5V": ("power", "red", "3V"), "CABLE_DIN": ("data", "green", "1"),
                         "CABLE_GND": ("GND", "white", "GND")},
               "label": "The light strip, still whole (30 lights)"},
     "wires": [
@@ -311,7 +313,7 @@ STRIP_TEST = {
     "notes": [
         (None, "1. Plug the JST lead onto the strip's input plug (the arrows on the strip point away from it)."),
         (None, "2. The lead's wire ends are stripped bare, ready for the clips."),
-        ("green", "3. Pin 1 to the green wire (data)."),
+        ("green", "3. Pin 1 to the green wire, the middle one (data)."),
         ("red", "4. 3V to the red wire (power)."),
         ("black", "5. GND to the white wire."),
         ("warn", "Go by the strip's labels if your lead's colours differ. Clip on firmly."),
@@ -349,8 +351,8 @@ FRUIT_PIANO = {
 TECHNO_BIT_STRIP = {
     "title": "Techno:bit: a light strip that plays along",
     "breadboard": False,
-    "strip": {"x": 190, "y": 900, "leds": 6, "jst": {"gap": 160},
-              "cable": {"CABLE_DIN": ("DIN", "green", "1"), "CABLE_5V": ("5V", "red", "3V"),
+    "strip": {"x": 190, "y": 900, "leds": 6, "jst": {"gap": 160, "plug": ["CABLE_5V", "CABLE_DIN", "CABLE_GND"]},
+              "cable": {"CABLE_5V": ("5V", "red", "3V"), "CABLE_DIN": ("DIN", "green", "1"),
                         "CABLE_GND": ("GND", "white", "GND")},
               "more": True, "label": "Light strip: up to 30 lights"},
     "wires": [
@@ -361,7 +363,7 @@ TECHNO_BIT_STRIP = {
     "notes_head": "The crocodile clips",
     "notes": [
         (None, "A JST lead plugged onto the strip's input plug, its wires' ends stripped bare."),
-        ("green", "Pin 1 to the green wire (DIN). Not pin 0: the music comes out of pin 0."),
+        ("green", "Pin 1 to the green wire, the middle one (DIN). Not pin 0: the music comes out of pin 0."),
         ("red", "3V to the red wire (5V)."),
         ("black", "GND to the white wire (GND)."),
         ("warn", "Clip on firmly, right round the rings: a loose clip makes the lights show only red."),
@@ -1477,7 +1479,10 @@ def svg_cable(out, circuit):
         out.append(f'<text x="{(x + sx) / 2 + 15}" text-anchor="middle" y="{y - 26}" class="tiny2">(came with the strip)</text>')
         for i, line in enumerate(("male-to-male", "jumper wires,", "pushed into", "the Grove plug")):
             out.append(f'<text x="{x - 90}" y="{y - 150 + i * 20}" class="tiny2">{line}</text>')
-    order = sorted(st["cable"].items(), key=lambda kv: PIN_X[kv[1][2]])
+    if jst and "plug" in jst:                     # the lead's real wire order across its plug, left to right
+        order = [(key, st["cable"][key]) for key in jst["plug"]]
+    else:
+        order = sorted(st["cable"].items(), key=lambda kv: PIN_X[kv[1][2]])
     for k, (key, (name, colour, _)) in enumerate(order):
         tx, ty = where(key, circuit)
         wx = x - 32 + k * 14                         # where the wire leaves the top of the plug
@@ -1663,9 +1668,21 @@ def make_png(svg_path, png_path, height):
     if not browser:
         print("no Edge or Chrome found, so no PNG (the SVG is fine on its own)")
         return
-    subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
-                    f"--window-size={WIDTH},{height}", f"--screenshot={png_path}", svg_path.as_uri()],
-                   check=True, capture_output=True)
+    png_path.unlink(missing_ok=True)   # so a PNG left from before can't pass for a new one
+    for attempt in range(3):           # Edge now and then returns without writing it: try again
+        # Its own throwaway profile: without one, a browser already open can take the job and quietly write nothing.
+        with tempfile.TemporaryDirectory() as profile:
+            subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
+                            f"--user-data-dir={profile}", f"--window-size={WIDTH},{height}", f"--screenshot={png_path}",
+                            svg_path.as_uri()], capture_output=True)
+            for _ in range(20):
+                if png_path.exists():
+                    break
+                time.sleep(0.5)
+        if png_path.exists():
+            break
+    if not png_path.exists():
+        raise SystemExit(f"the browser didn't write {png_path}")
     print(f"wrote {png_path}")
 
 

@@ -42,6 +42,39 @@ while True:
     sleep(1000)
 ```
 
+### Your turn: your own animation (one answer: yours can be different)
+From: [its tutorial](w6_beacon.md)
+
+```python
+from microbit import *
+import radio
+
+radio.on()
+radio.config(group=7)   # your pair's number
+
+tower = Image("00000:"
+              "00000:"
+              "00900:"
+              "00900:"
+              "09990")
+wave1 = Image("00000:"
+              "09090:"
+              "00900:"
+              "00900:"
+              "09990")
+wave2 = Image("90009:"
+              "04040:"
+              "00900:"
+              "00900:"
+              "09990")
+beep = [wave1, wave2, tower]
+
+while True:
+    radio.send("beep")
+    display.show([Image.HEART_SMALL, Image.HEART], delay=150, wait=False)
+    sleep(1000)
+```
+
 ### Your detector, finished (Steps 1 to 6)
 From: [its tutorial](w6_detector.md). Needs a beacon (The beacon, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements.
 

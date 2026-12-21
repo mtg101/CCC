@@ -902,9 +902,9 @@ basic.forever(on_forever)
     basic.pause(500)
 input.on_button_pressed(Button.A, on_button_pressed_a)
 `,
-  eight_ball: `answers = ["Yes", "No", "Maybe", "Ask again", "Definitely"]
+  eight_ball: `answers = ["Yes", "No", "Maybe", "Ask again", "Definitely", "No way"]
 def on_gesture_shake():
-    basic.show_string(answers[randint(0, 4)])
+    basic.show_string(answers[randint(0, 5)])
 input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 `,
   debug: `def on_gesture_shake():

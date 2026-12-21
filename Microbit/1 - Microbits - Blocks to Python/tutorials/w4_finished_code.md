@@ -22,8 +22,8 @@ basic.show_string(answers[1])
 From: [its tutorial](w4_magic_8ball.md)
 
 ```python
-answers = ["Yes", "No", "Maybe", "Ask again", "Definitely", "No way",
-           "Of course", "Never", "Probably", "I doubt it"]
+answers = ["Yes", "No", "Maybe", "Ask again", "Definitely",
+           "No way"]
 
 def on_gesture_shake():
     basic.show_string(answers[randint(0, len(answers) - 1)])
@@ -102,6 +102,18 @@ def on_forever():
     for picture in pictures:
         basic.show_icon(picture)
 basic.forever(on_forever)
+```
+
+### Your turn: a list of names (one answer: yours can be different)
+From: [its tutorial](w4_loops_and_lists.md)
+
+```python
+names = ["Ada", "Sam", "Priya"]
+
+def on_button_pressed_b():
+    for name in names:
+        basic.show_string(name)
+input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
 ### Copy me: a memory game (all four steps)

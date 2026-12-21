@@ -45,6 +45,8 @@ else:
     speech.say("Zzzzz.")
 ```
 
+**Predict first:** what do you think happens if you press **A** while it's still talking, before the `?` shows? Try it, then read on.
+
 - **The first two lines forget any presses from before.** `was_pressed()` remembers a press until something asks, so a press made while it was still talking would answer straight away, before you'd heard the choice. Asking once, and ignoring the answer, wipes it.
 - **`return`** hands back the answer and leaves the function straight away, so it stops the `while True` inside it too.
 - **`def choose` goes at the top**, above the story: Python runs from the top down, so a function has to be written before the line that uses it.
@@ -76,6 +78,7 @@ while True:
 - **`if`, `elif`, `elif`:** only one place's part runs each time round the loop: the one whose name is in `place`.
 - **`break`** stops the loop: the end of the story.
 - In the cave, B doesn't change `place`, so you're still in the cave next time round.
+- **Call `choose()` once at each choice.** Each `if` uses it once, and `else` catches the other button. Writing `if choose() == "A":` and then `elif choose() == "B":` waits for **two** presses. Need it more than once? Keep the answer in a variable first: `answer = choose()`, then `if answer == "A":`.
 
 **Did it work?** Find your way home: A, then A. Then try B in the cave, and B in the forest.
 

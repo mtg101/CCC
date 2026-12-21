@@ -45,6 +45,8 @@ while True:
 
 **Test it:** press **▶** on the simulator, then click its **A** button. A heart? It works. An error instead? Check the line it names for a typo, a missing `:` or a line not pushed in.
 
+**Predict first:** add `display.scroll("Hi")` on a new line at the very bottom, under the loop and not pushed in. When do you think it'll scroll? Press **▶** and see, then take that line out again.
+
 **Try it:** add button B, with its own `if button_b.was_pressed():` inside the same loop, showing a different picture. Then shaking: `if accelerometer.was_gesture('shake'):` (`'shake'` and `"shake"` are the same: Python lets you use either kind of quote, as long as both ends match). Everything your program reacts to goes in the one loop, with an `if` for each.
 
 ### 3. Different names

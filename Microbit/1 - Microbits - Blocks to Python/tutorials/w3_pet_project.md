@@ -32,6 +32,8 @@ show_mood()
 - **`and`** means both: it's only happy with lots of food **and** lots of fun.
 - **`elif`** means "else if": checked only if the ones above it weren't true. **`else`** catches everything left.
 
+**Predict first:** `food` and `fun` are both 3. Which face do you think it'll show: sad, happy or "meh"?
+
 **Did it work?** It shows a "meh" face. Change `food = 3` to `food = 0`: sad. Make both 5: happy. Put them back to 3.
 
 ### Step 2: look after it
@@ -70,7 +72,7 @@ def on_forever():
 basic.forever(on_forever)
 ```
 
-`food -= 1` takes 1 away: the opposite of `+=`. **Did it work?** Leave it alone and watch: it goes from happy to "meh" to sad. Now it needs you!
+`food -= 1` takes 1 away: the opposite of `+=`. **Predict first:** click **A** and **B** until it's happy, then leave it alone. How many seconds until it looks sad? **Did it work?** Leave it alone and watch: it goes from happy to "meh" to sad. Now it needs you!
 
 ### Step 4: bedtime
 Touch the **logo** (the gold oval on the front) to put it to sleep, and again to wake it. Asleep, it doesn't get hungry or bored. Make these changes:
@@ -134,10 +136,16 @@ The micro:bit V2 has a speaker. Add a giggle when it's fed, and a happy sound wh
 
 That's a long line to type: flip to **Blocks**, find **play sound giggle** in **Music**, drop it inside the **if** in **on button A pressed** (under **change food by 1**), change **until done** to **in background**, and flip back to see where MakeCode puts it. **Then [download your code to the micro:bit](../../connecting.md)** and look after your pet on a real micro:bit, on battery.
 
+### Your turn: shake it
+No code to copy this time: write it yourself. When you **shake** your pet, it gets dizzy: it shows a surprised face, and loses 1 fun (but never goes below 0).
+
+**Hint:** you've seen every piece already. The shake is the dice's, from [Week 3's Start here](../week_3.md#start-here-week-1s-dice-flipped-to-python), and losing fun without going below 0 is in Step 3. Don't forget `global`. Test it with **SHAKE** on the simulator.
+
+**Stuck?** Ask your partner or the person next to you first, then an assistant.
+
 ### Change it
 - **A sleeping pet can't eat:** pressing A while it's asleep does nothing. (Hint: `if food < 5 and not asleep:`.)
 - **Too easy? Too hard?** Change the `5000`, or make fun go down faster than food.
-- **Shake it:** shaking makes it dizzy (`IconNames.SURPRISED`), and it loses some fun.
 - **Your own pet:** its own faces (**show leds**, flipped from Blocks), its own sounds, and a name it scrolls when it wakes up.
 
 ---

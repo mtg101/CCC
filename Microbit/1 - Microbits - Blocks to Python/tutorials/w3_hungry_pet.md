@@ -20,6 +20,8 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.A, on_button_pressed_a)
 ```
 
+**Predict first:** `food` starts at 3. What number will it show the first time you click **A**? And the third time?
+
 **Did it work?** The simulator scrolls **Biscuit**. Click **A**: it shows 4, then 5, then 6...
 
 - **`=` doesn't mean "equals"** here. It means "put this in the box". So `food = food + 1` means "take what's in `food`, add 1, and put it back".

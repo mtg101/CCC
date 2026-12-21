@@ -22,14 +22,22 @@ while True:
     sleep(100)
 ```
 
-**Test it:** in the simulator, press **▶**, then the **▷** next to **shake** under the micro:bit. You should see a surprised face and hear an answer. Then [send it to your micro:bit](../week_5.md#send-it-to-your-microbit) and shake that. The speech is quiet and robotic: hold the micro:bit near your ear.
+**Predict first:** what do you think the lights will show while it's talking? And when it's finished?
+
+**Test it:** in the simulator, press **▶**, then the **▷** next to **shake** under the micro:bit. You should see a surprised face and hear an answer. Then [send it to your micro:bit](../week_5.md#send-it-to-your-microbit) and shake that. The speech is quiet and robotic: hold the micro:bit near your ear. **Can't hear it?** Show the words on the lights too: keep the answer in a variable, `answer = random.choice(answers)`, then `speech.say(answer)` and `display.scroll(answer)`.
 
 A message scrolls across the lights instead? That's an error: see [When it goes wrong](w5_when_it_goes_wrong.md), next.
+
+### Your turn: press A to ask
+No code to copy this time: write it yourself. Press **A**, and the 8-ball says "Ask me a question" out loud. Press **B**, and it says something of your own.
+
+**Hint:** it's the button program from [What's different](w5_whats_different.md): an `if` for each button, inside the same loop as the shake, with `speech.say` instead of a picture.
+
+**Stuck?** Ask the person next to you first, then an assistant.
 
 ### Change it
 - Your own answers (20 of them!).
 - A different face for thinking.
-- Make it say "Ask me a question" when you press A.
 
 ---
 

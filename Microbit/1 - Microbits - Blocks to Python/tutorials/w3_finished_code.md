@@ -103,6 +103,67 @@ def on_logo_pressed():
 input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
 ```
 
+### Your turn: shake it (one answer: yours can be different)
+From: [its tutorial](w3_pet_project.md)
+
+```python
+food = 3
+fun = 3
+asleep = False
+
+def show_mood():
+    if asleep:
+        basic.show_icon(IconNames.ASLEEP)
+    elif food == 0 or fun == 0:
+        basic.show_icon(IconNames.SAD)
+    elif food >= 4 and fun >= 4:
+        basic.show_icon(IconNames.HAPPY)
+    else:
+        basic.show_icon(IconNames.MEH)
+
+show_mood()
+
+def on_button_pressed_a():
+    global food
+    if food < 5:
+        food += 1
+        music.play(music.builtin_playable_sound_effect(soundExpression.giggle), music.PlaybackMode.IN_BACKGROUND)
+    show_mood()
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    global fun
+    if fun < 5:
+        fun += 1
+        music.play(music.builtin_playable_sound_effect(soundExpression.happy), music.PlaybackMode.IN_BACKGROUND)
+    show_mood()
+input.on_button_pressed(Button.B, on_button_pressed_b)
+
+def on_forever():
+    global food, fun
+    basic.pause(5000)
+    if not asleep:
+        if food > 0:
+            food -= 1
+        if fun > 0:
+            fun -= 1
+    show_mood()
+basic.forever(on_forever)
+
+def on_logo_pressed():
+    global asleep
+    asleep = not asleep
+    show_mood()
+input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
+
+def on_gesture_shake():
+    global fun
+    basic.show_icon(IconNames.SURPRISED)
+    if fun > 0:
+        fun -= 1
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+```
+
 ---
 
 Back to [Week 3's page](../week_3.md).

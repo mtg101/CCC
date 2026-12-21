@@ -11,7 +11,7 @@ When code runs but does the wrong thing, it helps to slow it right down. MakeCod
 2. Click the **bug button** under the simulator. The debugger's buttons appear above your code, and a **Variables** panel.
 3. Add a **breakpoint**, a place where the code will stop and wait: click just to the left of the line number of `led.plot(x, 2)`. A red dot appears.
 4. Click the green **restart** arrows in the debugger's buttons above your code (the simulator's own restart is greyed out while you're debugging): the code runs again from the top, and stops at the red dot. That line is highlighted: it's the next one to run. The **Variables** panel shows `x` is 0.
-5. Click **Step over**: one line runs, and the highlight moves on. Keep clicking. Watch `x` go up, and the lights come on one at a time.
+5. **Predict first:** `x` is 0 now. What's the biggest number you think it'll get to? Click **Step over**: one line runs, and the highlight moves on. Keep clicking. Watch `x` go up, and the lights come on one at a time.
 
 **Step over or step into?** When the highlighted line uses a `def` of your own, **Step into** goes inside it, one line at a time. **Step over** runs the whole thing in one go and stops on the next line. **Continue** runs until the next red dot. To stop debugging, click the **bug button** again.
 

@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I typed the dice code, but there's a red line under `randint`", not just "it's broken".
 
-Here's a secret: **your blocks have been Python all along.** Today you flip between the two, learn to read Python, and type your first program.
+Here's a secret: **every block you've used has a Python version, and MakeCode can show it to you.** Same program, different writing. Today you flip between the two, learn to read Python, and type your first program.
 
 **Coming up, at the end:** this week's big project, a pet to look after: your first big program. First, a warm up, to get you there.
 
@@ -64,8 +64,13 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 
 ### Before you go
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
-- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. Anyone with the link can see it, so don't put your full name, school or photo in it. More: [Keeping your projects](../saving.md).
 - **Missed this class, or want to play at home?** [The finished code](tutorials/w3_finished_code.md): every program from this week's tutorials, ready to copy and paste. **Not in class:** you learn by typing it and fixing it, so if you're stuck, ask an assistant.
+
+### For families
+- **What we did:** Your child found that every MakeCode block has a Python version, which MakeCode can show, and started reading and typing Python, building up to a virtual pet that needs feeding.
+- **At home:** Open their **Share** link at [makecode.microbit.org](https://makecode.microbit.org/), or copy a program from [the finished code](tutorials/w3_finished_code.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen.
+- **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 

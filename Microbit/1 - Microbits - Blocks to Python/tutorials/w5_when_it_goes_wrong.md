@@ -11,7 +11,7 @@ In Blocks, lots of mistakes were impossible: a block only clicks in where it fit
 ### Errors: read the line number
 When a running program hits an error, the micro:bit **scrolls a message across its lights**, like `line 12 NameError`. The message can be confusing, but the **line number** tells you where to look: the editor numbers every line down the left. Check that line, and the one above it.
 
-**Try it:** in your 8-ball, misspell `answers` as `anwsers` on the `random.choice` line. Press **▶** and shake it in the simulator (then on your micro:bit, if you like: [send it](../week_5.md#send-it-to-your-microbit)), and watch. Which line does it say? (The editor may spot it first, with a red squiggle: run it anyway, and read the line number.) (`NameError` means "I don't know that name".) Fix it.
+**Try it:** in your 8-ball, misspell `answers` as `anwsers` on the `random.choice` line. **Predict first:** will it go wrong as soon as you press **▶**, or only when you shake it? Press **▶** and shake it in the simulator (then on your micro:bit, if you like: [send it](../week_5.md#send-it-to-your-microbit)), and watch. Which line does it say? (The editor may spot it first, with a red squiggle: run it anyway, and read the line number.) (`NameError` means "I don't know that name".) Fix it.
 
 ### Wrong answers: make it tell you, with `print`
 In Week 4, MakeCode's **debugger** let you run your code one line at a time and watch the variables. This editor doesn't have one. So programmers use the oldest trick there is, and it works on every computer: make the program **tell you what it's doing**.

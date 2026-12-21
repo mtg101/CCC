@@ -33,7 +33,7 @@ while True:
 - **Why not check the message?** On your group number, the only micro:bit sending is your beacon, so every message is a beep: you don't need to read it. (And `receive_full()` gives you the message as raw radio bytes, not the word `"beep"`: [challenge 4](w6_challenges.md) shows how to turn it back into words.)
 - **`sleep(50)`** waits a moment, then the loop asks again: 20 times a second, so a beep never waits long.
 
-[Send your code](../week_6.md#send-it-to-your-microbit) to the micro:bit, battery pack on. Test it: walk the detector away from your beacon, then back. Watch the number change. Nothing shows? Check the beacon's animation is playing, and both have the same group number. It's slow to read, and a bit behind (the beacon's messages pile up while the number scrolls): Step 4 fixes that.
+[Send your code](../week_6.md#send-it-to-your-microbit) to the micro:bit, battery pack on. **Predict first:** when you walk away from your beacon, will the number go up or down? Test it: walk the detector away from your beacon, then back. Watch the number change. Nothing shows? Check the beacon's animation is playing, and both have the same group number. It's slow to read, and a bit behind (the beacon's messages pile up while the number scrolls): Step 4 fixes that.
 
 ### Step 2: smooth it out
 Stand still and watch: the number jumps about, even when nothing moves. Smooth it by taking the **average** of the last 3 readings, with a list. Before the `while True:`, add:
@@ -83,6 +83,8 @@ FAR = -100   # your "as far as you're allowed" number: shows 0
 ```
 
 The first line works out how far your strength is between `FAR` and `NEAR`, as a number from 0 to 9. `max(0, level)` gives whichever is bigger, `0` or `level`, so it's never below 0. `min(9, ...)` gives whichever is smaller, so it's never above 9. [Send your code to the micro:bit](../week_6.md#send-it-to-your-microbit) again: you should see a single digit that goes up as you walk closer.
+
+**Predict first:** look at your table. What level from 0 to 9 do you think it'll show at the classroom door?
 
 **Test it:** walk back to each place you measured. Does it show about the level you'd expect? Does it hit 9 too soon, when you're still across the room? Then make `NEAR` closer to 0 (try -40). Does it stay at 0 in the next room? Then make `FAR` further below 0. Change one number at a time, and test again.
 

@@ -24,13 +24,13 @@ speech.say("Hello! I am a micro:bit")
 
 The first two lines ask for the parts of Python you need: `from microbit import *` gets everything for the micro:bit (the `*` means "all of it"), and `import speech` adds the talking part (programmers call a part like that a **module**). More on that in [what's different](tutorials/w5_whats_different.md).
 
-Press **▶** on the simulator to try it, then [send it to your micro:bit](#send-it-to-your-microbit). Make it say your name. Make it say something silly.
+Press **▶** on the simulator to try it, then [send it to your micro:bit](#send-it-to-your-microbit). Make it say your name. Make it say something silly. Hard to hear? Show it on the lights too, with `display.scroll("Hello!")`.
 
 ### Today
 Each one opens in a new tab. Go in order.
 
 **Warm up:**
-1. **Things only MicroPython can do:** you've made it talk. Now **[four sounds at once](tutorials/w5_techno.md)**: try to play two tunes at once in MakeCode's blocks (you can't), then make beats in the Techno:bit tracker's Beat maker, where MicroPython plays four, and send them to your micro:bit.
+1. **Things only MicroPython can do:** you've made it talk. Now **[four sounds at once](tutorials/w5_techno.md)**: try to play two tunes at once in MakeCode's blocks (you can't), then send a song from the Techno:bit tracker to your micro:bit and hear MicroPython play four.
 2. **[What's different from MakeCode](tutorials/w5_whats_different.md):** a quick look round the editor, then no "on button pressed" here: a loop that keeps checking instead.
 3. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
    - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
@@ -45,6 +45,7 @@ Everything from the warm up, in one program: your micro:bit tells a story out lo
 5. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
 
 ### More
+- **[Make your own music](tutorials/w5_techno.md#more-make-your-own-music)** in the Techno:bit tracker: your own beats, more example songs, the full Tracker, and lights that play along.
 - **[Find your way round the editor](tutorials/w5_editor.md):** the full tour: where the help is, the hidden extras in **API**, the sensors and the popup list.
 - The official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop as the adventure. Press **Open in Python** on its page to open it in the editor.
 - **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
@@ -68,6 +69,11 @@ Try your code in the editor's simulator first. Then plug your micro:bit in with 
 - Unclip the strip and put it and the clips back where an assistant says.
 - python.microbit.org has no share links. Everything on this week's pages is there to type in again at home: copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
 - **Missed this class, or want to play at home?** [The finished code](tutorials/w5_finished_code.md): every program from this week's tutorials, ready to copy and paste. **Not in class:** you learn by typing it and fixing it, so if you're stuck, ask an assistant.
+
+### For families
+- **What we did:** Your child moved to real Python (MicroPython, at [python.microbit.org](https://python.microbit.org/)): a micro:bit that talks, a light strip, and a talking choose-your-own-adventure story.
+- **At home:** python.microbit.org has no share links: type a program in again from [the finished code](tutorials/w5_finished_code.md), with their own changes from their paper. No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen. The [Christmas lights guide](christmas_lights.md) works in Python too.
+- **Buying:** Want the bits? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack); for the lights, the [light strip](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) (about £6 plus postage, The Pi Hut), [JST leads](https://www.amazon.co.uk/dp/B01DC0KIT2) to plug onto it (£11.99 for 10, Amazon; the wire ends need stripping) and [crocodile leads](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads) (£3.60 for 10, Kitronik). Prices checked December 2026.
 
 ---
 

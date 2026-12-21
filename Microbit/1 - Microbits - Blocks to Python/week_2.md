@@ -54,8 +54,13 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 ### Before you go
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
 - **Missed this class, or want to play at home?** [The finished projects](tutorials/w2_finished_projects.md): every project from this week, finished, to open in MakeCode. **Not in class:** you learn by building it, so if you're stuck, ask an assistant.
-- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. Anyone with the link can see it, so don't put your full name, school or photo in it. More: [Keeping your projects](../saving.md).
 - Unclip everything and put the strip, crocodile clips, headphones and fruit back where an assistant says. Don't eat the fruit: lots of hands and clips have been on it!
+
+### For families
+- **What we did:** Your child sent radio messages between two micro:bits, made a fruit piano (fruit conducts a tiny, safe current from the micro:bit's own battery) and lit a colour light strip, all wired with crocodile clips.
+- **At home:** Open their **Share** link, or [the finished projects](tutorials/w2_finished_projects.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen. The [Christmas lights guide](christmas_lights.md) is a project to build at home with a grown-up.
+- **Buying:** Want the bits? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack); for the lights, the [light strip](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) (about £6 plus postage, The Pi Hut), [JST leads](https://www.amazon.co.uk/dp/B01DC0KIT2) to plug onto it (£11.99 for 10, Amazon; the wire ends need stripping) and [crocodile leads](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads) (£3.60 for 10, Kitronik). Prices checked December 2026.
 
 ---
 

@@ -3,7 +3,8 @@
 // exactly the code the tests run. make_finished_code.js writes the pages from this list; test_code.js checks
 // they still match (rerun make_finished_code.js after changing a tutorial or this list).
 //
-// Only the tutorials' own programs: no challenge answers (they stay challenges), no bug hunts or
+// Only the tutorials' own programs, plus one answer to each week's Your turn (its page gives no code, so anyone who
+// missed it still has one): no challenge answers (they stay challenges), no bug hunts or
 // "read the code" puzzles (the code's already on their pages, and the point is working it out).
 //   [case name, title on the page, the tutorial it comes from, and a note if it needs one]
 
@@ -13,6 +14,7 @@ module.exports = {
     ["Week 3 Type one yourself", "Type one yourself", "tutorials/w3_type_your_own.md"],
     ["Week 3 A hungry pet", "A hungry pet", "tutorials/w3_hungry_pet.md"],
     ["Week 3 Pet project: step 5", "A pet to look after (all five steps)", "tutorials/w3_pet_project.md"],
+    ["Week 3 Your turn: shake it", "Your turn: shake it (one answer: yours can be different)", "tutorials/w3_pet_project.md"],
   ] },
   4: { editor: "makecode", entries: [
     ["Week 4 Start here: answers[1]", "Start here: a list", "week_4.md"],
@@ -23,6 +25,7 @@ module.exports = {
     ["Week 4 Loops and lists: a tune from a list", "Loops and lists: a tune from a list", "tutorials/w4_loops_and_lists.md"],
     ["Week 4 Loops and lists: a loop inside a loop", "Loops and lists: a loop inside a loop", "tutorials/w4_loops_and_lists.md"],
     ["Week 4 Loops and lists: a list of pictures (IconNames.DUCK)", "Loops and lists: a list of pictures", "tutorials/w4_loops_and_lists.md"],
+    ["Week 4 Your turn: a list of names", "Your turn: a list of names (one answer: yours can be different)", "tutorials/w4_loops_and_lists.md"],
     ["Week 4 Copy me: step 4", "Copy me: a memory game (all four steps)", "tutorials/w4_copy_me.md"],
     ["Week 4 More jobs: a waving stick person", "More jobs: a waving stick person", "tutorials/w4_more_jobs.md"],
     ["Week 4 More jobs: a combo score", "More jobs: a combo score", "tutorials/w4_more_jobs.md"],
@@ -32,6 +35,7 @@ module.exports = {
     ["Week 5 Start here: make it talk", "Start here: make it talk", "week_5.md"],
     ["Week 5 What's different: the button loop", "What's different: the button loop", "tutorials/w5_whats_different.md"],
     ["Week 5 A talking magic 8-ball", "A talking magic 8-ball", "tutorials/w5_talking_8ball.md"],
+    ["Week 5 Your turn: press A to ask", "Your turn: press A to ask (one answer: yours can be different)", "tutorials/w5_talking_8ball.md"],
     ["Week 5 When it goes wrong: print", "When it goes wrong: the 8-ball with print", "tutorials/w5_when_it_goes_wrong.md"],
     ["Week 5 The light strip, in Python", "The light strip, in Python", "tutorials/w5_light_strip.md", "Needs the light strip clipped on, as its tutorial shows."],
     ["Week 5 Talking adventure: step 4", "A talking adventure (Steps 1 to 4)", "tutorials/w5_story.md"],
@@ -45,6 +49,7 @@ module.exports = {
   ] },
   6: { editor: "micropython", entries: [
     ["Week 6 The beacon", "The beacon", "tutorials/w6_beacon.md"],
+    ["Week 6 The beacon: your own animation (built-in images)", "Your turn: your own animation (one answer: yours can be different)", "tutorials/w6_beacon.md"],
     ["Week 6 Detector steps 1 to 6, put together as the tutorial says", "Your detector, finished (Steps 1 to 6)", "tutorials/w6_detector.md", "Needs a beacon (The beacon, above) on another micro:bit, with the same group number. Change NEAR and FAR to your own measurements."],
     ["Week 6 Tests: they pass", "Tests that check your code for you", "tutorials/w6_tests.md"],
   ] },

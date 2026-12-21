@@ -29,7 +29,7 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 The ideas are the ones you know from blocks: buttons, loops, `if`, variables. Only the way you write them changes. Blocks only snap in where they fit, so they stop some mistakes. When you type, nothing stops you, and the computer reads every letter exactly as you typed it: spelling, capital letters, brackets and spaces all matter. You'll learn to find and fix those mistakes in the [bug hunt](w3_bug_hunt.md).
 
 ### Change it, by typing
-- Change `6` to `20`. Click **SHAKE** on the simulator a few times to test it. Then flip back to **Blocks**: what happened to the blocks?
+- Change `6` to `20`. Click **SHAKE** on the simulator a few times to test it. **Predict first:** what do you think the blocks will look like now? Say it, then flip back to **Blocks** and check.
 - Change `SHAKE` to `LOGO_UP` (delete `SHAKE`, then type a dot after `Gesture` to see the choices). How do you roll the dice now? (In the simulator, tilt it with your mouse: move the pointer down to the gold pins along the micro:bit's bottom edge.)
 
 ---

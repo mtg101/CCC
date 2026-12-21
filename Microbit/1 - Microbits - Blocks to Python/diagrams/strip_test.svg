@@ -138,14 +138,14 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="210" y="750" class="tiny2">a 3-pin JST lead,</text>
 <text x="210" y="770" class="tiny2">its wires' ends</text>
 <text x="210" y="790" class="tiny2">stripped bare</text>
-<path d="M268,876 C268,730 358.0,744 358.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M268,876 C268,730 358.0,744 358.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
-<rect x="355.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
-<text x="374.0" y="604" class="tiny2 left">data</text>
-<path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
-<path d="M282,876 C282,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M268,876 C268,730 542.0,744 542.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M268,876 C268,730 542.0,744 542.0,614" fill="none" stroke="#d93030" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="539.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
 <text x="558.0" y="604" class="tiny2 left">power</text>
+<path d="M282,876 C282,730 358.0,744 358.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+<path d="M282,876 C282,730 358.0,744 358.0,614" fill="none" stroke="#2f9e44" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="355.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
+<text x="374.0" y="604" class="tiny2 left">data</text>
 <path d="M296,876 C296,730 634.0,744 634.0,614" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
 <path d="M296,876 C296,730 634.0,744 634.0,614" fill="none" stroke="#f4f4f4" stroke-width="4.5" stroke-linecap="round"/>
 <rect x="631.0" y="556" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
@@ -197,7 +197,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="122" y="1080" class="note left">2. The lead's wire ends are stripped bare, ready for the clips.</text>
 <line x1="72" y1="1101" x2="106" y2="1101" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1101" x2="106" y2="1101" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1106" class="note left">3. Pin 1 to the green wire (data).</text>
+<text x="122" y="1106" class="note left">3. Pin 1 to the green wire, the middle one (data).</text>
 <line x1="72" y1="1127" x2="106" y2="1127" stroke="#333" stroke-width="9" stroke-linecap="round"/>
 <line x1="72" y1="1127" x2="106" y2="1127" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
 <text x="122" y="1132" class="note left">4. 3V to the red wire (power).</text>

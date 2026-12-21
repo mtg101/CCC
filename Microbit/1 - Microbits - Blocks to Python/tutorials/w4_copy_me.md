@@ -25,6 +25,8 @@ def show_sequence():
 show_sequence()
 ```
 
+**Predict first:** look at `[0, 1, 1, 0]`. Which arrows do you think it'll show, in what order?
+
 **Did it work?** Left, right, right, left. Why the `clear_screen()`? Try taking it out, and watch two rights in a row.
 
 ### Step 2: your turn
@@ -117,6 +119,8 @@ def check(button):
         basic.pause(1000)
         show_sequence()
 ```
+
+**Predict first:** you copy a row of 3 arrows, then get one wrong in the next row of 4. What score do you think it'll show?
 
 Why `len(sequence) - 1`? The list you got wrong is one longer than the last one you copied all the way through. And `sequence` is now in the `global` line, because `check` puts a whole new list in it.
 

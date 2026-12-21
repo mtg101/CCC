@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "my magic 8-ball only ever says the first answer in the list", not just "it's broken".
 
-Blocks and Python can do the same things in MakeCode. So why do programmers type? Today you find out for yourselves, **in pairs**: first a couple of races, **one of you in Blocks, the other in Python**, then both of you in Python together.
+Blocks and Python can do the same things in MakeCode. So why do programmers type? Today you find out for yourselves, **in pairs**: first some jobs side by side, **one of you in Blocks, the other in Python**, then both of you in Python together.
 
 **Coming up, at the end:** this week's big project, Copy me: a memory game, built with a list that grows. First, a warm up, to get you there.
 
@@ -30,7 +30,7 @@ Type it in a **New Project** in Python, in MakeCode: https://makecode.microbit.o
 Each one opens in a new tab. Go in order.
 
 **Warm up:**
-1. **[A magic 8-ball, two ways](tutorials/w4_magic_8ball.md):** one of you in Blocks, one in Python. Which is quicker with 20 answers?
+1. **[A magic 8-ball, two ways](tutorials/w4_magic_8ball.md):** one of you in Blocks, one in Python, 6 answers each. Then add 4 more: which one needs fixing?
 2. **[Two races](tutorials/w4_two_races.md):** make everything twice as fast, and the 7 times table. **Swap** who does Blocks and who does Python.
 3. **[Loops and lists](tutorials/w4_loops_and_lists.md):** where Python really wins. Both of you in Python now: one types, one checks, then swap.
    - Then the official **[Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/)**: random phrases for a poem or a story. Build it from its page's **MakeCode** code, flip it, find its lists.
@@ -60,8 +60,13 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 
 ### Before you go
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
-- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. More: [Keeping your projects](../saving.md).
+- **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, or copy the **link** onto paper. It opens in MakeCode at home, no account needed. Anyone with the link can see it, so don't put your full name, school or photo in it. More: [Keeping your projects](../saving.md).
 - **Missed this class, or want to play at home?** [The finished code](tutorials/w4_finished_code.md): every program from this week's tutorials, ready to copy and paste. **Not in class:** you learn by typing it and fixing it, so if you're stuck, ask an assistant.
+
+### For families
+- **What we did:** Your child raced Blocks against typed Python to see why programmers type, used lists and loops, found bugs with the debugger, and made a copy-me memory game.
+- **At home:** Open their **Share** link, or copy a program from [the finished code](tutorials/w4_finished_code.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen.
+- **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 

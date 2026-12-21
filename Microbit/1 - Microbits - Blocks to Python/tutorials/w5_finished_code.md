@@ -50,6 +50,29 @@ while True:
     sleep(100)
 ```
 
+### Your turn: press A to ask (one answer: yours can be different)
+From: [its tutorial](w5_talking_8ball.md)
+
+```python
+from microbit import *
+import speech
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask me later", "Definitely",
+           "No way", "Of course", "I don't think so"]
+
+while True:
+    if accelerometer.was_gesture('shake'):
+        display.show(Image.SURPRISED)
+        speech.say(random.choice(answers))
+        display.clear()
+    if button_a.was_pressed():
+        speech.say("Ask me a question")
+    if button_b.was_pressed():
+        speech.say("I know everything")
+    sleep(100)
+```
+
 ### When it goes wrong: the 8-ball with print
 From: [its tutorial](w5_when_it_goes_wrong.md)
 

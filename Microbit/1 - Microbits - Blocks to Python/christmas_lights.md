@@ -10,7 +10,7 @@ You can do all of this in the **simulator** first, with no strip at all. MakeCod
 ## Ask a grown-up to read this bit with you
 - **Up to 30 lights, powered by the micro:bit:** no mains, no extra power supply. The micro:bit gets its power from its USB cable or battery pack, and the lights get theirs from the micro:bit.
 - Clip everything on with the micro:bit **unplugged**. Plug in last.
-- **Flashing lights:** some people are affected by fast flashing. Keep whole-strip flashes slower than about 3 a second (a **pause** of 300 ms or more), and warn people before you show off a strobe mode.
+- **Flashing lights:** some people are affected by fast flashing. Keep flashes slow: no more than 3 whole-strip flashes a second (a **pause** of 300 ms or more), and don't make a strobe (fast flashing on and off).
 - Keep the brightness low: **40 or less** (out of 255). It looks great, is kinder on eyes, and is all the power the micro:bit can give.
 - LED strips stay cool, but still **switch them off** when you go to bed or leave the house, keep wires off the floor where people (and pets) trip on them, and keep everything away from the water in a real tree's stand.
 
@@ -19,14 +19,14 @@ You can do all of this in the **simulator** first, with no strip at all. MakeCod
 |---|---|
 | A **micro:bit V2**, with its USB cable or battery pack | |
 | A **NeoPixel light strip** (ours has **30 lights**), with a plug on its input end | The one we use at club is on the [shopping list](BOM.md). |
-| A **3-pin JST lead** that plugs onto the strip's plug, with **three wires**: on ours, green (DIN), red (5V) and white (GND). Their ends need stripping (the plastic taken off the last 1 cm), for the crocodile clips to grip: at club, they come ready stripped. | Also on the [shopping list](BOM.md). Stripping them at home: a wire stripper for **thin** wire (down to 24 AWG). |
+| A **3-pin JST lead** that plugs onto the strip's plug, with **three wires**: on ours, white (GND), green (DIN) in the middle, and red (5V). Their ends need stripping (the plastic taken off the last 1 cm), for the crocodile clips to grip: at club, they come ready stripped. | Also on the [shopping list](BOM.md). Stripping them at home: a wire stripper for **thin** wire (down to 24 AWG). |
 | **3 crocodile clip leads** | |
 
 ## Wiring it up
 Plug the JST lead onto the strip's plug, on its input end, where its little printed **arrows** point **away** from it. Then three crocodile clips, from the micro:bit's big pins to the lead's three bare wire ends:
-- **Pin 1** to the **green** wire: **DIN**, data in, where your code talks to the lights. (Not pin 0: the micro:bit's sound comes out of pin 0 too, and would upset the lights.)
-- **3V** to the **red** wire: **5V**, the power. The lights run fine on 3 V, just a little dimmer.
-- **GND** to the **white** wire: **GND**. This is the one people forget.
+- **Pin 1** to the **middle** wire (**green**): **DIN**, data in, where your code talks to the lights. (Not pin 0: the micro:bit's sound comes out of pin 0 too, and would upset the lights.)
+- **3V** to the **red** wire, on one side: **5V**, the power. The lights run fine on 3 V, just a little dimmer.
+- **GND** to the **white** wire, on the other side: **GND**. This is the one people forget.
 
 Your lead's colours different? Go by the labels printed on the strip (5V, DIN, GND), and follow each wire.
 
@@ -151,7 +151,7 @@ while True:
 The micro:bit sends its sound out of pin 0 as well as its speaker. That's why the strip's on pin 1: music and lights work together. (Moved the strip to pin 0? Then add **set audio pin enabled false** in **on start**, or the lights go crazy when music plays.)
 
 ## Not working?
-- Nothing lights at all: is **pin 1** on the **green** wire, **3V** on **red** and **GND** on **white**? Is each clip biting the bare metal end of its wire? Is the brightness more than 0?
+- Nothing lights at all: is **pin 1** on the **green** (middle) wire, **3V** on **red** and **GND** on **white**? Is each clip biting the bare metal end of its wire? Is the brightness more than 0?
 - Only the first light works, or random flickering: check the GND clip again, or try a different lead.
 - Wrong colours: try a different format in the **set strip** block (RGB (GRB format), RGB (RGB format), RGB+W).
 - Works in the simulator but not for real: did you actually **download** it? And does **set strip** say how many lights your strip really has (**30** for ours)?

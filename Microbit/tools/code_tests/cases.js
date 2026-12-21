@@ -236,6 +236,16 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
   // Week 3's challenges: typed in Python, then flipped to Blocks at the end.
   ...[1, 2, 3, 4, 5].map((step) => ({ name: `Week 3 Pet project: step ${step}`, editor: "makecode",
     uses: petUses(petSteps[step - 1]), code: (b) => petProject(b, step) })),
+  // The Your turn's answer (no code on its page: the finished code page shows this one).
+  { name: "Week 3 Your turn: shake it", editor: "makecode", uses: petUses(8), code: (b) => petProject(b, 5) +
+`
+def on_gesture_shake():
+    global fun
+    basic.show_icon(IconNames.SURPRISED)
+    if fun > 0:
+        fun -= 1
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+` },
   { name: "Week 3 Pet project: finished (meh, then fed and played with: happy)", editor: "makecode",
     uses: petUses(8), code: (b) => petProject(b, 5),
     run: { actions: ["A", "B"], expect: (l) => (l[0] === "MEH" && l.includes("HAPPY")) || `expected MEH then HAPPY, got ${JSON.stringify(l)}` } },
@@ -340,6 +350,15 @@ def on_forever():
         basic.show_icon(picture)
 basic.forever(on_forever)
 ` },
+  // The Your turn's answer (no code on its page: the finished code page shows this one).
+  { name: "Week 4 Your turn: a list of names", editor: "makecode", code: () =>
+`names = ["Ada", "Sam", "Priya"]
+
+def on_button_pressed_b():
+    for name in names:
+        basic.show_string(name)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+`, run: { actions: ["B"], wait: 8000, expect: ["Ada", "Sam", "Priya"] } },
   { name: "Week 4 The debugger's buggy dice (0 to 5, smiles on B)", editor: "makecode", block: "tutorials/w4_debugger.md#1",
     run: { actions: ["shake", "shake", "shake", "shake", "A", "B"], expect: (l) =>
       (l[l.length - 1] === "HAPPY" && l.filter((x) => x === "HAPPY").length === 1 && between(0, 5)(l.slice(0, -1)) === true) || `got ${JSON.stringify(l)}` } },
@@ -453,6 +472,10 @@ for y2 in range(4, -1, -1):
         display.show(Image.SURPRISED)
     sleep(100)
 `, run: { actions: ["B", "shake"], expect: ["Image.HAPPY", "Image.SURPRISED"] } },
+  // The Your turn's answer (no code on its page: the finished code page shows this one).
+  { name: "Week 5 Your turn: press A to ask", editor: "micropython", uses: ["tutorials/w5_talking_8ball.md#1"],
+    code: (b) => swap(b["tutorials/w5_talking_8ball.md#1"], "    sleep(100)\n",
+      "    if button_a.was_pressed():\n        speech.say(\"Ask me a question\")\n    if button_b.was_pressed():\n        speech.say(\"I know everything\")\n    sleep(100)\n") },
   { name: "Week 5 A talking magic 8-ball", editor: "micropython", block: "tutorials/w5_talking_8ball.md#1",
     run: { actions: ["shake"], wait: 4000, expect: (l) => l.some((x) => x.startsWith("say: ")) || `got ${JSON.stringify(l)}` } },
   { name: "Week 5 When it goes wrong: print", editor: "micropython", uses: ["tutorials/w5_talking_8ball.md#1", "tutorials/w5_when_it_goes_wrong.md#1"],

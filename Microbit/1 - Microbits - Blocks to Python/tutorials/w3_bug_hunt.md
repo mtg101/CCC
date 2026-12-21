@@ -9,7 +9,7 @@ The editor spots some bugs for you: it puts a **red squiggly line** under the pr
 ![A squiggle, for example: the dice's def line with its colon missing: a small red squiggle after the brackets, and hovering over it says: expecting ':'.](../images/week_3/squiggle.png)
 
 ### Make bugs on purpose
-Break your code one way at a time. Read the red squiggle, then fix it before the next one (**Ctrl+Z** undoes your last change):
+Break your code one way at a time. Read the red squiggle, then fix it before the next one (**Ctrl+Z** undoes your last change). **Predict first:** before each one, guess: will it get a red squiggle, and where?
 - Delete the `:` at the end of a `def` line
 - Remove the spaces in front of `basic.show_icon(...)`
 - Change `Button.A` to `button.a`

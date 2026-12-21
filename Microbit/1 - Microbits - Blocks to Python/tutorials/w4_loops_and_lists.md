@@ -15,6 +15,8 @@ for x in range(5):
     basic.pause(200)
 ```
 
+**Predict first:** what do you think it'll do? How many lights will come on, and where? Then watch the simulator.
+
 **What it means:** `range(5)` is the numbers 0, 1, 2, 3, 4 (five numbers, starting at 0, like a list's). The loop runs the pushed-in lines once for each, with `x` being that number. `led.plot(x, 2)` lights the LED `x` along from the left and `2` down from the top (both count from 0): so it lights the middle row, one LED at a time, like the picture above.
 
 Flip to Blocks to see it.
@@ -33,8 +35,14 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 
 `for note in notes:` takes each thing in the list, in order, and calls it `note` while the pushed-in lines run.
 
+### Your turn: a list of names
+No code to copy this time: write it yourself. Make a list of your friends' names (or your favourite foods), and when you press **B**, the micro:bit scrolls each one, in turn.
+
+**Hint:** it's the tune's shape: a list, then a `for` loop through it inside a button's `def`, with `basic.show_string` from Week 3 instead of a note. (Stuck on the button lines? Flip to **Blocks**, drag in **on button B pressed**, and flip back.)
+
+**Stuck?** Ask your partner first, then an assistant.
+
 ### Change it
-- Write your own tune by changing the numbers (higher numbers are higher notes).
 - Light up **every** LED with a loop inside a loop. Hint: `for y in range(5):`, and inside it (pushed in further) `for x in range(5):`, and inside *that* `led.plot(x, y)`.
 - Make a list of pictures, `pictures = [IconNames.HEART, IconNames.HAPPY, IconNames.DUCK]`, and loop through it for an animation: `for picture in pictures:`, and pushed in under it, `basic.show_icon(picture)`.
 
