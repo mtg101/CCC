@@ -1,161 +1,86 @@
 # Shopping list (BOM): micro:bits: Python Robotics
-**A first draft (13 December 2026, first picks 14 December 2026): nothing's agreed or bought.** Robots aren't covered by the kit agreement for the first two micro:bit courses, so this goes to the Club Manager first (see [PLAN.md](../../PLAN.md#microbit-3-python-robotics)). What each thing is for: [KIT.md](KIT.md). Back to the [README](README.md).
+**A draft (13 December 2026; reworked 21 December 2026 for the Keyestudio robot): nothing's agreed or bought.** Robots aren't covered by the kit agreement for the first two micro:bit courses, so this goes to the Club Manager first (see [PLAN.md](../../PLAN.md#microbit-3-python-robotics)). What each thing is for: [KIT.md](KIT.md). Back to the [README](README.md).
 
-Prices are from web searches on 13 and 14 December 2026, including VAT. Some shops blocked the searches, so a few prices come from search results, not the page ("not confirmed"), and some items were **sold out** or low: **check every one** before ordering, and ask for a little more than the total.
+**Decided 21 December 2026:** the course uses the robot Kuro already has, the **Keyestudio Smart Robot Car (KS4036F)** ([his guide to it](keyestudio_robot.md)), and the club buys **2** of them for the class. **No cameras**, and no grippers: the course uses what the robot has built in (see [The senses we cover](#the-senses-we-cover)). The pricier picks are [ruled out](#ruled-out-a-robot-per-team-cameras-and-grippers-21-december-2026), with the reasons.
 
-**Every setup has cameras and sensors.** Robots that see, hear and measure with lasers are the point of the course (sonar only if we borrow Python Hackers' sensors): see [The senses we cover](#the-senses-we-cover). So we only list robots made to take them: things cost what they cost, and if it's too much we rethink the course rather than buy kit that can't do it.
+Prices are from 14 and 21 December 2026, including VAT. A few come from search results, not the shop's page ("not confirmed"): **check every one** before ordering, and ask for a little more than the total.
 
 ## At a glance: what it costs
-| What | [One robot for the whole class](#the-cheapest-one-robot-for-the-whole-class) | Our pick: 6 robots, teams of 3 |
-|---|---|---|
-| Robots (£69.60 each) | £70 | £418 |
-| Grippers for them (about £15.50 each) | £16 | £93 |
-| AI cameras (about £55 each, one per team) | £55 | £220 |
-| Battery charger | £19 (charges 4) | £53 (charges 8) |
-| Rechargeable AA batteries (£17.46 for 24) | £17 | £35 |
-| Black tape for the roads | £10 | £10 |
-| Paper, pens and masking tape for the maps | £25 | £25 |
-| **Total** | **about £210** | **about £850** |
-
-Other setups, for a class of 12, rounded:
-
-| Setup | [One for the whole class](#the-cheapest-one-robot-for-the-whole-class) | Teams of 2 | Teams of 3 | Teams of 4 |
-|---|---|---|---|---|
-| **Robots only** (Maqueen Plus V3): **our pick** | £210 | £1,150 | **£850** | £710 |
-
-**One for the whole class:** the class shares one robot, each team plugging in its own micro:bit for its turn. The cheapest, but lots of waiting, and no spare. **Our pick, teams of 3**, gives every team its own robot. The details of every item are in the [shopping list](#the-shopping-list).
+| What | Cost |
+|---|---|
+| 2 robots (£27.99 each) | £56 |
+| Rechargeable AAA batteries (a 24-pack) | about £15 |
+| Battery charger (4 at a time) | about £19 |
+| Black tape for the roads | £10 |
+| Paper, pens and masking tape for the maps | £25 |
+| **Total** | **about £125** |
 
 ## Click to buy
-Our pick: robots only, teams of 3 (6 robots), checked 14 December 2026. Not agreed yet: the reasons and other options are [below](#our-pick-a-first-guess-14-december-2026); one of each to try first: [the test kit](#the-test-kit-one-of-each-first).
+Checked 14 and 21 December 2026. Not agreed yet.
 
-**[The Pi Hut](https://thepihut.com/): about £510.60 for the robots and their grippers** (plus postage if any)
-- [ ] **Robots** (each carries a micro:bit): 6 × [DFRobot Maqueen Plus V3, AA](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (£69.60, "19 left" on 14 December 2026, not confirmed on the page)
-- [ ] **Grippers for the robots** (to pick things up): 6 × [Maqueen Mechanic Beetle gripper](https://thepihut.com/products/micro-maqueen-mechanic-beetle)
+**[Amazon](https://www.amazon.co.uk/): £55.98 for the robots**
+- [ ] **Robots** (each carries a micro:bit; you build them, about 30 minutes each): 2 × [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F) (£27.99, 21 December 2026)
 
-**[RS](https://uk.rs-online.com/): about £220 for the AI cameras**
-- [ ] **AI cameras for the robots**, one per team: 4 × [DFRobot HuskyLens AI camera (SEN0305)](https://uk.rs-online.com/web/p/stem-electronic-components/2049898)
+**Rechargeable batteries: about £15**
+- [ ] **Rechargeable AAA batteries** for the robots (3 each): 1 × [Amazon Basics rechargeable AAA, 24-pack](https://pricespy.co.uk/home-interior/batteries/amazonbasics-aaa-rechargeable-24-pack--p12403793) (from £14.35 at PriceSpy's listed shops on 21 December 2026, not confirmed on a shop's page)
 
-**[Rapid Online](https://www.rapidonline.com/): £62.48 for a battery charger and black tape** (postage free)
-- [ ] **Battery charger:** 1 × [Ansmann Powerline 8 charger](https://www.rapidonline.com/ansmann-1001-0006-uk-powerline-8-nimh-battery-charger-1-8-aa-aaa-18-3979)
-- [ ] **Black tape** for the roads the robots follow: 1 × [black PVC tape, 19 mm, pack of 10](https://www.rapidonline.com/sealey-itblk10-pvc-insulating-tape-19mm-x-20mtr-black-pack-of-10-84-0266)
-
-**[Amazon](https://www.amazon.co.uk/): about £34.92 for rechargeable batteries**
-- [ ] **Rechargeable batteries** for the robots: 2 × [Amazon Basics rechargeable AA, 24-pack](https://www.amazon.co.uk/dp/B07NXGG55W)
+**[Rapid Online](https://www.rapidonline.com/): about £28.37 for a battery charger and black tape**
+- [ ] **Battery charger** (AA or AAA, 4 at a time): 1 × [Ansmann Powerline 4 Smart](https://rapidonline.com/10010049uk-powerline-4-smart-18-4304) (about £18.77: £15.64 before VAT in a search result, 14 December 2026, not confirmed on the page)
+- [ ] **Black tape** for the roads the robots follow: 1 × [black PVC tape, 19 mm, pack of 10](https://www.rapidonline.com/sealey-itblk10-pvc-insulating-tape-19mm-x-20mtr-black-pack-of-10-84-0266) (£9.60)
 
 **Stationery: about £25 for pens, paper and tape for the maps** (or all from one local shop)
 - [ ] **Pens** for drawing the maps: 2 × [chisel-tip markers, 2 pack](https://www.hobbycraft.co.uk/permanent-chisel-markers-2-pack/6671401000.html) and 1 × [felt tips, tub of 50](https://www.hobbycraft.co.uk/felt-tip-pens-50-pack/6632931000.html), Hobbycraft (£10)
 - [ ] **Paper** for the maps: 1 × [lining paper, 10 m](https://www.diy.com/departments/lining-paper-1000-grade-single-roll-by-anaglypta/5060075557811_BQ.prd), B&Q (£7.76)
-- [ ] **Masking tape**, to stick the maps down: 1 × [masking tape, pack of 4](https://www.wickes.co.uk/Wickes-Multi-Surface-Cream-Masking-Tape---24mm-x-50m---Pack-of-4/p/154825), Wickes (£7)
+- [ ] **Masking tape**, to stick the maps down: 1 × [masking tape, pack of 4](https://www.wickes.co.uk/Wickes-Multi-Surface-Cream-Masking-Tape---24mm-x-50m---Pack-of-4/p/154825), Wickes (£7, not confirmed on the page)
 
-**Total: about £850.** **Bought [the test kit](#the-test-kit-one-of-each-first) first?** Its robot is the demo robot, so this order drops to 5 robots, 5 grippers, 3 cameras and 1 pack of batteries, with no charger, tape or lining paper: about £625.
+**Total: about £125.**
 
 **Save on postage:** the stationery is cheap, so buy it in one shop (or a local one) rather than three deliveries: Wickes has lining paper too ([40 m, £12](https://www.wickes.co.uk/Wickes-Lining-Wallpaper-1000-Gauge-Quad-White---40m/p/610174)), next to its masking tape.
 
-## Our pick (a first guess, 14 December 2026)
-**Robots only, in teams of 3: about £850.** The micro:bits are the club's own (see the [kit list](KIT.md)). That's 6 DFRobot Maqueen Plus V3 robots (4 teams, a spare and a demo), each with a gripper, plus a HuskyLens AI camera for each team's robot, batteries, a charger and the map stationery. The V3 has a laser distance sensor built in, so there's no separate one to buy.
-
-- **Why the V3:** the Maqueen Plus V2 (AA) is **discontinued** (The Pi Hut, 14 December 2026). The V3 is its successor, from the same maker as the HuskyLens camera: AA batteries, 5 line sensors that spot junctions, and an 8 × 8 laser distance sensor (a little lidar) instead of the V2's ultrasonic one. Its MakeCode extension is the old robot's (search "dfrobot": DFRobot_MaqueenPlus_V2 covers the V3 robot too).
-- **V3 is the robot's version, not the micro:bit's:** it carries one of our **micro:bit V2s**, and works with them (DFRobot's [V3 guide](https://wiki.dfrobot.com/mbt0050-18650/) even has a step that needs a micro:bit V2). No micro:bit comes in the box.
-
-- **Why robots only:** every team gets a robot with its own camera and laser, which covers every sense we want. Drones are ruled out (see [below](#ruled-out-drones-21-december-2026)).
-- **Why teams of 3:** about three quarters of the cost of pairs, and still busy (one codes, one drives and tests, one keeps the test table and the map, swapping each challenge).
-- **No drones** (decided 21 December 2026): robots only. Maybe a later course of their own, once a drone students' code can see with is on sale (the CoDrone EDU Plus, due 2027).
-- **Buy one first:** a robot with its gripper and camera, and test them together before buying a class set. **The V3's servo and gripper support isn't documented:** ask DFRobot or The Pi Hut which pins drive a servo, and whether the Maqueen Mechanic grippers fit. If not, the [Elecfreaks Smart Cutebot Pro](#choosing-the-robot) (4 servo ports, 2 I2C ports, a claw and camera mount) is the fallback.
-
-## The cheapest: one robot for the whole class
-**About £210**, checked 14 December 2026. Each team still needs its own micro:bit for the robot and one for its remote: the club's own.
-- [ ] **The robot** (it carries a micro:bit): 1 × [DFRobot Maqueen Plus V3, AA](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery), The Pi Hut (£69.60)
-- [ ] **A gripper for it:** 1 × [Maqueen Mechanic Beetle](https://thepihut.com/products/micro-maqueen-mechanic-beetle), The Pi Hut (about £15.50)
-- [ ] **An AI camera for it:** 1 × [HuskyLens](https://uk.rs-online.com/web/p/stem-electronic-components/2049898), RS (about £55)
-- [ ] **A battery charger** (4 at a time): 1 × [Ansmann Powerline 4 Smart](https://rapidonline.com/10010049uk-powerline-4-smart-18-4304), Rapid (about £18.77: £15.64 before VAT in a search result, not confirmed on the page)
-- [ ] **Rechargeable batteries:** 1 × [Amazon Basics AA, 24-pack](https://www.amazon.co.uk/dp/B07NXGG55W), Amazon (about £17.46: 6 sets of 4, so there's always a charged set)
-- [ ] **Black tape** for the roads: 1 × [pack of 10](https://www.rapidonline.com/sealey-itblk10-pvc-insulating-tape-19mm-x-20mtr-black-pack-of-10-84-0266), Rapid (£9.60)
-- [ ] **Paper, pens and masking tape for the maps:** as in [Click to buy](#click-to-buy) (about £25)
-
-The 8-battery charger in the class set is only worth it with lots of robots. The [test kit](#the-test-kit-one-of-each-first) is this robot with the bigger charger, so if we might buy more robots later, buy the test kit instead.
-
-- **How it runs:** every team still has its own micro:bit and laptop. Teams write and download their code to their micro:bit, then take turns at the robot: unplug the last team's micro:bit, plug theirs in, run it on the map. The robot doesn't need its own micro:bit.
-- **What it costs in class:** waiting. With 4 teams, each gets the robot about a quarter of the time, so the turns need to be short (one test, then back to the laptop) and the teacher keeps a queue. Steps that don't need the robot fill the wait: the [micro:bit's own sensors](#the-senses-we-cover) (hearing, feeling, direction), drawing the map, planning the route, and the remote control.
-- **The risk:** no spare. If the robot breaks or its batteries run out mid-class, everyone stops: charge two sets of batteries, and think about a second robot (about £140 more with its gripper and camera, or £85 sharing the camera) if the money's there.
-
-## The test kit: one of each first
-Buy one robot with everything that goes on it, and test them together before buying a class set: does a gripper fit the V3 and its servo work, does the HuskyLens plug in and learn our colours and tags, does the built-in laser read in MakeCode, and how long do the batteries last? With batteries, a charger and a test road too (its micro:bit comes from the cupboard). All of it joins the class set afterwards (the robot becomes the demo robot).
-
-| Where from | What | Cost |
-|---|---|---|
-| [RS](https://uk.rs-online.com/) | 1 **AI camera**, the [HuskyLens](https://uk.rs-online.com/web/p/stem-electronic-components/2049898) | **about £55**, plus postage if any |
-| [The Pi Hut](https://thepihut.com/) | 1 **robot**, the [Maqueen Plus V3, AA](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (£69.60); 1 **gripper** for it, the [Maqueen Mechanic Beetle](https://thepihut.com/products/micro-maqueen-mechanic-beetle) (about £15.50) | **about £85.10**, plus postage if any |
-| [Rapid Online](https://www.rapidonline.com/) | The **battery charger**, an [8-bay one](https://www.rapidonline.com/ansmann-1001-0006-uk-powerline-8-nimh-battery-charger-1-8-aa-aaa-18-3979) (£52.88) and a [pack of black tape](https://www.rapidonline.com/sealey-itblk10-pvc-insulating-tape-19mm-x-20mtr-black-pack-of-10-84-0266) (£9.60), both needed for the class anyway. Postage **free** | **£62.48** |
-| [Amazon](https://www.amazon.co.uk/) | 1 [24-pack of rechargeable AA batteries](https://www.amazon.co.uk/dp/B07NXGG55W) (the class needs 2 anyway) | **about £17.46** |
-| [B&Q](https://www.diy.com/) | A [roll of lining paper](https://www.diy.com/departments/lining-paper-1000-grade-single-roll-by-anaglypta/5060075557811_BQ.prd) for a test road | **£7.76** |
-| **Test kit total** | Plus a micro:bit from the cupboard, and a laptop with Chrome or Edge | **about £228**, plus postage |
+## How 2 robots work for a class of 12
+- **Teams of 3, so 4 teams, and 2 teams share each robot.** Every team has its own micro:bit (and a second one as a remote), and its own laptop. Teams write and download their code to their micro:bit, then take turns at their robot: switch it off, swap in their micro:bit, run it on the map. The robot keeps no code of its own.
+- **Turns are short:** one test, then back to the laptop. The two teams sharing a robot swap every test, so each has it about half the time, and the next team is fixing its code while the other one tests.
+- **The waits are filled** with things that don't need the robot: planning the route, drawing the map, the test table, the remote micro:bit, and the micro:bit's own senses (hearing, feeling, direction) in the simulator.
+- **A spare:** Kuro's own robot comes to class as the teacher's demo, and covers a broken robot. If more money comes, a third club robot (£27.99) makes it 3 teams of 4 with a robot each.
 
 ## The senses we cover
+All built into the robot or the micro:bit: nothing to add.
+
 | Sense | On the robot |
 |---|---|
-| **Seeing** (AI) | HuskyLens camera: colours, tags, lines, objects, printed faces; train it on new things |
-| **Hearing** | The micro:bit's microphone: clap to start, stop when it's loud, a robot pet that hears its name (a loud one) |
-| **Echo-location** (sonar, like bats) | The V3 has no ultrasonic sensor (students met sonar in Python Hackers). For a sonar-against-laser test, borrow Python Hackers' distance sensors, or Kuro's Keyestudio car (sonar, no laser): to decide |
-| **Lidar** (laser distance) | The V3's built-in 8 × 8 laser sensor: stop before walls, and see which way is clear; which sees glass, a cushion, a chair leg? |
-| **Following lines** | Line sensors underneath |
-| **Feeling** | The micro:bit's accelerometer: did I bump something, am I tipped over? |
+| **Echo-location** (sonar, like bats) | The ultrasonic sensor: stop before walls, follow a hand, a guard dog (students met it in Python Hackers) |
+| **Following lines** | 2 line sensors underneath: roads, a tape program read from the floor |
+| **Light** | 2 light sensors at the front: follow a torch (a moth), or hide from it (a cockroach) |
+| **Infrared** | The receiver and the remote in the box: drive it with a TV-style remote, and how remotes work |
+| **Hearing** | The micro:bit's microphone: clap to start, stop when it's loud |
+| **Feeling** | The micro:bit's accelerometer: did I bump something, have I been picked up? |
 | **Direction** | The micro:bit's compass |
 | **Talking to each other** | micro:bit radio: remotes, robots that follow each other |
 
-## How many of everything
-A class of 12, with a **spare and a demo** robot. Every robot team gets a camera (spares and the demo don't need their own: they borrow).
+And to show what it's thinking: 2 coloured headlights, the micro:bit's screen and its speaker.
 
-| Teams of | Teams | Robots and cameras |
+## Already ours: not bought
+On the [kit list](KIT.md), not here:
+- **micro:bits:** 8 of the 14 the club will have after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)): one per team for the robot, one per team as a remote.
+- **Kuro's own robot**, the demo and spare.
+- USB data cables, and laptops (the school's: see [CUPBOARD.md](../../CUPBOARD.md)).
+- The Pico kits stay whole (decided 21 December 2026: micro:bit robots, not Pico ones).
+- **Not needed:** printed mats (teams draw their own), cameras and grippers (decided 21 December 2026).
+
+## Ruled out: a robot per team, cameras and grippers (21 December 2026)
+Our first pick (14 December 2026) was a robot for every team, each with an AI camera and a gripper: **about £850** for 6 DFRobot Maqueen Plus V3 robots, 6 grippers and 4 HuskyLens cameras. **Decided 21 December 2026:** too much, and Kuro already has a robot that does most of the course. So 2 Keyestudios, and no cameras (which also takes away the worry about cameras and students' faces).
+
+| Robot or add-on | Each | Why not |
 |---|---|---|
-| **2** | 6 | 8 robots, 6 cameras |
-| **3** | 4 | 6 robots, 4 cameras |
-| **4** | 3 | 5 robots, 3 cameras |
-
-- **micro:bits:** one in each robot, plus one remote per robot team. That's 14, 10 or 8 (we'll have **14**: see [CUPBOARD.md](../../CUPBOARD.md)).
-
-**Which team size?**
-- **Teams of 2:** everyone gets their hands on the robot and the code. It costs the most, and uses every micro:bit.
-- **Teams of 3 (our pick):** about three quarters of the cost. Still busy: one codes, one drives and tests, one keeps the test table and the map, swapping each challenge.
-- **Teams of 4:** the cheapest, but students wait more. Needs jobs that swap (coder, tester, map-maker, recorder) and two laptops per team. The closest to the [Gatchaman teams](course_sketch.md#two-ways-to-run-it).
-
-## The shopping list
-Quantities for our pick, teams of 3 (other team sizes: [How many](#how-many-of-everything)). Buy sections 1 and 2.
-
-### 1. Every class: batteries and maps
-| Item | Teams of 2 | Teams of 3 | Teams of 4 | Cost | Notes |
-|---|---|---|---|---|---|
-| [Amazon Basics rechargeable AA, 2000 mAh, low self-discharge, 24-pack](https://www.amazon.co.uk/dp/B07NXGG55W) | 3 packs (72) | 2 packs (48) | 2 packs (48) | **~£17.46 a pack** (about 73p a battery; £14.95 to £17.94 seen, not confirmed on the page): **£52 / £35 / £35** | 2 sets of 4 per robot, so a flat set swaps straight out. The Maqueen Plus V3 takes 4 AA. Eneloops ([Rapid](https://www.rapidonline.com/eneloop-52332149-eneloop-aa-battery-rechargeable-nimh-2000mah-8pieces-09-0834), £43.68 for 8) are much dearer. |
-| [Ansmann Powerline 8 charger](https://www.rapidonline.com/ansmann-1001-0006-uk-powerline-8-nimh-battery-charger-1-8-aa-aaa-18-3979), 8 AA or AAA, UK plug, Rapid | 1 | 1 | 1 | **£52.88** (4 in stock, 14 December 2026) | Charges 8 at a time, each separately. A class uses about 24 batteries, so 3 rounds the day before. A second one halves that. |
-| [Lining paper, 10 m × 53 cm](https://www.diy.com/departments/lining-paper-1000-grade-single-roll-by-anaglypta/5060075557811_BQ.prd), B&Q | 1 roll | 1 roll | 1 roll | **£7.76** | Teams draw their own maps on it: no printed mats. Or [Wickes' 40 m roll](https://www.wickes.co.uk/Wickes-Lining-Wallpaper-1000-Gauge-Quad-White---40m/p/610174) (£12) for many runs. |
-| [Black PVC insulating tape, 19 mm × 20 m, pack of 10](https://www.rapidonline.com/sealey-itblk10-pvc-insulating-tape-19mm-x-20mtr-black-pack-of-10-84-0266), Rapid | 1 pack | 1 pack | 1 pack | **£9.60** | The lines the robots follow. |
-| [Black chisel-tip permanent markers, 2 pack](https://www.hobbycraft.co.uk/permanent-chisel-markers-2-pack/6671401000.html), Hobbycraft | 2 packs | 2 packs | 2 packs | **£5** | Roads and buildings on the maps. Try a marker line too: does the robot see it? |
-| [Felt tip pens, tub of 50](https://www.hobbycraft.co.uk/felt-tip-pens-50-pack/6632931000.html), Hobbycraft | 1 | 1 | 1 | **£5** | Buildings, parking bays and signs. |
-| [Masking tape, 24 mm × 50 m, pack of 4](https://www.wickes.co.uk/Wickes-Multi-Surface-Cream-Masking-Tape---24mm-x-50m---Pack-of-4/p/154825), Wickes | 1 | 1 | 1 | **£7** (not confirmed on the page) | Sticking the maps down, and marking each team's area. |
-| **Subtotal** | | | | **about £140 / £122 / £122** | |
-
-### 2. Robots, grippers and cameras
-| Item | Teams of 2 | Teams of 3 | Teams of 4 | Each | Cost |
-|---|---|---|---|---|---|
-| [DFRobot Maqueen Plus V3](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (AA version: 5 line sensors, an 8 × 8 laser distance sensor, lights) | 8 | 6 | 5 | £69.60 (The Pi Hut, "19 left", not confirmed on the page) | **£557 / £418 / £348** |
-| A gripper: [Maqueen Mechanic Beetle](https://thepihut.com/products/micro-maqueen-mechanic-beetle), The Pi Hut (or the [Loader](https://thepihut.com/products/micro-maqueen-mechanic-loader), [Forklift](https://thepihut.com/products/micro-maqueen-mechanic-forklift) or [Push](https://thepihut.com/products/micro-maqueen-mechanic-push)) | 8 | 6 | 5 | about £15.50 (£9.90 to £15.50 seen, not confirmed; "10 left") | **£124 / £93 / £78** |
-| [DFRobot HuskyLens AI camera (SEN0305)](https://uk.rs-online.com/web/p/stem-electronic-components/2049898), RS | 6 | 4 | 3 | about £55 (RS £54.90, not confirmed; [The Pi Hut](https://thepihut.com/products/gravity-huskylens-an-easy-to-use-ai-machine-vision-sensor) showed about £33 but 1 left) | **£330 / £220 / £165** |
-| **Subtotal** | | | | | **about £1,011 / £731 / £591** |
-
-- **The grippers:** DFRobot says the Mechanic kits fit the "Maqueen Lite and Plus", not the V3 by name, and the V3's servo pins aren't documented. **Ask, then test one.** The bigger [Maqueen Mechanic (ROB0163)](https://www.dfrobot.com/product-3092.html), with a gripper and metal-gear servos, has no UK seller we found.
-- **The laser sensor is built in:** the V3's 8 × 8 matrix laser replaces both the V2's ultrasonic sensor and the separate VL53L0X we'd planned. (If we ever need one: [DFRobot Gravity VL53L0X](https://uk.robotshop.com/products/gravity-vl53l0x-tof-distance-sensor-30-2000mm), £11.90, RobotShop UK.)
-- **The HuskyLens study pack** (RS, about £50) is the cards and accessories only, without the camera: don't buy it instead. The newer **HuskyLens 2** is £86.30 (The Pi Hut, sold out).
-
-## Choosing the robot
-| Robot | Each | Built in | Extra sensors? | Notes |
-|---|---|---|---|---|
-| **[DFRobot Maqueen Plus V3](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery)** (**our pick**) | £69.60 (The Pi Hut, AA; also an [18650 version](https://thepihut.com/products/maqueen-plus-v3-stem-educational-micro-bit-robot-with-matrix-laser-ranging-18650-battery)) | 5 line sensors with junction detection, an 8 × 8 laser distance sensor, encoders, lights | DFRobot lists the HuskyLens as an accessory (one buyer says it works: check which socket) | Servo and gripper: **not documented, ask**. AA: get the AA version. |
-| [DFRobot Maqueen Plus V2](https://thepihut.com/products/micro-maqueen-plus-v2-aa-battery-advanced-stem-education-robot-for-micro-bit) | was about £48 | Line sensors, ultrasonic, lights | Made to take a HuskyLens | **Discontinued** (AA version, The Pi Hut, 14 December 2026); the 18650 version was sold out. |
-| [Elecfreaks Smart Cutebot](https://thepihut.com/products/micro-bit-smart-cutebot) | £29 (The Pi Hut, 12 in stock) | Line sensors, headlights; a socket for an ultrasonic sensor | To check | Cheapest. Check what's included. |
-| [Elecfreaks Smart Cutebot Pro](https://thepihut.com/products/smart-cutebot-pro-for-micro-bit) (**the fallback**) | £67.10 (The Pi Hut, "19 left", not confirmed) | Line sensors, ultrasonic, encoders for exact distances | **2 I2C ports** and a blocks pack (about $5.90 from Elecfreaks: no UK seller found) that mounts a claw or an AI camera (does it give a HuskyLens 5 V? check) | **4 servo ports.** Needs an 18650 battery (not included), so a charger and careful storage. |
-| [Kitronik :MOVE Motor](https://www.kitronik.co.uk/5683) | £35.70 (Kitronik) | Line sensors, ultrasonic, 2 servo outputs; AA | **No I2C socket**, so no camera | Out: can't see. |
+| [DFRobot Maqueen Plus V3](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (The Pi Hut, AA) | £69.60 | 2½ times the Keyestudio. It has encoders (exact moves), 5 line sensors and a laser distance sensor, but its servo and gripper support wasn't documented |
+| [DFRobot HuskyLens AI camera](https://uk.rs-online.com/web/p/stem-electronic-components/2049898) (RS) | about £55 | No cameras (decided 21 December 2026). The Keyestudio has no socket for one anyway |
+| [Maqueen Mechanic Beetle gripper](https://thepihut.com/products/micro-maqueen-mechanic-beetle) (The Pi Hut) | about £15.50 | No grippers: the Keyestudio has no servo ports |
+| [Elecfreaks Smart Cutebot Pro](https://thepihut.com/products/smart-cutebot-pro-for-micro-bit) (The Pi Hut) | £67.10 | The old fallback: servo ports and a camera mount, but an 18650 battery, and we don't need them now |
+| [DFRobot Maqueen Plus V2](https://thepihut.com/products/micro-maqueen-plus-v2-aa-battery-advanced-stem-education-robot-for-micro-bit) | was about £48 | Discontinued (The Pi Hut, 14 December 2026) |
+| [Kitronik :MOVE Motor](https://www.kitronik.co.uk/5683) | £35.70 | Fine, but a different robot from Kuro's, so his demos and our driver wouldn't run on it |
 
 ## Ruled out: drones (21 December 2026)
-**Decided 21 December 2026: robots only, no drones.** Kept for a possible later course. A drone costs **about twice a robot with its camera and gripper** (£270 against £140), and a crash costs propellers, batteries and sometimes a motor. **No drone on sale in the UK now has a camera students' code can use** (checked 14 December 2026).
+**Decided 21 December 2026: robots only, no drones.** Kept for a possible later course. A drone costs **about 8 times a Keyestudio robot** (£239 against £28), and a crash costs propellers, batteries and sometimes a motor. **No drone on sale in the UK now has a camera students' code can use** (checked 14 December 2026).
 
 | Drone | Each | Coded with | Senses | Notes |
 |---|---|---|---|---|
@@ -165,15 +90,6 @@ Quantities for our pick, teams of 3 (other team sizes: [How many](#how-many-of-e
 | [MakeKit Air:bit 2](https://uk.robotshop.com/products/airbit-2-programmable-drone-kit-w-2x-microbit) | £106 without micro:bits (RobotShop) | A micro:bit in MakeCode, flown with a second micro:bit | No distance sensors; its optional camera only sends video to a phone: **code can't see** | The best fit with micro:bits (same editor, same radio), and students build it (check: no soldering). Spares: a Fly More kit (£31.48, RobotShop UK). |
 | [Ryze Tello EDU](https://www.dronesdirect.co.uk/p/telloedu/dji-tello-edu-drone) | about £138 to £155 (leftover stock) | Python on a laptop, over the drone's WiFi | A camera Python can use, a downward laser, mission pads | **Discontinued:** DJI stopped selling the Tello and its education range in January 2024. Its propellers are already "no longer available" at UK shops, and batteries are scarce ([Creative Hut](https://creative-hut.com/products/tello-drone-flight-battery), £17.68). Out. |
 
-## Already ours: not bought
-On the [kit list](KIT.md), not here:
-- **micro:bits:** 14 after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)).
-- USB data cables, and laptops (the school's: see [CUPBOARD.md](../../CUPBOARD.md)).
-- The Pico kits stay whole (decided 21 December 2026: micro:bit robots, not Pico ones).
-- **Not needed:** printed mats (teams draw their own), and a separate servo for a lock box (the gripper's servo can be the lock, on a parcel box riding on the robot).
-
 ## To do
-- [ ] Check every price and stock (the Maqueen Plus V2 is discontinued, so the V3; several prices weren't confirmed on the page).
-- [ ] Ask DFRobot or The Pi Hut how a servo and gripper fit the Maqueen Plus V3, and which socket the HuskyLens uses. Then buy **one** robot with its gripper and camera, and test them together. If the gripper won't go, switch to the Smart Cutebot Pro.
-- [ ] Agree the pick (robots only, teams of 3) with the Club Manager, or change it (the cheapest is one robot for the whole class, about £210).
+- [ ] Check every price and stock before ordering (the batteries and charger weren't confirmed on the page).
 - [ ] Take the total to the Club Manager.

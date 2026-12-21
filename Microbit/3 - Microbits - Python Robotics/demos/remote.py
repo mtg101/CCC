@@ -1,10 +1,10 @@
 # Demo: radio remote, the remote's half. Goes on a micro:bit with a battery pack, not
-# on the car (radio_car.py goes on the car). Tilt forward, back, left or right to
-# drive; hold it flat to stop. No minicar.py needed. From Catford Coding Club. GPL-3.0-or-later.
+# on the robot (radio_robot.py goes on the robot). Tilt forward, back, left or right to
+# drive; hold it flat to stop. No robot.py needed. From Catford Coding Club. GPL-3.0-or-later.
 from microbit import *
 import radio
 
-GROUP = 42    # the same number as the car's
+GROUP = 42    # the same number as the robot's
 TILT = 300    # how far to tilt before it moves
 
 radio.config(group=GROUP)

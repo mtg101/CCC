@@ -1,8 +1,8 @@
 # Demo: lights show, a dance with lights and music. Press A to dance, B to stop
 # (it finishes the move it's on). Give it about half a metre of floor all round.
-# Needs minicar.py added to the project. From Catford Coding Club. GPL-3.0-or-later.
+# Needs robot.py added to the project. From Catford Coding Club. GPL-3.0-or-later.
 from microbit import *
-import minicar
+import robot
 import music
 
 RED = (255, 0, 0)
@@ -27,8 +27,8 @@ DANCE = [
 
 def dance():
     for left, right, left_light, right_light, note, ms in DANCE:
-        minicar.drive(left, right)
-        minicar.lights(left_light, right_light)
+        robot.drive(left, right)
+        robot.lights(left_light, right_light)
         display.show(Image.MUSIC_QUAVER if left == right else Image.MUSIC_QUAVERS)
         music.play(note + ":1", wait=False)
         sleep(ms)
@@ -43,5 +43,5 @@ while True:
         sleep(20)
     while dance():
         pass
-    minicar.stop()
-    minicar.lights_off()
+    robot.stop()
+    robot.lights_off()

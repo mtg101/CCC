@@ -15,9 +15,9 @@ This is line following, and it's simpler than it looks: **the robot doesn't see 
 - Underneath, the robot has **line sensors**: each shines invisible infrared light at the floor and measures how much bounces back. White paper bounces lots back, a black line very little. So each sensor only ever says "on the line" or "off the line" (or a number from light to dark).
 - **The code does the steering.** With two sensors: both on the line, go straight; only the left one, turn left; only the right one, turn right. That's the wobbly version, and it really works. The smooth version turns more the further off the line it is: that's Week 3 of the [sketch](course_sketch.md#the-six-weeks-a-sketch).
 - **More sensors, more tricks:** the Maqueen Plus V3 has 5, so it can tell a straight road from a junction or a T, and choose which way to go (turn left at the second junction).
-- **What makes a good line:** thick (black PVC tape is 19 mm: about right), **matte** black on white or light paper, smooth curves rather than sharp corners at first. Some black markers are invisible to infrared, and shiny tape can fool the sensors too, so test our tape and markers before class (the "tape or marker?" question is in PLAN).
+- **What makes a good line:** thick (black PVC tape is 19 mm: about right), **matte** black on white or light paper, smooth curves rather than sharp corners at first. Some black markers are invisible to infrared, and shiny tape can fool the sensors too, so test our tape and markers before class (step 3 of [what to try](#playing-with-your-first-robot-what-to-try)).
 - **Calibrate in the room you'll use:** strong sunlight and different floors change the readings. The Maqueen Plus V3 has a calibration button for it.
-- **Not to be confused with Ozobots,** the tiny toy robots that read coloured codes drawn with special pens: those aren't micro:bit robots. Ours can read signs on the map with the AI camera instead (Week 4).
+- **Not to be confused with Ozobots,** the tiny toy robots that read coloured codes drawn with special pens: those aren't micro:bit robots. Ours can read strips of black tape instead, like a barcode (the [tape program](demos/tape_program.py)).
 
 ## How it moves
 - **It steers like a tank:** both wheels forward goes straight, one faster than the other curves, one forward and one back spins on the spot. There's no steering wheel.
@@ -29,11 +29,11 @@ This is line following, and it's simpler than it looks: **the robot doesn't see 
 - **Distance:** an ultrasonic sensor (two "eyes": a sound pulse, timed like a bat), or on the Maqueen Plus V3 a **laser** one (an 8 × 8 grid of distances, a little lidar). Stop before the wall, follow your hand.
 - **The micro:bit's own senses still work:** buttons, the microphone (clap to start), the accelerometer (did it bump something?), the compass, the light level, radio (steer it from a second micro:bit as a remote).
 - **Lights and sound:** coloured LEDs on the robot, and the micro:bit's speaker.
-- **Add-ons** plug into sockets on the robot: an **AI camera** (the HuskyLens learns colours, tags, lines, objects and faces) on an I2C socket, and **servos** (motors that turn to an angle) for a gripper or a latch. Which add-ons fit is the big difference between robots: it's why the Kitronik :MOVE Motor is out (no camera socket).
+- **Add-ons** plug into sockets on the robot: an **AI camera** (the HuskyLens learns colours, tags, lines, objects and faces) on an I2C socket, and **servos** (motors that turn to an angle) for a gripper or a latch. Which add-ons fit is a big difference between robots. Ours, the Keyestudio, takes neither, and the course doesn't need them (decided 21 December 2026: no cameras).
 
 ## How you code it
 - **MakeCode:** each robot has an **extension** (in MakeCode, Extensions, search the maker's name: "dfrobot" for the Maqueen) that adds blocks like "motor left forward speed 100" and "line sensor L1". MakeCode's Python tab shows the same code in Python. This is what every maker supports and documents.
-- **MicroPython on python.microbit.org** (what Blocks to Python and Python Hackers end with) is thinner: makers' examples are almost all MakeCode, and python.microbit.org can't load MakeCode extensions. Instead, a driver is a `.py` file added to the project, as Python Hackers does with its own drivers. For the Maqueen Plus V3 there's a community Python library (not complete) and a driver mentioned on DFRobot's forum; failing those, we could write our own. Worth checking on the real robot: it decides which Python the course uses (in PLAN).
+- **MicroPython on python.microbit.org** (what Blocks to Python and Python Hackers end with) is thinner: makers' examples are almost all MakeCode, and python.microbit.org can't load MakeCode extensions. Instead, a driver is a `.py` file added to the project, as Python Hackers does with its own drivers. Keyestudio's own Python for our robot is for the Mu editor and has no licence, so we wrote our own driver, [robot.py](demos/robot.py), from their guide. Decided 21 December 2026: the course uses python.microbit.org, with that driver.
 - **The loop is sense, think, act,** many times a second: read the sensors, decide with `if`, set the motors. See the [course sketch's big idea](course_sketch.md#the-big-idea).
 
 ## Debugging a robot
@@ -47,7 +47,7 @@ Our other courses debug on the laptop (the simulator, `print`). A robot is harde
 - **Radio groups:** every team's robot and remote need their own radio group, or one team's remote drives another team's robot (and one team's bridge prints another's readings).
 
 ## Batteries and gotchas
-- **Flat batteries cause strange bugs:** a robot that turns less, stalls, or makes the micro:bit restart. Fresh batteries first, before blaming the code. Rechargeable AAs (NiMH) and a charger, with a charged spare set.
+- **Flat batteries cause strange bugs:** a robot that turns less, stalls, or makes the micro:bit restart. Rechargeable batteries (NiMH: AAA for our robot) and a charger, with a charged spare set.
 - **Servos and motors draw a lot of power;** that's why the robot has its own batteries rather than running off the micro:bit.
 - **Robots run off tables.** Test on the floor, or on a table with a person ready to catch.
 - **Check the switch, then the micro:bit's way round** in the slot (the robot shows which way the screen faces).
@@ -56,45 +56,43 @@ Our other courses debug on the laptop (the simulator, `print`). A robot is harde
 ## The robots on the market (roughly)
 | Robot | Maker | For us? |
 |---|---|---|
-| **Maqueen Plus V3** (AA) | DFRobot | Our first pick (£69.60 at The Pi Hut, 14 December 2026): 5 line sensors, laser distance, encoders, sockets for the HuskyLens camera (the same maker) |
-| **Smart Cutebot Pro** | Elecfreaks | The fallback (£67.10): encoders, 4 servo ports, 2 I2C ports, but an 18650 battery |
+| **Maqueen Plus V3** (AA) | DFRobot | Our first class pick, ruled out on 21 December 2026 for cost (£69.60 at The Pi Hut, 14 December 2026): 5 line sensors, laser distance, encoders, sockets for the HuskyLens camera (the same maker) |
+| **Smart Cutebot Pro** | Elecfreaks | £67.10: encoders, 4 servo ports, 2 I2C ports, but an 18650 battery |
 | **Maqueen Lite V5** | DFRobot | A cheap one to play with (about £30.52 at DigiKey; sold out at The Pi Hut on 21 December 2026): 3 line sensors, ultrasonic, a line-following map in the box, coloured lights, a buzzer, an infrared receiver, 2 servo ports and I2C sockets. No encoders or laser |
-| **Smart Robot Car (KS4036F)** | Keyestudio | **The one Kuro bought** (£27.99 on Amazon, 21 December 2026): line following, ultrasonic, light sensors, an infrared remote, coloured lights, LEGO-style holes; 3 AAA batteries; you build it |
+| **Smart Robot Car (KS4036F)** | Keyestudio | **The one Kuro bought, and the course's robot** (2 for the club: decided 21 December 2026; £27.99 on Amazon): line following, ultrasonic, light sensors, an infrared remote, coloured lights, LEGO-style holes; 3 AAA batteries; you build it |
 | **Smart Cutebot** | Elecfreaks | The cheapest (about £24 at RS): 2 line sensors, ultrasonic, coloured headlights, 2 servo ports and an I2C socket. Fine for moving and lines |
-| **:MOVE Motor**, **:MOVE mini** | Kitronik | Out: no socket for a camera |
+| **:MOVE Motor**, **:MOVE mini** | Kitronik | Sturdy, with a pen holder for drawing; no socket for a camera |
 
-Prices, grippers and batteries for each are in the [BOM](BOM.md#choosing-the-robot).
+Why the course uses the Keyestudio and not the pricier ones: the [BOM](BOM.md#ruled-out-a-robot-per-team-cameras-and-grippers-21-december-2026).
 
 ### By budget (one robot to learn on, 21 December 2026)
 Prices are from search results on 21 December 2026, not checked on the shops' pages; none includes a micro:bit (use the club's) or batteries.
 
 | Up to | Robot | About | What it adds |
 |---|---|---|---|
-| **£50** | [Keyestudio Smart Robot Car (KS4036F)](https://wiki.keyestudio.com/KS4036F_Keyestudio_Micro:bit_Smart_Robot_Car_(without_microbit)) (Amazon) | £27.99 | **The one Kuro bought:** lines, ultrasonic, light sensors, infrared remote, coloured lights, LEGO-style holes. A different maker from our class pick |
-| | [Maqueen Lite V5](https://www.digikey.co.uk/en/products/detail/dfrobot/MBT0046/27526963) (DigiKey) | £30.52 | Our first choice (sold out at The Pi Hut): lines (3 sensors, map in the box), ultrasonic, lights, buzzer, infrared remote, servo and I2C sockets. Same maker as our class pick |
+| **£50** | [Keyestudio Smart Robot Car (KS4036F)](https://wiki.keyestudio.com/KS4036F_Keyestudio_Micro:bit_Smart_Robot_Car_(without_microbit)) (Amazon) | £27.99 | **The one Kuro bought:** lines, ultrasonic, light sensors, infrared remote, coloured lights, LEGO-style holes. **The course's robot** |
+| | [Maqueen Lite V5](https://www.digikey.co.uk/en/products/detail/dfrobot/MBT0046/27526963) (DigiKey) | £30.52 | Our first choice (sold out at The Pi Hut): lines (3 sensors, map in the box), ultrasonic, lights, buzzer, infrared remote, servo and I2C sockets |
 | | [Smart Cutebot](https://uk.rs-online.com/web/p/bbc-micro-bit-add-ons/2233952) (RS) | £24.18 | The cheapest: 2 line sensors, ultrasonic, headlights, servo and I2C sockets |
 | | [Kitronik :MOVE Motor](https://uk.rs-online.com/web/p/bbc-micro-bit-add-ons/2048249) (RS) | £37.25 | Sturdy, with a pen holder for drawing, but no camera socket |
-| **£100** | [Maqueen Plus V3](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (The Pi Hut) | £69.60 | Our class pick: encoders (accurate moves), 5 line sensors, the laser distance grid |
-| | [Smart Cutebot Pro](BOM.md#choosing-the-robot) | £67.10 | The fallback: encoders, 4 line sensors, 4 servo ports, 2 I2C; an 18650 battery |
-| | [MeArm robot arm for micro:bit](https://thepihut.com/products/mearm-robot-arm-kit-for-micro-bit) (The Pi Hut) | £70 | Not a car: a 4-servo arm you build, to pick things up |
+| **£100** | [Maqueen Plus V3](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (The Pi Hut) | £69.60 | Encoders (accurate moves), 5 line sensors, the laser distance grid (our first class pick, ruled out) |
+| | [Smart Cutebot Pro](https://thepihut.com/products/smart-cutebot-pro-for-micro-bit) (The Pi Hut) | £67.10 | Encoders, 4 line sensors, 4 servo ports, 2 I2C; an 18650 battery |
+| | [MeArm robot arm for micro:bit](https://thepihut.com/products/mearm-robot-arm-kit-for-micro-bit) (The Pi Hut) | £70 | Not a robot: a 4-servo arm you build, to pick things up |
 | | Maqueen Lite V5 + [HuskyLens](https://uk.rs-online.com/web/p/stem-electronic-components/2049898) | about £86 | The cheap robot with the AI camera (check the camera fits it first) |
-| **£150** | Maqueen Plus V3 + HuskyLens + [gripper](https://thepihut.com/products/micro-maqueen-mechanic-beetle) | about £140 | Everything a team's class robot would have |
+| **£150** | Maqueen Plus V3 + HuskyLens + [gripper](https://thepihut.com/products/micro-maqueen-mechanic-beetle) | about £140 | The robot, camera and gripper of our first class pick (ruled out) |
 | | [4tronix M.A.R.S. Rover](https://shop.pimoroni.com/products/m-a-r-s-rover-robot) (Pimoroni) | £122.50 | A six-wheeled Mars rover you build (screws, no soldering): steering wheels, a mast that turns, ultrasonic, lights |
 | | [Elecfreaks Nezha Inventor's Kit](https://uk.robotshop.com/products/nezha-inventors-kit-microbit-w-o-microbit) (RobotShop UK) | £137.54 | LEGO-compatible: motors, servos and sensors to build many different robots |
-| **£200** | V3, HuskyLens and gripper, plus a Maqueen Lite V5 | about £170 | A cheap one to play with now and the class pick to test |
-| **£250** | [The test kit](BOM.md#the-test-kit-one-of-each-first) | about £228 | The V3 with camera and gripper, batteries, the big charger and a test road: all of it joins the class set |
-| | [Elecfreaks Space Science Kit](https://thepihut.com/products/elecfreaks-micro-bit-space-science-kit) (The Pi Hut) | £211.90 | LEGO-compatible space builds (a rover and more) from Elecfreaks' Nezha Pro range |
+| **£250** | [Elecfreaks Space Science Kit](https://thepihut.com/products/elecfreaks-micro-bit-space-science-kit) (The Pi Hut) | £211.90 | LEGO-compatible space builds (a rover and more) from Elecfreaks' Nezha Pro range |
 
 Over budget: Elecfreaks' XGO robot dog for micro:bit (about £352 at RobotShop UK).
 
 ## Playing with your first robot: what to try
-**Decided 21 December 2026: just for fun first.** Kuro bought a [Keyestudio Smart Robot Car (KS4036F)](https://wiki.keyestudio.com/KS4036F_Keyestudio_Micro:bit_Smart_Robot_Car_(without_microbit)) (his beginner's guide to it: [Kuro's robot: the Keyestudio car](keyestudio_car.md)) (Amazon, £27.99, plus 3 AAA batteries and one of the club's micro:bits; you build it first, and its tutorials are at [fs.keyestudio.com/KS4036F](https://fs.keyestudio.com/KS4036F)) to play with. The [test kit](BOM.md#the-test-kit-one-of-each-first) (one Maqueen Plus V3 with its camera, gripper, batteries and charger, about £228) comes later, before a class set. On the Keyestudio, try steps 1 to 3 and 6 to 9 (it has no encoders or laser, so step 1's square is by time and step 2 uses ultrasonic; it's a different maker, so its extension isn't the Maqueen's); steps 4 and 5 need a camera and gripper. It's also Blocks to Python's **Week 6 robot demo** (following its line, stopping before a hand: see that course's [assistant guide](../1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#week-6-radio-treasure-hunt-pairs)). Try each week's Start here, and note what was easy, what was fiddly and how long it took (that's what turns the sketch into lessons):
-1. **Make it move:** add the extension in MakeCode, drive forward 1 second, then try a square. How square is it, with and without the encoders?
-2. **Don't crash:** stop before a wall with the laser sensor. How far does it see, and does it see a chair leg?
+**Decided 21 December 2026: just for fun first.** Kuro bought a [Keyestudio Smart Robot Car (KS4036F)](https://wiki.keyestudio.com/KS4036F_Keyestudio_Micro:bit_Smart_Robot_Car_(without_microbit)) (his beginner's guide to it: [Kuro's Keyestudio robot](keyestudio_robot.md)) (Amazon, £27.99, plus 3 AAA batteries and one of the club's micro:bits; you build it first, and its tutorials are at [fs.keyestudio.com/KS4036F](https://fs.keyestudio.com/KS4036F)) to play with, and it became the course's robot (2 for the club, decided 21 December 2026). It's also Blocks to Python's **Week 6 robot demo** (following its line, stopping before a hand: see that course's [assistant guide](../1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo)). Try each week's Start here, and note what was easy, what was fiddly and how long it took (that's what turns the sketch into lessons):
+1. **Make it move:** add the extension in MakeCode, drive forward 1 second, then try a square. How square is it? (No encoders: moves are by time.)
+2. **Don't crash:** stop before a wall with the ultrasonic sensor. How far does it see, and does it see a chair leg or a cushion?
 3. **Follow the road:** a loop of black tape on lining paper, then a marker line. Which works, how thick, and does it need calibrating?
-4. **Robots that see:** plug in the HuskyLens, teach it a colour and a printed tag. Which socket, and does it store any pictures?
-5. **Robots that do things:** fit the gripper. Which pins drive the servo, and does the micro:bit restart when it grabs?
-6. **Mission:** a small road map with a junction and a sign. Can it drive itself?
+4. **Light and sound:** shine a torch at the light sensors (which side reads brighter?), and clap at the microphone with the motors running: does it hear a clap over the motors?
+5. **Remotes:** the infrared remote in MakeCode, then in Python with Python Hackers' `ir.py` on pin 16; then a tilt remote by radio.
+6. **Mission:** a small road map with a junction and a box in the road. Can it drive itself, and stop?
 7. **Debugging:** a radio bridge (the robot sends its line and distance readings, a second micro:bit on the laptop prints them), and the wheels-up `print`.
 8. **Python:** do the same moves in MakeCode's Python tab, then in MicroPython on python.microbit.org. Which one is good enough for a course?
 9. **Batteries:** how long does a set last driving around?

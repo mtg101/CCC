@@ -1,22 +1,22 @@
-# microbit-module: minicar@1.0.0
-# minicar.py: drives the Keyestudio Smart Robot Car (KS4036F) from MicroPython.
+# microbit-module: robot@1.0.0
+# robot.py: drives the Keyestudio Smart Robot Car (KS4036F) from MicroPython.
 # A driver is code that knows how to talk to a part, so your program doesn't have to.
 # You don't need to change anything here, but you're welcome to read it.
 # From Catford Coding Club's Python Robotics demos. GPL-3.0-or-later.
-# Written from what Keyestudio's own guide and example code say about the car.
+# Written from what Keyestudio's own guide and example code say about the robot.
 #
-#   import minicar
-#   minicar.drive(50, 50)              # both wheels forward at half speed (-100 to 100)
-#   minicar.drive(-40, 40)             # spin left on the spot
-#   minicar.stop()
-#   minicar.lights((0, 255, 0), (255, 0, 0))   # left headlight green, right red
-#   minicar.lights_off()
-#   left, right = minicar.on_line()    # True where a line sensor sees black
-#   cm = minicar.distance()            # how far the thing in front is, or None
-#   left, right = minicar.light()      # the two light sensors, 0 (dark) to 1023 (bright)
+#   import robot
+#   robot.drive(50, 50)              # both wheels forward at half speed (-100 to 100)
+#   robot.drive(-40, 40)             # spin left on the spot
+#   robot.stop()
+#   robot.lights((0, 255, 0), (255, 0, 0))   # left headlight green, right red
+#   robot.lights_off()
+#   left, right = robot.on_line()    # True where a line sensor sees black
+#   cm = robot.distance()            # how far the thing in front is, or None
+#   left, right = robot.light()      # the two light sensors, 0 (dark) to 1023 (bright)
 #
-# How the car works: the micro:bit doesn't drive the motors or headlights itself.
-# A little chip on the car does, and the micro:bit sends it numbers over I2C
+# How the robot works: the micro:bit doesn't drive the motors or headlights itself.
+# A little chip on the robot does, and the micro:bit sends it numbers over I2C
 # (two wires, pins 19 and 20, shared by many parts), at address 0x30:
 #   registers 1 and 2: the left wheel (2 forwards, 1 backwards), 0 to 255
 #   registers 3 and 4: the right wheel (3 forwards, 4 backwards)

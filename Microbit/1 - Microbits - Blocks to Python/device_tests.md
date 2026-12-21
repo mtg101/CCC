@@ -12,7 +12,7 @@ Four sessions, by what's on the table:
 4. [At the club: our rooms, for the treasure hunt](#session-4-at-the-club-our-rooms-for-the-treasure-hunt) (about 10 minutes): which rooms are ours (needed), and a quick check the signal changes from room to room (optional).
 
 ## Session 1: at home with the kit: Week 2's strip, clips and fruit
-**You need:** 2 micro:bit V2s, 2 battery packs with fresh batteries, a USB data cable and a laptop with Chrome or Edge, plus **one** light strip with a JST lead plugged on (its wires' ends stripped), 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one.
+**You need:** 2 micro:bit V2s, 2 battery packs, a USB data cable and a laptop with Chrome or Edge, plus **one** light strip with a JST lead plugged on (its wires' ends stripped), 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one.
 
 ### Week 2's fruit piano and clips
 - [ ] **The fruit piano** ([tutorial](tutorials/w2_fruit_piano.md)): GND to an easy peeler held in one hand, pin 1 to the banana, pin 2 to the other easy peeler. Do the clips hold when they bite the peel? Does tapping each fruit play its note, every time? Does letting go of the GND orange stop it? Does the logo's note play?
@@ -39,7 +39,7 @@ The strips have only been tried with MicroPython so far.
 - [ ] **[Four sounds at once](tutorials/w5_techno.md):** make beats in the Techno:bit tracker's Beat maker and send them to the micro:bit. Do all four tracks play?
 
 ## Session 3: optional, at home: the treasure hunt, on two micro:bits
-**You need:** 2 micro:bit V2s, 2 battery packs with fresh batteries, a USB data cable, a laptop with Chrome or Edge, and a phone.
+**You need:** 2 micro:bit V2s, 2 battery packs, a USB data cable, a laptop with Chrome or Edge, and a phone.
 
 Students measure the real levels in class and choose their own numbers (the [detector](tutorials/w6_detector.md)'s Steps 3 and 4), so this only checks the code works, and that the strength changes enough with distance for that to be worth doing.
 - [ ] **The beacon** ([Make your beacon](tutorials/w6_beacon.md)): does the tower's wave play each time it beeps? on one micro:bit, battery on.

@@ -52,7 +52,7 @@ The same strips and crocodile leads as Week 2, shared between neighbours: 4 croc
 ## Week 6: Radio Treasure Hunt (per pair)
 Used in: [Week 6](week_6.md): [the beacon](tutorials/w6_beacon.md) and [the detector](tutorials/w6_detector.md).
 
-Two micro:bits per pair (one beacon, one detector), **both with battery packs** and fresh batteries, and a sticky note with the pair's group number. No strips. The whiteboard and a marker (**Ours**: the classroom's), for the class board of signal strengths.
+Two micro:bits per pair (one beacon, one detector), **both with battery packs**, and a sticky note with the pair's group number. No strips. The whiteboard and a marker (**Ours**: the classroom's), for the class board of signal strengths.
 
 ### Assistant prep
 - Plug a 3-pin JST lead onto each strip's **input** plug (the arrows on the strip point away from it). Kuro strips the last 1 cm of each lead's three wires beforehand. On ours, across the plug: **white** GND, **green** data in the middle, **red** power. **Don't cut the strips:** they stay whole until we decide whether to cut them, once the strip clips arrive (see [PLAN](../../PLAN.md)).
