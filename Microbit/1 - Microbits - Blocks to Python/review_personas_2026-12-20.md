@@ -8,7 +8,7 @@
 - **D4 Week 4:** no racing each other; the 8-ball has 6 answers then adds 4 (Blocks also needs its pick random fixing); the races are scored by changes, making clear how much better typing can be. Done.
 - **D5 Week 5:** the tracker in Today is just "blocks play one note, the tracker plays four": see the grid, send it, listen. Making your own music is in More. Done.
 - **D7:** yes to Predict first lines and a Your turn each week (Weeks 3 to 6).
-- **D8 fast students:** important, come back to it (PLAN): keep them engaged without just reading ahead.
+- **D8 fast students** (21 December 2026): most weeks have plenty; a student who's done everything, More too, with no ideas of their own, helps someone who's stuck (pointing and asking, never typing for them). Returners skip Week 1's tour and start inventing (already on the page). Star ratings on tutorials and challenges: a PLAN to-do for every course.
 - **D10:** PLAN is right: device tests Sessions 1 and 2 before the course. Done.
 
 Personas: P1 first-time teacher, P2 assistant (Blocks, not Python), P3 beginner (8 or 9), P4 fast student (12 or 13), P5 parent, P6 Club Manager, P7 accessibility, P8 computing teacher. Answer by ID. "(checked)" means I opened the page.

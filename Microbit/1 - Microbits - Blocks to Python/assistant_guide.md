@@ -35,6 +35,8 @@ When a student says "I'm done", don't hand them the next thing straight away. As
 - (Weeks 3 and 4) What does that line of Python do? What happens if you change it, then flip back to Blocks?
 - (Weeks 5 and 6) What does that line do? What happens if you delete it, or move it out of the indent?
 
+Done everything, More too, and no ideas of their own? **Ask them to help someone** who's stuck, with the same rule as us: let the other student drive, point and ask questions, never take their mouse or keyboard. Explaining it is the best way to really learn it. Ask first: helping is an offer, never a job. (Our pages have a lot in most weeks, so this should be rare.)
+
 ## Pairs weeks (2, 4 and 6)
 The paired class in the November course worked really well, and the assistants liked it. Each pair has two micro:bits and two laptops, and they work like this (it's on the handouts too):
 1. **Agree the plan and the test**: "we'll make A send a 1, and test it by pressing A and seeing 1 on the other micro:bit."
