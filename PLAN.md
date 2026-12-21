@@ -4,7 +4,7 @@ What's still to do, course by course: one line each, linking to the detail. Back
 Only future work goes here. Take things off once they're done (git history keeps the record). Detail lives on the course's own pages (its README, guide, KIT, BOM and device tests), not here.
 
 ## Focus: ready by the end of 2026
-**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**. Parked until then: micro:bit 2 and 3 (still taking new ideas, but no building, testing or ordering; Kuro's own robot is just for fun), everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
+**[micro:bit 1: Blocks to Python](#microbit-1-blocks-to-python)** has to be ready to run by **31 December 2026**. Parked until then: micro:bit 2, Python Hackers (still taking new ideas, but no building, testing or ordering; Kuro's own robot is for Blocks to Python's Week 6 demo), everything in [Other Courses](Other%20Courses/IDEAS.md), and the concepts.
 
 | Course | Next step |
 |---|---|

@@ -37,5 +37,5 @@ For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-
 **In pairs**, one kit box per pair, and two pairs to a robot. **The kit** ([BOM.md](BOM.md)) is bought before the course starts. Coded in **MicroPython** all six weeks, in the same editor Blocks to Python ends with (https://python.microbit.org/), with the course's own drivers for the screen, the robot and infrared in [a starter project](drivers/hackers.hex) (see the [assistant's guide](assistant_guide.md#which-python)).
 
 ## After this course
-- **More robots** (an idea, in [IDEAS.md](../../Other%20Courses/IDEAS.md)): a whole course of them.
+- **The club's Python course** (run by another teacher): algorithms and data structures, in Python on Raspberry Pis (small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse). The MicroPython from this course works the same there.
 - **[Raspberry Pi Pico Electronics](../../Other%20Courses/IDEAS.md#raspberry-pi-pico-electronics)** (an idea): a different small computer, programmed in MicroPython, like this course.
