@@ -22,9 +22,6 @@ Other setups, for a class of 12, rounded:
 | Setup | [One for the whole class](#the-cheapest-one-robot-for-the-whole-class) | Teams of 2 | Teams of 3 | Teams of 4 |
 |---|---|---|---|---|
 | **Robots only** (Maqueen Plus V3): **our pick** | £210 | £1,150 | **£850** | £710 |
-| Drones only (CoDrone EDU) | £270 | £2,170 | £1,630 | £1,360 |
-| Half robots, half drones, teams swapping | £480 | £2,070 | £1,660 | £1,660 |
-| A robot **and** a drone per team, working together | £480 | £3,320 | £2,480 | £2,070 |
 
 **One for the whole class:** the class shares one robot, each team plugging in its own micro:bit for its turn. The cheapest, but lots of waiting, and no spare. **Our pick, teams of 3**, gives every team its own robot. The details of every item are in the [shopping list](#the-shopping-list).
 
@@ -54,17 +51,15 @@ Our pick: robots only, teams of 3 (6 robots), checked 14 December 2026. Not agre
 
 **Save on postage:** the stationery is cheap, so buy it in one shop (or a local one) rather than three deliveries: Wickes has lining paper too ([40 m, £12](https://www.wickes.co.uk/Wickes-Lining-Wallpaper-1000-Gauge-Quad-White---40m/p/610174)), next to its masking tape.
 
-**If we add drones** (CoDrone EDU, half and half): drones from [Creative Hut](https://creative-hut.com/products/robolink-codrone-edu) (£238.80 each), and [Power Packs](https://uk.robotshop.com/products/codrone-edu-power-pack) from RobotShop UK (£32.30 each). See [Drones](#3-drones-only-if-were-doing-drones).
-
 ## Our pick (a first guess, 14 December 2026)
 **Robots only, in teams of 3: about £850.** The micro:bits are the club's own (see the [kit list](KIT.md)). That's 6 DFRobot Maqueen Plus V3 robots (4 teams, a spare and a demo), each with a gripper, plus a HuskyLens AI camera for each team's robot, batteries, a charger and the map stationery. The V3 has a laser distance sensor built in, so there's no separate one to buy.
 
 - **Why the V3:** the Maqueen Plus V2 (AA) is **discontinued** (The Pi Hut, 14 December 2026). The V3 is its successor, from the same maker as the HuskyLens camera: AA batteries, 5 line sensors that spot junctions, and an 8 × 8 laser distance sensor (a little lidar) instead of the V2's ultrasonic one. Its MakeCode extension is the old robot's (search "dfrobot": DFRobot_MaqueenPlus_V2 covers the V3 robot too).
 - **V3 is the robot's version, not the micro:bit's:** it carries one of our **micro:bit V2s**, and works with them (DFRobot's [V3 guide](https://wiki.dfrobot.com/mbt0050-18650/) even has a step that needs a micro:bit V2). No micro:bit comes in the box.
 
-- **Why robots only:** every team gets a robot with its own camera and laser, which covers every sense we want. No drone on sale now has a camera students' code can use (see [Choosing the drone](#choosing-the-drone)), so drones would add flying, but not seeing.
+- **Why robots only:** every team gets a robot with its own camera and laser, which covers every sense we want. Drones are ruled out (see [below](#ruled-out-drones-21-december-2026)).
 - **Why teams of 3:** about three quarters of the cost of pairs, and still busy (one codes, one drives and tests, one keeps the test table and the map, swapping each challenge).
-- **Drones stay an option**, for later or with more money: the Robolink CoDrone EDU, half and half with teams swapping, about £1,660 in teams of 3. Its maker's **CoDrone EDU Plus** adds cameras code can use, but it has no UK price yet (probably 2027): worth waiting for if we want drones that see.
+- **No drones** (decided 21 December 2026): robots only. Maybe a later course of their own, once a drone students' code can see with is on sale (the CoDrone EDU Plus, due 2027).
 - **Buy one first:** a robot with its gripper and camera, and test them together before buying a class set. **The V3's servo and gripper support isn't documented:** ask DFRobot or The Pi Hut which pins drive a servo, and whether the Maqueen Mechanic grippers fit. If not, the [Elecfreaks Smart Cutebot Pro](#choosing-the-robot) (4 servo ports, 2 I2C ports, a claw and camera mount) is the fallback.
 
 ## The cheapest: one robot for the whole class
@@ -95,31 +90,28 @@ Buy one robot with everything that goes on it, and test them together before buy
 | [B&Q](https://www.diy.com/) | A [roll of lining paper](https://www.diy.com/departments/lining-paper-1000-grade-single-roll-by-anaglypta/5060075557811_BQ.prd) for a test road | **£7.76** |
 | **Test kit total** | Plus a micro:bit from the cupboard, and a laptop with Chrome or Edge | **about £228**, plus postage |
 
-**If we're thinking about drones:** one [CoDrone EDU](https://creative-hut.com/products/robolink-codrone-edu) from Creative Hut (£238.80) to try in our room, before deciding.
-
 ## The senses we cover
-| Sense | On the robot | On a drone (CoDrone EDU) |
-|---|---|---|
-| **Seeing** (AI) | HuskyLens camera: colours, tags, lines, objects, printed faces; train it on new things | **None:** no camera (the CoDrone EDU Plus will have one) |
-| **Hearing** | The micro:bit's microphone: clap to start, stop when it's loud, a robot pet that hears its name (a loud one) | Not really: the propellers are too loud (a good thing to find out) |
-| **Echo-location** (sonar, like bats) | The V3 has no ultrasonic sensor (students met sonar in Python Hackers). For a sonar-against-laser test, borrow Python Hackers' distance sensors: to decide | (none) |
-| **Lidar** (laser distance) | The V3's built-in 8 × 8 laser sensor: stop before walls, and see which way is clear; which sees glass, a cushion, a chair leg? | Range sensors at the front and underneath: don't hit the wall, how high am I? |
-| **Following lines** | Line sensors underneath | Colour sensor underneath: the coloured landing pads in its box |
-| **Feeling** | The micro:bit's accelerometer: did I bump something, am I tipped over? | Its tilt sensors keep it level |
-| **Direction** | The micro:bit's compass | Which way it's facing |
-| **Talking to each other** | micro:bit radio: remotes, robots that follow each other | Radio to its controller, plugged into the laptop |
+| Sense | On the robot |
+|---|---|
+| **Seeing** (AI) | HuskyLens camera: colours, tags, lines, objects, printed faces; train it on new things |
+| **Hearing** | The micro:bit's microphone: clap to start, stop when it's loud, a robot pet that hears its name (a loud one) |
+| **Echo-location** (sonar, like bats) | The V3 has no ultrasonic sensor (students met sonar in Python Hackers). For a sonar-against-laser test, borrow Python Hackers' distance sensors, or Kuro's Keyestudio car (sonar, no laser): to decide |
+| **Lidar** (laser distance) | The V3's built-in 8 × 8 laser sensor: stop before walls, and see which way is clear; which sees glass, a cushion, a chair leg? |
+| **Following lines** | Line sensors underneath |
+| **Feeling** | The micro:bit's accelerometer: did I bump something, am I tipped over? |
+| **Direction** | The micro:bit's compass |
+| **Talking to each other** | micro:bit radio: remotes, robots that follow each other |
 
 ## How many of everything
-A class of 12, with a **spare and a demo** of each kind of machine. Every robot team gets a camera (spares and the demo don't need their own: they borrow).
+A class of 12, with a **spare and a demo** robot. Every robot team gets a camera (spares and the demo don't need their own: they borrow).
 
-| Teams of | Teams | Robots only | Half and half | Robot and drone each |
-|---|---|---|---|---|
-| **2** | 6 | 8 robots, 6 cameras | 5 robots, 3 cameras, 5 drones | 8 robots, 6 cameras, 8 drones |
-| **3** | 4 | 6 robots, 4 cameras | 4 robots, 2 cameras, 4 drones | 6 robots, 4 cameras, 6 drones |
-| **4** | 3 | 5 robots, 3 cameras | 4 robots, 2 cameras, 4 drones | 5 robots, 3 cameras, 5 drones |
+| Teams of | Teams | Robots and cameras |
+|---|---|---|
+| **2** | 6 | 8 robots, 6 cameras |
+| **3** | 4 | 6 robots, 4 cameras |
+| **4** | 3 | 5 robots, 3 cameras |
 
-- **micro:bits:** one in each robot, plus one remote per robot team. That's 14, 10 or 8 for robots only (we'll have **14**: see [CUPBOARD.md](../../CUPBOARD.md)), and fewer for half and half. The CoDrone EDU doesn't use micro:bits.
-- **Laptops:** each drone is coded and flown from a laptop, through its controller (see [Choosing the drone](#choosing-the-drone)).
+- **micro:bits:** one in each robot, plus one remote per robot team. That's 14, 10 or 8 (we'll have **14**: see [CUPBOARD.md](../../CUPBOARD.md)).
 
 **Which team size?**
 - **Teams of 2:** everyone gets their hands on the robot and the code. It costs the most, and uses every micro:bit.
@@ -127,7 +119,7 @@ A class of 12, with a **spare and a demo** of each kind of machine. Every robot 
 - **Teams of 4:** the cheapest, but students wait more. Needs jobs that swap (coder, tester, map-maker, recorder) and two laptops per team. The closest to the [Gatchaman teams](course_sketch.md#two-ways-to-run-it).
 
 ## The shopping list
-Quantities for robots only. For half and half, use the [How many](#how-many-of-everything) numbers. Buy sections 1 and 2, then 3 if we're doing drones.
+Quantities for our pick, teams of 3 (other team sizes: [How many](#how-many-of-everything)). Buy sections 1 and 2.
 
 ### 1. Every class: batteries and maps
 | Item | Teams of 2 | Teams of 3 | Teams of 4 | Cost | Notes |
@@ -153,16 +145,6 @@ Quantities for robots only. For half and half, use the [How many](#how-many-of-e
 - **The laser sensor is built in:** the V3's 8 × 8 matrix laser replaces both the V2's ultrasonic sensor and the separate VL53L0X we'd planned. (If we ever need one: [DFRobot Gravity VL53L0X](https://uk.robotshop.com/products/gravity-vl53l0x-tof-distance-sensor-30-2000mm), £11.90, RobotShop UK.)
 - **The HuskyLens study pack** (RS, about £50) is the cards and accessories only, without the camera: don't buy it instead. The newer **HuskyLens 2** is £86.30 (The Pi Hut, sold out).
 
-### 3. Drones (only if we're doing drones)
-| Item | How many | Each | Cost |
-|---|---|---|---|
-| [Robolink CoDrone EDU](https://creative-hut.com/products/robolink-codrone-edu), Creative Hut (with its controller, 2 batteries, a charger, spare propellers and coloured landing pads) | see [How many](#how-many-of-everything) | **£238.80** (in stock, 14 December 2026; [RobotShop UK](https://uk.robotshop.com/products/codrone-edu) £229.85, back-order) | |
-| [CoDrone EDU Power Pack](https://uk.robotshop.com/products/codrone-edu-power-pack): 2 more batteries and a charger, RobotShop UK | 1 per drone | **£32.30** | 4 batteries per drone: one flies a few minutes. |
-| [Spare propellers, set of 4](https://creative-hut.com/products/robolink-codrone-edu-set-of-4-propellers), Creative Hut | a few sets | price to check (the one open price: drones only) | Propellers break in crashes. |
-| **A drone with its spares** | | **about £271** | 4 drones about £1,085; 5 about £1,355; 6 about £1,625; 8 about £2,170 |
-
-Also needed: **a room to fly in** (a hall, or a cleared, marked-off area with nothing breakable), and laptops set up for flying (see below).
-
 ## Choosing the robot
 | Robot | Each | Built in | Extra sensors? | Notes |
 |---|---|---|---|---|
@@ -172,8 +154,8 @@ Also needed: **a room to fly in** (a hall, or a cleared, marked-off area with no
 | [Elecfreaks Smart Cutebot Pro](https://thepihut.com/products/smart-cutebot-pro-for-micro-bit) (**the fallback**) | £67.10 (The Pi Hut, "19 left", not confirmed) | Line sensors, ultrasonic, encoders for exact distances | **2 I2C ports** and a blocks pack (about $5.90 from Elecfreaks: no UK seller found) that mounts a claw or an AI camera (does it give a HuskyLens 5 V? check) | **4 servo ports.** Needs an 18650 battery (not included), so a charger and careful storage. |
 | [Kitronik :MOVE Motor](https://www.kitronik.co.uk/5683) | £35.70 (Kitronik) | Line sensors, ultrasonic, 2 servo outputs; AA | **No I2C socket**, so no camera | Out: can't see. |
 
-## Choosing the drone
-A drone costs **about twice a robot with its camera and gripper** (£270 against £140), and a crash costs propellers, batteries and sometimes a motor. **No drone on sale in the UK now has a camera students' code can use** (checked 14 December 2026).
+## Ruled out: drones (21 December 2026)
+**Decided 21 December 2026: robots only, no drones.** Kept for a possible later course. A drone costs **about twice a robot with its camera and gripper** (£270 against £140), and a crash costs propellers, batteries and sometimes a motor. **No drone on sale in the UK now has a camera students' code can use** (checked 14 December 2026).
 
 | Drone | Each | Coded with | Senses | Notes |
 |---|---|---|---|---|
@@ -183,21 +165,15 @@ A drone costs **about twice a robot with its camera and gripper** (£270 against
 | [MakeKit Air:bit 2](https://uk.robotshop.com/products/airbit-2-programmable-drone-kit-w-2x-microbit) | £106 without micro:bits (RobotShop) | A micro:bit in MakeCode, flown with a second micro:bit | No distance sensors; its optional camera only sends video to a phone: **code can't see** | The best fit with micro:bits (same editor, same radio), and students build it (check: no soldering). Spares: a Fly More kit (£31.48, RobotShop UK). |
 | [Ryze Tello EDU](https://www.dronesdirect.co.uk/p/telloedu/dji-tello-edu-drone) | about £138 to £155 (leftover stock) | Python on a laptop, over the drone's WiFi | A camera Python can use, a downward laser, mission pads | **Discontinued:** DJI stopped selling the Tello and its education range in January 2024. Its propellers are already "no longer available" at UK shops, and batteries are scarce ([Creative Hut](https://creative-hut.com/products/tello-drone-flight-battery), £17.68). Out. |
 
-**Three ways to use drones** (more in the [course sketch](course_sketch.md#the-six-weeks-a-sketch)):
-- **Drones instead of robots:** the dearest per team, a lot of drones in one room, and no camera.
-- **Half and half, swapping:** half the teams fly while half drive, swapping every other week (or halfway). Fewer drones in the air at once.
-- **Both at once:** each team's robot and drone work together: the drone finds a coloured pad and lands on it, or scouts the map while the team tells the robot where to go.
-
 ## Already ours: not bought
 On the [kit list](KIT.md), not here:
 - **micro:bits:** 14 after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)).
 - USB data cables, and laptops (the school's: see [CUPBOARD.md](../../CUPBOARD.md)).
-- The Pico kits stay whole (see the Pico robots question in PLAN).
+- The Pico kits stay whole (decided 21 December 2026: micro:bit robots, not Pico ones).
 - **Not needed:** printed mats (teams draw their own), and a separate servo for a lock box (the gripper's servo can be the lock, on a parcel box riding on the robot).
 
 ## To do
 - [ ] Check every price and stock (the Maqueen Plus V2 is discontinued, so the V3; several prices weren't confirmed on the page).
 - [ ] Ask DFRobot or The Pi Hut how a servo and gripper fit the Maqueen Plus V3, and which socket the HuskyLens uses. Then buy **one** robot with its gripper and camera, and test them together. If the gripper won't go, switch to the Smart Cutebot Pro.
 - [ ] Agree the pick (robots only, teams of 3) with the Club Manager, or change it (the cheapest is one robot for the whole class, about £210).
-- [ ] If drones: wait for the CoDrone EDU Plus's UK price (cameras), or buy one CoDrone EDU to try, and check our laptops can run Python with its library.
 - [ ] Take the total to the Club Manager.

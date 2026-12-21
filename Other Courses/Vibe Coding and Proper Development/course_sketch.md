@@ -125,7 +125,7 @@ Whatever the class decides to make, it's published on **GitHub Pages**, from the
 
 So some tickets will hit a wall: "a world high-score table" gets "not on GitHub Pages: here's why, and here's what we could do instead". Working out what fits the platform, or what a bigger platform would cost, is real product and developer thinking. It's the same at work for grown-up developers: in Kuro's job, the company's platform decides which traffic director (a Kubernetes "ingress controller") his team can use, and the only way it can share players out between servers is taking turns ("round robin"). You build the best thing you can inside the limits you're given, and argue for better ones when it matters.
 
-**What we could do instead:** keep the game on GitHub Pages and add a separate backend service it calls, like Supabase for a shared high-score table. That brings its own lessons: keys in public code, locking the data down, and strangers being able to send things to the club's game, not just see it. Options, free plans and rules: [backends.md](backends.md). Not decided for this course: a stretch, or the start of a later one.
+**What we could do instead:** keep the game on GitHub Pages and add a separate backend service it calls, like Supabase for a shared high-score table. That brings its own lessons: keys in public code, locking the data down, and strangers being able to send things to the club's game, not just see it. Options, free plans and rules: [backends.md](backends.md). Decided 21 December 2026: not in this course. In class, "a world high-score table" stays a ticket that hits the wall, and why; a backend is the start of a later course.
 
 **2. Everyone can see it, as it's made.** Families can watch the game grow, release by release, at its link. So can anyone else on the internet, and the code too. So, as a group, in week 1 and whenever a ticket raises it:
 - **What should never go in?** Anything personal: real names, photos, voices, where we live or go to school. Anything we wouldn't want a stranger (or a future employer) to see: it's public, and copies can last even after we delete it.
@@ -181,7 +181,7 @@ Students show their families the game at pickup, from the link.
 ## What we'd need
 Rough, to cost properly in a BOM if the course goes ahead:
 - **Laptops with a browser** (the club's), and the big screen.
-- **Claude Code (on Claude Pro)** for the teacher and each adult assistant driving it in class. Who pays for those is a question in PLAN.
+- **Claude Code (on Claude Pro)** for the teacher and each adult assistant driving it in class. Each adult uses their own (decided 21 December 2026): not a club cost.
 - **For each student, at home** (paid by families, on top of the course fee): an adult with an AI coding agent for two months (Claude Pro, about £36, checked December 2026) and a GitHub account (free), on a computer, tablet or library computer (the club can't lend them). All set out in [families.md](families.md).
 - **Help with the AI cost** for any family who asks: a small pot (from Kuro or the club), handled privately by the Club Manager, so nobody else knows who had help.
 - **A GitHub organisation for the club,** with a repo per course run, branch protection on `main` and `develop` (teacher merges, green tick needed), GitHub Actions for the tests, publishing and documents, and GitHub Pages. The repo is public (it's open source, decided 15 December 2026), which makes all of this free: team names only, nothing personal.

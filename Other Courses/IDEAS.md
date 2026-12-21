@@ -9,7 +9,7 @@ Courses already being planned elsewhere:
 - **Intro Scratch Course** - the reusable intro course from [learnings](../Scratch%202026-11/learnings.md), see [Intro Scratch Course](../Intro%20Scratch%20Course/)
 - **micro:bits: Blocks to Python** - the intro: blocks, sensors, radio in pairs, a fruit piano and light strips on crocodile clips, then the move to Python, ending in MicroPython, see [micro:bits: Blocks to Python](../Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)
 - **micro:bits: Python Hackers** - real circuits on a breadboard, coded in Python, see [micro:bits: Python Hackers](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md)
-- **micro:bits: Python Robotics** - a sketch: robots (maybe drones) that move, sense and react, with an AI camera; kit still being chosen, see [micro:bits: Python Robotics](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)
+- **micro:bits: Python Robotics** - a sketch: robots that move, sense and react, with an AI camera; kit still being chosen, see [micro:bits: Python Robotics](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md)
 
 Concepts: bigger ideas with their own notes, not yet courses:
 - **Science Ninja Team Gatchaman** - project groups, see [CONCEPT](Science%20Ninja%20Team%20Gatchaman/CONCEPT.md). Robots might be its first trial: see [Two ways to run it](../Microbit/3%20-%20Microbits%20-%20Python%20Robotics/course_sketch.md#two-ways-to-run-it) in the robotics sketch.

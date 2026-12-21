@@ -10,8 +10,8 @@ Numbers assume a class of **12 students** (the most safeguarding allows) in **te
 | BBC micro:bit **V2** | 1 per robot (6), plus 1 per team as a remote (4) | **Ours**, from the cupboard: 14 after Blocks to Python's order (see [CUPBOARD.md](../../CUPBOARD.md)); another club: [micro:bit V2 Go pack](https://thepihut.com/products/micro-bit-v2-go-starter-kit), £18 with its cable and battery pack, The Pi Hut, 14 December 2026. The remote one is for radio control and robots talking to each other. |
 | Micro-USB **data** cables | 1 per team + spares | To download to the robot's micro:bit (it stays plugged into the robot). |
 | Rechargeable AA batteries | 4 per robot, plus a full spare set per robot | Flat batteries end a class. Charged the day before, by a grown-up. |
-| Laptops with Chrome or Edge | 1 per team (2 is better) | MakeCode, in Python. |
-| A floor area per team | 4 | Marked out with masking tape, or a big sheet of paper. Robots on the floor, never on tables. |
+| Laptops with Chrome or Edge | 1 per team (2 is better) | MicroPython on python.microbit.org (decided 21 December 2026), with our own driver for the robot. |
+| A floor area per team | 4 | Our classroom has room for all four plus a shared big map (21 December 2026). Marked out with masking tape, or a big sheet of paper. Robots on the floor, never on tables. |
 
 ## The maps: draw your own
 No printed mats: **teams draw their own maps**. It's cheaper, and much more fun: a city with roads, a maze, a race track, a delivery route.
@@ -40,17 +40,8 @@ The robots' senses are the heart of the course (all of them: [The senses we cove
 | Glass (a plastic bottle), a cushion, foil, a sponge | a few | For testing which sensor sees what. |
 | Printed picture cards: traffic signs, coloured shapes, tags, and **printed** faces | 1 set per team | Made in-house. Faces are pictures only: never students' faces (see [safeguarding](course_sketch.md#safety-and-safeguarding-to-check-before-anythings-bought)). |
 
-## Drones (only if we go with them)
-| Item | How many | Notes |
-|---|---|---|
-| A drone: **Robolink CoDrone EDU**, our pick if we have drones (see [BOM.md](BOM.md#choosing-the-drone)), with its controller, 2 batteries, a charger, spare propellers and coloured landing pads | depends on the plan: see [BOM.md](BOM.md#how-many-of-everything) | With **propeller guards**, always. No camera: it senses with range sensors and a colour sensor. |
-| A laptop per drone, set up beforehand | 1 per drone | Python and the CoDrone library, installed before class. The controller plugs into the laptop by USB. |
-| A Power Pack (2 more batteries and a charger) | 1 per drone | Batteries fly a few minutes each, so 4 per drone. LiPo batteries: charged by a grown-up, in a LiPo bag, never left charging alone. |
-| Spare propellers | a few sets | Propellers break in crashes. |
-| A marked flying zone | 1 per drone flying | Tape on the floor; an assistant by each one. |
-
 - **Before Week 1:** put a micro:bit in each robot, check every robot drives, turns and sees a line, and label robots and remotes with the team's number. Charge every battery.
-- **Before each class:** charge the batteries (all 6 sets plus spares), and put a spare set in each team's box.
+- **Before each class:** Kuro charges the batteries at home (all 6 sets plus spares; decided 21 December 2026), and put a spare set in each team's box.
 - **Before Week 4:** make the picture cards, fit the cameras, and teach each camera the colours and tags the page uses.
 - **Every week:** robots and batteries back in their boxes; flat batteries in the "to charge" bag.
 
@@ -62,4 +53,4 @@ Not the course's kit: one robot Kuro bought for himself (21 December 2026), to l
 | A second micro:bit with a battery pack | 1 | **Ours**, from the cupboard: the radio remote demo |
 
 ## Not decided yet
-Drones, Pico robots instead of micro:bit ones, and the exact robot and camera are all open questions in [PLAN.md](../../PLAN.md#microbit-3-python-robotics).
+The exact robot and camera are open questions in [PLAN.md](../../PLAN.md#microbit-3-python-robotics). Decided 21 December 2026: no drones, and micro:bit robots, not Pico ones.

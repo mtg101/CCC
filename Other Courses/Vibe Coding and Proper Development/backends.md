@@ -1,5 +1,5 @@
 # Going past GitHub Pages: adding a backend
-Reference notes for writing lessons, for the [Vibe Coding and Proper Development sketch](course_sketch.md) and any later course. Read this before writing a lesson that goes beyond a static GitHub Pages site.
+Reference notes for writing lessons: for a later course that follows the [Vibe Coding and Proper Development sketch](course_sketch.md) (decided 21 December 2026: no backend in that course itself). Read this before writing a lesson that goes beyond a static GitHub Pages site.
 
 **Free tiers change often:** the limits below were checked on 18 December 2026. Check the official pages ([at the end](#official-pages-to-recheck)) before a lesson quotes a number.
 
