@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">A bag of things: a list remembers what you're carrying</text>
+<rect x="25" y="76" width="210" height="40" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="130" y="102" class="name" style="font-size:16px">The start</text>
+<path d="M239,96 L254.0,96.0" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="268,96 253.6,103.0 253.6,89.0" fill="#333"/>
+<text x="130" y="156" class="msg" style="font-size:14px;fill:#3b6fd8">items = []</text>
+<path d="M100,190 Q50,230 52,290 Q54,330 130,330 Q206,330 208,290 Q210,230 160,190 Z" fill="#e9d5b5" stroke="#8b5a2b" stroke-width="2"/>
+<path d="M96,184 L164,184" stroke="#8b5a2b" stroke-width="5" stroke-linecap="round"/>
+<text x="130" y="272" class="sub" style="font-size:15px">empty</text>
+<rect x="272" y="76" width="210" height="40" rx="10" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="377" y="102" class="name" style="font-size:16px">You find a torch</text>
+<path d="M486,96 L501.0,96.0" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="515,96 500.6,103.0 500.6,89.0" fill="#333"/>
+<text x="377" y="156" class="msg" style="font-size:14px;fill:#3b6fd8">items.append("torch")</text>
+<path d="M347,190 Q297,230 299,290 Q301,330 377,330 Q453,330 455,290 Q457,230 407,190 Z" fill="#e9d5b5" stroke="#8b5a2b" stroke-width="2"/>
+<path d="M343,184 L411,184" stroke="#8b5a2b" stroke-width="5" stroke-linecap="round"/>
+<text x="377" y="262" class="msg" style="font-size:15px">"torch"</text>
+<rect x="519" y="76" width="210" height="40" rx="10" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="624" y="102" class="name" style="font-size:16px">You find a sword</text>
+<path d="M733,96 L748.0,96.0" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<polygon points="762,96 747.6,103.0 747.6,89.0" fill="#333"/>
+<text x="624" y="156" class="msg" style="font-size:14px;fill:#3b6fd8">items.append("sword")</text>
+<path d="M594,190 Q544,230 546,290 Q548,330 624,330 Q700,330 702,290 Q704,230 654,190 Z" fill="#e9d5b5" stroke="#8b5a2b" stroke-width="2"/>
+<path d="M590,184 L658,184" stroke="#8b5a2b" stroke-width="5" stroke-linecap="round"/>
+<text x="624" y="262" class="msg" style="font-size:15px">"torch"</text>
+<text x="624" y="286" class="msg" style="font-size:15px">"sword"</text>
+<rect x="766" y="76" width="210" height="40" rx="10" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="871" y="102" class="name" style="font-size:16px">A dragon!</text>
+<text x="871" y="156" class="msg" style="font-size:14px;fill:#3b6fd8">if "sword" in items:</text>
+<path d="M841,190 Q791,230 793,290 Q795,330 871,330 Q947,330 949,290 Q951,230 901,190 Z" fill="#e9d5b5" stroke="#8b5a2b" stroke-width="2"/>
+<path d="M837,184 L905,184" stroke="#8b5a2b" stroke-width="5" stroke-linecap="round"/>
+<text x="871" y="262" class="msg" style="font-size:15px">"torch"</text>
+<text x="871" y="286" class="msg" style="font-size:15px">"sword"</text>
+<rect x="769.0" y="352" width="204" height="30" rx="8" fill="#fff" stroke="#2f9e44" stroke-width="2"/>
+<text x="871" y="372" class="msg" style="fill:#2f9e44">fight it: you win!</text>
+<text x="871" y="400" class="sub" style="font-size:14px">(no sword? run!)</text>
+<text x="60" y="440" class="note">The bag is a list: append puts a thing in, and in checks if it's there, however far back you found it.</text></svg>

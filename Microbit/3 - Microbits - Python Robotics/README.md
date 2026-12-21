@@ -29,7 +29,7 @@ A robot buggy that the micro:bit plugs into, with line-following and distance se
 The details, the ideas bank (AI-driven cars, mazes, robot football, robot pets) and safety: [course_sketch.md](course_sketch.md).
 
 ## Before planning
-Which robots, which camera, whether drones, funding and safety are all open questions, listed in [PLAN.md](../../PLAN.md#microbit-3-python-robotics).
+New to micro:bit robots? Start with [the basics](robot_basics.md): how they move, follow a line drawn on the floor, sense, and get coded, and what to try on a first robot. Which robots, which camera, whether drones, funding and safety are all open questions, listed in [PLAN.md](../../PLAN.md#microbit-3-python-robotics).
 
 ## Why it fits us
 Very visible, physical feedback, and group work for free (one robot per small team). It could run as weekly handouts, or as [Science Ninja Team Gatchaman](../../Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md) project teams, each with a facilitator and a younger assistant (see [Two ways to run it](course_sketch.md#two-ways-to-run-it)).

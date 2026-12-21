@@ -2,7 +2,7 @@
 ## Big challenge: the Game of Life
 The Python editor: https://python.microbit.org/
 
-![A glider in the Game of Life: four steps of a five-square shape that ends up the same shape, one square down and to the right, so it crawls across the screen.](../ideas/game_of_life.png)
+![A glider in the Game of Life: a five-square shape at the start, then four steps; after the fourth it's the same shape again, one square down and to the right, so it crawls across the screen.](../ideas/game_of_life.png)
 
 The screen is a grid of 16 squares across and 8 down. Each square is either alive or empty. Every step, each square counts how many of the 8 squares around it are alive:
 - **Alive with 2 or 3 neighbours:** it stays alive.

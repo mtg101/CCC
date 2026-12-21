@@ -2,8 +2,6 @@
 ## Change it, and challenges: more lights
 Start with a quick change, then pick a challenge: they get harder as you go down. The Python editor: https://python.microbit.org/
 
-![Counting in binary with the three traffic light LEDs: red is worth 4, amber 2 and green 1. Red and green on, amber off: 1 0 1, which is 4 + 1 = 5.](../ideas/binary_count.png)
-
 - Make the green man beep 10 times instead of 5. Which number did you change?
 - Show a countdown on the micro:bit's screen while it's safe to cross: `display.show(5 - i)`.
 - Try `colour(1023, 1023, 0)`, `colour(1023, 0, 1023)`, and all three at 1023. What colours do you get?
@@ -22,6 +20,9 @@ They get harder as you go down.
 ### More to try
 Still going? Pick any of these: they're not in order. Some use the micro:bit's own sensors, and some need another pair.
 - **Count in binary:** your three traffic light LEDs can show any number from 0 to 7, the way computers count: green is 1, amber is 2, red is 4, and you add up the ones that are on. Make button **A** count up, one each press. What's 5? What comes after 7?
+
+  ![Counting in binary with the three traffic light LEDs: red is worth 4, amber 2 and green 1. Red and green on, amber off: 1 0 1, which is 4 + 1 = 5.](../ideas/binary_count.png)
+
 - **A night mode:** at night, real lights sometimes just flash amber. If `display.read_light_level()` is below 30, flash amber only. Test it by covering the micro:bit with your hand.
 - **Clap for the green man:** use the micro:bit's microphone instead of the button: `if microphone.was_event(SoundEvent.LOUD):`.
 - **A thermometer light:** the RGB LED goes from blue when it's cold to red when it's warm, using `temperature()`. Hold the micro:bit in your hands to warm it up.

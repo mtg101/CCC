@@ -20,7 +20,7 @@ A TV remote talks to the TV with flashes of **infrared** light: a colour too red
 1. **Plug in your light strip:** its USB plug goes into the laptop's other USB port. Try its remote: **ON**, **OFF**, a colour. The little black box on its cable is the strip's own infrared receiver.
 2. **Build:** take the buttons out, and leave the screen in **f24** to **f27**. Lots of parts need power now, and the breakout has only one 3V pin, so power goes along the lines: **3V** → the top **+ line**, **0V** → the top **− line**. Then the screen takes its power from the lines: the **+ line** → **j25** (VCC), and **j24** (GND) → the **− line**. Pins **19** → **j26** and **20** → **j27**, as before.
 
-   ![Step 1 of 3: 3V to the top plus line, 0V to the top minus line. The screen stays in f24 to f27: the plus line to j25, j24 to the minus line, pin 19 to j26 and pin 20 to j27.](diagrams/ir_oled_step1.png)
+   ![Step 1 of 3: 3V to the top plus line, 0V to the top minus line, and the screen, still in f24 to f27, takes its power from them: the plus line to j25, j24 to the minus line. Pin 19 to j26 and pin 20 to j27 are faded: they're already in.](diagrams/ir_oled_step1.png)
 
 3. **The receiver:** the small black part with a bump (a dome). Push its three legs into **f12**, **f13** and **f14**, the dome facing out. Looking at the dome, the legs are **OUT, GND, VCC**. Pin **8** → **j12** (OUT), **j13** (GND) → the **− line**, and the **+ line** → **j14** (VCC).
 

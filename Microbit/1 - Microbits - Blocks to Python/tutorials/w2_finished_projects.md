@@ -14,7 +14,7 @@ The radio ones need the same program on both micro:bits, with your pair's radio 
 - **[Light strip: red](https://makecode.microbit.org/_L6cYvp1r03WR):** the whole strip red: the light strip guide's Step 1.
 - **[Light strip: rainbow chase](https://makecode.microbit.org/_PuFit5L3UAfh):** a rainbow that moves along the strip: Step 2.
 ### Today, step 4
-- **[A door alarm](https://makecode.microbit.org/_VDPgavMLT5dK):** the door sensor on pin 2 and GND: a tick when the magnet's close, a cross when it opens, and OPEN by radio sets off a siren on your partner's micro:bit. Put it on both.
+- **[A door alarm](https://makecode.microbit.org/_ARoX8t7m0c1W):** the door sensor on pin 2 and GND: a tick when the magnet's close, a cross when it opens, and OPEN by radio sets off a skull and a siren on your partner's micro:bit. Put it on both.
 - **[Remote control](https://makecode.microbit.org/_LT3LEzLsc59a):** A sends 1 and B sends 2, and the micro:bit with the strip turns it red or green. Put it on both.
 - **[Lights that hear a message](https://makecode.microbit.org/_Rrh0irdvATvR):** A sends a message, and the strip flashes when one arrives. Put it on both.
 - **[Long-distance piano](https://makecode.microbit.org/_dX0fYedJPMY9):** tap a fruit, and your partner's micro:bit plays the note (Middle C is 262, E 330, G 392). Put it on both.

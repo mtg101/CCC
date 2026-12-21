@@ -19,6 +19,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         data_log         Week 5: on battery, the micro:bit writes a row of readings every 10 seconds
         tune_as_text     Week 5: a tune is text: "C4:4" is the note, which C, and how long (in ticks)
         choose_story     Week 5: the talking adventure: its places, and where A and B go
+        story_bag        Week 5: a bag of things for the adventure, a list (Challenge 6)
     micro:bits: Python Hackers, ideas/:
         echo             Week 2: how the distance sensor measures, with an echo
         record_replay    Week 3: record a remote's code, then play it back
@@ -49,6 +50,8 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
 """
 import shutil
 import subprocess
+import time
+import tempfile
 import sys
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -446,25 +449,30 @@ def pressure_pad():
 
 
 CROSS = ["#...#", ".#.#.", "..#..", ".#.#.", "#...#"]
+SKULL = [".###.", "#.#.#", "#####", ".###.", ".###."]
 
 
 def door_alarm():
     p = Pic("A door alarm: open the lid, and your partner's micro:bit sounds the siren", 470)
-    # The box, its lid swung open, with the sensor on the box and the magnet on the lid.
+    # The box from the side, its lid swung open on its hinge (back left): the magnet, on the lid's far end, has
+    # moved away from the sensor on the box's front edge. A dashed arc shows where the lid shuts.
     p.add('<rect x="60" y="200" width="200" height="110" rx="6" fill="#c8a26b" stroke="#7a5c2e" stroke-width="3"/>')
-    p.add('<path d="M60,200 L100,90 L300,90 L260,200 Z" fill="#d9b97f" stroke="#7a5c2e" stroke-width="3"/>')
-    p.add('<rect x="226" y="176" width="34" height="18" rx="3" fill="#f8f9fa" stroke="#495057" stroke-width="2"/>')   # the sensor
-    p.add('<rect x="262" y="100" width="34" height="18" rx="3" fill="#f8f9fa" stroke="#495057" stroke-width="2"/>')   # the magnet
-    p.text(320, 104, "magnet, on the lid", "sub", text_anchor="start")
+    p.add('<path d="M243,190 A183,183 0 0 0 208,92" fill="none" stroke="#7a5c2e" stroke-width="2" stroke-dasharray="6 6"/>')
+    p.add('<g transform="rotate(-36 60 200)"><rect x="60" y="186" width="200" height="14" rx="4" fill="#d9b97f" '
+          'stroke="#7a5c2e" stroke-width="3"/><rect x="218" y="200" width="34" height="16" rx="3" fill="#f8f9fa" '
+          'stroke="#495057" stroke-width="2"/></g>')                                                    # the lid, and its magnet
+    p.add('<circle cx="60" cy="200" r="5" fill="#7a5c2e"/>')                                              # the hinge
+    p.add('<rect x="222" y="202" width="34" height="18" rx="3" fill="#f8f9fa" stroke="#495057" stroke-width="2"/>')   # the sensor
+    p.text(262, 96, "magnet, on the lid", "sub", text_anchor="start")
     p.text(160, 342, "sensor, on the box", "sub")
     # Its two wires, to pin 2 and GND.
-    p.add(f'<path d="M243,194 C243,260 380,270 425,236" fill="none" stroke="{RED}" stroke-width="4"/>')
-    p.add('<path d="M250,194 C260,250 400,262 442,236" fill="none" stroke="#222" stroke-width="4"/>')
+    p.add(f'<path d="M239,220 C239,270 380,275 425,236" fill="none" stroke="{RED}" stroke-width="4"/>')
+    p.add('<path d="M246,220 C256,260 400,265 442,236" fill="none" stroke="#222" stroke-width="4"/>')
     p.text(330, 300, "pin 2 and GND", "sub")
     p.microbit(440, 150, "you", "the lid opened: a cross", face=CROSS)
     p.arrow(505, 190, 655, 190, BLUE, wave=True)
     p.text(580, 160, '"OPEN"', "name", fill=BLUE)
-    p.microbit(720, 150, "your partner", "a siren!", face=CROSS)
+    p.microbit(720, 150, "your partner", "a skull and a siren!", face=SKULL)
     p.text(820, 160, "\u266a \u266b \u266a", "big", text_anchor="start")
     p.notes(380, ["Lid shut: the magnet's next to the sensor, so its switch joins pin 2 to GND (on pin P2 pressed).",
                   "Lid open: the magnet moves away, the switch opens (on pin P2 released), and the alarm goes off."])
@@ -581,6 +589,35 @@ def choose_story():
     go(715, 392, 290, 268, "B", "B: give it your gold", 500, 300)
     p.notes(470, ["The micro:bit says each place out loud, then waits for A or B. Every other choice goes back to the cave.",
                   "How much gold will you get home with?"])
+    return p
+
+
+def story_bag():
+    # Week 5's Challenge 6 (tutorials/w5_challenges.md): a list as a bag of things, checked at the dragon.
+    p = Pic("A bag of things: a list remembers what you're carrying", 470)
+    steps = [("The start", "items = []", [], "#495057", "#f1f3f5"),
+             ("You find a torch", 'items.append("torch")', ["torch"], "#e67700", "#fff9db"),
+             ("You find a sword", 'items.append("sword")', ["torch", "sword"], "#e67700", "#fff9db"),
+             ("A dragon!", 'if "sword" in items:', ["torch", "sword"], "#c92a2a", "#fff5f5")]
+    for i, (place, code, bag, colour, fill) in enumerate(steps):
+        x = 130 + i * 247
+        p.add(f'<rect x="{x - 105}" y="76" width="210" height="40" rx="10" fill="{fill}" stroke="{colour}" stroke-width="2"/>')
+        p.text(x, 102, place, "name", font_size="16px")
+        if i < len(steps) - 1:
+            p.arrow(x + 109, 96, x + 138, 96, "#333", width=3)
+        p.text(x, 156, code, "msg", font_size="14px", fill=BLUE)
+        # The bag: a sack, tied at the top, with the list inside.
+        p.add(f'<path d="M{x - 30},190 Q{x - 80},230 {x - 78},290 Q{x - 76},330 {x},330 Q{x + 76},330 {x + 78},290 '
+              f'Q{x + 80},230 {x + 30},190 Z" fill="#e9d5b5" stroke="#8b5a2b" stroke-width="2"/>')
+        p.add(f'<path d="M{x - 34},184 L{x + 34},184" stroke="#8b5a2b" stroke-width="5" stroke-linecap="round"/>')
+        if bag:
+            for j, thing in enumerate(bag):
+                p.text(x, 262 + j * 24, f'"{thing}"', "msg", font_size="15px")
+        else:
+            p.text(x, 272, "empty", "sub", font_size="15px")
+    p.bubble(871, 372, "fight it: you win!", GREEN)
+    p.text(871, 400, "(no sword? run!)", "sub", font_size="14px")
+    p.notes(440, ["The bag is a list: append puts a thing in, and in checks if it's there, however far back you found it."])
     return p
 
 
@@ -729,24 +766,26 @@ def screen_house():
               f'L{sx + 74 * k:.0f},{sy + 30 * k:.0f}" fill="none" stroke="#cfe8ff" stroke-width="{k:.1f}"/>')
         p.add(f'<circle cx="{sx + 105 * k:.0f}" cy="{sy + 16 * k:.0f}" r="{9 * k:.0f}" fill="none" stroke="#cfe8ff" stroke-width="{k:.1f}"/>')
     screen(p, 500, 80, (), h=160, draw=house)
-    p.notes(320, ["One of the challenges: a house with draw_rectangle, a roof with draw_line, and a sun with draw_circle."])
+    p.notes(320, ["Challenge 1: a house with oled.rect(), a roof with oled.line(), and a sun with oled.circle()."])
     return p
 
 
 def game_of_life():
     p = Pic("The Game of Life: a glider crawls across the screen", 420)
     frames = [[(1, 0), (2, 1), (0, 2), (1, 2), (2, 2)], [(0, 1), (2, 1), (1, 2), (2, 2), (1, 3)],
-              [(2, 1), (0, 2), (2, 2), (1, 3), (2, 3)], [(1, 1), (2, 2), (3, 2), (1, 3), (2, 3)]]
+              [(2, 1), (0, 2), (2, 2), (1, 3), (2, 3)], [(1, 1), (2, 2), (3, 2), (1, 3), (2, 3)],
+              [(2, 1), (3, 2), (1, 3), (2, 3), (3, 3)]]  # the start, then 4 steps: the start, moved down and right
+    c = 28
     for i, cells in enumerate(frames):
-        x0, y0, c = 70 + i * 230, 100, 34
+        x0, y0 = 50 + i * 190, 100
         for gx in range(5):
             for gy in range(5):
                 alive = (gx, gy) in cells
                 p.add(f'<rect x="{x0 + gx * c}" y="{y0 + gy * c}" width="{c - 3}" height="{c - 3}" rx="4" '
                       f'fill="{"#2f9e44" if alive else "#f1f3f5"}"/>')
-        p.text(x0 + 2.5 * c, y0 + 5 * c + 30, f"step {i + 1}", "name")
-        if i < 3:
-            p.arrow(x0 + 5 * c + 8, y0 + 2.5 * c, x0 + 5 * c + 52, y0 + 2.5 * c, "#333", width=3)
+        p.text(x0 + 2.5 * c, y0 + 5 * c + 30, "the start" if i == 0 else f"step {i}", "name")
+        if i < len(frames) - 1:
+            p.arrow(x0 + 5 * c + 6, y0 + 2.5 * c, x0 + 5 * c + 44, y0 + 2.5 * c, "#333", width=3)
     p.notes(350, ["Alive with 2 or 3 neighbours: stays alive. Empty with exactly 3: born. Anything else: empty.",
                   "After 4 steps, the same shape, one square down and to the right. And on, and on."])
     return p
@@ -768,35 +807,51 @@ def brute_force():
 
 
 def lock_pins():
-    p = Pic("Inside a lock, with the right key in: every gap on the line", 480)
-    p.add('<rect x="120" y="90" width="760" height="260" rx="20" fill="#dee2e6" stroke="#868e96" stroke-width="3"/>')
-    p.add('<rect x="120" y="230" width="760" height="120" rx="20" fill="#ffe8a3" stroke="#d4a017" stroke-width="3"/>')
+    p = Pic("Inside a lock, with the right key in: every gap on the line", 500)
+    lengths = (40, 20, 55, 30, 45)                   # each bottom pin's length: the key's cut under it matches
+    xs = [220 + i * 140 for i in range(5)]
+    p.add('<rect x="120" y="90" width="760" height="280" rx="20" fill="#dee2e6" stroke="#868e96" stroke-width="3"/>')
+    p.add('<rect x="120" y="230" width="760" height="140" rx="20" fill="#ffe8a3" stroke="#d4a017" stroke-width="3"/>')
+    for x, n in zip(xs, lengths):                    # the holes the pins slide in
+        p.add(f'<rect x="{x - 17}" y="96" width="34" height="{136 + n}" fill="#f8f9fa"/>')
+    # The key: its bow outside the lock, its blade in the middle, a cut under every pin at just the right height.
+    pts = [(108, 348), (108, 290)]
+    for x, n in zip(xs, lengths):
+        pts += [(x - 22, 232 + n), (x + 22, 232 + n)]
+    pts += [(845, 300), (868, 348)]
+    p.add('<polygon points="' + " ".join(f"{x},{y}" for x, y in pts) + '" fill="#adb5bd" stroke="#495057" stroke-width="2"/>')
+    p.add('<circle cx="66" cy="319" r="42" fill="#adb5bd" stroke="#495057" stroke-width="2"/>')
+    p.add('<circle cx="56" cy="319" r="11" fill="#fff" stroke="#495057" stroke-width="2"/>')
+    p.text(66, 388, "the key", "name")
     p.add('<line x1="120" y1="230" x2="880" y2="230" stroke="#e03131" stroke-width="3" stroke-dasharray="10 6"/>')
     p.text(900, 236, "the line", "name", fill=RED, text_anchor="start")
-    p.text(500, 330, "the middle (the part that turns)", "sub", font_size="16px")
-    for i, cut in enumerate((40, 20, 55, 30, 45)):
-        x = 220 + i * 140
-        p.add(f'<path d="M{x - 10},110 l5,-6 l5,12 l5,-12 l5,12 l5,-12 l5,6" fill="none" stroke="#555" stroke-width="2"/>')
+    p.text(500, 392, "the middle (the part that turns), with the key in it", "sub", font_size="16px")
+    for i, (x, n) in enumerate(zip(xs, lengths)):
         top = 150 + (i % 2) * 12
+        # The spring, squashed between the top of the hole and the top pin.
+        zig = " ".join(f"l{8 if k % 2 == 0 else -8},{(top - 98) / 8:.1f}" for k in range(8))
+        p.add(f'<path d="M{x - 4},98 {zig}" fill="none" stroke="#555" stroke-width="2"/>')
         p.add(f'<rect x="{x - 14}" y="{top}" width="28" height="{230 - top}" rx="4" fill="#4dabf7"/>')
-        p.add(f'<rect x="{x - 14}" y="232" width="28" height="{cut}" rx="4" fill="#f59f00"/>')
-    p.text(220, 140, "springs push down", "sub", font_size="14px")
-    p.notes(395, ["The right key lifts every pair so the gap sits exactly on the red line: then the middle turns.",
+        p.add(f'<rect x="{x - 14}" y="232" width="28" height="{n}" rx="4" fill="#f59f00"/>')
+    p.text(900, 118, "springs", "sub", font_size="14px", text_anchor="start")
+    p.text(900, 136, "push down", "sub", font_size="14px", text_anchor="start")
+    p.notes(430, ["The right key lifts every pair so the gap sits exactly on the red line: then the middle turns.",
                   "A picker lifts one pin at a time, and each one clicks when it reaches the line."])
     return p
 
 
 def audit_log():
     p = Pic("An audit trail: every swipe, allowed or not, with the time", 360)
-    screen(p, 500, 80, ["Last 3:", "0:12 IN Ada", "0:40 DENIED 98765", "1:05 IN Ada"], w=380, h=140)
-    p.notes(330, ["Touch the logo to see the last three. Show data shows the whole log, as it happens."])
+    screen(p, 500, 80, ["Last 3:", "0:12 IN Ada", "0:40 DENIED 98765", "1:15 IN Ada"], w=380, h=140)
+    p.notes(330, ["Touch the logo to see the last three. Show serial shows the whole log, as it happens."])
     return p
 
 
 def log_alarm():
-    p = Pic("Was it a burglar, or the cat? Ask the log", 360)
-    screen(p, 500, 80, ["Last 3:", "23:58 ARMED by Ada", "2:14 ALARM: movement", "7:30 OFF by Ada"], w=420, h=140)
-    p.notes(330, ["Movement, not the door, at 2:14 in the morning. What do you think happened?"])
+    # A real alarm's log, with clock times (ours counts minutes and seconds since it was switched on).
+    p = Pic("Was it a burglar, or the cat? Ask a real alarm's log", 360)
+    screen(p, 500, 80, ["A real alarm's log:", "23:58 ARMED by Ada", "2:14 ALARM: movement", "7:30 OFF by Ada"], w=420, h=140)
+    p.notes(330, ["A real alarm knows the time of day. Movement, not the door, at 2:14 in the morning. What happened?"])
     return p
 
 
@@ -898,6 +953,7 @@ PICTURES = {
     "data_log": (BLOCKS, data_log),
     "tune_as_text": (BLOCKS, tune_as_text),
     "choose_story": (BLOCKS, choose_story),
+    "story_bag": (BLOCKS, story_bag),
     "echo": (HACKERS, echo),
     "record_replay": (HACKERS, record_replay),
     "replay_attack": (HACKERS, replay_attack),
@@ -943,9 +999,21 @@ def make_png(svg_path, png_path, height):
     if not browser:
         print("no Edge or Chrome found, so no PNG (the SVG is fine on its own)")
         return
-    subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
-                    f"--window-size={WIDTH},{height}", f"--screenshot={png_path}", svg_path.as_uri()],
-                   check=True, capture_output=True)
+    png_path.unlink(missing_ok=True)   # so a PNG left from before can't pass for a new one
+    for attempt in range(3):           # Edge now and then returns without writing it: try again
+        # Its own throwaway profile: without one, a browser already open can take the job and quietly write nothing.
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:   # Edge can still hold it a moment
+            subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
+                            f"--user-data-dir={profile}", f"--window-size={WIDTH},{height}", f"--screenshot={png_path}",
+                            svg_path.as_uri()], capture_output=True)
+            for _ in range(20):
+                if png_path.exists():
+                    break
+                time.sleep(0.5)
+        if png_path.exists():
+            break
+    if not png_path.exists():
+        raise SystemExit(f"the browser didn't write {png_path}")
     print(f"wrote {png_path}")
 
 

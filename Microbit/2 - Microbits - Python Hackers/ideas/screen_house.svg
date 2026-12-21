@@ -16,4 +16,4 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="425" y="170" width="20" height="20" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
 <path d="M405,155 L465,110 L525,155" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
 <circle cx="602" cy="120" r="22" fill="none" stroke="#cfe8ff" stroke-width="2.5"/>
-<text x="60" y="320" class="note">One of the challenges: a house with draw_rectangle, a roof with draw_line, and a sun with draw_circle.</text></svg>
+<text x="60" y="320" class="note">Challenge 1: a house with oled.rect(), a roof with oled.line(), and a sun with oled.circle().</text></svg>

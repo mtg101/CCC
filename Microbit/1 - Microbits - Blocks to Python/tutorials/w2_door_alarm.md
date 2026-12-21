@@ -12,6 +12,8 @@ A real alarm's door sensor, on crocodile clips: open the box it's guarding, and 
 1. Use **pin 2**, so the light strip can stay on pin 1. Got fruit on pin 2? Unclip it first.
 2. Clip one of the sensor's wires to **pin 2** and the other to **GND**, on the bare metal at their ends. Either way round works.
 
+![Wiring diagram: a crocodile clip from pin 2 (the middle big pin) to the bare end of one of the door sensor's two white wires, and one from GND (the big pin on the right) to the other wire's bare end, either way round. The magnet, which has no wires, lies beside the sensor, lined up with it: the door's shut.](../diagrams/door_sensor.png)
+
 ### Step 2: test it
 1. Start a **[New Project](https://makecode.microbit.org/)**. From **Input**, drag in **on pin P0 pressed** and change it to **P2**. Put **show icon** (the tick) inside it.
 2. Drag in another **on pin P0 pressed**, change it to **P2**, and click **pressed** to change it to **released**. Put **show icon** (the cross) inside it.
@@ -23,8 +25,10 @@ A real alarm's door sensor, on crocodile clips: open the box it's guarding, and 
 ### Step 3: the alarm
 1. Add **radio set group** (your pair's number) to **on start**.
 2. In **on pin P2 released**, add **radio send string** "OPEN".
-3. Now a siren for when a message arrives: **on radio received** receivedString → **repeat 4 times** (in **Loops**) → two **play tone**s (in **Music**), one high and one low.
+3. Now the alarm for when a message arrives: **on radio received** receivedString → **show icon** (the skull), then **repeat 4 times** (in **Loops**) → two **play tone**s (in **Music**), one high and one low: a siren.
 4. Put the same code on your partner's micro:bit, so you can guard each other's things.
+
+![The door alarm in MakeCode's simulator: the top micro:bit shows a tick while its door sensor's shut, then a cross when the door opens, and the bottom one, its partner, shows a skull (a real one plays the siren too).](../images/week_2/door_alarm.gif)
 
 ### Step 4: guard something
 Tape the magnet to the lid of a box, a door or your pencil case, and the sensor next to it, so they line up when it's shut. Shut it: a tick. Now get your partner to open it... Then swap: your partner guards something of theirs.

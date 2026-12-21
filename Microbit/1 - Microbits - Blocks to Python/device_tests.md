@@ -22,6 +22,8 @@ Four sessions, by what's on the table:
 
 ### Week 2's light strip, in Blocks
 The strips have only been tried with MicroPython so far.
+
+![Testing a strip: a JST lead plugged onto the whole strip's input plug, its wires' ends stripped bare, and crocodile clips from pin 1 to the middle wire (green, data), 3V to the red wire (power) and GND to the white wire.](diagrams/strip_test.png)
 - [ ] **The [light strip guide](christmas_lights.md)'s Blocks:** Wiring it up, then Step 1 (the whole strip red), Step 2 (a rainbow), Step 3 (twinkle, candy cane, fill up) and Step 4 (switch patterns with the buttons). Do they all work as the guide says, at brightness 40?
 
 ### Radio and the strip, with both micro:bits

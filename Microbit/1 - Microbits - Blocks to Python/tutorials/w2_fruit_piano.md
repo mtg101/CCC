@@ -18,7 +18,7 @@ Fruit conducts electricity (lets it flow through), so it can be a button! Make a
 
 Try it in the simulator first: click the simulator's **P1** and **P2** pins, and its logo, to hear each note. A pin lights up orange while it's touched.
 
-![The fruit piano in the simulator: pin 1 lights up orange while it's clicked, then pin 2.](../images/week_2/fruit_piano_sim.gif)
+![The fruit piano in the simulator: pin 1 lights up orange while it's clicked, then pin 2, then the logo.](../images/week_2/fruit_piano_sim.gif)
 
 Then [download it](../../connecting.md), hold the GND orange and tap the banana or the other orange. Music!
 

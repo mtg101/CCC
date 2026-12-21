@@ -2,7 +2,7 @@
 ## Why keep a log?
 The Python editor: https://python.microbit.org/
 
-![The log on the screen: 23:58 ARMED by Ada, 2:14 ALARM: movement, 7:30 OFF by Ada. Was it a burglar, or the cat?](../ideas/log_alarm.png)
+![A real alarm's log, with the time of day: 23:58 ARMED by Ada, 2:14 ALARM: movement, 7:30 OFF by Ada. Was it a burglar, or the cat?](../ideas/log_alarm.png)
 
 Talk about these with your partner. There's no single right answer:
 - **Was it a burglar, or the cat?** The alarm went off at 2:14 in the morning. The log says it was movement, not the door. What do you think happened?

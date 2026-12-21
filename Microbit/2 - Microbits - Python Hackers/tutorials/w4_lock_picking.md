@@ -2,7 +2,7 @@
 ## How a real lock is picked
 Your teacher picks a see-through lock, close up on the big TV: read this while you watch. The Python editor: https://python.microbit.org/
 
-![Inside a lock, with the right key in: five pairs of pins pushed down by springs, and every gap between a pair sits exactly on the line where the middle meets the outside, so the middle can turn.](../ideas/lock_pins.png)
+![Inside a lock, with the right key in: the key's cuts lift five pairs of pins, pushed down by springs, so every gap between a pair sits exactly on the line where the middle meets the outside, and the middle can turn.](../ideas/lock_pins.png)
 
 Your teacher shows you a **see-through lock**, so you can see inside, with a camera pointing at it so the whole class can see it big on the TV.
 - Inside are little **pins** in pairs, pushed down by springs. While any pin crosses the line where the middle (the part that turns) meets the outside, the lock can't turn.

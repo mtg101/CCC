@@ -2,8 +2,6 @@
 ## Change it, and challenges: better locks, better alarms
 Start with a quick change, then pick a challenge: they get harder as you go down. The Python editor: https://python.microbit.org/
 
-![All 16 codes of the four-press safe, from AAAA to BBBB. Challenge 7's robot burglar tries every one.](../ideas/brute_force.png)
-
 - Change the safe's code to six presses. How many codes are there now?
 - Make the siren sound different: faster, higher, or a tune.
 - Add the next pair's card to your door's list.
@@ -18,6 +16,8 @@ They get harder as you go down.
 5. **A tripwire:** add Week 2's distance sensor, powered from the + and − lines now ([its wiring](../diagrams/distance_oled.png): pins 1 and 2, and Week 2's `distance()` function). Anything closer than 20 cm while it's armed sets the alarm off. It needs holes of its own: plan where it goes first, and move it along. (It reads 0 when it hears no echo, so check `cm > 0`.)
 6. **In or out?** The log says `IN` or `OUT`, and **B** shows who's inside right now: your fire register. (Hint: a list of names who are in; add or remove them.)
 7. **A robot burglar:** make the micro:bit crack a safe by itself. Put the check in a function, `def opens(code):`, then try every code in a loop and count the tries. (Hint: the 16 codes are counting in binary: for each number from 0 to 15, A for every 0 and B for every 1.)
+
+   ![All 16 codes of the four-press safe, from AAAA to BBBB. Challenge 7's robot burglar tries every one.](../ideas/brute_force.png)
 
 ### More to try
 Still going? Pick any of these: they're not in order.

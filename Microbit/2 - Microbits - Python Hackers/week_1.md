@@ -28,6 +28,7 @@ In Blocks to Python you clipped a fruit piano and a light strip onto the micro:b
 ### Start here: blink an LED, in Python
 
 **You need:** the [breadboard and breakout](BOM.md#1-the-board-and-wires) with your micro:bit, a [red LED and a resistor](BOM.md#2-lights-and-resistors), and 2 [jumper wires](BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
+
 ![Wiring diagram: the micro:bit plugged into the Kitronik breakout. A jumper wire from pin 0 to j3, next to the red LED's long leg in h3, and one from 0V to the minus line. A resistor goes from i4 up to the minus line.](diagrams/one_led.png)
 
 1. **Build:** the red LED's long leg in **h3**, short leg in **h4**. A resistor from **i4** up to the **− line**. Jumper wires: pin **0** → **j3**, and **0V** → the **− line**.

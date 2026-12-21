@@ -1,8 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Challenges: more Python
-Six programs to make on your own, in https://python.microbit.org/. They get harder as you go down. Each starts from a few lines: the rest is up to you. Start each as a new program with `from microbit import *` at the top. Programs that react to buttons need the "keep checking" loop from [What's different from MakeCode](w5_whats_different.md). The [cheat sheet](../cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the editor's **Reference** tab have the names.
-
-![Challenge 6 adds to your talking adventure: the micro:bit tells the story, and A or B picks what happens at every turn, to treasure or a dragon.](../ideas/choose_story.png)
+Seven programs to make on your own, in https://python.microbit.org/. They get harder as you go down. Each starts from a few lines: the rest is up to you. Start each as a new program with `from microbit import *` at the top. Programs that react to buttons need the "keep checking" loop from [What's different from MakeCode](w5_whats_different.md). The [cheat sheet](../cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the editor's **Reference** tab have the names.
 
 1. **A talking thermometer:** press A, and it says the temperature out loud. Speech needs words, so turn the number into words with `str()`:
 
@@ -50,6 +48,8 @@ Six programs to make on your own, in https://python.microbit.org/. They get hard
    ```
 
    Then put it in your story: where do you find the sword? What else could you carry?
+
+   ![Challenge 6's bag of things: at the start, items = [] and the bag is empty; you find a torch, and items.append("torch") puts it in; you find a sword, and items.append("sword") puts that in too; at the dragon, if "sword" in items: is true, so you fight it and win.](../ideas/story_bag.png)
 
 7. **A talking door alarm:** Week 2's [door sensor](w2_door_alarm.md) on pin 2 and GND, in Python this time, and it speaks: "Who opened my box?". Start with `pin2.set_pull(pin2.PULL_UP)`, before the loop: then `pin2.read_digital()` is `0` when the magnet's close (shut) and `1` when it moves away (open). In your loop, `if pin2.read_digital() == 1:` say it. Then wait until it's shut again (`while pin2.read_digital() == 1:` with a `sleep(100)` inside), or it says it again and again. Then: a different thing to say each time, from a list.
 

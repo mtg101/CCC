@@ -280,7 +280,7 @@ strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_brightness(bright)
 start_pattern()
 ` },
-  { week: 2, name: "A door alarm", what: "the door sensor on pin 2 and GND: a tick when the magnet's close, a cross when it opens, and OPEN by radio sets off a siren on your partner's micro:bit. Put it on both.", from: "Today, step 4", code:
+  { week: 2, name: "A door alarm", what: "the door sensor on pin 2 and GND: a tick when the magnet's close, a cross when it opens, and OPEN by radio sets off a skull and a siren on your partner's micro:bit. Put it on both.", from: "Today, step 4", code:
 `def on_pin_pressed_p2():
     basic.show_icon(IconNames.YES)
 input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
@@ -291,6 +291,7 @@ def on_pin_released_p2():
 input.on_pin_released(TouchPin.P2, on_pin_released_p2)
 
 def on_received_string(receivedString):
+    basic.show_icon(IconNames.SKULL)
     for index in range(4):
         music.play_tone(880, music.beat(BeatFraction.HALF))
         music.play_tone(440, music.beat(BeatFraction.HALF))

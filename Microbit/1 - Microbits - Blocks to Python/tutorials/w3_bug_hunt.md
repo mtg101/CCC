@@ -6,7 +6,7 @@ A **bug** is a mistake in code. Everyone makes them, every day, even people who 
 
 The editor spots some bugs for you: it puts a **red squiggly line** under the problem, like a spelling mistake. Hover your mouse over it to read what's wrong. The message can be confusing, but it tells you **where** to look. (Some bugs get no squiggle at all: the code runs, but does the wrong thing. You find those by testing.)
 
-![A squiggle, for example: the dice's def line with its colon missing: a small red squiggle after the brackets, and hovering over it says: expecting ':'.](../images/week_3/squiggle.png)
+![A squiggle, for example: the Hello program's def line for button A with its colon missing: a small red squiggle after the brackets, and hovering over it says: expecting ':'.](../images/week_3/squiggle.png)
 
 ### Make bugs on purpose
 Break your code one way at a time. Read the red squiggle, then fix it before the next one (**Ctrl+Z** undoes your last change). **Predict first:** before each one, guess: will it get a red squiggle, and where?

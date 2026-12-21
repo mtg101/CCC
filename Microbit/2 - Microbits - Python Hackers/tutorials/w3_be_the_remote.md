@@ -4,7 +4,9 @@ The Python editor: https://python.microbit.org/
 
 **You need:** an [infrared LED](../BOM.md#7-infrared) and a [resistor](../BOM.md#2-lights-and-resistors), and a [jumper wire](../BOM.md#1-the-board-and-wires). Each part links to where to buy one, to build it at home.
 
-![Step 3 of 3: the infrared LED with its long leg in h3 and short leg in h4, pin 0 to j3, and a 220 ohm resistor from i4 to the minus line.](../diagrams/ir_oled_step3.png)
+Your breadboard keeps the screen and the infrared receiver from [this week's page](../week_3.md) (its build steps 1 and 2), and gets one more part, the infrared LED: the third build step, after that page's two.
+
+![Step 3 of 3, the infrared LED added to Week 3's circuit: its long leg in h3 and short leg in h4, pin 0 to j3, and a 220 ohm resistor from i4 to the minus line. The screen and receiver wires from steps 1 and 2 are faded: they're already in.](../diagrams/ir_oled_step3.png)
 
 The other part on your breadboard is an **infrared LED**: it looks like a normal LED, but its light is invisible.
 

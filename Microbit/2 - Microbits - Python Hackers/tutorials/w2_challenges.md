@@ -2,8 +2,6 @@
 ## Change it, and challenges: more on the screen
 Start with a quick change, then pick a challenge: they get harder as you go down. The Python editor: https://python.microbit.org/
 
-![Challenge 1 on the screen: a house made of rectangles, with a roof of two lines, and a circle for the sun.](../ideas/screen_house.png)
-
 - Make the pen move 2 dots at a time. Faster? Smoother?
 - Press **A** to clear the screen (`oled.clear()`) and start a new drawing.
 - Show a fourth line on the dashboard: how long the micro:bit's been on, `running_time() // 1000`, in seconds.
@@ -13,6 +11,9 @@ Start with a quick change, then pick a challenge: they get harder as you go down
 ### Challenges
 They get harder as you go down.
 1. **Draw a picture** with `oled.rect()` and `oled.circle()` (`oled.circle(64, 32, 10)` is a circle in the middle, 10 dots from its centre to its edge): x goes from 0 to 127, y from 0 to 63. A house? A face? A robot?
+
+   ![Challenge 1 on the screen: a house made of rectangles, with a roof of two lines, and a circle for the sun.](../ideas/screen_house.png)
+
 2. **Hottest and coldest:** remember the highest and lowest temperature since it was switched on, and show them under the temperature. (Hint: two variables, and `if` the new one's bigger.)
 3. **A pen that lifts:** press **B** to lift the pen (it moves without drawing) and press it again to put it down. Show a small cross where the pen is when it's up.
 4. **A menu:** the screen shows three choices (Draw, Dashboard, Game). **Down** moves an arrow down the list, and **right** picks one. (Hint: a variable for which line the arrow's on, and `% 3` to go back to the top.)

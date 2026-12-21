@@ -104,12 +104,43 @@ class MakeCode {
   // One frame per simulated micro:bit (a radio program gets two), top to bottom.
   simFrames() { return this.page.frames().filter((f) => f.url().includes("---simulator")); }
 
-  async press(button = "A", board = 0) {
+  async press(button = "A", board = 0, hold = 150) {
     // By name, not by place: a program that uses the logo gets a "logo touch" button first (December 2026).
-    const b = this.simFrames()[board].locator(`g[aria-label="${{ A: "A", B: "B", AB: "A+B" }[button]}"] .sim-button-outer`).first();
+    const f = this.simFrames()[board];
+    const b = button === "logo" ? f.locator('g[aria-label^="logo touch"]').first()
+      : f.locator(`g[aria-label="${{ A: "A", B: "B", AB: "A+B" }[button]}"] .sim-button-outer`).first();
     await b.dispatchEvent("pointerdown");
-    await sleep(150);
+    await sleep(hold);
     await b.dispatchEvent("pointerup");
+  }
+
+  // A program that plays sound gets headphones drawn on pins 0 and GND, with leads that look like wiring (and it
+  // shrinks the board to fit them): hide everything but the micro:bit itself, and the pins' number labels.
+  async hideParts() {
+    for (const f of this.simFrames()) {
+      await f.evaluate(() => {
+        let el = document.querySelector("svg.sim");
+        while (el.parentElement && !["body", "div"].includes(el.parentElement.tagName.toLowerCase())) {
+          for (const s of el.parentElement.children) if (s !== el && !["defs", "style"].includes(s.tagName)) s.style.display = "none";
+          el = el.parentElement;
+        }
+        // Then zoom the picture to the board alone, so it's drawn as big as one without parts.
+        const root = el, board = document.querySelector("svg.sim");
+        const r = root.getBoundingClientRect(), bb = board.getBoundingClientRect(), vb = root.viewBox.baseVal;
+        const sx = vb.width / r.width, sy = vb.height / r.height;
+        root.setAttribute("viewBox", [vb.x + (bb.x - r.x) * sx, vb.y + (bb.y - r.y) * sy, bb.width * sx, bb.height * sy].join(" "));
+        const st = document.createElement("style");
+        st.textContent = ".sim-text-pin { display: none !important; }";
+        document.head.append(st);
+      });
+    }
+    await sleep(800);
+  }
+
+  // Makes randint's answers come out in this order, over and over, so a short GIF shows every face (left to
+  // chance, a few shakes can easily repeat one). The program itself is unchanged: it still picks with randint.
+  async fixRandom(results) {
+    await this.simFrames()[0].evaluate((v) => { let i = 0; pxsim.Math_.randomRange = () => v[i++ % v.length]; }, results);
   }
 
   // A real click on the simulator's SHAKE button (a click event on its own doesn't reach it).
@@ -332,6 +363,15 @@ const DICE = `def on_gesture_shake():
 input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 `;
 
+// A tutorial page's first program (its first ```python block, indents under a numbered step taken off).
+function pageCode(file) {
+  const md = fs.readFileSync(path.join(MICROBIT, BTP, file), "utf8").replace(/\r/g, "");
+  const m = md.match(/^( *)```python\n([\s\S]*?)^ *```/m);
+  return m[2].split("\n").map((l) => l.slice(m[1].length)).join("\n");
+}
+const HELLO = pageCode("tutorials/w3_type_your_own.md"); // Week 3's Type one yourself (the bug hunt breaks it)
+const RACE1 = pageCode("tutorials/w4_two_races.md"); // Week 4's Race 1: seven pictures, seven pauses
+
 const GUESS = {
   heartbeat: `def on_forever():
     basic.show_icon(IconNames.HEART)
@@ -464,7 +504,12 @@ const SHOTS = [
       await p.mouse.move(box.x + 20, box.y + 330, { steps: 10 });
       await p.mouse.up();
       await sleep(1500);
-      return mc.blocksRect();
+      const r = await mc.blocksRect();
+      // Click empty workspace, so the copy isn't left selected (a yellow outline).
+      const ws = await p.locator(".blocklyMainBackground").boundingBox();
+      await p.mouse.click(ws.x + ws.width - 60, ws.y + ws.height - 60);
+      await sleep(800);
+      return r;
     },
   },
   {
@@ -557,7 +602,8 @@ const SHOTS = [
     name: "btp3-squiggle", out: [BTP, "images/week_3/squiggle.png"],
     async run(mc) {
       await mc.newProject("python");
-      await mc.setPython(DICE.replace("shake():", "shake()"));
+      // The bug hunt's program: Type one yourself's Hello, with the colon gone from the A button's def line.
+      await mc.setPython(HELLO.replace("on_button_pressed_a():", "on_button_pressed_a()"));
       await sleep(3000);
       // The squiggle is tiny, and the editor won't let it be hovered directly: move the mouse onto it.
       const box = await mc.page.evaluate(() => {
@@ -567,7 +613,11 @@ const SHOTS = [
       await mc.page.mouse.move(box.x - 20, box.y - 20);
       await mc.page.mouse.move(box.x, box.y, { steps: 5 });
       await sleep(3000);
-      return { x: 632, y: 64, width: 648, height: 200 };
+      // Just the code and the message box over it.
+      const code = await mc.codeRect(0); // from the editor's top left corner (not the toolbox or the top bar)
+      const hover = await mc.page.locator(".monaco-hover").filter({ visible: true }).first().boundingBox();
+      const r = Math.max(code.x + code.width, hover.x + hover.width + 12), b = Math.max(code.y + code.height, hover.y + hover.height + 12);
+      return { x: code.x, y: code.y, width: r - code.x, height: b - code.y };
     },
   },
   ...Object.entries(GUESS).map(([key, code], i) => ({
@@ -701,18 +751,19 @@ while True:
   // Python Hackers, Week 4's Start here: the safe. A, B, B, A opens it (a tick).
   pySim("hack4-safe", "images/week_4/safe.gif", fs.readFileSync(path.join(__dirname, "..", "..", HACK, "week_4.md"), "utf8")
     .match(/```python\n([\s\S]*?)```/)[1], async (ed) => {
+    await sleep(1200); // a blank moment first, so the first A is in the picture
     for (const b of ["A", "B", "B", "A"]) {
       const btn = ed.page.frameLocator("iframe").first().locator(`[aria-label="Button ${b}"]`);
       await btn.focus();
       await ed.page.keyboard.down("Space"); await sleep(150); await ed.page.keyboard.up("Space");
       await sleep(900);
     }
-    await sleep(1800);
-  }, { gif: 6000, course: HACK }),
+    // It ends on the tick (held), before the screen clears.
+  }, { gif: 6000, course: HACK, hold: 2 }),
   pySim("btp5-clocks", "images/week_5/clocks.gif", `from microbit import *
 
 display.show(Image.ALL_CLOCKS, loop=True, delay=100)
-`, null, { gif: 2500 }),
+`, null, { gif: 3000, fps: 10, hold: 0, length: 2.4 }), // 12 clocks, 100 ms each: exactly twice round, no hold, so it loops smoothly
   pySim("btp5-heart", "images/week_5/button_heart.png", `from microbit import *
 
 while True:
@@ -891,17 +942,6 @@ def on_forever():
     basic.pause(500)
 basic.forever(on_forever)
 `,
-  replace: `def on_button_pressed_a():
-    basic.show_icon(IconNames.HEART)
-    basic.pause(500)
-    basic.show_icon(IconNames.SMALL_HEART)
-    basic.pause(500)
-    basic.show_icon(IconNames.HAPPY)
-    basic.pause(500)
-    basic.show_icon(IconNames.SURPRISED)
-    basic.pause(500)
-input.on_button_pressed(Button.A, on_button_pressed_a)
-`,
   eight_ball: `answers = ["Yes", "No", "Maybe", "Ask again", "Definitely", "No way"]
 def on_gesture_shake():
     basic.show_string(answers[randint(0, 5)])
@@ -924,6 +964,8 @@ function finishedCode(week, heading) {
   return md.slice(start, md.indexOf("\n```", start)) + "\n";
 }
 
+const EDGE_LAP = 1.64; // seconds for the edge runner's light to go once round, in MakeCode's simulator
+
 function simShot(name, file, code, act, opts = {}) {
   const prepare = async (mc) => {
     mc.withParts = !!opts.withParts;
@@ -933,10 +975,11 @@ function simShot(name, file, code, act, opts = {}) {
     await mc.setPython(code);
     await sleep(2500);
     await mc.startSim();
+    if (opts.noParts) await mc.hideParts();
     if (opts.warmup) await opts.warmup(mc); // before the recording starts (a radio's second board only appears once it's used)
   };
   if (opts.gif) {
-    return { name, out: [opts.course || BTP, file], gif: true, setup: prepare, view: opts.view,
+    return { name, out: [opts.course || BTP, file], gif: true, setup: prepare, view: opts.view, fps: opts.fps, hold: opts.hold, length: opts.length,
       async run(mc) { const box = await mc.boardsRect(); if (act) await act(mc); else await sleep(opts.gif); return box; } };
   }
   return { name, out: [opts.course || BTP, file],
@@ -962,14 +1005,17 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 `;
 
+// One shake before the recording starts (the simulator's first can go missing, and the SHAKE button appears).
+const SHAKE_ONCE = async (mc) => { await mc.shake(); await sleep(1500); };
+
 const SIM_SHOTS = [
   simShot("btp1-heart", "images/week_1/heart.png", SIM.heart),
+  // Five shakes, five different numbers (fixRandom: randint's answers in a set order).
   simShot("btp1-dice", "images/week_1/dice.gif", DICE, async (mc) => {
-    for (let i = 0; i < 4; i++) { await mc.shake(); await sleep(1300); }
-  }, { gif: true }),
+    for (let i = 0; i < 5; i++) { await mc.shake(); await sleep(1300); }
+  }, { gif: true, warmup: async (mc) => { await mc.fixRandom([3, 6, 1, 5, 2]); await SHAKE_ONCE(mc); } }),
   simShot("btp1-chat", "images/week_1/chat.gif", SIM.chat, async (mc) => { await sleep(500); await mc.press("A", 0); await sleep(3000); },
     { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => { await mc.press("A", 0); await sleep(3500); } }),
-  simShot("btp2-rainbow", "images/week_2/rainbow.gif", SIM.rainbow, () => sleep(4000), { gif: 4000, extension: "neopixel", withParts: true }),
   simShot("btp2-morse", "images/week_2/morse.png", SIM.morse, async (mc) => { await mc.press("B", 0); await sleep(800); }),
   simShot("btp1-machine", "images/week_1/mood_dice.gif", `def on_gesture_shake():
     face = randint(1, 3)
@@ -982,7 +1028,7 @@ const SIM_SHOTS = [
 input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 `, async (mc) => {
     for (let i = 0; i < 5; i++) { await mc.shake(); await sleep(1200); }
-  }, { gif: 6000 }),
+  }, { gif: 6000, warmup: async (mc) => { await mc.fixRandom([1, 2, 3, 2, 1]); await SHAKE_ONCE(mc); } }), // happy, sad, surprised, sad, happy
   simShot("btp3-hello", "images/week_3/hello.gif", `basic.show_string("Hello!")
 
 def on_button_pressed_a():
@@ -998,48 +1044,69 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
     await sleep(1500);
   }, { gif: 7000 }),
   // Week 4's Copy me, starting from a known list (left, right) so the picture shows two arrows: copied with A, B, then a tick.
+  // One clean round: restarted once the recording runs, so it starts from the top, and it ends on the tick (held),
+  // before the next round's arrows.
   simShot("btp4-copy-me", "images/week_4/copy_me.gif",
-    finishedCode(4, "Copy me").replace("sequence = [randint(0, 1)]", "sequence = [0, 1]").replace(/^show_sequence\(\)$/m, "basic.pause(2500)\nshow_sequence()"), async (mc) => {
-      await sleep(4000); await mc.press("A", 0); await sleep(700); await mc.press("B", 0); await sleep(2500);
-    }, { gif: 8000 }),
+    finishedCode(4, "Copy me").replace("sequence = [randint(0, 1)]", "sequence = [0, 1]").replace(/^show_sequence\(\)$/m, "basic.pause(800)\nshow_sequence()"), async (mc) => {
+      await mc.page.locator(".simtoolbar .restart-button").filter({ visible: true }).first().click();
+      await sleep(3200); await mc.press("A", 0); await sleep(700); await mc.press("B", 0); await sleep(350);
+    }, { gif: true, hold: 2 }),
   simShot("btp3-rocket", "images/week_3/rocket.png", SIM.rocket, () => sleep(800)),
   simShot("btp4-list", "images/week_4/list.gif", SIM.list, () => sleep(3500), { gif: 3500 }),
   simShot("btp4-loop", "images/week_4/loop.gif", SIM.loop, async (mc) => {
     await mc.page.locator(".simtoolbar .restart-button").filter({ visible: true }).first().click(); await sleep(3500);
   }, { gif: true }),
-  simShot("btp4-races", "images/week_4/races.gif", `def on_button_pressed_a():
-    basic.show_icon(IconNames.HEART)
-    basic.pause(500)
-    basic.show_icon(IconNames.SMALL_HEART)
-    basic.pause(500)
-    basic.show_icon(IconNames.HAPPY)
-    basic.pause(500)
-    basic.show_icon(IconNames.SURPRISED)
-    basic.pause(500)
-    basic.show_icon(IconNames.DIAMOND)
-    basic.pause(500)
-    basic.show_icon(IconNames.SMALL_DIAMOND)
-    basic.pause(500)
-    basic.show_icon(IconNames.HEART)
-    basic.pause(500)
-    basic.clear_screen()
-input.on_button_pressed(Button.A, on_button_pressed_a)
-`, async (mc) => { await sleep(500); await mc.press("A"); await sleep(4500); }, { gif: true }),
+  // Race 1's program: A, then all seven pictures to the end, when the screen clears (each picture is held a
+  // moment by show_icon itself, then the pause: about 7.5 seconds in all).
+  simShot("btp4-races", "images/week_4/races.gif", RACE1, async (mc) => { await sleep(600); await mc.press("A"); await sleep(8500); }, { gif: true, hold: 1 }),
   simShot("btp4-stick", "images/week_4/stick_person.gif", SIM.stick, () => sleep(3000), { gif: 2400 }),
-  simShot("btp4-edge", "images/week_4/edge_runner.gif", SIM.edge, () => sleep(2500), { gif: 2500 }),
-  // Week 2's fruit piano: touching pin 1, then pin 2 (each lights up orange while it's touched).
+  // Round and round, no hold: exactly EDGE_ROUNDS laps (one lap measured from the recording), so it loops smoothly.
+  simShot("btp4-edge", "images/week_4/edge_runner.gif", SIM.edge, () => sleep(6000), { gif: true, hold: 0, fps: 12.5, length: EDGE_LAP * 3 }),
+  // Week 2's fruit piano, the page's three notes: touching pin 1, then pin 2, then the logo (each lights up orange
+  // while it's touched). The headphones MakeCode draws for the sound are hidden (noParts): they look like wiring.
   simShot("btp2-piano", "images/week_2/fruit_piano_sim.gif", `def on_pin_pressed_p1():
     music.play_tone(262, music.beat(BeatFraction.WHOLE))
 input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)
 def on_pin_pressed_p2():
     music.play_tone(330, music.beat(BeatFraction.WHOLE))
 input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
+def on_logo_pressed():
+    music.play_tone(392, music.beat(BeatFraction.WHOLE))
+input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
 `, async (mc) => {
-    for (const pin of [1, 2, 1, 2]) {
-      const t = mc.simFrames()[0].locator(".sim-pin-touch").nth(pin);
-      await t.dispatchEvent("pointerdown"); await sleep(700); await t.dispatchEvent("pointerup"); await sleep(500);
+    await sleep(600);
+    for (const pin of [1, 2, "logo"]) {
+      if (pin === "logo") await mc.press("logo", 0, 700);
+      else {
+        const t = mc.simFrames()[0].locator(".sim-pin-touch").nth(pin);
+        await t.dispatchEvent("pointerdown"); await sleep(700); await t.dispatchEvent("pointerup");
+      }
+      await sleep(600);
     }
-  }, { gif: true }),
+  }, { gif: true, noParts: true, hold: 0.5 }),
+  // Week 2's door alarm: the magnet comes close to the top board's door sensor (pin 2 held: a tick), then the
+  // door opens (let go: a cross), and the other board shows the skull. No siren here: a GIF is silent, and
+  // music makes MakeCode draw headphones on pins 0 and GND, which look like wiring.
+  simShot("btp2-door", "images/week_2/door_alarm.gif", `radio.set_group(1)
+def on_pin_pressed_p2():
+    basic.show_icon(IconNames.YES)
+input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
+def on_pin_released_p2():
+    basic.show_icon(IconNames.NO)
+    radio.send_string("OPEN")
+input.on_pin_released(TouchPin.P2, on_pin_released_p2)
+def on_received_string(receivedString):
+    basic.show_icon(IconNames.SKULL)
+    basic.pause(2000)
+    basic.clear_screen()
+radio.on_received_string(on_received_string)
+`, async (mc) => {
+    const t = mc.simFrames()[0].locator(".sim-pin-touch").nth(2);
+    await sleep(500); await t.dispatchEvent("pointerdown"); await sleep(1800); await t.dispatchEvent("pointerup"); await sleep(3500);
+  }, { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => {
+    const t = mc.simFrames()[0].locator(".sim-pin-touch").nth(2);
+    await t.dispatchEvent("pointerdown"); await sleep(300); await t.dispatchEvent("pointerup"); await sleep(5000);
+  } }),
   // Week 3's Guess the Python 3: the light-level dial appears on the simulator once the code uses light level.
   simShot("btp3-light", "images/week_3/light_level.png", `def on_button_pressed_a():
     if input.light_level() < 50:
@@ -1073,7 +1140,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
     name: "btp4-replace", out: [BTP, "images/week_4/find_replace.png"],
     async run(mc) {
       await mc.newProject("python");
-      await mc.setPython(SIM.replace);
+      await mc.setPython(RACE1); // the page's own program: seven 500s, so the box says 1 of 7
       await mc.page.keyboard.press("Control+Home");
       await mc.page.keyboard.press("Control+H");
       await sleep(1000);
@@ -1088,6 +1155,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
     name: "btp4-debugger", out: [BTP, "images/week_4/debugger.png"],
     async run(mc) {
       const p = mc.page;
+      await p.setViewportSize({ width: 1500, height: 800 }); // wide enough for the whole of line 4
       await mc.newProject("python");
       await mc.setPython(SIM.debug);
       await sleep(2500);
@@ -1105,7 +1173,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
       await sleep(5000);
       await mc.shake();
       await sleep(4000);
-      return { x: 0, y: 64, width: 1280, height: 520 };
+      return { x: 0, y: 64, width: 1500, height: 520 };
     },
   },
 ];

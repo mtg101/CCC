@@ -2,7 +2,7 @@
 ## Two races
 Two quick jobs, in pairs: one of you in **Blocks**, the other in **Python**, each on your own laptop. **Swap** who does Blocks and who does Python from the [8-ball](w4_magic_8ball.md). It's Blocks against Python, not you against your partner: count how many changes each one takes. MakeCode: https://makecode.microbit.org/
 
-![Race 1's program in the simulator: press A, and a heart, a small heart, a smiley, a surprised face, a diamond and a small diamond show one after another.](../images/week_4/races.gif)
+![Race 1's program in the simulator: press A, and a heart, a small heart, a smiley, a surprised face, a diamond, a small diamond and a heart again show one after another, then the screen clears.](../images/week_4/races.gif)
 
 ### Race 1: make everything twice as fast
 1. The **Python** partner: start a **[New Project](https://makecode.microbit.org/)**, switch to **Python** (the switch at the top: if it says **JavaScript**, click the arrow ▾ and pick **Python**), and **copy** this in (copying is fine for this one): pictures one after another, with lots of **pause**s.

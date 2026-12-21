@@ -4,10 +4,10 @@ Ideas for two micro:bits talking by radio, in pairs, in any order. Start a **New
 
 Every project starts the same way, on **both** micro:bits: **on start** → **radio set group** (in **Radio**) with your pair's radio group number. It's the number an assistant gave you for [Week 2's first step](../week_2.md#start-here-send-a-message): only micro:bits on the same number hear each other. The strip ideas need a light strip clipped on and set up: see the [light strip guide](../christmas_lights.md#wiring-it-up) (**Wiring it up** and **Step 1**). Most of these need one micro:bit on its **battery pack**, so you can move it around. In the simulator, a second micro:bit appears so you can test both sides on one laptop.
 
-![Secret Morse code in the simulator: B pressed on one micro:bit, and a long dash shows on the other.](../images/week_2/morse.png)
-
 ### Secret Morse code
 Button A sends a 1 and B sends a 2 (**radio send number**). When your partner's micro:bit gets a number (**on radio received** receivedNumber), an **if** checks it: a 1 plays a short beep and shows a dot; a 2 is a long beep and a dash. Put the same code on both micro:bits. Send **SOS** (· · · – – – · · ·), then spell your names using a [Morse code chart](https://en.wikipedia.org/wiki/Morse_code#/media/File:International_Morse_Code.svg). Can your partner write down what you sent?
+
+![Secret Morse code in the simulator: B pressed on one micro:bit, and a long dash shows on the other.](../images/week_2/morse.png)
 
 ### A guard micro:bit
 Put one micro:bit on your pencil case or water bottle. **On shake**, it sends "ALARM" (**radio send string**). Your partner's micro:bit, in **on radio received** receivedString, plays a siren (and turns its strip red, if it has one clipped on). There's no siren block: make one with a **repeat** (in **Loops**) of two **play tone**s (in **Music**), one high and one low. Who's touching my stuff?

@@ -134,7 +134,9 @@ I saw an Instagram post recently that said something like:
 
 The joke of course is...
 
-![No, it's the children who are wrong.](noits.png)
+![Principal Skinner from The Simpsons, thinking to himself: "No, it's the children who are wrong."](noits.png)
+
+*Picture: Principal Skinner in The Simpsons, © 20th Television. Quoted here, not covered by this repo's CC BY-SA licence.*
 
 But it's not funny when you see it for yourself. (I don't have kids myself, so this is all new to me starting to help out this year.)
 

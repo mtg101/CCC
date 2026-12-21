@@ -33,15 +33,19 @@ The radio blocks are in **Radio**; **on button A pressed** is in **Input**, and 
 Each one opens in a new tab. Take turns: one builds, one tests. **One of your micro:bits gets the fruit, the other the light strip:** they both use pin 1, so they can't share.
 1. **[A fruit piano](tutorials/w2_fruit_piano.md):** fruit on crocodile clips becomes a piano, and you're part of the circuit.
 2. **A light strip:** clip on a strip of 30 colour-changing lights. In the [light strip guide](christmas_lights.md#wiring-it-up), do **Wiring it up**, then **Step 1** (the whole strip red) and **Step 2** (a rainbow chase). An assistant will show you the three clips. Keep the **brightness at 40 or less**.
+
+   ![The light strip wired to a micro:bit: a JST lead plugged onto the strip, and crocodile clips from pin 1 to its middle wire (green), 3V to the red wire and GND to the white wire. The strip's lights are lit in a rainbow of colours.](diagrams/xmas_microbit_power.png)
+
 3. **[A door sensor](tutorials/w2_door_alarm.md):** a real alarm's door sensor on pin 2 (Steps 1 and 2): a tick when the magnet's close, a cross when it opens.
 4. **Join them together:** use the radio to connect one partner's micro:bit to the other's lights, fruit or door sensor.
    - **[A door alarm](tutorials/w2_door_alarm.md#step-3-the-alarm):** open the box your sensor guards, and your partner's micro:bit sounds the siren.
+
+     ![The door alarm in MakeCode's simulator: the top micro:bit shows a tick while its door sensor's shut, then a cross when the door opens, and the bottom one, its partner, shows a skull (a real one plays the siren too).](images/week_2/door_alarm.gif)
+
    - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
    - **Lights that hear a message:** the strip flashes when a message arrives (no faster than 3 flashes a second).
    - **A long-distance piano:** tapping your fruit sends the note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
    - Your own idea!
-
-![The light strip in MakeCode's simulator: crocodile clips from pin 1, 3V and GND, and a rainbow moving along the lights.](images/week_2/rainbow.gif)
 
 ### More
 - **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), a pressure pad of card and foil (a doormat alarm), and a speaker or headphones on crocodile clips.

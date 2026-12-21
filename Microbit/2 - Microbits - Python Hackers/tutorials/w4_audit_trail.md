@@ -2,7 +2,7 @@
 ## A door with an audit trail
 Keep the card reader in. The Python editor: https://python.microbit.org/
 
-![The door's log on the screen, after touching the logo: Last 3: 0:12 IN Ada, 0:40 DENIED 98765, 1:05 IN Ada.](../ideas/audit_log.png)
+![The door's log on the screen, after touching the logo: Last 3: 0:12 IN Ada, 0:40 DENIED 98765, 1:15 IN Ada. Show serial shows the whole log.](../ideas/audit_log.png)
 
 A real door has a list of the cards that are allowed in, and an **audit trail**: a log of every swipe, allowed or not, with the time. Change the code to this, with **your** card numbers in the list, and your names (or made-up ones). **Your box has a card and a key fob:** read both, put the card's number in the list with a name, and keep the fob out as a stranger's, to test that the door says no:
 

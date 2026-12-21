@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1088" viewBox="0 0 900 1088">
+<style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; }
+.title { font-size: 24px; font-weight: 600; fill: #222; }
+.mb { font-size: 16px; fill: #ddd; font-weight: 600; }
+.small { font-size: 13px; fill: #aaa; font-weight: 400; }
+.pin { font-size: 14px; fill: #ddd; font-weight: 600; }
+.pin2 { font-size: 11px; fill: #ddd; }
+.small2 { font-size: 13px; fill: #aaa; font-weight: 400; }
+.on { fill: #ffd43b; font-weight: 700; }
+.num { font-size: 10px; fill: #999; }
+.rail { font-size: 18px; font-weight: 700; }
+.label { font-size: 14px; fill: #222; font-weight: 600; }
+.tiny { font-size: 14px; fill: #222; font-weight: 700; }
+.tiny2 { font-size: 12px; fill: #444; font-weight: 600; }
+.head { font-size: 17px; font-weight: 600; fill: #222; }
+.note { font-size: 14px; fill: #333; }
+.warn { font-weight: 700; fill: #b00; }
+.oled { font-family: Consolas, monospace; font-size: 22px; fill: #8fd3ff; }
+.oledpin { font-size: 9px; fill: #fff; font-weight: 700; }
+.left { text-anchor: start; }
+.end { text-anchor: end; }
+</style>
+<rect width="900" height="1088" fill="#fff"/>
+<text x="450.0" y="40" class="title">The door sensor: crocodile clips from pin 2 and GND</text>
+<rect x="220.0" y="70" width="460" height="300" rx="14" fill="#1b1b1b"/>
+<polygon points="220.0,84 234.0,70 290.0,70 220.0,140" fill="#2bb5a0"/>
+<polygon points="300.0,70 340.0,70 300.0,110" fill="#2bb5a0"/>
+<rect x="424.0" y="88" width="52" height="26" rx="13" fill="none" stroke="#c8a24a" stroke-width="4"/>
+<rect x="383.0" y="126" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="126" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="126" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="126" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="126" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="154" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="154" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="154" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="154" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="154" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="182" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="182" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="182" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="182" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="182" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="210" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="210" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="210" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="210" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="210" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="238" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="238" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="238" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="238" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="238" width="6" height="12" fill="#3a3a3a"/>
+<rect x="257.0" y="170" width="36" height="36" fill="#999"/>
+<circle cx="275.0" cy="188" r="11" fill="#222"/>
+<text x="275.0" y="232" class="mb">A</text>
+<rect x="607.0" y="170" width="36" height="36" fill="#999"/>
+<circle cx="625.0" cy="188" r="11" fill="#222"/>
+<text x="625.0" y="232" class="mb">B</text>
+<rect x="228.0" y="322" width="444" height="44" fill="#1b1b1b"/>
+<rect x="235.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="244.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="253.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="262.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="271.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="280.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="289.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="298.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="307.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="316.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="325.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="334.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="343.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="352.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="361.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="370.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="379.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="388.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="397.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="406.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="415.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="424.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="433.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="442.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="451.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="460.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="469.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="478.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="487.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="496.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="505.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="514.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="523.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="532.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="541.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="550.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="559.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="568.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="577.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="586.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="595.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="604.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="613.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="622.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="631.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="640.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="649.0" y="354" width="5" height="16" fill="#c9a227"/>
+<rect x="236.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="266.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="242.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="266.0" y="311" class="pin">0</text>
+<rect x="328.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="358.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="334.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="358.0" y="311" class="pin">1</text>
+<rect x="420.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="450.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="426.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="450.0" y="311" class="pin on">2</text>
+<rect x="512.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="542.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="518.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="542.0" y="311" class="pin">3V</text>
+<rect x="604.0" y="322" width="60" height="48" rx="4" fill="#d9ac3a" stroke="#9c7a1e"/>
+<circle cx="634.0" cy="348" r="9" fill="#1b1b1b"/>
+<rect x="610.0" y="294" width="48" height="22" rx="4" fill="#1b1b1b"/>
+<text x="634.0" y="311" class="pin on">GND</text>
+<text x="668.0" y="96" class="small end">micro:bit</text>
+<text x="232.0" y="258" class="small left">power: USB cable</text>
+<text x="232.0" y="274" class="small left">or battery pack</text>
+<path d="M530,760 C530,690 450.0,700 450.0,626" fill="none" stroke="#888" stroke-width="7" stroke-linecap="round"/>
+<path d="M530,760 C530,690 450.0,700 450.0,626" fill="none" stroke="#f4f4f4" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="447.0" y="596" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
+<text x="466.0" y="644" class="tiny2 left">bare end</text>
+<path d="M554,760 C554,690 634.0,700 634.0,626" fill="none" stroke="#888" stroke-width="7" stroke-linecap="round"/>
+<path d="M554,760 C554,690 634.0,700 634.0,626" fill="none" stroke="#f4f4f4" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="631.0" y="596" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>
+<text x="650.0" y="644" class="tiny2 left">bare end</text>
+<rect x="442" y="760" width="200" height="56" rx="8" fill="#fafafa" stroke="#777" stroke-width="2"/>
+<text x="542" y="794" class="tiny2">door sensor (the switch)</text>
+<rect x="654" y="766" width="170" height="44" rx="8" fill="#fafafa" stroke="#777" stroke-width="2"/>
+<text x="739" y="793" class="tiny2">magnet (no wires)</text>
+<rect x="430.9" y="832" width="404.2" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="633" y="846" class="label">Lined up side by side, close together: the door's shut</text>
+<rect x="442.1" y="546" width="199.79999999999998" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="542" y="560" class="label">either wire on either clip</text>
+<path d="M450.0,348 C450.0,479.0 450.0,479.0 450.0,610" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M450.0,348 C450.0,479.0 450.0,479.0 450.0,610" fill="none" stroke="#2f6fd9" stroke-width="6" stroke-linecap="round"/>
+<path d="M441.0,382 L443.0,342 L450.0,336 L457.0,342 L459.0,382 Z" fill="#2f6fd9" stroke="#222" stroke-width="2"/>
+<line x1="450.0" y1="338" x2="450.0" y2="378" stroke="#222" stroke-width="1.5"/>
+<path d="M441.0,576 L443.0,616 L450.0,622 L457.0,616 L459.0,576 Z" fill="#2f6fd9" stroke="#222" stroke-width="2"/>
+<line x1="450.0" y1="620" x2="450.0" y2="580" stroke="#222" stroke-width="1.5"/>
+<path d="M634.0,348 C634.0,479.0 634.0,479.0 634.0,610" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M634.0,348 C634.0,479.0 634.0,479.0 634.0,610" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<path d="M625.0,382 L627.0,342 L634.0,336 L641.0,342 L643.0,382 Z" fill="#222222" stroke="#222" stroke-width="2"/>
+<line x1="634.0" y1="338" x2="634.0" y2="378" stroke="#222" stroke-width="1.5"/>
+<path d="M625.0,576 L627.0,616 L634.0,622 L641.0,616 L643.0,576 Z" fill="#222222" stroke="#222" stroke-width="2"/>
+<line x1="634.0" y1="620" x2="634.0" y2="580" stroke="#222" stroke-width="1.5"/>
+<text x="72" y="910" class="head left">The crocodile clips</text>
+<line x1="72" y1="931" x2="106" y2="931" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="931" x2="106" y2="931" stroke="#2f6fd9" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="936" class="note left">Pin 2 (the middle big pin) to one of the sensor's wires, on the bare metal at its end.</text>
+<line x1="72" y1="957" x2="106" y2="957" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="957" x2="106" y2="957" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="962" class="note left">GND (the big pin on the right) to the other wire.</text>
+<text x="122" y="982" class="note left">Either way round works: the switch inside doesn't mind which wire is which.</text>
+<text x="122" y="1002" class="note left">The magnet has no wires. Lined up beside the sensor, close, it shuts the switch: the door's shut.</text>
+<text x="122" y="1022" class="note left">Pin 2, not pin 1: the light strip keeps pin 1.</text>
+<polygon points="89,1028 106,1052 72,1052" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
+<text x="89" y="1049" class="tiny">!</text>
+<text x="122" y="1048" class="note left warn">Clip onto the bare metal, firmly, not the white plastic.</text>
+</svg>

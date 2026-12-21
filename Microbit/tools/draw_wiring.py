@@ -6,8 +6,10 @@ Each diagram goes in its own course's diagrams/ folder:
 
 micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
     xmas_microbit_power     Light strip: 30 lights on crocodile clips, powered by the micro:bit (Weeks 2 and 5)
+    xmas_rainbow            The same, animated (a GIF): a rainbow chase along the lights (christmas_lights.md, Step 2)
     fruit_piano             Week 2: the fruit piano: crocodile clips from pins 1, 2 and GND onto fruit
-    strip_test              Testing a whole strip: a JST lead on its plug, the wires' ends stripped (device tests)
+    door_sensor             Week 2: the door sensor (and its magnet) on crocodile clips from pin 2 and GND
+    strip_test              Testing a whole strip: a JST lead on its plug, the wires' ends stripped (device_tests.md)
     techno_bit_strip        The Techno:bit tracker's light strip: the same strip, data on pin 1 (techno_bit_extras.md)
     techno_bit_speaker      The Techno:bit tracker's louder speaker: pin 0 and GND onto an aux plug (techno_bit_extras.md)
 
@@ -213,8 +215,10 @@ RGB_KNOB = {
         ("green", "Pin 14 to j10, and a resistor from h10 to e10, for the green leg (d10)."),
         ("blue", "Pin 15 to j11, and a resistor from h11 to e11, for the blue leg (d11)."),
         ("black", "The LED's longest leg (d9) is −: a short wire from a9 to the bottom − line. A long one on"),
-        (None, "the left joins the bottom − line to the top one, and 0V goes to the top − line as before."),
-        ("purple", "The knob as before: 3V to j19, pin 1 to j21 (the middle leg), j23 to the − line."),
+        (None, "the left joins the bottom − line to the top one, and 0V goes to the top − line."),
+        ("orange", "The knob's three legs in f19, f21 and f23: 3V to j19, one outside leg."),
+        ("purple", "Pin 1 to j21, the knob's middle leg: the one that changes as you turn it."),
+        ("black", "A short wire from j23, the knob's other outside leg, to the − line (0V)."),
         ("warn", "Check your LED's legs: the longest is −. Ours go red, −, green, blue. Is yours different?"),
     ],
     "shaded_note": True,
@@ -299,6 +303,7 @@ XMAS_3V = {
 # stripped at the ends, for the crocodile clips to grip.
 STRIP_TEST = {
     "title": "Testing a strip: the JST lead",
+    "width": 980,      # the strip sits further right than the tree lights' one: room for its end
     "breadboard": False,
     "strip": {"x": 300, "y": 900, "leds": 5, "jst": {"gap": 210, "plug": ["CABLE_5V", "CABLE_DIN", "CABLE_GND"]}, "more": True,
               "cable": {"CABLE_5V": ("power", "red", "3V"), "CABLE_DIN": ("data", "green", "1"),
@@ -345,6 +350,30 @@ FRUIT_PIANO = {
         (None, "A third note needs no clip: the gold logo feels your finger (on logo pressed)."),
     ],
 }
+
+# Blocks to Python Week 2: the door sensor (a sealed MC-38: two bare wires, either way round, and a separate magnet),
+# on crocodile clips from pin 2 (the strip keeps pin 1) and GND.
+DOOR_SENSOR = {
+    "title": "The door sensor: crocodile clips from pin 2 and GND",
+    "breadboard": False,
+    "door": {"x": 542, "y": 760, "pins": ["2", "GND"]},
+    "wires": [
+        {"from": "2", "to": "DOOR0", "colour": "blue", "clip": "both"},
+        {"from": "GND", "to": "DOOR1", "colour": "black", "clip": "both"},
+    ],
+    "notes_head": "The crocodile clips",
+    "notes": [
+        ("blue", "Pin 2 (the middle big pin) to one of the sensor's wires, on the bare metal at its end."),
+        ("black", "GND (the big pin on the right) to the other wire."),
+        (None, "Either way round works: the switch inside doesn't mind which wire is which."),
+        (None, "The magnet has no wires. Lined up beside the sensor, close, it shuts the switch: the door's shut."),
+        (None, "Pin 2, not pin 1: the light strip keeps pin 1."),
+        ("warn", "Clip onto the bare metal, firmly, not the white plastic."),
+    ],
+}
+
+# The tree lights again, animated: a rainbow chase along the strip (christmas_lights.md's Step 2), drawn as a GIF.
+XMAS_RAINBOW = dict(XMAS_3V, frames=12, frame_ms=120)
 
 # The Techno:bit tracker's light strip (Microbit/techno_bit_extras.md): the tree lights' strip, but data on pin 1,
 # because the tracker's player sends its sound out of pin 0 too.
@@ -480,7 +509,7 @@ CONTROLLER = {
         {"from": "P20", "to": "j27", "colour": "blue", "clip": "none"},
     ],
     "notes": [
-        ("red", "The screen as before: 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
+        (None, "The screen as before: 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
         ("green", "Pin 13 to j2, one side of the left button (legs in e2, f2, e4 and f4)."),
         ("purple", "Pin 14 to j7, the up button (e7, f7, e9, f9)."),
         ("orange", "Pin 15 to j12, the down button (e12, f12, e14, f14)."),
@@ -533,13 +562,13 @@ DISTANCE_SCREEN = {
     "oled": OLED_PART,
     "sonar": {"pins": ["f10", "f11", "f12", "f13"], "names": ["VCC", "TRIG", "ECHO", "GND"]},
     "wires": OLED["wires"] + [
-        {"from": "i25", "to": "j10", "colour": "red", "clip": "none"},
+        {"from": "i25", "to": "j10", "colour": "red", "clip": "none", "arch": 34},   # arched up, clear of the holes
         {"from": "P1", "to": "j11", "colour": "green", "clip": "none"},
         {"from": "P2", "to": "j12", "colour": "purple", "clip": "none"},
         {"from": "0V2", "to": "j13", "colour": "black", "clip": "none"},
     ],
     "notes": [
-        ("yellow", "The screen as before: 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
+        (None, "The screen as before: 0V to j24, 3V to j25, pin 19 to j26, pin 20 to j27."),
         ("red", "A wire from i25 (the screen's power line) to j10, the sensor's VCC: they share the 3V."),
         ("green", "Pin 1 to j11, the sensor's TRIG: the micro:bit tells it to send a ping."),
         ("purple", "Pin 2 to j12, the sensor's ECHO: the sensor tells the micro:bit when the ping comes back."),
@@ -573,13 +602,14 @@ PIR_OLED = {
 }
 
 REED_OLED = {
+    "width": 1130,     # room on the right for the door sensor (drawn off the breadboard)
     "screen": ["Door: open"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "A door sensor and the screen",
     "breadboard": True,
     "breakout": True,
     "headers_19_20": True,
     "oled": OLED_PART,
-    "reed": {"legs": ["f10", "f14"]},
+    "reed": {"legs": ["f10", "f14"], "open": True},     # the screen says the door's open
     "wires": OLED_ON_RAILS + [
         {"from": "P12", "to": "j10", "colour": "green", "clip": "none"},
         {"from": "j14", "to": "top-14", "colour": "black", "clip": "none"},
@@ -596,6 +626,7 @@ REED_OLED = {
 
 # The intruder alarm: the PIR and the door sensor together, with the screen.
 ALARM_OLED = {
+    "width": 1130,     # room on the right for the door sensor (drawn off the breadboard)
     "screen": ["INTRUDER!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "The intruder alarm: a PIR, a door sensor and the screen",
     "breadboard": True,
@@ -659,6 +690,7 @@ RFID_OLED = {
 # it reaches column 14): the PIR stands just past it, in f16 to f18, and the door sensor's leads go in row i of
 # the top half (i19 and i23), clear of both boards and the screen.
 DOOR_ALARM = {
+    "width": 1130,     # room on the right for the door sensor (drawn off the breadboard)
     "screen": ["Welcome, Ada!"],     # what the screen shows in the picture: what this circuit's program puts on it
     "title": "The alarmed door: a card reader, a PIR, a door sensor and the screen",
     "breadboard": True,
@@ -670,7 +702,7 @@ DOOR_ALARM = {
         {"pins": ["f16", "f17", "f18"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
          "label": "PIR, standing up"},
     ],
-    "reed": {"legs": ["i19", "i23"], "label": False},     # no room for the caption above the screen
+    "reed": {"legs": ["i19", "i23"]},
     "wires": RFID_OLED["wires"] + [
         {"from": "top+15", "to": "j16", "colour": "red", "clip": "none"},
         {"from": "P8", "to": "j17", "colour": "yellow", "clip": "none"},
@@ -760,8 +792,8 @@ CONTROLLER_STEPS = steps(CONTROLLER, [8, 10, 11, 12], [
     ], []),
 ])
 
-IR_STEPS = steps(IR_OLED, [], [
-    ("the power moves to the + and − lines", [0, 1, 2, 3, 4, 5], OLED_ON_RAILS_NOTES, ["leds", "resistors", "module"]),
+IR_STEPS = steps(IR_OLED, [4, 5], [     # the screen's pin 19 and 20 wires stay as they were
+    ("the power moves to the + and − lines", [0, 1, 2, 3], OLED_ON_RAILS_NOTES, ["leds", "resistors", "module"]),
     ("the infrared receiver", [7, 8, 9], [
         (None, "Push the receiver's three legs into f12, f13 and f14, its dome facing out over the bottom half."),
     ] + IR_OLED["notes"][5:9], ["leds", "resistors"]),
@@ -783,11 +815,14 @@ DOOR_STEPS = steps(DOOR_ALARM, list(range(12)), [
     ] + DOOR_ALARM["notes"][5:7], ["reed"]),
     ("the door sensor", [15, 16], DOOR_ALARM["notes"][7:10], []),
 ])
+DOOR_STEPS[1]["reed"] = dict(DOOR_ALARM["reed"], glow=True)     # its jumpers and crocodile leads are new too
 
 
 DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
+    "xmas_rainbow": (BLOCKS, XMAS_RAINBOW),
     "fruit_piano": (BLOCKS, FRUIT_PIANO),
+    "door_sensor": (BLOCKS, DOOR_SENSOR),
     "strip_test": (BLOCKS, STRIP_TEST),
     "techno_bit_strip": (BLOCKS, TECHNO_BIT_STRIP),
     "techno_bit_speaker": (BLOCKS, TECHNO_BIT_SPEAKER),
@@ -872,6 +907,7 @@ BANDS_BY_VALUE = {"220": BANDS, "10k": ["#7a4a21", "#222222", "#f08c00", "#c9a22
 STRIP_PITCH = 62            # between lights on the strip
 STRIP_PADS = [("5V", "STRIP_5V"), ("DIN", "STRIP_DIN"), ("GND", "STRIP_GND")]   # along the top edge, from the end
 PAD_GAP = 80
+RAINBOW_STEP = 30           # an animated strip: degrees of hue per frame (two frames move a colour one light along)
 CABLE_UP = 330              # how far above the strip the cable's pins stand
 
 
@@ -920,6 +956,9 @@ def where(spot, circuit):
     if spot.startswith("AUX_"):
         ax, ay = circuit["aux"]["x"], circuit["aux"]["y"]
         return (ax + 22, ay - 14) if spot == "AUX_TIP" else (ax + 170, ay - 16)
+    if spot.startswith("DOOR"):
+        dr = circuit["door"]
+        return PIN_X[dr["pins"][int(spot[4:])]], dr["y"] - DOOR_TIP_UP
     if spot.startswith("FRUIT"):
         fr = circuit["fruits"][int(spot[5:])]
         return (fr["x"], fr["y"] - 52) if fr["kind"] == "orange" else (fr["x"] - 58, fr["y"] - 34)
@@ -1320,49 +1359,104 @@ def svg_modules(out, circuit):
         out.append(label(cx, y0 + h + 22, m["label"]))
 
 
+REED_END_X = 862                # where the jumper wires' free ends sit, just right of the breadboard
+REED_LANES = (668, 692)         # the heights they run at: between rows i and h, and between h and g (clear of the screen)
+REED_SENSOR_X, REED_SENSOR_Y = 960, 880    # the door sensor block's top-left corner, right of the breadboard
+
+
 def svg_reed(out, circuit):
     """The door sensor (an MC-38 magnetic contact switch, like a real burglar alarm's): a sealed white plastic block
     with the switch inside, and its magnet in a second plastic block of its own. Its two leads end in bare stranded
-    wire, which won't stay in a breadboard, so each one goes to the breadboard through a crocodile lead and a
-    male-to-male jumper wire: the jumper pushed into the hole ("legs"), the clip biting its other end and the bare
-    lead. Drawn below the two holes: each jumper's free end bitten by a clip, a white lead from the clip to the
-    sensor block, and the magnet block just above the sensor, between the jumpers. The crocodile lead's own wire
-    (150 mm) is left out, so the clip sits right on the jumper's end. "label": False leaves the caption off, where
-    there's no room for it (the blocks are named anyway)."""
+    wire, which won't stay in a breadboard, so each one reaches the breadboard through a crocodile lead and a
+    male-to-male jumper wire: the jumper pushed into the hole ("legs"), one clip biting the jumper's free end and the
+    other clip the sensor's bare lead. Drawn off the breadboard, on its right (the circuit's "width" makes room):
+    each jumper runs from its hole to its free end just past the breadboard, a crocodile lead (green, yellow: not
+    red and black, as either way round works) runs from there to the sensor's lead, and the magnet sits against
+    the sensor ("open": True moves it away, for a screen that says the door's open). "glow": True makes the jumpers
+    and leads glow, as a step's new wires."""
     rd = circuit.get("reed")
     if not rd:
         return
-    (x0, y), (x1, _) = [where(l, circuit) for l in rd["legs"]]
-    clips = rd.get("clips", ["green", "yellow"])   # not red and black: either way round
-    s0, s1 = x0 + 17, x1 - 17                    # the sensor block
-    for x, inward, colour in ((x0, 1, clips[0]), (x1, -1, clips[1])):
-        px, py = x + inward * 12, y + 22         # the jumper's free end, where the clip bites
-        d = f"M{x},{y} C{x},{y + 12} {px},{py - 12} {px},{py}"
-        out.append(f'<path d="{d}" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round"/>')
-        out.append(f'<path d="{d}" fill="none" stroke="{COLOURS["grey"]}" stroke-width="4.5" '
+    clips = rd.get("clips", ["green", "yellow"])
+    sx, sy = REED_SENSOR_X, REED_SENSOR_Y
+    lead_x = (sx + 100, sx + 40)     # where each sensor lead's bare end is, crossing-free
+    for k, hole_at in enumerate(rd["legs"]):
+        hx, hy = where(hole_at, circuit)
+        # which lane, so the two jumpers don't cross: from holes above the lanes (row i), the right-hand one runs
+        # higher; from holes below them (row f), the left-hand one
+        lane = k if hy > REED_LANES[1] else 1 - k
+        ey = REED_LANES[lane]
+        jumper = f"M{hx},{hy} C{hx + 50},{ey} {REED_END_X - 90},{ey} {REED_END_X - 22},{ey}"
+        bx, by = lead_x[lane], sy - 64                 # the bare end of the sensor's lead, where the second clip bites
+        ax = REED_END_X + 10                        # where the first clip bites the jumper's pin
+        lead = f"M{ax + 34},{ey} C{ax + 100},{ey} {bx},{by - 100} {bx},{by - 34}"
+        if rd.get("glow"):
+            for d in (jumper, lead):
+                out.append(f'<path d="{d}" fill="none" stroke="#ffd43b" stroke-width="22" stroke-linecap="round" '
+                           f'opacity="0.75"/>')
+        # the jumper wire: its plastic end in the hole, its free end's plastic and metal pin past the breadboard
+        out.append(f'<path d="{jumper}" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round"/>')
+        out.append(f'<path d="{jumper}" fill="none" stroke="{COLOURS["grey"]}" stroke-width="6" '
                    f'stroke-linecap="round"/>')
-        out.append(f'<rect x="{x - 5}" y="{y - 5}" width="10" height="10" rx="2" fill="#222"/>')
-        # the bare lead: white wire from the clip's tail to the sensor block's end
-        ex = s0 if inward == 1 else s1
-        lead = f"M{px},{py + 20} C{px},{py + 30} {ex - inward * 8},{y + 40} {ex},{y + 40}"
-        out.append(f'<path d="{lead}" fill="none" stroke="#888" stroke-width="5" stroke-linecap="round"/>')
-        out.append(f'<path d="{lead}" fill="none" stroke="#f4f4f4" stroke-width="3" stroke-linecap="round"/>')
-        # a small crocodile clip, coming from below, its jaws biting the jumper's end
-        c = COLOURS[colour]
-        out.append(f'<path d="M{px - 6},{py + 22} L{px - 5},{py - 3} L{px},{py - 8} L{px + 5},{py - 3} '
-                   f'L{px + 6},{py + 22} Z" fill="{c}" stroke="#222" stroke-width="1.5"/>')
-        out.append(f'<line x1="{px}" y1="{py - 7}" x2="{px}" y2="{py + 18}" stroke="#222" stroke-width="1.2"/>')
-    out.append(f'<rect x="{s0}" y="{y + 31}" width="{s1 - s0}" height="18" rx="4" fill="#fafafa" '
+        out.append(f'<rect x="{hx - 6}" y="{hy - 6}" width="12" height="12" rx="2" fill="#222"/>')
+        out.append(f'<rect x="{REED_END_X - 24}" y="{ey - 7}" width="24" height="14" rx="2" fill="#222"/>')
+        out.append(f'<rect x="{REED_END_X}" y="{ey - 2.5}" width="16" height="5" fill="#c9c9c9" stroke="#888"/>')
+        # the sensor's lead: white, from the block up to its bare copper end
+        out.append(f'<path d="M{bx},{by + 18} L{bx},{sy}" fill="none" stroke="#888" stroke-width="6"/>')
+        out.append(f'<path d="M{bx},{by + 18} L{bx},{sy}" fill="none" stroke="#f4f4f4" stroke-width="4"/>')
+        out.append(f'<rect x="{bx - 3}" y="{by - 8}" width="6" height="28" rx="2" fill="#c87533" stroke="#8a4f1f"/>')
+        # the crocodile lead: a clip on the jumper's pin, its wire, a clip on the sensor's bare lead
+        out.append(f'<path d="{lead}" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round"/>')
+        out.append(f'<path d="{lead}" fill="none" stroke="{COLOURS[clips[k]]}" stroke-width="6" '
+                   f'stroke-linecap="round"/>')
+        clip_at(out, ax, ey, clips[k], 0)
+        clip_at(out, bx, by, clips[k], -90)
+    out.append(f'<rect x="{sx}" y="{sy}" width="140" height="48" rx="6" fill="#fafafa" stroke="#777" '
+               f'stroke-width="2"/>')
+    out.append(f'<text x="{sx + 70}" y="{sy + 30}" class="tiny2">door sensor</text>')
+    gap = 40 if rd.get("open") else 0             # "open": the magnet moved away, as the screen says
+    out.append(f'<rect x="{sx + 10}" y="{sy + 56 + gap}" width="120" height="36" rx="6" fill="#fafafa" '
                f'stroke="#777" stroke-width="2"/>')
-    mx = (x0 + x1) / 2
-    out.append(f'<text x="{mx}" y="{y + 44}" style="font-size: 9px; fill: #444; font-weight: 700; '
-               f'text-anchor: middle">door sensor</text>')
-    out.append(f'<rect x="{x0 + 26}" y="{y + 9}" width="{x1 - x0 - 52}" height="16" rx="4" fill="#fafafa" '
-               f'stroke="#777" stroke-width="2"/>')
-    out.append(f'<text x="{mx}" y="{y + 21}" style="font-size: 9px; fill: #444; font-weight: 700; '
-               f'text-anchor: middle">magnet</text>')
-    if rd.get("label", True):
-        out.append(label(mx, y + 74, "door sensor on crocodile clips"))
+    out.append(f'<text x="{sx + 70}" y="{sy + 79 + gap}" class="tiny2">magnet</text>')
+    out.append(f'<text x="{sx + 70}" y="{sy + 116 + gap}" class="tiny2">'
+               f'{"magnet away: door open" if gap else "lined up: door shut"}</text>')
+    out.append(f'<text x="{REED_END_X - 22}" y="{REED_LANES[1] + 32}" class="tiny2 left">jumper wires</text>')
+    out.append(f'<text x="{REED_END_X + 120}" y="{REED_LANES[0] - 22}" class="tiny2">crocodile leads</text>')
+
+
+def clip_at(out, x, y, colour, angle):
+    """A crocodile clip biting at (x, y), its body pointing at angle degrees (0: to the right, -90: up)."""
+    out.append(f'<g transform="rotate({angle - 90} {x} {y})">')
+    clip(out, x, y, colour, up=True)
+    out.append('</g>')
+
+
+DOOR_TIP_UP = 150               # the door sensor's bare wire ends: this far above its block
+
+
+def svg_door(out, circuit):
+    """The door sensor on its own, on crocodile clips (no breadboard): the sealed sensor block, its two white
+    wires up to bare ends under the micro:bit's pins, and its magnet lined up beside it."""
+    dr = circuit.get("door")
+    if not dr:
+        return
+    x, y = dr["x"], dr["y"]
+    for k, pin in enumerate(dr["pins"]):
+        tx, ty = where(f"DOOR{k}", circuit)
+        wx = x - 12 + k * 24                     # where the wire leaves the sensor block
+        d = f"M{wx},{y} C{wx},{y - 70} {tx},{ty + 90} {tx},{ty + 16}"
+        out.append(f'<path d="{d}" fill="none" stroke="#888" stroke-width="7" stroke-linecap="round"/>')
+        out.append(f'<path d="{d}" fill="none" stroke="#f4f4f4" stroke-width="4.5" stroke-linecap="round"/>')
+        out.append(f'<rect x="{tx - 3}" y="{ty - 14}" width="6" height="30" rx="2" fill="#c87533" stroke="#8a4f1f"/>')
+        out.append(f'<text x="{tx + 16}" y="{ty + 34}" class="tiny2 left">bare end</text>')
+    out.append(f'<rect x="{x - 100}" y="{y}" width="200" height="56" rx="8" fill="#fafafa" stroke="#777" '
+               f'stroke-width="2"/>')
+    out.append(f'<text x="{x}" y="{y + 34}" class="tiny2">door sensor (the switch)</text>')
+    out.append(f'<rect x="{x + 112}" y="{y + 6}" width="170" height="44" rx="8" fill="#fafafa" stroke="#777" '
+               f'stroke-width="2"/>')
+    out.append(f'<text x="{x + 197}" y="{y + 33}" class="tiny2">magnet (no wires)</text>')
+    out.append(label(x + 91, y + 86, "Lined up side by side, close together: the door's shut"))
+    out.append(label(x, y - DOOR_TIP_UP - 50, "either wire on either clip"))
 
 
 def svg_resistors(out, circuit):
@@ -1419,6 +1513,10 @@ def svg_strip(out, circuit):
     for i in range(st["leds"]):
         cx = x + 40 + i * STRIP_PITCH
         lit = colours[i % len(colours)]
+        if "frame" in circuit:      # an animated rainbow chase: each frame, every colour moves half a light along
+            import colorsys
+            hue = ((i * 2 - circuit["frame"]) * RAINBOW_STEP) % 360 / 360
+            lit = "#%02x%02x%02x" % tuple(round(v * 255) for v in colorsys.hsv_to_rgb(hue, 0.9, 0.95))
         out.append(f'<circle cx="{cx}" cy="{ly}" r="20" fill="{lit}" opacity="0.25"/>')
         out.append(f'<rect x="{cx - 12}" y="{ly - 12}" width="24" height="24" rx="2" fill="#fff" stroke="#999"/>')
         out.append(f'<circle cx="{cx}" cy="{ly}" r="7" fill="{lit}"/>')
@@ -1539,6 +1637,9 @@ def svg_wires(out, circuit):
         (x0, y0), (x1, y1) = where(w["from"], circuit), where(w["to"], circuit)
         if "controls" in w:
             (c0x, c0y), (c1x, c1y) = w["controls"]
+        elif "arch" in w:            # a long wire along the rows: arched up over the holes, so it can't hide them
+            top = min(y0, y1) - w["arch"]
+            c0x, c0y, c1x, c1y = x0 + (x1 - x0) * 0.1, top, x1 - (x1 - x0) * 0.1, top
         else:
             dy = y1 - y0
             bend = max(abs(dy) * 0.5, 30) * (1 if dy >= 0 else -1)
@@ -1624,8 +1725,9 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 
 def build_svg(circuit):
     """The whole picture, as SVG text, and its height."""
+    width = circuit.get("width", WIDTH)     # wider than usual: the drawing stays put, with more room on the right
     out = [f"<style>{STYLE}</style>", "BACKGROUND",
-           f'<text x="{WIDTH / 2}" y="40" class="title">{circuit["title"]}</text>']
+           f'<text x="{width / 2}" y="40" class="title">{circuit["title"]}</text>']
     shift = 0
     if circuit.get("microbit") is False:
         shift = BB_Y - 80                  # nothing above the breadboard, so move it all up
@@ -1649,6 +1751,8 @@ def build_svg(circuit):
     svg_reed(out, circuit)
     for m in modules(circuit):
         bottom = max(bottom, module_bottom(m, circuit))
+    if circuit.get("reed"):
+        bottom = max(bottom, REED_SENSOR_Y + 190)
     if circuit.get("knob"):
         bottom = max(bottom, where(circuit["knob"]["legs"][0], circuit)[1] + 140)
     if circuit.get("oled"):
@@ -1659,6 +1763,9 @@ def build_svg(circuit):
     svg_aux(out, circuit)
     if circuit.get("aux"):
         bottom = max(bottom, circuit["aux"]["y"] + 160)
+    svg_door(out, circuit)
+    if circuit.get("door"):
+        bottom = max(bottom, circuit["door"]["y"] + 100)
     svg_fruits(out, circuit)
     if circuit.get("fruits"):
         bottom = max(bottom, max(fr["y"] for fr in circuit["fruits"]) + 100)
@@ -1671,9 +1778,9 @@ def build_svg(circuit):
     height = round(svg_notes(out, circuit, bottom + 50) + 40) - shift
     if shift:
         out.append('</g>')
-    out[1] = f'<rect width="{WIDTH}" height="{height}" fill="#fff"/>'
-    out.insert(0, f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" '
-                  f'viewBox="0 0 {WIDTH} {height}">')
+    out[1] = f'<rect width="{width}" height="{height}" fill="#fff"/>'
+    out.insert(0, f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+                  f'viewBox="0 0 {width} {height}">')
     out.append("</svg>")
     return "\n".join(out), height
 
@@ -1690,7 +1797,7 @@ def find_browser():
     return None
 
 
-def make_png(svg_path, png_path, height):
+def make_png(svg_path, png_path, height, width=WIDTH):
     browser = find_browser()
     if not browser:
         print("no Edge or Chrome found, so no PNG (the SVG is fine on its own)")
@@ -1698,9 +1805,9 @@ def make_png(svg_path, png_path, height):
     png_path.unlink(missing_ok=True)   # so a PNG left from before can't pass for a new one
     for attempt in range(3):           # Edge now and then returns without writing it: try again
         # Its own throwaway profile: without one, a browser already open can take the job and quietly write nothing.
-        with tempfile.TemporaryDirectory() as profile:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:   # Edge can still hold it a moment
             subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
-                            f"--user-data-dir={profile}", f"--window-size={WIDTH},{height}", f"--screenshot={png_path}",
+                            f"--user-data-dir={profile}", f"--window-size={width},{height}", f"--screenshot={png_path}",
                             svg_path.as_uri()], capture_output=True)
             for _ in range(20):
                 if png_path.exists():
@@ -1720,11 +1827,35 @@ def main():
             continue
         out_dir = MICROBIT_DIR / course / "diagrams"
         out_dir.mkdir(exist_ok=True)
+        if circuit.get("frames"):
+            make_gif(name, circuit, out_dir / f"{name}.gif")
+            continue
         svg, height = build_svg(circuit)
         svg_path = out_dir / f"{name}.svg"
         svg_path.write_text(svg, encoding="utf-8", newline="\n")
         print(f"wrote {svg_path}")
-        make_png(svg_path, out_dir / f"{name}.png", height)
+        make_png(svg_path, out_dir / f"{name}.png", height, circuit.get("width", WIDTH))
+
+
+def make_gif(name, circuit, gif_path):
+    """An animated diagram: one picture per frame (circuit["frame"] = 0, 1, 2...), each made the same way as the
+    others (SVG, then a PNG from the browser), stitched into a looping GIF by ffmpeg, half the PNGs' size."""
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise SystemExit(f"{name}: an animated diagram needs ffmpeg")
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        tmp = Path(tmp)
+        for f in range(circuit["frames"]):
+            svg, height = build_svg(dict(circuit, frame=f))
+            svg_path = tmp / f"{name}_{f:02d}.svg"
+            svg_path.write_text(svg, encoding="utf-8", newline="\n")
+            make_png(svg_path, tmp / f"frame_{f:02d}.png", height, circuit.get("width", WIDTH))
+        fps = 1000 / circuit.get("frame_ms", 150)
+        width = circuit.get("width", WIDTH)
+        subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-framerate", f"{fps:.3f}", "-i", str(tmp / "frame_%02d.png"),
+                        "-vf", f"scale={width}:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=256:stats_mode=full[p];"
+                               "[b][p]paletteuse=dither=none", "-loop", "0", str(gif_path)], check=True)
+    print(f"wrote {gif_path}")
 
 
 if __name__ == "__main__":

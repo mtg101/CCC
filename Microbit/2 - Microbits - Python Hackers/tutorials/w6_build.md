@@ -2,7 +2,7 @@
 ## Build it one part at a time
 The Python editor: https://python.microbit.org/
 
-![One part at a time: the screen, then the PIR and the door sensor, from the plus and minus lines. Test each part before you add the next.](../diagrams/alarm_oled.png)
+![An example of a finished build, the intruder alarm: the screen on pins 19 and 20, the PIR motion sensor in f3 to f5 on pin 8, and the door sensor on pin 12 (jumper wires in f9 and f13, crocodile leads to its two wires, its magnet beside it), all powered from the plus and minus lines. Build yours one part at a time, testing each before you add the next.](../diagrams/alarm_oled.png)
 
 Start from [the starter](../drivers/hackers.hex) (**Open...**, `hackers.hex`, **Confirm**): the screen, infrared and card reader need its drivers. Don't build everything and then hope! Add **one part**, write the code just for that part, and test it. When it works, add the next. One of you builds, the other types, then swap for the next part.
 
