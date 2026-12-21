@@ -26,7 +26,8 @@ To do, in this order. Weeks 1, 3, 4 and 6 are done (Kuro read Weeks 1 to 4 on 20
 - [ ] **Week 5** (the real-micro:bit checks are [device_tests.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md)'s session 2):
   - **Learn the basics, as a student would:** Kuro hasn't used MakeCode's Python or python.microbit.org yet. First flip [Week 3](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_3.md)'s dice to Python and type a program in MakeCode. Then [Week 5](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_5.md)'s Start here (make it talk), [Find your way round the editor](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_editor.md), [what's different from MakeCode](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_whats_different.md) and [when it goes wrong](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_when_it_goes_wrong.md).
   - **On a real micro:bit:** **Send to micro:bit** the first time (it puts MicroPython on); the talking (loud enough to hear in class?); [the light strip, in Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md) on crocodile clips, from python.microbit.org; and beats from the Techno:bit tracker sent to a micro:bit ([four sounds at once](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_techno.md)).
-- [ ] **Week 6's robot demo** (21 December 2026): Kuro's robot (the Keyestudio car, see [Python Robotics](#microbit-3-python-robotics)) follows its line and stops before a hand, next to the breadboard from Week 1, in the last few minutes ([the guide's Week 6 card](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#week-6-radio-treasure-hunt-pairs)). Its demos come from the [Python Robotics to-do](#microbit-3-python-robotics) (learn to use it, then make demos).
+- [ ] **Week 6's robot demo** (21 December 2026): 
+  - Kuro's robot (the Keyestudio car, see [Python Robotics](#microbit-3-python-robotics)) follows its line and stops before a hand, next to the breadboard from Week 1, in the last few minutes ([the guide's Week 6 card](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#week-6-radio-treasure-hunt-pairs)). Its demos come from the [Python Robotics to-do](#microbit-3-python-robotics) (learn to use it, then make demos).
 - [ ] **Then Kuro's final review of each week, by hand**, Week 1 to Week 6: read each handout and its tutorials as a student and as an assistant.
 
 Later:
@@ -73,16 +74,16 @@ To do:
 
 **Now: Kuro's own robot** (21 December 2026), to learn how a robot course would work before planning it:
 - **Ordered, just for fun first:** a [Keyestudio Smart Robot Car (KS4036F)](https://wiki.keyestudio.com/KS4036F_Keyestudio_Micro:bit_Smart_Robot_Car_(without_microbit)) from Amazon, £27.99, due 22 December. (The Maqueen Lite V5 we'd picked was sold out at The Pi Hut, and DigiKey had no way to buy it.)
-- **What it does:** follows lines, avoids things with ultrasonic, follows a torch, takes an infrared remote, has coloured lights and LEGO-style studs; coded in MakeCode or Python.
+- **What it does:** follows lines, avoids things with ultrasonic, follows a torch, takes an infrared remote, has coloured lights and LEGO-style holes; coded in MakeCode or Python.
 - **A different maker from our class pick** (Keyestudio, not DFRobot), so its MakeCode extension isn't the Maqueen's, but the basics carry over. No camera or gripper: the basics page's [what to try](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/robot_basics.md#playing-with-your-first-robot-what-to-try) steps 4 and 5 wait for the test kit.
 - [ ] **Build it** when it comes, with **3 AAA batteries** (not included) and one of the club's micro:bits (screws, no soldering).
-- [ ] **Learn to use it:** Keyestudio's own tutorials (19 projects, at [fs.keyestudio.com/KS4036F](https://fs.keyestudio.com/KS4036F)) in MakeCode: add its extension, drive, the line sensors, ultrasonic, the lights, the infrared remote. Then the basics page's [what to try](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/robot_basics.md#playing-with-your-first-robot-what-to-try) list.
-- [ ] **Find out what its Python is:** MakeCode's Python tab, or MicroPython on python.microbit.org (where the other two courses end)?
-- [ ] **Make some demos**, each one a program that just runs when switched on (save its MakeCode share link, or its code, in the Python Robotics folder, so they can be loaded again):
-  - **line following** on its map
-  - **stopping before a hand** (or following it)
+- [ ] **Learn to use it:** start with [Kuro's robot: the Keyestudio car](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/keyestudio_car.md) (a beginner's guide: building it, what it can do, easy first, and the demos), then Keyestudio's own [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html): add its extension, drive, the line sensors, ultrasonic, the lights, the infrared remote. Then the basics page's [what to try](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/robot_basics.md#playing-with-your-first-robot-what-to-try) list.
+- [ ] **Python: python.microbit.org** (decided 21 December 2026: where the other two courses end), with our own driver, [minicar.py](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/demos/minicar.py), written from Keyestudio's guide and their `keyes_MiniCar.py` (used in their Mu editor). Check it drives, lights, sees lines and measures distance on the real car. The infrared remote: try Python Hackers' `ir.py` on pin 16.
+- [ ] **Try the demos on the real car, and tune them:** written before it arrived (21 December 2026), in MicroPython, in [demos/](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/demos/README.md), kept as code in the repo. Tested on a stand-in micro:bit only:
+  - **line following** on a tape road
+  - **stopping before a hand** (a robot pet that follows as you back away)
   - **driven by radio** from a second micro:bit (tilt to steer)
-  - a **lights show**
+  - a **lights show** (a dance with music)
 
   The first two are Blocks to Python's [Week 6 robot demo](#microbit-1-blocks-to-python). All of them are for showing anyone what a robot course could be (assistants, the Club Manager, families).
 

@@ -54,5 +54,12 @@ The robots' senses are the heart of the course (all of them: [The senses we cove
 - **Before Week 4:** make the picture cards, fit the cameras, and teach each camera the colours and tags the page uses.
 - **Every week:** robots and batteries back in their boxes; flat batteries in the "to charge" bag.
 
+## Kuro's own robot, for learning and demos
+Not the course's kit: one robot Kuro bought for himself (21 December 2026), to learn on and to show what a robot course could be ([his guide to it](keyestudio_car.md), [its demos](demos/README.md)).
+| Item | How many | Notes |
+|---|---|---|
+| **Keyestudio Smart Robot Car (KS4036F)**, with its infrared remote | 1 | **Ours** (Kuro's). [Amazon](https://www.amazon.co.uk/dp/B0BY43BB3F), £27.99 on 21 December 2026. Takes 3 AAA batteries, and one of the club's micro:bit V2s |
+| A second micro:bit with a battery pack | 1 | **Ours**, from the cupboard: the radio remote demo |
+
 ## Not decided yet
 Drones, Pico robots instead of micro:bit ones, and the exact robot and camera are all open questions in [PLAN.md](../../PLAN.md#microbit-3-python-robotics).
