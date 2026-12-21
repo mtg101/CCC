@@ -228,12 +228,31 @@ class PythonEditor {
     await sleep(800);
     await p.getByRole("button", { name: "Save settings" }).click();
     await p.getByRole("button", { name: "Start coding" }).click({ timeout: 20000 }).catch(() => {});
+    // Since December 2026 the editor opens on a Home page (My projects, Ideas), with a "What's new" box the
+    // first time: close the box, then start a new project (it asks for a name: keep "Untitled project") to reach the code.
+    await p.getByRole("button", { name: "Get started" }).click({ timeout: 20000 }).catch(() => {});
+    if (!(await p.locator(".cm-content").count())) {
+      await p.getByText("New project", { exact: true }).first().click({ timeout: 30000 }).catch(() => {});
+      await p.getByRole("button", { name: "Create" }).click({ timeout: 20000 }).catch(() => {}); // "Name your project"
+      await p.getByRole("button", { name: "Start coding" }).click({ timeout: 20000 }).catch(() => {}); // the welcome box
+    }
     await p.waitForSelector(".cm-content", { timeout: 60000 });
     await sleep(1500);
     if (this.modules.length) {
-      await p.locator("input[type=file]").first().setInputFiles(this.modules);
-      await p.getByRole("button", { name: "Confirm" }).click({ timeout: 20000 });
+      // Since December 2026: the Files tab on the left, then "Add files…" (there's no Open... under the code).
+      const expand = p.getByRole("button", { name: "Expand sidebar" });
+      if (await expand.count()) { await expand.click(); await sleep(800); }
+      await p.getByRole("tab", { name: "Files" }).click({ timeout: 20000 });
+      const chooser = p.waitForEvent("filechooser", { timeout: 20000 });
+      await p.getByRole("button", { name: "Add files…" }).click();
+      await (await chooser).setFiles(this.modules);
+      await p.getByRole("button", { name: "Confirm" }).click({ timeout: 10000 }).catch(() => {});
       await sleep(1500);
+      await p.getByRole("button", { name: "Collapse sidebar" }).click().catch(() => {});
+      await sleep(800);
+      // Opening the sidebar folds the simulator away: bring it back.
+      const sim = p.getByRole("button", { name: "Expand simulator" });
+      if (await sim.count()) { await sim.click(); await sleep(1500); }
     }
     this.opened = true;
   }
