@@ -10,7 +10,6 @@ Only future work goes here. Take things off once they're done (git history keeps
 |---|---|
 | [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5, then Kuro's final review of each week, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and 3 robots (about £473 with the test kit) |
-| [micro:bit 3: Python Robotics](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) | Robot reference now: the robot weeks are in Python Hackers. (Kuro's own robot: Blocks to Python's Week 6 demo, and Hackers' spare) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
 ## micro:bit 1: Blocks to Python
@@ -20,9 +19,9 @@ Only future work goes here. Take things off once they're done (git history keeps
 - [ ] **The robot, for Week 6:**
   - **What it is:** a 2-minute "what's next" show at the end of the class, after the treasure hunt. You don't teach robots.
   - **The two demos**, each on its own micro:bit:
-    - [line_follower.py](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/demos/line_follower.py): drives round a loop of black tape by itself;
-    - [stop_before_hand.py](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/demos/stop_before_hand.py): stops before your hand, like a pet.
-  - **22 December 2026, when it arrives:** build it, check it, tune the two demos ([day one list](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/keyestudio_robot.md#day-one-when-it-arrives)).
+    - [line_follower.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py): drives round a loop of black tape by itself;
+    - [stop_before_hand.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py): stops before your hand, like a pet.
+  - **22 December 2026, when it arrives:** build it, check it, tune the two demos ([day one list](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#day-one-when-it-arrives)).
   - **Then:** put each demo on its own labelled micro:bit.
   - **On the day:** bring the robot, both micro:bits and a loop of tape on paper; set up in a corner before class.
   - **In class:** [what to do and say](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo).
@@ -40,9 +39,6 @@ Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Wee
 - [ ] **Then finalise the BOM and order the kit.**
 - [ ] **Idea: how sound works**, trying headphones and different speakers (USB, plain, piezo) on the micro:bit's pins. It bends the "nothing the micro:bit already has" rule; check what's safe to wire straight to a pin.
 - [ ] **Idea: hacking cheap homemade sensors** (Kuro, 21 December 2026): foil door contacts and foil-and-card pressure pads; build one, then hack it. Fits Week 6.
-
-## micro:bit 3: Python Robotics
-Not a course now: Kuro's [robot notes](Microbit/3%20-%20Microbits%20-%20Python%20Robotics/README.md) (the basics, his guide to the Keyestudio, and the demos). The robot lessons are Python Hackers' Weeks 3 and 4 (decided 21 December 2026). A whole robot course stays an idea in [IDEAS.md](Other%20Courses/IDEAS.md).
 
 ## Other Courses
 Ideas only, in [IDEAS.md](Other%20Courses/IDEAS.md).

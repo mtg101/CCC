@@ -1,16 +1,16 @@
 # micro:bit
-> **Blocks to Python** is a first full version, being refined and its code tested before it runs. **Python Hackers** is still a first draft (in MicroPython since 19 December 2026): all its code runs in the simulator (tested), but its circuits and its drivers for the screen, the robot and infrared haven't been tried on real parts. Python Robotics is now robot reference. Where every course has got to: [PLAN.md](../PLAN.md).
+> **Blocks to Python** is a first full version, being refined and its code tested before it runs. **Python Hackers** is still a first draft (in MicroPython since 19 December 2026): all its code runs in the simulator (tested), but its circuits and its drivers for the screen, the robot and infrared haven't been tried on real parts. Where every course has got to: [PLAN.md](../PLAN.md).
 
 The [BBC micro:bit](https://microbit.org/) is a tiny computer with an LED screen, buttons, sensors, a speaker and radio. Students program it in [MakeCode](https://makecode.microbit.org/), which shows the same code as Blocks or Python, so it's a great way to move from blocks to typing real code.
 
 ## Why BBC?
 **BBC** is the **British Broadcasting Corporation**, the UK's public TV and radio broadcaster, which is paid for by the TV licence fee. The BBC led the micro:bit's design with about 30 partners (Microsoft made MakeCode), and in 2016 gave one free to every Year 7 student in the UK: so the UK's TV licence fee payers helped pay for it. It's now run by a UK charity, the [Micro:bit Educational Foundation](https://microbit.org/), which also makes python.microbit.org and the official projects our courses link to. The name is a nod to the **BBC Micro**, the BBC's 1981 home computer that a generation of British programmers learned on.
 
-Three 6-week courses, one after the other:
+Two 6-week courses, one after the other:
 
 1. **[micro:bits: Blocks to Python](1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md)**: the intro. Two weeks of Blocks (a tour of the sensors with quick games, then radio between pairs, a fruit piano, a light strip and a door alarm on crocodile clips), then four of Python: blocks are Python too, why programmers type, and real MicroPython that makes the micro:bit talk and sing, then a radio treasure hunt. Needs micro:bits, plus light strips and crocodile clips ([kit list](1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md), about £98, bought December 2026, plus about £4 of fruit each run).
 2. **[micro:bits: Python Hackers](2%20-%20Microbits%20-%20Python%20Hackers/README.md)**: real circuits on a breadboard (lights, buttons, a screen, a distance sensor), two weeks coding a robot (3 for the club, two pairs to each), then two weeks learning how hacking works, and how to stop it: copying remotes, hijacking the robot by radio, safe-cracking, a burglar alarm, secret codes and spotting scams. Its kit is about £473 in pairs, with 3 robots and the test kit that becomes the assistants' demo kit. The club's own micro:bits cover it, one per student.
-3. **[micro:bits: Python Robotics](3%20-%20Microbits%20-%20Python%20Robotics/README.md)**: not a course now. Kuro's notes on micro:bit robots and the Keyestudio robot the club uses, with its demos: the robot lessons moved into Python Hackers on 21 December 2026. A whole robot course stays an idea.
+Robots carry on as an idea: the robot lessons went into Python Hackers on 21 December 2026 (with [Kuro's guide to the robot](2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md) and its demos), and the draft Python Robotics course was deleted.
 
 After Blocks to Python, students can also go on to the club's Python course (algorithms and data structures, on Raspberry Pis: small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse), run by another teacher.
 

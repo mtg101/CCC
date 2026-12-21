@@ -1,15 +1,14 @@
 # Kuro's Keyestudio robot, from the box to demos
-A beginner's guide to the robot Kuro bought to learn on (21 December 2026): the **Keyestudio Smart Robot Car (KS4036F)**. What's in the box, building it, what it can do, and the demos. Written from Keyestudio's own [online guide](https://docs.keyestudio.com/projects/KS4036/en/latest/index.html), before the robot arrived: correct it once we've tried it. Back to [the basics](robot_basics.md) (how micro:bit robots work in general) · What to do first: [day one](#day-one-when-it-arrives).
+A beginner's guide to the robot Kuro bought to learn on (21 December 2026): the **Keyestudio Smart Robot Car (KS4036F)**. What's in the box, building it, what it can do, and the demos. Written from Keyestudio's own [online guide](https://docs.keyestudio.com/projects/KS4036/en/latest/index.html), before the robot arrived: correct it once we've tried it. Back to [Python Hackers](../README.md), whose Weeks 3 to 5 use it · What to do first: [day one](#day-one-when-it-arrives).
 
 ## Day one: when it arrives
-Due 22 December 2026. The demos are in [demos/](demos/README.md).
+Due 22 December 2026. The demos are [below](#the-demos).
 - [ ] **Have ready:** 3 AAA batteries (plus spares); a club micro:bit and its USB lead; a second micro:bit with a battery pack (the radio remote); black PVC tape and lining paper (or any big white paper); a box to stand the robot on; a phone torch.
 - [ ] **Build it** (about 30 minutes): [Build it](#build-it-about-half-an-hour), below. The micro:bit's screen faces forward; battery wires in **VCC**.
-- [ ] **Check it** (10 minutes): robot on the box, wheels in the air, **switch off while sending**. Put [check_robot.py](demos/check_robot.py) on it with `robot.py` ([how](demos/README.md#putting-a-demo-on-the-robot)) and press A through its steps: the left wheel forwards, the right wheel forwards, both backwards, each headlight red, green, blue, then the line sensors over tape and the distance to your hand. The wrong wheel, way or colour: tell Claude, and the driver gets fixed before going on.
-- [ ] **Blocks to Python's Week 6 demos first** (an hour or so), on the floor: [line_follower.py](demos/line_follower.py) on a loop of tape (change `SPEED` and `TURN` until it keeps to the line), then [stop_before_hand.py](demos/stop_before_hand.py) (change `STOP` and `NEAR` until it stops at your hand and backs off).
-- **Optional, just for fun (Week 6 doesn't need them):** the other demos, the radio remote, the lights show, the guard dog, the robot vacuum, and the tape program (tune `SPIN_MS` to one full turn).
+- [ ] **Check it** (10 minutes): robot on the box, wheels in the air, **switch off while sending**. Put [check_robot.py](check_robot.py) on it with `robot.py` ([how](#putting-a-demo-on-the-robot)) and press A through its steps: the left wheel forwards, the right wheel forwards, both backwards, each headlight red, green, blue, then the line sensors over tape and the distance to your hand. The wrong wheel, way or colour: tell Claude, and the driver gets fixed before going on.
+- [ ] **Blocks to Python's Week 6 demos first** (an hour or so), on the floor: [line_follower.py](line_follower.py) on a loop of tape (change `SPEED` and `TURN` until it keeps to the line), then [stop_before_hand.py](stop_before_hand.py) (change `STOP` and `NEAR` until it stops at your hand and backs off).
 - [ ] **Tell Claude what you changed** (each number you tuned, and anything that didn't work), so the files in the repo match the robot.
-- **Some other day:** Keyestudio's own [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html), the infrared remote in Python (Python Hackers' `ir.py` on pin 16), and [more demo ideas](demos/README.md#more-demo-ideas-planned-21-december-2026-not-written-yet).
+- **Some other day:** Keyestudio's own [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html), the infrared remote in Python (Python Hackers' `ir.py` on pin 16).
 
 ## What you need
 - **In the box:** the robot's base board (with the motors), an acrylic top plate, an ultrasonic sensor, 2 wheels, a ball wheel (it goes at the back), a holder for 3 AAA batteries, screws and nuts, **two screwdrivers**, and an **infrared remote control**.
@@ -37,7 +36,7 @@ Keyestudio's [assembly page](https://docs.keyestudio.com/projects/KS4036/en/late
 | **Building-block holes** | Fix LEGO-style parts on | A face, a flag, a bulldozer blade |
 | **The micro:bit itself** | Screen, buttons, speaker, microphone, accelerometer, compass, radio, Bluetooth | All still work on the robot |
 
-There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 3 for [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/week_3.md), no cameras).
+There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 3 for [Python Hackers](../week_3.md), no cameras).
 
 ## Golden rules
 - **Power switch OFF while you download.** Otherwise a program that drives sets off as soon as it lands, and the robot leaves the table with its USB lead still in.
@@ -50,11 +49,11 @@ There are no servo ports and no socket for a camera, and the course doesn't need
 1. In [MakeCode](https://makecode.microbit.org/), start a **New Project**.
 2. **Add the robot's blocks:** click **Extensions** (in the blocks list, or the cog), paste `https://github.com/keyestudio2019/MiniCar` into the search box and press Enter, then click it. A new group of robot blocks appears in the list. (Keyestudio's example programs come with it already added: you can also drag one of their `.hex` files onto MakeCode.)
 3. **Make it do one thing:** in **on start**: headlights green, both motors forward at a gentle speed, **pause** 1 second, stop, headlights off.
-4. **Download it** ([connecting.md](../connecting.md) has the steps), with the robot's switch off.
+4. **Download it** ([connecting.md](../../connecting.md) has the steps), with the robot's switch off.
 5. Unplug the USB lead, put the robot on the floor, **switch on.** It drives for a second and stops. You've made a robot move.
 
 ## What you can do with it (easy first)
-Each one is a project in Keyestudio's [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html) (the numbers are theirs), or an idea of ours. The ideas behind them are on [the basics](robot_basics.md) page.
+Each one is a project in Keyestudio's [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html) (the numbers are theirs), or an idea of ours.
 1. **Lights** (3.6.1): headlights in any colour; flash them like indicators.
 2. **Drive** (3.6.2): forward, back, spin. Then **a square:** forward, turn, four times. It won't be square at first: change the turn's time until it is (that's calibrating).
 3. **A dance** (ours): moves, lights and a tune from the micro:bit's speaker, all together.
@@ -68,16 +67,23 @@ Each one is a project in Keyestudio's [MakeCode tutorial](https://docs.keyestudi
 11. **Use the micro:bit's own senses** (ours): clap to start (microphone), stop if it's picked up (accelerometer), drive north (compass), a beep and a face on the screen when it sees something.
 
 ## The demos
-**Written, in MicroPython, in [demos/](demos/README.md)** (21 December 2026), with our own driver for the robot, `robot.py`: how to put one on the robot is on that page. Each waits for **A** to start and **B** to stop, so switching on never sets it off. Not tried on the real robot yet: expect to tune speeds and distances.
-- **Line follower:** idea 5 on a taped road, at a speed that never loses the line. Headlights show which way it's turning.
-- **Stop before a hand:** idea 6, with a face on the micro:bit's screen and a beep when it stops; or idea 7, the pet that follows your hand.
-- **Radio remote:** idea 9, so anyone can drive it by tilting a micro:bit (good for families at pickup).
-- **Lights show:** idea 3, a dance with lights and music.
+**Written in MicroPython** (21 December 2026), with our own driver for the robot, [robot.py](../drivers/robot.py) (Python Hackers' driver). Each waits for **A** to start and **B** to stop, so switching on never sets it off. Not tried on the real robot yet: expect to tune the speeds and distances (the numbers in capitals at the top of each).
+- **[check_robot.py](check_robot.py): run this first.** With the wheels in the air, it checks each wheel turns the right way and each headlight shows the right colour, then shows the line sensors and the distance live (A for each step).
+- **[line_follower.py](line_follower.py):** idea 5, following a black tape road; the headlights show which way it's turning, and it stops if it loses the line.
+- **[stop_before_hand.py](stop_before_hand.py):** ideas 6 and 7, a robot pet: it creeps forward, stops and beeps hello at your hand, backs off if you come too close, and follows as you back away.
 
-Blocks to Python's Week 6 shows the first two ([the guide's Week 6 card](../1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo)).
+Blocks to Python's Week 6 shows the last two ([the guide's Week 6 card](../../1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo)). More demos (a radio remote, a lights show, a guard dog and others) were written on 21 December 2026 and taken out the same day: they're in the repo's history.
+
+### Putting a demo on the robot
+1. Open [python.microbit.org](https://python.microbit.org/), then **Open...** and choose the demo's `.py` file (it becomes the program).
+2. **Open...** again and choose **robot.py** ([download it](../drivers/robot.py)): the editor adds it to the project as a module, next to the program (it says so).
+3. **Switch the robot off** (or it drives off with the USB lead in), plug the micro:bit in, and **Send to micro:bit**.
+4. Unplug the USB lead, robot on the floor, switch on. An arrow on the screen means it's waiting: **A** to go, **B** to stop.
+
+**Good to know:** the ultrasonic sensor sees in a narrow beam, from about 4 cm. Soft things (a jumper, a cushion) can give no echo at all, and `distance()` gives `0`: the pet treats that as "nothing there".
 
 ## And in Python
-**Our demos use our own driver,** [robot.py](../2%20-%20Microbits%20-%20Python%20Hackers/drivers/robot.py) (with Python Hackers' drivers) (speeds -100 to 100, colours with 255 brightest), on python.microbit.org: see [demos/](demos/README.md). Keyestudio's [Python tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/5.MicroPythonTutorial.html) is **MicroPython**, the kind our courses end with, with a driver file, `keyes_MiniCar.py` (in their download), that you put on the micro:bit next to your program:
+**Our demos use our own driver,** [robot.py](../drivers/robot.py) (with Python Hackers' drivers) (speeds -100 to 100, colours with 255 brightest), on python.microbit.org: see [the demos](#the-demos). Keyestudio's [Python tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/5.MicroPythonTutorial.html) is **MicroPython**, the kind our courses end with, with a driver file, `keyes_MiniCar.py` (in their download), that you put on the micro:bit next to your program:
 
 ```
 from microbit import *

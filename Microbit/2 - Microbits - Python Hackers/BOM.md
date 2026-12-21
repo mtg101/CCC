@@ -160,7 +160,7 @@ The distance sensor is [Week 2's: how far away, and a parking sensor](tutorials/
 - **Range:** a pin drives the infrared LED gently (220 Ω), so it may only reach a metre or so. That's fine on a table: test it.
 
 ### 7. The robots
-[Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), and [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md). Two pairs share each robot, so 3 for 6 pairs; Kuro's own (the same robot, [his guide to it](../3%20-%20Microbits%20-%20Python%20Robotics/keyestudio_robot.md)) is the spare, and the test robot.
+[Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), and [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md). Two pairs share each robot, so 3 for 6 pairs; Kuro's own (the same robot, [his guide to it](robot/keyestudio_robot.md)) is the spare, and the test robot.
 
 | Item | For the class | Price | Notes |
 |---|---|---|---|
@@ -192,7 +192,7 @@ On the [kit list](KIT.md), not here (counts in [CUPBOARD.md](../../CUPBOARD.md))
 - **Glass reed switches and loose magnets** (the Comus GR100 and 10 × 4 mm neodymium discs, on this list until 21 December 2026): a bare glass reed switch snaps in students' hands, and small strong magnets are dangerous if a child swallows one. Never in any course: the door sensor is sealed in plastic, and its magnet is in a block too big to swallow.
 - **Servos:** a servo can draw enough power to make the micro:bit restart, and giving it its own batteries is a lot of wiring for a lifting sign. The robots move things instead.
 - **Card readers** (Joy-it RC522, £7.60 each, £53 for 7) and **lock picks:** a card-reader door and a lock-picking demo were Week 4 until 21 December 2026, when the course made room for robots. The burglar alarm uses the safe's code instead.
-- **A robot for every pair:** 6 robots and the batteries for them; two pairs to a robot works, as short turns, and keeps the cost down. Pricier robots (with cameras or grippers) were ruled out on 21 December 2026: see [Robot basics](../3%20-%20Microbits%20-%20Python%20Robotics/robot_basics.md).
+- **A robot for every pair:** 6 robots and the batteries for them; two pairs to a robot works, as short turns, and keeps the cost down. Pricier robots (with cameras or grippers) were ruled out on 21 December 2026.
 - **A joystick:** the four-button controller is built from parts we already have, and teaches more.
 - **A keypad:** a bare membrane keypad needs 7 pins. Codes are typed on buttons instead.
 - **Humidity and soil sensors:** fun, but they don't fit the course's security theme, and the alarm's three senses are plenty for one week.
