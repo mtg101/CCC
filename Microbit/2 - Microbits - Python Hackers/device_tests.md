@@ -11,7 +11,7 @@ Written 19 December 2026 from the data sheets, tried only in the simulator.
 
 ## Around the class
 - [ ] **The classroom TV** (Week 5's class demo): where's its remote kept, does Record and replay copy its mute button, and from how close?
-- [ ] **Floor space for 3 robots** (Weeks 3 to 5): about 2 m × 1 m each, clear of the doors. Do the line sensors see black tape on lining paper on our floor, and does masking tape hold the paper down?
+- [ ] **Floor space for 3 robots in use (6 with a robot per pair)** (Weeks 3 to 5): about 2 m × 1 m each, clear of the doors. Do the line sensors see black tape on lining paper on our floor, and does masking tape hold the paper down?
 - [ ] **The staying safe page** ([staying_safe.md](staying_safe.md)): Kuro to read it before families get it, especially "Photos, and threats" (right for the students' ages?).
 - [ ] **The 5609 breakout's pin order:** does it match the diagrams (`HEADER` in `Microbit/tools/draw_wiring.py`)?
 - [ ] **The light strip's photo:** the club's strip in the photo `leds_breadboard.jpg` (this folder, not used on any page, nor are its `.gif` and `.mp4`) has a **green** data wire: that's probably the strip's own 3-pin lead (M5Stack's: red, white, green), not the converter (the diagrams say the converter's data wire is **yellow**). Once that's settled, move the photo to `photos/` or delete it.

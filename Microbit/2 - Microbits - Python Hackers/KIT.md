@@ -36,8 +36,8 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 ## The robots
 | Item | How many | Where from | Used in | Notes |
 |---|---|---|---|---|
-| **Keyestudio Smart Robot Car (KS4036F)**, built | 3, one for each two pairs, plus Kuro's own as the spare | **Buy** 3 ([BOM](BOM.md#7-the-robots)); Kuro's is **Ours** | [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md) | The pair's spare micro:bit plugs in on top. Driven by the course's [robot driver](drivers/robot.py), in the starter. Kuro's guide: [the Keyestudio robot](robot/keyestudio_robot.md). |
-| Rechargeable AAA batteries | 3 in each robot, plus a charged set each and spares (a 24-pack) | **Buy** ([BOM](BOM.md#7-the-robots)) | Weeks 3 to 5 | Low batteries make a robot slow and bad at following lines: swap in the charged set. |
+| **Keyestudio Smart Robot Car (KS4036F)**, built | 4: one for each two pairs, plus a spare (or 7, one per pair plus a spare: still to decide); Kuro's own for demos | **Buy** 4 ([BOM](BOM.md#7-the-robots)); Kuro's is **Ours** | [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md) | The pair's spare micro:bit plugs in on top. Driven by the course's [robot driver](drivers/robot.py), in the starter. Kuro's guide: [the Keyestudio robot](robot/keyestudio_robot.md). |
+| Rechargeable AAA batteries | 3 in each robot, plus a charged set each (a 24-pack for 4 robots; two for 7) | **Buy** ([BOM](BOM.md#7-the-robots)) | Weeks 3 to 5 | Low batteries make a robot slow and bad at following lines: swap in the charged set. |
 | Battery charger (4 at a time) | 1 | **Buy** ([BOM](BOM.md#7-the-robots)) | Between classes | Kuro charges the batteries at home. |
 | The maps: lining paper, black PVC tape, markers and felt tips, masking tape | A roll of paper, a pack of tape, pens for the class | **Buy** ([BOM](BOM.md#8-the-maps)) | [Week 4: follow the road](week_4.md) | Each robot's two pairs draw or tape one road, stuck to the floor with masking tape. Rolled up and kept for next time. |
 
@@ -45,7 +45,7 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 | Item | How many | Notes |
 |---|---|---|
 | Paper and pens | plenty | **Ours.** Test tables ([Week 4's self-driving car](tutorials/w4_self_driving.md), [Week 6's alarm](tutorials/w6_burglar_alarm.md)), the safe-cracking tally ([Week 6](tutorials/w6_crack_the_safe.md)). |
-| Floor space | about 2 m × 1 m per robot | A clear bit of floor for each robot (3), away from the doors, for the robot weeks. Robots on the floor, never on the tables. |
+| Floor space | about 2 m × 1 m per robot | A clear bit of floor for each robot in use (3), away from the doors, for the robot weeks. Robots on the floor, never on the tables. |
 
 ## From Blocks to Python's kit
 | Item | Per pair | Notes |
@@ -58,7 +58,7 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 - **Before Week 1, too:** split the big box of breadboard wires into a small bag per kit, a mix of every length.
 - **Every week:** count the parts back into each box at the end. Top up LEDs, resistors and buttons from the spares.
 - **Before Week 2:** check every screen's pin labels. If any are in a different order from the diagram (GND, VCC, SCL, SDA), mark them, and tell those pairs.
-- **Before Week 3:** build the 3 robots (about 30 minutes each: [Kuro's guide](robot/keyestudio_robot.md#build-it-about-half-an-hour)), number them 1 to 3 on a sticker, and run Week 3's Start here on each. Charge the batteries, and a second set for each robot. Decide which two pairs share each robot, and find 3 clear bits of floor.
+- **Before Week 3:** build the 4 robots (about 30 minutes each: [Kuro's guide](robot/keyestudio_robot.md#build-it-about-half-an-hour)), number them 1 to 4 on a sticker, and run Week 3's Start here on each. Charge the batteries, and a second set for each robot. Decide which two pairs share each robot, and find 3 clear bits of floor. Robot 4 is the spare.
 - **Before Week 4:** a road on paper for each robot, or the paper and tape ready for the pairs to make one, and the floor to stick it to. Check each robot follows a taped road (Week 4's Start here shows its line sensors).
 - **Before Week 5:** check every light strip works from its own remote, every remote has a battery and shows its codes (the Start here step's code), and every receiver's legs are straight. Check every laptop has a second USB port for the strip (or bring USB chargers and an extension lead). Give each robot's two pairs a radio group number (2 to 9) for the hijack: write them on the board.
 - **Before Week 6:** check the PIR's pin labels against the diagram, and put a door sensor, its magnet block and 2 crocodile leads from Blocks to Python's kit in each box (and the 5609's male-to-male jumper wires: 2 are needed). Pick radio groups for secret messages (two pairs to a group).
