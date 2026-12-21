@@ -58,14 +58,35 @@ Our other courses debug on the laptop (the simulator, `print`). A robot is harde
 |---|---|---|
 | **Maqueen Plus V3** (AA) | DFRobot | Our first pick (£69.60 at The Pi Hut, 14 December 2026): 5 line sensors, laser distance, encoders, sockets for the HuskyLens camera (the same maker) |
 | **Smart Cutebot Pro** | Elecfreaks | The fallback (£67.10): encoders, 4 servo ports, 2 I2C ports, but an 18650 battery |
-| **Maqueen Lite V5** | DFRobot | The cheap one to play with first (about £32.70 at The Pi Hut, 21 December 2026, from a search result): 3 line sensors, ultrasonic, a line-following map in the box, coloured lights, a buzzer, an infrared receiver, 2 servo ports and I2C sockets. No encoders or laser |
+| **Maqueen Lite V5** | DFRobot | The cheap one to play with first, and **the one Kuro's buying** (about £30.52 at DigiKey; The Pi Hut sold out, 21 December 2026): 3 line sensors, ultrasonic, a line-following map in the box, coloured lights, a buzzer, an infrared receiver, 2 servo ports and I2C sockets. No encoders or laser |
 | **Smart Cutebot** | Elecfreaks | The cheapest (about £24 at RS): 2 line sensors, ultrasonic, coloured headlights, 2 servo ports and an I2C socket. Fine for moving and lines |
 | **:MOVE Motor**, **:MOVE mini** | Kitronik | Out: no socket for a camera |
 
 Prices, grippers and batteries for each are in the [BOM](BOM.md#choosing-the-robot).
 
+### By budget (one robot to learn on, 21 December 2026)
+Prices are from search results on 21 December 2026, not checked on the shops' pages; none includes a micro:bit (use the club's) or batteries.
+
+| Up to | Robot | About | What it adds |
+|---|---|---|---|
+| **£50** | [Maqueen Lite V5](https://www.digikey.co.uk/en/products/detail/dfrobot/MBT0046/27526963) (DigiKey) | £30.52 | The pick: lines (3 sensors, map in the box), ultrasonic, lights, buzzer, infrared remote, servo and I2C sockets. Same maker as our class pick |
+| | [Smart Cutebot](https://uk.rs-online.com/web/p/bbc-micro-bit-add-ons/2233952) (RS) | £24.18 | The cheapest: 2 line sensors, ultrasonic, headlights, servo and I2C sockets |
+| | [Kitronik :MOVE Motor](https://uk.rs-online.com/web/p/bbc-micro-bit-add-ons/2048249) (RS) | £37.25 | Sturdy, with a pen holder for drawing, but no camera socket |
+| **£100** | [Maqueen Plus V3](https://thepihut.com/products/maqueen-plus-v3-advanced-matrix-laser-navigation-stem-robot-for-competitions-aa-battery) (The Pi Hut) | £69.60 | Our class pick: encoders (accurate moves), 5 line sensors, the laser distance grid |
+| | [Smart Cutebot Pro](BOM.md#choosing-the-robot) | £67.10 | The fallback: encoders, 4 line sensors, 4 servo ports, 2 I2C; an 18650 battery |
+| | [MeArm robot arm for micro:bit](https://thepihut.com/products/mearm-robot-arm-kit-for-micro-bit) (The Pi Hut) | £70 | Not a car: a 4-servo arm you build, to pick things up |
+| | Maqueen Lite V5 + [HuskyLens](https://uk.rs-online.com/web/p/stem-electronic-components/2049898) | about £86 | The cheap robot with the AI camera (check the camera fits it first) |
+| **£150** | Maqueen Plus V3 + HuskyLens + [gripper](https://thepihut.com/products/micro-maqueen-mechanic-beetle) | about £140 | Everything a team's class robot would have |
+| | [4tronix M.A.R.S. Rover](https://shop.pimoroni.com/products/m-a-r-s-rover-robot) (Pimoroni) | £122.50 | A six-wheeled Mars rover you build (screws, no soldering): steering wheels, a mast that turns, ultrasonic, lights |
+| | [Elecfreaks Nezha Inventor's Kit](https://uk.robotshop.com/products/nezha-inventors-kit-microbit-w-o-microbit) (RobotShop UK) | £137.54 | LEGO-compatible: motors, servos and sensors to build many different robots |
+| **£200** | V3, HuskyLens and gripper, plus a Maqueen Lite V5 | about £170 | A cheap one to play with now and the class pick to test |
+| **£250** | [The test kit](BOM.md#the-test-kit-one-of-each-first) | about £228 | The V3 with camera and gripper, batteries, the big charger and a test road: all of it joins the class set |
+| | [Elecfreaks Space Science Kit](https://thepihut.com/products/elecfreaks-micro-bit-space-science-kit) (The Pi Hut) | £211.90 | LEGO-compatible space builds (a rover and more) from Elecfreaks' Nezha Pro range |
+
+Over budget: Elecfreaks' XGO robot dog for micro:bit (about £352 at RobotShop UK).
+
 ## Playing with your first robot: what to try
-The [test kit](BOM.md#the-test-kit-one-of-each-first) is one Maqueen Plus V3 with its camera, gripper, batteries and charger (about £228). Try each week's Start here, and note what was easy, what was fiddly and how long it took (that's what turns the sketch into lessons):
+**Decided 21 December 2026: just for fun first.** Kuro buys a [Maqueen Lite V5](https://www.digikey.co.uk/en/products/detail/dfrobot/MBT0046/27526963) (DigiKey, about £30.52, plus 3 AA batteries and one of the club's micro:bits) to play with. The [test kit](BOM.md#the-test-kit-one-of-each-first) (one Maqueen Plus V3 with its camera, gripper, batteries and charger, about £228) comes later, before a class set. On the Lite, try steps 1 to 3 and 6 to 9 (it has no encoders or laser, so step 1's square is by time and step 2 uses ultrasonic); steps 4 and 5 need a camera and gripper. Try each week's Start here, and note what was easy, what was fiddly and how long it took (that's what turns the sketch into lessons):
 1. **Make it move:** add the extension in MakeCode, drive forward 1 second, then try a square. How square is it, with and without the encoders?
 2. **Don't crash:** stop before a wall with the laser sensor. How far does it see, and does it see a chair leg?
 3. **Follow the road:** a loop of black tape on lining paper, then a marker line. Which works, how thick, and does it need calibrating?
