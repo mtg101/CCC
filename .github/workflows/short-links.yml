@@ -1,5 +1,6 @@
 # Publishes the short links in SHORT_LINKS.md on GitHub Pages, e.g. mtg101.github.io/CCC/nov26-5:
-# each handout as a web page (every link opens in a new tab), and its /tv page.
+# each handout as a web page (every link opens in a new tab), and its /tv page, plus the take-your-code-home
+# page at /code (Microbit/tools/take_home/), after testing its packing.
 # Runs when a push changes any page or picture (or the script, or this file), and can be run
 # by hand from the Actions tab on GitHub. Goes red if a short link or a handout's link points
 # at a file that doesn't exist.
@@ -14,6 +15,7 @@ on:
       - '**.svg'
       - '**.jpg'
       - '**.gif'
+      - 'Microbit/tools/take_home/**'
       - '.github/scripts/build_short_links.py'
       - '.github/scripts/requirements.txt'
       - '.github/workflows/short-links.yml'
@@ -41,6 +43,11 @@ jobs:
           python-version: '3.x'
       - name: Install the Markdown library
         run: pip install -r .github/scripts/requirements.txt
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Test the take-your-code-home page's packing (every Python program in and back out)
+        run: node Microbit/tools/take_home/test_take_home.js
       - name: Build the short-link pages
         run: python3 .github/scripts/build_short_links.py _site
       - uses: actions/configure-pages@v6

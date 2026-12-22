@@ -8,7 +8,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 | Course | Next step |
 |---|---|
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5, then Kuro's final review of each week, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5, try the take-home QR code page on phones and add it to the Python weeks, then Kuro's final review of each week, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and the robots (about £441 with 4 robots, or about £550 with 7, a robot per pair, the test kit included) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
@@ -25,20 +25,13 @@ Only future work goes here. Take things off once they're done (git history keeps
   - **Then:** put each demo on its own labelled micro:bit.
   - **On the day:** bring the robot, both micro:bits and a loop of tape on paper; set up in a corner before class.
   - **In class:** [what to do and say](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo).
+- [ ] **How students take their Python home** (Weeks 5 and 6): the take-home QR code page, **built 22 December 2026**: [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code) ([Microbit/tools/take_home/](Microbit/tools/take_home/)). Paste code, get a link and QR code with the code packed inside the link (nothing uploaded or stored), at most 97 × 97 squares by default (larger to pick); a longer program is split, and the phone's page joins the pieces. Every one of the 103 programs on the course pages fits in one QR code (the biggest 85 × 85, the longest 57 lines). Still to do:
+  - **Kuro tries it on his phone,** then a few others (iPhone and Android): does it scan from the laptop screen, and does a split program join (some camera apps open links in their own browser)?
+  - **Then add it to the pages:** Weeks 5 and 6's **Before you go** and **For families**, Python Hackers' weeks, [saving.md](Microbit/saving.md), and both assistant guides (instead of copying changes onto paper).
 - [ ] **Then Kuro's final review of each week, by hand**, Week 1 to 6, as a student and as an assistant.
 
 Later:
 - [ ] **Make it easy for someone else to run** (after Kuro has run it): what a new teacher would miss is in the [persona review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_personas_2026-12-20.md).
-- [ ] **How students take their Python home** (Weeks 5 and 6; Kuro, 22 December 2026, for after his review of the course):
-  - **Blocks (Weeks 1 to 4) is fine as it is:** MakeCode's Share QR code, or a photo of the link, as long as students and families are told how.
-  - **python.microbit.org has no share links and no accounts:** projects stay in one laptop's browser, and go if it's cleared. So today it's paper.
-  - **Its Save is no help:** it downloads a `.hex` (MicroPython and the code together: **Import** opens it again, but people can't read it). **Save Python script**, in the menu next to Save, gives a plain `.py`. Either way, the file is stuck on the laptop.
-  - **Not USB sticks** (a security risk), and **not logging into email** on a club laptop.
-  - **The idea:** a small club page on GitHub Pages: paste the code (or any text), click, and get a link and QR code with the code packed inside the link, like the Techno:bit tracker's songs.
-    - **Nothing stored anywhere:** the code goes after a `#` in the link, which browsers never send to a website, so GitHub never sees it. No server, no accounts, nothing to delete.
-    - **Compressed** (like a zip file) to fit: a QR code holds about 3,000 characters, so about 6,000 of code.
-    - **At pickup,** a family phone scans it. The page opens on the phone with the code, a **Copy** button and **Download .py** (for python.microbit.org's **Import**). The family sends the link to their own computer from their own phone.
-    - **Too long for one QR code** (the talking story?): the page splits it into "1 of 3", "2 of 3"... First try: the phone's page remembers each piece it's scanned ("2 of 3 scanned") and joins them, in the phone's browser. Fallback: each piece holds whole lines and can be pasted in order by hand. Test on a few families' phones, iPhone and Android: some camera apps open links in their own browser, which would split the pieces up.
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If cut, Claude changes the pages from 30 lights to 10.
 
 ## micro:bit 2: Python Hackers

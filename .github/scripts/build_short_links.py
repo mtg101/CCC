@@ -14,6 +14,9 @@ student page, a guide) are built too, at <out>/p/<their path>.html, along with
 any pictures. Links from those go on to GitHub. Links between handouts go to
 each other's pages here.
 
+Web pages in STATIC are copied onto the site as they are: <out>/code/ is the
+take-your-code-home page (Microbit/tools/take_home/).
+
 Table rows: | short name | page | course | title | summary |. Course, title and
 summary can be left empty. Fails (so the workflow goes red) if a row's file
 doesn't exist, a name is used twice or has odd characters, or a page links to
@@ -41,6 +44,8 @@ HOME = "https://github.com/mtg101/CCC"
 SHORT = "mtg101.github.io/CCC/"
 NAME_OK = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 EXTRA = "p"  # folder for pages without a short link, so never a short name
+# Web pages copied onto the site as they are, at SHORT + their name (so never a short name either).
+STATIC = {"code": ("Microbit/tools/take_home", ["index.html", "pack.js", "lib/qrcode.js"])}  # take your code home
 SERVED = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".hex"}  # copied onto the site (.hex: starter projects to download)
 
 REDIRECT = """<!DOCTYPE html>
@@ -175,9 +180,9 @@ def read_links():
         course, title, summary = cells[2:] if len(cells) == 5 else ("", "", "")
         if name.lower() == "short name" or set(name) <= set("-: "):
             continue  # header and divider rows
-        if not NAME_OK.match(name) or name == EXTRA:
+        if not NAME_OK.match(name) or name == EXTRA or name in STATIC:
             errors.append(f"{name!r}: use lower-case letters, numbers and dashes only "
-                          f"(and not {EXTRA!r}, which the site uses)")
+                          f"(and not {', '.join(repr(n) for n in [EXTRA, *STATIC])}, which the site uses)")
         elif name in links:
             errors.append(f"{name!r} is in the table twice")
         elif not (REPO / page).is_file():
@@ -323,6 +328,11 @@ def main():
             TV_PAGE.format(link=html.escape(SHORT + name), top=tv_top(course, title, summary)),
             encoding="utf-8")
         print(f"{name} -> {path}")
+    for name, (folder, files) in STATIC.items():
+        for file in files:
+            (out / name / file).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(REPO / folder / file, out / name / file)
+        print(f"{name}/ <- {folder} (copied as it is)")
     for path in sorted(site.extra):
         site.render(path, out / EXTRA / (path[:-3] + ".html"))
         print(f"{EXTRA}/{path[:-3]}.html (linked from a handout)")

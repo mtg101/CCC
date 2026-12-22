@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Take your code home · Catford Coding Club</title>
+<style>
+  body { font: 18px/1.5 "Segoe UI", Arial, sans-serif; margin: 0 auto; padding: 12px 18px 40px; max-width: 900px; color: #1d1d1f; }
+  h1 { font-size: 1.6em; margin: 0.3em 0; }
+  h2 { font-size: 1.15em; margin: 1.2em 0 0.3em; }
+  p, ol, ul { margin: 0.4em 0; }
+  textarea { width: 100%; box-sizing: border-box; height: 14em; font: 15px/1.4 Consolas, "Courier New", monospace; padding: 8px; }
+  pre { background: #f4f4f6; border: 1px solid #ddd; border-radius: 8px; padding: 10px; overflow-x: auto; font: 15px/1.4 Consolas, "Courier New", monospace; white-space: pre; max-height: 60vh; }
+  button, select, .button { font: inherit; padding: 8px 16px; border-radius: 10px; border: 2px solid #6c4bc1; background: #6c4bc1; color: #fff; cursor: pointer; text-decoration: none; display: inline-block; margin: 4px 6px 4px 0; }
+  button.plain, select { background: #fff; color: #6c4bc1; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  #qr svg { width: min(68vh, 92vw); height: auto; display: block; margin: 10px auto; }
+  .center { text-align: center; }
+  .error { color: #b00020; font-weight: 600; }
+  .done { color: #1a7f37; font-weight: 600; }
+  .small { font-size: 0.85em; color: #555; }
+  .link { word-break: break-all; font-size: 0.75em; color: #555; }
+  footer { margin-top: 2.5em; font-size: 0.8em; color: #666; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<!-- Making a QR code: in class, on the club's laptop. -->
+<main id="make" hidden>
+  <h1>Take your code home</h1>
+  <p>Your code goes inside a link, shown as a QR code for a phone to scan at pickup (a grown-up's phone is fine).
+    <b>Nothing is uploaded or kept anywhere:</b> only people with the link can see your code.</p>
+  <ol>
+    <li>In the editor, click in your code, then press <b>Ctrl+A</b> (select it all) and <b>Ctrl+C</b> (copy).</li>
+    <li>Click in the box below and press <b>Ctrl+V</b> (paste).</li>
+    <li>Click <b>Make the QR code</b>, and leave it on the screen for pickup.</li>
+  </ol>
+  <textarea id="code" spellcheck="false" placeholder="Paste your code here"></textarea>
+  <p>
+    <button id="go">Make the QR code</button>
+    <label class="small">Size:
+      <select id="size">
+        <option value="97" selected>Easy to scan (at most 97 × 97 squares)</option>
+        <option value="117">Bigger (117 × 117)</option>
+        <option value="137">Bigger still (137 × 137)</option>
+        <option value="177">Biggest (177 × 177)</option>
+      </select>
+    </label>
+  </p>
+  <p class="small">A long program is split over a few QR codes: scan them all with the same phone, and its page puts them back together. A bigger size needs fewer QR codes, but they're harder to scan.</p>
+  <p id="makeerror" class="error" hidden></p>
+  <section id="shown" hidden>
+    <h2 id="which" class="center"></h2>
+    <div id="qr"></div>
+    <p class="center" id="steps" hidden>
+      <button id="back" class="plain">← Back</button>
+      <button id="next">Next QR code →</button>
+    </p>
+    <p class="center small">Point a phone's camera at it, and open the link it finds.</p>
+    <p class="link center" id="thelink"></p>
+  </section>
+</main>
+
+<!-- Reading a link: on a phone at pickup, or a computer at home. -->
+<main id="read" hidden>
+  <h1>Your code</h1>
+  <p id="readerror" class="error" hidden></p>
+  <section id="waiting" hidden>
+    <p id="progress" class="done"></p>
+    <p>Scan the other QR codes with this phone too, and this page puts the code back together.</p>
+    <ul id="have"></ul>
+    <details>
+      <summary>Can't scan them all with this phone? This piece on its own</summary>
+      <p>Copy each piece, and paste them one after another, in order: piece 1, then 2...</p>
+      <pre id="piece"></pre>
+      <button id="copypiece">Copy this piece</button>
+    </details>
+  </section>
+  <section id="whole" hidden>
+    <p id="joined" class="done" hidden></p>
+    <pre id="all"></pre>
+    <p><button id="copy">Copy the code</button> <button id="download" class="plain">Download main.py</button> <span id="copied" class="done" hidden>Copied!</span></p>
+    <h2>Carry on at home</h2>
+    <ol>
+      <li><b>On a phone?</b> Send yourself this link (your own email or messages), to open on a computer.
+        <span id="sendall" hidden>It's in a few pieces: send all these links, and open each one on the computer: its page puts them back together.</span></li>
+      <li>On the computer, open <a href="https://python.microbit.org/" target="_blank" rel="noopener">python.microbit.org</a> and click <b>New project</b>, then <b>Create</b>.</li>
+      <li>Click in its code, press <b>Ctrl+A</b>, then paste (<b>Ctrl+V</b>). Or download <b>main.py</b> here, and click <b>Import</b> on the editor's Home page.</li>
+    </ol>
+    <div id="links" hidden>
+      <textarea id="linklist" readonly style="height:6em"></textarea>
+      <button id="copylinks" class="plain">Copy all the links</button>
+    </div>
+  </section>
+  <p><button id="forget" class="plain" hidden>Forget this code on this device</button></p>
+  <p class="small">Only people with the link can see this code: it's inside the link, and isn't uploaded anywhere. (A program in a few QR codes is kept on this device for up to 30 days, to put the pieces together: <b>Forget</b> takes it off.)
+    <a href="./">Make your own QR code</a>.</p>
+</main>
+
+<footer>
+  <a href="https://mtg101.github.io/CCC/">Catford Coding Club</a>. The page's code: <a href="https://github.com/mtg101/CCC/tree/main/Microbit/tools/take_home">on GitHub</a> (GPL-3.0-or-later).
+  QR codes made with <a href="https://github.com/kazuhikoarase/qrcode-generator">qrcode-generator</a> by Kazuhiko Arase (MIT licence).
+  "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
+</footer>
+
+<script src="lib/qrcode.js"></script>
+<script src="pack.js"></script>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const KEEP_DAYS = 30; // pieces scanned on a phone are forgotten after this
+
+// ---------- Making ----------
+let made = [], showing = 0;
+
+function show(i) {
+  showing = i;
+  const p = made[i];
+  $("qr").innerHTML = p.qr.createSvgTag({ cellSize: 1, margin: 4, scalable: true, alt: "A QR code: your code, inside a link" });
+  $("which").textContent = made.length > 1
+    ? `QR code ${i + 1} of ${made.length} (lines ${p.lines[0]} to ${p.lines[1]})`
+    : "Your QR code";
+  $("thelink").textContent = p.link;
+  $("steps").hidden = made.length < 2;
+  $("back").disabled = i === 0;
+  $("next").disabled = i === made.length - 1;
+}
+
+$("go").onclick = async () => {
+  const code = $("code").value;
+  $("makeerror").hidden = true;
+  $("shown").hidden = true;
+  if (!code.trim()) { $("makeerror").textContent = "Paste your code in the box first."; $("makeerror").hidden = false; return; }
+  try {
+    made = await TakeHome.make(code, Number($("size").value));
+  } catch (e) {
+    $("makeerror").textContent = "Couldn't make it: " + e.message + ".";
+    $("makeerror").hidden = false;
+    return;
+  }
+  show(0);
+  $("shown").hidden = false;
+  $("shown").scrollIntoView({ behavior: "smooth" });
+};
+$("back").onclick = () => show(showing - 1);
+$("next").onclick = () => show(showing + 1);
+$("size").onchange = () => { if (!$("shown").hidden) $("go").onclick(); };
+
+// ---------- Reading ----------
+function store() {
+  try { return window.localStorage; } catch (e) { return null; }
+}
+
+// The pieces of a program in a few QR codes, kept in this browser to join them (forgotten after KEEP_DAYS, or with
+// the Forget button). A program in one QR code isn't kept: it's all in the link.
+function remember(r) {
+  const s = store(), key = "takehome:" + r.id;
+  let saved = { pieces: r.pieces, parts: {}, links: {}, at: Date.now() };
+  if (s) {
+    for (let i = s.length - 1; i >= 0; i--) { // forget old programs
+      const k = s.key(i);
+      if (k && k.startsWith("takehome:")) {
+        try { if (Date.now() - JSON.parse(s.getItem(k)).at > KEEP_DAYS * 864e5) s.removeItem(k); } catch (e) { s.removeItem(k); }
+      }
+    }
+    try { saved = JSON.parse(s.getItem(key)) || saved; } catch (e) { /* start again */ }
+  }
+  if (saved.pieces !== r.pieces) saved = { pieces: r.pieces, parts: {}, links: {}, at: Date.now() };
+  saved.parts[r.piece] = r.text;
+  saved.links[r.piece] = location.href;
+  saved.at = Date.now();
+  if (r.pieces === 1) return saved; // one QR code: nothing to join, so nothing kept
+  if (s) try { s.setItem(key, JSON.stringify(saved)); } catch (e) { /* full or blocked: this piece only */ }
+  return saved;
+}
+
+let wholeCode = "";
+
+async function readLink() {
+  $("make").hidden = true;
+  $("read").hidden = false;
+  $("readerror").hidden = true;
+  let r;
+  try {
+    r = await TakeHome.read(location.hash);
+  } catch (e) {
+    $("readerror").textContent = "This link doesn't work: " + e.message + ". Try scanning the QR code again.";
+    $("readerror").hidden = false;
+    $("waiting").hidden = $("whole").hidden = true;
+    return;
+  }
+  const saved = remember(r);
+  const have = Object.keys(saved.parts).map(Number);
+  $("forget").hidden = r.pieces === 1;
+  $("forget").onclick = () => { const s = store(); if (s) s.removeItem("takehome:" + r.id); location.href = "./"; };
+  if (have.length < r.pieces) {
+    $("whole").hidden = true;
+    $("waiting").hidden = false;
+    $("progress").textContent = `Got piece ${r.piece}: you've scanned ${have.length} of ${r.pieces} QR codes.`;
+    $("have").innerHTML = "";
+    for (let i = 1; i <= r.pieces; i++) {
+      const li = document.createElement("li");
+      li.textContent = `QR code ${i}: ` + (saved.parts[i] !== undefined ? "✓ scanned" : "still to scan");
+      $("have").appendChild(li);
+    }
+    $("piece").textContent = r.text;
+    $("copypiece").onclick = () => copy(r.text);
+    return;
+  }
+  $("waiting").hidden = true;
+  $("whole").hidden = false;
+  wholeCode = Array.from({ length: r.pieces }, (_, i) => saved.parts[i + 1]).join("\n");
+  $("all").textContent = wholeCode;
+  $("joined").hidden = r.pieces < 2;
+  $("joined").textContent = `All ${r.pieces} QR codes scanned: here's the whole program.`;
+  $("sendall").hidden = $("links").hidden = r.pieces < 2;
+  $("linklist").value = Array.from({ length: r.pieces }, (_, i) => saved.links[i + 1]).join("\n");
+}
+
+async function copy(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (e) { // older browsers
+    const t = document.createElement("textarea");
+    t.value = text; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove();
+  }
+  $("copied").hidden = false;
+  setTimeout(() => { $("copied").hidden = true; }, 2000);
+}
+$("copy").onclick = () => copy(wholeCode);
+$("copylinks").onclick = () => copy($("linklist").value);
+$("download").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([wholeCode], { type: "text/x-python" }));
+  a.download = "main.py";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+function start() {
+  if (location.hash.length > 1) readLink();
+  else { $("read").hidden = true; $("make").hidden = false; }
+}
+window.addEventListener("hashchange", start);
+start();
+</script>
+</body>
+</html>
