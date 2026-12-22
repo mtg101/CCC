@@ -63,6 +63,9 @@ module.exports = async (step, h, expect) => {
     const out = {};
     await S.flag(); await S.wait(300);
     const rk = S.sp('Rocks'), ch = S.sp('crosshair'), port = S.sp('port');
+    // "go to position" jumps the rock to random places, hidden (ghost 100), until one is inside the port: on a slow
+    // computer that can take more than 0.3 s, so wait (up to 5 s) for it to land before checking.
+    for (let t = 0; rk.effects.ghost > 0 && t < 5000; t += 50) await S.wait(50);
     out.rockInPort = S.touching('Rocks', 'port');
     await S.mouseTo(port.x, port.y);
     out.chInPort = ch.visible;
