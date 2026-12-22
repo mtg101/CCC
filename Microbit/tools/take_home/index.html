@@ -20,6 +20,7 @@
   .error { color: #b00020; font-weight: 600; }
   .done { color: #1a7f37; font-weight: 600; }
   .small { font-size: 0.85em; color: #555; }
+  #urllink { font-size: 1.2em; word-break: break-all; }
   .link { word-break: break-all; font-size: 0.75em; color: #555; }
   footer { margin-top: 2.5em; font-size: 0.8em; color: #666; }
   [hidden] { display: none !important; }
@@ -67,7 +68,7 @@
 
 <!-- Reading a link: on a phone at pickup, or a computer at home. -->
 <main id="read" hidden>
-  <h1>Your code</h1>
+  <h1 id="readtitle">Your code</h1>
   <p id="readerror" class="error" hidden></p>
   <section id="waiting" hidden>
     <p id="progress" class="done"></p>
@@ -82,9 +83,11 @@
   </section>
   <section id="whole" hidden>
     <p id="joined" class="done" hidden></p>
+    <p id="urlbox" class="center" hidden><a id="urllink" class="button" target="_blank" rel="noopener noreferrer"></a></p>
     <pre id="all"></pre>
     <p><button id="copy">Copy the code</button> <button id="download" class="plain">Download main.py</button> <span id="copied" class="done" hidden>Copied!</span></p>
-    <p class="small">Not code? (A web address or a note from the club.) Copy it from here, and skip the steps below: they're for micro:bit code.</p>
+    <div id="codesteps">
+    <p class="small">Not code? (A note from the club.) Tap any web address in it, or copy it, and skip the steps below: they're for micro:bit code.</p>
     <h2>Carry on at home</h2>
     <ol>
       <li><b>On a phone?</b> Send yourself this link (your own email or messages), to open on a computer.
@@ -94,6 +97,7 @@
         download <a href="hackers.hex" download>hackers.hex</a>, open <a href="https://python.microbit.org/" target="_blank" rel="noopener">python.microbit.org</a>, and on its <b>Home</b> page click <b>Import</b> and pick <code>hackers.hex</code> (it's in <b>Downloads</b>).</li>
       <li>Click in its code, press <b>Ctrl+A</b>, then paste (<b>Ctrl+V</b>).<span id="importpy"> Or download <b>main.py</b> here, and click <b>Import</b> on the editor's Home page.</span></li>
     </ol>
+    </div>
     <div id="links" hidden>
       <textarea id="linklist" readonly style="height:6em"></textarea>
       <button id="copylinks" class="plain">Copy all the links</button>
@@ -217,7 +221,15 @@ async function readLink() {
   $("waiting").hidden = true;
   $("whole").hidden = false;
   wholeCode = Array.from({ length: r.pieces }, (_, i) => saved.parts[i + 1]).join("\n");
-  $("all").textContent = wholeCode;
+  showText(wholeCode);
+  // A web address on its own (sent to a family, say): a big link to tap, and no micro:bit steps.
+  const url = /^https?:\/\/\S+$/i.test(wholeCode.trim()) ? wholeCode.trim() : "";
+  $("urlbox").hidden = !url;
+  $("urllink").href = url;
+  $("urllink").textContent = url ? "Open " + url.replace(/^https?:\/\//i, "").replace(/\/$/, "") : "";
+  $("readtitle").textContent = url ? "Your link" : "Your code";
+  $("copy").textContent = url ? "Copy the link" : "Copy the code";
+  $("codesteps").hidden = $("download").hidden = !!url;
   // Python Hackers code imports the course's drivers, which only its starter (hackers.hex) has.
   const hackers = /^\s*(import\s+(oled|robot|ir)\b|from\s+(oled|robot|ir)\s+import\b)/m.test(wholeCode);
   $("hackersstart").hidden = !hackers;
@@ -226,6 +238,21 @@ async function readLink() {
   $("joined").textContent = `All ${r.pieces} QR codes scanned: here's the whole program.`;
   $("sendall").hidden = $("links").hidden = r.pieces < 2;
   $("linklist").value = Array.from({ length: r.pieces }, (_, i) => saved.links[i + 1]).join("\n");
+}
+
+// Shows the text, with any web address in it (http or https only) as a link to tap.
+function showText(text) {
+  const pre = $("all");
+  pre.textContent = "";
+  let last = 0;
+  for (const m of text.matchAll(/https?:\/\/[^\s<>"']+[^\s<>"'.,;:!?)\]]/gi)) {
+    pre.append(text.slice(last, m.index));
+    const a = document.createElement("a");
+    a.href = m[0]; a.textContent = m[0]; a.target = "_blank"; a.rel = "noopener noreferrer";
+    pre.append(a);
+    last = m.index + m[0].length;
+  }
+  pre.append(text.slice(last));
 }
 
 async function copy(text) {
