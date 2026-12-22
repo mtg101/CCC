@@ -7,7 +7,7 @@ The Python in Weeks 3 and 4 was **MakeCode's** Python, made to match its blocks.
 ![python.microbit.org's simulator: button A pressed, and the loop has shown a heart.](../images/week_5/button_heart.png)
 
 ### First, a look round the editor
-![The python.microbit.org editor, with its parts numbered: 1 Reference and 2 API on the left, 3 your code in the middle, 4 the simulator and its ▶ button top right, 5 the sensors under it, and 6 the Send to micro:bit button at the bottom](../images/week_5/editor.png)
+![The python.microbit.org editor, with its parts numbered: 1 Home (your projects) at the top, 2 Reference and 3 API down the left, 4 your code in the middle, 5 the simulator and its ▶ button top right, 6 the sensors under it, and 7 the Send to micro:bit button at the bottom](../images/week_5/editor.png)
 
 - **Reference**, on the left: everything the micro:bit can do, with examples you can drag into your code.
 - **The simulator**, on the right: press **▶** to run your code. The sliders under it pretend to be the sensors.

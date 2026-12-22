@@ -26,7 +26,7 @@ Every week. In Weeks 3 and 4 two pairs share a robot, taking turns.
 - **Type a dot** after `pin0`, `oled` or `radio`, and a list of everything it can do pops up.
 - **A red line under your code?** Hover over it to see what's wrong. Usually it's a missing `:` or `)`, or a capital letter.
 - **It stopped with an error?** The simulator (or **Show serial**, with the cable in) says which line. Read the last line of the message first.
-- **"No module named oled"?** Open [the starter](drivers/hackers.hex) first (**Open...**, `hackers.hex`, **Confirm**), then type your code.
+- **"No module named oled"?** Open [the starter](drivers/hackers.hex) first (on the editor's **Home** page: **Import**, `hackers.hex`), then type your code.
 - **See what the micro:bit sees:** `print("knob", knob)` sends it to the laptop. Click **Show serial** under the simulator to see it, from the simulator or your real micro:bit (cable in).
 
 ## Breadboard tips

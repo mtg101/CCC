@@ -2,7 +2,7 @@
 ## Tests that check your code for you
 A problem real programmers have all the time: you fix a bug, later you change something else... and the old bug comes back, without you noticing. The answer is **automated tests**: little bits of code whose only job is to check your other code, every time it runs. If you break something, a test tells you straight away.
 
-You'll add tests to your [detector](w6_detector.md), in https://python.microbit.org/. No detector? Start a new program with `from microbit import *` and the two pieces of code below: the tests work on their own.
+You'll add tests to your [detector](w6_detector.md), in https://python.microbit.org/. No detector? Start a **New project** (on the editor's **Home** page) with `from microbit import *` and the two pieces of code below: the tests work on their own.
 
 ![python.microbit.org with the serial panel open: the tests ran and printed "All tests passed".](../images/week_6/tests.png)
 

@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Things only real Python can do
-Five short tricks MakeCode can't do. Try them one at a time: open https://python.microbit.org/, delete everything except `from microbit import *` at the top, put the trick under it, and press **▶** on the simulator.
+Five short tricks MakeCode can't do. Try them one at a time: start a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**), delete everything except `from microbit import *` at the top, put the trick under it, and press **▶** on the simulator.
 
 ![The first trick in the simulator: a clock hand going round and round on the micro:bit's lights.](../images/week_5/clocks.gif)
 

@@ -75,8 +75,8 @@ Each one is a project in Keyestudio's [MakeCode tutorial](https://docs.keyestudi
 Blocks to Python's Week 6 shows the last two ([the guide's Week 6 card](../../1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo)). More demos (a radio remote, a lights show, a guard dog and others) were written on 21 December 2026 and taken out the same day: they're in the repo's history.
 
 ### Putting a demo on the robot
-1. Open [python.microbit.org](https://python.microbit.org/), then **Open...** and choose the demo's `.py` file (it becomes the program).
-2. **Open...** again and choose **robot.py** ([download it](../drivers/robot.py)): the editor adds it to the project as a module, next to the program (it says so).
+1. Open [python.microbit.org](https://python.microbit.org/), click **Import** on its **Home** page, and choose the demo's `.py` file (it becomes the program).
+2. Click **Files** on the left, then **Add files…**, and choose **robot.py** ([download it](../drivers/robot.py)): the editor adds it to the project as a module, next to the program (it says so).
 3. **Switch the robot off** (or it drives off with the USB lead in), plug the micro:bit in, and **Send to micro:bit**.
 4. Unplug the USB lead, robot on the floor, switch on. An arrow on the screen means it's waiting: **A** to go, **B** to stop.
 

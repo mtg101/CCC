@@ -72,5 +72,5 @@ Code that only needs the editor is tested **automatically**, every week, by the 
 The editors' own buttons were checked once, headless, on 15 December 2026, and all work as the pages say:
 - **Week 3:** Enter after a `:` pushes the next line in, and Backspace comes back out; typing `basic.` pops up the list (`show_number`, `show_leds`, `show_icon`...).
 - **Week 4:** **set text list to array of** and **get value at** are in **Arrays** (under **Advanced**); Ctrl+H opens find and replace, with **Replace all**; the debugger as [its page](tutorials/w4_debugger.md) describes it: the bug button under the simulator, a red dot left of a line number, the green restart arrows, **Step over**, **Step into**, **Continue**, and **Variables** showing `x` in the loop and `roll` in the dice.
-- **Week 5:** python.microbit.org has **Reference**, **Ideas** and **API** down the left, the simulator's ▶ and sensor sliders, **Show serial**, and a **Data log**.
+- **Week 5:** python.microbit.org opens on its **Home** page (**New project**, **My projects**, **Import**), then has **Reference**, **Ideas**, **API** and **Files** down the left, the simulator's ▶ and sensor sliders, **Show serial**, and a **Data log**.
 - **Week 1:** all 14 MakeCode tutorials open.

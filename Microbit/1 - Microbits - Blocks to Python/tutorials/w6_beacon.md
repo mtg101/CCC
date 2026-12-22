@@ -2,7 +2,7 @@
 ## Make your beacon
 The **beacon** is your pair's treasure: a micro:bit that sends a radio beep, over and over, for the other pair's detector to find. Radio can't be seen or heard, so your beacon shows it on its lights: each time it sends a beep, a little animation plays. We've made a radio tower sending out waves; then you design your own.
 
-Make it on one of your pair's micro:bits, as a new program in https://python.microbit.org/. First, ask an assistant for your pair's **radio group number**.
+Make it on one of your pair's micro:bits, as a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**). First, ask an assistant for your pair's **radio group number**.
 
 ![What you'll make: the beacon in the simulator, a radio tower on the lights sending out a wave each time it beeps.](../images/week_6/beacon.gif)
 

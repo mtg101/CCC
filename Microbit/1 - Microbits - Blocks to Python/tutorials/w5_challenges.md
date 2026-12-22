@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Challenges: more Python
-Seven programs to make on your own, in https://python.microbit.org/. They get harder as you go down. Each starts from a few lines: the rest is up to you. Start each as a new program with `from microbit import *` at the top. Programs that react to buttons need the "keep checking" loop from [What's different from MakeCode](w5_whats_different.md). The [cheat sheet](../cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the editor's **Reference** tab have the names.
+Seven programs to make on your own, in https://python.microbit.org/. They get harder as you go down. Each starts from a few lines: the rest is up to you. Start each as a **New project** (on the editor's **Home** page), with `from microbit import *` at the top. Programs that react to buttons need the "keep checking" loop from [What's different from MakeCode](w5_whats_different.md). The [cheat sheet](../cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) and the editor's **Reference** tab have the names.
 
 1. **A talking thermometer:** press A, and it says the temperature out loud. Speech needs words, so turn the number into words with `str()`:
 

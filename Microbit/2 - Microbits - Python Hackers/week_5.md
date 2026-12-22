@@ -26,7 +26,7 @@ A TV remote talks to the TV with flashes of **infrared** light: a colour too red
 
    ![Step 2 of 3: the infrared receiver standing in f12 to f14 (OUT, GND, VCC): pin 8 to j12, j13 to the minus line, and the plus line to j14. The power and screen wires are faded: they're already in.](diagrams/ir_oled_step2.png)
 
-4. **Code:** open [the starter](drivers/hackers.hex) (**Open...**, pick `hackers.hex`, **Confirm**: [like Week 2](week_2.md#start-here-say-hello)). This week's driver is `ir`: it times the remote's flashes in millionths of a second (like your distance driver times an echo, and the robot's), and turns them into a code. Then:
+4. **Code:** open [the starter](drivers/hackers.hex) (**Home**, **Import**, pick `hackers.hex`: [like Week 2](week_2.md#start-here-say-hello)). This week's driver is `ir`: it times the remote's flashes in millionths of a second (like your distance driver times an echo, and the robot's), and turns them into a code. Then:
 
 ```python
 from microbit import *

@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## The light strip, in Python
-Make a strip of 30 coloured lights flash red and blue, then your own patterns. A new program, in https://python.microbit.org/. There's one strip between two: share it with the person next to you, and take turns.
+Make a strip of 30 coloured lights flash red and blue, then your own patterns. A new program: start a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**). There's one strip between two: share it with the person next to you, and take turns.
 
 ### Clip it on
 Three crocodile clips: the micro:bit's **pin 1** to the **green** wire (the middle one), **3V** to **red**, **GND** to **white**, on the JST lead plugged onto the strip (more in the [light strip guide](../christmas_lights.md#wiring-it-up)).

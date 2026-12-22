@@ -256,14 +256,26 @@ const PYTHON_EDITOR = "https://python.microbit.org/";
 class PythonEditor {
   constructor(page) { this.page = page; }
 
-  async open() {
+  // Up to the Home page (My projects, Import, New project), as a student first sees it.
+  async home() {
     const p = this.page;
     await p.goto(PYTHON_EDITOR, { waitUntil: "domcontentloaded", timeout: 120000 });
     // The cookie box: keep only the cookies the site needs (its default), in a profile thrown away afterwards.
     await p.getByRole("button", { name: "Manage cookies" }).click({ timeout: 90000 });
     await sleep(800);
     await p.getByRole("button", { name: "Save settings" }).click();
-    // The welcome box, the first time: "Start coding" closes it, as a student would.
+    // Since December 2026 the editor opens on a Home page, with a "What's new" box the first time.
+    await p.getByRole("button", { name: "Get started" }).click({ timeout: 20000 }).catch(() => {});
+    await p.getByText("New project", { exact: true }).first().waitFor({ timeout: 30000 });
+    await sleep(1000);
+  }
+
+  // A new project, as a student starts one: New project, keep the name, Create, then the welcome box's Start coding.
+  async open() {
+    const p = this.page;
+    await this.home();
+    await p.getByText("New project", { exact: true }).first().click();
+    await p.getByRole("button", { name: "Create" }).click({ timeout: 20000 });
     await p.getByRole("button", { name: "Start coding" }).click({ timeout: 20000 }).catch(() => {});
     await sleep(800);
     await p.waitForSelector(".cm-content", { timeout: 60000 });
@@ -632,6 +644,25 @@ const SHOTS = [
       return mc.blocksRect(); // last: switching redraws the blocks somewhere else
     },
   })),
+  // The Home page: Week 5's Start here (a new project) and Python Hackers' Week 2 (importing the starter).
+  {
+    name: "btp5-new-project", out: [BTP, "images/week_5/new_project.png"], editor: "python",
+    async run(ed) {
+      await ed.home();
+      await annotate(ed.page, [{ box: await ed.rect(ed.page.getByText("New project", { exact: true }).first().locator("xpath=.."), 2), text: "New project", side: "right" }]);
+      await sleep(500);
+      return { x: 0, y: 320, width: 640, height: 250 };
+    },
+  },
+  {
+    name: "hack2-import", out: [HACK, "images/week_2/import.png"], editor: "python",
+    async run(ed) {
+      await ed.home();
+      await annotate(ed.page, [{ box: await ed.rect(ed.page.getByRole("button", { name: "Import" }), 2), text: "Import", side: "right" }]);
+      await sleep(500);
+      return { x: 0, y: 320, width: 640, height: 250 };
+    },
+  },
   {
     name: "btp5-editor", out: [BTP, "images/week_5/editor.png"], editor: "python",
     async run(ed) {
@@ -639,10 +670,11 @@ const SHOTS = [
       await ed.setCode(TALK);
       const p = ed.page;
       await annotate(p, [
-        { box: await ed.rect(p.getByText("Reference", { exact: true }).first().locator("xpath=.."), 2), text: "Reference", side: "right" },
-        { box: await ed.rect(p.getByText("API", { exact: true }).first().locator("xpath=.."), 2), text: "API", side: "right" },
+        { box: await ed.rect(p.getByRole("link", { name: "Home" }).filter({ hasText: "Home" }).first(), 2), text: "Home: your projects", side: "right" },
+        { box: await ed.rect(p.getByRole("tab", { name: "Reference" }), 2), text: "Reference", side: "right" },
+        { box: await ed.rect(p.getByRole("tab", { name: "API" }), 2), text: "API", side: "right" },
         { box: await ed.rect(p.locator(".cm-content"), 0).then((b) => ({ ...b, width: 560, height: 120 })), text: "Your code", side: "right" },
-        { box: await ed.rect(p.locator("iframe").first(), 0).then((b) => ({ x: b.x + 9, y: b.y + 8, width: 150, height: 116 })), text: "The simulator: press ▶", side: "below" },
+        { box: grow(await p.frameLocator("iframe").first().locator("svg").first().boundingBox(), 4), text: "The simulator: press ▶", side: "below" },
         { box: await ed.sensorsBox(), text: "Sensors", side: "left" },
         { box: await ed.rect(p.getByRole("button", { name: "Send to micro:bit" }), 2), text: "Send to micro:bit", side: "above" },
       ]);

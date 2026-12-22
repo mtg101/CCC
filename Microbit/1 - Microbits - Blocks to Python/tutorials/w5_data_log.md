@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Log data like a scientist
-Make your micro:bit keep a **log**: a table of readings it writes down on its own, on battery, with no laptop. Scientists do this with weather stations and space probes. A new program: open https://python.microbit.org/, delete what's there, and type this in.
+Make your micro:bit keep a **log**: a table of readings it writes down on its own, on battery, with no laptop. Scientists do this with weather stations and space probes. A new program: start a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**), delete what's there, and type this in.
 
 ![The micro:bit on its battery pack writes a row every 10 seconds: the time, the temperature and the light level. Plug it in, and the table is on the MICROBIT drive.](../ideas/data_log.png)
 

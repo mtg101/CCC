@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## A talking magic 8-ball
-Ask it a question, shake it, and it says an answer out loud (like Week 4's 8-ball, which only showed it). A new program: open https://python.microbit.org/, delete what's there, and type this in.
+Ask it a question, shake it, and it says an answer out loud (like Week 4's 8-ball, which only showed it). A new program: start a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**), delete what's there, and type this in.
 
 ![The talking 8-ball in python.microbit.org's simulator: shaken, it shows a surprised face while it says the answer.](../images/week_5/8ball.png)
 

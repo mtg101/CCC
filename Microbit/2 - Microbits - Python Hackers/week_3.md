@@ -26,7 +26,7 @@ Today your micro:bit gets wheels. A robot is just a micro:bit that can move: you
 
 **You need:** a [robot](BOM.md#7-the-robots) (shared with another pair), your pair's spare micro:bit, and its USB cable. Each part links to where to buy one, to build it at home.
 
-1. **Code:** open [the starter](drivers/hackers.hex) (**Open...**, `hackers.hex`, **Confirm**: [like last week](week_2.md#start-here-say-hello)). It has a driver for the robot, `robot`. Then:
+1. **Code:** open [the starter](drivers/hackers.hex) (**Home**, **Import**, `hackers.hex`: [like last week](week_2.md#start-here-say-hello)). It has a driver for the robot, `robot`. Then:
 
 ```python
 from microbit import *

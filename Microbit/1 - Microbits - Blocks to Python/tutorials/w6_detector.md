@@ -1,6 +1,6 @@
 # Week 6 · micro:bits: Blocks to Python
 ## Build and tune your detector
-A **detector** is a micro:bit that shows how strong a beacon's radio signal is: the stronger, the closer you are. Make it on your pair's second micro:bit, as a new program in https://python.microbit.org/. You need a beacon to test it on: if you haven't made yours, [make your beacon](w6_beacon.md) first.
+A **detector** is a micro:bit that shows how strong a beacon's radio signal is: the stronger, the closer you are. Make it on your pair's second micro:bit, as a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**). You need a beacon to test it on: if you haven't made yours, [make your beacon](w6_beacon.md) first.
 
 Nobody knows how far radio reaches in our rooms until it's measured, so **you** measure it, and choose the numbers your detector uses. That's what engineers do: test the real thing, then tune it.
 

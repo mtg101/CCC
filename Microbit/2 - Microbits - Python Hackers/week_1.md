@@ -32,7 +32,7 @@ In Blocks to Python you clipped a fruit piano and a light strip onto the micro:b
 ![Wiring diagram: the micro:bit plugged into the Kitronik breakout. A jumper wire from pin 0 to j3, next to the red LED's long leg in h3, and one from 0V to the minus line. A resistor goes from i4 up to the minus line.](diagrams/one_led.png)
 
 1. **Build:** the red LED's long leg in **h3**, short leg in **h4**. A resistor from **i4** up to the **− line**. Jumper wires: pin **0** → **j3**, and **0V** → the **− line**.
-2. **Code:** open https://python.microbit.org/, the real MicroPython you met at the end of Blocks to Python. Delete the example code, and type:
+2. **Code:** open https://python.microbit.org/, the real MicroPython you met at the end of Blocks to Python. On its **Home** page, click **New project**, then **Create** (and **Start coding**, the first time). Delete the example code, and type:
 
 ```python
 from microbit import *

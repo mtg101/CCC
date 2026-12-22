@@ -13,7 +13,9 @@ Today you use **MicroPython**, the Python that programmers use on the micro:bit,
 **Coming up, at the end:** this week's big project, a talking adventure: a story your micro:bit tells out loud, where you choose what happens. First, a warm up, to get you there.
 
 ### Start here: make it talk
-Open https://python.microbit.org/, delete what's there, and type:
+Open https://python.microbit.org/. It starts on its **Home** page: click **New project**, then **Create** (keep the name, or type your own), and, the first time, **Start coding**. Delete the example code, and type:
+
+![python.microbit.org's Home page: My projects, with the big New project button.](images/week_5/new_project.png)
 
 ```python
 from microbit import *

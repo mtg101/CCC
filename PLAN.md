@@ -29,6 +29,16 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 Later:
 - [ ] **Make it easy for someone else to run** (after Kuro has run it): what a new teacher would miss is in the [persona review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_personas_2026-12-20.md).
+- [ ] **How students take their Python home** (Weeks 5 and 6; Kuro, 22 December 2026, for after his review of the course):
+  - **Blocks (Weeks 1 to 4) is fine as it is:** MakeCode's Share QR code, or a photo of the link, as long as students and families are told how.
+  - **python.microbit.org has no share links and no accounts:** projects stay in one laptop's browser, and go if it's cleared. So today it's paper.
+  - **Its Save is no help:** it downloads a `.hex` (MicroPython and the code together: **Import** opens it again, but people can't read it). **Save Python script**, in the menu next to Save, gives a plain `.py`. Either way, the file is stuck on the laptop.
+  - **Not USB sticks** (a security risk), and **not logging into email** on a club laptop.
+  - **The idea:** a small club page on GitHub Pages: paste the code (or any text), click, and get a link and QR code with the code packed inside the link, like the Techno:bit tracker's songs.
+    - **Nothing stored anywhere:** the code goes after a `#` in the link, which browsers never send to a website, so GitHub never sees it. No server, no accounts, nothing to delete.
+    - **Compressed** (like a zip file) to fit: a QR code holds about 3,000 characters, so about 6,000 of code.
+    - **At pickup,** a family phone scans it. The page opens on the phone with the code, a **Copy** button and **Download .py** (for python.microbit.org's **Import**). The family sends the link to their own computer from their own phone.
+    - **Too long for one QR code** (the talking story?): the page splits it into "1 of 3", "2 of 3"... First try: the phone's page remembers each piece it's scanned ("2 of 3 scanned") and joins them, in the phone's browser. Fallback: each piece holds whole lines and can be pasted in order by hand. Test on a few families' phones, iPhone and Android: some camera apps open links in their own browser, which would split the pieces up.
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If cut, Claude changes the pages from 30 lights to 10.
 
 ## micro:bit 2: Python Hackers

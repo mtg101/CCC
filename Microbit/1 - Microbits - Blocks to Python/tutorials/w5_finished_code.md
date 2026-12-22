@@ -5,7 +5,7 @@
 Every program from Week 5's tutorials, finished, ready to copy and paste. (Not the challenges: they're yours to work out.)
 
 **How to use it:**
-1. Open the micro:bit Python editor: https://python.microbit.org/
+1. Open the micro:bit Python editor, https://python.microbit.org/, and start a **New project** (on its **Home** page: **New project**, then **Create**).
 2. Click in the code, select it all (**Ctrl+A**) and paste over it (**Ctrl+V**).
 3. Try it in the simulator, then [send it to your micro:bit](../week_5.md#send-it-to-your-microbit).
 
