@@ -70,7 +70,7 @@ Put a bit of tape on the floor where it starts. Does it come back to the tape?
 
 **Calibrating:** it probably turns too far, or not far enough. Change `TURN` (bigger turns further) until a quarter turn is a quarter turn. Write down each number you try, and what happened: that's a test table. Engineers calibrate every real robot like this.
 
-- **Talk about:** try the same `TURN` on the other pair's carpet, or with the robot's batteries low. Does it still work? A robot that measures with time is always a bit wrong. Real ones count how far their wheels have turned, or look where they are.
+- **Talk about:** try the same `TURN` on another part of the floor, or with the robot's batteries low. Does it still work? A robot that measures with time is always a bit wrong. Real ones count how far their wheels have turned, or look where they are.
 
 ### A dance, with the headlights
 The robot's two headlights take any colour: `(red, green, blue)`, each 0 to 255. Add these above the loop:

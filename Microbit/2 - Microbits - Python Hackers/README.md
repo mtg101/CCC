@@ -7,7 +7,7 @@ A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20
 - **Exploring:** understanding how stuff really works is cool. How does a robot follow a road? How does an alarm know you're there? What does a remote control say? Then making hardware do cool things it wasn't built for.
 - **White hats:** breaking in **with permission**, to find the holes and fix them before the crooks do. Only your own things, or ones you've been asked to test.
 
-Weeks 1 and 2 build circuits and a screen. Weeks 3 and 4 code a robot (4 for the club: two pairs to each of 3, plus a spare, or 7, one per pair plus a spare: still to decide). Weeks 5 and 6 are how remotes, radios, alarms and codes get hacked, and how to stop it, and how to spot a scam.
+Weeks 1 and 2 build circuits and a screen. Weeks 3 and 4 code a robot, one per pair (7 for the club, a spare included; 4, two pairs to each, is the cheaper option). Weeks 5 and 6 are how remotes, radios, alarms and codes get hacked, and how to stop it, and how to spot a scam.
 
 ## The six weeks
 | Week | Handout (web page) | Start here | Then | New Python ideas |
@@ -35,7 +35,7 @@ Each title opens the handout as a web page, as students see it in class (add `/t
 ## Who it's for
 For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): they've typed MakeCode Python and MicroPython, worked in pairs, and clipped a fruit piano and a light strip onto the pins. Now they build real circuits on a breadboard: screens, game controllers, infrared, motion sensors, things the micro:bit doesn't already have; code a robot; and use them to learn how security works, from both sides. (The club's other Python course, run by another teacher, is algorithms and data structures on Raspberry Pis (small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse): a different way on.)
 
-**In pairs**, one kit box per pair, and two pairs to a robot (or a robot per pair: still to decide). **The kit** ([BOM.md](BOM.md)) is bought before the course starts. Coded in **MicroPython** all six weeks, in the same editor Blocks to Python ends with (https://python.microbit.org/), with the course's own drivers for the screen, the robot and infrared in [a starter project](drivers/hackers.hex) (see the [assistant's guide](assistant_guide.md#which-python)).
+**In pairs**, one kit box per pair, and a robot per pair in Weeks 3 and 4. **The kit** ([BOM.md](BOM.md)) is bought before the course starts. Coded in **MicroPython** all six weeks, in the same editor Blocks to Python ends with (https://python.microbit.org/), with the course's own drivers for the screen, the robot and infrared in [a starter project](drivers/hackers.hex) (see the [assistant's guide](assistant_guide.md#which-python)).
 
 ## After this course
 - **The club's Python course** (run by another teacher): algorithms and data structures, in Python on Raspberry Pis (small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse). The MicroPython from this course works the same there.

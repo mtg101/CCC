@@ -9,7 +9,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 | Course | Next step |
 |---|---|
 | [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Week 5, then Kuro's final review of each week, by 31 December |
-| [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and the robots (about £441 with 4 robots, or about £550 with 7, a robot per pair, the test kit included) |
+| [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and the robots (about £550 with 7 robots, a robot per pair, or about £441 with 4, the test kit included) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
 ## micro:bit 1: Blocks to Python
@@ -31,11 +31,11 @@ Later:
 - [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If cut, Claude changes the pages from 30 lights to 10.
 
 ## micro:bit 2: Python Hackers
-[Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £441 in pairs with 4 robots, or about £550 with 7, a robot per pair, the test kit included).
-Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Week 5), Keyestudio robots for the club (4, two pairs to each plus a spare, or 7, one per pair plus a spare: still to decide), Kuro's own for demos and testing. Out: the card reader, the lock-picking demo and the vault week.
+[Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £550 in pairs with 7 robots, a robot per pair, or about £441 with 4, the test kit included).
+Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Week 5), Keyestudio robots for the club, Kuro's own for demos and testing. Decided 22 December 2026: the course is written for a robot per pair (7, a spare included); a robot per two pairs (4) stays on the BOM as the cheaper option. Out: the card reader, the lock-picking demo and the vault week.
 - [ ] **Kuro reviews the course**, every week, as a student and as an assistant.
 - [ ] **Buy the [test kit](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#the-test-kit-one-of-each-first)** (one of each exact part, about £57: one of the 7 kits, bought first; the robot weeks are tried on Kuro's robot), then work through [device tests](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/device_tests.md): the drivers on real parts, every week's circuit, and the photos for the handouts. Fix the pages to match what really works.
-- [ ] **Decide how many robots:** a robot per two pairs (4 with a spare, about £441 in all) or a robot per pair (7 with a spare, about £550 in all). Both are costed in the [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#at-a-glance-what-it-costs).
+- [ ] **Kuro checks the budget with the Club Manager:** the course is written for a robot per pair (7 with a spare, about £550 in all); a robot per two pairs (4 with a spare, about £441) is the cheaper option, with the lessons' sharing notes in the assistant guide. Both are costed in the [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#at-a-glance-what-it-costs).
 - [ ] **Then finalise the BOM and order the kit.**
 - [ ] **Idea: how sound works**, trying headphones and different speakers (USB, plain, piezo) on the micro:bit's pins. It bends the "nothing the micro:bit already has" rule; check what's safe to wire straight to a pin.
 - [ ] **Idea: hacking cheap homemade sensors** (Kuro, 21 December 2026): foil door contacts and foil-and-card pressure pads; build one, then hack it. Fits Week 6.

@@ -12,19 +12,19 @@ Today your micro:bit gets wheels. A robot is just a micro:bit that can move: you
 
 ![Three boxes in a loop: Sense (what's around me? a wall, 8 cm ahead), Think (what should I do? closer than 10 cm?), Act (do it: back off), then a dashed arrow back to Sense: sense again, many times a second, which is your while True loop.](ideas/sense_think_act.png)
 
-**Two pairs share each robot today:** an assistant tells you which robot is yours, and which pair you share it with. Your pair's **spare micro:bit** is your robot's brain: your other one stays in the breakout, as always.
+**Your pair has its own robot today:** an assistant tells you which number is yours. Your pair's **spare micro:bit** is your robot's brain: your other one stays in the breakout, as always.
 
 **The robot rules:**
 - **Robots on the floor,** never on a table: they drive off the edge.
 - **Switch the robot off** before a micro:bit goes in or comes out.
-- **Short turns:** try your code once, then give the robot to the other pair while you change yours.
+- **One at the robot, one at the laptop:** swap jobs each step.
 - **Pick it up by its body,** not its wheels, and keep fingers away from the wheels while they turn.
 
 **Coming up, at the end:** this week's big project, a robot pet that comes up to your hand and stops, and backs off if you come too close. First, a warm up, to get you there.
 
 ### Start here: make it move
 
-**You need:** a [robot](BOM.md#7-the-robots) (shared with another pair), your pair's spare micro:bit, and its USB cable. Each part links to where to buy one, to build it at home.
+**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit, and its USB cable. Each part links to where to buy one, to build it at home.
 
 1. **Code:** open [the starter](drivers/hackers.hex) (**Home**, **Import**, `hackers.hex`: [like last week](week_2.md#start-here-say-hello)). It has a driver for the robot, `robot`. Then:
 
@@ -43,7 +43,7 @@ while True:
 2. **Try it in the simulator first:** press **A** on the simulator, and **Show serial** says what the wheels would do: `Wheels: 50 50`, then `Wheels: 0 0`.
 3. [Send it](#send-it-to-the-robot) to your spare micro:bit, on its cable (not in the breakout).
 4. **Into the robot:** robot **off**. Push the micro:bit into the robot's slot, its screen facing forward. Robot on the floor, switch on, and press **A**. It drives forward for a second, then stops!
-5. Switch off, and give the robot to the other pair. Your turn again soon.
+5. Switch off, and swap jobs: whoever was at the robot types next.
 
 - `robot.drive(50, 50)` sets each wheel's speed, the **left** one first: from -100 (full backwards) to 100 (full forwards). `robot.stop()` is `drive(0, 0)`.
 - **Did it go dead straight?** Probably not: no two motors are quite the same. Welcome to robots: the real world is messier than code.

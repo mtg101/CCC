@@ -38,7 +38,7 @@ Keyestudio's [assembly page](https://docs.keyestudio.com/projects/KS4036/en/late
 | **Building-block holes** | Fix LEGO-style parts on | A face, a flag, a bulldozer blade |
 | **The micro:bit itself** | Screen, buttons, speaker, microphone, accelerometer, compass, radio, Bluetooth | All still work on the robot |
 
-There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 4 (or 7: still to decide, see the [BOM](../BOM.md#the-shopping-list)) for [Python Hackers](../week_3.md), no cameras).
+There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 7, one per pair plus a spare (or 4, the cheaper option: see the [BOM](../BOM.md#the-shopping-list)), for [Python Hackers](../week_3.md), no cameras).
 
 ## Golden rules
 - **Power switch OFF while you download.** Otherwise a program that drives sets off as soon as it lands, and the robot leaves the table with its USB lead still in.

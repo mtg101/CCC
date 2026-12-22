@@ -1,7 +1,7 @@
 # Kit list: micro:bits: Python Hackers
 Back to the [course plan](README.md). Everything the course uses: what we still have to buy (**Buy**, on the [BOM](BOM.md), bought before the course starts), and what's already ours (**Ours**: in the [cupboard](../../CUPBOARD.md), Kuro's, or the school's).
 
-Numbers assume a class of **12 students in pairs** (the most safeguarding allows), so 6 kits on the tables plus a spare. Each kit lives in its own box, with small pots or bags for the loose parts, and **everything goes back in the box at the end of every class**. In the robot weeks ([3](week_3.md), [4](week_4.md), and [Week 5's hijack](tutorials/w5_hijack_the_robot.md)) two pairs share each robot.
+Numbers assume a class of **12 students in pairs** (the most safeguarding allows), so 6 kits on the tables plus a spare. Each kit lives in its own box, with small pots or bags for the loose parts, and **everything goes back in the box at the end of every class**. In the robot weeks ([3](week_3.md), [4](week_4.md), and [Week 5's hijack](tutorials/w5_hijack_the_robot.md)) each pair has its own robot (with 4 robots, the cheaper option, two pairs share each).
 
 ## Every week
 | Item | How many | Where from | Used in | Notes |
@@ -38,10 +38,10 @@ Building them: Keyestudio's [documentation](https://docs.keyestudio.com/projects
 
 | Item | How many | Where from | Used in | Notes |
 |---|---|---|---|---|
-| **Keyestudio Smart Robot Car (KS4036F)**, built | 4: one for each two pairs, plus a spare (or 7, one per pair plus a spare: still to decide); Kuro's own for demos | **Buy** 4 ([BOM](BOM.md#7-the-robots)); Kuro's is **Ours** | [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md) | The pair's spare micro:bit plugs in on top. Driven by the course's [robot driver](drivers/robot.py), in the starter. Kuro's guide: [the Keyestudio robot](robot/keyestudio_robot.md). |
-| Rechargeable AAA batteries | 3 in each robot, plus a charged set each (2 HiQuick sets, 32, for 4 robots; 3 for 7) | **Buy** ([BOM](BOM.md#7-the-robots)) | Weeks 3 to 5 | Low batteries make a robot slow and bad at following lines: swap in the charged set. |
-| Battery chargers (8 at a time) | 2 (they come with the batteries; 3 for 7 robots) | **Buy** ([BOM](BOM.md#7-the-robots)) | Between classes | Kuro charges the batteries at home. |
-| The maps: lining paper, black PVC tape, markers and felt tips, masking tape | A roll of paper, a pack of tape, pens for the class | **Buy** ([BOM](BOM.md#8-the-maps)) | [Week 4: follow the road](week_4.md) | Each robot's two pairs draw or tape one road, stuck to the floor with masking tape. Rolled up and kept for next time. |
+| **Keyestudio Smart Robot Car (KS4036F)**, built | 7: one per pair, plus a spare (or 4, the cheaper option: one for each two pairs, plus a spare); Kuro's own for demos | **Buy** 7 ([BOM](BOM.md#7-the-robots)); Kuro's is **Ours** | [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md) | The pair's spare micro:bit plugs in on top. Driven by the course's [robot driver](drivers/robot.py), in the starter. Kuro's guide: [the Keyestudio robot](robot/keyestudio_robot.md). |
+| Rechargeable AAA batteries | 3 in each robot, plus a charged set each (3 HiQuick sets, 48, for 7 robots; 2 for 4) | **Buy** ([BOM](BOM.md#7-the-robots)) | Weeks 3 to 5 | Low batteries make a robot slow and bad at following lines: swap in the charged set. |
+| Battery chargers (8 at a time) | 3 (they come with the batteries; 2 for 4 robots) | **Buy** ([BOM](BOM.md#7-the-robots)) | Between classes | Kuro charges the batteries at home. |
+| The maps: lining paper, black PVC tape, markers and felt tips, masking tape | 2 rolls of paper (1 with 4 robots), a pack of tape, pens for the class | **Buy** ([BOM](BOM.md#8-the-maps)) | [Week 4: follow the road](week_4.md) | Each pair tapes a road, and draws a town round it in felt tips, stuck to the floor with masking tape. Rolled up and kept for next time. |
 
 ## For the class
 | Item | How many | Notes |
@@ -60,7 +60,7 @@ Building them: Keyestudio's [documentation](https://docs.keyestudio.com/projects
 - **Before Week 1, too:** split the big box of breadboard wires into a small bag per kit, a mix of every length.
 - **Every week:** count the parts back into each box at the end. Top up LEDs, resistors and buttons from the spares.
 - **Before Week 2:** check every screen's pin labels. If any are in a different order from the diagram (GND, VCC, SCL, SDA), mark them, and tell those pairs.
-- **Before Week 3:** build the 4 robots (about 30 minutes each: [Kuro's guide](robot/keyestudio_robot.md#build-it-about-half-an-hour)), number them 1 to 4 on a sticker, and run Week 3's Start here on each. Charge the batteries, and a second set for each robot. Decide which two pairs share each robot, and find 3 clear bits of floor. Robot 4 is the spare.
+- **Before Week 3:** build the 7 robots (about 30 minutes each: [Kuro's guide](robot/keyestudio_robot.md#build-it-about-half-an-hour)), number them 1 to 7 on a sticker, and run Week 3's Start here on each. Charge the batteries, and a second set for each robot. Find 6 clear bits of floor. Robot 7 is the spare. (With 4 robots: decide which two pairs share each, 3 bits of floor, and Robot 4 is the spare.)
 - **Before Week 4:** a road on paper for each robot, or the paper and tape ready for the pairs to make one, and the floor to stick it to. Check each robot follows a taped road (Week 4's Start here shows its line sensors).
 - **Before Week 5:** check every light strip works from its own remote, every remote has a battery and shows its codes (the Start here step's code), and every receiver's legs are straight. Check every laptop has a second USB port for the strip (or bring USB chargers and an extension lead). Give each robot's two pairs a radio group number (2 to 9) for the hijack: write them on the board.
 - **Before Week 6:** check the PIR's pin labels against the diagram, and put a door sensor, its magnet block and 2 crocodile leads from Blocks to Python's kit in each box (and the 5609's male-to-male jumper wires: 2 are needed). Pick radio groups for secret messages (two pairs to a group).

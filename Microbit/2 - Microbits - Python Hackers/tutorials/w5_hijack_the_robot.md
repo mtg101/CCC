@@ -1,10 +1,10 @@
 # Week 5 · micro:bits: Python Hackers
 ## Hijack the robot
-With the pair you share a robot with, and your radio group. The Python editor: https://python.microbit.org/
+With another pair (an assistant says which), and your radio group. The Python editor: https://python.microbit.org/
 
 ![A replay attack: the robot's remote sends F, and the robot drives forward. Eve, the spy, hears it and copies it, then sends the same message herself, and the robot drives off again.](../ideas/replay_attack.png)
 
-You just copied an infrared remote. Radio remotes (car keys, garage doors, drones, toy robots) send their messages by radio instead: it goes through walls, and **anyone** nearby can hear it. Today one pair drives the robot by radio, and the other pair hijacks it. Then swap.
+You just copied an infrared remote. Radio remotes (car keys, garage doors, drones, toy robots) send their messages by radio instead: it goes through walls, and **anyone** nearby can hear it. Today one pair drives its robot by radio, and the other pair hijacks it. Then swap.
 
 An assistant gives your two pairs a **radio group** number: put it in every `group=` below instead of 7. Only micro:bits in the same group hear each other, so you can't hijack another group's robot (and they can't hijack yours).
 

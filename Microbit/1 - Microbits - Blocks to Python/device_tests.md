@@ -25,7 +25,7 @@ Bought 21 December 2026 (4 packs of 5, Hailege MC-38): tested 22 December 2026.
 - [x] **One sensor, Steps 1 and 2** ([tutorial](tutorials/w2_door_alarm.md)): one wire to pin 2, the other to GND, either way round. Do the crocodile clips hold on the wires' bare ends, or do they slip off? Magnet close, side by side: a tick? Pulled away: a cross?
 - [x] **How close?** Slide the magnet slowly towards the sensor: about how many centimetres apart does the tick come? Does it work if they're lined up end to end, or only side by side? (The tutorial says side by side.)
 - [x] **Every time?** Open and shut it 10 times: one tick and one cross each time, or does it flicker between them?
-- [x] **Every sensor, like the LEDs:** clip each of the 20 on in turn with the same program: tick with the magnet, cross without. Put any that don't in a bag marked "broken", and note how many are left (Week 2 needs 14: one each).
+- [x] **Not every sensor, decided 22 December 2026:** one tried, and that's enough: they're simple switches, and 20 gives 6 spares over Week 2's 14. One that doesn't work in class: swap it for a spare, and put it in a bag marked "broken".
 - [x] **The door alarm** ([Step 3](tutorials/w2_door_alarm.md#step-3-the-alarm)), with both micro:bits: the magnet taped to a box's lid, the sensor beside it. Open the lid: does the other micro:bit play the siren?
 
 ### Week 2's light strip, in Blocks

@@ -8,17 +8,17 @@ How every class works, Python and breadboard tips, and how to ask for help: [the
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "it follows the straight bit, but drives off at the bend", not just "it's broken".
 
-Warehouse robots follow lines on the floor, and self-driving cars keep to their lane. Your robot has two **line sensors** underneath, at the front: each shines invisible infrared light at the floor and sees how much bounces back. White paper bounces lots back; black tape hardly any. Today you and the pair you share a robot with draw a road map, and your robot learns to drive it by itself.
+Warehouse robots follow lines on the floor, and self-driving cars keep to their lane. Your robot has two **line sensors** underneath, at the front: each shines invisible infrared light at the floor and sees how much bounces back. White paper bounces lots back; black tape hardly any. Today your pair makes a road map of a little town, and your robot learns to drive it by itself.
 
-**The same two pairs share each robot as last week,** and the same robot rules: on the floor, switched off to swap micro:bits, short turns, fingers away from the wheels. Your two pairs share one map, too.
+**The same robot as last week,** and the same robot rules: on the floor, switched off to swap micro:bits, one at the robot and one at the laptop, fingers away from the wheels.
 
 **Coming up, at the end:** this week's big project, a self-driving car that follows your road, stops when something's in the way, and indicates at the bends. First, a road, and a warm up, to get you there.
 
 ### Start here: a road, and what the robot sees
 
-**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit and its USB cable, a piece of [lining paper](BOM.md#8-the-maps) about a metre long, and [black tape](BOM.md#8-the-maps). Each part links to where to buy one, to build it at home.
+**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit and its USB cable, a piece of [lining paper](BOM.md#8-the-maps) about a metre long, [black tape](BOM.md#8-the-maps), and [felt tips](BOM.md#8-the-maps). Each part links to where to buy one, to build it at home.
 
-1. **The road (both pairs together):** tape your paper to the floor at the corners with masking tape. Make a loop of black tape on it: an oval, or a rounded shape with gentle bends (no sharp corners yet). Press the tape down flat.
+1. **The road and its town:** tape your paper to the floor at the corners with masking tape. One of you makes a loop of black tape on it: an oval, or a rounded shape with gentle bends (no sharp corners yet), pressed down flat. The other draws a town round it with the felt tips: houses, a school, a park, a zebra crossing. Give your town a name. **No black felt tip near the road:** the robot would think it's road too.
 2. **Code:** open [the starter](drivers/hackers.hex), then:
 
 ```python

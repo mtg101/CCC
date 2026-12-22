@@ -12,7 +12,7 @@ Hacking hardware: real circuits on a breadboard, coded in Python, made to do coo
 4. **Try it in the simulator** on the right of the editor first, then **Send to micro:bit**.
 
 ### Working in pairs
-Every week. In Weeks 3 and 4 two pairs share a robot, taking turns.
+Every week. In Weeks 3 and 4 your pair has its own robot.
 1. **Agree the plan and the test:** "we'll wire the knob to pin 1, and test it by turning it and watching the colour change".
 2. **One of you builds, the other types.** Then swap for the next step.
 3. **Stuck?** Talk to each other first, then ask an assistant together.

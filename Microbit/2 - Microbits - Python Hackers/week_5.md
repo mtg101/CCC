@@ -12,7 +12,7 @@ A TV remote talks to the TV with flashes of **infrared** light: a colour too red
 
 **The rule:** only ever control your own gadgets (your light strip, your robot), and another pair's if they say yes. The classroom's big TV only at the end, all together, when the teacher says so (the school lets us). Never anyone else's at home.
 
-**Coming up:** this week's big project, replay attacks: copy the light strip's remote without knowing its code, then hijack the robot you share by copying its radio remote, and stop it happening. Then, at the end, hack the classroom TV, all together. First, a warm up, to get you there.
+**Coming up:** this week's big project, replay attacks: copy the light strip's remote without knowing its code, then hijack another pair's robot (with their yes) by copying its radio remote, and stop it happening. Then, at the end, hack the classroom TV, all together. First, a warm up, to get you there.
 
 ### Start here: read the remote
 
@@ -65,7 +65,7 @@ Copy any button of any remote, without ever knowing its code: record its flashes
 
 3. **[Record and replay](tutorials/w5_record_replay.md):** copy the **ON** button, and switch your strip on without its remote: a **replay attack**.
    - **Talk about:** [why is this hacking?](tutorials/w5_record_replay.md#why-is-this-hacking) A remote has no secret, so a copy **is** the remote. Fine for a TV, but what if it opened a door? And if a remote can be copied, so can the name on a message, or the number on a phone call: how would you know it's really your mum?
-4. **[Hijack the robot](tutorials/w5_hijack_the_robot.md):** with the pair you share a robot with. One pair drives it by radio; the other pair is Eve, the spy, who copies the remote's message and drives it away. Then swap.
+4. **[Hijack the robot](tutorials/w5_hijack_the_robot.md):** with another pair (an assistant says which). One pair drives its robot by radio; the other pair is Eve, the spy, who copies the remote's message and drives it away. Then swap.
    - **Talk about:** the secret word didn't help. Why not? What else do you open or start with a radio button?
 
 ![A replay attack: the robot's remote sends F, and the robot drives forward. Eve, the spy, hears it and copies it, then sends the same message herself, and the robot drives off again.](ideas/replay_attack.png)
