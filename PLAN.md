@@ -8,7 +8,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 | Course | Next step |
 |---|---|
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5, try the take-home QR code page on phones and add it to the Python weeks, then Kuro's final review of each week, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5, then Kuro's final review of each week, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and the robots (about £441 with 4 robots, or about £550 with 7, a robot per pair, the test kit included) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
@@ -25,8 +25,6 @@ Only future work goes here. Take things off once they're done (git history keeps
   - **Then:** put each demo on its own labelled micro:bit.
   - **On the day:** bring the robot, both micro:bits and a loop of tape on paper; set up in a corner before class.
   - **In class:** [what to do and say](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo).
-- [ ] **How students take their Python home** (Weeks 5 and 6): the take-home QR code page, **built 22 December 2026**: [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code) ([Microbit/tools/take_home/](Microbit/tools/take_home/)). Paste code, get a link and QR code with the code packed inside the link (nothing uploaded or stored), at most 97 × 97 squares by default (larger to pick); a longer program is split, and the phone's page joins the pieces. Every one of the 103 programs on the course pages fits in one QR code (the biggest 85 × 85, the longest 57 lines). **On the pages since 22 December 2026**, instead of copying changes onto paper: every Python week's Before you go (Blocks to Python's Weeks 5 and 6, with For families, and all of Python Hackers'), both students pages, assistant guides and READMEs, and [saving.md](Microbit/saving.md), with screenshots. At home, code that uses Python Hackers' drivers is told to start from the starter (`hackers.hex`, served beside the page). Still to do:
-  - **Kuro tries it on his phone,** then a few others (iPhone and Android): does it scan from the laptop screen, and does a split program join (some camera apps open links in their own browser)? And at home, on a computer: the steps into python.microbit.org, and a Python Hackers program through the starter.
 - [ ] **Then Kuro's final review of each week, by hand**, Week 1 to 6, as a student and as an assistant.
 
 Later:
