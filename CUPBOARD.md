@@ -8,8 +8,8 @@ All **V2** (speaker, microphone and touch logo). Each one comes with its own **U
 
 ## Light strips, leads and wires (bought December 2026, counted 17 December 2026)
 For [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md) (Weeks 2 and 5) and later courses. What they cost: [PURCHASES.md](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/PURCHASES.md).
-- **Light strips: 7** (M5Stack SK6812, 50 cm, 30 lights each), each with a 3-pin JST lead plugged on (its wires' ends stripped), and its unused converter (3-pin plug to a Grove plug) in the box. Kept whole for now: whether to cut them into 10-light pieces is decided when the strip clips arrive (see PLAN).
-- **Strip clips: 25 on order** (DFRobot FIT0865, 5 packs of 5, ordered 17 December 2026): 14 for cutting the strips, the rest spares.
+- **Light strips: 7** (M5Stack SK6812, 50 cm, 30 lights each), each with a 3-pin JST lead plugged on (its wires' ends stripped), and its unused converter (3-pin plug to a Grove plug) in the box. Kept whole for Blocks to Python: one 30-light strip per pair (decided 22 December 2026). Python Hackers borrows a few, as they are, for More challenges in Weeks 1 and 6.
+- **Strip clips: 25 on order** (DFRobot FIT0865, 5 packs of 5, ordered 17 December 2026): not used by Blocks to Python (its strips stay whole). Kept for later: maybe Python Hackers, with new strips to cut into pieces (not decided: see PLAN).
 - **Crocodile leads: 60** (Kitronik 2485, 150 mm, 6 packs of 10).
 - **Jumper wires: 1 mixed pack** (10 cm, male/male, male/female and female/female; Aypzuke, bought 17 December 2026): spares (the strips use JST leads now), and Python Hackers' test kit.
 - **USB to crocodile clip cables: 10** (The Pi Hut, 5 packs of 2, arrived 19 December 2026; Kuro's bringing them to the cupboard): 5V power from a USB port or charger. The laptops have two USB-A ports, so one can power the micro:bit and the other a strip. Not used by any course yet: the micro:bit's 3V is enough for a strip.

@@ -28,6 +28,7 @@ Still going? Pick any of these: they're not in order. Some use the micro:bit's o
 - **A thermometer light:** the RGB LED goes from blue when it's cold to red when it's warm, using `temperature()`. Hold the micro:bit in your hands to warm it up.
 - **A knob instrument:** the knob picks a note: `music.pitch(200 + knob, 100, pin=None)`. Then make it play only the notes of a scale, using a list of notes and `knob // 128` to pick one of 8.
 - **A combination lock:** turn the knob to three secret numbers in turn (show the number on the screen as you turn), pressing **A** at each one. All three right? The RGB LED goes green.
+- **30 lights on one pin:** borrow a **light strip** and 3 crocodile leads from Blocks to Python's kit (ask an assistant), and clip the strip onto your **spare micro:bit**: pin 1, 3V and GND ([how](../../1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md#clip-it-on)). Start from [Blocks to Python's light strip program](../../1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md#code-it), then make it your traffic lights: red, amber and green, 10 lights each. Each light has a tiny chip that reads its own colour off one wire, three numbers each: keep them 40 or less.
 - **Remote colour** (with another pair): your knob sets the colour of **their** RGB LED, by radio, and theirs sets yours. Agree a radio group first.
 
 ---

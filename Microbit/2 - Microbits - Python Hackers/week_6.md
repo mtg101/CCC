@@ -87,7 +87,7 @@ A real burglar alarm's two sensors: the door sensor from Blocks to Python (a mag
 
 ### More
 - **[End-to-end encryption, and the paint trick](tutorials/w6_key_exchange.md):** agree a secret key while Eve listens, the way your phone does.
-- **[Change it, and challenges: better locks, better alarms, better codes](tutorials/w6_challenges.md):** lock them out, a leaky safe, time to leave, a log, a robot burglar, crack it by counting, a one-time pad, and more.
+- **[Change it, and challenges: better locks, better alarms, better codes](tutorials/w6_challenges.md):** lock them out, a leaky safe, time to leave, a log, a robot burglar, crack it by counting, a one-time pad, flashing lights by radio (a light strip), and more.
 
 ### Send it to your micro:bit
 Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts: it prints what would be on the screen instead. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.

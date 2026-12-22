@@ -69,7 +69,7 @@ Your traffic lights, plus a button: press it, the lights go red, and the green m
    - **Talk about:** don't guess, test one thing at a time. Why might guessing make it worse?
 
 ### More
-- **[Change it, and challenges: more lights](tutorials/w1_challenges.md):** SOS in Morse, a mood light, a breathing light, find the secret colour, count in binary, and more.
+- **[Change it, and challenges: more lights](tutorials/w1_challenges.md):** SOS in Morse, a mood light, a breathing light, find the secret colour, count in binary, 30 lights on one pin (a light strip), and more.
 
 ### Send it to your micro:bit
 Try your code in the simulator first (on the right of the editor): it runs your program, and anything it `print`s shows under it (click **Show serial**). It can't light your LEDs or read your parts. Then plug the USB cable into the micro:bit, in its slot on the breakout, and click **Send to micro:bit**.

@@ -26,6 +26,7 @@ They get harder as you go down.
 ### More to try
 Still going? Pick any of these: they're not in order.
 - **A silent alarm:** no siren, just a message by radio to your partner's micro:bit, so the burglar doesn't know they've been caught. (Banks have these.)
+- **Flashing lights, by radio:** real alarms flash a light outside, so the neighbours see it. Borrow a **light strip** and 3 crocodile leads from Blocks to Python's kit (ask an assistant), and clip the strip onto your **spare micro:bit**, the way [Blocks to Python does it](../../1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md#clip-it-on): pin 1, 3V and GND. In the alarm, `import radio` and `radio.on()` at the top (with your own radio group), and `radio.send("ALARM")` in `watch()` while it's going off, and `radio.send("OFF")` when the code turns it off. On the spare micro:bit: `np = neopixel.NeoPixel(pin1, 30)`, and when it hears `"ALARM"`, flash red and blue (Blocks to Python's `fill`, with every number 40 or less) until it hears `"OFF"`.
 - **Night mode:** at night you're asleep upstairs, so the PIR would see you walking about. A mode that only watches the door.
 - **Both must agree:** an alarm that's fooled by a coat moving on a hanger is annoying. Only go off if the PIR **and** the door both see something within 10 seconds. Harder to fool, or easier?
 - **Hide the code:** the safe shows each letter as you type it, so anyone looking over your shoulder sees the code. Show a dot instead.

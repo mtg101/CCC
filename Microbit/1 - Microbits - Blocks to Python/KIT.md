@@ -35,7 +35,7 @@ Used in: [Week 2](week_2.md): [the fruit piano](tutorials/w2_fruit_piano.md), th
 
 | Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
-| Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with a 3-pin JST lead plugged onto its input plug, the lead's wires' ends stripped for the crocodile clips to grip | 1 | 7 | **Buy** (strip and lead). Kept whole (see [BOM.md](BOM.md)). Powered by the micro:bit's 3V: brightness 40 or less. Clip on firmly: a loose clip shows only red. |
+| Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with a 3-pin JST lead plugged onto its input plug, the lead's wires' ends stripped for the crocodile clips to grip | 1 | 7 | **Buy** (strip and lead). Kept whole: one 30-light strip per pair (decided 22 December 2026). Powered by the micro:bit's 3V: brightness 40 or less. Clip on firmly: a loose clip shows only red. |
 | Crocodile clip leads | 8 | 56 | **Buy**. 3 for the strip's JST lead (pin 1 to the green wire in the middle, 3V to red, GND to white), 3 for the fruit piano (GND, pin 1, pin 2), and 2 for the second door sensor (the fruit's micro:bit reuses its pin 2 and GND leads for its own). |
 | Door sensor (MC-38, normally open): a reed switch sealed in a white plastic block, with two wires, and its magnet in a second block | 2 (one each) | 14 | **Buy**. For [the door alarm](tutorials/w2_door_alarm.md): pin 2 and GND, so the strip stays on pin 1. The magnet must be close, lined up side by side. Python Hackers reuses them. |
 | Optional: a speaker with an aux lead | | 1 | **Ours** (Kuro's): plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
@@ -55,7 +55,7 @@ Used in: [Week 6](week_6.md): [the beacon](tutorials/w6_beacon.md) and [the dete
 Two micro:bits per pair (one beacon, one detector), **both with battery packs**, and a sticky note with the pair's group number. No strips. The whiteboard and a marker (**Ours**: the classroom's), for the class board of signal strengths.
 
 ### Assistant prep
-- Plug a 3-pin JST lead onto each strip's **input** plug (the arrows on the strip point away from it). Kuro strips the last 1 cm of each lead's three wires beforehand. On ours, across the plug: **white** GND, **green** data in the middle, **red** power. **Don't cut the strips:** they stay whole until we decide whether to cut them, once the strip clips arrive (see [PLAN](../../PLAN.md)).
+- Plug a 3-pin JST lead onto each strip's **input** plug (the arrows on the strip point away from it). Kuro strips the last 1 cm of each lead's three wires beforehand. On ours, across the plug: **white** GND, **green** data in the middle, **red** power. **Don't cut the strips:** they stay whole, one 30-light strip per pair (decided 22 December 2026).
 - Kuro's **wire stripper** (**Ours**; another club: [VCELINK automatic wire stripper](https://www.amazon.co.uk/dp/B0DYRT82GN), £8.99, Amazon, December 2026) strips the leads' wires (22 AWG).
 - Bag each pair's set: a strip, 8 crocodile leads, and 2 door sensors with their magnets.
 - Set up one strip running a rainbow, to show at the start of Week 2.

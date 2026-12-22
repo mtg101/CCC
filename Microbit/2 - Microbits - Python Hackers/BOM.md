@@ -179,6 +179,7 @@ On the [kit list](KIT.md), not here (counts in [CUPBOARD.md](../../CUPBOARD.md))
 - **micro:bits** (14, all V2: one per student, plus 2 spares), each with its USB cable; storage boxes.
 - **Kuro's own robot** (the same Keyestudio): for demos, and the test robot.
 - **From Blocks to Python:** the door sensors (MC-38, each with its magnet, both sealed in plastic: [Week 6's burglar alarm](tutorials/w6_burglar_alarm.md) and [fool the sensors](tutorials/w6_fool_the_sensors.md)), and 2 crocodile leads per kit to connect them.
+- **From Blocks to Python, optional:** a few light strips, for More challenges in [Week 1](tutorials/w1_challenges.md) and [Week 6](tutorials/w6_challenges.md).
 - **Paper and pens** for the test tables and the safe-cracking tally.
 - **Not counted: the club's 10 Pico kits.** They have breadboards, wires, resistors and LEDs, but they stay whole in case we run a Pico course. Nothing here is left off because of them. (Apart from the micro:bit breakouts, everything on this list works with a Pico too: 3.3 V, the same resistors.)
 

@@ -18,7 +18,6 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 Later:
 - [ ] **Make it easy for someone else to run** (after Kuro has run it): what a new teacher would miss is in the [persona review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_personas_2026-12-20.md).
-- [ ] **When the DFRobot strip clips arrive** (ordered 17 December 2026): decide whether to cut the strips into 10s (one each) or keep them whole (one 30-light strip per pair). If cut, Claude changes the pages from 30 lights to 10.
 
 ## micro:bit 2: Python Hackers
 [Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £550 in pairs with 7 robots, a robot per pair, or about £441 with 4, the test kit included).
@@ -27,6 +26,7 @@ Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Wee
 - [ ] **Buy the [test kit](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#the-test-kit-one-of-each-first)** (one of each exact part, about £57: one of the 7 kits, bought first; the robot weeks are tried on Kuro's robot), then work through [device tests](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/device_tests.md): the drivers on real parts, every week's circuit, and the photos for the handouts. Fix the pages to match what really works.
 - [ ] **Kuro checks the budget with the Club Manager:** the course is written for a robot per pair (7 with a spare, about £550 in all); a robot per two pairs (4 with a spare, about £441) is the cheaper option, with the lessons' sharing notes in the assistant guide. Both are costed in the [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#at-a-glance-what-it-costs).
 - [ ] **Then finalise the BOM and order the kit.**
+- [ ] **Later, maybe: more light strips in Python Hackers.** Blocks to Python keeps its 7 strips whole (30 lights per pair, decided 22 December 2026), and Hackers borrows them as they are for More challenges in Weeks 1 and 6 (30 lights on one pin, and flashing lights by radio). If Hackers wants strips in its main steps, buy new ones to cut into pieces, with the 25 strip clips already in the [cupboard](CUPBOARD.md). Not decided yet.
 - [ ] **Idea: how sound works**, trying headphones and different speakers (USB, plain, piezo) on the micro:bit's pins. It bends the "nothing the micro:bit already has" rule; check what's safe to wire straight to a pin.
 - [ ] **Idea: hacking cheap homemade sensors** (Kuro, 21 December 2026): foil door contacts and foil-and-card pressure pads; build one, then hack it. Fits Week 6.
 
