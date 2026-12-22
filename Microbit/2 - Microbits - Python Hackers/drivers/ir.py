@@ -1,6 +1,7 @@
-# microbit-module: ir@1.0.0
+# microbit-module: ir@1.1.0
 # ir.py: infrared, for reading, copying and sending remote control codes.
-# The receiver's OUT on pin 8, the infrared LED on pin 0.
+# The receiver's OUT on pin 8, the infrared LED on pin 0. Another pin? Say so after importing:
+#   ir.RECEIVER = pin16      # the Keyestudio robot's receiver
 # A driver is code that knows how to talk to a part, so your program doesn't have to.
 # You don't need to change anything here, but you're welcome to read it.
 # From Catford Coding Club's Python Hackers course. GPL-3.0-or-later.
@@ -32,17 +33,26 @@ import utime
 RECEIVER = pin8
 LED = pin0
 
-RECEIVER.read_digital()
-RECEIVER.set_pull(RECEIVER.PULL_UP)  # the receiver's OUT is high until it hears a flash
+_ready = None   # the pin last got ready to listen on
 LED.write_analog(0)
 LED.set_analog_period_microseconds(26)  # 26 microseconds: 38,000 flickers a second
 
 _times = [0] * 200
 
 
+def _listen():
+    """Get the receiver's pin ready to listen, if it's new: a program can change RECEIVER (on the robot, pin16)."""
+    global _ready
+    if RECEIVER is not _ready:
+        RECEIVER.read_digital()
+        RECEIVER.set_pull(RECEIVER.PULL_UP)  # the receiver's OUT is high until it hears a flash
+        _ready = RECEIVER
+
+
 def receive(wait=100):
     """Wait up to `wait` milliseconds for a remote's code. Gives back the code as text: "0x00FF30CF" (NEC),
     "SAMSUNG 0xE0E0F00F" or "SONY 0xA90". None if no code came, or a remote that speaks something else."""
+    _listen()
     start = time_pulse_us(RECEIVER, 0, wait * 1000)   # the start flash says which protocol it is
     if 8000 < start < 10000:
         code = _gaps()
@@ -116,6 +126,7 @@ def button(code):
 def record(wait=100):
     """Wait up to `wait` milliseconds for any remote, and time every flash and gap, in microseconds.
     Gives back the list of times, or None if nothing came."""
+    _listen()
     first = time_pulse_us(RECEIVER, 0, wait * 1000)   # the first flash
     if first < 0:
         return None

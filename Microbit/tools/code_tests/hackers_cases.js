@@ -12,6 +12,7 @@ const fs = require("fs");
 const path = require("path");
 
 const HACK = "2 - Microbits - Python Hackers";
+const demo = (file) => () => fs.readFileSync(path.resolve(__dirname, "..", "..", HACK, "robot", file), "utf8");
 
 // Swaps one piece of a program for another; the piece must be there exactly once.
 function swap(code, from, to) {
@@ -213,4 +214,13 @@ for code in ["0x00FF30CF", "SAMSUNG 0xE0E0F00F", "SONY 0xA90", "SONY 0x1A90", "S
   { name: "Robot guide: the remote control (MakeCode, Mini Car extension)", editor: "makecode", block: "robot/keyestudio_robot.md#1",
     extension: { search: "https://github.com/keyestudio2019/MiniCar", title: "Mini Car" } },
   { name: "Robot guide: the remote control (MicroPython)", editor: "micropython", block: "robot/keyestudio_robot.md#2", run: { wait: 1500 } },
+  // Kuro's robot demos (robot/*.py: not on a page, so read from their files).
+  { name: "Robot demo: check_robot.py (each wheel, both back, the lights, then the sensors)", editor: "micropython", code: demo("check_robot.py"),
+    run: { actions: ["A", 2600, "A", 2600, "A", 2600, "A", 6600, "A"], wait: 1500,
+      expect: (l) => ["Wheels: 50 0", "Wheels: 0 50", "Wheels: -50 -50"].every((w) => l.includes(w)) && l.some((x) => x.startsWith("line False False cm 0"))
+        || `expected each wheel, both back, then the sensors, got ${JSON.stringify(l)}` } },
+  { name: "Robot demo: stop_before_hand.py (A creeps forward, nothing in front; B stops it)", editor: "micropython", code: demo("stop_before_hand.py"),
+    run: { actions: ["A", 1500, "B"], wait: 1000, expect: has("Image.ARROW_N", "Wheels: 35 35", "Wheels: 0 0") } },
+  { name: "Robot demo: line_follower.py (A goes, no line so it stops confused; B ends it)", editor: "micropython", code: demo("line_follower.py"),
+    run: { actions: ["A", 2000, "B"], wait: 1000, expect: has("Image.HAPPY", "Image.CONFUSED", "Wheels: 0 0") } },
 ] };

@@ -20,7 +20,7 @@ Only future work goes here. Take things off once they're done (git history keeps
   - **The two demos**, each on its own micro:bit:
     - [line_follower.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py): drives round a loop of black tape by itself;
     - [stop_before_hand.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py): stops before your hand, like a pet.
-  - **Arrived and built 22 December 2026** (Keyestudio's [documentation](https://docs.keyestudio.com/projects/KS4036/en/latest/) has the assembly pictures), and the remote control works in MakeCode. Still to do: check it with `check_robot.py`, tune the two demos, and try the remote in Python ([day one list](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#day-one-when-it-arrives)).
+  - **Arrived and built 22 December 2026** (Keyestudio's [documentation](https://docs.keyestudio.com/projects/KS4036/en/latest/) has the assembly pictures), the remote control works in MakeCode, and `check_robot.py` passed (the Python driver's wheels, headlights and sensors all right). The pet demo (`stop_before_hand.py`) works in Python, started from the remote (after a fix to `ir.py`: it now gets pin 16 ready itself). Still to do: try the line follower on tape ([day one list](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#day-one-when-it-arrives)).
   - **Then:** put each demo on its own labelled micro:bit.
   - **On the day:** bring the robot, both micro:bits and a loop of tape on paper; set up in a corner before class.
   - **In class:** [what to do and say](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo).
