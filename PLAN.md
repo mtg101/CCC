@@ -15,7 +15,6 @@ Only future work goes here. Take things off once they're done (git history keeps
 ## micro:bit 1: Blocks to Python
 [Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). Weeks 1, 2, 3, 4 and 6 need no more testing (Week 2 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
 - [ ] **Week 5:** the gadgets with real Python on a real micro:bit ([device tests, session 2](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-2-at-home-week-5-on-a-real-microbit)):
-  - **The talking** ([Start here](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_5.md)): loud enough in a classroom? With headphones or the speaker on crocodile clips?
   - **[The light strip, in Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md)**, on crocodile clips: does it light as the page says?
 - [ ] **Then Kuro's final review of each week, by hand**, Week 1 to 6, as a student and as an assistant.
 

@@ -42,7 +42,7 @@ Tried in Blocks on 22 December 2026: it works. One lesson, now on every page tha
 ## Session 2: at home: Week 5 on a real micro:bit
 **You need:** a micro:bit V2, a USB data cable, a laptop with Chrome or Edge, one light strip with its JST lead and 4 crocodile leads, and your speaker or a headset if you have one. Kuro learnt the editor on Python Hackers' robot (22 December 2026), so this is just the gadgets.
 - [x] **Send to micro:bit, the first time** (done on Python Hackers' robot, 22 December 2026) ([Week 5's Send it](week_5.md#send-it-to-your-microbit)): it puts MicroPython on, so it's slow. Does pairing work as the page says? Then send again: quicker?
-- [ ] **The talking** ([Start here](week_5.md)): loud enough to hear in a classroom? Near your ear? With headphones or your speaker on crocodile clips?
+- [x] **The talking** (works on a real micro:bit, 22 December 2026) ([Start here](week_5.md)): loud enough to hear in a classroom? Near your ear? With headphones or your speaker on crocodile clips?
 - [ ] **[The light strip, in Python](tutorials/w5_light_strip.md)**, on crocodile clips, sent from python.microbit.org: does it light as the page says?
 - [x] **[Four sounds at once](tutorials/w5_techno.md)** (the Techno:bit tracker and its player were already used in class): make beats in the Techno:bit tracker's Beat maker and send them to the micro:bit. Do all four tracks play?
 
