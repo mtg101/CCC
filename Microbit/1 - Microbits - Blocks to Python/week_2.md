@@ -42,7 +42,7 @@ Each one opens in a new tab. Take turns: one builds, one tests. **One of your mi
 
      ![The door alarm in MakeCode's simulator: the top micro:bit shows a tick while its door sensor's shut, then a cross when the door opens, and the bottom one, its partner, shows a skull (a real one plays the siren too).](images/week_2/door_alarm.gif)
 
-   - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
+   - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...). The micro:bit with the strip needs **set strip** at the top of its **on start** (the [light strip guide](christmas_lights.md#step-1-light-it-up)'s Step 1), or its strip blocks show errors.
    - **Lights that hear a message:** the strip flashes when a message arrives (no faster than 3 flashes a second).
    - **A long-distance piano:** tapping your fruit sends the note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
    - Your own idea!

@@ -41,6 +41,7 @@ Then plug in the battery pack, unplug the cable, and take it for a walk.
 ## If it doesn't work
 - **Nothing in the list in step 3?** Check the cable is pushed in at both ends. Still nothing? It may be a charge-only cable: swap it for another.
 - **Using a different browser?** Pairing only works in Chrome or Edge.
+- **Download fails, or the file copy fails?** Another tab may be holding the micro:bit: close every other MakeCode or python.microbit.org tab (only one tab at a time can talk to it), then try again.
 - **Pairing doesn't start when you click Download?** Click the **...** next to **Download** and choose **Connect device**.
 - **Still stuck? Download as File:** click **Download as File** in step 2 (or **Download** when MakeCode isn't paired). A `.hex` file downloads. Open the laptop's file explorer and drag that file onto the **MICROBIT** drive. Ask an assistant if you're not sure how.
 

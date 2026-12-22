@@ -78,6 +78,7 @@ Everyone should try their code in the **simulator** first. It's faster than down
 - Battery pack switched on, batteries not flat?
 - Radio: is the pair on the **same radio group number**, and nobody else on it?
 - Light strip: is pin 1 on the JST lead's **green** wire (the middle one), 3V on **red** and GND on **white**? Is the lead pushed fully onto the strip's plug, and does each clip grip bare wire, firmly (a loose clip shows only red)? Nothing lights: check the brightness isn't 0, then the clips. A micro:bit that keeps restarting when the lights come on: fewer lights, or lower brightness.
+- Light strip blocks show errors ("no strip variable"), or the micro:bit shows a sad face and **989**: **set strip to NeoPixel...** is missing, or not at the top of **on start**. It makes `strip`, so it comes before every other strip block.
 - Light strip flickers when there's sound? It must be on pin 0 (sound goes out of pin 0 too): move its clip to pin 1, and change the code's pin to match.
 - Fruit piano does nothing? The student must hold the GND fruit (or the GND clip) with one hand while tapping the others. Still nothing? Work through the tutorial's [Nothing plays?](tutorials/w2_fruit_piano.md#code-it) steps: clip to clip first, then the GND orange, then each fruit, to find the broken bit.
 - Python won't run? Look at the red underline (Weeks 3 and 4) or the error under **Show serial** (Weeks 5 and 6): usually indentation (the spaces at the start of a line), a missing `:` or bracket, or a capital letter in the wrong place. The cheat sheet's [When it goes wrong](cheatsheet.md#when-it-goes-wrong) has the common messages, what they mean and a 4-step routine.
@@ -116,7 +117,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 - **Watch for:**
   - Messages going missing, or strangers' messages appearing: always the group number.
   - Fruit piano silent: the student must hold the GND fruit while tapping the others. Still silent? Find the broken bit with the tutorial's [Nothing plays?](tutorials/w2_fruit_piano.md#code-it) steps: touch the two clips together first, then the GND orange and a clip, then each fruit. The clips bite the peel (a pinched-up fold of orange peel, or banana peel near the stalk); nothing goes into the fruit.
-  - The strip: **pin 1** to the JST lead's **green** wire (the middle one: handy for colour-blind students, who can go by position), **3V** to **red**, **GND** to **white**, clipped on firmly. Brightness 40 or less, and whole-strip flashes slower than about 3 a second. A micro:bit that keeps restarting: lower the brightness.
+  - The strip: **pin 1** to the JST lead's **green** wire (the middle one: handy for colour-blind students, who can go by position), **3V** to **red**, **GND** to **white**, clipped on firmly. Brightness 40 or less, and whole-strip flashes slower than about 3 a second. A micro:bit that keeps restarting: lower the brightness. Strip blocks with errors, or a sad face and **989**: **set strip** must be the first block in **on start**.
   - Speaker or headphones: pin 0 to the plug's tip, GND to the part nearest the cable (on headsets with a microphone, the next part along). Headphones away from ears for the first try, and wiped before they go back.
 
 ## Week 3: Blocks Are Python Too

@@ -1,5 +1,5 @@
 # Testing on real micro:bits: micro:bits: Blocks to Python
-Back to the [course summary](README.md). **Sessions 1 and 2 are done before the course** (Week 2's strip and fruit, and Week 5: decided 21 December 2026, matching [PLAN](../../PLAN.md)): the strips have only been tried in MicroPython so far, and Kuro hasn't used Week 5's editor on a real micro:bit yet. Sessions 3 and 4 stay optional: if the fruit won't work, students hold and touch the crocodile clips' metal instead, and students measure the treasure hunt's levels themselves. It's also a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026, all but the strip clips), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
+Back to the [course summary](README.md). **Sessions 1 and 2 are done before the course** (Week 2's strip and fruit, and Week 5: decided 21 December 2026, matching [PLAN](../../PLAN.md)): Week 2 was tried on 22 December 2026, all but the door sensors (not here yet), and Kuro hasn't used Week 5's editor on a real micro:bit yet. Sessions 3 and 4 stay optional: if the fruit won't work, students hold and touch the crocodile clips' metal instead, and students measure the treasure hunt's levels themselves. It's also a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026, all but the strip clips), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
 
 **Only the parts that really need testing** are here, matching [PLAN](../../PLAN.md): the fruit piano, the light strip and the door sensors in Blocks (Week 2), and what only a real micro:bit shows in Week 5 (sending, how loud the talking is, the strip in Python, tracker beats). Week 6 needs no testing (students work things out themselves, and if the hunt goes wrong, that's good learning too), but its checks are kept, as optional, for when something goes wrong. The small tutorials aren't: they're still being refined, they're short, and Class 5 of the Scratch course already tried the sensors, radio and downloading on real micro:bits with students. Code that only needs the editor (does it compile, flip to Blocks, give the answer the page says) is tested automatically instead: see [the end of this page](#checked-in-the-simulator-instead).
 
@@ -15,10 +15,10 @@ Four sessions, by what's on the table:
 **You need:** 2 micro:bit V2s, 2 battery packs, a USB data cable and a laptop with Chrome or Edge, plus **one** light strip with a JST lead plugged on (its wires' ends stripped), 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one. For the door sensors: all 20 (with their magnets), 2 more crocodile leads, a small box and some sticky tape.
 
 ### Week 2's fruit piano and clips
-- [ ] **The fruit piano** ([tutorial](tutorials/w2_fruit_piano.md)): GND to an easy peeler held in one hand, pin 1 to the banana, pin 2 to the other easy peeler. Do the clips hold when they bite the peel? Does tapping each fruit play its note, every time? Does letting go of the GND orange stop it? Does the logo's note play?
-- [ ] **What conducts?** The spoon and foil (should work), paper and a plastic ruler (shouldn't). Then the **pencil line**: does a thick 2B line set off pin 1? (If not, the pencil comes off the page and out of [KIT.md](KIT.md).)
-- [ ] **Sound on crocodile clips:** pin 0 to the plug's tip, GND to the part nearest the cable. Your speaker: loud? The headset: loud or quiet (hold it away from your ears first), and does GND need the next part along? Then **set built-in speaker OFF**: only the clips play?
-- [ ] **Sound and the strip together:** a tune while the strip's lit, on pin 1. Does the strip stay steady? (It's on pin 1 so the sound, which also goes out of pin 0, can't upset it.)
+- [x] **The fruit piano** (done 22 December 2026) ([tutorial](tutorials/w2_fruit_piano.md)): GND to an easy peeler held in one hand, pin 1 to the banana, pin 2 to the other easy peeler. Do the clips hold when they bite the peel? Does tapping each fruit play its note, every time? Does letting go of the GND orange stop it? Does the logo's note play?
+- [x] **What conducts?** The spoon and foil (should work), paper and a plastic ruler (shouldn't). Then the **pencil line**: does a thick 2B line set off pin 1? (If not, the pencil comes off the page and out of [KIT.md](KIT.md).)
+- [x] **Sound on crocodile clips:** pin 0 to the plug's tip, GND to the part nearest the cable. Your speaker: loud? The headset: loud or quiet (hold it away from your ears first), and does GND need the next part along? Then **set built-in speaker OFF**: only the clips play?
+- [x] **Sound and the strip together:** a tune while the strip's lit, on pin 1. Does the strip stay steady? (It's on pin 1 so the sound, which also goes out of pin 0, can't upset it.)
 
 ### Week 2's door sensors
 Bought 21 December 2026 (4 packs of 5, Hailege MC-38): try them when they arrive.
@@ -29,15 +29,15 @@ Bought 21 December 2026 (4 packs of 5, Hailege MC-38): try them when they arrive
 - [ ] **The door alarm** ([Step 3](tutorials/w2_door_alarm.md#step-3-the-alarm)), with both micro:bits: the magnet taped to a box's lid, the sensor beside it. Open the lid: does the other micro:bit play the siren?
 
 ### Week 2's light strip, in Blocks
-The strips have only been tried with MicroPython so far.
+Tried in Blocks on 22 December 2026: it works. One lesson, now on every page that uses the strip blocks: **set strip** must be the first block in **on start**, or the other strip blocks show errors (and a real micro:bit shows 989).
 
 ![Testing a strip: a JST lead plugged onto the whole strip's input plug, its wires' ends stripped bare, and crocodile clips from pin 1 to the middle wire (green, data), 3V to the red wire (power) and GND to the white wire.](diagrams/strip_test.png)
-- [ ] **The [light strip guide](christmas_lights.md)'s Blocks:** Wiring it up, then Step 1 (the whole strip red), Step 2 (a rainbow), Step 3 (twinkle, candy cane, fill up) and Step 4 (switch patterns with the buttons). Do they all work as the guide says, at brightness 40?
+- [x] **The [light strip guide](christmas_lights.md)'s Blocks** (done 22 December 2026): Wiring it up, then Step 1 (the whole strip red), Step 2 (a rainbow), Step 3 (twinkle, candy cane, fill up) and Step 4 (switch patterns with the buttons). Do they all work as the guide says, at brightness 40?
 
 ### Radio and the strip, with both micro:bits
-- [ ] **A remote control** ([Week 2's Today](week_2.md#today), step 3): A on one micro:bit sends 1, the other's strip goes red.
-- [ ] **Lights that hear a message** ([Week 2's Today](week_2.md#today), step 3): the strip flashes when a message arrives.
-- [ ] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
+- [x] **A remote control** ([Week 2's Today](week_2.md#today), step 3): A on one micro:bit sends 1, the other's strip goes red.
+- [x] **Lights that hear a message** ([Week 2's Today](week_2.md#today), step 3): the strip flashes when a message arrives.
+- [x] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
 
 ## Session 2: at home: Week 5 on a real micro:bit
 **You need:** a micro:bit V2, a USB data cable, a laptop with Chrome or Edge, one light strip with its JST lead and 4 crocodile leads, and your speaker or a headset if you have one. Learning the editor as a student would (Week 3's flip to Python, Week 5's first pages) is on PLAN too: do it first, then these.

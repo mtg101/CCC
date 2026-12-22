@@ -14,7 +14,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 ## micro:bit 1: Blocks to Python
 [Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). Weeks 1, 3, 4 and 6 need no more testing: every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
-- [ ] **Week 2 on a real micro:bit:** the light strip in Blocks, the fruit piano, and the door sensors when they arrive (every one, like the LEDs): [device tests, session 1](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-1-at-home-with-the-kit-week-2s-strip-clips-and-fruit).
+- [ ] **Week 2 on a real micro:bit:** only the door sensors are left (the rest of Week 2 was tested on 22 December 2026): try every one when they arrive, like the LEDs: [device tests, session 1](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-1-at-home-with-the-kit-week-2s-strip-clips-and-fruit).
 - [ ] **Week 5:** first learn the basics as a student would (Week 3's dice flipped to Python, then Week 5's Start here and the [editor](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_editor.md), [what's different](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_whats_different.md) and [when it goes wrong](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_when_it_goes_wrong.md) pages), then [device tests, session 2](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-2-at-home-week-5-on-a-real-microbit).
 - [ ] **The robot, for Week 6:**
   - **What it is:** a 2-minute "what's next" show at the end of the class, after the treasure hunt. You don't teach robots.

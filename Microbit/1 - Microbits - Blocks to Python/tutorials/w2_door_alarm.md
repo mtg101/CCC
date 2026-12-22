@@ -34,7 +34,7 @@ A real alarm's door sensor, on crocodile clips: open the box it's guarding, and 
 Tape the magnet to the lid of a box, a door or your pencil case, and the sensor next to it, so they line up when it's shut. Shut it: a tick. Now get your partner to open it... Then swap: your partner guards something of theirs.
 
 ### Change it
-- Make your partner's strip flash red as well as the siren (in **on radio received**: **show color** red, **pause**, **clear**, **show**). No faster than 3 flashes a second.
+- Make your partner's strip flash red as well as the siren (in **on radio received**: **show color** red, **pause**, **clear**, **show**). No faster than 3 flashes a second. First put **set strip** at the top of **on start** on the micro:bit with the strip (the [light strip guide](../christmas_lights.md#step-1-light-it-up)'s Step 1): without it, the strip blocks show errors.
 - Count how many times the box has been opened: a variable that goes up by 1 each time, shown when you press **A**.
 - A secret way to switch the alarm off: press **B** to turn it off and on. You'll need a variable that remembers whether it's on (the [Python Hackers course](../../2%20-%20Microbits%20-%20Python%20Hackers/README.md) does a lot more with alarms like this).
 

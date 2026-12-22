@@ -36,8 +36,8 @@ If the micro:bit keeps restarting, or acts strangely when the lights come on, th
 
 ## Step 1: Light it up
 1. In MakeCode, click **Extensions** (under the blocks list, or in the ⚙ menu) and search **neopixel**. Add it. A new **Neopixel** drawer appears. An extension like this is a **driver**: code someone else wrote that knows how to talk to one kind of part (here, the tiny chip on each light), so your blocks only have to say which colours.
-2. Build this in **on start**:
-   - **set strip to NeoPixel at pin P1 with 30 leds as RGB (GRB format)** (the number of lights on your strip)
+2. Build this in **on start**, in this order:
+   - **set strip to NeoPixel at pin P1 with 30 leds as RGB (GRB format)** (the number of lights on your strip). **This one comes first:** it makes `strip`, the name every other strip block uses. Without it, the other blocks show errors ("no strip variable").
    - **strip set brightness 40**
    - **strip show color red**
 3. Look at the simulator: you should see a red strip. [Download it](../connecting.md). Red lights? You've done the hard bit!
@@ -154,6 +154,7 @@ The micro:bit sends its sound out of pin 0 as well as its speaker. That's why th
 - Nothing lights at all: is **pin 1** on the **green** (middle) wire, **3V** on **red** and **GND** on **white**? Is each clip biting the bare metal end of its wire? Is the brightness more than 0?
 - Only the first light works, or random flickering: check the GND clip again, or try a different lead.
 - Wrong colours: try a different format in the **set strip** block (RGB (GRB format), RGB (RGB format), RGB+W).
+- The micro:bit shows a sad face and **989**: the code used `strip` before it was set up. Put **set strip to NeoPixel...** at the very top of **on start**, above every other strip block, and don't make a second **set strip** anywhere else.
 - Works in the simulator but not for real: did you actually **download** it? And does **set strip** say how many lights your strip really has (**30** for ours)?
 
 ## Stretch ideas
