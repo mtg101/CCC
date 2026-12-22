@@ -28,7 +28,7 @@ def on_button_pressed_a():
 input.on_button_pressed(Button.A, on_button_pressed_a)
 ```
 
-MicroPython has no "when this happens". Your program runs from top to bottom, and then it's finished. (That's why your own functions, and anything that sets things up, go **above** the `while True:` loop: the loop never ends, so nothing under it would ever run.) So to react to a button, you write a **loop** that keeps checking, many times a second. Here's the same program in MicroPython. Open https://python.microbit.org/, delete what's there, and type it in:
+MicroPython has no "when this happens". Your program runs from top to bottom, and then it's finished. (That's why your own functions, and anything that sets things up, go **above** the `while True:` loop: the loop never ends, so nothing under it would ever run.) So to react to a button, you write a **loop** that keeps checking, many times a second. Here's the same program in MicroPython. Start a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**), delete what's there, and type it in:
 
 ```python
 from microbit import *

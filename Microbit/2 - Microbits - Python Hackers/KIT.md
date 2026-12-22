@@ -34,6 +34,8 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 | A slip of paper for the remote's codes | 1 | [Week 5: Start here](week_5.md) |
 
 ## The robots
+Building them: Keyestudio's [documentation](https://docs.keyestudio.com/projects/KS4036/en/latest/) (its [assembly pages](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/3.Assemble%20the%20Robot%20Car.html) have a picture for each step), and our [robot guide](robot/keyestudio_robot.md).
+
 | Item | How many | Where from | Used in | Notes |
 |---|---|---|---|---|
 | **Keyestudio Smart Robot Car (KS4036F)**, built | 4: one for each two pairs, plus a spare (or 7, one per pair plus a spare: still to decide); Kuro's own for demos | **Buy** 4 ([BOM](BOM.md#7-the-robots)); Kuro's is **Ours** | [Week 3: make it move](week_3.md), [Week 4: follow the road](week_4.md), [Week 5: hijack the robot](tutorials/w5_hijack_the_robot.md) | The pair's spare micro:bit plugs in on top. Driven by the course's [robot driver](drivers/robot.py), in the starter. Kuro's guide: [the Keyestudio robot](robot/keyestudio_robot.md). |

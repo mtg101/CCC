@@ -1,6 +1,6 @@
 # Week 5 · micro:bits: Blocks to Python
 ## Make it sing
-Play a ready-made tune, then write your own. Tunes are text in MicroPython: a list of notes, where `"C4:4"` is the note C, held for 4 ticks (one beat, at the normal speed: `:8` is twice as long). A note with no `:` keeps the last note's length. A new program: open https://python.microbit.org/, delete what's there, type this in, and press **▶** on the simulator. You should hear Nyan Cat, then the start of Frère Jacques.
+Play a ready-made tune, then write your own. Tunes are text in MicroPython: a list of notes, where `"C4:4"` is the note C, held for 4 ticks (one beat, at the normal speed: `:8` is twice as long). A note with no `:` keeps the last note's length. A new program: start a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**), delete what's there, type this in, and press **▶** on the simulator. You should hear Nyan Cat, then the start of Frère Jacques.
 
 ![A tune is text: in "C4:4", C is the note, 4 is which C (the middle one), and :4 is how long: 4 ticks, one beat.](../ideas/tune_as_text.png)
 

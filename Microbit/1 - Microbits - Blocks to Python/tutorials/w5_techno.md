@@ -15,6 +15,7 @@ Blocks can only play **one sound at a time**. Real **MicroPython** can mix sever
 3. **Put it on your micro:bit:** plug it in and press **Send to micro:bit**. The first time, a box pops up: pick your micro:bit and press **Connect** (like [connecting in MakeCode](../../connecting.md)). It plays straight away (**B** stops it).
    - **Send to micro:bit** doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
    - **Too quiet?** The micro:bit's speaker is small, and a classroom's noisy. Ask an assistant for a pair of wired headphones (or a speaker) on crocodile clips: pin 0 to the plug's tip, GND to the part nearest the cable (on headsets with a microphone, the next part along). How: [Techno:bit extras](../../techno_bit_extras.md).
+
 Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: [what's different from MakeCode](w5_whats_different.md).
 
 ### More: make your own music

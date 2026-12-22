@@ -100,6 +100,11 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 - **Show your family** at pickup: let them try to crack your safe, try the spot-the-phish messages on them, and **choose a family password** together. Read [Staying safe](staying_safe.md) with them: more scams to watch for, and where to get help.
 - **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. At home, the page tells you to start from [the starter](drivers/hackers.hex), for the drivers. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 
+### For families
+- **What we did:** Your child built a safe and a burglar alarm, fooled its sensors, sent secret codes, and learned to spot a phishing message. Please choose a **family password** together, and read [Staying safe](staying_safe.md): more scams to watch for, and where to get help.
+- **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
+- **Buying:** Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). The alarm's sensors: [section 5](BOM.md#5-sensors) of our shopping list.
+
 ---
 
 [← Week 5](week_5.md) · [All weeks](students.md)

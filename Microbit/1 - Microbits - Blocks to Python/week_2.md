@@ -61,7 +61,7 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
 - **Missed this class, or want to play at home?** [The finished projects](tutorials/w2_finished_projects.md): every project from this week, finished, to open in MakeCode. **Not in class:** you learn by building it, so if you're stuck, ask an assistant.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, take a photo of the **link**, or copy it onto paper. It opens in MakeCode at home, no account needed. Anyone with the link can see it, so don't put your full name, school or photo in it. More: [Keeping your projects](../saving.md).
-- Unclip everything and put the strip, crocodile clips, headphones and fruit back where an assistant says. Don't eat the fruit: lots of hands and clips have been on it!
+- Unclip everything and put the strip, crocodile clips, door sensors, headphones and fruit back where an assistant says. Don't eat the fruit: lots of hands and clips have been on it!
 
 ### For families
 - **What we did:** Your child sent radio messages between two micro:bits, made a fruit piano (fruit conducts a tiny, safe current from the micro:bit's own battery) and lit a colour light strip, all wired with crocodile clips.

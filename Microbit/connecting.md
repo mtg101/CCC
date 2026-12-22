@@ -1,5 +1,5 @@
 # Connecting your micro:bit and downloading your code
-How to get your code from MakeCode onto a real micro:bit. For every micro:bit course.
+How to get your code from MakeCode onto a real micro:bit, for every MakeCode week. (python.microbit.org's steps are in each Python week's Send it section.)
 
 You need **Chrome** or **Edge**, and a USB cable that carries data (not just a charging cable).
 

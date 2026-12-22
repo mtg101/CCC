@@ -180,16 +180,18 @@ class MakeCode {
     }
   }
 
-  // An extension, the way a student adds one: Extensions, search, pick it.
+  // An extension, the way a student adds one: Extensions, search, pick it. A name ("neopixel"), or
+  // { search, title } for one that isn't in MakeCode's list: its GitHub address, and the card to pick.
   async addExtension(name) {
     const p = this.page;
+    const { search: query, title: card } = typeof name === "string" ? { search: name, title: name } : name;
     await p.getByText("Extensions", { exact: true }).filter({ visible: true }).first().click({ force: true });
     const search = p.locator("input[placeholder*='Search']").filter({ visible: true }).last();
     await search.waitFor({ timeout: 60000 });
-    await search.fill(name);
+    await search.fill(query);
     await search.press("Enter");
     await sleep(4000);
-    const title = p.getByText(name, { exact: true }).filter({ visible: true }).first();
+    const title = p.getByText(card, { exact: true }).filter({ visible: true }).first();
     const box = await title.boundingBox();
     await p.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
     await sleep(6000);

@@ -22,7 +22,7 @@ They get harder as you go down.
 
 ### More to try
 Still going? Pick any of these: they're not in order.
-- **A dance to music:** `music.play(music.NYAN, wait=False)` starts a tune while the robot dances. Line the moves up with the beat.
+- **A dance to music:** `music.play(music.NYAN, pin=None, wait=False)` starts a tune while the robot dances. Line the moves up with the beat.
 - **Clap to go:** the micro:bit's microphone hears a clap: `microphone.current_event() == SoundEvent.LOUD`. Clap once to start your pet, twice to stop it. (Does it hear claps over its own motors?)
 - **Don't pick me up:** the accelerometer knows when it's lifted (`accelerometer.get_z()` changes). Make it squeal and flash red when someone picks it up.
 - **Slowest wins:** a race to a line on the floor where the **slowest** robot that still keeps moving wins. No crashing, no touching.

@@ -1,5 +1,5 @@
 # Testing on real micro:bits: micro:bits: Blocks to Python
-Back to the [course summary](README.md). **Sessions 1 and 2 are done before the course** (Week 2's strip and fruit, and Week 5: decided 21 December 2026, matching [PLAN](../../PLAN.md)): Week 2 was tried on 22 December 2026, all but the door sensors (not here yet), and Kuro hasn't used Week 5's editor on a real micro:bit yet. Sessions 3 and 4 stay optional: if the fruit won't work, students hold and touch the crocodile clips' metal instead, and students measure the treasure hunt's levels themselves. It's also a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026, all but the strip clips), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
+Back to the [course summary](README.md). **Sessions 1 and 2 are done before the course** (Week 2's strip and fruit, and Week 5: decided 21 December 2026, matching [PLAN](../../PLAN.md)): Week 2 was tried on 22 December 2026, door sensors and all, and Kuro hasn't used Week 5's editor on a real micro:bit yet. Session 3 and Session 4's walk round stay optional (students measure the treasure hunt's levels themselves), but agreeing which rooms are ours (Session 4) is needed. It's also a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026, all but the strip clips), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
 
 **Only the parts that really need testing** are here, matching [PLAN](../../PLAN.md): the fruit piano, the light strip and the door sensors in Blocks (Week 2), and what only a real micro:bit shows in Week 5 (sending, how loud the talking is, the strip in Python, tracker beats). Week 6 needs no testing (students work things out themselves, and if the hunt goes wrong, that's good learning too), but its checks are kept, as optional, for when something goes wrong. The small tutorials aren't: they're still being refined, they're short, and Class 5 of the Scratch course already tried the sensors, radio and downloading on real micro:bits with students. Code that only needs the editor (does it compile, flip to Blocks, give the answer the page says) is tested automatically instead: see [the end of this page](#checked-in-the-simulator-instead).
 
@@ -21,12 +21,12 @@ Four sessions, by what's on the table:
 - [x] **Sound and the strip together:** a tune while the strip's lit, on pin 1. Does the strip stay steady? (It's on pin 1 so the sound, which also goes out of pin 0, can't upset it.)
 
 ### Week 2's door sensors
-Bought 21 December 2026 (4 packs of 5, Hailege MC-38): try them when they arrive.
-- [ ] **One sensor, Steps 1 and 2** ([tutorial](tutorials/w2_door_alarm.md)): one wire to pin 2, the other to GND, either way round. Do the crocodile clips hold on the wires' bare ends, or do they slip off? Magnet close, side by side: a tick? Pulled away: a cross?
-- [ ] **How close?** Slide the magnet slowly towards the sensor: about how many centimetres apart does the tick come? Does it work if they're lined up end to end, or only side by side? (The tutorial says side by side.)
-- [ ] **Every time?** Open and shut it 10 times: one tick and one cross each time, or does it flicker between them?
-- [ ] **Every sensor, like the LEDs:** clip each of the 20 on in turn with the same program: tick with the magnet, cross without. Put any that don't in a bag marked "broken", and note how many are left (Week 2 needs 14: one each).
-- [ ] **The door alarm** ([Step 3](tutorials/w2_door_alarm.md#step-3-the-alarm)), with both micro:bits: the magnet taped to a box's lid, the sensor beside it. Open the lid: does the other micro:bit play the siren?
+Bought 21 December 2026 (4 packs of 5, Hailege MC-38): tested 22 December 2026.
+- [x] **One sensor, Steps 1 and 2** ([tutorial](tutorials/w2_door_alarm.md)): one wire to pin 2, the other to GND, either way round. Do the crocodile clips hold on the wires' bare ends, or do they slip off? Magnet close, side by side: a tick? Pulled away: a cross?
+- [x] **How close?** Slide the magnet slowly towards the sensor: about how many centimetres apart does the tick come? Does it work if they're lined up end to end, or only side by side? (The tutorial says side by side.)
+- [x] **Every time?** Open and shut it 10 times: one tick and one cross each time, or does it flicker between them?
+- [x] **Every sensor, like the LEDs:** clip each of the 20 on in turn with the same program: tick with the magnet, cross without. Put any that don't in a bag marked "broken", and note how many are left (Week 2 needs 14: one each).
+- [x] **The door alarm** ([Step 3](tutorials/w2_door_alarm.md#step-3-the-alarm)), with both micro:bits: the magnet taped to a box's lid, the sensor beside it. Open the lid: does the other micro:bit play the siren?
 
 ### Week 2's light strip, in Blocks
 Tried in Blocks on 22 December 2026: it works. One lesson, now on every page that uses the strip blocks: **set strip** must be the first block in **on start**, or the other strip blocks show errors (and a real micro:bit shows 989).
@@ -35,8 +35,8 @@ Tried in Blocks on 22 December 2026: it works. One lesson, now on every page tha
 - [x] **The [light strip guide](christmas_lights.md)'s Blocks** (done 22 December 2026): Wiring it up, then Step 1 (the whole strip red), Step 2 (a rainbow), Step 3 (twinkle, candy cane, fill up) and Step 4 (switch patterns with the buttons). Do they all work as the guide says, at brightness 40?
 
 ### Radio and the strip, with both micro:bits
-- [x] **A remote control** ([Week 2's Today](week_2.md#today), step 3): A on one micro:bit sends 1, the other's strip goes red.
-- [x] **Lights that hear a message** ([Week 2's Today](week_2.md#today), step 3): the strip flashes when a message arrives.
+- [x] **A remote control** ([Week 2's Today](week_2.md#today), step 4): A on one micro:bit sends 1, the other's strip goes red.
+- [x] **Lights that hear a message** ([Week 2's Today](week_2.md#today), step 4): the strip flashes when a message arrives.
 - [x] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
 
 ## Session 2: at home: Week 5 on a real micro:bit

@@ -60,7 +60,7 @@ There are only 25 ways to shift, so Eve lets the micro:bit try them all. Put thi
 
 Leave the cable in, click **Show serial**, and look down the list for real words. Found it? 26 minus that number was Alice's key. **Brute force**, like cracking the safe at the start of today!
 
-**A cleverer way: count the letters.** In English, **E** is the most common letter. So in a long scrambled message, the most common letter is probably E, moved along. If it's **H**, the key's 3. Codebreakers have cracked codes like this for over a thousand years. (In short messages it doesn't always work: [Challenge 5](w6_challenges.md#challenges).)
+**A cleverer way: count the letters.** In English, **E** is the most common letter. So in a long scrambled message, the most common letter is probably E, moved along. If it's **H**, the key's 3. Codebreakers have cracked codes like this for over a thousand years. (In short messages it doesn't always work: [Challenge 6](w6_challenges.md#challenges).)
 
 ---
 

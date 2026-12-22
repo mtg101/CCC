@@ -7,7 +7,7 @@ The micro:bit tells a story out loud, and at every turn you choose: **A** or **B
 By the end it's about 50 lines, with places to go, gold to find and a dragon. Test each step in the simulator before the next: press **▶**, then the buttons under the micro:bit.
 
 ### Step 1: tell it
-A new program: delete what's there, and type:
+A new program: start a **New project** in https://python.microbit.org/ (on its **Home** page: **New project**, then **Create**), delete what's there, and type:
 
 ```python
 from microbit import *

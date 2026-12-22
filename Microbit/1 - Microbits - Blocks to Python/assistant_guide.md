@@ -191,7 +191,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
 - **The breadboard and the robot:** [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), the club's next micro:bit course: real circuits, two weeks coding a robot like this one, and how hacking works.
 - **Robot trick 1, it follows a road:** the Road micro:bit in, switch on, press **A**: it drives round the tape by itself. Say: "Underneath it has two eyes that only know black or not black. If the left one sees black, turn left; the right one, turn right. That's an `if` in a loop, like the code you wrote." **B** stops it.
 - **Robot trick 2, it acts like a pet:** switch off, swap in the Pet micro:bit, switch on, press **A**, and hold your hand out in front of it: it creeps up, stops just short, backs off if your hand comes closer, and follows if it goes away. Say: "The two eyes on the front are a speaker and a microphone: it squeaks too high for us to hear and times the echo, like a bat." **B** stops it.
-- **Then:** say they code robots like this in Python Hackers, Weeks 3 and 4 (two pairs to a robot), and ask who'd want to come (a show of hands helps us plan).
+- **Then:** say they code robots like this in Python Hackers, Weeks 3 and 4 (and hijack one by radio in Week 5), and ask who'd want to come (a show of hands helps us plan). Asked where to get one? The [students page](students.md#want-to-keep-going-at-home) says which robot, and that it works in MakeCode blocks too, not only Python.
 ## The Week 6 detector, finished
 For an assistant to check against, or for a pair who got lost putting the pieces together:
 

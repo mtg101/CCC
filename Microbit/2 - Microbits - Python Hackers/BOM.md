@@ -31,7 +31,7 @@ A class of **12** (the most safeguarding allows) **in pairs**: 7 kits: 6 on the 
 **Bought once, used every run:** the boards, parts, robots, batteries and chargers all go back in the boxes for the next class, so the cost per student falls each time the course runs. Only small things get topped up: a few LEDs and resistors, and paper and tape for the maps.
 
 ## Click to buy
-For pairs (7 kits) and 4 robots (a robot per two pairs, plus a spare; for a robot per pair, see the end of this list), checked 14 and 21 December 2026 (prices marked ~ in the [shopping list](#the-shopping-list) still to confirm). One order per shop. Each item says where it's used, so you can check it against the lessons. Postage: Kitronik's is free over £50 before VAT, and Rapid's over £30 before VAT. The pens and masking tape are cheap: buy them in one local shop if it's easier than two deliveries. The details and reasons for each are [in the shopping list](#the-shopping-list); one of each to try first: [the test kit](#the-test-kit-one-of-each-first).
+For pairs (7 kits) and 4 robots (a robot per two pairs, plus a spare; for a robot per pair, see the end of this list), checked 14, 21 and 22 December 2026 (prices marked ~ in the [shopping list](#the-shopping-list) still to confirm). One order per shop. Each item says where it's used, so you can check it against the lessons. Postage: Kitronik's is free over £50 before VAT, and Rapid's over £30 before VAT. The pens and masking tape are cheap: buy them in one local shop if it's easier than two deliveries. The details and reasons for each are [in the shopping list](#the-shopping-list); one of each to try first: [the test kit](#the-test-kit-one-of-each-first).
 
 **[Kitronik](https://kitronik.co.uk/): £129.56 for breadboards, lights, resistors and buttons** (postage free)
 - [ ] **Breadboards** (the micro:bit plugs into one end): 7 × [Kitronik 5609 prototyping system](https://kitronik.co.uk/products/5609-prototyping-system-for-the-bbc-microbit). Used in: every week, from [Week 1](week_1.md)
@@ -95,7 +95,7 @@ One box per pair, all push-in (**no soldering, ever**: Kuro can't solder, and st
 - A PIR motion sensor (the door sensor and its 2 crocodile leads come from Blocks to Python's kit: not bought)
 - 1 infrared receiver, 1 infrared LED, and a USB light strip with its infrared remote
 
-Plus, from the cupboard: two micro:bit V2s and their USB cables (see [Already ours](#already-ours-not-bought)). The robots aren't in the boxes: there are 3 for the class.
+Plus, from the cupboard: two micro:bit V2s and their USB cables (see [Already ours](#already-ours-not-bought)). The robots aren't in the boxes: there are 4 for the club (or 7: still to decide).
 
 ## The shopping list
 ### 1. The board and wires
@@ -111,7 +111,7 @@ Plus, from the cupboard: two micro:bit V2s and their USB cables (see [Already ou
 |---|---|---|---|---|
 | 5 mm diffused LEDs, Kitronik [red 3504](https://kitronik.co.uk/products/3504-red-5mm-diffused-led-275mcd), [yellow 3506](https://kitronik.co.uk/products/3506-yellow-5mm-diffused-led-125mcd), [green 3505](https://kitronik.co.uk/products/3505-green-5mm-diffused-led-35mcd) | 2 of each | 50 of each = **£10.50** | 7p each for 10+, 6p for 100+ | They go missing and get bent: buy plenty. **The green is much dimmer** (35 mCd, against 275 red and 125 yellow): try one before ordering lots. |
 | [Kitronik 35125 RGB LED](https://kitronik.co.uk/products/35125-rgb-5mm-diffused-led-60deg-1000mcd-cmn-cathode), 5 mm, diffused, **common cathode** | 1 | 10 = **~£5** | **~**50p each (not checked) | [Week 1's colour knob](tutorials/w1_knob.md). Must be **common cathode** (the longest leg is −) and **diffused**, so the colours blend. Uses three 220 Ω resistors. |
-| [**Kitronik 220 Ω resistors, pack of 100**](https://kitronik.co.uk/products/resistor-pack-of-100) (red, red, brown) | 6 | 1 pack = **£1.56** | £1.56 a pack of 100 (£1.30 + VAT; pick 220R on the page) | Carbon film, 0.25 W. One for every LED, to stop too much electricity going through it: 100 is enough for 14 boxes (84) with spares. The only resistors the course needs: the buttons and door sensor use the micro:bit's own pull-ups, and the knob is a potentiometer. Instead of the Kitronik 2302 kit (31 values, £22.80), checked 14 December 2026. |
+| [**Kitronik 220 Ω resistors, pack of 100**](https://kitronik.co.uk/products/resistor-pack-of-100) (red, red, brown) | 6 | 1 pack = **£1.56** | £1.56 a pack of 100 (£1.30 + VAT; pick 220R on the page) | Carbon film, 0.25 W. One for every LED, to stop too much electricity going through it: 100 is enough for the 7 boxes (42) with plenty of spares. The only resistors the course needs: the buttons and door sensor use the micro:bit's own pull-ups, and the knob is a potentiometer. Instead of the Kitronik 2302 kit (31 values, £22.80), checked 14 December 2026. |
 | **Subtotal** | | **about £17** | | |
 
 ### 3. Buttons and a knob
@@ -191,7 +191,7 @@ On the [kit list](KIT.md), not here (counts in [CUPBOARD.md](../../CUPBOARD.md))
 - **Pricier robots** (with cameras or grippers) were ruled out on 21 December 2026.
 - **A joystick:** the four-button controller is built from parts we already have, and teaches more.
 - **A keypad:** a bare membrane keypad needs 7 pins. Codes are typed on buttons instead.
-- **Humidity and soil sensors:** fun, but they don't fit the course's security theme, and the alarm's three senses are plenty for one week.
+- **Humidity and soil sensors:** fun, but they don't fit the course's security theme, and the alarm's two sensors (the PIR and the door sensor) are plenty for one week.
 - **A camera at the door:** real security systems photograph people as they swipe in, but we never take or keep photos of students.
 - **4tronix Bit:170** (about £6.30, a cheaper breakout): its headers need soldering, and the micro:bit stands up rather than lying flat.
 - **Kitronik's :VIEW Graphics128** ([a plug-in screen](https://kitronik.co.uk/products/56115-kitronik-view-graphics128-oled-display-128x64-for-bbc-micro-bit), £13.80 each for 10+, about £195 for 14): no wiring, so not a breadboard project, and much dearer.

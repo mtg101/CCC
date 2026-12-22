@@ -87,7 +87,7 @@ Press **A**, and hold your hand out in front of it. It comes up to your hand and
 
 - `elif` means "else, if": the `if`s are checked in order, and only the first one that's true happens. So **too close** has to come first: if `STOP` were checked first, 5 cm would count as "just right".
 - **Tune it:** change `NEAR` and `STOP` until it feels like a pet. Write down what you tried.
-- **Make it yours:** a happy beep when it reaches you (`import music`, then `music.pitch(880, 100, wait=False)`), a different face, a different colour for each mood.
+- **Make it yours:** a happy beep when it reaches you (`import music`, then `music.pitch(880, 100, pin=None, wait=False)`: `pin=None` keeps the sound off pin 0, the robot's light sensor), a different face, a different colour for each mood.
 
 ---
 

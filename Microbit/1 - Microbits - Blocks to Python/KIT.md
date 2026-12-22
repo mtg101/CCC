@@ -1,7 +1,7 @@
 # Kit list: micro:bits: Blocks to Python
 Back to the [course summary](README.md). What to buy: [BOM.md](BOM.md). What we bought, December 2026: [PURCHASES.md](PURCHASES.md).
 
-Weeks 2 and 5 use the light strips and crocodile clips (bought December 2026: see [PURCHASES.md](PURCHASES.md)).
+Weeks 2 and 5 use the light strips and crocodile clips, and Week 2 the door sensors (bought December 2026: see [PURCHASES.md](PURCHASES.md)).
 
 **Reusable with the club's Raspberry Pi Picos:** the crocodile clips and light strips work with a Pico too.
 
@@ -47,7 +47,7 @@ Used in: [Week 2](week_2.md): [the fruit piano](tutorials/w2_fruit_piano.md), th
 ## Week 5: Real Python (one strip between two)
 Used in: [Week 5: the light strip in Python](tutorials/w5_light_strip.md), and [four sounds at once](tutorials/w5_techno.md) (the optional headphones and speaker).
 
-The same strips and crocodile leads as Week 2, shared between neighbours: 4 crocodile leads per strip (3 for the strip, 1 spare). No fruit. Optional, for the Techno:bit tracker: Week 2's speaker and wired headphones (**Ours**), with 2 crocodile leads each, and wipes.
+The same strips and crocodile leads as Week 2, shared between neighbours: 4 crocodile leads per strip (3 for the strip, 1 spare). No fruit. The door sensors stay in the box, for anyone trying [challenge 7](tutorials/w5_challenges.md) (a talking door alarm). Optional, for the Techno:bit tracker: Week 2's speaker and wired headphones (**Ours**), with 2 crocodile leads each, and wipes.
 
 ## Week 6: Radio Treasure Hunt (per pair)
 Used in: [Week 6](week_6.md): [the beacon](tutorials/w6_beacon.md) and [the detector](tutorials/w6_detector.md).
@@ -57,7 +57,7 @@ Two micro:bits per pair (one beacon, one detector), **both with battery packs**,
 ### Assistant prep
 - Plug a 3-pin JST lead onto each strip's **input** plug (the arrows on the strip point away from it). Kuro strips the last 1 cm of each lead's three wires beforehand. On ours, across the plug: **white** GND, **green** data in the middle, **red** power. **Don't cut the strips:** they stay whole until we decide whether to cut them, once the strip clips arrive (see [PLAN](../../PLAN.md)).
 - Kuro's **wire stripper** (**Ours**; another club: [VCELINK automatic wire stripper](https://www.amazon.co.uk/dp/B0DYRT82GN), £8.99, Amazon, December 2026) strips the leads' wires (22 AWG).
-- Bag each pair's set: a strip and 7 crocodile leads.
+- Bag each pair's set: a strip, 8 crocodile leads, and 2 door sensors with their magnets.
 - Set up one strip running a rainbow, to show at the start of Week 2.
 
 ## Where to buy

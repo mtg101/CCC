@@ -26,7 +26,7 @@ A TV remote talks to the TV with flashes of **infrared** light: a colour too red
 
    ![Step 2 of 3: the infrared receiver standing in f12 to f14 (OUT, GND, VCC): pin 8 to j12, j13 to the minus line, and the plus line to j14. The power and screen wires are faded: they're already in.](diagrams/ir_oled_step2.png)
 
-4. **Code:** open [the starter](drivers/hackers.hex) (**Home**, **Import**, pick `hackers.hex`: [like Week 2](week_2.md#start-here-say-hello)). This week's driver is `ir`: it times the remote's flashes in millionths of a second (like your distance driver times an echo, and the robot's), and turns them into a code. Then:
+4. **Code:** open [the starter](drivers/hackers.hex) (**Home**, **Import**, pick `hackers.hex`: [like Week 2](week_2.md#start-here-say-hello)). This week's driver is `ir`: it times the remote's flashes in millionths of a second (like the robot's distance sensor times an echo, in Week 3), and turns them into a code. Then:
 
 ```python
 from microbit import *
@@ -90,6 +90,11 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 - Robot switched off, your micro:bit out of it, and both back where an assistant says. Unplug the USB cables, then put every part back in the kit box (the light strip and its remote too!), so it's all there next week.
 - **Show your family** at pickup: tell them how a remote really works, what a replay attack is, and how car keys stop one.
 - **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. At home, the page tells you to start from [the starter](drivers/hackers.hex), for the drivers. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
+
+### For families
+- **What we did:** Your child learned how remote controls work by reading, recording and replaying one (a replay attack), then hijacked a robot by radio and stopped the hijackers with a rolling code, the way car keys do. Always with permission: only our own kit.
+- **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
+- **Buying:** Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). The infrared parts: [section 6](BOM.md#6-infrared) of our shopping list.
 
 ---
 

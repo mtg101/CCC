@@ -105,7 +105,7 @@ def on_line():
 def distance():
     # How far the thing in front is, in cm, or 0 if nothing came back
     # (nothing in front, or something soft that soaks up the sound).
-    # Just like your own distance driver from Week 2, on different pins: it sends a
+    # It sends a
     # "ping!" too high to hear, and times the echo. Sound takes about 58 microseconds
     # to go 1 cm and back. Closer than about 4 cm, it can't tell.
     pin14.write_digital(0)

@@ -4,7 +4,7 @@ The Python editor: https://python.microbit.org/
 
 ![A phishing message on a phone, with its signs pointed out: too good to be true (you've won 10,000 free gems), hurry (in the next 10 minutes), it asks you to log in, and b1ockworld has a number 1, not an L.](../ideas/phishing.png)
 
-The Start here step showed it: a message can say it's from anyone. Crooks do it with emails, texts and game chats, pretending to be a bank, a delivery company or someone you know, to trick you into clicking a link, giving away a password, or sending money. That's called **phishing** (like fishing: they're hoping you'll bite).
+Week 5's hijack showed it: the robot couldn't tell who sent a message. Messages to people are the same: one can say it's from anyone. Crooks do it with emails, texts and game chats, pretending to be a bank, a delivery company or someone you know, to trick you into clicking a link, giving away a password, or sending money. That's called **phishing** (like fishing: they're hoping you'll bite).
 
 Which of these are phishing, and how can you tell? (The companies are made up.)
 1. **ParcelZoom:** "We couldn't deliver your parcel. Pay £1.45 within 24 hours to rebook: parcelzoom-redeliver.biz"

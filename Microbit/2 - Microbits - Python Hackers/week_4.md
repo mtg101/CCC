@@ -65,6 +65,11 @@ Your robot drives your road by itself, stops when something's in the way and goe
 - **Show your family** at pickup: tell them how a robot follows a line with just two eyes that only know black and white.
 - **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. At home, the page tells you to start from [the starter](drivers/hackers.hex), for the drivers. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 
+### For families
+- **What we did:** Your child coded a robot to follow a road made of black tape, then a self-driving car that stops for things in its way, tested with a test table, the way real engineers check their work.
+- **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
+- **Buying:** Not needed, but the robot we use, the [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F), about £28 (December 2026), plus 3 AAA batteries and a micro:bit. It can be coded in MakeCode blocks too: [our robot guide](robot/keyestudio_robot.md).
+
 ---
 
 [← Week 3](week_3.md) · [All weeks](students.md) · [Week 5 →](week_5.md)

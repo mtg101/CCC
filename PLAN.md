@@ -8,20 +8,19 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 | Course | Next step |
 |---|---|
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Weeks 2 and 5, then Kuro's final review of each week, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Week 5, then Kuro's final review of each week, by 31 December |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and the robots (about £441 with 4 robots, or about £550 with 7, a robot per pair, the test kit included) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
 ## micro:bit 1: Blocks to Python
-[Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). Weeks 1, 3, 4 and 6 need no more testing: every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
-- [ ] **Week 2 on a real micro:bit:** only the door sensors are left (the rest of Week 2 was tested on 22 December 2026): try every one when they arrive, like the LEDs: [device tests, session 1](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-1-at-home-with-the-kit-week-2s-strip-clips-and-fruit).
+[Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). Weeks 1, 2, 3, 4 and 6 need no more testing (Week 2 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
 - [ ] **Week 5:** first learn the basics as a student would (Week 3's dice flipped to Python, then Week 5's Start here and the [editor](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_editor.md), [what's different](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_whats_different.md) and [when it goes wrong](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_when_it_goes_wrong.md) pages), then [device tests, session 2](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-2-at-home-week-5-on-a-real-microbit).
 - [ ] **The robot, for Week 6:**
   - **What it is:** a 2-minute "what's next" show at the end of the class, after the treasure hunt. You don't teach robots.
   - **The two demos**, each on its own micro:bit:
     - [line_follower.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py): drives round a loop of black tape by itself;
     - [stop_before_hand.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py): stops before your hand, like a pet.
-  - **22 December 2026, when it arrives:** build it, check it, tune the two demos ([day one list](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#day-one-when-it-arrives)).
+  - **Arrived and built 22 December 2026** (Keyestudio's [documentation](https://docs.keyestudio.com/projects/KS4036/en/latest/) has the assembly pictures), and the remote control works in MakeCode. Still to do: check it with `check_robot.py`, tune the two demos, and try the remote in Python ([day one list](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#day-one-when-it-arrives)).
   - **Then:** put each demo on its own labelled micro:bit.
   - **On the day:** bring the robot, both micro:bits and a loop of tape on paper; set up in a corner before class.
   - **In class:** [what to do and say](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo).
@@ -33,7 +32,7 @@ Later:
 
 ## micro:bit 2: Python Hackers
 [Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £441 in pairs with 4 robots, or about £550 with 7, a robot per pair, the test kit included).
-Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Week 5), Keyestudio robots for the club (4, two pairs to each plus a spare, or 7, one per pair plus a spare: still to decide), Kuro's own for demos and as the spare. Out: the card reader, the lock-picking demo and the vault week.
+Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Week 5), Keyestudio robots for the club (4, two pairs to each plus a spare, or 7, one per pair plus a spare: still to decide), Kuro's own for demos and testing. Out: the card reader, the lock-picking demo and the vault week.
 - [ ] **Kuro reviews the course**, every week, as a student and as an assistant.
 - [ ] **Buy the [test kit](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#the-test-kit-one-of-each-first)** (one of each exact part, about £57: one of the 7 kits, bought first; the robot weeks are tried on Kuro's robot), then work through [device tests](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/device_tests.md): the drivers on real parts, every week's circuit, and the photos for the handouts. Fix the pages to match what really works.
 - [ ] **Decide how many robots:** a robot per two pairs (4 with a spare, about £441 in all) or a robot per pair (7 with a spare, about £550 in all). Both are costed in the [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md#at-a-glance-what-it-costs).

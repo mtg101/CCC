@@ -1,14 +1,16 @@
 # Kuro's Keyestudio robot, from the box to demos
-A beginner's guide to the robot Kuro bought to learn on (21 December 2026): the **Keyestudio Smart Robot Car (KS4036F)**. What's in the box, building it, what it can do, and the demos. Written from Keyestudio's own [online guide](https://docs.keyestudio.com/projects/KS4036/en/latest/index.html), before the robot arrived: correct it once we've tried it. Back to [Python Hackers](../README.md), whose Weeks 3 to 5 use it · What to do first: [day one](#day-one-when-it-arrives).
+A beginner's guide to the robot Kuro bought to learn on (21 December 2026): the **Keyestudio Smart Robot Car (KS4036F)**. What's in the box, building it, what it can do, and the demos. Written from Keyestudio's own [online guide](https://docs.keyestudio.com/projects/KS4036/en/latest/index.html) before the robot arrived, and corrected as we try it: built 22 December 2026, and [the remote control](#the-remote-control-drive-it-with-the-remotes-arrows) works in MakeCode; the Python demos are still to try. Back to [Python Hackers](../README.md), whose Weeks 3 to 5 use it · What to do first: [day one](#day-one-when-it-arrives).
+
+**Keyestudio's documentation: [https://docs.keyestudio.com/projects/KS4036/en/latest/](https://docs.keyestudio.com/projects/KS4036/en/latest/)**. Needed to build it (its [assembly pages](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/3.Assemble%20the%20Robot%20Car.html), a picture for each step), and the place for the parts, Keyestudio's tutorials and downloads.
 
 ## Day one: when it arrives
-Due 22 December 2026. The demos are [below](#the-demos).
+Arrived and built 22 December 2026. The demos are [below](#the-demos).
 - [ ] **Have ready:** 3 AAA batteries (plus spares); a club micro:bit and its USB lead; a second micro:bit with a battery pack (the radio remote); black PVC tape and lining paper (or any big white paper); a box to stand the robot on; a phone torch.
-- [ ] **Build it** (about 30 minutes): [Build it](#build-it-about-half-an-hour), below. The micro:bit's screen faces forward; battery wires in **VCC**.
+- [x] **Build it** (about 30 minutes): [Build it](#build-it-about-half-an-hour), below, with Keyestudio's [assembly pages](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/3.Assemble%20the%20Robot%20Car.html) open for the pictures. The micro:bit's screen faces forward; battery wires in **VCC**.
 - [ ] **Check it** (10 minutes): robot on the box, wheels in the air, **switch off while sending**. Put [check_robot.py](check_robot.py) on it with `robot.py` ([how](#putting-a-demo-on-the-robot)) and press A through its steps: the left wheel forwards, the right wheel forwards, both backwards, each headlight red, green, blue, then the line sensors over tape and the distance to your hand. The wrong wheel, way or colour: tell Claude, and the driver gets fixed before going on.
 - [ ] **Blocks to Python's Week 6 demos first** (an hour or so), on the floor: [line_follower.py](line_follower.py) on a loop of tape (change `SPEED` and `TURN` until it keeps to the line), then [stop_before_hand.py](stop_before_hand.py) (change `STOP` and `NEAR` until it stops at your hand and backs off).
 - [ ] **Tell Claude what you changed** (each number you tuned, and anything that didn't work), so the files in the repo match the robot.
-- **Some other day:** Keyestudio's own [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html), the infrared remote in Python (Python Hackers' `ir.py` on pin 16).
+- **Some other day:** Keyestudio's own [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html), and [the remote control](#the-remote-control-drive-it-with-the-remotes-arrows) in Python on the real robot (so far it's only been tried in the simulator).
 
 ## What you need
 - **In the box:** the robot's base board (with the motors), an acrylic top plate, an ultrasonic sensor, 2 wheels, a ball wheel (it goes at the back), a holder for 3 AAA batteries, screws and nuts, **two screwdrivers**, and an **infrared remote control**.
@@ -21,7 +23,7 @@ Keyestudio's [assembly page](https://docs.keyestudio.com/projects/KS4036/en/late
 2. **Push the wheels** onto the motor shafts.
 3. **The battery holder and top plate:** plug the battery holder's wires into the base's **VCC** socket first, then screw the plate on its pillars.
 4. **The ball wheel** underneath.
-5. **The ultrasonic sensor** (the two "eyes") at the front, then **slot the micro:bit in, its screen facing forward**, pushed fully home (its connector covers the edge of the micro:bit's round hole).
+5. **The ultrasonic sensor** (the two "eyes") at the front, then **slot the micro:bit in, its screen facing forward**, pushed fully home (its connector covers the edge of the micro:bit's round hole). **That slot is also its power:** the robot's batteries feed the micro:bit through the slot's **3V** and **GND** contacts when the robot's switched on, so it needs no battery pack or USB lead of its own (the USB lead is only for sending code).
 6. **3 AAA batteries** in, the right way round.
 
 ## What it has
@@ -32,11 +34,11 @@ Keyestudio's [assembly page](https://docs.keyestudio.com/projects/KS4036/en/late
 | **Ultrasonic sensor** | How far away the thing in front is | About 4 cm to 3 m, in a narrow beam straight ahead |
 | **2 light sensors** | Which side is brighter? | For following a torch |
 | **2 coloured headlights** | Any colour, each side on its own | Indicators, a lights show, showing what it's "thinking" |
-| **Infrared receiver** + the remote | Drive it with the remote's buttons | MakeCode only: Keyestudio's Python doesn't do the remote |
+| **Infrared receiver** + the remote | Drive it with the remote's buttons | MakeCode: the Mini Car extension brings an **IrRemote** drawer with it (**connect IR receiver at P16** first, then the **IR button** blocks). Python: not Keyestudio's, but Python Hackers' `ir.py` does (with `ir.RECEIVER = pin16`) |
 | **Building-block holes** | Fix LEGO-style parts on | A face, a flag, a bulldozer blade |
 | **The micro:bit itself** | Screen, buttons, speaker, microphone, accelerometer, compass, radio, Bluetooth | All still work on the robot |
 
-There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 3 for [Python Hackers](../week_3.md), no cameras).
+There are no servo ports and no socket for a camera, and the course doesn't need them: it's built around what this robot has (decided 21 December 2026: the club buys 4 (or 7: still to decide, see the [BOM](../BOM.md#the-shopping-list)) for [Python Hackers](../week_3.md), no cameras).
 
 ## Golden rules
 - **Power switch OFF while you download.** Otherwise a program that drives sets off as soon as it lands, and the robot leaves the table with its USB lead still in.
@@ -47,10 +49,77 @@ There are no servo ports and no socket for a camera, and the course doesn't need
 
 ## Your first 10 minutes (MakeCode)
 1. In [MakeCode](https://makecode.microbit.org/), start a **New Project**.
-2. **Add the robot's blocks:** click **Extensions** (in the blocks list, or the cog), paste `https://github.com/keyestudio2019/MiniCar` into the search box and press Enter, then click it. A new group of robot blocks appears in the list. (Keyestudio's example programs come with it already added: you can also drag one of their `.hex` files onto MakeCode.)
+2. **Add the robot's blocks:** click **Extensions** (in the blocks list, or the cog), paste `https://github.com/keyestudio2019/MiniCar` into the search box (the whole address: it isn't in MakeCode's own list, so searching for its name finds nothing) and press Enter, then click **Mini Car** (MakeCode says it's a "user-provided extension, not endorsed by Microsoft": that's normal for a maker's own blocks). A new group of robot blocks appears in the list. (Keyestudio's example programs come with it already added: you can also drag one of their `.hex` files onto MakeCode.)
 3. **Make it do one thing:** in **on start**: headlights green, both motors forward at a gentle speed, **pause** 1 second, stop, headlights off.
 4. **Download it** ([connecting.md](../../connecting.md) has the steps), with the robot's switch off.
 5. Unplug the USB lead, put the robot on the floor, **switch on.** It drives for a second and stops. You've made a robot move.
+
+## The remote control: drive it with the remote's arrows
+Tried on Kuro's robot, 22 December 2026. First pull the plastic tab out of the remote's battery compartment. The remote talks to the **infrared receiver** in the robot's base, on **pin 16**: flashes of invisible light, a different pattern for each button. The arrows drive it, **OK** stops it, and a happy face shows as soon as it's switched on, so you know the program's running.
+
+**In MakeCode (blocks):** add the **Mini Car** extension (step 2 of [your first 10 minutes](#your-first-10-minutes-makecode)): it brings a second one with it, **IrRemote**, with the remote's blocks. Then:
+- **on start:** **connect IR receiver at**, changed from **P0** to **P16**; then **show icon** (in **Basic**), a happy face.
+- **forever:** **set** `button` **to** the round **IR button** block (the one with no dropdown: the code of the button being pressed, or 0), then an **if** with an **else if** for each button. In the **motor** block, **A** is the left wheel and **B** the right:
+  - `button` **=** **IR button ▲**: motor A **Forward** speed 100, motor B **Forward** speed 100;
+  - **▼**: both **Backward**;
+  - **◀** (spin left): A **Backward**, B **Forward**;
+  - **▶** (spin right): A **Forward**, B **Backward**;
+  - **OK**: both at speed **0** (stop). It keeps doing the last thing until you press another button.
+
+The same in MakeCode's **Python** view (with the extension added):
+
+```python
+irRemote.connect_infrared(DigitalPin.P16)
+basic.show_icon(IconNames.HAPPY)
+SPEED = 100  # 0 to 255
+
+def wheels(left, right, speed):
+    MiniCar.motor(Motorlist.M1, left, speed)   # A: the left wheel
+    MiniCar.motor(Motorlist.M2, right, speed)  # B: the right wheel
+
+def on_forever():
+    button = irRemote.return_ir_button()
+    if button == irRemote.ir_button(IrButton.UP):
+        wheels(Direction1.FORWARD, Direction1.FORWARD, SPEED)
+    elif button == irRemote.ir_button(IrButton.DOWN):
+        wheels(Direction1.BACKWARD, Direction1.BACKWARD, SPEED)
+    elif button == irRemote.ir_button(IrButton.LEFT):
+        wheels(Direction1.BACKWARD, Direction1.FORWARD, SPEED)
+    elif button == irRemote.ir_button(IrButton.RIGHT):
+        wheels(Direction1.FORWARD, Direction1.BACKWARD, SPEED)
+    elif button == irRemote.ir_button(IrButton.OK):
+        wheels(Direction1.FORWARD, Direction1.FORWARD, 0)
+basic.forever(on_forever)
+```
+
+**In MicroPython** (python.microbit.org, with Python Hackers' drivers): click **Import** on the Home page and pick the [starter](../drivers/hackers.hex) (it has `ir` and `robot`), then type this. The `ir` driver listens on pin 8 (the breadboard's), so it's told to use pin 16. The numbers are the remote's buttons, the same ones the IrRemote blocks use:
+
+```python
+from microbit import *
+import ir
+import robot
+
+ir.RECEIVER = pin16   # the robot's receiver is on pin 16 (the breadboard's is on pin 8)
+SPEED = 40            # -100 to 100
+display.show(Image.HAPPY)
+
+while True:
+    code = ir.receive()
+    if code:
+        button = ir.button(code)
+        if button == 70:      # the up arrow
+            robot.drive(SPEED, SPEED)
+        elif button == 21:    # down
+            robot.drive(-SPEED, -SPEED)
+        elif button == 68:    # left: spin on the spot
+            robot.drive(-SPEED, SPEED)
+        elif button == 67:    # right
+            robot.drive(SPEED, -SPEED)
+        elif button == 64:    # OK: stop
+            robot.drive(0, 0)
+```
+
+Send either one with the robot **switched off**, try it on the box first (wheels in the air: ▲ turns both wheels forwards, ◀ the left one back), then on the floor. Some other button? Put `display.scroll(button)` after `button = ir.button(code)` to see its number.
 
 ## What you can do with it (easy first)
 Each one is a project in Keyestudio's [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html) (the numbers are theirs), or an idea of ours.
@@ -91,14 +160,14 @@ from keyes_MiniCar import *
 minicar = MiniCar()
 ```
 
-Then `robot.Motor_L(1, 100)` drives the left wheel forward (1 is forward, 0 back), and there are blocks-like commands for the lights and the distance. Keyestudio uses the **Mu** editor; we use python.microbit.org, where our courses end. Their Python doesn't do the infrared remote (Python Hackers' `ir.py` might: one to try).
+Then `minicar.Motor_L(1, 100)` drives the left wheel forward (1 is forward, 0 back), and there are blocks-like commands for the lights and the distance. Keyestudio uses the **Mu** editor; we use python.microbit.org, where our courses end. Their Python doesn't do the infrared remote: ours does ([the remote control](#the-remote-control-drive-it-with-the-remotes-arrows), with `ir.py`).
 
 ## When it goes wrong
 - **Doesn't move:** is the switch on? Batteries in the right way? Battery wires in the **VCC** socket? micro:bit pushed fully home, screen forwards?
-- **Moves, but not your program:** did the download finish (the micro:bit's light stops flashing)? Is the Mini Robot extension in the project?
+- **Moves, but not your program:** did the download finish (the micro:bit's light stops flashing)? Is the **Mini Car** extension in the project?
 - **Loses the line:** slower; out of the sunlight; a thicker, matte line; then the sensors' adjusting screws.
 - **Distance jumps about:** it sees in a narrow beam straight ahead, and nothing closer than about 4 cm; soft things (cushions, jumpers) soak up the sound.
-- **Remote does nothing:** point it at the robot's receiver; check the program has the remote blocks (and it's MakeCode, not Python).
+- **Remote does nothing:** pull the plastic tab out of its battery first; point it at the robot's receiver (it's in the base, on pin 16); in MakeCode, check **connect IR receiver at** says **P16** (it starts on P0); in Python, check `ir.RECEIVER = pin16` is after `import ir`.
 
 ## Sources
 - Keyestudio's online guide to the KS4036F: [contents](https://docs.keyestudio.com/projects/KS4036/en/latest/index.html), [downloads](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/2.Download%20Code.html), [assembly](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/3.Assemble%20the%20Robot%20Car.html), [MakeCode](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html), [MicroPython](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/5.MicroPythonTutorial.html)

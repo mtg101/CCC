@@ -31,7 +31,7 @@ while True:
             robot.lights(GREEN, GREEN)
             display.show(Image.HAPPY)
             if not stopped:
-                music.pitch(880, 100, wait=False)
+                music.pitch(880, 100, pin=None, wait=False)
             stopped = True
         else:                                 # nothing near: creep forward
             robot.drive(SPEED, SPEED)

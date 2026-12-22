@@ -28,7 +28,7 @@ Still going? Pick any of these: they're not in order. Some use the micro:bit's o
 - **A dice you can see:** shake it, and draw the dots of a dice with `oled.circle(x, y, 4, fill=True)`, the way a real dice looks.
 - **A clock:** count the time since it started, as minutes and seconds, like `2:07`. (Hint: `// 60` and `% 60`. What goes wrong at 2:7, and how do you add the 0?)
 - **A sound meter:** a bar across the screen that grows with `microphone.sound_level()`, like a music studio.
-- **Messages on the big screen** (with another pair): send words by radio, and show them on each other's screens. (That's Week 5's big idea: you're ahead!)
+- **Messages on the big screen** (with another pair): send words by radio, and show them on each other's screens. (Radio messages come back in Weeks 5 and 6: you're ahead!)
 
 ---
 

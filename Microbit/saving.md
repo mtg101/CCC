@@ -44,7 +44,7 @@ It has no share links. Your projects stay in that laptop's browser, under **My p
 4. The phone shows your code. Send yourself the link (by email or a message), to open on a computer at home.
 
    ![The page on a phone after scanning: your code, Copy the code and Download main.py buttons, and the steps for carrying on at home](images/saving/take_home_3.png)
-5. At home, open the link on a computer. Copy the code, open [python.microbit.org](https://python.microbit.org/), click **New project**, then **Create**, click in its code, press **Ctrl+A** and paste (**Ctrl+V**). It runs in the simulator, so you don't need a micro:bit.
+5. At home, open the link on a computer. Copy the code, open [python.microbit.org](https://python.microbit.org/), click **New project**, then **Create** (and, the first time, **Start coding**), click in its code, press **Ctrl+A** and paste (**Ctrl+V**). It runs in the simulator, so you don't need a micro:bit.
 
 **Python Hackers:** your code needs the course's drivers (`oled`, `robot` and `ir`), so at home start from the course's starter instead of a new project: the page spots this, and gives you the starter to download and the steps.
 

@@ -82,6 +82,11 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 - **Show your family** at pickup: tell them what you built, and how a pin switches a light.
 - **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 
+### For families
+- **What we did:** Your child built real circuits on a breadboard, the way engineers try out an idea: lights, buttons and a knob, each switched or read by a pin of the micro:bit, in Python.
+- **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
+- **Buying:** Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). The breadboard and parts: [the board and wires](BOM.md#1-the-board-and-wires), [lights](BOM.md#2-lights-and-resistors) and [buttons and a knob](BOM.md#3-buttons-and-a-knob) on our shopping list.
+
 ---
 
 [All weeks](students.md) · [Week 2 →](week_2.md)

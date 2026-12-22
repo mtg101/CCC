@@ -1,9 +1,9 @@
 # What we bought: micro:bits: Blocks to Python
 
-The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). Two later orders for the light strips are at the end: the JST leads (now used in Weeks 2 and 5) and USB to crocodile clip cables (not needed yet). see [the end](#extras-for-the-light-strips). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
+The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). Two later orders for the light strips are at the end (see [the end](#extras-for-the-light-strips)): the JST leads (now used in Weeks 2 and 5) and USB to crocodile clip cables (not needed yet). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
 
-## In total: £160.41
-Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
+## In total: £184.37
+Five orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
 
 | Shop | Ordered | Arrived | Cost |
 |---|---|---|---|
@@ -11,7 +11,8 @@ Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bou
 | The Pi Hut | 13 December 2026 | by 15 December 2026 | £49.89 |
 | Amazon | December 2026 | by 17 December 2026 | £9.99 |
 | DFRobot | 17 December 2026 | not yet | £24.93 (the club's share: see below) |
-| **Total** | | | **£160.41** |
+| Amazon | 21 December 2026 | by 22 December 2026 | £23.96 |
+| **Total** | | | **£184.37** |
 
 ## What was in each order
 **[Kitronik](https://kitronik.co.uk/): £75.60** (free postage)
@@ -44,6 +45,12 @@ Four orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bou
 
 Kuro bought a sixth pack for himself in the same order (£2.01): it isn't counted here, and the club's share carries all the postage. They were out of stock at The Pi Hut, so ordering from DFRobot directly cost more in postage than the clips.
 
+**[Amazon](https://www.amazon.co.uk/): £23.96 for the door sensors** (free postage)
+
+| What | For | How many | Cost |
+|---|---|---|---|
+| [Door sensors: Hailege MC-38 magnetic door switch, normally open, 5 pairs](https://www.amazon.co.uk/dp/B07Z63MFYC) | Week 2: the door alarm, one per student (Python Hackers reuses them). Tested 22 December 2026 | 4 packs (20 sensors) | £23.96 (£5.99 a pack) |
+
 ## Extras for the light strips
 Bought in December 2026, after the strips arrived, so not in the total above. The JST leads were tried with a strip on 18 December 2026 and work (their wires stripped first): they're now on the BOM, in place of the jumper wires in the converters. The USB cables aren't needed for the strips: the micro:bit's 3V shows every colour when the crocodile clips are on firmly.
 
@@ -55,4 +62,4 @@ Bought in December 2026, after the strips arrived, so not in the total above. Th
 **In all: £25.49**
 
 ## What the club keeps afterwards
-Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables, strip clips and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.
+Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables, strip clips, door sensors and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.

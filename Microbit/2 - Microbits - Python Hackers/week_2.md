@@ -73,6 +73,11 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 - **Show your family** at pickup: tell them what you built.
 - **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. At home, the page tells you to start from [the starter](drivers/hackers.hex), for the drivers. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 
+### For families
+- **What we did:** Your child wired up a little screen and wrote on it, then built a game controller from buttons and coded an Etch-a-Sketch for it.
+- **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed. The screen's code needs our drivers: the page says to start from [the starter](drivers/hackers.hex).
+- **Buying:** Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). The screen: [section 4](BOM.md#4-the-screen) of our shopping list (its pins need fitting: we use hammer headers, no soldering).
+
 ---
 
 [← Week 1](week_1.md) · [All weeks](students.md) · [Week 3 →](week_3.md)

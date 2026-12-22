@@ -62,7 +62,8 @@ Try your code in the editor's simulator first (but the simulator can't show dist
 
 ### For families
 - **What we did:** Your child worked in a pair on a radio treasure hunt: one micro:bit hidden as a beacon, the other a detector that reads how strong its signal is, tuned by measuring, as engineers do.
-- **At home:** Open the links from the QR codes your child made at pickup (send them from the phone to a computer): each shows a program, and how to put it into [python.microbit.org](https://python.microbit.org/). Or copy the programs from [the finished code](tutorials/w6_finished_code.md). The hunt needs two micro:bits; the [Python Hackers course](../2%20-%20Microbits%20-%20Python%20Hackers/README.md) is the club's next step.
+- **At home:** Open the links from the QR codes your child made at pickup (send them from the phone to a computer): each shows a program, and how to put it into [python.microbit.org](https://python.microbit.org/). Or copy the programs from [the finished code](tutorials/w6_finished_code.md). The hunt needs two micro:bits.
+- **Next:** the club's next course, [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), codes robots like the one at the end of class, in real Python. Want one at home? Which one, and how to code it in blocks or Python: [the students page](students.md#want-to-keep-going-at-home).
 - **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---

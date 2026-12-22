@@ -206,4 +206,11 @@ for code in ["0x00FF30CF", "SAMSUNG 0xE0E0F00F", "SONY 0xA90", "SONY 0x1A90", "S
     run: { actions: ["radio:PHHW DW WKH GRRU"], wait: 1500, expect: has("23: MEET AT THE DOOR", "1: QIIX EX XLI HSSV") } },
   { name: "Hackers Week 6 The key exchange: Bob's 19, mixed with Alice's 6, is 2", editor: "micropython", block: P("w6_key_exchange.md#1"),
     run: { actions: ["A", "radio:mix 19"], wait: 2500, expect: ["2"] } },
+
+  // ---- Kuro's robot guide (robot/keyestudio_robot.md) ----
+  // MakeCode with Keyestudio's Mini Car extension (it brings IrRemote with it): checked it has no errors and flips to
+  // blocks; not run, as the simulator has no robot.
+  { name: "Robot guide: the remote control (MakeCode, Mini Car extension)", editor: "makecode", block: "robot/keyestudio_robot.md#1",
+    extension: { search: "https://github.com/keyestudio2019/MiniCar", title: "Mini Car" } },
+  { name: "Robot guide: the remote control (MicroPython)", editor: "micropython", block: "robot/keyestudio_robot.md#2", run: { wait: 1500 } },
 ] };
