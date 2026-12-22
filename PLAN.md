@@ -8,15 +8,13 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 | Course | Next step |
 |---|---|
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Test what's left of Week 5, then Kuro's final review of each week, by 31 December |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Kuro's final review of each week, by 31 December (all the testing's done) |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and the robots (about £550 with 7 robots, a robot per pair, or about £441 with 4, the test kit included) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
 ## micro:bit 1: Blocks to Python
-[Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). Weeks 1, 2, 3, 4 and 6 need no more testing (Week 2 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
-- [ ] **Week 5:** the gadgets with real Python on a real micro:bit ([device tests, session 2](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-2-at-home-week-5-on-a-real-microbit)):
-  - **[The light strip, in Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md)**, on crocodile clips: does it light as the page says?
-- [ ] **Then Kuro's final review of each week, by hand**, Week 1 to 6, as a student and as an assistant.
+[Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). No more testing needed (Weeks 2 and 5 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
+- [ ] **Kuro's final review of each week, by hand**, Week 1 to 6, as a student and as an assistant.
 
 Later:
 - [ ] **Make it easy for someone else to run** (after Kuro has run it): what a new teacher would miss is in the [persona review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_personas_2026-12-20.md).

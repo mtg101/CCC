@@ -1,5 +1,5 @@
 # Testing on real micro:bits: micro:bits: Blocks to Python
-Back to the [course summary](README.md). **Sessions 1 and 2 are done before the course** (Week 2's strip and fruit, and Week 5: decided 21 December 2026, matching [PLAN](../../PLAN.md)): Week 2 was tried on 22 December 2026, door sensors and all, and Kuro hasn't used Week 5's editor on a real micro:bit yet. Session 3 and Session 4's walk round stay optional (students measure the treasure hunt's levels themselves), but agreeing which rooms are ours (Session 4) is needed. It's also a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026, all but the strip clips), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
+Back to the [course summary](README.md). **Sessions 1 and 2 are done before the course** (Week 2's strip and fruit, and Week 5: decided 21 December 2026, matching [PLAN](../../PLAN.md)): both were done on 22 December 2026: Week 2, door sensors and all, and Week 5's talking and light strip in Python (sending the first time on Python Hackers' robot). Sessions 3 and 4 stay optional: students measure the treasure hunt's levels themselves, and which rooms are ours is worked out on the day (it changes week to week, with other clubs using them). It's also a checklist for anyone who wants to try things on a real micro:bit V2 first, or when something goes wrong in class. The kit's all here (counted 17 December 2026, all but the strip clips), and the light strip lights up on the micro:bit's 3V (crocodile clips on a 3-pin JST lead plugged onto it, its wires' ends stripped), and shows every colour when the clips grip firmly (a loose clip shows only red). Tested 18 December 2026.
 
 **Only the parts that really need testing** are here, matching [PLAN](../../PLAN.md): the fruit piano, the light strip and the door sensors in Blocks (Week 2), and what only a real micro:bit shows in Week 5 (sending, how loud the talking is, the strip in Python, tracker beats). Week 6 needs no testing (students work things out themselves, and if the hunt goes wrong, that's good learning too), but its checks are kept, as optional, for when something goes wrong. The small tutorials aren't: they're still being refined, they're short, and Class 5 of the Scratch course already tried the sensors, radio and downloading on real micro:bits with students. Code that only needs the editor (does it compile, flip to Blocks, give the answer the page says) is tested automatically instead: see [the end of this page](#checked-in-the-simulator-instead).
 
@@ -9,7 +9,7 @@ Four sessions, by what's on the table:
 1. [At home with the kit: Week 2's strip, clips and fruit](#session-1-at-home-with-the-kit-week-2s-strip-clips-and-fruit), and the door sensors (about 1 hour 15 minutes).
 2. [At home: Week 5 on a real micro:bit](#session-2-at-home-week-5-on-a-real-microbit) (about 45 minutes).
 3. [Optional, at home: the treasure hunt, on two micro:bits](#session-3-optional-at-home-the-treasure-hunt-on-two-microbits) (about 30 minutes).
-4. [At the club: our rooms, for the treasure hunt](#session-4-at-the-club-our-rooms-for-the-treasure-hunt) (about 10 minutes): which rooms are ours (needed), and a quick check the signal changes from room to room (optional).
+4. [At the club: our rooms, for the treasure hunt](#session-4-at-the-club-our-rooms-for-the-treasure-hunt) (about 10 minutes): a quick check the signal changes from room to room (optional).
 
 ## Session 1: at home with the kit: Week 2's strip, clips and fruit
 **You need:** 2 micro:bit V2s, 2 battery packs, a USB data cable and a laptop with Chrome or Edge, plus **one** light strip with a JST lead plugged on (its wires' ends stripped), 7 crocodile leads, a banana, 2 easy peelers, a soft pencil (2B or darker) and paper, a spoon and some foil, your speaker on its aux lead, and one of the club's headsets if you can get one. For the door sensors: all 20 (with their magnets), 2 more crocodile leads, a small box and some sticky tape.
@@ -43,7 +43,7 @@ Tried in Blocks on 22 December 2026: it works. One lesson, now on every page tha
 **You need:** a micro:bit V2, a USB data cable, a laptop with Chrome or Edge, one light strip with its JST lead and 4 crocodile leads, and your speaker or a headset if you have one. Kuro learnt the editor on Python Hackers' robot (22 December 2026), so this is just the gadgets.
 - [x] **Send to micro:bit, the first time** (done on Python Hackers' robot, 22 December 2026) ([Week 5's Send it](week_5.md#send-it-to-your-microbit)): it puts MicroPython on, so it's slow. Does pairing work as the page says? Then send again: quicker?
 - [x] **The talking** (works on a real micro:bit, 22 December 2026) ([Start here](week_5.md)): loud enough to hear in a classroom? Near your ear? With headphones or your speaker on crocodile clips?
-- [ ] **[The light strip, in Python](tutorials/w5_light_strip.md)**, on crocodile clips, sent from python.microbit.org: does it light as the page says?
+- [x] **[The light strip, in Python](tutorials/w5_light_strip.md)** (flashes red and blue, 22 December 2026), on crocodile clips, sent from python.microbit.org: does it light as the page says?
 - [x] **[Four sounds at once](tutorials/w5_techno.md)** (the Techno:bit tracker and its player were already used in class): make beats in the Techno:bit tracker's Beat maker and send them to the micro:bit. Do all four tracks play?
 
 ## Session 3: optional, at home: the treasure hunt, on two micro:bits
@@ -63,7 +63,7 @@ Students measure the real levels in class and choose their own numbers (the [det
 
 ## Session 4: at the club: our rooms, for the treasure hunt
 **You need:** 2 micro:bits with battery packs, after class on any Saturday before Week 6 (about 10 minutes).
-- [ ] **Agree which rooms are ours** for the hunt, and whether students can use them, with the Club Manager or the school.
+- **Which rooms are ours** for the hunt is worked out on the day of Week 6, with the Club Manager or the school: it changes week to week, with other clubs using them.
 - [ ] **Optional, a quick walk:** the beacon in the classroom, the detector (Steps 1 and 2) in each of our rooms. Does the strength still change from room to room on our floor? (Students do the real measuring in class.)
 
 ## Checked in the simulator instead
