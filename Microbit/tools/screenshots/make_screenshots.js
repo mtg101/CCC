@@ -340,6 +340,7 @@ async function annotate(page, items) {
       if (side === "below") Object.assign(tag.style, { left: b.x + "px", top: b.y + b.height + 10 + "px" });
       if (side === "below-left") Object.assign(tag.style, { right: innerWidth - b.x - b.width + "px", top: b.y + b.height + 10 + "px" });
       if (side === "above") Object.assign(tag.style, { left: b.x + "px", top: b.y - 40 + "px" });
+      if (side === "inside") Object.assign(tag.style, { right: innerWidth - b.x - b.width + 14 + "px", top: b.y + b.height - 46 + "px" });
       document.body.append(frame, tag);
     }
   }, items);
@@ -440,6 +441,17 @@ radio.on_received_number(on_received_number)
 // The switch at the top: Blocks | JavaScript ▾ (or Python).
 const SWITCH = { x: 410, y: 0, width: 345, height: 64 };
 
+// The take-your-code-home page, from this repo, and a short program to take home on it.
+const TAKE_HOME = require("url").pathToFileURL(path.join(MICROBIT, "tools", "take_home", "index.html")).href;
+const TAKE_HOME_CODE = `from microbit import *
+
+while True:
+    if button_a.was_pressed():
+        display.show(Image.HAPPY)
+    if button_b.was_pressed():
+        display.scroll("Hello!")
+`;
+
 const SHOTS = [
   {
     // For saving.md: the Share box, before and after. **This publishes a real project** (a heart called "My heart")
@@ -481,6 +493,48 @@ const SHOTS = [
                          { box: qr, text: "QR code: click it to make it big, then scan it", side: "below-left" }]);
       await sleep(300);
       return { x: 160, y: 243, width: 960, height: 320 };
+    },
+  },
+  {
+    // For saving.md: the take-your-code-home page (our own, opened from this repo, so nothing is published).
+    // It writes take_home_1.png itself (the code pasted in), and returns the crop for take_home_2.png (its QR code).
+    name: "saving-take-home", out: ["images/saving/take_home_2.png"],
+    async run(mc) {
+      const p = mc.page;
+      await p.goto(TAKE_HOME, { waitUntil: "load" });
+      await p.fill("#code", TAKE_HOME_CODE);
+      await sleep(300);
+      await annotate(p, [{ box: await p.locator("#code").boundingBox(), text: "Paste your code here", side: "inside" },
+                         { box: await p.locator("#go").boundingBox(), text: "Make the QR code", side: "below" }]);
+      await sleep(300);
+      const go = await p.locator("#go").boundingBox();
+      await p.screenshot({ path: path.join(MICROBIT, "images/saving/take_home_1.png"), clip: { x: 170, y: 0, width: 940, height: go.y + go.height + 60 } });
+      await p.evaluate(() => document.querySelectorAll("body > div[style*='99998'], body > div[style*='99999']").forEach((d) => d.remove()));
+      await p.click("#go");
+      await sleep(1500);
+      await p.evaluate(() => window.scrollTo(0, 0));
+      await p.locator("#shown").scrollIntoViewIfNeeded();
+      await sleep(500);
+      const qr = await p.locator("#shown").boundingBox();
+      return { x: 170, y: qr.y, width: 940, height: Math.min(qr.height, 800 - qr.y) };
+    },
+  },
+  {
+    // For saving.md: what the phone shows after scanning that QR code (the same program, packed into the link here).
+    name: "saving-take-home-phone", out: ["images/saving/take_home_3.png"],
+    async run(mc) {
+      const p = mc.page;
+      await p.goto(TAKE_HOME, { waitUntil: "load" });
+      await p.fill("#code", TAKE_HOME_CODE);
+      await p.click("#go");
+      await sleep(800);
+      const link = await p.textContent("#thelink");
+      await p.setViewportSize({ width: 390, height: 844 });
+      await p.goto(TAKE_HOME + link.slice(link.indexOf("#")), { waitUntil: "load" });
+      await p.reload({ waitUntil: "load" }); // only the # changed, so open it afresh, at the top
+      await sleep(800);
+      await p.evaluate(() => window.scrollTo(0, 0));
+      return { x: 0, y: 0, width: 390, height: 844 };
     },
   },
   {

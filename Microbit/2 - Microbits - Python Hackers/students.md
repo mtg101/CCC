@@ -57,7 +57,7 @@ Each week has its own page. Open this week's one in class (an assistant will sho
 ---
 
 ## Want to keep going at home?
-- **Carry on with your class projects:** python.microbit.org has no share links, so before you go, copy **your own changes** onto paper. At home, open [the starter](drivers/hackers.hex) and type it in again from the week's page: [Keeping your projects](../saving.md).
+- **Carry on with your class projects:** python.microbit.org has no share links, so before you go, paste your code into our **take-your-code-home page**, [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code), and scan the QR code it makes with a phone. Nothing is uploaded: your code is inside the link. At home, open the link on a computer: it shows your code, and says to start from [the starter](drivers/hackers.hex) if it uses the drivers. Step by step: [Keeping your projects](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 - You don't need your own micro:bit: the **simulator** on https://python.microbit.org/ is free (it prints what would be on the screen).
 - **Want your own micro:bit?** Get a **micro:bit V2 Go** kit: the micro:bit with a USB cable and a battery pack, about **£18 plus postage**, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 - For circuits too, add a breakout board and a starter pack of LEDs, resistors and buttons:

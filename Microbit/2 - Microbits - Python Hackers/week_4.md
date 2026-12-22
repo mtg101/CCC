@@ -63,7 +63,7 @@ Your robot drives your road by itself, stops when something's in the way and goe
 ### Before you go
 - Robot switched off, your micro:bit out of it, and both back where an assistant says. Peel the tape off the paper and roll the paper up (or leave your map where an assistant says, for next time).
 - **Show your family** at pickup: tell them how a robot follows a line with just two eyes that only know black and white.
-- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
+- **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. At home, the page tells you to start from [the starter](drivers/hackers.hex), for the drivers. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 
 ---
 

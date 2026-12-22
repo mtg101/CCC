@@ -15,6 +15,7 @@ on:
       - '**.svg'
       - '**.jpg'
       - '**.gif'
+      - '**.hex'
       - 'Microbit/tools/take_home/**'
       - '.github/scripts/build_short_links.py'
       - '.github/scripts/requirements.txt'

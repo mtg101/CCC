@@ -3,6 +3,8 @@ For students and families, in every micro:bit course. Back to the [micro:bit cou
 
 **No logins:** we don't use accounts at club. You don't need one, and nobody signs in on the club's laptops. Every week starts a new project, so you never need last week's.
 
+**Which way, in short:** in **MakeCode** (Blocks to Python's Weeks 1 to 4), its [Share link](#carry-on-at-home-share-it). In **python.microbit.org** (Blocks to Python's Weeks 5 and 6, and all of Python Hackers), our [take-your-code-home page](#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home), [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code). A song in the **Techno:bit tracker**, its own [Share…](#songs-from-the-technobit-tracker).
+
 ## Where your project goes
 MakeCode (https://makecode.microbit.org/) saves your project in **that laptop's browser**. The club's laptops are the school's and are shared, so don't expect to find it there next week.
 
@@ -30,7 +32,20 @@ The [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/) has its o
 
 The whole song is packed inside the link: nothing is uploaded or stored anywhere, so only people with the link have it. It's too long to copy onto paper, so keep the link safe: until it's opened, it's the only copy.
 
-## The micro:bit Python editor (python.microbit.org)
-It has no share links. Your projects stay in that laptop's browser, under **My projects** on its **Home** page, and **Save** downloads a file to the laptop. The club's laptops are shared, and a different one next week won't have them, so to keep your code:
-- Each week's page, and the tutorial pages it links to, have all the code on them, so you can type it in again at home.
-- Your own changes: copy them onto paper before you go.
+## The micro:bit Python editor (python.microbit.org): take your code home
+It has no share links. Your projects stay in that laptop's browser, under **My projects** on its **Home** page, and **Save** downloads a file to the laptop. The club's laptops are shared, and a different one next week won't have them. So we made our own way to take your code home, with no account: **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**. It packs your code inside a link, and shows the link as a QR code. **Nothing is uploaded or stored anywhere**, so only people with the link can see your code. Before you go:
+1. In the editor, click in your code, then press **Ctrl+A** (select it all) and **Ctrl+C** (copy).
+2. Open [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code) in a new tab. Click in its box, press **Ctrl+V** (paste), then click **Make the QR code**.
+
+   ![The take-your-code-home page with a program pasted in: 1, the box to paste your code into; 2, the Make the QR code button](images/saving/take_home_1.png)
+3. **Scan the QR code** with a phone (yours, or a grown-up's at pickup) and open the link it finds. Leave it on the screen until someone's scanned it. A long program is split over a few QR codes (**Next QR code** shows the next one): scan them all with the same phone, and its page puts them back together.
+
+   ![The QR code the page makes, with the link it holds underneath](images/saving/take_home_2.png)
+4. The phone shows your code. Send yourself the link (by email or a message), to open on a computer at home.
+
+   ![The page on a phone after scanning: your code, Copy the code and Download main.py buttons, and the steps for carrying on at home](images/saving/take_home_3.png)
+5. At home, open the link on a computer. Copy the code, open [python.microbit.org](https://python.microbit.org/), click **New project**, then **Create**, click in its code, press **Ctrl+A** and paste (**Ctrl+V**). It runs in the simulator, so you don't need a micro:bit.
+
+**Python Hackers:** your code needs the course's drivers (`oled`, `robot` and `ir`), so at home start from the course's starter instead of a new project: the page spots this, and gives you the starter to download and the steps.
+
+Forgot to make a QR code? Each week's page, and the tutorial pages it links to, have all the code on them, so you can type it in again at home. Only your own changes would be missing.

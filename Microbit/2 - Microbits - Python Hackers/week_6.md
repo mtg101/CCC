@@ -98,7 +98,7 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 ### Before you go
 - Unplug the USB cables, then put every part back in the kit box (the door sensor, its magnet and its 2 crocodile leads too), and every micro:bit back where an assistant says.
 - **Show your family** at pickup: let them try to crack your safe, try the spot-the-phish messages on them, and **choose a family password** together. Read [Staying safe](staying_safe.md) with them: more scams to watch for, and where to get help.
-- **Carry on at home:** python.microbit.org has no share links. Everything on this course's pages is there to type in again at home (start from [the starter](drivers/hackers.hex)), so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
+- **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. At home, the page tells you to start from [the starter](drivers/hackers.hex), for the drivers. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 
 ---
 

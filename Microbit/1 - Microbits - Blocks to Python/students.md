@@ -5,6 +5,7 @@ It's called the **BBC micro:bit**: BBC is the British Broadcasting Corporation, 
 
 - MakeCode (where we write the code): https://makecode.microbit.org/
 - The micro:bit Python editor (Weeks 5 and 6): https://python.microbit.org/
+- Take your Python code home as a QR code (Weeks 5 and 6): https://mtg101.github.io/CCC/code
 - Blocks and Python side by side: the [cheat sheet](cheatsheet.md)
 - Quick top link: https://github.com/mtg101/CCC
 
@@ -38,7 +39,7 @@ Each week has its own page. Open this week's one in class (an assistant will sho
 ---
 
 ## Want to keep going at home?
-- **Carry on with your class projects:** before you go, click **Share** in MakeCode, then scan the **QR code** with a phone or copy the **link** onto paper. It opens at home, no account needed: [Keeping your projects](../saving.md).
+- **Carry on with your class projects:** before you go, in MakeCode (Weeks 1 to 4) click **Share**, then scan the **QR code** with a phone, or copy the **link** onto paper. In python.microbit.org (Weeks 5 and 6), paste your code into our **take-your-code-home page**, [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code), and scan the QR code it makes. Both open at home, no account needed: [Keeping your projects](../saving.md).
 - You don't need your own micro:bit: everything works in the **simulator**, on https://makecode.microbit.org/ and https://python.microbit.org/
 - More tutorials: the MakeCode home page has loads more projects and games.
 - Got a micro:bit and a light strip as a present? Make your own tree (or other celebration) lights: [christmas_lights.md](christmas_lights.md)

@@ -44,8 +44,12 @@ HOME = "https://github.com/mtg101/CCC"
 SHORT = "mtg101.github.io/CCC/"
 NAME_OK = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 EXTRA = "p"  # folder for pages without a short link, so never a short name
-# Web pages copied onto the site as they are, at SHORT + their name (so never a short name either).
-STATIC = {"code": ("Microbit/tools/take_home", ["index.html", "pack.js", "lib/qrcode.js"])}  # take your code home
+# Web pages copied onto the site as they are, at SHORT + their name (so never a short name either). A file is a path
+# in the folder, or (its name on the site, its path in the repo) for one from elsewhere.
+STATIC = {"code": ("Microbit/tools/take_home", [  # take your code home
+    "index.html", "pack.js", "lib/qrcode.js",
+    ("hackers.hex", "Microbit/2 - Microbits - Python Hackers/drivers/hackers.hex"),  # for Python Hackers code at home
+])}
 SERVED = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".hex"}  # copied onto the site (.hex: starter projects to download)
 
 REDIRECT = """<!DOCTYPE html>
@@ -330,8 +334,9 @@ def main():
         print(f"{name} -> {path}")
     for name, (folder, files) in STATIC.items():
         for file in files:
+            file, source = file if isinstance(file, tuple) else (file, f"{folder}/{file}")
             (out / name / file).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(REPO / folder / file, out / name / file)
+            shutil.copyfile(REPO / source, out / name / file)
         print(f"{name}/ <- {folder} (copied as it is)")
     for path in sorted(site.extra):
         site.render(path, out / EXTRA / (path[:-3] + ".html"))

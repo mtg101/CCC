@@ -80,7 +80,7 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 ### Before you go
 - Unplug the USB cable, then put every part back in the kit box (count the LEDs!), so it's all there next week.
 - **Show your family** at pickup: tell them what you built, and how a pin switches a light.
-- **Carry on at home:** python.microbit.org has no share links. Everything on this week's pages is there to type in again at home, so copy **your own changes** onto paper before you go. More: [Keeping your projects](../saving.md).
+- **Carry on at home: take your code home as a QR code.** In the editor, click in your code and press **Ctrl+A**, then **Ctrl+C**. Open **[mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code)**, paste it in (**Ctrl+V**), click **Make the QR code**, and scan it with a phone (your family's, at pickup). Your code is inside the link: nothing is uploaded. [Step by step](../saving.md#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home).
 
 ---
 
