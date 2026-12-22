@@ -8,7 +8,7 @@ CCC is **Catford Coding Club**: a volunteer/charity coding club for school-age k
 - Everything is Markdown, read on GitHub.
 
 ## Folder layout
-- `README.md`: top-level index of courses and ideas, with links. Update it when a course or idea is added.
+- `README.md`: top-level index of tools (like the take-your-code-home page), courses and ideas, with links. Update it when a tool, course or idea is added.
 - `PLAN.md`: planning status and open to-dos for every course. Update it when a course moves on.
 - `CUPBOARD.md`: kit the club already owns (counts, and what each lot is for). Update it after a count; check it before writing a BOM. The 10 Pico kits stay whole: never count their parts in a micro:bit BOM.
 - `SHORT_LINKS.md`: short links for class pages (mtg101.github.io/CCC/<name>), one table row each (`code` and `p` are taken by the site). `.github/workflows/short-links.yml` runs `.github/scripts/build_short_links.py` to publish them on GitHub Pages: each handout turned into a web page where every link opens in a new tab and leaving asks "are you sure?" (students lost their handout by clicking a tutorial on GitHub), plus the pages it links to, plus a `/tv` page for the classroom TV: the row's course, title and summary (what we're doing this week) and the short link in giant letters. Put a page's short link (and its TV version) at its top.

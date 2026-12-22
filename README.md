@@ -11,6 +11,11 @@ Checks GitHub runs for us automatically, and what to do if one fails: [TESTS.md]
 
 Short links for class, like mtg101.github.io/CCC/nov26-5, so assistants don't have to type long GitHub addresses: [SHORT_LINKS.md](SHORT_LINKS.md).
 
+# Tools
+Things we made for use in class, for any course.
+
+- **Take your code home: [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code).** Paste in some Python and get a link and a QR code to scan with a phone, so students can carry on at home with code from python.microbit.org (which has no share links of its own). The code is packed inside the link itself, so nothing is uploaded or stored anywhere. A long program is split over a few QR codes, and the phone's page joins them back together. Made for the micro:bit courses' Python weeks, but it works for any short program. ([How it's made](Microbit/tools/take_home/))
+
 # Scratch 2026-11
 The first classes I ran at the club.
 
