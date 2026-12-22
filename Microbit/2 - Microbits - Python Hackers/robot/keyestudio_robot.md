@@ -1,5 +1,5 @@
 # Kuro's Keyestudio robot, from the box to demos
-A beginner's guide to the robot Kuro bought to learn on (21 December 2026): the **Keyestudio Smart Robot Car (KS4036F)**. What's in the box, building it, what it can do, and the demos. Written from Keyestudio's own [online guide](https://docs.keyestudio.com/projects/KS4036/en/latest/index.html) before the robot arrived, and corrected as we try it: built 22 December 2026, [the remote control](#the-remote-control-drive-it-with-the-remotes-arrows) works in MakeCode, and `check_robot.py` passed (our Python driver is right), and so did the remote and the pet demo in Python; the line follower is still to try. Back to [Python Hackers](../README.md), whose Weeks 3 to 5 use it · What to do first: [day one](#day-one-when-it-arrives).
+A beginner's guide to the robot Kuro bought to learn on (21 December 2026): the **Keyestudio Smart Robot Car (KS4036F)**. What's in the box, building it, what it can do, and the demos. Written from Keyestudio's own [online guide](https://docs.keyestudio.com/projects/KS4036/en/latest/index.html) before the robot arrived, and corrected as we try it: built 22 December 2026, [the remote control](#the-remote-control-drive-it-with-the-remotes-arrows) works in MakeCode, and `check_robot.py` passed (our Python driver is right), and so did the remote and both demos in Python, once the line sensors were set. Back to [Python Hackers](../README.md), whose Weeks 3 to 5 use it · What to do first: [day one](#day-one-when-it-arrives).
 
 **Keyestudio's documentation: [https://docs.keyestudio.com/projects/KS4036/en/latest/](https://docs.keyestudio.com/projects/KS4036/en/latest/)**. Needed to build it (its [assembly pages](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/3.Assemble%20the%20Robot%20Car.html), a picture for each step), and the place for the parts, Keyestudio's tutorials and downloads.
 
@@ -7,13 +7,14 @@ A beginner's guide to the robot Kuro bought to learn on (21 December 2026): the 
 Arrived and built 22 December 2026. The demos are [below](#the-demos).
 - [ ] **Have ready:** 3 AAA batteries (plus spares); a club micro:bit and its USB lead; a second micro:bit with a battery pack (the radio remote); black PVC tape and lining paper (or any big white paper); a box to stand the robot on; a phone torch.
 - [x] **Build it** (about 30 minutes): [Build it](#build-it-about-half-an-hour), below, with Keyestudio's [assembly pages](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/3.Assemble%20the%20Robot%20Car.html) open for the pictures. The micro:bit's screen faces forward; battery wires in **VCC**.
-- [x] **Check it** (10 minutes; passed 22 December 2026: every wheel, way, colour and sensor right first time): robot on the box, wheels in the air. Put [check_robot.py](check_robot.py) on it with `robot.py` ([how](#putting-a-demo-on-the-robot)) and press A through its steps: the left wheel forwards, the right wheel forwards, both backwards, each headlight red, green, blue, then the line sensors over tape and the distance to your hand. The wrong wheel, way or colour: tell Claude, and the driver gets fixed before going on.
-- [ ] **Blocks to Python's Week 6 demos first** (an hour or so), on the floor: [line_follower.py](line_follower.py) on a loop of tape (change `SPEED` and `TURN` until it keeps to the line), then [stop_before_hand.py](stop_before_hand.py) (change `STOP` and `NEAR` until it stops at your hand and backs off).
+- [x] **Check it** (10 minutes; passed 22 December 2026: every wheel, way and colour right first time; the line sensors needed setting, the next step): robot on the box, wheels in the air. Put [check_robot.py](check_robot.py) on it with `robot.py` ([how](#putting-a-demo-on-the-robot)) and press A through its steps: the left wheel forwards, the right wheel forwards, both backwards, each headlight red, green, blue, then the line sensors over tape and the distance to your hand. The wrong wheel, way or colour: tell Claude, and the driver gets fixed before going on.
+- [x] **Set the line sensors** (10 minutes, 22 December 2026: as they came, even black looked white, and only the air looked black): see [setting the line sensors](#setting-the-line-sensors). Students do this themselves in Python Hackers' [Week 4](../week_4.md), so before Week 4, turn each class robot's dials away again.
+- [x] **Blocks to Python's Week 6 demos first** (both work as written, 22 December 2026: the line follower goes round the track sheet in the box at `SPEED = 35`, `TURN = 30`) (an hour or so), on the floor: [line_follower.py](line_follower.py) on a loop of tape (change `SPEED` and `TURN` until it keeps to the line), then [stop_before_hand.py](stop_before_hand.py) (change `STOP` and `NEAR` until it stops at your hand and backs off).
 - [ ] **Tell Claude what you changed** (each number you tuned, and anything that didn't work), so the files in the repo match the robot.
 - **Some other day:** Keyestudio's own [MakeCode tutorial](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/4.MakecodeTutorial.html), and [the remote control](#the-remote-control-drive-it-with-the-remotes-arrows) in Python on the real robot (so far it's only been tried in the simulator).
 
 ## What you need
-- **In the box:** the robot's base board (with the motors), an acrylic top plate, an ultrasonic sensor, 2 wheels, a ball wheel (it goes at the back), a holder for 3 AAA batteries, screws and nuts, **two screwdrivers**, and an **infrared remote control**.
+- **In the box:** the robot's base board (with the motors), an acrylic top plate, an ultrasonic sensor, 2 wheels, a ball wheel (it goes at the back), a holder for 3 AAA batteries, screws and nuts, **two screwdrivers**, a **Pozidriv** (Phillips) one for building it and a tiny **flat** one for the [line sensors' dials](#setting-the-line-sensors) (keep both with the robot), and an **infrared remote control**.
 - **Not in the box:** a **micro:bit V2** (one of the club's) and **3 AAA batteries**.
 - **To play with it:** the micro:bit's USB lead; **black tape and white paper** for a road (no map comes with it: 19 mm black PVC tape on lining paper is ideal); a **torch** (your phone's will do) for light following; a box to stand it on with its wheels in the air.
 
@@ -30,7 +31,7 @@ Keyestudio's [assembly page](https://docs.keyestudio.com/projects/KS4036/en/late
 | Part | What it does | Notes |
 |---|---|---|
 | **2 motors** | Drive the two wheels: forward, back, any speed | Steer by giving the wheels different speeds. No encoders, so moves are by time (they drift as the batteries run down) |
-| **2 line sensors** underneath | "Am I over a black line?" | Each has a little adjusting screw if it doesn't see the line |
+| **2 line sensors** underneath | "Am I over a black line?" | Each has a tiny dial (RP1, RP2) to set it: [setting the line sensors](#setting-the-line-sensors) |
 | **Ultrasonic sensor** | How far away the thing in front is | About 4 cm to 3 m, in a narrow beam straight ahead |
 | **2 light sensors** | Which side is brighter? | For following a torch |
 | **2 coloured headlights** | Any colour, each side on its own | Indicators, a lights show, showing what it's "thinking" |
@@ -136,12 +137,19 @@ Each one is a project in Keyestudio's [MakeCode tutorial](https://docs.keyestudi
 11. **Use the micro:bit's own senses** (ours): clap to start (microphone), stop if it's picked up (accelerometer), drive north (compass), a beep and a face on the screen when it sees something.
 
 ## The demos
-**Written in MicroPython** (21 December 2026), with our own driver for the robot, [robot.py](../drivers/robot.py) (Python Hackers' driver). The two demos wait for **A** (or **OK** on the remote) to start, and **B** (or **OK** again) to stop, so switching on never sets them off, and a robot that's driven off can be stopped from across the room. On the real robot (22 December 2026): `check_robot.py` passed, and `stop_before_hand.py` works as written, started and stopped from the remote, stopping short of a box. `line_follower.py` is still to try on tape (its numbers in capitals at the top may need tuning).
+**Written in MicroPython** (21 December 2026), with our own driver for the robot, [robot.py](../drivers/robot.py) (Python Hackers' driver). The two demos wait for **A** (or **OK** on the remote) to start, and **B** (or **OK** again) to stop, so switching on never sets them off, and a robot that's driven off can be stopped from across the room. On the real robot (22 December 2026): `check_robot.py` passed, and `stop_before_hand.py` works as written, started and stopped from the remote, stopping short of a box. `line_follower.py` goes round the track sheet in the box at its numbers as written, once its [line sensors were set](#setting-the-line-sensors).
 - **[check_robot.py](check_robot.py): run this first.** With the wheels in the air, it checks each wheel turns the right way and each headlight shows the right colour, then shows the line sensors and the distance live (A for each step).
 - **[line_follower.py](line_follower.py):** idea 5, following a black tape road; the headlights show which way it's turning, and it stops if it loses the line.
 - **[stop_before_hand.py](stop_before_hand.py):** ideas 6 and 7, a robot pet: it creeps forward, stops and beeps hello at your hand, backs off if you come too close, and follows as you back away.
 
 Blocks to Python's Week 6 shows the last two ([the guide's Week 6 card](../../1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo)). More demos (a radio remote, a lights show, a guard dog and others) were written on 21 December 2026 and taken out the same day: they're in the repo's history.
+
+### Setting the line sensors
+Each line sensor has a tiny dial on the sensor board, **RP1** and **RP2**, that sets how much bounced-back infrared counts as "white". As they come, they may see everything as white, even black. Turn them with the robot's tiny **flat** screwdriver (it comes in the box, with a Pozidriv one for building it: **keep both with the robot**).
+1. Put [Week 4's Start here program](../week_4.md#start-here-a-road-and-what-the-robot-sees) on it: the screen shows a light on each side whose sensor sees black. (On ours, RP1 is the light near **B**, RP2 near **A**: turn one and see which light changes.)
+2. Robot on the **black** of a track, that sensor fully on the black. Turn its dial slowly until the light **changes**: that's the switch point. Leave it just where the light is **on**.
+3. Slide it onto **white**: the light goes out. If not, nudge the dial back towards the switch point, and try again.
+4. The other dial the same way. **The two dials turn opposite ways**, and the last nudge is tiny (RP2 needed the smallest turn possible). Turning them can't break anything.
 
 ### Putting a demo on the robot
 1. Open [python.microbit.org](https://python.microbit.org/), click **Import** on its **Home** page, and choose the demo's `.py` file (it becomes the program).
@@ -165,7 +173,7 @@ Then `minicar.Motor_L(1, 100)` drives the left wheel forward (1 is forward, 0 ba
 ## When it goes wrong
 - **Doesn't move:** is the switch on? Batteries in the right way? Battery wires in the **VCC** socket? micro:bit pushed fully home, screen forwards?
 - **Moves, but not your program:** did the download finish (the micro:bit's light stops flashing)? Is the **Mini Car** extension in the project?
-- **Loses the line:** slower; out of the sunlight; a thicker, matte line; then the sensors' adjusting screws.
+- **Never sees the line, or loses it:** [set the line sensors](#setting-the-line-sensors) first; then slower; out of the sunlight; a thicker, matte line.
 - **Distance jumps about:** it sees in a narrow beam straight ahead, and nothing closer than about 4 cm; soft things (cushions, jumpers) soak up the sound.
 - **Remote does nothing:** pull the plastic tab out of its battery first; point it at the robot's receiver (it's in the base, on pin 16); in MakeCode, check **connect IR receiver at** says **P16** (it starts on P0); in Python, check `ir.RECEIVER = pin16` is after `import ir`.
 

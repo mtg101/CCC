@@ -40,11 +40,11 @@ Tried in Blocks on 22 December 2026: it works. One lesson, now on every page tha
 - [x] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
 
 ## Session 2: at home: Week 5 on a real micro:bit
-**You need:** a micro:bit V2, a USB data cable, a laptop with Chrome or Edge, one light strip with its JST lead and 4 crocodile leads, and your speaker or a headset if you have one. Learning the editor as a student would (Week 3's flip to Python, Week 5's first pages) is on PLAN too: do it first, then these.
-- [ ] **Send to micro:bit, the first time** ([Week 5's Send it](week_5.md#send-it-to-your-microbit)): it puts MicroPython on, so it's slow. Does pairing work as the page says? Then send again: quicker?
+**You need:** a micro:bit V2, a USB data cable, a laptop with Chrome or Edge, one light strip with its JST lead and 4 crocodile leads, and your speaker or a headset if you have one. Kuro learnt the editor on Python Hackers' robot (22 December 2026), so this is just the gadgets.
+- [x] **Send to micro:bit, the first time** (done on Python Hackers' robot, 22 December 2026) ([Week 5's Send it](week_5.md#send-it-to-your-microbit)): it puts MicroPython on, so it's slow. Does pairing work as the page says? Then send again: quicker?
 - [ ] **The talking** ([Start here](week_5.md)): loud enough to hear in a classroom? Near your ear? With headphones or your speaker on crocodile clips?
 - [ ] **[The light strip, in Python](tutorials/w5_light_strip.md)**, on crocodile clips, sent from python.microbit.org: does it light as the page says?
-- [ ] **[Four sounds at once](tutorials/w5_techno.md):** make beats in the Techno:bit tracker's Beat maker and send them to the micro:bit. Do all four tracks play?
+- [x] **[Four sounds at once](tutorials/w5_techno.md)** (the Techno:bit tracker and its player were already used in class): make beats in the Techno:bit tracker's Beat maker and send them to the micro:bit. Do all four tracks play?
 
 ## Session 3: optional, at home: the treasure hunt, on two micro:bits
 **You need:** 2 micro:bit V2s, 2 battery packs, a USB data cable, a laptop with Chrome or Edge, and a phone.

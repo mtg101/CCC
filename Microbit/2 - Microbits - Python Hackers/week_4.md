@@ -16,7 +16,7 @@ Warehouse robots follow lines on the floor, and self-driving cars keep to their 
 
 ### Start here: a road, and what the robot sees
 
-**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit and its USB cable, a piece of [lining paper](BOM.md#8-the-maps) about a metre long, [black tape](BOM.md#8-the-maps), and [felt tips](BOM.md#8-the-maps). Each part links to where to buy one, to build it at home.
+**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit and its USB cable, a piece of [lining paper](BOM.md#8-the-maps) about a metre long, [black tape](BOM.md#8-the-maps), [felt tips](BOM.md#8-the-maps), and your robot's tiny flat screwdriver. Each part links to where to buy one, to build it at home.
 
 1. **The road and its town:** tape your paper to the floor at the corners with masking tape. One of you makes a loop of black tape on it: an oval, or a rounded shape with gentle bends (no sharp corners yet), pressed down flat. The other draws a town round it with the felt tips: houses, a school, a park, a zebra crossing. Give your town a name. **No black felt tip near the road:** the robot would think it's road too.
 2. **Code:** open [the starter](drivers/hackers.hex), then:
@@ -37,8 +37,11 @@ while True:
 
 3. [Send it](week_3.md#send-it-to-the-robot), put the micro:bit in the robot, and switch on. **Don't let it drive:** this program doesn't move the wheels. Hold the robot over the road and slide it slowly across the tape. A light on the left of the screen means the left sensor sees black; on the right, the right one.
 
+4. **Tune its eyes.** Each line sensor has a tiny dial on top, **RP1** and **RP2**: it decides how much bounced-back light counts as white. Probably neither light comes on over black yet. Put the robot down with one sensor on the black, and turn its dial with the flat screwdriver, slowly, until that side's light **just** comes on. Slide it onto white: the light should go out. If it doesn't, turn back a tiny bit and try again. Then the other dial.
+   - **Which dial is which?** Turn one and see which light changes. They turn opposite ways, and the last turn is tiny. You can't break it.
+   - This is **calibrating**, like finding `TURN` in Week 3: every robot's eyes are a bit different, so you set them on your own road.
+
 - `robot.on_line()` gives back **two** answers at once, left and right, each True (black) or False. `left, right = ...` puts one in each.
-- **Doesn't see the tape?** Hold it closer to the paper, and try out of the sunlight. Each sensor has a tiny adjusting screw: ask an assistant.
 - **Try a marker line too:** draw a thick line with a black marker. Does the robot see it? Some black inks are invisible to infrared!
 
 ### Today

@@ -14,16 +14,9 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 ## micro:bit 1: Blocks to Python
 [Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). Weeks 1, 2, 3, 4 and 6 need no more testing (Week 2 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
-- [ ] **Week 5:** first learn the basics as a student would (Week 3's dice flipped to Python, then Week 5's Start here and the [editor](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_editor.md), [what's different](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_whats_different.md) and [when it goes wrong](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_when_it_goes_wrong.md) pages), then [device tests, session 2](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-2-at-home-week-5-on-a-real-microbit).
-- [ ] **The robot, for Week 6:**
-  - **What it is:** a 2-minute "what's next" show at the end of the class, after the treasure hunt. You don't teach robots.
-  - **The two demos**, each on its own micro:bit:
-    - [line_follower.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py): drives round a loop of black tape by itself;
-    - [stop_before_hand.py](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py): stops before your hand, like a pet.
-  - **Arrived and built 22 December 2026** (Keyestudio's [documentation](https://docs.keyestudio.com/projects/KS4036/en/latest/) has the assembly pictures), the remote control works in MakeCode, and `check_robot.py` passed (the Python driver's wheels, headlights and sensors all right). The pet demo (`stop_before_hand.py`) works in Python, started from the remote (after a fix to `ir.py`: it now gets pin 16 ready itself). Still to do: try the line follower on tape ([day one list](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#day-one-when-it-arrives)).
-  - **Then:** put each demo on its own labelled micro:bit.
-  - **On the day:** bring the robot, both micro:bits and a loop of tape on paper; set up in a corner before class.
-  - **In class:** [what to do and say](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/assistant_guide.md#the-whats-next-demo).
+- [ ] **Week 5:** the gadgets with real Python on a real micro:bit ([device tests, session 2](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md#session-2-at-home-week-5-on-a-real-microbit)):
+  - **The talking** ([Start here](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/week_5.md)): loud enough in a classroom? With headphones or the speaker on crocodile clips?
+  - **[The light strip, in Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_light_strip.md)**, on crocodile clips: does it light as the page says?
 - [ ] **Then Kuro's final review of each week, by hand**, Week 1 to 6, as a student and as an assistant.
 
 Later:
