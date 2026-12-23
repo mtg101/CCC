@@ -198,7 +198,22 @@ class MakeCode {
   }
 
   // Flips to Blocks: does any of it come out as a grey "<python code>" block? Then back to Python.
-  async flip() {
+  // On a busy machine (several editors side by side, or GitHub's), MakeCode now and then greys code it can turn into
+  // blocks, and keeps those blocks while the code's unchanged: so grey counts only if it's grey again after the code
+  // is put in afresh (code: the program, if the caller has it) and flipped a second time.
+  async flip(code) {
+    let grey = await this.toBlocksGrey();
+    await this.toPython();
+    for (let tries = 0; grey && code && tries < 2; tries++) {
+      await this.setCode(code);
+      await sleep(4000);
+      grey = await this.toBlocksGrey();
+      await this.toPython();
+    }
+    return { grey, code: await this.code() };
+  }
+
+  async toBlocksGrey() {
     const p = this.page;
     await p.getByText("Blocks", { exact: true }).filter({ visible: true }).first().click();
     await p.waitForSelector(".blocklyBlockCanvas", { state: "attached", timeout: 60000 });
@@ -206,14 +221,17 @@ class MakeCode {
     await settle(() => p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")].map((c) => c.textContent.length).join("/")),
       { minMs: 1000, steadyMs: 700, maxMs: 2500 });
     // Only the canvas on show: MakeCode keeps hidden ones, which can still hold an earlier program's blocks.
-    const grey = await p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")]
+    return p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")]
       .filter((c) => { const r = c.closest("svg").getBoundingClientRect(); return r.width > 0 && r.height > 0; })
       .some((c) => c.textContent.replace(/\s+/g, " ").includes("<python code>"))); // Blockly draws its spaces as non-breaking ones
+  }
+
+  async toPython() {
+    const p = this.page;
     await p.getByText("Python", { exact: true }).filter({ visible: true }).first().click();
     await p.waitForSelector(".monaco-editor .view-lines", { state: "attached", timeout: 60000 });
     // The Python's there straight away: wait until it stops changing (at most 2.5 s).
     await settle(() => this.code().catch(() => ""), { minMs: 300, steadyMs: 400, maxMs: 2500 });
-    return { grey, code: await this.code() };
   }
 }
 

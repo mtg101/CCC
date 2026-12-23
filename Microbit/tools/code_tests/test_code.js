@@ -111,7 +111,7 @@ async function makecodeCase(mc, c, code) {
     if (wrong) problems.push(wrong);
     if (shown !== code) await mc.setCode(code);
   }
-  const flipped = await mc.flip();
+  const flipped = await mc.flip(code);
   const greyOk = c.grey === true; // (not c.blocks: that holds the pages' code blocks)
   if (flipped.grey !== greyOk) problems.push(greyOk ? "expected a grey <python code> block in Blocks, but it all flipped" : "part of it turns into a grey <python code> block in Blocks");
   notes.push(flipped.grey ? "Blocks: some grey" : "Blocks: flips cleanly");

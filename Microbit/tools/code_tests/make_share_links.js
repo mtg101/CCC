@@ -450,7 +450,7 @@ function writePages(links) {
         if (x.extension) await mc.addExtension(x.extension);
         await mc.setCode(x.code);
         const errors = await mc.errors();
-        const { grey } = await mc.flip();
+        const { grey } = await mc.flip(x.code);
         if (errors.length || grey) { problems.push(`${x.name}: ${errors.join("; ")}${grey ? " grey blocks" : ""}`); console.log(`FAIL  ${x.name}`); continue; }
         if (checkOnly) { console.log(`ok    ${x.name}`); continue; }
         const url = await share(mc, x.code);
