@@ -198,15 +198,16 @@ class MakeCode {
   }
 
   // Flips to Blocks: does any of it come out as a grey "<python code>" block? Then back to Python.
-  // On a busy machine (several editors side by side, or GitHub's), MakeCode now and then greys code it can turn into
-  // blocks, and keeps those blocks while the code's unchanged: so grey counts only if it's grey again after the code
-  // is put in afresh (code: the program, if the caller has it) and flipped a second time.
+  // A page that has run many programs now and then greys code MakeCode can turn into blocks, and goes on doing it
+  // (seen on GitHub and with five editors side by side, December 2026): so grey counts only if it's grey again in a
+  // brand new project (code: the program, if the caller has it). Only a grey program pays for the reload.
   async flip(code) {
     let grey = await this.toBlocksGrey();
     await this.toPython();
-    for (let tries = 0; grey && code && tries < 2; tries++) {
+    if (grey && code) {
+      await this.newProject();
       await this.setCode(code);
-      await sleep(4000);
+      await sleep(2000);
       grey = await this.toBlocksGrey();
       await this.toPython();
     }
