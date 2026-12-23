@@ -38,8 +38,8 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 `;
 
 // Week 3's typed program, broken one way at a time (the bug hunt).
-const typed = "week_3.md#2";
-const bug = (name, from, to) => ({ name: `Week 3 bug hunt: ${name}`, editor: "makecode", uses: [typed], errors: true,
+const typed = "week_3.md#1";
+const bug = (name, from, to) => ({ name: `Week 3 bug hunt: ${name}`, editor: "makecode", uses: [typed], errors: true, report: true,
   code: (b) => { if (!b[typed].includes(from)) throw new Error(`"${from}" isn't in the typed program`); return b[typed].replace(from, to); } });
 
 // The detector, put together the way its tutorial says, step by step.
@@ -136,9 +136,13 @@ module.exports = { course: BTP, file: "cases.js", cases: [
   // ---------------- Week 3: MakeCode Python ----------------
   { name: "Week 3 Start here: the dice", editor: "makecode", roundtrip: true, code: () => DICE, // a screenshot on the page
     run: { actions: ["shake", "shake", "shake"], expect: between(1, 6) } },
-  { name: "Week 3 Read your first Python: Change it (20, LOGO_UP)", editor: "makecode", 
-    code: () => DICE.replace("6", "20").replace("SHAKE", "LOGO_UP") },
-  { name: "Week 3 Functions: roll, called on shake and on A", editor: "makecode", roundtrip: true, block: "week_3.md#1",
+  { name: "Week 3 Read your first Python: Change it (20)", editor: "makecode", code: () => DICE.replace("6", "20"),
+    run: { actions: ["shake", "shake", "shake"], expect: between(1, 20) } },
+  // Week 3 Functions: is the name special? Renamed in both places, it still works; in one, a squiggle.
+  { name: "Week 3 Functions: on_gesture_shake renamed dice, in both places", editor: "makecode", code: () => DICE.replace(/on_gesture_shake/g, "dice"),
+    run: { actions: ["shake"], expect: between(1, 6) } },
+  { name: "Week 3 Functions: renamed in one place only", editor: "makecode", errors: true, report: true, code: () => DICE.replace("def on_gesture_shake", "def dice") },
+  { name: "Week 3 Functions: roll, called on shake and on A", editor: "makecode", roundtrip: true, block: "week_3.md#2",
     run: { actions: ["shake", "A"], expect: between(1, 6) } },
   { name: "Week 3 Type one yourself", editor: "makecode", block: typed,
     run: { actions: ["A", "B"], expect: ["Hello!", "HEART", "My name is Sam"] } },
@@ -148,6 +152,10 @@ module.exports = { course: BTP, file: "cases.js", cases: [
   bug("button.a", "Button.A", "button.a"),
   bug("a missing quote", '"Hello!"', '"Hello!'),
   bug("show_strng", "show_string(\"Hello", "show_strng(\"Hello"),
+  // Bug 7: no squiggle, but A does nothing and B still shows the words (MakeCode keeps one B), and part goes grey in Blocks.
+  { name: "Week 3 bug hunt: Button.B in A's line (no squiggle)", editor: "makecode", uses: [typed], grey: true,
+    code: (b) => b[typed].replace("input.on_button_pressed(Button.A,", "input.on_button_pressed(Button.B,"),
+    run: { actions: ["A", "B"], expect: ["Hello!", "My name is Sam"] } },
   { name: "Week 3 Guess the Python 1: a heartbeat", editor: "makecode", roundtrip: true, code: () =>
 `def on_forever():
     basic.show_icon(IconNames.HEART)

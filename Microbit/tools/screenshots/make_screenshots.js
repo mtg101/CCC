@@ -382,7 +382,7 @@ function pageCode(file, n = 1) { // the page's nth python block
   const m = [...md.matchAll(/^( *)```python\n([\s\S]*?)^ *```/gm)][n - 1];
   return m[2].split("\n").map((l) => l.slice(m[1].length)).join("\n");
 }
-const HELLO = pageCode("week_3.md", 2); // Week 3's Type one yourself (the bug hunt breaks it)
+const HELLO = pageCode("week_3.md", 1); // Week 3's Type one yourself (the bug hunt breaks it)
 const RACE1 = pageCode("tutorials/w4_two_races.md"); // Week 4's Race 1: seven pictures, seven pauses
 
 const GUESS = {
@@ -619,7 +619,7 @@ const SHOTS = [
     name: "btp3-roll-blocks", out: [BTP, "images/week_3/roll_blocks.png"],
     async run(mc) {
       await mc.newProject("python");
-      await mc.setPython(pageCode("week_3.md", 1)); // Functions: roll, called on shake and on A
+      await mc.setPython(pageCode("week_3.md", 2)); // Functions: roll, called on shake and on A
       await mc.toBlocks();
       return mc.blocksRect();
     },
@@ -699,19 +699,23 @@ const SHOTS = [
       // The bug hunt's program: Type one yourself's Hello, with the colon gone from the A button's def line.
       await mc.setPython(HELLO.replace("on_button_pressed_a():", "on_button_pressed_a()"));
       await sleep(3000);
-      // The squiggle is tiny, and the editor won't let it be hovered directly: move the mouse onto it.
+      // The message in View Problem (Alt+F8) rather than the hover box: it opens between the lines and pushes the
+      // code below it down, so it covers nothing.
       const box = await mc.page.evaluate(() => {
         const r = document.querySelector(".squiggly-error").getBoundingClientRect();
         return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
       });
-      await mc.page.mouse.move(box.x - 20, box.y - 20);
-      await mc.page.mouse.move(box.x, box.y, { steps: 5 });
-      await sleep(3000);
-      // Just the code and the message box over it.
+      await mc.page.mouse.click(box.x, box.y);
+      await mc.page.keyboard.press("Home");
+      await mc.page.keyboard.press("Alt+F8");
+      await sleep(2500);
+      await mc.page.mouse.move(5, 795);
+      await sleep(500);
+      // The code and the message strip in it.
       const code = await mc.codeRect(0); // from the editor's top left corner (not the toolbox or the top bar)
-      const hover = await mc.page.locator(".monaco-hover").filter({ visible: true }).first().boundingBox();
-      const r = Math.max(code.x + code.width, hover.x + hover.width + 12), b = Math.max(code.y + code.height, hover.y + hover.height + 12);
-      return { x: code.x, y: code.y, width: r - code.x, height: b - code.y };
+      const zone = await mc.page.locator(".zone-widget").filter({ visible: true }).first().boundingBox();
+      const b = Math.max(code.y + code.height, zone ? zone.y + zone.height : 0);
+      return { x: code.x, y: code.y, width: code.width + 16, height: b - code.y + 4 };
     },
   },
   ...Object.entries(GUESS).map(([key, code], i) => ({

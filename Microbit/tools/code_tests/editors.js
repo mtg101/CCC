@@ -205,7 +205,9 @@ class MakeCode {
     // The blocks are drawn about 0.6 s later: wait until the canvas stops changing (at least 1 s, at most 2.5 s).
     await settle(() => p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")].map((c) => c.textContent.length).join("/")),
       { minMs: 1000, steadyMs: 700, maxMs: 2500 });
+    // Only the canvas on show: MakeCode keeps hidden ones, which can still hold an earlier program's blocks.
     const grey = await p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")]
+      .filter((c) => { const r = c.closest("svg").getBoundingClientRect(); return r.width > 0 && r.height > 0; })
       .some((c) => c.textContent.replace(/\s+/g, " ").includes("<python code>"))); // Blockly draws its spaces as non-breaking ones
     await p.getByText("Python", { exact: true }).filter({ visible: true }).first().click();
     await p.waitForSelector(".monaco-editor .view-lines", { state: "attached", timeout: 60000 });

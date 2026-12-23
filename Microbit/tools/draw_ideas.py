@@ -14,7 +14,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         door_alarm       Week 2: a door sensor on a box: open it, and the partner's siren goes off
         headphone_plug   Week 2: where the crocodile clips go on a speaker's or headphones' plug
         blocks_to_python Week 3: on shake's two jobs, when and what to do, in the dice's blocks and its Python
-        indent_keys      Week 3: the keys for indents: Tab, Shift + Tab, Backspace and Enter
+        python_keys      Week 3: the keys for typing Python: indents, and the symbols that need Shift
         read_the_code    Week 4: read it, guess, run it, check
         treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
         rubber_duck      Week 6: explain your code out loud, and spot the bug
@@ -572,45 +572,64 @@ def blocks_to_python():
     return p
 
 
-def indent_keys():
-    """The left and right ends of a keyboard, with the keys for indents lit up."""
-    p = Pic("The keys for indents", 470)
-    U = 54                                                     # one key's width
+def python_keys():
+    """A UK keyboard's two ends, with the keys for typing Python lit up: indents, and the symbols that need Shift."""
+    p = Pic("The keys for typing Python", 560)
+    U = 50                                                     # one key's width
 
-    def key(x, y, w, label, lit=None):
+    def key(x, y, w, label, lit=None, top=None):
         fill, stroke, colour = ("#fff", "#adb5bd", "#555") if not lit else ("#fff4e6", lit, lit)
         p.add(f'<rect x="{x}" y="{y}" width="{w - 6}" height="{U - 6}" rx="7" fill="{fill}" stroke="{stroke}" '
               f'stroke-width="{4 if lit else 2}"/>')
-        p.text(x + (w - 6) / 2, y + 31, label, "name" if lit else "sub", fill=colour, font_size="17px")
+        if top:      # the Shift symbol, above the key's own one
+            p.text(x + (w - 6) / 2, y + 21, top, "name", fill=colour, font_size="23px")
+            p.text(x + (w - 6) / 2, y + 38, label, "sub", fill="#555", font_size="14px")
+        else:
+            p.text(x + (w - 6) / 2, y + 29, label, "name" if lit else "sub", fill=colour, font_size="16px")
 
-    # The left end: four rows, as on a UK keyboard.
-    x0, y0 = 40, 80
-    for i, k in enumerate(["`", "1", "2", "3", "4"]):
-        key(x0 + (i * U), y0, U, k)
+    x0, y0 = 30, 80
+    # The left end.
+    key(x0, y0, U, "`")
+    key(x0 + U, y0, U, "1", top="!")
+    key(x0 + 2 * U, y0, U, "2", RED, top='"')
+    key(x0 + 3 * U, y0, U, "3", top="£")
     key(x0, y0 + U, U * 1.5, "Tab ⇥", ORANGE)
     for i, k in enumerate("QWE"):
         key(x0 + U * 1.5 + i * U, y0 + U, U, k)
     key(x0, y0 + 2 * U, U * 1.8, "Caps Lock")
-    for i, k in enumerate("ASD"):
+    for i, k in enumerate("AS"):
         key(x0 + U * 1.8 + i * U, y0 + 2 * U, U, k)
     key(x0, y0 + 3 * U, U * 1.3, "Shift ⇧", BLUE)
-    for i, k in enumerate("\\ZX"):
+    for i, k in enumerate(["\\", "Z", "X"]):
         key(x0 + U * 1.3 + i * U, y0 + 3 * U, U, k)
-    p.text(500, y0 + 1.5 * U + 6, "…the rest of the keyboard…", "sub")
+    p.text(390, y0 + 1.5 * U + 6, "…", "big")
+    # The right end.
+    x1 = 500
+    key(x1, y0, U, "9", RED, top="(")
+    key(x1 + U, y0, U, "0", RED, top=")")
+    key(x1 + 2 * U, y0, U, "-", RED, top="_")
+    key(x1 + 3 * U, y0, U, "=", top="+")
+    key(x1 + 4 * U, y0, U * 2.3, "⟵ Backspace", GREEN)
+    key(x1 + 0.5 * U, y0 + U, U, "O")
+    key(x1 + 1.5 * U, y0 + U, U, "P")
+    key(x1 + 2.5 * U, y0 + U, U, "[", top="{")
+    key(x1 + 3.5 * U, y0 + U, U, "]", top="}")
+    key(x1 + 4.5 * U, y0 + U, U * 1.8, "Enter ↵", PURPLE)
+    key(x1 + 0.8 * U, y0 + 2 * U, U, "L")
+    key(x1 + 1.8 * U, y0 + 2 * U, U, ";", RED, top=":")
+    key(x1 + 2.8 * U, y0 + 2 * U, U, "'", top="@")
+    key(x1 + 3.8 * U, y0 + 2 * U, U, "#", top="~")
+    key(x1 + 1.3 * U, y0 + 3 * U, U, ".", top=">")
+    key(x1 + 2.3 * U, y0 + 3 * U, U, "/", top="?")
+    key(x1 + 3.3 * U, y0 + 3 * U, U * 2.2, "Shift ⇧", BLUE)
 
-    # The right end: Backspace and Enter.
-    x1 = 680
-    key(x1, y0, U, "=")
-    key(x1 + U, y0, U * 2.8, "⟵ Backspace", GREEN)
-    key(x1, y0 + U, U, "]")
-    key(x1 + U, y0 + U, U * 2.8, "Enter ↵", PURPLE)
-    key(x1, y0 + 2 * U, U, "#")
-
-    for i, (t, c) in enumerate([("Tab: push a line in (4 spaces)", ORANGE),
-                                ("Shift + Tab (hold Shift, press Tab): bring it back out", BLUE),
+    for i, (t, c) in enumerate([("Shift + a red key: the symbol on its top half:  \"  (  )  _  :", RED),
+                                ("Tab: push a line in (4 spaces).  Shift + Tab: bring it back out", ORANGE),
+                                ("Hold Shift with the other key (either Shift works)", BLUE),
                                 ("Backspace, at the start of a line: back out", GREEN),
                                 ("Enter, after a line ending in a colon (:), pushes the next line in for you", PURPLE)]):
-        p.text(60, 340 + i * 30, t, "note", fill=c, font_weight="600")
+        p.text(40, 330 + i * 30, t.replace("\\", ""), "note", fill=c, font_weight="600")
+    p.notes(500, ["A UK keyboard. On others, the symbols can be on different keys: look at the tops of the keys."])
     return p
 
 
@@ -993,7 +1012,7 @@ PICTURES = {
     "what_conducts": (BLOCKS, what_conducts),
     "headphone_plug": (BLOCKS, headphone_plug),
     "blocks_to_python": (BLOCKS, blocks_to_python),
-    "indent_keys": (BLOCKS, indent_keys),
+    "python_keys": (BLOCKS, python_keys),
     "read_the_code": (BLOCKS, read_the_code),
     "treasure_hunt": (BLOCKS, treasure_hunt),
     "rubber_duck": (BLOCKS, rubber_duck),
