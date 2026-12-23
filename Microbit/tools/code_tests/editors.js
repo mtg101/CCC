@@ -198,13 +198,13 @@ class MakeCode {
   }
 
   // Flips to Blocks: does any of it come out as a grey "<python code>" block? Then back to Python.
-  // A page that has run many programs now and then greys code MakeCode can turn into blocks, and goes on doing it
-  // (seen on GitHub and with five editors side by side, December 2026): so grey counts only if it's grey again in a
-  // brand new project (code: the program, if the caller has it). Only a grey program pays for the reload.
-  async flip(code) {
+  // A page that has run many programs now and then greys code MakeCode can turn into blocks, and goes on doing it,
+  // and on GitHub's slow machines it can look clean before the grey block's drawn (December 2026): so when the
+  // answer isn't the one expected (expectGrey), it's checked again in a brand new project (code: the program).
+  async flip(code, expectGrey = false) {
     let grey = await this.toBlocksGrey();
     await this.toPython();
-    if (grey && code) {
+    if (grey !== expectGrey && code) {
       await this.newProject();
       await this.setCode(code);
       await sleep(2000);
@@ -218,9 +218,13 @@ class MakeCode {
     const p = this.page;
     await p.getByText("Blocks", { exact: true }).filter({ visible: true }).first().click();
     await p.waitForSelector(".blocklyBlockCanvas", { state: "attached", timeout: 60000 });
-    // The blocks are drawn about 0.6 s later: wait until the canvas stops changing (at least 1 s, at most 2.5 s).
-    await settle(() => p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")].map((c) => c.textContent.length).join("/")),
-      { minMs: 1000, steadyMs: 700, maxMs: 2500 });
+    // The blocks are drawn about 0.6 s later (much later on a slow machine): wait until the canvas on show has
+    // something in it (at most 10 s), then until it stops changing (at least 1 s, at most 4 s).
+    const shown = () => p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")]
+      .filter((c) => { const r = c.closest("svg").getBoundingClientRect(); return r.width > 0 && r.height > 0; })
+      .map((c) => c.textContent.length).join("/"));
+    for (let t = 0; t < 40 && !/[1-9]/.test(await shown()); t++) await sleep(250);
+    await settle(shown, { minMs: 1000, steadyMs: 700, maxMs: 4000 });
     // Only the canvas on show: MakeCode keeps hidden ones, which can still hold an earlier program's blocks.
     return p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")]
       .filter((c) => { const r = c.closest("svg").getBoundingClientRect(); return r.width > 0 && r.height > 0; })
