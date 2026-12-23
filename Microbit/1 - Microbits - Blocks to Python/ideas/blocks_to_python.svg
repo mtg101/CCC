@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">on shake does two jobs: when, and what to do</text>
+<g transform="translate(260,-20)"><path d="M40,112 Q40,100 52,100 L330,100 Q342,100 342,112 L342,140 L80,140 L80,200 L250,200 L250,228 L52,228 Q40,228 40,216 Z" fill="#c724b1"/><rect x="80" y="140" width="335" height="60" rx="6" fill="#1e90ff"/><rect x="220" y="149" width="185" height="42" rx="21" fill="#8a2be2"/><rect x="102" y="108" width="90" height="26" rx="13" fill="#fff" opacity="0.9"/></g>
+<text x="330" y="108" class="name" style="fill:#fff;text-anchor:start">on</text>
+<text x="407" y="107" class="name" style="fill:#c724b1">shake ▾</text>
+<text x="352" y="156" class="name" style="fill:#fff;text-anchor:start">show number</text>
+<text x="572" y="156" class="name" style="fill:#fff">pick random 1 to 6</text>
+<text x="200" y="88" class="big" style="fill:#e8590c">when</text>
+<text x="690" y="160" class="big" style="fill:#2f9e44;text-anchor:start">what to do</text>
+<rect x="190" y="262" width="420" height="74" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="3"/>
+<rect x="190" y="360" width="462" height="40" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+<text x="202" y="292" class="msg" style="text-anchor:start;font-size:16px;font-weight:600" xml:space="preserve">def on_gesture_shake():</text>
+<text x="238" y="322" class="msg" style="text-anchor:start;font-size:16px;font-weight:600" xml:space="preserve">basic.show_number(randint(1, 6))</text>
+<text x="202" y="386" class="msg" style="text-anchor:start;font-size:16px;font-weight:600" xml:space="preserve">input.on_gesture(Gesture.SHAKE, on_gesture_shake)</text>
+<text x="625" y="296" class="sub" style="fill:#2f9e44;text-anchor:start;font-size:16px">a function, called</text>
+<text x="625" y="318" class="sub" style="fill:#2f9e44;text-anchor:start;font-size:16px">on_gesture_shake</text>
+<text x="667" y="386" class="sub" style="fill:#e8590c;text-anchor:start;font-size:16px">if it's shaken, run on_gesture_shake</text>
+<path d="M560,184 L560.0,242.0" fill="none" stroke="#2f9e44" stroke-width="4" stroke-linecap="round"/>
+<polygon points="560,256 553.0,241.6 567.0,241.6" fill="#2f9e44"/>
+<path d="M262,100 L140,100 L140,380" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,380 L170.0,380.0" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="184,380 169.6,387.0 169.6,373.0" fill="#e8590c"/>
+<text x="60" y="444" class="note">Python puts them the other way round: first what to do (the def), then when to do it.</text></svg>

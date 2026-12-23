@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit scrolls an error about line 7, but line 7 looks right to me", not just "it's broken".
 
-Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't, like **talk** and play **four sounds at once**.
+Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't, like **talk**: you'll start with that. (Why bother with real Python? See [the end of the page](#why-real-python).)
 
 **Coming up, at the end:** this week's big project, a talking adventure: a story your micro:bit tells out loud, where you choose what happens. First, a warm up, to get you there.
 
@@ -28,15 +28,16 @@ The first two lines ask for the parts of Python you need: `from microbit import 
 
 Press **▶** on the simulator to try it, then [send it to your micro:bit](#send-it-to-your-microbit). Make it say your name. Make it say something silly. Hard to hear? Show it on the lights too, with `display.scroll("Hello!")`.
 
+MakeCode can't talk: that's one of the [things only real Python can do](#why-real-python).
+
 ### Today
 Each one opens in a new tab. Go in order.
 
 **Warm up:**
-1. **Things only MicroPython can do:** you've made it talk. Now **[four sounds at once](tutorials/w5_techno.md)**: try to play two tunes at once in MakeCode's blocks (you can't), then send a song from the Techno:bit tracker to your micro:bit and hear MicroPython play four.
-2. **[What's different from MakeCode](tutorials/w5_whats_different.md):** a quick look round the editor, then no "on button pressed" here: a loop that keeps checking instead.
-3. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
+1. **[What's different from MakeCode](tutorials/w5_whats_different.md):** a quick look round the editor, then no "on button pressed" here: a loop that keeps checking instead.
+2. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
    - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
-4. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
+3. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
 
 **This week's big project: a talking adventure**
 
@@ -44,10 +45,10 @@ Everything from the warm up, in one program: your micro:bit tells a story out lo
 
 ![Today's big project, a talking adventure: from a dark cave, A walks outside to a forest and B lights a torch in a tunnel full of gold; the forest's A climbs a tree to home, and you win; the tunnel's A goes deeper, to a dragon, which lets you past to the forest if you give it your gold.](ideas/choose_story.png)
 
-5. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
+4. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
 
 ### More
-- **[Make your own music](tutorials/w5_techno.md#more-make-your-own-music)** in the Techno:bit tracker: your own beats, more example songs, the full Tracker, and lights that play along.
+- **[Four sounds at once](tutorials/w5_techno.md):** blocks can only play one tune at a time. Send a song from the Techno:bit tracker to your micro:bit and hear MicroPython play four. Then [make your own music](tutorials/w5_techno.md#more-make-your-own-music).
 - **[Find your way round the editor](tutorials/w5_editor.md):** the full tour: where the help is, the hidden extras in **API**, the sensors and the popup list.
 - The official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop as the adventure. Press **Open in Python** on its page to open it in the editor.
 - **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
@@ -58,6 +59,15 @@ Everything from the warm up, in one program: your micro:bit tells a story out lo
 - The official **[Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python)**: how noisy is it? A bar chart from the microphone.
 - **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.
   - Then the official **[Sound logger](https://microbit.org/projects/make-it-code-it/sound-logger/?editor=python)**: log how loud it gets, over time.
+
+### Why real Python?
+MakeCode's Python is made to flip into blocks, so it can only do what the blocks can. **MicroPython** is the Python programmers really use on the micro:bit, and it's the same language that runs on big computers: what you learn here carries on working, all the way to websites, science and games. Some things only it can do:
+- **Talk:** you did it at the start, with `speech`.
+- **Four sounds at once:** the [Techno:bit tracker](tutorials/w5_techno.md) plays a whole band (drums, bass, harmony and melody) on one micro:bit. Blocks have one voice.
+- **Python's own tricks:** [ready-made animations, pictures with brightness, enormous numbers, backwards words and a dictionary](tutorials/w5_real_python_tricks.md).
+- **Bigger programs:** your own functions, lists and loops, as long as you like, like the talking adventure. And no blocks to drag about: once you can type, typing is faster.
+
+Next week's treasure hunt is in MicroPython too, and so is the next course, **Python Hackers**: circuits, robots and remote controls.
 
 ### Send it to your micro:bit
 Try your code in the editor's simulator first. Then plug your micro:bit in with the USB cable and click **Send to micro:bit**.

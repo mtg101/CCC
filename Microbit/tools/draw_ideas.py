@@ -13,6 +13,8 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         pressure_pad     Week 2: a pressure pad: two foils that touch when you press
         door_alarm       Week 2: a door sensor on a box: open it, and the partner's siren goes off
         headphone_plug   Week 2: where the crocodile clips go on a speaker's or headphones' plug
+        blocks_to_python Week 3: on shake's two jobs, when and what to do, in the dice's blocks and its Python
+        indent_keys      Week 3: the keys for indents: Tab, Shift + Tab, Backspace and Enter
         read_the_code    Week 4: read it, guess, run it, check
         treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
         rubber_duck      Week 6: explain your code out loud, and spot the bug
@@ -527,6 +529,91 @@ def headphone_plug():
     return p
 
 
+def blocks_to_python():
+    """The dice in Blocks and in Python: on shake's two jobs, when (orange) and what to do (green), and where each goes."""
+    INPUT, BASIC, MATH = "#c724b1", "#1e90ff", "#8a2be2"      # MakeCode's Input, Basic and Math drawers
+    WHEN, WHAT = ORANGE, GREEN
+    p = Pic("on shake does two jobs: when, and what to do", 470)
+
+    # The blocks, at the top: on shake (its top, left side and bottom), with show number and pick random inside it.
+    g = []
+    g.append(f'<path d="M40,112 Q40,100 52,100 L330,100 Q342,100 342,112 L342,140 L80,140 L80,200 L250,200 L250,228 '
+             f'L52,228 Q40,228 40,216 Z" fill="{INPUT}"/>')
+    g.append(f'<rect x="80" y="140" width="335" height="60" rx="6" fill="{BASIC}"/>')
+    g.append(f'<rect x="220" y="149" width="185" height="42" rx="21" fill="{MATH}"/>')
+    g.append('<rect x="102" y="108" width="90" height="26" rx="13" fill="#fff" opacity="0.9"/>')
+    p.add('<g transform="translate(260,-20)">' + "".join(g) + "</g>")
+    p.text(330, 108, "on", "name", fill="#fff", text_anchor="start")
+    p.text(407, 107, "shake ▾", "name", fill=INPUT)
+    p.text(352, 156, "show number", "name", fill="#fff", text_anchor="start")
+    p.text(572, 156, "pick random 1 to 6", "name", fill="#fff")
+    p.text(200, 88, "when", "big", fill=WHEN)
+    p.text(690, 160, "what to do", "big", fill=WHAT, text_anchor="start")
+
+    # The Python, underneath: the what (the def and the line inside it) in green, then the when in orange.
+    p.add(f'<rect x="190" y="262" width="420" height="74" rx="8" fill="#ebfbee" stroke="{WHAT}" stroke-width="3"/>')
+    p.add(f'<rect x="190" y="360" width="462" height="40" rx="8" fill="#fff4e6" stroke="{WHEN}" stroke-width="3"/>')
+    def code(y, t, indent=0):
+        p.add(f'<text x="{202 + indent * 36}" y="{y}" class="msg" style="text-anchor:start;font-size:16px;font-weight:600" '
+              f'xml:space="preserve">{escape(t)}</text>')
+    code(292, "def on_gesture_shake():")
+    code(322, "basic.show_number(randint(1, 6))", indent=1)
+    code(386, "input.on_gesture(Gesture.SHAKE, on_gesture_shake)")
+    p.text(625, 296, "a function, called", "sub", fill=WHAT, text_anchor="start", font_size="16px")
+    p.text(625, 318, "on_gesture_shake", "sub", fill=WHAT, text_anchor="start", font_size="16px")
+    p.text(667, 386, "if it's shaken, run on_gesture_shake", "sub", fill=WHEN, text_anchor="start", font_size="16px")
+
+    # Each job to where it goes. Python puts the when last.
+    p.arrow(560, 184, 560, 256, WHAT, width=4)
+    p.add(f'<path d="M262,100 L140,100 L140,380" fill="none" stroke="{WHEN}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
+    p.arrow(140, 380, 184, 380, WHEN, width=4)
+
+    p.notes(444, ["Python puts them the other way round: first what to do (the def), then when to do it."])
+    return p
+
+
+def indent_keys():
+    """The left and right ends of a keyboard, with the keys for indents lit up."""
+    p = Pic("The keys for indents", 470)
+    U = 54                                                     # one key's width
+
+    def key(x, y, w, label, lit=None):
+        fill, stroke, colour = ("#fff", "#adb5bd", "#555") if not lit else ("#fff4e6", lit, lit)
+        p.add(f'<rect x="{x}" y="{y}" width="{w - 6}" height="{U - 6}" rx="7" fill="{fill}" stroke="{stroke}" '
+              f'stroke-width="{4 if lit else 2}"/>')
+        p.text(x + (w - 6) / 2, y + 31, label, "name" if lit else "sub", fill=colour, font_size="17px")
+
+    # The left end: four rows, as on a UK keyboard.
+    x0, y0 = 40, 80
+    for i, k in enumerate(["`", "1", "2", "3", "4"]):
+        key(x0 + (i * U), y0, U, k)
+    key(x0, y0 + U, U * 1.5, "Tab ⇥", ORANGE)
+    for i, k in enumerate("QWE"):
+        key(x0 + U * 1.5 + i * U, y0 + U, U, k)
+    key(x0, y0 + 2 * U, U * 1.8, "Caps Lock")
+    for i, k in enumerate("ASD"):
+        key(x0 + U * 1.8 + i * U, y0 + 2 * U, U, k)
+    key(x0, y0 + 3 * U, U * 1.3, "Shift ⇧", BLUE)
+    for i, k in enumerate("\\ZX"):
+        key(x0 + U * 1.3 + i * U, y0 + 3 * U, U, k)
+    p.text(500, y0 + 1.5 * U + 6, "…the rest of the keyboard…", "sub")
+
+    # The right end: Backspace and Enter.
+    x1 = 680
+    key(x1, y0, U, "=")
+    key(x1 + U, y0, U * 2.8, "⟵ Backspace", GREEN)
+    key(x1, y0 + U, U, "]")
+    key(x1 + U, y0 + U, U * 2.8, "Enter ↵", PURPLE)
+    key(x1, y0 + 2 * U, U, "#")
+
+    for i, (t, c) in enumerate([("Tab: push a line in (4 spaces)", ORANGE),
+                                ("Shift + Tab (hold Shift, press Tab): bring it back out", BLUE),
+                                ("Backspace, at the start of a line: back out", GREEN),
+                                ("Enter, after a line ending in a colon (:), pushes the next line in for you", PURPLE)]):
+        p.text(60, 340 + i * 30, t, "note", fill=c, font_weight="600")
+    return p
+
+
 def read_the_code():
     p = Pic("Read the code: guess before you run it", 330)
     steps = [("1. Read it", "line by line,", "together"), ("2. Guess", "write down what", "it will show"),
@@ -905,6 +992,8 @@ PICTURES = {
     "door_alarm": (BLOCKS, door_alarm),
     "what_conducts": (BLOCKS, what_conducts),
     "headphone_plug": (BLOCKS, headphone_plug),
+    "blocks_to_python": (BLOCKS, blocks_to_python),
+    "indent_keys": (BLOCKS, indent_keys),
     "read_the_code": (BLOCKS, read_the_code),
     "treasure_hunt": (BLOCKS, treasure_hunt),
     "rubber_duck": (BLOCKS, rubber_duck),

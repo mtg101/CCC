@@ -24,9 +24,19 @@ A micro:bit is a tiny real computer, with lights, buttons, sensors, a speaker an
 ![The simulator's micro:bit showing a red heart on its lights.](images/week_1/heart.png)
 
 ### Today
-Each one opens in a new tab.
-1. **[The tour](tutorials/w1_tour.md):** names, buttons, sounds, a dice, sensors that see, hear and feel, and radio messages to a friend. **Done a micro:bit class with us before?** You've done the tour: skip to step 2.
-2. **[Invent a machine](tutorials/w1_invent_a_machine.md):** join three things together with an **if**. What will yours do?
+Each link opens a MakeCode tutorial in a new tab. Try everything in the simulator first (a slider for each sensor appears once your code uses it), then [download it to your micro:bit](#getting-started-an-assistant-will-show-you).
+1. **The tour:** what the micro:bit can do. Go in order, or skip around. **Done a micro:bit class with us before?** You've done the tour: skip to step 2.
+   - **A name badge:** [Name Tag](https://makecode.microbit.org/#tutorial:/projects/name-tag). Scroll your **first name** (or a nickname).
+   - **Buttons and sounds:** [Smiley Buttons](https://makecode.microbit.org/#tutorial:/projects/smiley-buttons), then add a **play sound** (in **Music**) with each face.
+   - **Shake it:** [Dice](https://makecode.microbit.org/#tutorial:/projects/dice). The **accelerometer** feels movement. In the simulator, click **SHAKE**.
+   - **Light:** [Light Level Meter](https://makecode.microbit.org/#tutorial:/projects/light-level-meter). Cover it with your hand.
+   - **Sound:** an **on loud sound** block (in **Input**) with a **show icon** inside. Clap! More: [Clap Lights](https://makecode.microbit.org/#tutorial:/projects/v2-clap-lights).
+   - **Touch:** an **on logo pressed** block with a **play sound** inside, then touch the gold logo. More: [Pet Hamster](https://makecode.microbit.org/#tutorial:/projects/v2-pet-hamster).
+   - **Radio:** [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat), messages to a friend's micro:bit. You both need the same **radio group** number (like a walkie-talkie channel): ask an assistant which one. Then work out how to make a sound when a message arrives.
+2. **Invent a machine:** join **three** things together with an **if** (in **Logic**: it only runs what's inside when something is true). One class made this: cover the lights, shout at it, and it rolls a dice; a 6 plays a tune! Start a **New Project**.
+   - **Plan it first:** "when ___ happens, and ___, then ___".
+   - **Blocks to try:** **light level**, **sound level**, **temperature**, **on shake**, **on logo pressed** (in **Input**), **pick random** (in **Math**), **play melody** (in **Music**). Checking a sensor? Put the **if** inside a **forever**, so it keeps checking.
+   - **Stuck for an idea?** A **night light** (dark: light up; light: clear). A **grumpy thermometer** (press A for the temperature; too hot, a sad face). A **clap counter** (each clap adds 1 to a **variable**, a named box for a number, from **Variables**; A shows it). A **mood dice** (shake for a random face and sound).
 3. **Change it:** whatever you made, what happens if you change *that number*? Can you make it happen on a *different* button? Only *sometimes*?
 
 ### More

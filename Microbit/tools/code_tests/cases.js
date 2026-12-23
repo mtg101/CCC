@@ -14,7 +14,7 @@
 //     (show_number and show_string in MakeCode; display.scroll, display.show and speech.say in
 //     MicroPython), so the test can read it.
 //   MakeCode only: flips to Blocks and back. It must flip with no grey "<python code>" block
-//     (blocks: false if a page says it can't). roundtrip: true where a page shows the Python MakeCode
+//     (grey: true where Blocks can't show it and its page never flips it). roundtrip: true where a page shows the Python MakeCode
 //     writes from blocks: then it must come back with the same lines (MakeCode moves code about, so
 //     not in order). extension: "neopixel" adds an extension first.
 //   MicroPython only: the editor's own red underlines must be empty (lintOk: true if the case breaks it
@@ -31,8 +31,14 @@ const oneOf = (list, prefix = "") => (lines) => lines.length >= 1 && lines.every
 const answersIn = (code) => [...code.matchAll(/"([^"]+)"/g)].map((m) => m[1]);
 const MP = "from microbit import *\n";
 
+// Week 3's dice, as its Start here shows it (a screenshot, made from the same code by make_screenshots.js).
+const DICE = `def on_gesture_shake():
+    basic.show_number(randint(1, 6))
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+`;
+
 // Week 3's typed program, broken one way at a time (the bug hunt).
-const typed = "tutorials/w3_type_your_own.md#1";
+const typed = "week_3.md#2";
 const bug = (name, from, to) => ({ name: `Week 3 bug hunt: ${name}`, editor: "makecode", uses: [typed], errors: true,
   code: (b) => { if (!b[typed].includes(from)) throw new Error(`"${from}" isn't in the typed program`); return b[typed].replace(from, to); } });
 
@@ -128,15 +134,17 @@ const said = (l) => l.filter((x) => x.startsWith("say: "));
 
 module.exports = { course: BTP, file: "cases.js", cases: [
   // ---------------- Week 3: MakeCode Python ----------------
-  { name: "Week 3 Start here: the dice", editor: "makecode", roundtrip: true, block: "week_3.md#1",
+  { name: "Week 3 Start here: the dice", editor: "makecode", roundtrip: true, code: () => DICE, // a screenshot on the page
     run: { actions: ["shake", "shake", "shake"], expect: between(1, 6) } },
-  { name: "Week 3 Read your first Python: the dice", editor: "makecode", roundtrip: true, block: "tutorials/w3_read_python.md#1" },
-  { name: "Week 3 Read your first Python: Change it (20, LOGO_UP)", editor: "makecode", uses: ["tutorials/w3_read_python.md#1"],
-    code: (b) => b["tutorials/w3_read_python.md#1"].replace("6", "20").replace("SHAKE", "LOGO_UP") },
+  { name: "Week 3 Read your first Python: Change it (20, LOGO_UP)", editor: "makecode", 
+    code: () => DICE.replace("6", "20").replace("SHAKE", "LOGO_UP") },
+  { name: "Week 3 Functions: roll, called on shake and on A", editor: "makecode", roundtrip: true, block: "week_3.md#1",
+    run: { actions: ["shake", "A"], expect: between(1, 6) } },
   { name: "Week 3 Type one yourself", editor: "makecode", block: typed,
     run: { actions: ["A", "B"], expect: ["Hello!", "HEART", "My name is Sam"] } },
   bug("no : on a def", "def on_button_pressed_a():", "def on_button_pressed_a()"),
   bug("no indent", "    basic.show_icon(", "basic.show_icon("),
+  bug("one space too many", "\ninput.on_button_pressed(Button.A", "\n input.on_button_pressed(Button.A"),
   bug("button.a", "Button.A", "button.a"),
   bug("a missing quote", '"Hello!"', '"Hello!'),
   bug("show_strng", "show_string(\"Hello", "show_strng(\"Hello"),
@@ -334,7 +342,8 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
   { name: "Week 4 A magic 8-ball", editor: "makecode", block: "tutorials/w4_magic_8ball.md#1",
     run: { actions: ["shake", "shake"], expect: (l, code) => oneOf(answersIn(code))(l) } },
   { name: "Week 4 Race 1: everything twice as fast", editor: "makecode", block: "tutorials/w4_two_races.md#1" },
-  { name: "Week 4 Race 2: the 7 times table", editor: "makecode", block: "tutorials/w4_two_races.md#2",
+  { name: "Week 4 Race 2: the 7 times table", editor: "makecode", grey: true, // Blocks can't show range(1, 13) (its page never flips it)
+    block: "tutorials/w4_two_races.md#2",
     run: { actions: ["A"], wait: 3000, expect: ["7", "14", "21", "28", "35", "42", "49", "56", "63", "70", "77", "84"] } },
   { name: "Week 4 Loops and lists: a loop", editor: "makecode", block: "tutorials/w4_loops_and_lists.md#1" },
   { name: "Week 4 Loops and lists: a tune from a list", editor: "makecode", block: "tutorials/w4_loops_and_lists.md#2" },
@@ -343,7 +352,8 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
     for x in range(5):
         led.plot(x, y)
 ` },
-  { name: "Week 4 Loops and lists: a list of pictures (IconNames.DUCK)", editor: "makecode", code: () =>
+  { name: "Week 4 Loops and lists: a list of pictures (IconNames.DUCK)", editor: "makecode", grey: true, // Blocks can't show show_icon(picture): a picture from a list (its page never flips it)
+    code: () =>
 `pictures = [IconNames.HEART, IconNames.HAPPY, IconNames.DUCK]
 def on_forever():
     for picture in pictures:
@@ -365,7 +375,8 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
   { name: "Week 4 Read the code 1", editor: "makecode", block: "tutorials/w4_read_the_code.md#1", run: { expect: ["10"] } },
   { name: "Week 4 Read the code 2", editor: "makecode", block: "tutorials/w4_read_the_code.md#2", run: { expect: ["0", "1", "2"] } },
   { name: "Week 4 Read the code 3", editor: "makecode", block: "tutorials/w4_read_the_code.md#3", run: { expect: ["fish"] } },
-  { name: "Week 4 Read the code 4", editor: "makecode", block: "tutorials/w4_read_the_code.md#4", run: { expect: ["10"] } },
+  { name: "Week 4 Read the code 4", editor: "makecode", grey: true, // Blocks can't show range(1, 5) (its page never flips it)
+    block: "tutorials/w4_read_the_code.md#4", run: { expect: ["10"] } },
   { name: "Week 4 Read the code 5", editor: "makecode", block: "tutorials/w4_read_the_code.md#5", run: { expect: ["25"] } },
   ...[1, 2, 3, 4].map((step) => ({ name: `Week 4 Copy me: step ${step}`, editor: "makecode",
     uses: copyUses(copySteps[step - 1]), code: (b) => copyMe(b, step) })),
@@ -409,7 +420,8 @@ def on_received_number(receivedNumber):
         basic.show_string(".")
 radio.on_received_number(on_received_number)
 ` },
-  { name: "Week 4 challenge 3: pictures at your speed (global speed)", editor: "makecode", code: () =>
+  { name: "Week 4 challenge 3: pictures at your speed (global speed)", editor: "makecode", grey: true, // Blocks can't show show_icon(picture): a picture from a list (its page never flips it)
+    code: () =>
 `speed = 500
 pictures = [IconNames.HEART, IconNames.SMALL_HEART]
 def on_button_pressed_a():
@@ -447,7 +459,8 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
         led.unplot(4, y)
 basic.forever(on_forever)
 ` },
-  { name: "Week 4 challenge 6: fill it up (range(4, -1, -1) counts backwards)", editor: "makecode", report: true, code: () =>
+  { name: "Week 4 challenge 6: fill it up (range(4, -1, -1) counts backwards)", editor: "makecode", grey: true, // Blocks can't show range(4, -1, -1) (its page never flips it)
+    report: true, code: () =>
 `for y in range(5):
     for x in range(5):
         led.plot(x, y)

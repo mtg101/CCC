@@ -377,12 +377,12 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 `;
 
 // A tutorial page's first program (its first ```python block, indents under a numbered step taken off).
-function pageCode(file) {
+function pageCode(file, n = 1) { // the page's nth python block
   const md = fs.readFileSync(path.join(MICROBIT, BTP, file), "utf8").replace(/\r/g, "");
-  const m = md.match(/^( *)```python\n([\s\S]*?)^ *```/m);
+  const m = [...md.matchAll(/^( *)```python\n([\s\S]*?)^ *```/gm)][n - 1];
   return m[2].split("\n").map((l) => l.slice(m[1].length)).join("\n");
 }
-const HELLO = pageCode("tutorials/w3_type_your_own.md"); // Week 3's Type one yourself (the bug hunt breaks it)
+const HELLO = pageCode("week_3.md", 2); // Week 3's Type one yourself (the bug hunt breaks it)
 const RACE1 = pageCode("tutorials/w4_two_races.md"); // Week 4's Race 1: seven pictures, seven pauses
 
 const GUESS = {
@@ -601,6 +601,34 @@ const SHOTS = [
     async run(mc) {
       await mc.newProject("python");
       await mc.setPython(DICE);
+      await mc.toBlocks();
+      return mc.blocksRect();
+    },
+  },
+  {
+    name: "btp3-dice-python", out: [BTP, "images/week_3/dice_python.png"], // Start here: the dice, flipped (the code tests' DICE too)
+    async run(mc) {
+      await mc.newProject("python");
+      await mc.setPython(DICE);
+      await sleep(1500);
+      const r = await mc.codeRect(0); // from the editor's top left corner: no toolbar, no empty line 4
+      return { ...r, width: r.width + 16, height: r.height + 4 };
+    },
+  },
+  {
+    name: "btp3-roll-blocks", out: [BTP, "images/week_3/roll_blocks.png"],
+    async run(mc) {
+      await mc.newProject("python");
+      await mc.setPython(pageCode("week_3.md", 1)); // Functions: roll, called on shake and on A
+      await mc.toBlocks();
+      return mc.blocksRect();
+    },
+  },
+  {
+    name: "btp3-hello-blocks", out: [BTP, "images/week_3/hello_blocks.png"],
+    async run(mc) {
+      await mc.newProject("python");
+      await mc.setPython(HELLO);
       await mc.toBlocks();
       return mc.blocksRect();
     },
@@ -1091,30 +1119,11 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 `;
 
-// One shake before the recording starts (the simulator's first can go missing, and the SHAKE button appears).
-const SHAKE_ONCE = async (mc) => { await mc.shake(); await sleep(1500); };
-
 const SIM_SHOTS = [
   simShot("btp1-heart", "images/week_1/heart.png", SIM.heart),
-  // Five shakes, five different numbers (fixRandom: randint's answers in a set order).
-  simShot("btp1-dice", "images/week_1/dice.gif", DICE, async (mc) => {
-    for (let i = 0; i < 5; i++) { await mc.shake(); await sleep(1300); }
-  }, { gif: true, warmup: async (mc) => { await mc.fixRandom([3, 6, 1, 5, 2]); await SHAKE_ONCE(mc); } }),
   simShot("btp1-chat", "images/week_1/chat.gif", SIM.chat, async (mc) => { await sleep(500); await mc.press("A", 0); await sleep(3000); },
     { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => { await mc.press("A", 0); await sleep(3500); } }),
   simShot("btp2-morse", "images/week_2/morse.png", SIM.morse, async (mc) => { await mc.press("B", 0); await sleep(800); }),
-  simShot("btp1-machine", "images/week_1/mood_dice.gif", `def on_gesture_shake():
-    face = randint(1, 3)
-    if face == 1:
-        basic.show_icon(IconNames.HAPPY)
-    elif face == 2:
-        basic.show_icon(IconNames.SAD)
-    else:
-        basic.show_icon(IconNames.SURPRISED)
-input.on_gesture(Gesture.SHAKE, on_gesture_shake)
-`, async (mc) => {
-    for (let i = 0; i < 5; i++) { await mc.shake(); await sleep(1200); }
-  }, { gif: 6000, warmup: async (mc) => { await mc.fixRandom([1, 2, 3, 2, 1]); await SHAKE_ONCE(mc); } }), // happy, sad, surprised, sad, happy
   simShot("btp3-hello", "images/week_3/hello.gif", `basic.show_string("Hello!")
 
 def on_button_pressed_a():

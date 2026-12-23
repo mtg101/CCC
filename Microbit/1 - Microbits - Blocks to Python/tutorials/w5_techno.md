@@ -16,7 +16,7 @@ Blocks can only play **one sound at a time**. Real **MicroPython** can mix sever
    - **Send to micro:bit** doesn't work? Press **Download .hex** and drag the file onto the **MICROBIT** drive.
    - **Too quiet?** The micro:bit's speaker is small, and a classroom's noisy. Ask an assistant for a pair of wired headphones (or a speaker) on crocodile clips: pin 0 to the plug's tip, GND to the part nearest the cable (on headsets with a microphone, the next part along). How: [Techno:bit extras](../../techno_bit_extras.md).
 
-Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: [what's different from MakeCode](w5_whats_different.md).
+Done? Go back to the tab with [Week 5's page](../week_5.md), or carry on below and make your own music.
 
 ### More: make your own music
 For when you've finished the week, or at home: the tracker can do much more.

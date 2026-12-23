@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">The keys for indents</text>
+<rect x="40" y="80" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="64.0" y="111" class="sub" style="fill:#555;font-size:17px">`</text>
+<rect x="94" y="80" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="118.0" y="111" class="sub" style="fill:#555;font-size:17px">1</text>
+<rect x="148" y="80" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="172.0" y="111" class="sub" style="fill:#555;font-size:17px">2</text>
+<rect x="202" y="80" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="226.0" y="111" class="sub" style="fill:#555;font-size:17px">3</text>
+<rect x="256" y="80" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="280.0" y="111" class="sub" style="fill:#555;font-size:17px">4</text>
+<rect x="40" y="134" width="75.0" height="48" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/>
+<text x="77.5" y="165" class="name" style="fill:#e8590c;font-size:17px">Tab ⇥</text>
+<rect x="121.0" y="134" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="145.0" y="165" class="sub" style="fill:#555;font-size:17px">Q</text>
+<rect x="175.0" y="134" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="199.0" y="165" class="sub" style="fill:#555;font-size:17px">W</text>
+<rect x="229.0" y="134" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="253.0" y="165" class="sub" style="fill:#555;font-size:17px">E</text>
+<rect x="40" y="188" width="91.2" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="85.6" y="219" class="sub" style="fill:#555;font-size:17px">Caps Lock</text>
+<rect x="137.2" y="188" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="161.2" y="219" class="sub" style="fill:#555;font-size:17px">A</text>
+<rect x="191.2" y="188" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="215.2" y="219" class="sub" style="fill:#555;font-size:17px">S</text>
+<rect x="245.2" y="188" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="269.2" y="219" class="sub" style="fill:#555;font-size:17px">D</text>
+<rect x="40" y="242" width="64.2" height="48" rx="7" fill="#fff4e6" stroke="#3b6fd8" stroke-width="4"/>
+<text x="72.1" y="273" class="name" style="fill:#3b6fd8;font-size:17px">Shift ⇧</text>
+<rect x="110.2" y="242" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="134.2" y="273" class="sub" style="fill:#555;font-size:17px">\</text>
+<rect x="164.2" y="242" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="188.2" y="273" class="sub" style="fill:#555;font-size:17px">Z</text>
+<rect x="218.2" y="242" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="242.2" y="273" class="sub" style="fill:#555;font-size:17px">X</text>
+<text x="500" y="167.0" class="sub">…the rest of the keyboard…</text>
+<rect x="680" y="80" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="704.0" y="111" class="sub" style="fill:#555;font-size:17px">=</text>
+<rect x="734" y="80" width="145.2" height="48" rx="7" fill="#fff4e6" stroke="#2f9e44" stroke-width="4"/>
+<text x="806.6" y="111" class="name" style="fill:#2f9e44;font-size:17px">⟵ Backspace</text>
+<rect x="680" y="134" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="704.0" y="165" class="sub" style="fill:#555;font-size:17px">]</text>
+<rect x="734" y="134" width="145.2" height="48" rx="7" fill="#fff4e6" stroke="#8b3fd1" stroke-width="4"/>
+<text x="806.6" y="165" class="name" style="fill:#8b3fd1;font-size:17px">Enter ↵</text>
+<rect x="680" y="188" width="48" height="48" rx="7" fill="#fff" stroke="#adb5bd" stroke-width="2"/>
+<text x="704.0" y="219" class="sub" style="fill:#555;font-size:17px">#</text>
+<text x="60" y="340" class="note" style="fill:#e8590c;font-weight:600">Tab: push a line in (4 spaces)</text>
+<text x="60" y="370" class="note" style="fill:#3b6fd8;font-weight:600">Shift + Tab (hold Shift, press Tab): bring it back out</text>
+<text x="60" y="400" class="note" style="fill:#2f9e44;font-weight:600">Backspace, at the start of a line: back out</text>
+<text x="60" y="430" class="note" style="fill:#8b3fd1;font-weight:600">Enter, after a line ending in a colon (:), pushes the next line in for you</text></svg>

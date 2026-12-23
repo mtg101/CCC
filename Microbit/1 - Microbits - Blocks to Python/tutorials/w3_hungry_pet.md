@@ -38,4 +38,4 @@ Flip to Blocks: where did your variables go? Then flip back and change the Pytho
 
 ---
 
-Done? Go back to the tab with [Week 3's page](../week_3.md) for this week's big project: [a pet to look after](w3_pet_project.md), which grows this pet.
+Done? Go back to the tab with [Week 3's page](../week_3.md) for **More**: [a pet to look after](w3_pet_project.md) grows this pet.

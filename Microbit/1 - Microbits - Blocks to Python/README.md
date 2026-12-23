@@ -9,14 +9,14 @@ A 6-week course on the **BBC micro:bit**: BBC as in the British Broadcasting Cor
 |---|---|---|---|
 | 1 | [**Hello micro:bit**](https://mtg101.github.io/CCC/mb-btp-1) ([Markdown](week_1.md)) | A tour of what the micro:bit can do: lights, buttons, sensors, sound, radio | On your own |
 | 2 | [**Radio and Clips**](https://mtg101.github.io/CCC/mb-btp-2) ([Markdown](week_2.md)) | micro:bits talk to each other, and the pins control things outside: a fruit piano, a light strip, a door alarm | **Pairs** |
-| 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | Why programmers type their code. Flip Week 1's dice to Python, read it line by line against the blocks, type your first program, then a pet to look after: your first big program | On your own |
+| 3 | [**Blocks Are Python Too**](https://mtg101.github.io/CCC/mb-btp-3) ([Markdown](week_3.md)) | Why programmers type their code. Flip Week 1's dice to Python, read it line by line against the blocks, make your own blocks (functions), type your first program, fix its bugs, and variables | On your own |
 | 4 | [**Why Type? Blocks vs Python**](https://mtg101.github.io/CCC/mb-btp-4) ([Markdown](week_4.md)) | The same jobs in Blocks and in Python, side by side: lists, loops, find and replace, the debugger, then Copy me, a memory game | **Pairs** |
-| 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk and play four sounds at once (blocks can't), a loop instead of events, finding bugs with `print`, the light strip with your own function, then a talking adventure where you choose | On your own (a light strip between two) |
+| 5 | [**Real Python**](https://mtg101.github.io/CCC/mb-btp-5) ([Markdown](week_5.md)) | MicroPython on python.microbit.org: make it talk (blocks can't), a loop instead of events, finding bugs with `print`, the light strip with your own function, then a talking adventure where you choose | On your own (a light strip between two) |
 | 6 | [**Radio Treasure Hunt**](https://mtg101.github.io/CCC/mb-btp-6) ([Markdown](week_6.md)) | Hide a beacon, and find the other pair's with a detector you write in Python: measure the radio signal around our rooms, tune your detector's levels to match, then hunt | **Pairs** |
 
 Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 
-Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (the core), and **More** for anyone who finishes. Each step links to its own tutorial page, as Week 1 links to MakeCode's: ours are in [tutorials/](tutorials/), named by week (`w3_bug_hunt.md`).
+Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (the core), and **More** for anyone who finishes. Each step links to its own tutorial page: ours are in [tutorials/](tutorials/), named by week (`w3_hungry_pet.md`). Two weeks keep it on the page: Week 1's tour links straight to MakeCode's tutorials, and Week 3 writes out its start of Python (read it, type it, bug hunt).
 
 ## Links
 

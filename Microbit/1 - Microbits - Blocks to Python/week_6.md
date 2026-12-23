@@ -42,6 +42,10 @@ For while the other pair is hiding, after the hunt, or if you finish early. For 
 - The official **[Send a smile](https://microbit.org/projects/make-it-code-it/send-a-smile/?editor=python)** (the simplest radio message), **[Tell me a secret](https://microbit.org/projects/make-it-code-it/tell-me-a-secret/?editor=python)** (answer questions in secret) and **[Teleporting duck](https://microbit.org/projects/make-it-code-it/teleporting-duck/?editor=python)** (a duck that flies from one micro:bit to the other).
 - **[Tests that check your code for you](tutorials/w6_tests.md):** how real programmers stop old bugs coming back.
 
+**Anything micro:bit:** it's the last class, so make whatever you like, as long as it's on a micro:bit.
+- **Go back to a favourite** from any week, and make it bigger: your pet, your 8-ball, your adventure, your song.
+- **Try the kit again:** ask an assistant for a light strip, crocodile clips or the door sensors. Ideas: a [door alarm](tutorials/w2_door_alarm.md) by radio, the [light strip in Python](tutorials/w5_light_strip.md), or [Christmas lights](christmas_lights.md).
+
 ### Last few minutes: you're a programmer now
 An assistant will talk about [how real programmers work](tutorials/w6_how_programmers_work.md). You've been doing it all course: small steps, working in pairs, debugging, reading the docs.
 

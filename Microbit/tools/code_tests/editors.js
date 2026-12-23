@@ -206,7 +206,7 @@ class MakeCode {
     await settle(() => p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")].map((c) => c.textContent.length).join("/")),
       { minMs: 1000, steadyMs: 700, maxMs: 2500 });
     const grey = await p.evaluate(() => [...document.querySelectorAll(".blocklyBlockCanvas")]
-      .some((c) => c.textContent.includes("<python code>")));
+      .some((c) => c.textContent.replace(/\s+/g, " ").includes("<python code>"))); // Blockly draws its spaces as non-breaking ones
     await p.getByText("Python", { exact: true }).filter({ visible: true }).first().click();
     await p.waitForSelector(".monaco-editor .view-lines", { state: "attached", timeout: 60000 });
     // The Python's there straight away: wait until it stops changing (at most 2.5 s).

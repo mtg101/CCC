@@ -20,7 +20,7 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 ```
 
 ### Type one yourself
-From: [its tutorial](w3_type_your_own.md)
+From: [Week 3's page](../week_3.md)
 
 ```python
 basic.show_string("Hello!")

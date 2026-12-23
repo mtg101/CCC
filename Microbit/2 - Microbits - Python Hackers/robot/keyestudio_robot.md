@@ -67,29 +67,29 @@ Tried on Kuro's robot, 22 December 2026. First pull the plastic tab out of the r
   - **▶** (spin right): A **Forward**, B **Backward**;
   - **OK**: both at speed **0** (stop). It keeps doing the last thing until you press another button.
 
-The same in MakeCode's **Python** view (with the extension added):
+The same in MakeCode's **Python** view (with the extension added). **M1** is motor **A**, the left wheel, and **M2** is **B**, the right:
 
 ```python
 irRemote.connect_infrared(DigitalPin.P16)
 basic.show_icon(IconNames.HAPPY)
-SPEED = 100  # 0 to 255
-
-def wheels(left, right, speed):
-    MiniCar.motor(Motorlist.M1, left, speed)   # A: the left wheel
-    MiniCar.motor(Motorlist.M2, right, speed)  # B: the right wheel
 
 def on_forever():
     button = irRemote.return_ir_button()
     if button == irRemote.ir_button(IrButton.UP):
-        wheels(Direction1.FORWARD, Direction1.FORWARD, SPEED)
+        MiniCar.motor(Motorlist.M1, Direction1.FORWARD, 100)
+        MiniCar.motor(Motorlist.M2, Direction1.FORWARD, 100)
     elif button == irRemote.ir_button(IrButton.DOWN):
-        wheels(Direction1.BACKWARD, Direction1.BACKWARD, SPEED)
+        MiniCar.motor(Motorlist.M1, Direction1.BACKWARD, 100)
+        MiniCar.motor(Motorlist.M2, Direction1.BACKWARD, 100)
     elif button == irRemote.ir_button(IrButton.LEFT):
-        wheels(Direction1.BACKWARD, Direction1.FORWARD, SPEED)
+        MiniCar.motor(Motorlist.M1, Direction1.BACKWARD, 100)
+        MiniCar.motor(Motorlist.M2, Direction1.FORWARD, 100)
     elif button == irRemote.ir_button(IrButton.RIGHT):
-        wheels(Direction1.FORWARD, Direction1.BACKWARD, SPEED)
+        MiniCar.motor(Motorlist.M1, Direction1.FORWARD, 100)
+        MiniCar.motor(Motorlist.M2, Direction1.BACKWARD, 100)
     elif button == irRemote.ir_button(IrButton.OK):
-        wheels(Direction1.FORWARD, Direction1.FORWARD, 0)
+        MiniCar.motor(Motorlist.M1, Direction1.FORWARD, 0)
+        MiniCar.motor(Motorlist.M2, Direction1.FORWARD, 0)
 basic.forever(on_forever)
 ```
 
