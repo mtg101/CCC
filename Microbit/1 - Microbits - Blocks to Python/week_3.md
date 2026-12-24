@@ -11,20 +11,15 @@ How every class works, and how to ask for help: [the course page](students.md). 
 Here's a secret: **every block you've used has a Python version, and MakeCode can show it to you.** Same program, different writing. Today: flip between blocks and Python, read it, type your first program, fix its bugs, keep numbers in variables, and make your own blocks. **Get through steps 1 to 4** (to variables): that's the important bit. Step 5 if you can, then **More**.
 
 ### Start here: Week 1's dice, flipped to Python
+![Flipping the dice: in MakeCode, the switch says Blocks and JavaScript. The arrow next to it opens a menu with JavaScript and Python; picking Python turns the dice's blocks into three lines of Python, and clicking Blocks turns them back into the same blocks. Then the 6 in pick random is changed to 20 in Blocks, and flipping to Python again shows randint(1, 20).](images/week_3/flip.gif)
+
 1. Open MakeCode, https://makecode.microbit.org/ (it opens in a new tab), and click **New Project**. It starts with two empty blocks, **on start** and **forever**: drag them onto the blocks list to delete them, or they'll show up in the Python too. Build the dice from Week 1 again: it's three blocks. **on shake** → **show number**, with **pick random 1 to 6** inside it. Test it: click **SHAKE** on the simulator.
-
-   ![The dice in Blocks: on shake, show number, with pick random 1 to 6 inside it.](images/week_3/dice_blocks.png)
-
 2. Now **flip** it to Python. At the top of MakeCode there's a switch with two halves: **Blocks**, and a second half that says **JavaScript** or **Python**.
    - **It says Python?** Click it.
    - **It says JavaScript?** Click the little **arrow ▾** on its right, and pick **Python**. From then on MakeCode remembers.
    - Code full of `{ }` and `;`? That's JavaScript, another language. Use the arrow to pick **Python** instead.
 
-   ![The switch at the top of MakeCode: Blocks, then JavaScript, then a down arrow. The arrow's menu has JavaScript and Python in it.](images/week_3/switch_javascript.png)
-
-   You should see:
-
-   ![The dice in MakeCode's Python: def on_gesture_shake():, then basic.show_number(randint(1, 6)) pushed in, then input.on_gesture(Gesture.SHAKE, on_gesture_shake).](images/week_3/dice_python.png)
+   You should see three lines of Python, as in the picture at the top.
 
 **What just happened?** You didn't change your program at all: you changed how MakeCode **shows** it, like a clock with hands and a digital clock: the same time, shown two ways. Click **SHAKE** again: it still works. Flip back and forth as much as you like.
 
@@ -44,8 +39,6 @@ So far you've coded by snapping blocks together. Most programmers **type** their
 
 ### 2. Type one yourself
 Your first typed program: it says hello, shows a picture on button A, and a message on B.
-
-![What you'll make, in the simulator: it scrolls Hello!, then shows a heart when button A is pressed.](images/week_3/hello.gif)
 
 **Before you type,** the keys you'll need:
 - **Enter** after a line ending in `:` pushes the next line in for you. **Backspace** brings the line after back out. (More on these pushed-in lines, **indents**, below.)
@@ -105,7 +98,7 @@ More in the [cheat sheet](cheatsheet.md).
 ### 3. Bug hunt
 A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is **debugging**. The editor spots some for you: a **red squiggly line** under the problem. Hover over it to read what's wrong, or click on that line and press **Alt+F8** (**View Problem**): the message opens under the line, without covering your code. It can be confusing, but it tells you **where** to look.
 
-![A squiggle: the Hello program's def line for button A, line 3, with its colon missing: a small red squiggle after the brackets. View Problem opens a strip under line 3 that says: expecting ':' near backslash n. The rest of the code carries on below it.](images/week_3/squiggle.png)
+![The Hello program broken one way at a time, then each fixed with Ctrl+Z. Each squiggle's message opens with View Problem, in a strip under its line: no colon on line 3, expecting ':' near backslash n; no spaces in front of line 4, expected an indented block; one space in front of line 5, inconsistent indentation; button.a, name 'button' is not defined; a missing quote on line 1, new line in a string, with squiggles all over the program; show_strng, module 'basic' has no attribute 'show_strng'. Last, Button.A changed to Button.B on line 5: no squiggle at all.](images/week_3/squiggle.gif)
 
 (In that message, `\n` means "the end of the line".)
 
@@ -121,7 +114,7 @@ Break your Hello program on purpose, one way at a time. **Predict first:** will 
 <details>
 <summary>What you should see (look after you've tried them)</summary>
 
-1. **No `:`**: a squiggle at the end of line 3, "expecting ':'" (the picture above).
+1. **No `:`**: a squiggle at the end of line 3, "expecting ':'" (the animation above).
 2. **No spaces**: "expected an indented block" on line 4. A `def` needs at least one pushed-in line.
 3. **One space too many**: "inconsistent indentation" (MakeCode spells it "inconsitent"). Lines must line up exactly.
 4. **`button.a`**: "name 'button' is not defined". Capitals matter: it's `Button`, with a capital B.

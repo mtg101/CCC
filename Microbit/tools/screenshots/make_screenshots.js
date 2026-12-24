@@ -371,11 +371,6 @@ speech.say("Hello! I am a micro:bit")
 
 // ---------- The pictures ----------
 
-const DICE = `def on_gesture_shake():
-    basic.show_number(randint(1, 6))
-input.on_gesture(Gesture.SHAKE, on_gesture_shake)
-`;
-
 // A tutorial page's first program (its first ```python block, indents under a numbered step taken off).
 function pageCode(file, n = 1) { // the page's nth python block
   const md = fs.readFileSync(path.join(MICROBIT, BTP, file), "utf8").replace(/\r/g, "");
@@ -438,8 +433,6 @@ radio.on_received_number(on_received_number)
 `,
 };
 
-// The switch at the top: Blocks | JavaScript ▾ (or Python).
-const SWITCH = { x: 410, y: 0, width: 345, height: 64 };
 
 // The take-your-code-home page, from this repo, and a short program to take home on it.
 const TAKE_HOME = require("url").pathToFileURL(path.join(MICROBIT, "tools", "take_home", "index.html")).href;
@@ -589,33 +582,6 @@ const SHOTS = [
     },
   },
   {
-    name: "btp3-switch-javascript", out: [BTP, "images/week_3/switch_javascript.png"],
-    async run(mc) {
-      await mc.newProject();
-      await mc.openLanguageMenu();
-      return { ...SWITCH, height: 150 };
-    },
-  },
-  {
-    name: "btp3-dice-blocks", out: [BTP, "images/week_3/dice_blocks.png"],
-    async run(mc) {
-      await mc.newProject("python");
-      await mc.setPython(DICE);
-      await mc.toBlocks();
-      return mc.blocksRect();
-    },
-  },
-  {
-    name: "btp3-dice-python", out: [BTP, "images/week_3/dice_python.png"], // Start here: the dice, flipped (the code tests' DICE too)
-    async run(mc) {
-      await mc.newProject("python");
-      await mc.setPython(DICE);
-      await sleep(1500);
-      const r = await mc.codeRect(0); // from the editor's top left corner: no toolbar, no empty line 4
-      return { ...r, width: r.width + 16, height: r.height + 4 };
-    },
-  },
-  {
     name: "btp3-roll-blocks", out: [BTP, "images/week_3/roll_blocks.png"],
     async run(mc) {
       await mc.newProject("python");
@@ -649,18 +615,37 @@ const SHOTS = [
   },
   {
     name: "btp3-flip", out: [BTP, "images/week_3/flip.gif"], gif: true,
+    // As a laptop that's never picked Python shows it: the switch says Blocks | JavaScript, and Python is under the arrow.
+    // Blocks, then Python from the arrow, back to Blocks, change the 6 to 20, then Python again.
     async setup(mc) {
-      await mc.newProject("python");
-      await mc.setPython(DICE);
+      await mc.newProject("blocks");
+      await mc.page.getByText("JavaScript", { exact: true }).filter({ visible: true }).first().click();
+      await mc.page.waitForSelector(".monaco-editor .view-lines", { state: "attached", timeout: 60000 });
+      await sleep(2000);
+      await mc.setPython("input.onGesture(Gesture.Shake, function () {\n    basic.showNumber(randint(1, 6))\n})\n");
       await mc.toBlocks();
     },
     async run(mc) {
+      await sleep(2000);
+      await mc.openLanguageMenu();
       await sleep(1500);
-      await mc.toPython();
-      await sleep(1500);
+      await mc.page.getByText("Python", { exact: true }).filter({ visible: true }).last().click();
+      await mc.page.waitForSelector(".monaco-editor .view-lines", { state: "attached", timeout: 60000 });
+      await sleep(3500);
       await mc.toBlocks();
-      await sleep(1000);
-      return { x: 410, y: 0, width: 870, height: 260 };
+      await sleep(2000);
+      // A small change in Blocks: the 6 in pick random becomes 20, then back to Python to see it there too.
+      const six = mc.page.locator(".blocklyBlockCanvas .blocklyNumberField").filter({ hasText: /^6$/ }).first();
+      await six.click();
+      await sleep(800);
+      await mc.page.keyboard.press("Control+A");
+      await mc.page.keyboard.type("20", { delay: 300 });
+      await sleep(600);
+      await mc.page.keyboard.press("Enter");
+      await sleep(2000);
+      await mc.toPython();
+      await sleep(3500);
+      return { x: 410, y: 0, width: 870, height: 300 };
     },
   },
   {
@@ -707,29 +692,42 @@ const SHOTS = [
     },
   },
   {
-    name: "btp3-squiggle", out: [BTP, "images/week_3/squiggle.png"],
-    async run(mc) {
+    // The bug hunt: the Hello program broken one way at a time, as the page lists them. Each time: the squiggle,
+    // View Problem (Alt+F8) opens its message between the lines (covering nothing), then Ctrl+Z undoes it.
+    // Bug 7 (Button.B in A's line) gets no squiggle at all.
+    name: "btp3-squiggle", out: [BTP, "images/week_3/squiggle.gif"], gif: true, fps: 4, // a minute long: 4 frames a second (it mostly holds still), so the file's not too big
+    async setup(mc) {
       await mc.newProject("python");
-      // The bug hunt's program: Type one yourself's Hello, with the colon gone from the A button's def line.
-      await mc.setPython(HELLO.replace("on_button_pressed_a():", "on_button_pressed_a()"));
-      await sleep(3000);
-      // The message in View Problem (Alt+F8) rather than the hover box: it opens between the lines and pushes the
-      // code below it down, so it covers nothing.
-      const box = await mc.page.evaluate(() => {
-        const r = document.querySelector(".squiggly-error").getBoundingClientRect();
-        return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
-      });
-      await mc.page.mouse.click(box.x, box.y);
-      await mc.page.keyboard.press("Home");
-      await mc.page.keyboard.press("Alt+F8");
+      await mc.setPython(HELLO);
       await sleep(2500);
-      await mc.page.mouse.move(5, 795);
-      await sleep(500);
-      // The code and the message strip in it.
-      const code = await mc.codeRect(0); // from the editor's top left corner (not the toolbox or the top bar)
-      const zone = await mc.page.locator(".zone-widget").filter({ visible: true }).first().boundingBox();
-      const b = Math.max(code.y + code.height, zone ? zone.y + zone.height : 0);
-      return { x: code.x, y: code.y, width: code.width + 16, height: b - code.y + 4 };
+    },
+    async run(mc) {
+      const p = mc.page, k = p.keyboard;
+      const model = () => p.evaluate(() => monaco.editor.getModels().find((m) => m.uri.toString().endsWith("main.py")).getValue());
+      const original = await model();
+      const line = async (n) => { await k.press("Control+Home"); for (let i = 1; i < n; i++) await k.press("ArrowDown"); };
+      const right = async (n) => { for (let i = 0; i < n; i++) await k.press("ArrowRight"); };
+      const typeIn = async (t) => { await k.type(t, { delay: 150 }); await sleep(200); await k.press("Escape"); };
+      const bug = async (breakIt, message = true) => {
+        await breakIt();
+        await p.mouse.move(5, 795);
+        await sleep(2500); // the squiggle appears
+        // View Problem from the line's start, so it opens the first message, not the next one along
+        if (message) { await k.press("Home"); await k.press("Home"); await k.press("Alt+F8"); await sleep(3500); await k.press("Escape"); await sleep(500); }
+        for (let i = 0; i < 12 && (await model()) !== original; i++) { await k.press("Control+z"); await sleep(150); }
+        await sleep(1500); // fixed
+      };
+      await p.click(".monaco-editor .view-lines");
+      await sleep(1500);
+      await bug(async () => { await line(3); await k.press("End"); await k.press("Backspace"); }); // 1. no colon
+      await bug(async () => { await line(4); await k.press("End"); await k.press("Home"); await k.press("Shift+Home"); await k.press("Backspace"); }); // 2. no spaces
+      await bug(async () => { await line(5); await k.press("Home"); await typeIn(" "); }); // 3. one space too many
+      await bug(async () => { await line(5); await k.press("Home"); await right(24); for (let i = 0; i < 8; i++) await k.press("Shift+ArrowRight"); await typeIn("button.a"); }); // 4. button.a
+      await bug(async () => { await line(1); await k.press("End"); await k.press("ArrowLeft"); await k.press("Backspace"); }); // 5. a missing "
+      await bug(async () => { await line(8); await k.press("End"); await k.press("Home"); await right(14); await k.press("Delete"); }); // 6. show_strng
+      await bug(async () => { await line(5); await k.press("Home"); await right(31); await k.press("Shift+ArrowRight"); await typeIn("B"); await sleep(2000); }, false); // 7. no squiggle
+      const code = await mc.codeRect(0);
+      return { x: code.x, y: code.y, width: Math.max(code.width + 16, 640), height: code.height + 130 };
     },
   },
   ...Object.entries(GUESS).map(([key, code], i) => ({
@@ -1142,12 +1140,6 @@ const SIM_SHOTS = [
   simShot("btp1-chat", "images/week_1/chat.gif", SIM.chat, async (mc) => { await sleep(500); await mc.press("A", 0); await sleep(3000); },
     { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => { await mc.press("A", 0); await sleep(3500); } }),
   simShot("btp2-morse", "images/week_2/morse.png", SIM.morse, async (mc) => { await mc.press("B", 0); await sleep(800); }),
-  simShot("btp3-hello", "images/week_3/hello.gif", `basic.show_string("Hello!")
-
-def on_button_pressed_a():
-    basic.show_icon(IconNames.HEART)
-input.on_button_pressed(Button.A, on_button_pressed_a)
-`, async (mc) => { await sleep(5500); await mc.press("A", 0); await sleep(1500); }, { gif: 7000 }),
   simShot("btp3-pet", "images/week_3/pet.png", SIM.pet, async (mc) => { await mc.press("A"); await sleep(900); }),
   // Week 3's pet project: "meh", then A feeds it and B plays with it, until it's happy.
   simShot("btp3-pet-project", "images/week_3/pet_project.gif", finishedCode(3, "A pet to look after"), async (mc) => {
@@ -1355,7 +1347,7 @@ async function gif(browser, shot, file) {
   const video = await page.video().path();
   const c = `${Math.round(clip.width)}:${Math.round(clip.height)}:${Math.round(clip.x)}:${Math.round(clip.y)}`;
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", String(start), ...(shot.length ? ["-t", String(shot.length)] : []), "-i", video, "-vf",
-    `crop=${c},fps=${shot.fps || 6},tpad=stop_mode=clone:stop_duration=${shot.hold ?? 1.5},split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle`,
+    `crop=${c},${shot.scale ? `scale=iw*${shot.scale}:-1:flags=lanczos,` : ""}fps=${shot.fps || 6},tpad=stop_mode=clone:stop_duration=${shot.hold ?? 1.5},split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle`,
     "-loop", "0", file]);
   fs.rmSync(videoDir, { recursive: true, force: true });
 }

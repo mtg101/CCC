@@ -31,7 +31,7 @@ const oneOf = (list, prefix = "") => (lines) => lines.length >= 1 && lines.every
 const answersIn = (code) => [...code.matchAll(/"([^"]+)"/g)].map((m) => m[1]);
 const MP = "from microbit import *\n";
 
-// Week 3's dice, as its Start here shows it (a screenshot, made from the same code by make_screenshots.js).
+// Week 3's dice, as its Start here builds it (flip.gif at the top shows it flipping).
 const DICE = `def on_gesture_shake():
     basic.show_number(randint(1, 6))
 input.on_gesture(Gesture.SHAKE, on_gesture_shake)

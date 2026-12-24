@@ -2,7 +2,7 @@
 ## Guess the Python
 Build some blocks, guess what their Python looks like, then flip and check. In MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
 
-![Flipping the switch: the dice's blocks turn into three lines of Python, then back into the same blocks.](../images/week_3/flip.gif)
+![Flipping the switch: the dice's blocks turn into three lines of Python and back into the same blocks; then the 6 is changed to 20 in Blocks, and the Python shows 20 too.](../images/week_3/flip.gif)
 
 Each of these is a few blocks. For each one:
 1. Build it in **Blocks** (a **[New Project](https://makecode.microbit.org/)** each time: delete its empty **on start** and **forever** first, or they'll show up in the Python too).
