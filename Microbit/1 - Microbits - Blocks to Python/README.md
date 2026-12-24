@@ -20,7 +20,7 @@ Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (th
 
 ## Links
 
-- **Assistant's guide** (how each class runs, helping in class, downloading, before the course, a card for each week): [assistant_guide.md](assistant_guide.md)
+- **Assistant's guide** (how each class runs, helping in class, downloading, a dated before-the-course checklist, running it yourself (the teacher's jobs, Kuro's own kit and what to use without it, another building), and a card for each week): [assistant_guide.md](assistant_guide.md)
 - Student page (share this one): [students.md](students.md)
 - Blocks, MakeCode Python and MicroPython side by side: [cheatsheet.md](cheatsheet.md)
 - **Taking code home** (no logins): MakeCode's **Share** link in Weeks 1 to 4, and in Weeks 5 and 6 our **take-your-code-home page**, [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code) (paste the code in, scan its QR code with a phone; nothing uploaded). Both in [Keeping your projects](../saving.md).

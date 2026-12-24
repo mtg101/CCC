@@ -1,6 +1,8 @@
 # micro:bits: Blocks to Python: Assistant's Guide
 For the teacher and assistants: how each class runs, helping in class, downloading, and notes week by week. Back to the [course summary](README.md) · The [student page](students.md) · The [cheat sheet](cheatsheet.md)
 
+It's written for our club (Catford Coding Club, with Kuro teaching), so it names our kit, our rooms and Kuro's own demos. **Teaching it yourself, or running it at another club?** Start with [Running it yourself](#running-it-yourself): what the teacher does, what's Kuro's own and what to use instead, and what to change for your building.
+
 # How the course works
 The course is built on the lessons in [Scratch 2026-11/learnings.md](../../Scratch%202026-11/learnings.md), and above all on [the one-off micro:bit class we ran in December 2026](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it) (the last week but one of our first Scratch course): students loved it and raced through a whole page of tutorials in an hour, beginners included. So this course moves fast:
 - **Fast feedback**: something on the micro:bit lights up, moves or beeps within 5 minutes of sitting down. Every week.
@@ -85,12 +87,26 @@ Everyone should try their code in the **simulator** first. It's faster than down
 - Can't see all of MakeCode? The school's touchscreen laptops have tiny screens: zoom the browser out (**Ctrl** and **-**; **Ctrl** and **0** puts it back), or press **F11** for full screen.
 
 ## Before the course
+A checklist with dates. At our club the kit's already bought and in the cupboard; running it somewhere else, start with [BOM.md](BOM.md) about 4 weeks ahead (most of it comes from Amazon in a few days).
+
+**3 weeks before**
 - **At most 12 students in a class** (safeguarding rules). The kit is planned for 12, plus 2 spare micro:bits (see [KIT.md](KIT.md)).
-- **The kit's bought and in the cupboard** (see [KIT.md](KIT.md)): check it's all there, and prepare the strips (see [KIT.md](KIT.md#assistant-prep)). Only the fruit is bought each time. (Running it at another club? What to buy is on [BOM.md](BOM.md).)
-- **Ask the Club Manager to send families the [student page](students.md) link.** Only the Club Manager contacts families (safeguarding rules), so don't email them yourself. Ask them to mention that students don't need their own micro:bit (everything works in the simulator at home), and that there are no logins: students carry on at home with a Share link in MakeCode (Weeks 1 to 4), scanned as a QR code or copied onto paper, and in Python (Weeks 5 and 6) with a QR code from our take-your-code-home page, mtg101.github.io/CCC/code: a family's phone at pickup helps ([Keeping your projects](../saving.md)).
-- **AAA batteries:** each battery pack takes 2, and Week 6 runs two micro:bits per pair on batteries, so check they're not flat and have a spare set or two. The micro:bits came with batteries, but there's no stock of spares in the cupboard: who buys replacements is a question for the Club Manager.
-- Click through every week's links on the club laptops. MakeCode sometimes renames or moves tutorials.
-- Brief the assistants: send them this guide and the student page.
+- **Check the kit's all there** (see [KIT.md](KIT.md)) and prepare the strips (see [KIT.md](KIT.md#assistant-prep)). Only the fruit is bought each time.
+- **Ask the Club Manager** (only the Club Manager contacts families: safeguarding rules, so don't email them yourself):
+  - to send families the [student page](students.md) link, and mention that students don't need their own micro:bit (everything works in the simulator at home), and that there are no logins: students carry on at home with a Share link in MakeCode (Weeks 1 to 4), scanned as a QR code or copied onto paper, and in Python (Weeks 5 and 6) with a QR code from our take-your-code-home page, mtg101.github.io/CCC/code: a family's phone at pickup helps ([Keeping your projects](../saving.md));
+  - about any students' needs: epilepsy and flashing lights (the strips), hearing (the micro:bits beep and talk), colour vision (the strip's wires), or a quieter seat;
+  - who buys replacement **AAA batteries** (there's no stock in the cupboard).
+- **Assistants new to Python** (they know Blocks): an hour on their own in the simulator, no micro:bit needed: Week 3's [type one yourself](week_3.md) and [bug hunt](week_3.md), then Week 5's [What's different](tutorials/w5_whats_different.md) and [When it goes wrong](tutorials/w5_when_it_goes_wrong.md), with the cheat sheet's [When it goes wrong](cheatsheet.md#when-it-goes-wrong) open. That's the help they'll be asked for most.
+
+**The week before Week 1**
+- **Click through every week's links on the club laptops.** MakeCode sometimes renames or moves tutorials.
+- **Brief the assistants:** send them this guide and the student page.
+- **Write the radio group numbers on sticky notes** once (see [Radio group numbers](#radio-group-numbers)), and keep the pad with the kit.
+- **AAA batteries:** each battery pack takes 2. Check they're not flat, and have a spare set or two.
+
+**Before Week 2 and Week 5:** the strip bags packed and checked (a strip lights up on its clips). **The day before Week 2:** buy the fruit (see [BOM.md](BOM.md)).
+
+**Before Week 6:** the batteries again (two micro:bits per pair run on them all hour), and the 2 spare micro:bits loaded with the ready-made beacon and detector (see [Week 6](#week-6-radio-treasure-hunt-pairs)). Which rooms are ours is worked out on the day.
 
 ## Before each class
 Set up the laptops before students arrive. They're the school's, and live in the charging trolley, which can't come to the tables, so a laptop that runs out in class can't go back in.
@@ -100,14 +116,56 @@ Set up the laptops before students arrive. They're the school's, and live in the
 4. **Put the week's TV page on the big TV**: `mtg101.github.io/CCC/mb-btp-N/tv` (N is the week, so `mb-btp-3/tv` in Week 3). It shows the week's title, what we're doing today and the short link in giant letters, so students can find the page.
 5. **The big TV is a touchscreen**, handy for showing things, but the touch only works when your laptop's screen is **mirrored** (duplicated) to it, not **extended** onto it (on Windows: **Windows key + P**, then **Duplicate**). Showing a demo on it? Mirror the screen first.
 
+# Running it yourself
+For a teacher who isn't Kuro, or another club. The course doesn't depend on Kuro: everything students use is on the [KIT list](KIT.md), and every program on the pages is tested in the real editors every week.
+
+## The teacher's jobs
+Assistants go round helping; the teacher runs the room as well:
+- **Week 1:** welcome everyone, and tell them where the toilets are and what to do if the fire alarm goes. Agree the "hands off, silence" signal (a raised hand works). Pair students up for Weeks 2, 4 and 6 (see [Pairs weeks](#pairs-weeks-2-4-and-6)).
+- **Every week:** the TV page on the big TV before anyone arrives (see [Before each class](#before-each-class)), and an eye on the clock against the week's rough timings (each week's card), moving people on where they've got stuck.
+- **Stop the room** only for these (everything else is on the pages):
+  - Week 1: the 2-minute demo, once most have arrived.
+  - Week 2: radio group numbers matter ("only your own number"), and unclipping at the end.
+  - Week 4: the "when would you still use Blocks?" chat at the end.
+  - Weeks 2 and 5: unclip the strips and clips 5 minutes before the end, back in the bags.
+  - Week 6: the hunt's rules, read aloud before anyone leaves the room; call time 10 minutes before the end; then the chat and the what's next demo.
+  - Every week: 5 minutes before the end, take your code home (Share, or the take-your-code-home page).
+
+## Kuro's own kit, and what to use without it
+A few things in the guide are Kuro's own. None is needed for students' steps:
+
+| Kuro's | Used for | Without it |
+|---|---|---|
+| The [Techno:bit](https://github.com/mtg101/Techno-bit) band (micro:bits playing together) | Week 1's demo | Run it on the club's micro:bits before they're handed out, or show a light strip running a rainbow and a Techno:bit tracker song ([?fresh](https://mtg101.github.io/Techno-bit/tracker/?fresh), **Send to micro:bit**) on one micro:bit. |
+| A breadboard with an OLED screen and light strips | The demos in Weeks 1 and 6 | Leave it out, or show [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)'s pictures on the TV. |
+| A speaker on an aux lead | Optional sound on clips (Weeks 2 and 5) | The club's wired headphones, or nothing: sound on clips is optional. |
+| A wire stripper | Stripping the strips' JST leads, once | Ours are already stripped. Another club: on the [KIT list](KIT.md#assistant-prep). |
+| A [Keyestudio robot](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md) | Week 6's what's next demo | Leave the robot out: tell them what the next course does, and show its README on the TV. |
+| His own micro:bit | Showing things, and testing | One of the 2 spares (in Week 6 they're the ready-made beacon and detector). |
+
+## Our building, and yours
+Some things are our club's, and another club changes them:
+- **Week 6's hunt goes round the building**, by our rules: stay on our floor, don't cross the bridge, only our rooms (on [week_6.md](week_6.md) and this guide's [Week 6 card](#week-6-radio-treasure-hunt-pairs)). Somewhere else: agree with your venue where pairs may go, and change those lines on the Week 6 handout and card to match. Only one room? Hide the beacons in it: the levels still change from one corner to another, and it's a shorter walk.
+- **Week 6's safety:** our rules for pairs out of the room are on the [Week 6 card](#week-6-radio-treasure-hunt-pairs), and they're our club's. **Check your own club's or school's safeguarding rules**, and follow them where they differ. Things to think about: how many adults you need, and where they stand; a list of pairs to tick at the start and at call time; what happens if the fire alarm goes while pairs are out; whether families are told beforehand; and a student on their own joining a pair as a three, so no adult goes round alone with one student.
+- **Laptops:** ours are the school's, in a charging trolley, with the club's USB-C chargers for the tables. Any laptop with Chrome or Edge works (they can send straight to the micro:bit).
+- **The big TV** is a touchscreen, but only when the laptop's screen is mirrored to it. Any screen or projector does for the TV pages.
+- **The Club Manager** is the only person who contacts families. At another club, whoever does that job there.
+
+## Radio group numbers
+Weeks 1, 2 and 6 use radio, and every pair needs a number of its own, or the class fills each other's screens. Use **11 to 17**, on sticky notes made once and kept with the kit:
+- **Week 1:** Micro Chat is between neighbours: each two neighbours share one.
+- **Weeks 2 and 6:** each pair keeps one number (a pair that stays together can keep the same one).
+- Not 0, 1 or 7: 0 is MakeCode's own, and the pages' examples use 1 and 7, so a pair that forgets to change it would pick up everyone else.
+
 # Week by week, for assistants
 One card per week: read this week's before class. **Today** is the core (a good hour); **More** is for anyone who finishes. In Weeks 4 and 5, Today is a **warm up** of small steps (ours, and the micro:bit makers' official projects where one fits) leading to **this week's big project**, called out on the page; More mixes ours and official ones by topic. Each step is its own page in [tutorials/](tutorials/), linked from the week's page. Week 3 is different: its core is the start of Python itself (read it, functions, type it, bug hunt, variables), written out on the week's page, and it has no big project (the pet's in More).
 
 ## Week 1: Hello micro:bit
-- **Set up:** have the demos running as students arrive: the [Techno:bit](https://github.com/mtg101/Techno-bit) band (Kuro's micro:bits, or run it before the class ones are handed out) and Kuro's breadboard with the OLED and light strips (from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)). Once most have arrived, a 2-minute show: "by the end of this course you'll be able to do some of this". In the one-off class in December 2026, the demos got students excited.
+- **Set up:** have the demos running as students arrive: the [Techno:bit](https://github.com/mtg101/Techno-bit) band (Kuro's micro:bits, or run it before the class ones are handed out) and Kuro's breadboard with the OLED and light strips (from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)). Once most have arrived, a 2-minute show: "by the end of this course you'll be able to do some of this". In the one-off class in December 2026, the demos got students excited. (Not Kuro? [What to use instead](#kuros-own-kit-and-what-to-use-without-it).)
 - **Today:** the Start here step (Flashing Heart), then two paths. **New to the micro:bit:** the tour (MakeCode's own tutorials). **Came to the one-off micro:bit class** (most of the Scratch 2026-11 students): they've done the tour, so straight to **Invent a machine**, then the games.
 - **More:** the games at the bottom.
-- **Watch for:** everyone downloads *something* today. Smiley Buttons has no sounds (the page says so). Hand out radio group numbers for Micro Chat (on sticky notes). Hot Potato and Step Counter need battery packs: "pass it gently".
+- **Watch for:** everyone downloads *something* today. Smiley Buttons has no sounds (the page says so). Hand out radio group numbers for Micro Chat (on sticky notes: one for each two neighbours, see [Radio group numbers](#radio-group-numbers)). Hot Potato and Step Counter need battery packs: "pass it gently".
+- **Timing (rough):** Start here by 10 minutes in, the tour or Invent a machine until 5 minutes before the end, then Share.
 - **Ask:** for Invent a machine, "when ___ happens, and ___, then ___?" The page has ideas for anyone stuck.
 
 ## Week 2: Radio and Clips (pairs)
@@ -119,6 +177,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - Fruit piano silent: the student must hold the GND fruit while tapping the others. Still silent? Find the broken bit with the tutorial's [Nothing plays?](tutorials/w2_fruit_piano.md#code-it) steps: touch the two clips together first, then the GND orange and a clip, then each fruit. The clips bite the peel (a pinched-up fold of orange peel, or banana peel near the stalk); nothing goes into the fruit.
   - The strip: **pin 1** to the JST lead's **green** wire (the middle one: handy for colour-blind students, who can go by position), **3V** to **red**, **GND** to **white**, clipped on firmly. Brightness 40 or less, and whole-strip flashes slower than about 3 a second. A micro:bit that keeps restarting: lower the brightness. Strip blocks with errors, or a sad face and **989**: **set strip** must be the first block in **on start**.
   - Speaker or headphones: pin 0 to the plug's tip, GND to the part nearest the cable (on headsets with a microphone, the next part along). Headphones away from ears for the first try, and wiped before they go back.
+- **Timing (rough):** radio Start here by 10 minutes in, the fruit piano by 25, the light strip by 35, the door sensor and joining them by 50, then unclip and bag up 5 minutes before the end.
 
 ## Week 3: Blocks Are Python Too
 - **Today:** flip the dice (the Start here step); then the start of Python, all on the week's page rather than tutorial pages: **1. read your first Python** (a picture of the dice's blocks and its Python: on shake's top says when and its inside says what to do, and Python writes the what first), **2. type one yourself** (the keys first, with a picture of them; typed in three goes, testing after each, with their own picture and words; then flipped to see its blocks; indents by hand with Tab; a table of more blocks), **3. bug hunt** (seven bugs, the last with no squiggle, answers in a fold-out), **4. variables** (the official Counter, built in Blocks and flipped, then a hungry pet, by typing), and **5. functions** (is the name special? rename it in both places, then one; then their own block, **roll**, made in Blocks' Functions drawer, called on shake and on A, and flipped).
@@ -148,6 +207,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - Copy me: arrows run together without the `clear_screen()` (two rights in a row look like one); `check` needs `global position` (and `sequence` too in Step 4); and it's a memory game, not a speed one: one press at a time.
   - The debugger: the **bug button** under the simulator, then click left of a line number for a red-dot breakpoint, then the debugger's green restart arrows above the code (the simulator's own restart is greyed out in debug mode), so the code runs again and stops there. It's the one place in the course students can pause code and look inside, so every pair should try it. (Week 5's editor has no debugger: there it's `print`.)
 - **Answers:** Read the code: 10; 0, 1, 2; fish; 10; 25. The debugger's two bugs: `randint(0, 5)` (should be 1 to 6), and button **B** where it should be **A**. Challenge 3 (pictures at your speed): without the `if speed > 100`, pressing A again and again takes the pause to 0 and below, and the pictures flash past.
+- **Timing (rough):** Start here and the 8-ball by 15 minutes in, the races by 25, loops and lists by 35, the debugger by 40, Copy me from 40, the chat at 55.
 - **End:** "when would you still use Blocks?", table by table. There's no wrong answer: renaming a variable is one Blocks may win.
 
 ## Week 5: Real Python
@@ -168,6 +228,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - The data log: micro:bits left to log stay **in the classroom**.
   - The talking adventure: an indent off by one level puts a place's lines in the wrong `if`; `place = "Forest"` with a capital never matches `"forest"`; and `speech.say` needs words, so the gold needs `str(gold)` (without it, the micro:bit stops with a `TypeError`). `choose()` written twice at one choice (`if choose() == "A":` then `elif choose() == "B":`) waits for two presses: call it once, with `else` for the other button, or keep the answer in a variable (`answer = choose()`). Short of time? Step 3 is a whole game (cave, forest, home): it's fine to stop there.
   - The [Techno:bit tracker](https://mtg101.github.io/Techno-bit/tracker/?fresh) is Today's first step, with talking the main showing of what only MicroPython can do (students from Scratch 2026-11 used it in their Class 6). It starts in MakeCode's blocks: a copy of **on button A pressed** goes grey and stripy (switched off: one per button), and with A and B each playing a melody **in background**, pressing one stops the other's tune and plays its own (blocks have one voice). Then the tracker's **Beat maker**, the same kind of grid as MakeCode's melody editor, with four tabs (Melody, Bass, Harmony, Drums) playing at once, because the player is MicroPython. In Today they don't change the tune: see the grid, **Send to micro:bit**, hear four notes at once, and move on. Making their own beats, the examples and the full Tracker are in More. Use the **?fresh** link: it forgets whatever the last user left on that laptop and opens the Beat maker (Undo brings back a song lost by opening it again). In Scratch 2026-11's Class 6 (before the Beat maker), nobody could make music in the full Tracker, not even the assistants, so the full Tracker is for home. The micro:bit's speaker is too quiet for a classroom: clip on the club's wired headphones (pin 0 to the tip, GND to the part nearest the cable; optional, never required), which also shows how clipping wires onto things just works, and leads into mono and stereo. **Send to micro:bit** sends a song straight to a plugged-in micro:bit V2 in Chrome or Edge; if it won't connect, close the student's other tabs that use the micro:bit (only one page can use it at a time), or **Download .hex** and copy the file onto the MICROBIT drive. Do point out the player is only possible in real MicroPython: blocks can only play one sound at a time, but the player mixes 4 sounds, so one micro:bit plays every track of a song at once.
+- **Timing (rough):** talking by 10 minutes in, what's different by 20, the 8-ball by 28, when it goes wrong by 35, the light strip by 45, the adventure from 45; unclip the strips 5 minutes before the end.
 - **Answers:** misspelling `answers` as `anwsers` in the talking 8-ball stops it on **line 11** (the `random.choice` line) with `NameError: name 'anwsers' isn't defined`. The theremin's silence (challenge 2): `if button_b.was_pressed(): playing = not playing` at the top of the loop, then `if playing:` before the `music.pitch` line.
 
 ## Week 6: Radio Treasure Hunt (pairs)
@@ -190,7 +251,7 @@ One card per week: read this week's before class. **Today** is the core (a good 
   - **Call time** 10 minutes before the end, so everyone is back with both micro:bits, and check nothing is still hidden. The radio goes through walls, so a beacon in the next room still shows a level: that's part of the fun.
 
 ### The what's next demo
-2 minutes at the end, like Week 1's: what students could do next. Kuro runs it.
+2 minutes at the end, like Week 1's: what students could do next. Kuro runs it, with his own robot and breadboard (without them, see [Kuro's own kit](#kuros-own-kit-and-what-to-use-without-it)).
 - **Before class,** in a corner, out of the hunt's way: Kuro's breadboard from Week 1, and [Kuro's robot](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md), on the track sheet from its box (or a loop of black tape on white paper). Both demos start and stop from the robot's remote too (**OK**), handy if it heads off. Two micro:bits, labelled **Road** ([line_follower.py](../2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py)) and **Pet** ([stop_before_hand.py](../2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py)). The robot has no brain of its own: the micro:bit plugged into it is the brain.
 - **The breadboard and the robot:** [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), the club's next micro:bit course: real circuits, two weeks coding a robot like this one, and how hacking works.
 - **Robot trick 1, it follows a road:** the Road micro:bit in, switch on, press **A**: it drives round the tape by itself. Say: "Underneath it has two eyes that only know black or not black. If the left one sees black, turn left; the right one, turn right. That's an `if` in a loop, like the code you wrote." **B** stops it.

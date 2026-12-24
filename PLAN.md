@@ -16,9 +16,6 @@ Only future work goes here. Take things off once they're done (git history keeps
 [Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). No more testing needed (Weeks 2 and 5 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
 - [ ] **Kuro's final review of each week, by hand**, only Week 3 left (Weeks 1, 2, 4, 5 and 6 done): the hard one, the first move from blocks to Python, as a student and as an assistant.
 
-Later:
-- [ ] **Make it easy for someone else to run** (after Kuro has run it): what a new teacher would miss is in the [persona review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_personas_2026-12-20.md).
-
 ## micro:bit 2: Python Hackers
 [Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £550 in pairs with 7 robots, a robot per pair, or about £441 with 4, the test kit included).
 Decided 21 December 2026: robots folded in (Weeks 3 and 4, and the hijack in Week 5), Keyestudio robots for the club, Kuro's own for demos and testing. Decided 22 December 2026: the course is written for a robot per pair (7, a spare included); a robot per two pairs (4) stays on the BOM as the cheaper option. Out: the card reader, the lock-picking demo and the vault week.

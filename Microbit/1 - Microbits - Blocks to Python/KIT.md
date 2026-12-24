@@ -18,7 +18,7 @@ Used in: every week's handout, [Week 1](week_1.md) to [Week 6](week_6.md).
 | AAA batteries | 2 per pack + a spare set | **Ours** (they came with the micro:bits; any shop's). Rechargeables are fine. Replace them as they run flat: Week 6 runs two micro:bits per pair on batteries, so check them before then. There are no spares in the cupboard yet: who buys them is a question for the Club Manager. Switch packs off at the end of class! |
 | Laptops with Chrome or Edge | 1 per student | **Ours** (the school's). Chrome/Edge lets MakeCode and python.microbit.org send straight to the micro:bit (WebUSB). The school's touchscreen laptops have tiny screens (see the [assistant's guide's checklist](assistant_guide.md#its-not-working-checklist)). |
 | The classroom's big TV | 1 | **Ours** (the school's). For this week's short link (the TV page), so students can start as they arrive. It's a touchscreen, but touch only works when the laptop's screen is mirrored to it, not extended. |
-| Sticky notes + marker | 1 pad | **Ours**. Radio group numbers: each student's in Week 1 (Micro Chat), each pair's in Weeks 2 and 6. Stops the class flooding each other's micro:bits. |
+| Sticky notes + marker | 1 pad | **Ours**. Radio group numbers, 11 to 17 (see the guide's [Radio group numbers](assistant_guide.md#radio-group-numbers)): two neighbours' in Week 1 (Micro Chat), each pair's in Weeks 2 and 6. Stops the class flooding each other's micro:bits. |
 
 No headphones needed, in any week: the micro:bits beep out loud, and that's fine. (In Weeks 2 and 5 students *may* try headphones on crocodile clips: see below.)
 
@@ -27,8 +27,8 @@ Used in: [Week 1](week_1.md), at the start.
 
 | Item | How many | Notes |
 |---|---|---|
-| [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | **Ours** (Kuro's). Several micro:bits playing together. Kuro's own, or run before the class micro:bits are handed out. |
-| Breadboard with OLED screen and light strips | 1 | **Ours** (Kuro's), from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). |
+| [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | **Ours** (Kuro's). Several micro:bits playing together. Kuro's own, or run before the class micro:bits are handed out. Without it: a strip running a rainbow and a tracker song (see the guide's [Kuro's own kit](assistant_guide.md#kuros-own-kit-and-what-to-use-without-it)). |
+| Breadboard with OLED screen and light strips | 1 | **Ours** (Kuro's), from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). Without it: leave it out. |
 
 ## Week 2: Radio and Clips (per pair, so 6 sets for 12 students, plus a spare set)
 Used in: [Week 2](week_2.md): [the fruit piano](tutorials/w2_fruit_piano.md), the light strip ([the guide](christmas_lights.md)), [the door alarm](tutorials/w2_door_alarm.md), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, speaker and headphones).
