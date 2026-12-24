@@ -16,7 +16,7 @@ A 6-week course on the **BBC micro:bit**: BBC as in the British Broadcasting Cor
 
 Each title opens the handout as a web page, as students see it in class (add `/tv` for the classroom TV, like [mb-btp-1/tv](https://mtg101.github.io/CCC/mb-btp-1/tv)). Edit the Markdown: the web pages are built from it (see [SHORT_LINKS.md](../../SHORT_LINKS.md)).
 
-Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (the core), and **More** for anyone who finishes. Each step links to its own tutorial page: ours are in [tutorials/](tutorials/), named by week (`w3_hungry_pet.md`). Two weeks keep it on the page: Week 1's tour links straight to MakeCode's tutorials, and Week 3 writes out its start of Python (read it, type it, bug hunt).
+Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (the core), and **More** for anyone who finishes. Each step links to its own tutorial page: ours are in [tutorials/](tutorials/), named by week (`w3_hungry_pet.md`). Two weeks keep it on the page: Week 1's tour links straight to MakeCode's tutorials, and Week 3 writes out its start of Python (read it, type it, bug hunt). **Struggling with Python?** Weeks 3 to 6 each have a section for students not ready to type it: Blocks is always allowed, and Weeks 5 and 6 have Blocks versions in MakeCode ([Week 5 in Blocks](tutorials/w5_blocks.md), [the treasure hunt in Blocks](tutorials/w6_blocks.md)).
 
 ## Links
 

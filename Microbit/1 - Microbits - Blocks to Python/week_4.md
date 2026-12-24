@@ -45,6 +45,12 @@ Each one opens in a new tab. Go in order.
 ### Talk about it
 Which was quicker, and which was easier? When would you still use Blocks? (There are good answers! Blocks are great for starting out, and for seeing the shape of a program.) When would you rather type?
 
+### Struggling with Python?
+That's fine: you can do this week in Blocks.
+- **The 8-ball and the races:** be the Blocks partner, every time. Your partner does the Python, and you compare.
+- **Loops and lists, the debugger and Copy me:** put the tutorial's Python into MakeCode, flip to **Blocks**, and work on the blocks: what does each one do? Change something, and flip back to see what changed in the Python.
+- A few programs on these pages don't fit in Blocks (part of them turns into a grey block): ask an assistant which.
+
 ### More
 - **[Read the code](tutorials/w4_read_the_code.md):** five short programs. What will each one show? Work it out before you type it.
 - The official **[Magic 8-ball](https://microbit.org/projects/make-it-code-it/magic-8ball/)**: how is it different from yours?

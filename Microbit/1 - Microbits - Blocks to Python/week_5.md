@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit scrolls an error about line 7, but line 7 looks right to me", not just "it's broken".
 
-Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't, like **talk**: you'll start with that. (Why bother with real Python? See [the end of the page](#why-real-python).)
+Today you use **MicroPython**, the Python that programmers use on the micro:bit, in its own editor. There are no blocks to flip back to, and it can do things MakeCode can't, like **talk**: you'll start with that. (Why bother with real Python? See [the end of the page](#why-real-python).) Struggling with Python? [There's a Blocks way too](#struggling-with-python).
 
 **Coming up, at the end:** this week's big project, a talking adventure: a story your micro:bit tells out loud, where you choose what happens. First, a warm up, to get you there.
 
@@ -46,6 +46,9 @@ Everything from the warm up, in one program: your micro:bit tells a story out lo
 ![Today's big project, a talking adventure: from a dark cave, A walks outside to a forest and B lights a torch in a tunnel full of gold; the forest's A climbs a tree to home, and you win; the tunnel's A goes deeper, to a dragon, which lets you past to the forest if you give it your gold.](ideas/choose_story.png)
 
 4. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
+
+### Struggling with Python?
+That's fine: **[Week 5 in Blocks](tutorials/w5_blocks.md)** stays in MakeCode, where you can build everything in Blocks and flip to see the Python: four sounds at once, the light strip with your own block, and a story you choose with A and B. Ask an assistant if you'd like to switch.
 
 ### More
 - **[Four sounds at once](tutorials/w5_techno.md):** blocks can only play one tune at a time. Send a song from the Techno:bit tracker to your micro:bit and hear MicroPython play four. Then [make your own music](tutorials/w5_techno.md#more-make-your-own-music).

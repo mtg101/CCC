@@ -10,7 +10,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 Today you work **in pairs**, and your pair plays against another pair. Each pair makes a **beacon**: a micro:bit that beeps by radio, over and over. Then you make a **detector**: a micro:bit that shows how strong the signal is (the stronger, the closer you are), measure how strong it really is around our rooms, and tune your detector to match. Then you hide your beacon, and hunt for the other pair's.
 
-Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test in the classroom first.** The only time you leave it before the hunt is to measure (Step 3 of the detector), following the rules below. The hunt starts when an assistant says.
+Agree the plan and the test, one of you builds while the other tests, then swap. **Build and test in the classroom first.** The only time you leave it before the hunt is to measure (Step 3 of the detector), following the rules below. The hunt starts when an assistant says. Struggling with Python? [There's a Blocks way too](#struggling-with-python).
 
 ![The treasure hunt: a beacon micro:bit hidden in the room sends radio beeps; the hunting pair's detector shows a bigger number the closer they get.](ideas/treasure_hunt.png)
 
@@ -27,6 +27,9 @@ Agree the plan and the test, one of you builds while the other tests, then swap.
 - **Walk**, don't run.
 - Hide it where people can see it if they look: not inside bags, cupboards or anything that closes, not on the floor (someone could tread on it or trip), and nowhere you have to climb.
 - Come back to the classroom when an assistant calls time.
+
+### Struggling with Python?
+That's fine: **[the treasure hunt in Blocks](tutorials/w6_blocks.md)** makes the beacon and detector in MakeCode, in Blocks, with the same measuring, rules and hunt. A detector made in Blocks may not hear a beacon made in Python, so team up with another pair who used Blocks if you can (that page says what to do if not).
 
 ### More
 For while the other pair is hiding, after the hunt, or if you finish early. For the official projects, press **Open in Python** on the project's page. In class, give them your pair's group number (`radio.config(group=7)`, after `radio.on()`), so they don't pick up everyone else's.

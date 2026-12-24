@@ -168,6 +168,13 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 
 **Change it:** make **roll** play a sound as well (in **Music**). It works on shake *and* on A, and you only changed one place: that's why programmers love functions.
 
+### Struggling with Python?
+Typing code is new, and it's fine if it's slow. Some ways in:
+- **Build it in Blocks first, then flip.** Every program on this page can be made in Blocks: build it, flip to **Python**, and find each block's line. Then change one thing in the Python (a number or a word) and flip back.
+- **Type just the inside:** drag in the **on button** block in Blocks, flip, and type only the line that goes inside it.
+- **Reading counts:** step 1 and the bug hunt are about reading Python, not typing it.
+- Ask an assistant: there's always something to do in Blocks, and the Python can wait.
+
 ### More
 - **[A pet to look after](tutorials/w3_pet_project.md):** grow your hungry pet into a big program, with food, fun, moods, sleep and sounds.
 - **[Guess the Python](tutorials/w3_guess_the_python.md):** build some blocks, guess what the Python looks like, then flip and check.

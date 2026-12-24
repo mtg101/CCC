@@ -508,6 +508,12 @@ for y2 in range(4, -1, -1):
       const line = code.split("\n").findIndex((l) => l.includes("anwsers")) + 1;
       return (out.includes("NameError") && out.includes(`line ${line}`)) || `expected NameError on line ${line}, got ${JSON.stringify(out)}`; } } },
   { name: "Week 5 The light strip, in Python", editor: "micropython", block: "tutorials/w5_light_strip.md#1" },
+  // Week 5 and 6 in Blocks (for students struggling with Python): MakeCode, built in Blocks, with the Python it shows.
+  { name: "Week 5 in Blocks: the light strip, with your own block", editor: "makecode", extension: "neopixel", roundtrip: true, block: "tutorials/w5_blocks.md#1" },
+  { name: "Week 5 in Blocks: a story you choose (A, A)", editor: "makecode", roundtrip: true, block: "tutorials/w5_blocks.md#2",
+    run: { actions: ["A", 2500, "A", 2500], expect: ["cave", "forest", "home", "0"] } },
+  { name: "Week 5 in Blocks: a story you choose (B, B, A, A brings the gold home)", editor: "makecode", block: "tutorials/w5_blocks.md#2",
+    run: { actions: ["B", 6000, "B", 6000, "A", 2500, "A", 2500], expect: ["cave", "tunnel", "cave", "forest", "home", "1"] } },
   { name: "Week 5 The light strip: chase and twinkle", editor: "micropython", code: () => MP +
 `import neopixel
 import random
@@ -612,6 +618,9 @@ while True:
 
   // ---------------- Week 6: MicroPython ----------------
   { name: "Week 6 The beacon", editor: "micropython", block: "tutorials/w6_beacon.md#1" },
+  { name: "Week 6 in Blocks: the beacon", editor: "makecode", roundtrip: true, block: "tutorials/w6_blocks.md#1" },
+  { name: "Week 6 in Blocks: the detector, step 2 (the strength)", editor: "makecode", roundtrip: true, block: "tutorials/w6_blocks.md#2" },
+  { name: "Week 6 in Blocks: the detector, step 4 (warmer, colder)", editor: "makecode", roundtrip: true, block: "tutorials/w6_blocks.md#3" },
   { name: "Week 6 The beacon: your own animation (built-in images)", editor: "micropython", uses: ["tutorials/w6_beacon.md#1", "tutorials/w6_beacon.md#2"],
     code: (b) => swap(b["tutorials/w6_beacon.md#1"], "    display.show(beep, delay=100, wait=False)\n", b["tutorials/w6_beacon.md#2"]) },
   { name: "Week 6 The beacon: a quieter one (power=1)", editor: "micropython", uses: ["tutorials/w6_beacon.md#1"],

@@ -58,6 +58,7 @@ Students measure the real levels in class and choose their own numbers (the [det
 - [ ] **Step 6's beep:** can you hear it going higher as you get closer?
 - [ ] **A quieter beacon:** `power=1` ([Week 6's More](week_6.md#more)): harder, but still findable across a room?
 - [ ] **Lost it?** ([challenge 2](tutorials/w6_challenges.md)): switch the beacon off. Does the detector go to 0 after 3 seconds?
+- [ ] **The hunt in Blocks** ([the treasure hunt in Blocks](tutorials/w6_blocks.md), for students struggling with Python): does its beacon and detector work, with the level going up as you walk closer? Then mix them: **does a Blocks detector hear a Python beacon**, and a Python detector a Blocks beacon? (The page says a Blocks detector may not hear a Python beacon: if it does, take that line off [the page](tutorials/w6_blocks.md) and [Week 6's](week_6.md).)
 - [ ] **Which way is it?** ([challenge 1](tutorials/w6_challenges.md)): detector against your chest, turn round slowly. Does the level change enough to tell which way the beacon is?
 - [ ] **Found it, both ends** ([challenge 7](tutorials/w6_challenges.md)): does the beacon hear `"found"` with `radio.receive()` between its beeps, and play its tune?
 

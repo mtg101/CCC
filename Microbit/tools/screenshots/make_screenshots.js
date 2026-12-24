@@ -624,6 +624,20 @@ const SHOTS = [
       return mc.blocksRect();
     },
   },
+  // Weeks 5 and 6 in Blocks (for students struggling with Python): each program's blocks, from the Python on its page.
+  ...[["btp5-blocks-flash", "week_5/blocks_flash.png", "tutorials/w5_blocks.md", 1, "neopixel", 1400],
+    ["btp5-blocks-story", "week_5/blocks_story.png", "tutorials/w5_blocks.md", 2, undefined, 1500],
+    ["btp6-blocks-beacon", "week_6/blocks_beacon.png", "tutorials/w6_blocks.md", 1],
+    ["btp6-blocks-detector", "week_6/blocks_detector.png", "tutorials/w6_blocks.md", 3]].map(([name, out, file, n, ext, tall]) => ({
+    name, out: [BTP, "images/" + out], view: tall && { width: 1280, height: tall }, // tall, so every block fits
+    async run(mc) {
+      await mc.newProject("python");
+      if (ext) await mc.addExtension(ext);
+      await mc.setPython(pageCode(file, n));
+      await mc.toBlocks();
+      return mc.blocksRect();
+    },
+  })),
   {
     name: "btp3-hello-blocks", out: [BTP, "images/week_3/hello_blocks.png"],
     async run(mc) {
@@ -1307,7 +1321,7 @@ async function sideBySide(page, clips, file) {
 }
 
 async function png(browser, shot, file) {
-  const ctx = await browser.newContext({ viewport: VIEW, deviceScaleFactor: 2, permissions: ["clipboard-read", "clipboard-write"] });
+  const ctx = await browser.newContext({ viewport: shot.view || VIEW, deviceScaleFactor: 2, permissions: ["clipboard-read", "clipboard-write"] });
   const page = await ctx.newPage();
   try {
     const clip = await shot.run(shot.editor === "python" ? new PythonEditor(page) : new MakeCode(page));

@@ -15,6 +15,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 ## micro:bit 1: Blocks to Python
 [Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). No more testing needed (Weeks 2 and 5 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
 - [ ] **Kuro's final review of each week, by hand**, only Week 3 left (Weeks 1, 2, 4, 5 and 6 done): the hard one, the first move from blocks to Python, as a student and as an assistant.
+- [ ] **Struggling with Python? sections** (built 24 December 2026, because the club's email to families called it just a micro:bit course): Weeks 3 to 6 each have one, with [Week 5 in Blocks](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w5_blocks.md) and [the treasure hunt in Blocks](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w6_blocks.md). Kuro reviews them with Week 3. Optional: whether a Blocks detector hears a Python beacon ([device tests](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/device_tests.md), Session 3).
 
 ## micro:bit 2: Python Hackers
 [Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £550 in pairs with 7 robots, a robot per pair, or about £441 with 4, the test kit included).
