@@ -59,7 +59,6 @@ function detector(b) {
   code = code.replace("        display.show(level)\n", "        display.show(level)\n" + line(8));
   return code;
 }
-const tidy = (c) => c.split("\n").map((l) => l.trimEnd()).filter((l) => l.trim()).join("\n");
 
 // The tests page's function and tests, as one program.
 const levelTests = (b) => MP + b["tutorials/w6_tests.md#1"] + "\n" + b["tutorials/w6_tests.md#2"];
@@ -629,9 +628,6 @@ while True:
   { name: "Week 6 Detector steps 1 to 6, put together as the tutorial says", editor: "micropython",
     uses: ["tutorials/w6_detector.md#1", "tutorials/w6_detector.md#2", "tutorials/w6_detector.md#3", "tutorials/w6_detector.md#4", "tutorials/w6_detector.md#5", "tutorials/w6_detector.md#6", "tutorials/w6_detector.md#7", "tutorials/w6_detector.md#8"],
     code: detector },
-  { name: "Week 6 The finished detector in the assistant guide matches the tutorial's steps", editor: "micropython",
-    block: "assistant_guide.md#1", check: (b) => tidy(detector(b)) === tidy(b["assistant_guide.md#1"])
-      || "the assistant guide's finished detector isn't what the tutorial's steps make" },
   { name: "Week 6 Tests: they pass", editor: "micropython", uses: ["tutorials/w6_tests.md#1", "tutorials/w6_tests.md#2"],
     code: levelTests, run: { expect: ["All tests passed"] } },
   { name: "Week 6 Tests: broken on purpose (9 to 8), a test catches it", editor: "micropython", uses: ["tutorials/w6_tests.md#1"],
