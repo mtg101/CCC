@@ -13,7 +13,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         pressure_pad     Week 2: a pressure pad: two foils that touch when you press
         door_alarm       Week 2: a door sensor on a box: open it, and the partner's siren goes off
         headphone_plug   Week 2: where the crocodile clips go on a speaker's or headphones' plug
-        blocks_to_python Week 3: on shake's two jobs, when and what to do, in the dice's blocks and its Python
+        blocks_to_python Week 3: one block, two jobs: on shake's when and what to do, in the dice's blocks and its Python
         python_keys      Week 3: the keys for typing Python: indents, and the symbols that need Shift
         read_the_code    Week 4: read it, guess, run it, check
         treasure_hunt    Week 6: the detector's number goes up as you get closer to the beacon
@@ -76,9 +76,9 @@ PAINT = {"yellow": "#ffd43b", "red": "#e03131", "blue": "#1c7ed6", "orange": "#f
 
 
 class Pic:
-    def __init__(self, title, height):
-        self.height = height
-        self.out = [f'<text x="{WIDTH / 2}" y="44" class="title">{escape(title)}</text>']
+    def __init__(self, title, height, width=WIDTH):
+        self.height, self.width = height, width     # a wider picture than the rest only where it needs the room
+        self.out = [f'<text x="{width / 2}" y="44" class="title">{escape(title)}</text>']
 
     def add(self, s):
         self.out.append(s)
@@ -256,9 +256,9 @@ class Pic:
             self.text(60, y + i * 26, line, "note")
 
     def svg(self):
-        return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{self.height}" '
-                f'viewBox="0 0 {WIDTH} {self.height}"><style>{STYLE}</style>'
-                f'<rect width="{WIDTH}" height="{self.height}" fill="#fff"/>' + "\n".join(self.out) + "</svg>")
+        return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.width}" height="{self.height}" '
+                f'viewBox="0 0 {self.width} {self.height}"><style>{STYLE}</style>'
+                f'<rect width="{self.width}" height="{self.height}" fill="#fff"/>' + "\n".join(self.out) + "</svg>")
 
 
 HEART = [".#.#.", "#####", "#####", ".###.", "..#.."]
@@ -530,45 +530,85 @@ def headphone_plug():
 
 
 def blocks_to_python():
-    """The dice in Blocks and in Python: on shake's two jobs, when (orange) and what to do (green), and where each goes."""
+    """The dice in Blocks and in Python, side by side: on shake's two jobs, when (orange) and what to do (green), in plain
+    words (no "run" or "call": Blocks students don't know them yet), with Python's order the other way round."""
     INPUT, BASIC, MATH = "#c724b1", "#1e90ff", "#8a2be2"      # MakeCode's Input, Basic and Math drawers
+    EDGE = {INPUT: "#a01d8f", BASIC: "#1874d1", MATH: "#6f22b8"}   # each block's darker edge, as MakeCode draws them
     WHEN, WHAT = ORANGE, GREEN
-    p = Pic("on shake does two jobs: when, and what to do", 470)
+    p = Pic("One block, two jobs", 480, width=1200)   # wider: the labels sit between the blocks and the Python
+    p.text(p.width / 2, 74, "on shake says when, and what to do. Python writes them the other way round.", "sub",
+           font_size="17px")
+    p.add('<defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">'
+          '<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.15"/></filter></defs>')
 
-    # The blocks, at the top: on shake (its top, left side and bottom), with show number and pick random inside it.
-    g = []
-    g.append(f'<path d="M40,112 Q40,100 52,100 L330,100 Q342,100 342,112 L342,140 L80,140 L80,200 L250,200 L250,228 '
-             f'L52,228 Q40,228 40,216 Z" fill="{INPUT}"/>')
-    g.append(f'<rect x="80" y="140" width="335" height="60" rx="6" fill="{BASIC}"/>')
-    g.append(f'<rect x="220" y="149" width="185" height="42" rx="21" fill="{MATH}"/>')
-    g.append('<rect x="102" y="108" width="90" height="26" rx="13" fill="#fff" opacity="0.9"/>')
-    p.add('<g transform="translate(260,-20)">' + "".join(g) + "</g>")
-    p.text(330, 108, "on", "name", fill="#fff", text_anchor="start")
-    p.text(407, 107, "shake ▾", "name", fill=INPUT)
-    p.text(352, 156, "show number", "name", fill="#fff", text_anchor="start")
-    p.text(572, 156, "pick random 1 to 6", "name", fill="#fff")
-    p.text(200, 88, "when", "big", fill=WHEN)
-    p.text(690, 160, "what to do", "big", fill=WHAT, text_anchor="start")
+    def card(x, w, label):
+        p.add(f'<rect x="{x}" y="100" width="{w}" height="220" rx="18" fill="#f8f9fb" stroke="#e3e6ea" stroke-width="1.5"/>')
+        p.text(x + 24, 128, label, "sub", text_anchor="start", font_size="13px", font_weight="700", letter_spacing="2px",
+               fill="#868e96")
 
-    # The Python, underneath: the what (the def and the line inside it) in green, then the when in orange.
-    p.add(f'<rect x="190" y="262" width="420" height="74" rx="8" fill="#ebfbee" stroke="{WHAT}" stroke-width="3"/>')
-    p.add(f'<rect x="190" y="360" width="462" height="40" rx="8" fill="#fff4e6" stroke="{WHEN}" stroke-width="3"/>')
-    def code(y, t, indent=0):
-        p.add(f'<text x="{202 + indent * 36}" y="{y}" class="msg" style="text-anchor:start;font-size:16px;font-weight:600" '
-              f'xml:space="preserve">{escape(t)}</text>')
-    code(292, "def on_gesture_shake():")
-    code(322, "basic.show_number(randint(1, 6))", indent=1)
-    code(386, "input.on_gesture(Gesture.SHAKE, on_gesture_shake)")
-    p.text(625, 296, "a function, called", "sub", fill=WHAT, text_anchor="start", font_size="16px")
-    p.text(625, 318, "on_gesture_shake", "sub", fill=WHAT, text_anchor="start", font_size="16px")
-    p.text(667, 386, "if it's shaken, run on_gesture_shake", "sub", fill=WHEN, text_anchor="start", font_size="16px")
+    def pill(x, y, w, t, colour):
+        p.add(f'<rect x="{x}" y="{y}" width="{w}" height="30" rx="15" fill="{colour}" filter="url(#shadow)"/>')
+        p.text(x + w / 2, y + 21, t, "name", fill="#fff", font_size="16px")
 
-    # Each job to where it goes. Python puts the when last.
-    p.arrow(560, 184, 560, 256, WHAT, width=4)
-    p.add(f'<path d="M262,100 L140,100 L140,380" fill="none" stroke="{WHEN}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
-    p.arrow(140, 380, 184, 380, WHEN, width=4)
+    # Blocks, on the left: on shake (its top, the arm down its left, its bottom) with show number inside it.
+    card(30, 440, "BLOCKS")
+    p.add(f'<g filter="url(#shadow)" stroke-linejoin="round">'
+          f'<path d="M60,162 Q60,150 72,150 L318,150 Q330,150 330,162 L330,198 L132,198 L126,204 L108,204 L102,198 '
+          f'L86,198 L86,252 L228,252 Q240,252 240,264 L240,268 Q240,280 228,280 L72,280 Q60,280 60,268 Z" '
+          f'fill="{INPUT}" stroke="{EDGE[INPUT]}" stroke-width="1.5"/>'
+          f'<path d="M86,198 L102,198 L108,204 L126,204 L132,198 L438,198 Q446,198 446,206 L446,244 Q446,252 438,252 '
+          f'L132,252 L126,258 L108,258 L102,252 L86,252 Z" fill="{BASIC}" stroke="{EDGE[BASIC]}" stroke-width="1.5"/>'
+          f'<rect x="216" y="206" width="222" height="38" rx="19" fill="{MATH}" stroke="{EDGE[MATH]}" stroke-width="1.5"/>'
+          f'</g>')
+    p.add('<rect x="110" y="160" width="96" height="28" rx="14" fill="#fff"/>')
+    p.text(78, 180, "on", "name", fill="#fff", text_anchor="start")
+    p.text(158, 180, "shake ▾", "name", fill=INPUT)
+    p.text(102, 231, "show number", "name", fill="#fff", text_anchor="start")
+    p.text(327, 231, "pick random 1 to 6", "name", fill="#fff")
 
-    p.notes(444, ["Python puts them the other way round: first what to do (the def), then when to do it."])
+    # Python, on the right: an editor, with the what (green) first and the when (orange) last.
+    card(690, 480, "PYTHON")
+    p.add('<rect x="704" y="146" width="452" height="156" rx="10" fill="#fff" stroke="#e3e6ea" stroke-width="1.5"/>')
+    p.add(f'<rect x="705" y="158" width="450" height="72" fill="{WHAT}" opacity="0.12"/>'
+          f'<rect x="705" y="158" width="5" height="72" fill="{WHAT}"/>')
+    p.add(f'<rect x="705" y="244" width="450" height="42" fill="{WHEN}" opacity="0.14"/>'
+          f'<rect x="705" y="244" width="5" height="42" fill="{WHEN}"/>')
+    mono = 'class="msg" style="text-anchor:start;font-size:14.5px;font-weight:600" xml:space="preserve"'
+    def line(n, y, parts, indent=0):
+        p.text(728, y, str(n), "sub", font_family="Consolas, Menlo, monospace", font_size="13px", fill="#adb5bd")
+        spans = "".join(f'<tspan fill="{c}">{escape(t)}</tspan>' for t, c in parts)
+        p.add(f'<text x="{746 + indent * 35}" y="{y}" {mono}>{spans}</text>')
+    DARK, KEY, NUM = "#24292f", "#0b5cd5", "#0a7d3e"
+    line(1, 187, [("def", KEY), (" on_gesture_shake():", DARK)])
+    line(2, 215, [("basic.show_number(randint(", DARK), ("1", NUM), (", ", DARK), ("6", NUM), ("))", DARK)], indent=1)
+    line(3, 270, [("input.on_gesture(Gesture.SHAKE, on_gesture_shake)", DARK)])
+
+    # Between them, each job's label, with an arrow both ways: to its part of the block (when to shake, what to do to
+    # show number), and to its lines of Python. The Python arrows cross: Python has them the other way round.
+    heads = set()
+    def arrow(d, colour):
+        mid = colour.lstrip("#")
+        if mid not in heads:
+            heads.add(mid)
+            p.add(f'<defs><marker id="head{mid}" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" '
+                  f'orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="{colour}"/></marker></defs>')
+        p.add(f'<path d="{d}" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>')
+        p.add(f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="4" stroke-linecap="round" marker-end="url(#head{mid})"/>')
+    arrow("M540,174 L216,174", WHEN)                          # to shake
+    arrow("M520,281 C486,281 490,225 454,225", WHAT)           # to show number
+    arrow("M640,281 C676,281 666,194 698,194", WHAT)           # to the def
+    arrow("M620,174 C664,174 656,265 698,265", WHEN)           # to the when line
+    pill(540, 159, 80, "when", WHEN)
+    pill(520, 266, 120, "what to do", WHAT)
+
+    # What each job means, in plain words.
+    def explain(y, w, label, colour, lines):
+        pill(40, y - 21, w, label, colour)
+        for k, t in enumerate(lines):
+            p.text(40 + w + 18, y + k * 26, t, "note", font_size="17px")
+    explain(370, 120, "what to do", WHAT, ["Show a random number. Python puts this first, and def gives these steps",
+                                           "a name: on_gesture_shake."])
+    explain(436, 120, "when", WHEN, ["When it's shaken, do the on_gesture_shake steps. Python puts this last."])
     return p
 
 
@@ -1056,7 +1096,7 @@ def find_browser():
     return None
 
 
-def make_png(svg_path, png_path, height):
+def make_png(svg_path, png_path, height, width=WIDTH):
     browser = find_browser()
     if not browser:
         print("no Edge or Chrome found, so no PNG (the SVG is fine on its own)")
@@ -1066,7 +1106,7 @@ def make_png(svg_path, png_path, height):
         # Its own throwaway profile: without one, a browser already open can take the job and quietly write nothing.
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:   # Edge can still hold it a moment
             subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
-                            f"--user-data-dir={profile}", f"--window-size={WIDTH},{height}", f"--screenshot={png_path}",
+                            f"--user-data-dir={profile}", f"--window-size={width},{height}", f"--screenshot={png_path}",
                             svg_path.as_uri()], capture_output=True)
             for _ in range(20):
                 if png_path.exists():
@@ -1090,7 +1130,7 @@ def main():
         svg_path = out_dir / f"{name}.svg"
         svg_path.write_text(pic.svg(), encoding="utf-8", newline="\n")
         print(f"wrote {svg_path}")
-        make_png(svg_path, out_dir / f"{name}.png", pic.height)
+        make_png(svg_path, out_dir / f"{name}.png", pic.height, pic.width)
 
 
 if __name__ == "__main__":

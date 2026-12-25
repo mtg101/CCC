@@ -26,7 +26,7 @@ Here's a secret: **every block you've used has a Python version, and MakeCode ca
 ### 1. Read your first Python
 So far you've coded by snapping blocks together. Most programmers **type** their code instead, in a **programming language**, and **Python** is one of the most popular. Here's how your dice's blocks became Python:
 
-![on shake does two jobs. In Blocks, its top says when (on shake), and the blocks inside say what to do (show a random number). In Python, the what to do comes first, in green: def on_gesture_shake(): and basic.show_number(randint(1, 6)), a function called on_gesture_shake. Then the when, in orange: input.on_gesture(Gesture.SHAKE, on_gesture_shake), if it's shaken, run on_gesture_shake.](ideas/blocks_to_python.png)
+![One block, two jobs. On the left, the blocks: on shake, with show number pick random 1 to 6 inside it. On the right, the Python: def on_gesture_shake(): and basic.show_number(randint(1, 6)) in green, then input.on_gesture(Gesture.SHAKE, on_gesture_shake) in orange. Between them, two labels with arrows both ways: when points to shake in the block and to the orange line, and what to do points to show number and to the green lines. The two arrows into the Python cross. Underneath: what to do, show a random number; Python puts this first, and def gives these steps a name, on_gesture_shake. When: when it's shaken, do the on_gesture_shake steps; Python puts this last.](ideas/blocks_to_python.png)
 
 **on shake** does two jobs: **when** (when it's shaken) and **what to do** (show a random number). Python writes them as two parts, the other way round: first the **what** (green, starting with `def`), then the **when** (orange). Three more things to spot:
 - **The word before the dot is the drawer the block came from:** `basic.` is **Basic**, `input.` is **Input**. (`randint` is **pick random**: "rand" for random, "int" for integer, a whole number.)
@@ -76,7 +76,7 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 
 ![The typed program as blocks: on start shows the string Hello!, on button A pressed shows a heart, on button B pressed shows the string My name is Sam.](images/week_3/hello_blocks.png)
 
-Same shape as the dice: each `def` is the inside of a block, the pushed-in lines are what's inside it, and the line after says when to run it. The first line isn't in a `def`, so it's **on start**.
+Same shape as the dice: each `def` is the inside of a block, the pushed-in lines are what's inside it, and the line after says when to do it. The first line isn't in a `def`, so it's **on start**.
 
 **Stuck on a line?** Flip to **Blocks**, drag in the block you need, and flip back: MakeCode writes the Python for you. Type **A** yourself, though: that's how you learn the shape. Use the trick for **B** if you're slow.
 
