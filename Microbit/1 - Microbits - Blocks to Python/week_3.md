@@ -8,7 +8,13 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I typed the dice code, but there's a red line under `randint`", not just "it's broken".
 
-Here's a secret: **every block you've used has a Python version, and MakeCode can show it to you.** Same program, different writing. Today: flip between blocks and Python, read it, type your first program, fix its bugs, keep numbers in variables, and make your own blocks. **Get through steps 1 to 4** (to variables): that's the important bit. Step 5 if you can, then **More**. Struggling with Python? [Some ways in](#struggling-with-python).
+### Here's a secret
+**Every block you've used has a Python version, and MakeCode can show it to you.** Same program, different writing.
+- **What's Python?** A **programming language**: a way of writing code by typing words, not snapping blocks. There are lots of them, and Python is one of the most popular.
+- **Why type?** Most coders type their code. Once you know it, it's quicker than dragging blocks, and it's what runs websites, games, science experiments and AI.
+- **Why Python?** It's one of the easiest to read, so it's often the first one coders learn.
+- **Not ready to type?** That's fine: Blocks is always allowed. [Some ways in](#struggling-with-python).
+- **Today:** flip between blocks and Python, read it, type your first program, fix its bugs, keep numbers in variables, and make your own blocks. **Get through steps 1 to 4** (to variables): that's the important bit. Step 5 if you can, then **More**.
 
 ### Start here: Week 1's dice, flipped to Python
 ![Flipping the dice: in MakeCode, the switch says Blocks and JavaScript. The arrow next to it opens a menu with JavaScript and Python; picking Python turns the dice's blocks into three lines of Python, and clicking Blocks turns them back into the same blocks. Then the 6 in pick random is changed to 20 in Blocks, and flipping to Python again shows randint(1, 20).](images/week_3/flip.gif)
@@ -24,7 +30,7 @@ Here's a secret: **every block you've used has a Python version, and MakeCode ca
 **What just happened?** You didn't change your program at all: you changed how MakeCode **shows** it, like a clock with hands and a digital clock: the same time, shown two ways. Click **SHAKE** again: it still works. Flip back and forth as much as you like.
 
 ### 1. Read your first Python
-So far you've coded by snapping blocks together. Most programmers **type** their code instead, in a **programming language**, and **Python** is one of the most popular. Here's how your dice's blocks became Python:
+Here's how your dice's blocks became Python:
 
 ![One block, two jobs. On the left, the blocks: on shake, with show number pick random 1 to 6 inside it. On the right, the Python: def on_gesture_shake(): and basic.show_number(randint(1, 6)) in green, then input.on_gesture(Gesture.SHAKE, on_gesture_shake) in orange. Between them, two labels with arrows both ways: when points to shake in the block and to the orange line, and what to do points to show number and to the green lines. The two arrows into the Python cross. Underneath: what to do, show a random number; Python puts this first, and def gives these steps a name, on_gesture_shake. When: when it's shaken, do the on_gesture_shake steps; Python puts this last.](ideas/blocks_to_python.png)
 
@@ -35,7 +41,7 @@ So far you've coded by snapping blocks together. Most programmers **type** their
 
 **Change it, by typing** (in the Python): change `Gesture.SHAKE` to `Gesture.LOGO_UP`. **Predict first:** what will the blocks look like now? Say it, then flip back to **Blocks** and check. Try it on your micro:bit: [download it](#download-it-to-your-microbit), and hold it up with the logo at the top.
 
-**This is MakeCode's own Python.** `basic.`, `input.` and `IconNames` are MakeCode's names for its blocks. In Week 5 you'll use the Python programmers use on the micro:bit, where some names change, but the ideas you learn today (indents, brackets, `def`) stay the same.
+**This is MakeCode's own Python.** `basic.`, `input.` and `IconNames` are MakeCode's names for its blocks. In Week 5 you'll use the Python coders use on the micro:bit, where some names change, but the ideas you learn today (indents, brackets, `def`) stay the same.
 
 ### 2. Type one yourself
 Your first typed program: it says hello, shows a picture on button A, and a message on B.
@@ -159,7 +165,7 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 
 `def roll():` is your own block. **`roll()`, with brackets, runs it** (that's **call roll**). Without brackets, as in the **when** lines, the name is handed over to run later.
 
-**Change it:** make **roll** play a sound as well (in **Music**). It works on shake *and* on A, and you only changed one place: that's why programmers love functions.
+**Change it:** make **roll** play a sound as well (in **Music**). It works on shake *and* on A, and you only changed one place: that's why coders love functions.
 
 ### Struggling with Python?
 Typing code is new, and it's fine if it's slow. Some ways in:
