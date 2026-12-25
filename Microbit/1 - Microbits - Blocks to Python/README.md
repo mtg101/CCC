@@ -27,7 +27,7 @@ Each handout is short: the Start here step, a **Today** list of 3 to 5 steps (th
 - Kit list: [KIT.md](KIT.md) · Shopping list: [BOM.md](BOM.md), **about £101 for a class of 12, bought December 2026** (plus a micro:bit each; what we bought: [PURCHASES.md](PURCHASES.md)), plus about £4 of fruit each time it runs
 - The light strip guide (Weeks 2 and 5, and an at-home project): [christmas_lights.md](christmas_lights.md), with wiring diagrams in [diagrams/](diagrams/) (such as the light strip and the fruit piano), drawn by [../tools/draw_wiring.py](../tools/draw_wiring.py)
 - Pictures: each handout has one of what the week makes, and each tutorial starts with one, then its step pictures. Simulator pictures, editor screenshots and GIFs are in [images/](images/), made by [../tools/screenshots/](../tools/screenshots/make_screenshots.js) from the real editors; idea pictures (such as radio groups, what conducts, reading code, the treasure hunt and a rubber duck) are in [ideas/](ideas/), drawn by [../tools/draw_ideas.py](../tools/draw_ideas.py)
-- Planning status and to-dos: [PLAN.md](../../PLAN.md)
+- Planning: done (25 December 2026), so the course is off [PLAN.md](../../PLAN.md); ideas from running it are new work
 - MakeCode: https://makecode.microbit.org/ · MicroPython editor (Weeks 5 and 6): https://python.microbit.org/
 - Quick top link: https://github.com/mtg101/CCC
 
