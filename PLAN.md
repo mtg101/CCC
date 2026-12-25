@@ -8,13 +8,13 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 | Course | Next step |
 |---|---|
-| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Kuro's final review of Week 3 (the rest done), by 31 December (all the testing's done) |
+| [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | First draft done (24 December 2026): every week reviewed by Kuro, all the testing done. Next: run it, and refine it as we go |
 | [micro:bit 2: Python Hackers](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) | Robots folded in (21 December 2026). Parked: then Kuro's review, the test kit, then order the class kit and the robots (about £550 with 7 robots, a robot per pair, or about £441 with 4, the test kit included) |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
 ## micro:bit 1: Blocks to Python
 [Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short link mb-btp). No more testing needed (Weeks 2 and 5 tried on real micro:bits, 22 December 2026): every piece of Python on the pages runs in the real editors every week ([the code tests](TESTS.md#microbit-code-tests)).
-- [ ] **Kuro's final review of each week, by hand**, only Week 3 left (Weeks 1, 2, 4, 5 and 6 done): the hard one, the first move from blocks to Python, as a student and as an assistant.
+First draft done (24 December 2026): Kuro reviewed every week by hand, as a student and as an assistant.
 
 ## micro:bit 2: Python Hackers
 [Course README](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) (short links mb-hack-1 to 6) and the draft [BOM](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/BOM.md) (about £550 in pairs with 7 robots, a robot per pair, or about £441 with 4, the test kit included).

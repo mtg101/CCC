@@ -445,6 +445,57 @@ while True:
         display.scroll("Hello!")
 `;
 
+// A key press can't be seen in a recording: show the key's name in a caption box at (x, y) on the page while it's pressed.
+async function pressShown(page, key, label, x, y, hold = 1400) {
+  await page.evaluate(({ label, x, y }) => {
+    let d = document.getElementById("key-caption");
+    if (!d) {
+      d = document.createElement("div");
+      d.id = "key-caption";
+      d.style.cssText = "position:fixed;z-index:2147483647;pointer-events:none;background:#3454d1;color:white;" +
+        "font:bold 26px 'Segoe UI',sans-serif;padding:6px 16px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.3)";
+      document.body.appendChild(d);
+    }
+    d.textContent = label; d.style.left = x + "px"; d.style.top = y + "px"; d.style.display = "block";
+  }, { label, x, y });
+  await sleep(500);
+  await page.keyboard.press(key);
+  await sleep(hold);
+  await page.evaluate(() => { const d = document.getElementById("key-caption"); if (d) d.style.display = "none"; });
+}
+
+// Headless recordings have no mouse pointer: draw one into the page, following the mouse, so a GIF shows where it hovers and clicks.
+async function showPointer(page) {
+  await page.evaluate(() => {
+    if (document.getElementById("fake-pointer")) return;
+    const d = document.createElement("div");
+    d.id = "fake-pointer";
+    d.style.cssText = "position:fixed;left:-50px;top:-50px;width:22px;height:32px;z-index:2147483647;pointer-events:none";
+    d.innerHTML = '<svg width="22" height="32" viewBox="0 0 22 32"><path d="M1 1 L1 25 L7 19 L11 30 L15 28 L11 18 L19 18 Z" fill="black" stroke="white" stroke-width="1.5"/></svg>';
+    document.body.appendChild(d);
+    document.addEventListener("mousemove", (e) => { d.style.left = e.clientX + "px"; d.style.top = e.clientY + "px"; }, true);
+  });
+}
+
+// The bug hunt's way of reading a squiggle, with the mouse only: hover over the squiggle on the cursor's line (the first one,
+// if that line has none), wait for its message to pop up, then click View Problem in it, which opens the message in a strip
+// under the line. Escape closes it.
+async function hoverViewProblem(page) {
+  await showPointer(page);
+  const boxes = (await Promise.all((await page.locator(".monaco-editor .squiggly-error").all()).map((l) => l.boundingBox()))).filter(Boolean);
+  const cur = await page.locator(".monaco-editor .current-line").first().boundingBox();
+  const onLine = boxes.filter((b) => cur && b.y + b.height / 2 > cur.y && b.y + b.height / 2 < cur.y + cur.height);
+  const pick = (onLine.length ? onLine : boxes).sort((a, b) => a.y - b.y || a.x - b.x)[0];
+  await page.mouse.move(pick.x + Math.min(pick.width / 2, 20), pick.y + pick.height / 2, { steps: 15 });
+  await sleep(2500); // the message pops up
+  const link = page.locator(".monaco-hover a, .monaco-hover .action").filter({ hasText: "View Problem" }).first();
+  const lb = await link.boundingBox();
+  await page.mouse.move(lb.x + lb.width / 3, lb.y + lb.height / 2, { steps: 12 });
+  await sleep(600);
+  await page.mouse.click(lb.x + lb.width / 3, lb.y + lb.height / 2);
+  await page.mouse.move(5, 795, { steps: 10 }); // out of the way, so the hover doesn't come back
+}
+
 const SHOTS = [
   {
     // For saving.md: the Share box, before and after. **This publishes a real project** (a heart called "My heart")
@@ -614,7 +665,7 @@ const SHOTS = [
     },
   },
   {
-    name: "btp3-flip", out: [BTP, "images/week_3/flip.gif"], gif: true,
+    name: "btp3-flip", out: [BTP, "images/week_3/flip.gif"], gif: true, title: "Blocks to Python, and back",
     // As a laptop that's never picked Python shows it: the switch says Blocks | JavaScript, and Python is under the arrow.
     // Blocks, then Python from the arrow, back to Blocks, change the 6 to 20, then Python again.
     async setup(mc) {
@@ -649,7 +700,7 @@ const SHOTS = [
     },
   },
   {
-    name: "btp3-autocomplete", out: [BTP, "images/week_3/autocomplete.gif"], gif: true,
+    name: "btp3-autocomplete", out: [BTP, "images/week_3/autocomplete.gif"], gif: true, title: "The popup list",
     async setup(mc) {
       await mc.newProject("python");
       await mc.focusCode();
@@ -667,35 +718,70 @@ const SHOTS = [
     },
   },
   {
-    name: "btp3-indent", out: [BTP, "images/week_3/indent.gif"], gif: true,
+    // Indents, before students type: Enter after a line ending in : pushes the next line in, Backspace brings it out,
+    // then Tab pushes a line in (now it's inside the def) and Shift + Tab brings it back. Each key shows in a caption.
+    name: "btp3-indent", out: [BTP, "images/week_3/indent.gif"], gif: true, title: "Indents: Enter, Backspace and Tab",
     view: { width: 1600, height: 800 }, // wide, so the long last line doesn't scroll the indents out of sight
     async setup(mc) {
       await mc.newProject("python");
       await mc.focusCode();
     },
     async run(mc) {
-      const k = mc.page.keyboard;
+      const p = mc.page, k = p.keyboard;
       const typeLine = async (t) => { await k.type(t, { delay: 55 }); await sleep(300); await k.press("Escape"); await sleep(600); };
+      const key = (name, label) => pressShown(p, name, label, 632 + 720 - 230, 64 + 230 - 58);
       await sleep(800);
       await typeLine("def on_button_pressed_a():");
-      await k.press("Enter"); await sleep(1500); // the editor pushes the next line in
+      await key("Enter", "Enter"); // the editor pushes the next line in
       await typeLine("basic.show_icon(IconNames.HEART");
       await k.press("End");
-      await k.press("Enter"); await sleep(1200);
-      await k.press("Backspace"); await sleep(1500); // back out, for the line after
+      await key("Enter", "Enter");
+      await key("Backspace", "Backspace"); // back out, for the line after
       await typeLine("input.on_button_pressed(Button.A, on_button_pressed_a");
       await k.press("End");
       await k.press("Escape"); // no hint box over the end
-      await mc.page.mouse.move(5, 795);
-      await sleep(2500);
+      await p.mouse.move(5, 795);
+      await sleep(1200);
+      await k.press("Home");
+      await key("Tab", "Tab", 1800); // pushed in: now it's inside the def
+      await key("Shift+Tab", "Shift + Tab", 1800); // back out
+      await sleep(1500);
       return { x: 632, y: 64, width: 720, height: 230 };
     },
   },
   {
+    // The bug hunt's first example, above its list: bug 1 only (the colon), so it gives away just the one answer.
+    // The squiggle, the mouse hovering over it (its message pops up), View Problem clicked (the message in a strip under the line), then the colon back.
+    name: "btp3-squiggle-one", out: [BTP, "images/week_3/squiggle_one.gif"], gif: true, title: "Reading a squiggle",
+    async setup(mc) {
+      await mc.newProject("python");
+      await mc.setPython(HELLO);
+      await sleep(2500);
+    },
+    async run(mc) {
+      const k = mc.page.keyboard;
+      await mc.page.click(".monaco-editor .view-lines");
+      await k.press("Control+Home"); await k.press("ArrowDown"); await k.press("ArrowDown"); await k.press("End");
+      await mc.page.mouse.move(5, 795);
+      await sleep(1500);
+      await k.press("Backspace"); // the colon goes
+      await sleep(3000); // the squiggle appears
+      await hoverViewProblem(mc.page);
+      await sleep(4500); // read the message
+      await k.press("Escape");
+      await k.press("End");
+      await sleep(800);
+      await k.type(":", { delay: 200 }); // put it back
+      await sleep(3000); // the squiggle's gone
+      const code = await mc.codeRect(0);
+      return { x: code.x, y: code.y, width: Math.max(code.width + 16, 640), height: code.height + 130 };
+    },
+  },
+  {
     // The bug hunt: the Hello program broken one way at a time, as the page lists them. Each time: the squiggle,
-    // View Problem (Alt+F8) opens its message between the lines (covering nothing), then Ctrl+Z undoes it.
+    // the mouse hovers over it and clicks View Problem (its message in a strip under the line), then Ctrl+Z undoes it.
     // Bug 7 (Button.B in A's line) gets no squiggle at all.
-    name: "btp3-squiggle", out: [BTP, "images/week_3/squiggle.gif"], gif: true, fps: 4, // a minute long: 4 frames a second (it mostly holds still), so the file's not too big
+    name: "btp3-squiggle", out: [BTP, "images/week_3/squiggle.gif"], gif: true, title: "Seven bugs, one at a time", fps: 4, // a minute long: 4 frames a second (it mostly holds still), so the file's not too big
     async setup(mc) {
       await mc.newProject("python");
       await mc.setPython(HELLO);
@@ -712,8 +798,7 @@ const SHOTS = [
         await breakIt();
         await p.mouse.move(5, 795);
         await sleep(2500); // the squiggle appears
-        // View Problem from the line's start, so it opens the first message, not the next one along
-        if (message) { await k.press("Home"); await k.press("Home"); await k.press("Alt+F8"); await sleep(3500); await k.press("Escape"); await sleep(500); }
+        if (message) { await hoverViewProblem(p); await sleep(3500); await k.press("Escape"); await sleep(500); }
         for (let i = 0; i < 12 && (await model()) !== original; i++) { await k.press("Control+z"); await sleep(150); }
         await sleep(1500); // fixed
       };
@@ -790,7 +875,7 @@ const SHOTS = [
     },
   },
   {
-    name: "btp5-dot-popup", out: [BTP, "images/week_5/dot_popup.gif"], gif: true, editor: "python",
+    name: "btp5-dot-popup", out: [BTP, "images/week_5/dot_popup.gif"], gif: true, title: "The dot and its list", editor: "python",
     async setup(ed) {
       await ed.open();
       await ed.setCode("from microbit import *\n\n");
@@ -1325,6 +1410,9 @@ async function png(browser, shot, file) {
   } finally { await ctx.close(); }
 }
 
+// The titles' font: Segoe UI bold, on Windows (the GIFs are made on Kuro's PC).
+const TITLE_FONT = "C:/Windows/Fonts/segoeuib.ttf";
+
 async function gif(browser, shot, file) {
   const videoDir = path.join(__dirname, "_video");
   fs.rmSync(videoDir, { recursive: true, force: true });
@@ -1346,8 +1434,21 @@ async function gif(browser, shot, file) {
   } finally { await ctx.close(); }
   const video = await page.video().path();
   const c = `${Math.round(clip.width)}:${Math.round(clip.height)}:${Math.round(clip.x)}:${Math.round(clip.y)}`;
+  // A title first (shot.title), for animations that don't loop smoothly: the first frame, faded, with the title on it for
+  // a moment, so someone who looks up mid-way knows when it starts again.
+  let title = "";
+  if (shot.title) {
+    const textFile = path.join(videoDir, "title.txt");
+    fs.writeFileSync(textFile, shot.title);
+    const w = clip.width * (shot.scale || 1);
+    const size = Math.min(40, Math.floor(w / (shot.title.length * 0.55)));
+    const esc = (f) => f.replace(/\\/g, "/").replace(/:/g, "\\:");
+    const on = "enable='lt(t,1.6)'";
+    title = `tpad=start_mode=clone:start_duration=1.6,drawbox=x=0:y=0:w=iw:h=ih:color=white@0.9:t=fill:${on},` +
+      `drawtext=fontfile='${esc(TITLE_FONT)}':textfile='${esc(textFile)}':fontsize=${size}:fontcolor=0x3454d1:x=(w-text_w)/2:y=(h-text_h)/2:${on},`;
+  }
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", String(start), ...(shot.length ? ["-t", String(shot.length)] : []), "-i", video, "-vf",
-    `crop=${c},${shot.scale ? `scale=iw*${shot.scale}:-1:flags=lanczos,` : ""}fps=${shot.fps || 6},tpad=stop_mode=clone:stop_duration=${shot.hold ?? 1.5},split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle`,
+    `crop=${c},${shot.scale ? `scale=iw*${shot.scale}:-1:flags=lanczos,` : ""}fps=${shot.fps || 6},${title}tpad=stop_mode=clone:stop_duration=${shot.hold ?? 1.5},split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle`,
     "-loop", "0", file]);
   fs.rmSync(videoDir, { recursive: true, force: true });
 }

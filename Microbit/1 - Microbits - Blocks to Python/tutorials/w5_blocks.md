@@ -21,7 +21,7 @@ One strip between two, clipped on as in Week 2: **pin 1** to the middle (**green
 
 **Did it work?** A flashes the strip red, and B blue. Then flip to **Python** at the top: your block is a `def`, and `colour` is the value you hand it.
 
-<details><summary>The Python MakeCode shows</summary>
+<details><summary>The Python MakeCode shows (click to expand)</summary>
 
 ```python
 def on_button_pressed_a():
@@ -60,7 +60,7 @@ A story on the micro:bit's lights: you start in a cave, and **A** and **B** choo
 
 **Did it work?** Press **A**, **A**: forest, then home. Now **B**, **B**, **A**, **A**: the tunnel's gold comes home with you.
 
-<details><summary>The Python MakeCode shows</summary>
+<details><summary>The Python MakeCode shows (click to expand)</summary>
 
 ```python
 def look():

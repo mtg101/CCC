@@ -13,7 +13,7 @@ On one micro:bit:
 
 **Did it work?** In the simulator, a second micro:bit appears when you use radio. On your micro:bit, battery pack on: the tower and its waves, about once a second.
 
-<details><summary>The Python MakeCode shows</summary>
+<details><summary>The Python MakeCode shows (click to expand)</summary>
 
 ```python
 def on_forever():
@@ -49,7 +49,7 @@ On your other micro:bit, a detector that shows how strong your beacon's signal i
 
 **Did it work?** Battery packs on both. The number is a minus number: closer to 0 means stronger (about -40 right next to it), and further below means weaker (about -100 far away). Walk away from your beacon and back: does it change?
 
-<details><summary>The Python MakeCode shows</summary>
+<details><summary>The Python MakeCode shows (click to expand)</summary>
 
 ```python
 def on_received_number(receivedNumber):
@@ -75,7 +75,7 @@ Turn the strength into a level from 0 (far) to 9 (right here), with a beep that 
 
 **Did it work?** Right next to your beacon it shows 9, and it goes down as you walk away. Did 9 mean "it's right here"? If not, change NEAR and FAR.
 
-<details><summary>The Python MakeCode shows</summary>
+<details><summary>The Python MakeCode shows (click to expand)</summary>
 
 ```python
 def on_received_number(receivedNumber):

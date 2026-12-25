@@ -70,7 +70,7 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
   - `global`: the variable inside the `def` is the same box as the one outside. A missing `global` is the commonest bug in the pet.
 - **Ask:** "What will the Python look like?" *before* they flip. After bug 7: "No squiggle, so is it right?"
 
-<details><summary>Week 3 answers</summary>
+<details><summary>Week 3 answers (click to expand)</summary>
 
 - **Hungry pet:** deleting `global food` gives a squiggle under `food` ("used before its declaration"); `food = "3"` gives "types not compatible: number and string" (you can't add 1 to words).
 - **Functions:** renaming `on_gesture_shake` in both places still works, in one place it doesn't: the name's a label the when line hands over. `roll()` with brackets runs it. (Calling one function from two events like `input.on_button_pressed(Button.A, roll)` turns grey in Blocks: call it inside each event instead.)
@@ -88,7 +88,7 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
   - Missed Week 3's variables? The [hungry pet](tutorials/w3_hungry_pet.md)'s first part before the 8-ball.
 - **End:** "When would you still use Blocks?" No wrong answers.
 
-<details><summary>Week 4 answers</summary>
+<details><summary>Week 4 answers (click to expand)</summary>
 
 - **Read the code:** 10; 0, 1, 2; fish; 10; 25.
 - **The debugger's two bugs:** `randint(0, 5)` (should be 1 to 6), and button **B** where it should be **A**.
@@ -108,7 +108,7 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
   - The adventure: `speech.say` needs words, so the gold needs `str(gold)`. Step 3 is a whole game: fine to stop there.
   - The Techno:bit tracker (More): use the **?fresh** link; the full Tracker is for home.
 
-<details><summary>Week 5 answers</summary>
+<details><summary>Week 5 answers (click to expand)</summary>
 
 - **Misspelling `answers`** in the talking 8-ball stops it on line 11 with `NameError: name 'anwsers' isn't defined`.
 - **Your turn** (end of the 8-ball: A and B say things): two `if button_..._was_pressed():` lines, each with a `speech.say(...)`, inside the **same** `while True:` loop. A second `while True:` is the commonest mistake: it never gets there.
@@ -128,7 +128,7 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
   - A Blocks detector may not hear a Python beacon: Blocks pairs team up together.
 - **Call time** 10 minutes before the end: everyone back with both micro:bits, nothing left hidden.
 
-<details><summary>Week 6 answers</summary>
+<details><summary>Week 6 answers (click to expand)</summary>
 
 - **`level_for(-73)`** with `NEAR` -46 and `FAR` -100 is 4 (`27 * 9 // 54`); changing `min(9` to `min(8` fails the `level_for(NEAR)` test first ([Tests](tutorials/w6_tests.md), in More).
 - **Your turn** (the beacon's Step 2): 2 to 4 `Image`s of their own in the `beep` list, under half a second in all.

@@ -8,7 +8,7 @@ How every class works, and how to ask for help: [the course page](students.md). 
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I typed the dice code, but there's a red line under `randint`", not just "it's broken".
 
-Here's a secret: **every block you've used has a Python version, and MakeCode can show it to you.** Same program, different writing. Today: flip between blocks and Python, read it, type your first program, fix its bugs, keep numbers in variables, and make your own blocks. **Get through steps 1 to 4** (to variables): that's the important bit. Step 5 if you can, then **More**.
+Here's a secret: **every block you've used has a Python version, and MakeCode can show it to you.** Same program, different writing. Today: flip between blocks and Python, read it, type your first program, fix its bugs, keep numbers in variables, and make your own blocks. **Get through steps 1 to 4** (to variables): that's the important bit. Step 5 if you can, then **More**. Struggling with Python? [Some ways in](#struggling-with-python).
 
 ### Start here: Week 1's dice, flipped to Python
 ![Flipping the dice: in MakeCode, the switch says Blocks and JavaScript. The arrow next to it opens a menu with JavaScript and Python; picking Python turns the dice's blocks into three lines of Python, and clicking Blocks turns them back into the same blocks. Then the 6 in pick random is changed to 20 in Blocks, and flipping to Python again shows randint(1, 20).](images/week_3/flip.gif)
@@ -19,7 +19,7 @@ Here's a secret: **every block you've used has a Python version, and MakeCode ca
    - **It says JavaScript?** Click the little **arrow ▾** on its right, and pick **Python**. From then on MakeCode remembers.
    - Code full of `{ }` and `;`? That's JavaScript, another language. Use the arrow to pick **Python** instead.
 
-   You should see three lines of Python, as in the picture at the top.
+   You should see three lines of Python, as in the animation at the top.
 
 **What just happened?** You didn't change your program at all: you changed how MakeCode **shows** it, like a clock with hands and a digital clock: the same time, shown two ways. Click **SHAKE** again: it still works. Flip back and forth as much as you like.
 
@@ -33,7 +33,7 @@ So far you've coded by snapping blocks together. Most programmers **type** their
 - **Pushed in means inside.** `basic.show_number` is pushed in because it's inside **on shake**. In Python, the indent is the block.
 - **Brackets `( )` hold what goes in the block's gap:** `randint(1, 6)` sits in **show number**'s brackets, as **pick random** sits in its gap.
 
-**Change it, by typing** (in the Python): change `6` to `20`, and click **SHAKE** a few times. **Predict first:** what will the blocks look like now? Say it, then flip back to **Blocks** and check.
+**Change it, by typing** (in the Python): change `Gesture.SHAKE` to `Gesture.LOGO_UP`. **Predict first:** what will the blocks look like now? Say it, then flip back to **Blocks** and check. Try it on your micro:bit: [download it](#download-it-to-your-microbit), and hold it up with the logo at the top.
 
 **This is MakeCode's own Python.** `basic.`, `input.` and `IconNames` are MakeCode's names for its blocks. In Week 5 you'll use the Python programmers use on the micro:bit, where some names change, but the ideas you learn today (indents, brackets, `def`) stay the same.
 
@@ -41,13 +41,19 @@ So far you've coded by snapping blocks together. Most programmers **type** their
 Your first typed program: it says hello, shows a picture on button A, and a message on B.
 
 **Before you type,** the keys you'll need:
-- **Enter** after a line ending in `:` pushes the next line in for you. **Backspace** brings the line after back out. (More on these pushed-in lines, **indents**, below.)
+- **Indents: the pushed-in lines.** An **indent** is the space at the start of a line, and in Python it means **inside**, like the blocks inside **on shake**. Python is fussy about them:
+  - **Enter** after a line ending in `:` pushes the next line in for you. **Backspace** brings the line after back out.
+  - **Tab**, the key on the left above **Caps Lock**, pushes a line in (4 spaces), and **Shift + Tab** brings it back out. Select lots of lines first, and they all move.
+  - **Line them up exactly:** every line inside the same `def` needs the same indent. If one's out by a space, Python gets confused.
+
+  ![Typing in MakeCode's Python editor, with each key shown as it's pressed: after the def line, Enter starts the next line pushed in. After that line, Enter then Backspace comes back out. Then Tab pushes the last line in, inside the def, and Shift and Tab brings it back out.](images/week_3/indent.gif)
+
 - `_` is **Shift** and **minus**, `"` is **Shift** and **2**, `:` is **Shift** and **;**, and `( )` are **Shift** and **9** and **0**.
 - A list pops up as you type, with suggestions. **Enter** picks from it, so if it's in the way at the end of a line, press **Esc** first, then **Enter**.
 
   ![Typing basic and a dot: a list pops up with show_number, show_leds, show_icon and more. Typing show_i narrows it to show_icon, and Enter picks it.](images/week_3/autocomplete.gif)
 
-- **A red squiggly line** under something means a mistake: hover over it, and check that line against the code. (Step 3 is all about these.)
+- **A red squiggly line** under something means a mistake: hover over it to read what's wrong, and check that line against the code. (Step 3, the bug hunt, is all about these, with a better way to read them.)
 
 ![The keys for typing Python, on a UK keyboard: Tab, above Caps Lock, pushes a line in, and Shift and Tab together bring it back out. Shift with minus is an underscore, Shift with 2 is a double quote, Shift with semicolon is a colon, and Shift with 9 and 0 are brackets. Backspace, at the start of a line, backs out. Enter, after a line ending in a colon, pushes the next line in for you.](ideas/python_keys.png)
 
@@ -66,17 +72,11 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
-![Typing in MakeCode's Python editor: after the def line and Enter, the next line starts pushed in. After that line, Enter then Backspace comes back out for the line after.](images/week_3/indent.gif)
-
 **Did it work?** The simulator scrolls **Hello!**. Click **A**: your picture. Click **B**: your words. Then flip to **Blocks**: here's what you typed.
 
 ![The typed program as blocks: on start shows the string Hello!, on button A pressed shows a heart, on button B pressed shows the string My name is Sam.](images/week_3/hello_blocks.png)
 
 Same shape as the dice: each `def` is the inside of a block, the pushed-in lines are what's inside it, and the line after says when to run it. The first line isn't in a `def`, so it's **on start**.
-
-**Indents: the pushed-in lines.** An **indent** is the space at the start of a line, and in Python it means **inside**. A line that isn't pushed in isn't inside anything.
-- **By hand:** press **Tab**, the key on the left above **Caps Lock** (in the picture above), to push a line in. It puts in 4 spaces (or press the space bar 4 times). **Shift + Tab** brings it back out. Select lots of lines first, and Tab or Shift + Tab moves them all.
-- **Line them up exactly:** every line inside the same `def` needs the same indent. If one's out by a space, Python gets confused.
 
 **Stuck on a line?** Flip to **Blocks**, drag in the block you need, and flip back: MakeCode writes the Python for you. Type **A** yourself, though: that's how you learn the shape. Use the trick for **B** if you're slow.
 
@@ -96,11 +96,9 @@ More in the [cheat sheet](cheatsheet.md).
 **Change it:** add something for shaking it (the table has the lines).
 
 ### 3. Bug hunt
-A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is **debugging**. The editor spots some for you: a **red squiggly line** under the problem. Hover over it to read what's wrong, or click on that line and press **Alt+F8** (**View Problem**): the message opens under the line, without covering your code. It can be confusing, but it tells you **where** to look.
+A **bug** is a mistake in code. Everyone makes them, every day, even people who code for a job. Finding and fixing them is **debugging**. The editor spots some for you: a **red squiggly line** under the problem. Hold the mouse over it and its message pops up. The popup can cover your code, so click **View Problem** in it: the message moves into a strip under the line, covering nothing (the **×** on the strip's right closes it). It can be confusing, but it tells you **where** to look.
 
-![The Hello program broken one way at a time, then each fixed with Ctrl+Z. Each squiggle's message opens with View Problem, in a strip under its line: no colon on line 3, expecting ':' near backslash n; no spaces in front of line 4, expected an indented block; one space in front of line 5, inconsistent indentation; button.a, name 'button' is not defined; a missing quote on line 1, new line in a string, with squiggles all over the program; show_strng, module 'basic' has no attribute 'show_strng'. Last, Button.A changed to Button.B on line 5: no squiggle at all.](images/week_3/squiggle.gif)
-
-(In that message, `\n` means "the end of the line".)
+![Line 3's colon deleted: a red squiggle appears. The mouse moves over it and a message pops up, expecting ':' near backslash n (the end of the line). The mouse clicks View Problem in the popup, and the message moves into a strip under line 3. The colon typed back, and the squiggle goes.](images/week_3/squiggle_one.gif)
 
 Break your Hello program on purpose, one way at a time. **Predict first:** will it get a squiggle, and where? Then read it, and fix it before the next one (**Ctrl+Z** undoes).
 1. Delete the `:` at the end of a `def` line
@@ -112,9 +110,11 @@ Break your Hello program on purpose, one way at a time. **Predict first:** will 
 7. Change `Button.A` to `Button.B`, in A's last line. Squiggle? Now click **A**, and **B**.
 
 <details>
-<summary>What you should see (look after you've tried them)</summary>
+<summary>What you should see, all seven (look after you've tried them; click to expand)</summary>
 
-1. **No `:`**: a squiggle at the end of line 3, "expecting ':'" (the animation above).
+![The Hello program broken one way at a time, then each fixed with Ctrl+Z. Each time the mouse moves over the squiggle, its message pops up, and clicking View Problem moves it into a strip under its line: no colon on line 3, expecting ':' near backslash n; no spaces in front of line 4, expected an indented block; one space in front of line 5, inconsistent indentation; button.a, name 'button' is not defined; a missing quote on line 1, new line in a string, with squiggles all over the program; show_strng, module 'basic' has no attribute 'show_strng'. Last, Button.A changed to Button.B on line 5: no squiggle at all.](images/week_3/squiggle.gif)
+
+1. **No `:`**: a squiggle at the end of line 3, "expecting ':' near `\n`" (`\n` means "the end of the line").
 2. **No spaces**: "expected an indented block" on line 4. A `def` needs at least one pushed-in line.
 3. **One space too many**: "inconsistent indentation" (MakeCode spells it "inconsitent"). Lines must line up exactly.
 4. **`button.a`**: "name 'button' is not defined". Capitals matter: it's `Button`, with a capital B.
@@ -123,7 +123,7 @@ Break your Hello program on purpose, one way at a time. **Predict first:** will 
 7. **`Button.B` in A's line**: **no squiggle**, but **A** does nothing, and **B** shows your words, not your picture. Python can't know you meant A. Flip to Blocks, and part of it turns grey.
 </details>
 
-What happens if you try to flip to Blocks while there's a bug? **From now on,** when you get a squiggle: read it, look at that line (and the one above), and check the fussy bits: spelling, capitals, brackets, quotes, colons and indents. And **no squiggle doesn't mean it's right**: test it too.
+What happens if you try to flip to Blocks while there's a bug? MakeCode says it can't, and offers to **discard** your Python (throw it away): always click **Stay in Python**, and fix the bug first. **From now on,** when you get a squiggle: read it, look at that line (and the one above), and check the fussy bits: spelling, capitals, brackets, quotes, colons and indents. And **no squiggle doesn't mean it's right**: test it too.
 
 ### 4. Variables
 A **variable** is a box with a name that holds a number (or words). Each link opens in a new tab.

@@ -135,8 +135,7 @@ module.exports = { course: BTP, file: "cases.js", cases: [
   // ---------------- Week 3: MakeCode Python ----------------
   { name: "Week 3 Start here: the dice", editor: "makecode", roundtrip: true, code: () => DICE, // a screenshot on the page
     run: { actions: ["shake", "shake", "shake"], expect: between(1, 6) } },
-  { name: "Week 3 Read your first Python: Change it (20)", editor: "makecode", code: () => DICE.replace("6", "20"),
-    run: { actions: ["shake", "shake", "shake"], expect: between(1, 20) } },
+  { name: "Week 3 Read your first Python: Change it (logo up)", editor: "makecode", code: () => DICE.replace("Gesture.SHAKE", "Gesture.LOGO_UP") }, // no squiggle, and it flips cleanly to Blocks (on logo up)
   // Week 3 Functions: is the name special? Renamed in both places, it still works; in one, a squiggle.
   { name: "Week 3 Functions: on_gesture_shake renamed dice, in both places", editor: "makecode", code: () => DICE.replace(/on_gesture_shake/g, "dice"),
     run: { actions: ["shake"], expect: between(1, 6) } },
