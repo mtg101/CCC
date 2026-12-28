@@ -61,7 +61,7 @@ On the [Actions tab](https://github.com/mtg101/CCC/actions), each run shows a **
 ## If one fails
 GitHub emails you: for a push, whoever pushed; for the weekly run, whoever last changed the workflow file. Then:
 1. **Open the failed run** and read the `FAILED` list at the end.
-2. **Run it again by hand.** If it passes this time, it was a blip (a website briefly down), and there's nothing to fix.
+2. **Run it again by hand.** If it passes this time, it was a blip (a website briefly down), and there's nothing to fix. The download waits and tries twice more by itself when GitHub's file server says it's busy (like "HTTP Error 503"), so a blip has to last a while to fail the test.
 3. **Still failing?** Usually Raspberry Pi or Scratch has changed something:
    - **A course moved or was renamed.** Check the course still opens on projects.raspberrypi.org, and that its source is still on GitHub at `github.com/raspberrypilearning/<course name>`.
    - **They changed how courses are stored.** `lib/fetch_course.py` needs updating to match.

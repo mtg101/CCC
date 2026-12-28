@@ -19,7 +19,7 @@ Writes COURSE_DIR/ref/ (default ./SLUG/ref):
   offline/             the offline starter .sb3 (rpf.io/p/en/SLUG-go), unzipped, if there is one
 Prints a summary so you can decide which project is the course starter.
 """
-import io, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request, zipfile
+import io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 _o = urllib.request.build_opener(); _o.addheaders = [('User-Agent', 'Mozilla/5.0 scratch-checkpoints')]; urllib.request.install_opener(_o)
 
 slug = sys.argv[1]
@@ -32,7 +32,18 @@ sys.stdout.reconfigure(line_buffering=True)  # keep our output in order with fet
 
 
 def get(url):
-    return urllib.request.urlopen(url).read()
+    # A busy server (429, 502, 503, 504) gets two more tries, waiting as long as it asks
+    # (Retry-After) or 5 then 15 seconds. After that we stop and report what it said.
+    for wait in (5, 15, None):
+        try:
+            return urllib.request.urlopen(url).read()
+        except urllib.error.HTTPError as e:
+            if wait is None or e.code not in (429, 502, 503, 504):
+                raise
+            after = e.headers.get('Retry-After', '')
+            wait = min(int(after), 60) if after.isdigit() else wait
+            print(f'{e} from {getattr(url, "full_url", url)}: waiting {wait} seconds, then trying again')
+            time.sleep(wait)
 
 
 def get_raw(path):
