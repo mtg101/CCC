@@ -21,7 +21,7 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 | Kitronik 5609 prototyping system (breakout and breadboard on one base), with **hammer headers on pins 19 and 20** | 1 | Every breadboard week, from [Week 1](week_1.md) (pins 19 and 20 from [Week 2](week_2.md)) |
 | Jumper wires, **female-to-male** (10 in the 5609 box, plus spares): from the breakout's pins (male) to the breadboard | 10 or more ([Week 6's burglar alarm](tutorials/w6_burglar_alarm.md) takes 6) | Every breadboard week, from [Week 1](week_1.md) |
 | Jumper wires, **male-to-male** (10 in the 5609 box): for the door sensor's leads, through crocodile clips | 2 | [Week 6: the burglar alarm](tutorials/w6_burglar_alarm.md) |
-| Bag of breadboard wires (pre-cut, lie flat): for short joins on the breadboard | about 100, a share of the big box (7 kits) | Every breadboard week, from [Week 1](week_1.md) |
+| Bag of breadboard wires (pre-cut, lie flat): for short joins on the breadboard | about 100, a share of the big box (7 kits); a second box is the club's spares | Every breadboard week, from [Week 1](week_1.md) |
 | Red, yellow (amber) and green LEDs | 2 of each | [Week 1: Start here](week_1.md), [traffic lights](tutorials/w1_traffic_lights.md), [the crossing](tutorials/w1_crossing.md) |
 | 220 Ω resistors (red, red, brown), for the LEDs | 6 | [Week 1](week_1.md)'s lights; [Week 5: be the remote](tutorials/w5_be_the_remote.md)'s infrared LED |
 | Tall buttons (tactile switches) | 4 | [Week 1: the crossing](tutorials/w1_crossing.md) (1); [Week 2: the game controller](tutorials/w2_controller.md) (all 4) |
@@ -30,7 +30,7 @@ All **Buy**, on the [BOM](BOM.md), except the slip of paper, and the door sensor
 | OLED screen, 128 × 64, I2C | 1 | Every breadboard week from [Week 2](week_2.md) |
 | Mini PIR motion sensor | 1 | [Week 6: the burglar alarm](tutorials/w6_burglar_alarm.md), [fool the sensors](tutorials/w6_fool_the_sensors.md) |
 | Infrared receiver (TSOP38238) and an infrared LED | 1 of each | [Week 5: Start here](week_5.md), [be the remote](tutorials/w5_be_the_remote.md), [record and replay](tutorials/w5_record_replay.md) |
-| [USB light strip with its own infrared remote](https://www.diy.com/departments/1m-rgb-led-strip-lights-usb-powered-and-remote-controlled/5056747731115_BQ.prd) (NEC), the remote's battery in | 1 | [Week 5: Start here](week_5.md), [the remote controls your micro:bit](tutorials/w5_remote_controls.md), [be the remote](tutorials/w5_be_the_remote.md), [the light show](tutorials/w5_record_replay.md#a-light-show-record-lots-of-buttons). Plugs into the laptop's second USB port |
+| [USB light strip with its own infrared remote](https://www.amazon.co.uk/dp/B0B7HJT9GT) (NEC), the remote's battery in | 1 | [Week 5: Start here](week_5.md), [the remote controls your micro:bit](tutorials/w5_remote_controls.md), [be the remote](tutorials/w5_be_the_remote.md), [the light show](tutorials/w5_record_replay.md#a-light-show-record-lots-of-buttons). Plugs into the laptop's second USB port |
 | A slip of paper for the remote's codes | 1 | [Week 5: Start here](week_5.md) |
 
 ## The robots
