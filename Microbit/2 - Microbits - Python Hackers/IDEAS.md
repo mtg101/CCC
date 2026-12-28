@@ -21,7 +21,7 @@ Things the course could add if there's a little extra budget, or none at all (co
 | Idea | Week | About | Notes |
 |---|---|---|---|
 | **A clicky dial for the safe:** a rotary encoder module. Left to 3, right to 7, like a real safe, in place of pressing buttons | [6](week_6.md) | £1 each | The best fit: the course already has a safe to crack. Needs 3 pins and a little code to count the clicks |
-| **A pressure mat:** pressure-sensitive sheet (Velostat) between two pieces of foil. Lift the treasure and the alarm sounds | [6](week_6.md) | £5 for a sheet that cuts into 12 or more | Read with `read_analog`, like the knob |
+| **A pressure mat:** two pieces of foil kept apart by a card frame with a hole in the middle, so they touch when it's pressed. Lift the treasure and the alarm sounds | [6](week_6.md) | Free: foil and card | On or off, like the door sensor. A sheet of Velostat between the foil would give a number that changes with the pressure (`read_analog`, like the knob), but £30 for 5 sheets was all Amazon had: too dear, so our sensors stick to kitchen foil (decided 28 December 2026) |
 | **Paper cipher wheels:** a Caesar wheel each, two card discs on a split pin, to take home | [6](week_6.md) | £2 for 100 split pins, plus printing | Nothing electronic: goes home with the student |
 | **Invisible ink pens** with a UV light in the cap: secret messages | [6](week_6.md) | £6 for a pack of 12 to 14 | Check the light is a safe, low-power one before buying |
 | **A four-digit number display** (TM1637 module): a countdown for the alarm | [6](week_6.md) | £1.50 each | The weakest of these: the screen can already do it, and it needs a small driver written |
@@ -62,7 +62,7 @@ All free: code only, on the screen every kit has from Week 2.
 | Idea | Where it could go | Why it fits |
 |---|---|---|
 | **Homemade foil sensors:** a foil door contact or a foil-and-card pressure pad, a crocodile clip on each piece of foil | Week 2, beside the fruit piano and the door alarm | The same clips and the same blocks as the door sensor: a pin that's joined to GND or not |
-| **A pressure mat** (Velostat between foil) | Week 2 in Blocks, or Week 5 in Python with `print` | Clips on, and reads as a number that changes as you press: good to watch on a graph |
+| **A pressure mat** (foil, with a card frame keeping the two pieces apart) | Week 2, with the door alarm | Clips on, and works like the door sensor: stepped on or not. Free |
 | **Paper cipher wheels** | Week 6, with the radio messages, or as a take-home | No kit at all |
 | **A multimeter** | Any week, at an assistant's table | A club tool, not part of a kit |
 | **The robot drawing with a pen** | Week 6's robot demos, on Kuro's robot | A demo only: Blocks to Python's students don't code the robots |
@@ -78,4 +78,4 @@ All free: code only, on the screen every kit has from Week 2.
 - **Anything mains powered, made of glass, or with loose small magnets.**
 
 ## First picks
-If there's about £25 to spend: the 7 dials for the safe, a sheet of Velostat, split pins and the invisible ink pens (about £15 in all), and one multimeter (about £10). And the free ones with the most to see: the tripwire, the robot drawing with a pen, and the remote's code on the screen.
+If there's about £25 to spend: the 7 dials for the safe, split pins and the invisible ink pens (about £15 in all), and one multimeter (about £10). And the free ones with the most to see: the tripwire, the robot drawing with a pen, and the remote's code on the screen.

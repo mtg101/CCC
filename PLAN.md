@@ -16,8 +16,8 @@ Only future work goes here. Take things off once they're done (git history keeps
 [Course README](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) (short links mb-btp-1 to 6). Planned and ready to run; this is new work on top (decided 28 December 2026), from Python Hackers' [ideas page](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/IDEAS.md#also-work-in-blocks-to-python). No breadboards: everything here joins on with crocodile clips.
 - [ ] **Next: add free or nearly free extras.**
   - **Homemade foil sensors** (basically free: kitchen foil, card, tape and the course's own crocodile clips): a foil door contact or a foil-and-card pressure pad, a clip on each piece of foil. Probably Week 2, beside the fruit piano and the door alarm.
-  - **A pressure mat** (a sheet of Velostat, about £5 for the class, between two pieces of foil), to go with the door sensors: a second sensor for the alarm, read as a number that changes as you press.
-  - **For each:** try it on a real micro:bit first, pick the week and whether it's a Today step or More, write its tutorial page with pictures, add its code to the code tests, and put what it needs on the KIT (and the BOM, if we buy the Velostat: a part we buy is used in a week's main steps).
+  - **A pressure mat**, to go with the door sensors: a second sensor for the alarm. **Free, from foil and card:** two pieces of foil kept apart by a card frame with a hole in the middle, so they touch when it's stepped on (on or off, like the door sensor). Not Velostat, the pressure-sensitive sheet: £30 for 5 sheets was all Amazon had, too dear, so our sensors stick to kitchen foil (decided 28 December 2026).
+  - **For each:** try it on a real micro:bit first, pick the week and whether it's a Today step or More, write its tutorial page with pictures, add its code to the code tests, and put what it needs on the KIT (nothing to buy, so nothing for the BOM).
   - **Others, maybe later:** paper cipher wheels, a multimeter at an assistant's table, the robot drawing with a pen as a Week 6 demo.
 
 ## micro:bit 2: Python Hackers
