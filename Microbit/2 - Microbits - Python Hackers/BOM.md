@@ -188,7 +188,7 @@ The PIR is [Week 6's burglar alarm](tutorials/w6_burglar_alarm.md). **It must ru
 | **Subtotal** | **about £42** (about £34 for 4 robots) | | |
 
 ### 9. More gadgets to hack (the best option only)
-Not in the cheap or good options. For [Week 5's remote control hacking](week_5.md): real things with infrared remotes, one of each on a shared gadget table, so students see their own builds changing a variety of real things. **None bought or tested yet** (found 28 December 2026): try each with the test kit first, like the light strip. Before any is bought for the class, Week 5 needs a **Today** step that uses them: everything we buy is used in the core course.
+Not in the cheap or good options (more ideas for extras, most of them cheaper, are in [IDEAS.md](IDEAS.md)). For [Week 5's remote control hacking](week_5.md): real things with infrared remotes, one of each on a shared gadget table, so students see their own builds changing a variety of real things. **None bought or tested yet** (found 28 December 2026): try each with the test kit first, like the light strip. Before any is bought for the class, Week 5 needs a **Today** step that uses them: everything we buy is used in the core course.
 
 | Item | For the class | Price | Notes |
 |---|---|---|---|
