@@ -6,8 +6,11 @@ Each row of the table becomes:
   clicking a tutorial, and leaving the page (back button, closing the tab) asks
   "are you sure?" first.
 - <out>/<name>/tv/index.html: for the classroom TV: the row's course, title and
-  summary (what we're doing this week), and the short link in giant letters
-  for assistants to copy.
+  summary (what we're doing this week), the short link in giant letters
+  for assistants to copy, and its QR code, for phones (families at pickup).
+
+The handout's page has the QR code too, small in its top corner: click it and
+it fills the screen, for a phone to scan from a laptop.
 
 Pages a handout links to that have no short link of their own (a course's
 student page, a guide) are built too, at <out>/p/<their path>.html, along with
@@ -22,7 +25,7 @@ summary can be left empty. Fails (so the workflow goes red) if a row's file
 doesn't exist, a name is used twice or has odd characters, or a page links to
 a file that doesn't exist.
 
-Needs markdown-it-py (see requirements.txt next to this file).
+Needs markdown-it-py and segno, for the QR codes (see requirements.txt next to this file).
 Usage: python build_short_links.py [out_dir]   (default: _site)
 """
 import html
@@ -33,6 +36,7 @@ import sys
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
+import segno
 from markdown_it import MarkdownIt
 from markdown_it.token import Token
 from mdit_py_plugins.anchors import anchors_plugin
@@ -115,6 +119,14 @@ a.picture {{ display: block; cursor: zoom-in; }}
 blockquote {{ padding: .1em 1em; color: var(--muted); border-left: .25em solid var(--line); }}
 hr {{ border: 0; border-top: 1px solid var(--line); margin: 1.2em 0; }}
 footer {{ margin-top: 2em; font-size: 85%; color: var(--muted); }}
+#qr {{ float: right; width: 7.5em; margin: .3em 0 .6em 1em; padding: 0; border: 0; background: none;
+      font: inherit; font-size: 75%; line-height: 1.25; color: var(--muted); text-align: center; cursor: zoom-in; }}
+#qr svg {{ display: block; width: 100%; height: auto; border-radius: 6px; margin-bottom: .2em; }}
+#qr.big {{ position: fixed; inset: 0; z-index: 9; float: none; width: auto; margin: 0; background: var(--bg);
+          font-size: 130%; color: var(--text); cursor: zoom-out;
+          display: flex; flex-direction: column; align-items: center; justify-content: center; }}
+#qr.big svg {{ width: min(80vw, 75vh); margin-bottom: .6em; }}
+@media print {{ #qr {{ cursor: auto; }} }}
 @media (prefers-color-scheme: dark) {{
   img {{ filter: brightness(.9); }}
 }}
@@ -122,13 +134,18 @@ footer {{ margin-top: 2em; font-size: 85%; color: var(--muted); }}
 </head>
 <body>
 <main>
-{body}
+{qr}{body}
 <footer><a href="{github}" target="_blank" rel="noopener">This page on GitHub</a></footer>
 </main>
 <script>
 window.addEventListener('beforeunload', function (e) {{
   e.preventDefault();
   e.returnValue = '';
+}});
+var qr = document.getElementById('qr');
+if (qr) qr.addEventListener('click', function () {{
+  var big = qr.classList.toggle('big');
+  qr.title = big ? 'Click to make it small again' : 'Click to make it fill the screen';
 }});
 </script>
 </body>
@@ -151,17 +168,21 @@ body {{ display: flex; flex-direction: column; align-items: center; justify-cont
 #title {{ font-weight: bold; font-size: 5vw; margin: 0 4vw; }}
 #summary {{ font-size: 2.6vw; color: #333; max-width: 85vw; margin: 2vh 0 0; line-height: 1.3; }}
 #link {{ font-family: "DejaVu Sans Mono", Consolas, Menlo, monospace; font-weight: bold;
-        font-size: 5.5vw; white-space: nowrap; margin-top: 8vh; }}
+        font-size: 5.5vw; white-space: nowrap; margin-top: 4vh; }}
+#qr {{ display: flex; align-items: center; justify-content: center; gap: 2.5vw; margin-top: 3vh;
+      font-size: 2.6vw; color: #333; text-align: left; line-height: 1.3; }}
+#qr svg {{ height: 30vh; width: 30vh; flex: none; }}
 </style>
 </head>
 <body>
 {top}<div id="link">{link}</div>
+<div id="qr">{qr}<span>On a phone?<br>Scan this with its camera.</span></div>
 <script>
 function fit() {{
   var el = document.getElementById('link');
   el.style.fontSize = '100px';
   el.style.fontSize = Math.min(100 * window.innerWidth * 0.94 / el.scrollWidth,
-                               window.innerHeight * 0.3) + 'px';
+                               window.innerHeight * 0.2) + 'px';
 }}
 window.addEventListener('resize', fit);
 fit();
@@ -199,6 +220,14 @@ def read_links():
 def redirect(title, url):
     return REDIRECT.format(title=html.escape(title), url=html.escape(url, quote=True),
                            js_url=repr(url))
+
+
+def qr_svg(url):
+    """A web address as a QR code: an SVG to put straight into a page. Black on white whatever the page's
+    colours, with the white edge scanners need."""
+    return segno.make(url, error="m", micro=False).svg_inline(
+        border=4, dark="#000", light="#fff", omitsize=True,
+        title="QR code for " + url.removeprefix("https://"))
 
 
 def tv_top(course, title, summary):
@@ -263,7 +292,8 @@ class Site:
             if local and local[0].endswith(".md") and (REPO / local[0]).is_file():
                 yield local[0]
 
-    def render(self, page, out_file, title=""):
+    def render(self, page, out_file, title="", short=""):
+        """Build a page. short: its short link's address, for a QR code in its top corner."""
         here = posixpath.dirname(out_file.relative_to(self.out).as_posix())
         tokens = MD.parse((REPO / page).read_text(encoding="utf-8"))
         for tok in walk(tokens):
@@ -283,7 +313,9 @@ class Site:
         title = title or page
         out_file.parent.mkdir(parents=True, exist_ok=True)
         out_file.write_text(HANDOUT.format(title=html.escape(title), body=MD.renderer.render(
-            tokens, MD.options, {}), github=html.escape(BLOB + quote(page), quote=True)),
+            tokens, MD.options, {}), github=html.escape(BLOB + quote(page), quote=True),
+            qr=short and '<button id="qr" type="button" title="Click to make it fill the screen">'
+                         f'{qr_svg(short)}This page on a phone: scan me</button>\n'),
             encoding="utf-8")
 
     def fix(self, href, page, here):
@@ -326,10 +358,11 @@ def main():
         site.extra.update(p for p in site.linked_pages(page) if p not in site.short)
     (out / "index.html").write_text(redirect("Catford Coding Club", HOME), encoding="utf-8")
     for name, (path, course, title, summary) in links.items():
-        site.render(path, out / name / "index.html", title)
+        site.render(path, out / name / "index.html", title, short="https://" + SHORT + name)
         (out / name / "tv").mkdir(exist_ok=True)
         (out / name / "tv" / "index.html").write_text(
-            TV_PAGE.format(link=html.escape(SHORT + name), top=tv_top(course, title, summary)),
+            TV_PAGE.format(link=html.escape(SHORT + name), top=tv_top(course, title, summary),
+                           qr=qr_svg("https://" + SHORT + name)),
             encoding="utf-8")
         print(f"{name} -> {path}")
     for name, (folder, files) in STATIC.items():

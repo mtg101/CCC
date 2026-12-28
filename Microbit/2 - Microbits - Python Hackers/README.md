@@ -1,6 +1,8 @@
 # micro:bits: Python Hackers
 ![Under construction](../under_construction.svg)
 
+**Short link to this page: [mtg101.github.io/CCC/mb-hack](https://mtg101.github.io/CCC/mb-hack)** ([TV version](https://mtg101.github.io/CCC/mb-hack/tv))
+
 > **Work in progress.** Reshaped on 13 December 2026, moved to MicroPython on 19 December 2026, and robots folded in on 21 December 2026: not yet tried in class. Every program runs in python.microbit.org's simulator (the code tests), but none of the circuits or drivers has been tried on real parts yet (see [PLAN.md](../../PLAN.md)).
 
 A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md), in **Python**, on a breadboard, with the **BBC micro:bit** (BBC as in the British Broadcasting Corporation: [why](../README.md#why-bbc)). Hackers in the good sense:
