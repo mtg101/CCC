@@ -31,6 +31,16 @@ const oneOf = (list, prefix = "") => (lines) => lines.length >= 1 && lines.every
 const answersIn = (code) => [...code.matchAll(/"([^"]+)"/g)].map((m) => m[1]);
 const MP = "from microbit import *\n";
 
+// Week 4's whole message, put together the way its page says: the codebook's program with its 10 phrases (4 added,
+// every gate a library), the message under the codebook, and the loop that sends it at the bottom.
+function wholeMessage(b) {
+  let code = b["tutorials/w4_codebook.md#1"];
+  const end = '"Hide it by the gate", "Run!"]\n';
+  if (!code.includes(end)) throw new Error("the codebook's last line has changed");
+  code = code.replace(end, '"Hide it by the gate", "Run!", "All clear", "Help!",\n            "Tonight", "Trust nobody"]\n' + b["tutorials/w4_secret_message.md#1"]);
+  return code.replaceAll("gate", "library") + "\n" + b["tutorials/w4_secret_message.md#2"];
+}
+
 // Week 3's dice, as its Start here builds it (flip.gif at the top shows it flipping).
 const DICE = `def on_gesture_shake():
     basic.show_number(randint(1, 6))
@@ -340,11 +350,43 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 `, run: { actions: ["A", "B"], expect: (l) => (l[0] === "1" && ["YES", "UP"].includes(l[1])) || `got ${JSON.stringify(l)}` } },
 
   // ---------------- Week 4: MakeCode Python ----------------
-  { name: "Week 4 Start here: answers[1]", editor: "makecode", block: "week_4.md#1", run: { expect: ["No"] } },
-  { name: "Week 4 Start here: answers[0] and [2]", editor: "makecode", uses: ["week_4.md#1"],
-    code: (b) => b["week_4.md#1"] + "basic.show_string(answers[0])\nbasic.show_string(answers[2])\n", run: { expect: ["No", "Yes", "Maybe"] } },
-  { name: "Week 4 Start here: answers[3] (one past the end)", editor: "makecode", uses: ["week_4.md#1"],
-    code: (b) => b["week_4.md#1"].replace("answers[1]", "answers[3]"), report: true, run: { expect: ["undefined"] } },
+  { name: "Week 4 Start here: codebook[1]", editor: "makecode", block: "week_4.md#1", run: { expect: ["No"] } },
+  { name: "Week 4 Start here: codebook[0] and [2]", editor: "makecode", uses: ["week_4.md#1"],
+    code: (b) => b["week_4.md#1"] + "basic.show_string(codebook[0])\nbasic.show_string(codebook[2])\n", run: { expect: ["No", "Yes", "Run!"] } },
+  { name: "Week 4 Start here: codebook[3] (one past the end)", editor: "makecode", uses: ["week_4.md#1"],
+    code: (b) => b["week_4.md#1"].replace("codebook[1]", "codebook[3]"), report: true, run: { expect: ["undefined"] } },
+  // The spies: a codebook by radio, a whole message from a list, then a key added on the way out and taken off on the way in.
+  { name: "Week 4 A codebook", editor: "makecode", block: "tutorials/w4_codebook.md#1", report: true,
+    run: { actions: ["A", "A", "B", 4000], expect: ["1", "2", "Meet at the gate"] } }, // the last line is the simulator's second micro:bit
+  { name: "Week 4 A whole message: the list", editor: "makecode", block: "tutorials/w4_secret_message.md#1" },
+  { name: "Week 4 A whole message", editor: "makecode",
+    uses: ["tutorials/w4_codebook.md#1", "tutorials/w4_secret_message.md#1", "tutorials/w4_secret_message.md#2"],
+    code: (b) => wholeMessage(b),
+    run: { actions: ["AB", 9000], expect: ["Meet at the library", "Tonight", "Trust nobody"] } },
+  { name: "Week 4 Spy radio: the key", editor: "makecode", block: "tutorials/w4_spy_radio.md#1" },
+  { name: "Week 4 Spy radio: a cipher with a key", editor: "makecode", block: "tutorials/w4_spy_radio.md#2",
+    run: { actions: ["AB", 9000], expect: ["Meet at the library", "Tonight", "Come alone"] } },
+  { name: "Week 4 Spy radio: the fake key (real key add 5) reads the fake twins", editor: "makecode", uses: ["tutorials/w4_spy_radio.md#2"],
+    code: (b) => swap(b["tutorials/w4_spy_radio.md#2"], "codebook[receivedNumber - KEY]", "codebook[receivedNumber - (KEY + 5)]"),
+    run: { actions: ["AB", 9000], expect: ["Meet at the park", "Tomorrow", "Bring a friend"] } },
+  { name: "Week 4 Caesar's cipher, with letters", editor: "makecode", grey: true, // Blocks can't show index_of and char_at (its page never flips it)
+    block: "tutorials/w4_caesar.md#1",
+    run: { actions: ["A", 9000], expect: ["MEET AT THE RIVER"] } },
+  { name: "Week 4 Caesar: RIVER read with the fake key, 20, is ARENA", editor: "makecode", grey: true, uses: ["tutorials/w4_caesar.md#1"],
+    code: (b) => swap(swap(b["tutorials/w4_caesar.md#1"], 'shift("MEET AT THE RIVER", KEY)', 'shift("RIVER", KEY)'), "26 - KEY", "26 - 20"),
+    run: { actions: ["A", 6000], expect: ["ARENA"] } },
+  { name: "Week 4 Caesar: the table's magic words", check: () => {
+      const md = require("fs").readFileSync(require("path").join(__dirname, "..", "..", BTP, "tutorials", "w4_caesar.md"), "utf8");
+      const rows = [...md.matchAll(/^\| ([A-Z]+) \| (\d+) \| ([A-Z]+) \|/gm)];
+      if (rows.length < 5) return `only ${rows.length} rows found in the table`;
+      for (const [, word, n, other] of rows) {
+        const got = [...word].map((c) => String.fromCharCode((c.charCodeAt(0) - 65 + +n) % 26 + 65)).join("");
+        if (got !== other) return `${word} shifted by ${n} is ${got}, not ${other}`;
+      }
+      return true; } },
+  { name: "Week 4 Spy radio: the listeners", editor: "makecode", block: "tutorials/w4_spy_radio.md#3" },
+  { name: "Week 4 Spy radio: the micro:bit cracks it", editor: "makecode", uses: ["tutorials/w4_spy_radio.md#2", "tutorials/w4_spy_radio.md#4"],
+    code: (b) => b["tutorials/w4_spy_radio.md#2"].split("message = ")[0] + "heard = [8, 11, 12]\n\n" + b["tutorials/w4_spy_radio.md#4"] },
   { name: "Week 4 A magic 8-ball", editor: "makecode", block: "tutorials/w4_magic_8ball.md#1",
     run: { actions: ["shake", "shake"], expect: (l, code) => oneOf(answersIn(code))(l) } },
   { name: "Week 4 Race 1: everything twice as fast", editor: "makecode", block: "tutorials/w4_two_races.md#1" },

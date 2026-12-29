@@ -15,6 +15,11 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         touch_sensor     Week 2: three ways to join pin 1 to GND: clip to clip, your fingers, and fruit (at home)
         foil_sensor      Week 2: a door sensor made of two tabs of foil, shut and open
         remote_alarm     Week 2: the sensor micro:bit sends ALARM, the alarm micro:bit flashes its strip and plays a siren
+        caesar_shift     Week 4: the alphabet moved 3 along, and RIVER as ULYHU
+        codebook         Week 4: two spies with the same codebook, a number on the radio, a listener who learns nothing
+        message_list     Week 4: a list of numbers sent one at a time, each looked up in the codebook
+        cipher_key       Week 4: a key added before sending and taken away after, and the enemy's wrong message
+        double_cipher    Week 4: the same numbers read with the real key and with the fake one
         headphone_plug   Week 2: where the crocodile clips go on a speaker's or headphones' plug
         blocks_to_python Week 3: one block, two jobs: on shake's when and what to do, in the dice's blocks and its Python
         python_keys      Week 3: the keys for typing Python: indents, and the symbols that need Shift
@@ -599,6 +604,152 @@ def foil_sensor():
     return p
 
 
+GATE_BOOK = ["Yes", "No", "Meet at the gate", "Watch the gate", "Hide it by the gate", "Run!"]
+
+
+def book(p, x, y, phrases, lit=(), title="the codebook", first=0, colour=BLUE, w=220):
+    """A codebook: a numbered list of phrases, the rows in `lit` picked out. Returns the y of each row's middle."""
+    h = 30 + 24 * len(phrases)
+    p.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="#fffdf5" stroke="#b08968" stroke-width="2"/>')
+    p.text(x + w / 2, y + 20, title, "name")
+    ys = {}
+    for i, phrase in enumerate(phrases):
+        n, ry = first + i, y + 30 + 24 * i
+        if n in lit:
+            p.add(f'<rect x="{x + 5}" y="{ry}" width="{w - 10}" height="22" rx="4" fill="{colour}" opacity="0.22"/>')
+        p.text(x + 24, ry + 16, str(n), "msg", fill=colour if n in lit else "#555")
+        p.text(x + 42, ry + 16, phrase, "sub", text_anchor="start", fill="#222" if n in lit else "#777")
+        ys[n] = ry + 11
+    return ys
+
+
+TWO = ["###..", "...#.", ".##..", "#....", "####."]     # a 2 on the micro:bit's lights
+CODEBOOK_FRAMES = 9
+
+
+def codebook_idea(frame=None):
+    """frame: None for the still picture (everything showing), or the animation's frame: 0 before anything's sent,
+    1 Alice picks 2, 2 to 5 the 2 crossing (Eve hears it from 4), 6 it arrives, 7 Bob looks it up, 8 the phrase."""
+    f = CODEBOOK_FRAMES if frame is None else frame
+    p = Pic("A codebook: shared before the mission, secret after", 610)
+    book(p, 30, 100, GATE_BOOK, lit=(2,) if f >= 1 else (), title="Alice's copy")
+    book(p, 750, 100, GATE_BOOK, lit=(2,) if f >= 7 else (), title="Bob's copy")
+    # the story's first half: they each took a copy before they set off
+    brown = "#8a6240"
+    p.text(500, 112, "Before the mission:", "name", fill=brown)
+    p.text(500, 136, "one codebook, a copy each", "sub", fill=brown)
+    p.arrow(385, 107, 262, 107, brown, width=3)
+    p.arrow(615, 107, 738, 107, brown, width=3)
+    p.text(500, 176, "On the mission:", "name", fill=BLUE)
+    p.microbit(340, 190, "Alice (you)", 'wants to say "Meet at the gate"' if f < 1 else "picks 2, and sends it",
+               face=TWO if f >= 1 else None)
+    p.microbit(660, 190, "Bob (your partner)", "waiting for a message" if f < 6 else "gets a 2" if f < 7 else "looks up number 2",
+               face=TWO if f >= 6 else None)
+    if f >= 2:
+        p.arrow(405, 230, 595, 230, BLUE, wave=True)
+    if 2 <= f <= 5 or frame is None:                        # the 2 crossing; in the still picture, half way
+        p.bubble(500 if frame is None else 425 + (f - 2) * 50, 204, "2", BLUE)
+    if f >= 8:
+        p.text(660, 346, '"Meet at the gate"', "name", fill=BLUE)
+    p.person(500, 350, "Eve, listening in", PURPLE,
+             "never saw the codebook" if f < 4 else 'never saw the codebook. She hears "2". Two what? Two elephants?')
+    if f >= 4:
+        p.arrow(500, 260, 500, 342, PURPLE, dash="4 6", width=3)
+    p.notes(536, ["Before their missions, Alice and Bob agreed a codebook: a list of secret phrases, each with a number.",
+                  "Now they're far apart, Alice sends only the number. Without the codebook, it means nothing to Eve."])
+    return p
+
+
+LIBRARY_BOOK = ["Yes", "No", "Meet at the library", "Watch the library", "Hide it by the library", "Run!", "All clear", "Help!",
+                "Tonight", "Trust nobody"]
+
+
+def message_idea():
+    p = Pic("A whole message: a list of numbers, sent one at a time", 470)
+    p.text(170, 110, "message = [2, 8, 9]", "msg")
+    p.microbit(170, 140, "Alice", "a loop sends each number")
+    p.microbit(520, 140, "Bob", "looks each one up")
+    p.arrow(235, 180, 455, 180, BLUE, wave=True)
+    for i, n in enumerate((9, 8, 2)):
+        p.bubble(285 + i * 60, 150, str(n), BLUE)
+    p.text(345, 222, "2 first, then 8, then 9", "sub")
+    ys = book(p, 690, 84, LIBRARY_BOOK, lit=(2, 8, 9), title="the codebook", w=270)
+    for i, (n, phrase) in enumerate(((2, "Meet at the library"), (8, "Tonight"), (9, "Trust nobody"))):
+        p.text(345, 300 + i * 28, f'{i + 1}.  "{phrase}"', "name", fill=BLUE)
+    p.notes(410, ["One number is one phrase. A message is a list of numbers, and a loop sends them in order.",
+                  "Three numbers or thirty: the loop is the same two lines."])
+    return p
+
+
+def cipher_idea():
+    p = Pic("Eve has stolen the codebook! So Alice and Bob add a secret key", 700)
+    p.microbit(170, 150, "Alice", "key 3")
+    p.microbit(830, 150, "Bob", "key 3")
+    p.text(170, 126, "2, 8, 9  add 3", "msg", fill=BLUE)
+    p.text(830, 126, "take away 3:  2, 8, 9", "msg", fill=BLUE)
+    p.arrow(235, 190, 765, 190, BLUE, wave=True)
+    p.bubble(500, 160, "5, 11, 12", BLUE)
+    p.text(170, 314, "her message is numbers 2, 8, 9", "sub")
+    for i, phrase in enumerate(("Meet at the library", "Tonight", "Trust nobody")):
+        p.text(830, 316 + i * 24, f'"{phrase}"', "name", fill=GREEN)
+    p.person(500, 310, "Eve, with the stolen codebook", RED, "hears 5, 11, 12, and looks them up")
+    p.arrow(500, 220, 500, 302, RED, dash="4 6", width=3)
+    # what each wrong guess gives her: the words in dark red, so they read as the wrong answer (Bob's are green)
+    for i, (tries, words) in enumerate((("first, the numbers as they are, 5, 11, 12", '"Run!", undefined, undefined'),
+                                         ("then she guesses a key, 5, and takes it away, 0, 6, 7", '"Yes", "All clear", "Help!"'))):
+        p.add(f'<text x="500" y="{486 + i * 28}" class="sub" style="fill:#222">{tries}:  '
+              f'<tspan style="fill:#a61e1e;font-weight:700;font-size:16px">{escape(words)}</tspan></text>')
+    p.text(500, 546, "nonsense!", "big", fill=RED)
+    p.text(500, 572, "(undefined: the codebook stops at 9, so there's nothing at 11 or 12)", "sub")
+    p.notes(610, ["The key is a number only Alice and Bob know: add it before you send, take it away after.",
+                  "If they think Eve has worked it out, they agree a new key. The codebook can stay the same.",
+                  "It's Julius Caesar's cipher: he moved every letter 3 along the alphabet."])
+    return p
+
+
+def double_cipher():
+    p = Pic("A double cipher: one message, two ways to read it", 560)
+    p.add('<rect x="380" y="76" width="240" height="64" rx="12" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>')
+    p.text(500, 100, "on the radio", "sub")
+    p.text(500, 126, "8, 11, 12", "big", fill=BLUE)
+    for x, colour, fill, edge, title, sums, phrases, who in (
+            (250, GREEN, "#ebfbee", "#8ce99a", "the real key: take away 3", "5, 8, 9",
+             ("Meet at the library", "Tonight", "Come alone"), "what Bob reads"),
+            (750, ORANGE, "#fff4e6", "#ffc078", "the fake key: take away 8", "0, 3, 4",
+             ("Meet at the park", "Tomorrow", "Bring a friend"), "what Eve reads, with the key Alice gave up")):
+        p.arrow(500 + (x - 500) * 0.3, 146, x, 196, colour, width=3)
+        p.add(f'<rect x="{x - 200}" y="200" width="400" height="200" rx="12" fill="{fill}" stroke="{edge}" stroke-width="2"/>')
+        p.text(x, 228, title, "name", fill=colour)
+        p.text(x, 258, sums, "big")
+        for i, phrase in enumerate(phrases):
+            p.text(x, 292 + i * 28, f'"{phrase}"', "name")
+        p.text(x, 384, who, "sub")
+    p.text(500, 440, "in the codebook, every real phrase has a fake twin 5 places before it, so the fake key is the real key add 5", "sub")
+    p.notes(486, ["The same three numbers on the radio, and two messages that both make sense: only the place, the time and who comes differ.",
+                  "Caught, Alice gives up the fake key, and Eve turns up at the wrong place on the wrong day."])
+    return p
+
+
+def caesar_shift():
+    p = Pic("Caesar's cipher, key 3: every letter moves 3 along", 450)
+    abc = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    w, x0 = 34, 58
+    for row, (y, label, fill) in enumerate(((110, "your letter", "#e7f5ff"), (200, "what's sent", "#fff4e6"))):
+        p.text(x0, y - 12 if row == 0 else y + 62, label, "sub", text_anchor="start")
+        for i in range(26):
+            letter = abc[(i + 3 * row) % 26]
+            wrapped = row == 1 and i >= 23
+            p.add(f'<rect x="{x0 + i * w}" y="{y}" width="{w - 4}" height="40" rx="5" fill="{"#ffe3e3" if wrapped else fill}" stroke="#adb5bd" stroke-width="1.5"/>')
+            p.text(x0 + i * w + (w - 4) / 2, y + 28, letter, "name")
+    for i in (0, 1, 25):
+        cx = x0 + i * w + (w - 4) / 2
+        p.arrow(cx, 154, cx, 194, BLUE, width=3)
+    p.text(500, 316, "RIVER  \u2192  ULYHU", "big")
+    p.notes(366, ["A becomes D, B becomes E... and at the end, X, Y and Z wrap round to A, B and C (in red).",
+                  "To read it, move every letter 3 back again."])
+    return p
+
+
 def remote_alarm():
     p = Pic("A remote alarm: one micro:bit senses, the other sounds the alarm", 470)
     # The sensors, on the left: any one of them sets it off.
@@ -1178,6 +1329,11 @@ PICTURES = {
     "touch_sensor": (BLOCKS, touch_sensor),
     "foil_sensor": (BLOCKS, foil_sensor),
     "remote_alarm": (BLOCKS, remote_alarm),
+    "caesar_shift": (BLOCKS, caesar_shift),
+    "codebook": (BLOCKS, codebook_idea),
+    "message_list": (BLOCKS, message_idea),
+    "cipher_key": (BLOCKS, cipher_idea),
+    "double_cipher": (BLOCKS, double_cipher),
     "what_conducts": (BLOCKS, what_conducts),
     "headphone_plug": (BLOCKS, headphone_plug),
     "blocks_to_python": (BLOCKS, blocks_to_python),
@@ -1249,7 +1405,8 @@ def make_png(svg_path, png_path, height, width=WIDTH):
 
 
 # Pictures that also get an animated GIF beside the PNG: each frame is (the draw function's frame, tenths of a second).
-ANIMATED = {"radio_groups": [(0, 12), (1, 6)] + [(2 + i, 2) for i in range(RADIO_STEPS)]}
+ANIMATED = {"radio_groups": [(0, 12), (1, 6)] + [(2 + i, 2) for i in range(RADIO_STEPS)],
+            "codebook": [(0, 20), (1, 15), (2, 3), (3, 3), (4, 3), (5, 3), (6, 15), (7, 15), (8, 35)]}
 
 
 def make_gif(draw, frames, gif_path):

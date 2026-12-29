@@ -1,7 +1,7 @@
 # micro:bit
 **Short link to this page: [mtg101.github.io/CCC/mb](https://mtg101.github.io/CCC/mb)** ([TV version](https://mtg101.github.io/CCC/mb/tv))
 
-> **Blocks to Python** is planned and ready to run (25 December 2026), its code tested every week. **Python Hackers** is still a first draft (in MicroPython since 19 December 2026): all its code runs in the simulator (tested), but its circuits and its drivers for the screen, the robot and infrared haven't been tried on real parts. Where every course has got to: [PLAN.md](../PLAN.md).
+> **Blocks to Python** is planned and ready to run (25 December 2026), its code tested every week. **Python Hackers** is on hold (decided 29 December 2026: Blocks to Python runs at least twice first, with Kuro's robot, breadboard and screen as demos there), and still a first draft (in MicroPython since 19 December 2026): all its code runs in the simulator (tested), but its circuits and its drivers for the screen, the robot and infrared haven't been tried on real parts. Where every course has got to: [PLAN.md](../PLAN.md).
 
 The [BBC micro:bit](https://microbit.org/) is a tiny computer with an LED screen, buttons, sensors, a speaker and radio. Students start in [MakeCode](https://makecode.microbit.org/), which shows the same code as Blocks or Python, so it's a great way to move from blocks to typing real code, then go on to real MicroPython in [python.microbit.org](https://python.microbit.org/).
 

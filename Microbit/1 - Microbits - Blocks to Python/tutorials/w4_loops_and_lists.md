@@ -48,4 +48,4 @@ No code to copy this time: write it yourself. Make a list of your friends' names
 
 ---
 
-Done? Go back to the tab with [Week 4's page](../week_4.md) for the next one: the official [Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/), then [find the bugs, with the debugger](w4_debugger.md).
+Done? Go back to the tab with [Week 4's page](../week_4.md) for what's next.

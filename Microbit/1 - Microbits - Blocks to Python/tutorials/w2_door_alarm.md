@@ -46,7 +46,7 @@ What's inside that white block? A switch: two bits of metal that touch. You can 
   - **When a magnet arrives** (the door sensor, with **on pin P2 pressed**): tape the magnet under a toy car, and the alarm goes off when it parks on the sensor.
   - **When foils come apart** (**on pin P2 released**): put your pad under the treasure, so its weight holds it shut. Lift the treasure, the pad springs open, and the alarm goes off. Or tape one foil to a lid and one to the box, so they touch until it opens: a door sensor you made.
   - **A tripwire:** a strip of paper between the pad's foils, with a thread tied to it across the doorway. Walk into the thread, the paper pulls out, and the foils touch.
-- **Hack it:** can your partner get to the treasure **without** setting it off? Step over the pad? Hold a second magnet against the door sensor while the lid opens? How could you stop them? The [Python Hackers course](../../2%20-%20Microbits%20-%20Python%20Hackers/README.md) builds a burglar alarm and breaks into it, with permission.
+- **Hack it:** can your partner get to the treasure **without** setting it off? Step over the pad? Hold a second magnet against the door sensor while the lid opens? How could you stop them? People whose job is testing alarms do exactly this, with permission.
 - Count how many times the box has been opened: a variable that goes up by 1 each time, shown when you press **A**.
 - A pad or a foil switch for something else: a chair, a drawer, a pencil case, a book that knows when it's opened.
 

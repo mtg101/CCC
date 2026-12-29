@@ -35,4 +35,4 @@ Fix both bugs, and test it again.
 
 ---
 
-Done? Go back to the tab with [Week 4's page](../week_4.md) for this week's big project: [Copy me, a memory game](w4_copy_me.md).
+Done? Go back to the tab with [Week 4's page](../week_4.md) for more to try, like [Copy me, a memory game](w4_copy_me.md).

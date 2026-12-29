@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Blocks to Python
 ## Two races
-Two quick jobs, in pairs: one of you in **Blocks**, the other in **Python**, each on your own laptop. **Swap** who does Blocks and who does Python from the [8-ball](w4_magic_8ball.md). It's Blocks against Python, not you against your partner: count how many changes each one takes. MakeCode: https://makecode.microbit.org/
+Two quick jobs, in pairs: one of you in **Blocks**, the other in **Python**, each on your own laptop. **Swap** who does Blocks and who does Python from last time. It's Blocks against Python, not you against your partner: count how many changes each one takes. MakeCode: https://makecode.microbit.org/
 
 ![Race 1's program in the simulator: press A, and a heart, a small heart, a smiley, a surprised face, a diamond, a small diamond and a heart again show one after another, then the screen clears.](../images/week_4/races.gif)
 
@@ -50,8 +50,8 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 
 **Predict first:** it says `13`. Will the last number be 7 × 13 (91), or 7 × 12 (84)? Click **A** and watch to the end.
 
-`for n in range(1, 13):` runs the pushed-in line once for each number, with `n` being 1, then 2, then 3... (more on loops in the next step). `range(1, 13)` is the numbers from 1 up to 12 (it stops just *before* 13). Now change it to the 9 times table. **The score:** in Python, one number. In 12 blocks, 12 numbers (and a loop in Blocks is fiddly to build). Now imagine the 7 times table up to 7 × 100.
+`for n in range(1, 13):` runs the pushed-in line once for each number, with `n` being 1, then 2, then 3... (like the loop that sent your [whole message](w4_secret_message.md)). `range(1, 13)` is the numbers from 1 up to 12 (it stops just *before* 13). Now change it to the 9 times table. **The score:** in Python, one number. In 12 blocks, 12 numbers (and a loop in Blocks is fiddly to build). Now imagine the 7 times table up to 7 × 100.
 
 ---
 
-Done? Go back to the tab with [Week 4's page](../week_4.md) for the next one: [loops and lists](w4_loops_and_lists.md).
+Done? Go back to the tab with [Week 4's page](../week_4.md) for what's next.

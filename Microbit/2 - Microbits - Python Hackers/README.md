@@ -3,6 +3,8 @@
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack](https://mtg101.github.io/CCC/mb-hack)** ([TV version](https://mtg101.github.io/CCC/mb-hack/tv))
 
+> **On hold (decided 29 December 2026):** Blocks to Python runs at least twice before the club considers a follow-on course, and this one probably needs a bigger rethink first: robots, breadboards and screens for a whole class are expensive. Until then nothing more is bought for it, and its kit that Kuro already has (his robot, the breadboard with a screen, the test kit) is shown as demos in Blocks to Python, with advanced students trying it.
+>
 > **Work in progress.** Reshaped on 13 December 2026, moved to MicroPython on 19 December 2026, and robots folded in on 21 December 2026: not yet tried in class. Every program runs in python.microbit.org's simulator (the code tests), but none of the circuits or drivers has been tried on real parts yet (see [PLAN.md](../../PLAN.md)).
 
 A 6-week course after [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md), in **Python**, on a breadboard, with the **BBC micro:bit** (BBC as in the British Broadcasting Corporation: [why](../README.md#why-bbc)). Hackers in the good sense:
@@ -75,7 +77,7 @@ Every week. In Weeks 3 and 4 your pair has its own robot.
 - Planning status and to-dos: [PLAN.md](../../PLAN.md)
 
 ## Who it's for
-For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): they've typed MakeCode Python and MicroPython, worked in pairs, and clipped a fruit piano and a light strip onto the pins. Now they build real circuits on a breadboard: screens, game controllers, infrared, motion sensors, things the micro:bit doesn't already have; code a robot; and use them to learn how security works, from both sides. (The club's other Python course, run by another teacher, is algorithms and data structures on Raspberry Pis (small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse): a different way on.)
+For students who've done [micro:bits: Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md): they've typed MakeCode Python and MicroPython, worked in pairs, and clipped sensors and a light strip onto the pins. Now they build real circuits on a breadboard: screens, game controllers, infrared, motion sensors, things the micro:bit doesn't already have; code a robot; and use them to learn how security works, from both sides. (The club's other Python course, run by another teacher, is algorithms and data structures on Raspberry Pis (small, cheap computers made in the UK for learning to code, used with a screen, keyboard and mouse): a different way on.)
 
 **In pairs**, one kit box per pair, and a robot per pair in Weeks 3 and 4. **The kit** ([BOM.md](BOM.md)) is bought before the course starts. Coded in **MicroPython** all six weeks, in the same editor Blocks to Python ends with (https://python.microbit.org/), with the course's own drivers for the screen, the robot and infrared in [a starter project](drivers/hackers.hex) (see the [assistant's guide](assistant_guide.md#which-python)).
 

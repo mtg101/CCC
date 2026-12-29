@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="700" fill="#fff"/><text x="500.0" y="44" class="title">Eve has stolen the codebook! So Alice and Bob add a secret key</text>
+<rect x="115" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="115" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="144" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="128" cy="186" r="7" fill="#777"/><circle cx="212" cy="186" r="7" fill="#777"/>
+<text x="170" y="262" class="name">Alice</text>
+<text x="170" y="284" class="sub">key 3</text>
+<rect x="775" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="775" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="804" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="788" cy="186" r="7" fill="#777"/><circle cx="872" cy="186" r="7" fill="#777"/>
+<text x="830" y="262" class="name">Bob</text>
+<text x="830" y="284" class="sub">key 3</text>
+<text x="170" y="126" class="msg" style="fill:#3b6fd8">2, 8, 9  add 3</text>
+<text x="830" y="126" class="msg" style="fill:#3b6fd8">take away 3:  2, 8, 9</text>
+<path d="M235.0,190.0 L239.0,196.0 L243.1,190.0 L247.1,184.0 L251.1,190.0 L255.2,196.0 L259.2,190.0 L263.2,184.0 L267.2,190.0 L271.3,196.0 L275.3,190.0 L279.3,184.0 L283.4,190.0 L287.4,196.0 L291.4,190.0 L295.5,184.0 L299.5,190.0 L303.5,196.0 L307.6,190.0 L311.6,184.0 L315.6,190.0 L319.7,196.0 L323.7,190.0 L327.7,184.0 L331.8,190.0 L335.8,196.0 L339.8,190.0 L343.8,184.0 L347.9,190.0 L351.9,196.0 L355.9,190.0 L360.0,184.0 L364.0,190.0 L368.0,196.0 L372.1,190.0 L376.1,184.0 L380.1,190.0 L384.2,196.0 L388.2,190.0 L392.2,184.0 L396.2,190.0 L400.3,196.0 L404.3,190.0 L408.3,184.0 L412.4,190.0 L416.4,196.0 L420.4,190.0 L424.5,184.0 L428.5,190.0 L432.5,196.0 L436.6,190.0 L440.6,184.0 L444.6,190.0 L448.7,196.0 L452.7,190.0 L456.7,184.0 L460.8,190.0 L464.8,196.0 L468.8,190.0 L472.8,184.0 L476.9,190.0 L480.9,196.0 L484.9,190.0 L489.0,184.0 L493.0,190.0 L497.0,196.0 L501.1,190.0 L505.1,184.0 L509.1,190.0 L513.2,196.0 L517.2,190.0 L521.2,184.0 L525.2,190.0 L529.3,196.0 L533.3,190.0 L537.3,184.0 L541.4,190.0 L545.4,196.0 L549.4,190.0 L553.5,184.0 L557.5,190.0 L561.5,196.0 L565.6,190.0 L569.6,184.0 L573.6,190.0 L577.7,196.0 L581.7,190.0 L585.7,184.0 L589.8,190.0 L593.8,196.0 L597.8,190.0 L601.8,184.0 L605.9,190.0 L609.9,196.0 L613.9,190.0 L618.0,184.0 L622.0,190.0 L626.0,196.0 L630.1,190.0 L634.1,184.0 L638.1,190.0 L642.2,196.0 L646.2,190.0 L650.2,184.0 L654.2,190.0 L658.3,196.0 L662.3,190.0 L666.3,184.0 L670.4,190.0 L674.4,196.0 L678.4,190.0 L682.5,184.0 L686.5,190.0 L690.5,196.0 L694.6,190.0 L698.6,184.0 L702.6,190.0 L706.7,196.0 L710.7,190.0 L714.7,184.0 L718.8,190.0 L722.8,196.0 L726.8,190.0 L730.8,184.0 L734.9,190.0 L738.9,196.0 L742.9,190.0 L747.0,184.0 L751.0,190.0" fill="none" stroke="#3b6fd8" stroke-width="4" stroke-linecap="round"/>
+<polygon points="765,190 750.6,197.0 750.6,183.0" fill="#3b6fd8"/>
+<rect x="443.0" y="140" width="114" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="500" y="160" class="msg" style="fill:#3b6fd8">5, 11, 12</text>
+<text x="170" y="314" class="sub">her message is numbers 2, 8, 9</text>
+<text x="830" y="316" class="name" style="fill:#2f9e44">"Meet at the library"</text>
+<text x="830" y="340" class="name" style="fill:#2f9e44">"Tonight"</text>
+<text x="830" y="364" class="name" style="fill:#2f9e44">"Trust nobody"</text>
+<circle cx="500" cy="332" r="22" fill="#d93030"/>
+<path d="M462,410 Q462,360 500,360 Q538,360 538,410 Z" fill="#d93030"/>
+<text x="500" y="434" class="name">Eve, with the stolen codebook</text>
+<text x="500" y="456" class="sub">hears 5, 11, 12, and looks them up</text>
+<path d="M500,220 L500.0,288.0" fill="none" stroke="#d93030" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"/>
+<polygon points="500,302 493.0,287.6 507.0,287.6" fill="#d93030"/>
+<text x="500" y="486" class="sub" style="fill:#222">first, the numbers as they are, 5, 11, 12:  <tspan style="fill:#a61e1e;font-weight:700;font-size:16px">"Run!", undefined, undefined</tspan></text>
+<text x="500" y="514" class="sub" style="fill:#222">then she guesses a key, 5, and takes it away, 0, 6, 7:  <tspan style="fill:#a61e1e;font-weight:700;font-size:16px">"Yes", "All clear", "Help!"</tspan></text>
+<text x="500" y="546" class="big" style="fill:#d93030">nonsense!</text>
+<text x="500" y="572" class="sub">(undefined: the codebook stops at 9, so there's nothing at 11 or 12)</text>
+<text x="60" y="610" class="note">The key is a number only Alice and Bob know: add it before you send, take it away after.</text>
+<text x="60" y="636" class="note">If they think Eve has worked it out, they agree a new key. The codebook can stay the same.</text>
+<text x="60" y="662" class="note">It's Julius Caesar's cipher: he moved every letter 3 along the alphabet.</text></svg>

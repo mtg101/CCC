@@ -42,6 +42,10 @@ Week 2 was rewritten on 29 December 2026 as one project, [a remote alarm](tutori
 - [ ] **At home, with fruit** ([the touch sensor's last section](tutorials/w2_fruit_piano.md#try-at-home-fruit)): the fruit thief alarm, a banana on foil. Does lifting it set off **on pin P1 released**? If not, it comes off the page.
 - [ ] **Time it:** can a pair get from Start here to the joined alarm in 55 minutes?
 
+### Week 4's spy radio (written 29 December 2026: optional)
+Every program runs in MakeCode's simulator (the code tests), two micro:bits and all. One thing only real micro:bits can say:
+- [ ] **A whole message** ([its page](tutorials/w4_secret_message.md)): three numbers sent 200 ms apart. Does the other micro:bit scroll all three phrases, in order, or lose one while it's still scrolling? (If it loses them: a longer pause on the page.)
+
 ### Week 2's light strip, in Blocks
 Tried in Blocks on 22 December 2026: it works. One lesson, now on every page that uses the strip blocks: **set strip** must be the first block in **on start**, or the other strip blocks show errors (and a real micro:bit shows 989).
 

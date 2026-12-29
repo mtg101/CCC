@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="450" fill="#fff"/><text x="500.0" y="44" class="title">Caesar's cipher, key 3: every letter moves 3 along</text>
+<text x="58" y="98" class="sub" style="text-anchor:start">your letter</text>
+<rect x="58" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="73.0" y="138" class="name">A</text>
+<rect x="92" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="107.0" y="138" class="name">B</text>
+<rect x="126" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="141.0" y="138" class="name">C</text>
+<rect x="160" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="175.0" y="138" class="name">D</text>
+<rect x="194" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="209.0" y="138" class="name">E</text>
+<rect x="228" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="243.0" y="138" class="name">F</text>
+<rect x="262" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="277.0" y="138" class="name">G</text>
+<rect x="296" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="311.0" y="138" class="name">H</text>
+<rect x="330" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="345.0" y="138" class="name">I</text>
+<rect x="364" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="379.0" y="138" class="name">J</text>
+<rect x="398" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="413.0" y="138" class="name">K</text>
+<rect x="432" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="447.0" y="138" class="name">L</text>
+<rect x="466" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="481.0" y="138" class="name">M</text>
+<rect x="500" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="515.0" y="138" class="name">N</text>
+<rect x="534" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="549.0" y="138" class="name">O</text>
+<rect x="568" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="583.0" y="138" class="name">P</text>
+<rect x="602" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="617.0" y="138" class="name">Q</text>
+<rect x="636" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="651.0" y="138" class="name">R</text>
+<rect x="670" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="685.0" y="138" class="name">S</text>
+<rect x="704" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="719.0" y="138" class="name">T</text>
+<rect x="738" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="753.0" y="138" class="name">U</text>
+<rect x="772" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="787.0" y="138" class="name">V</text>
+<rect x="806" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="821.0" y="138" class="name">W</text>
+<rect x="840" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="855.0" y="138" class="name">X</text>
+<rect x="874" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="889.0" y="138" class="name">Y</text>
+<rect x="908" y="110" width="30" height="40" rx="5" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="923.0" y="138" class="name">Z</text>
+<text x="58" y="262" class="sub" style="text-anchor:start">what's sent</text>
+<rect x="58" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="73.0" y="228" class="name">D</text>
+<rect x="92" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="107.0" y="228" class="name">E</text>
+<rect x="126" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="141.0" y="228" class="name">F</text>
+<rect x="160" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="175.0" y="228" class="name">G</text>
+<rect x="194" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="209.0" y="228" class="name">H</text>
+<rect x="228" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="243.0" y="228" class="name">I</text>
+<rect x="262" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="277.0" y="228" class="name">J</text>
+<rect x="296" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="311.0" y="228" class="name">K</text>
+<rect x="330" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="345.0" y="228" class="name">L</text>
+<rect x="364" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="379.0" y="228" class="name">M</text>
+<rect x="398" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="413.0" y="228" class="name">N</text>
+<rect x="432" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="447.0" y="228" class="name">O</text>
+<rect x="466" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="481.0" y="228" class="name">P</text>
+<rect x="500" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="515.0" y="228" class="name">Q</text>
+<rect x="534" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="549.0" y="228" class="name">R</text>
+<rect x="568" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="583.0" y="228" class="name">S</text>
+<rect x="602" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="617.0" y="228" class="name">T</text>
+<rect x="636" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="651.0" y="228" class="name">U</text>
+<rect x="670" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="685.0" y="228" class="name">V</text>
+<rect x="704" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="719.0" y="228" class="name">W</text>
+<rect x="738" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="753.0" y="228" class="name">X</text>
+<rect x="772" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="787.0" y="228" class="name">Y</text>
+<rect x="806" y="200" width="30" height="40" rx="5" fill="#fff4e6" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="821.0" y="228" class="name">Z</text>
+<rect x="840" y="200" width="30" height="40" rx="5" fill="#ffe3e3" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="855.0" y="228" class="name">A</text>
+<rect x="874" y="200" width="30" height="40" rx="5" fill="#ffe3e3" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="889.0" y="228" class="name">B</text>
+<rect x="908" y="200" width="30" height="40" rx="5" fill="#ffe3e3" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="923.0" y="228" class="name">C</text>
+<path d="M73.0,154 L73.0,180.0" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="73.0,194 66.0,179.6 80.0,179.6" fill="#3b6fd8"/>
+<path d="M107.0,154 L107.0,180.0" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="107.0,194 100.0,179.6 114.0,179.6" fill="#3b6fd8"/>
+<path d="M923.0,154 L923.0,180.0" fill="none" stroke="#3b6fd8" stroke-width="3" stroke-linecap="round"/>
+<polygon points="923.0,194 916.0,179.6 930.0,179.6" fill="#3b6fd8"/>
+<text x="500" y="316" class="big">RIVER  →  ULYHU</text>
+<text x="60" y="366" class="note">A becomes D, B becomes E... and at the end, X, Y and Z wrap round to A, B and C (in red).</text>
+<text x="60" y="392" class="note">To read it, move every letter 3 back again.</text></svg>

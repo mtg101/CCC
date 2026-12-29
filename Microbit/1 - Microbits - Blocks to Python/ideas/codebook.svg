@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="610" fill="#fff"/><text x="500.0" y="44" class="title">A codebook: shared before the mission, secret after</text>
+<rect x="30" y="100" width="220" height="174" rx="8" fill="#fffdf5" stroke="#b08968" stroke-width="2"/>
+<text x="140.0" y="120" class="name">Alice's copy</text>
+<text x="54" y="146" class="msg" style="fill:#555">0</text>
+<text x="72" y="146" class="sub" style="text-anchor:start;fill:#777">Yes</text>
+<text x="54" y="170" class="msg" style="fill:#555">1</text>
+<text x="72" y="170" class="sub" style="text-anchor:start;fill:#777">No</text>
+<rect x="35" y="178" width="210" height="22" rx="4" fill="#3b6fd8" opacity="0.22"/>
+<text x="54" y="194" class="msg" style="fill:#3b6fd8">2</text>
+<text x="72" y="194" class="sub" style="text-anchor:start;fill:#222">Meet at the gate</text>
+<text x="54" y="218" class="msg" style="fill:#555">3</text>
+<text x="72" y="218" class="sub" style="text-anchor:start;fill:#777">Watch the gate</text>
+<text x="54" y="242" class="msg" style="fill:#555">4</text>
+<text x="72" y="242" class="sub" style="text-anchor:start;fill:#777">Hide it by the gate</text>
+<text x="54" y="266" class="msg" style="fill:#555">5</text>
+<text x="72" y="266" class="sub" style="text-anchor:start;fill:#777">Run!</text>
+<rect x="750" y="100" width="220" height="174" rx="8" fill="#fffdf5" stroke="#b08968" stroke-width="2"/>
+<text x="860.0" y="120" class="name">Bob's copy</text>
+<text x="774" y="146" class="msg" style="fill:#555">0</text>
+<text x="792" y="146" class="sub" style="text-anchor:start;fill:#777">Yes</text>
+<text x="774" y="170" class="msg" style="fill:#555">1</text>
+<text x="792" y="170" class="sub" style="text-anchor:start;fill:#777">No</text>
+<rect x="755" y="178" width="210" height="22" rx="4" fill="#3b6fd8" opacity="0.22"/>
+<text x="774" y="194" class="msg" style="fill:#3b6fd8">2</text>
+<text x="792" y="194" class="sub" style="text-anchor:start;fill:#222">Meet at the gate</text>
+<text x="774" y="218" class="msg" style="fill:#555">3</text>
+<text x="792" y="218" class="sub" style="text-anchor:start;fill:#777">Watch the gate</text>
+<text x="774" y="242" class="msg" style="fill:#555">4</text>
+<text x="792" y="242" class="sub" style="text-anchor:start;fill:#777">Hide it by the gate</text>
+<text x="774" y="266" class="msg" style="fill:#555">5</text>
+<text x="792" y="266" class="sub" style="text-anchor:start;fill:#777">Run!</text>
+<text x="500" y="112" class="name" style="fill:#8a6240">Before the mission:</text>
+<text x="500" y="136" class="sub" style="fill:#8a6240">one codebook, a copy each</text>
+<path d="M385,107 L276.0,107.0" fill="none" stroke="#8a6240" stroke-width="3" stroke-linecap="round"/>
+<polygon points="262,107 276.4,100.0 276.4,114.0" fill="#8a6240"/>
+<path d="M615,107 L724.0,107.0" fill="none" stroke="#8a6240" stroke-width="3" stroke-linecap="round"/>
+<polygon points="738,107 723.6,114.0 723.6,100.0" fill="#8a6240"/>
+<text x="500" y="176" class="name" style="fill:#3b6fd8">On the mission:</text>
+<rect x="285" y="190" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="285" y="260" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="314" y="200" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="325" y="200" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="336" y="200" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="347" y="200" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="358" y="200" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="314" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="325" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="336" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="347" y="211" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="358" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="314" y="222" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="325" y="222" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="336" y="222" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="347" y="222" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="358" y="222" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="314" y="233" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="325" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="336" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="347" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="358" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="314" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="325" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="336" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="347" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="358" y="244" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="298" cy="226" r="7" fill="#777"/><circle cx="382" cy="226" r="7" fill="#777"/>
+<text x="340" y="302" class="name">Alice (you)</text>
+<text x="340" y="324" class="sub">picks 2, and sends it</text>
+<rect x="605" y="190" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="605" y="260" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="634" y="200" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="645" y="200" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="656" y="200" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="667" y="200" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="678" y="200" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="634" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="645" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="656" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="667" y="211" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="678" y="211" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="634" y="222" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="645" y="222" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="656" y="222" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="667" y="222" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="678" y="222" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="634" y="233" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="645" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="656" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="667" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="678" y="233" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="634" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="645" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="656" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="667" y="244" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="678" y="244" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="618" cy="226" r="7" fill="#777"/><circle cx="702" cy="226" r="7" fill="#777"/>
+<text x="660" y="302" class="name">Bob (your partner)</text>
+<text x="660" y="324" class="sub">looks up number 2</text>
+<path d="M405.0,230.0 L409.0,236.0 L413.0,230.0 L417.0,224.0 L421.0,230.0 L425.0,236.0 L429.0,230.0 L433.0,224.0 L437.0,230.0 L441.0,236.0 L445.0,230.0 L449.0,224.0 L453.0,230.0 L457.0,236.0 L461.0,230.0 L465.0,224.0 L469.0,230.0 L473.0,236.0 L477.0,230.0 L481.0,224.0 L485.0,230.0 L489.0,236.0 L493.0,230.0 L497.0,224.0 L501.0,230.0 L505.0,236.0 L509.0,230.0 L513.0,224.0 L517.0,230.0 L521.0,236.0 L525.0,230.0 L529.0,224.0 L533.0,230.0 L537.0,236.0 L541.0,230.0 L545.0,224.0 L549.0,230.0 L553.0,236.0 L557.0,230.0 L561.0,224.0 L565.0,230.0 L569.0,236.0 L573.0,230.0 L577.0,224.0 L581.0,230.0" fill="none" stroke="#3b6fd8" stroke-width="4" stroke-linecap="round"/>
+<polygon points="595,230 580.6,237.0 580.6,223.0" fill="#3b6fd8"/>
+<rect x="483.0" y="184" width="34" height="30" rx="8" fill="#fff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="500" y="204" class="msg" style="fill:#3b6fd8">2</text>
+<text x="660" y="346" class="name" style="fill:#3b6fd8">"Meet at the gate"</text>
+<circle cx="500" cy="372" r="22" fill="#8b3fd1"/>
+<path d="M462,450 Q462,400 500,400 Q538,400 538,450 Z" fill="#8b3fd1"/>
+<text x="500" y="474" class="name">Eve, listening in</text>
+<text x="500" y="496" class="sub">never saw the codebook. She hears "2". Two what? Two elephants?</text>
+<path d="M500,260 L500.0,328.0" fill="none" stroke="#8b3fd1" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"/>
+<polygon points="500,342 493.0,327.6 507.0,327.6" fill="#8b3fd1"/>
+<text x="60" y="536" class="note">Before their missions, Alice and Bob agreed a codebook: a list of secret phrases, each with a number.</text>
+<text x="60" y="562" class="note">Now they're far apart, Alice sends only the number. Without the codebook, it means nothing to Eve.</text></svg>

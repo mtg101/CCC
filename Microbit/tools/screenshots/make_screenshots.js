@@ -1151,9 +1151,9 @@ def on_forever():
     basic.pause(100)
 basic.forever(on_forever)
 `,
-  list: `answers = ["Yes", "No", "Maybe"]
+  list: `codebook = ["Yes", "No", "Run!"]
 def on_forever():
-    basic.show_string(answers[1])
+    basic.show_string(codebook[1])
     basic.pause(500)
 basic.forever(on_forever)
 `,
@@ -1194,7 +1194,7 @@ function simShot(name, file, code, act, opts = {}) {
     if (opts.warmup) await opts.warmup(mc); // before the recording starts (a radio's second board only appears once it's used)
   };
   if (opts.gif) {
-    return { name, out: [opts.course || BTP, file], gif: true, setup: prepare, view: opts.view, fps: opts.fps, hold: opts.hold, length: opts.length,
+    return { name, out: [opts.course || BTP, file], gif: true, title: opts.title, setup: prepare, view: opts.view, fps: opts.fps, hold: opts.hold, length: opts.length,
       async run(mc) { const box = await mc.boardsRect(); if (act) await act(mc); else await sleep(opts.gif); return box; } };
   }
   return { name, out: [opts.course || BTP, file],
@@ -1242,7 +1242,6 @@ const SIM_SHOTS = [
       await sleep(3200); await mc.press("A", 0); await sleep(700); await mc.press("B", 0); await sleep(350);
     }, { gif: true, hold: 2 }),
   simShot("btp3-rocket", "images/week_3/rocket.png", SIM.rocket, () => sleep(800)),
-  simShot("btp4-list", "images/week_4/list.gif", SIM.list, () => sleep(3500), { gif: 3500 }),
   simShot("btp4-loop", "images/week_4/loop.gif", SIM.loop, async (mc) => {
     await mc.page.locator(".simtoolbar .restart-button").filter({ visible: true }).first().click(); await sleep(3500);
   }, { gif: true }),
@@ -1339,6 +1338,21 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
       await mc.page.keyboard.type("250", { delay: 80 });
       await sleep(1500);
       return mc.codeRect(12, 700);
+    },
+  },
+  {
+    name: "btp4-replace-gate", out: [BTP, "images/week_4/find_replace_gate.png"],
+    async run(mc) {
+      await mc.newProject("python");
+      await mc.setPython("# Our codebook\n#\n#\n" + pageCode("tutorials/w4_codebook.md")); // the page's own codebook, pushed down clear of the find box: three gates, so the box says 1 of 3
+      await mc.page.keyboard.press("Control+Home");
+      await mc.page.keyboard.press("Control+H");
+      await sleep(1000);
+      await mc.page.keyboard.type("gate", { delay: 80 });
+      await mc.page.keyboard.press("Tab");
+      await mc.page.keyboard.type("library", { delay: 80 });
+      await sleep(1500);
+      return mc.codeRect(8, 1010);
     },
   },
   {

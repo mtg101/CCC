@@ -47,6 +47,7 @@ Quick games: pick any, and **change it** once it works.
 - [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato): pass it round (gently!) before it goes off. Needs the battery pack.
 - [Step Counter](https://makecode.microbit.org/#tutorial:/projects/step-counter): put it in your sock and walk round the room. Needs the battery pack.
 - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors): long, but every step is easy. Then add lizard and Spock, or keep score: how many wins for you, how many for your friend?
+- **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Before you go
 - **Show your family** what you made at pickup: leave it running on your micro:bit.

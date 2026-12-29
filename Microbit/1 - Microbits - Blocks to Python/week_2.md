@@ -53,6 +53,7 @@ Each one opens in a new tab. Do every step together: one builds, one tests, then
   - **A long-distance piano:** each button or pin you touch sends a note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
 - **[More with radio](tutorials/w2_more_with_radio.md):** secret Morse code, a guard for your pencil case, a spy sensor, steering a light by tilting, and a double pair.
 - **[More with the light strip](christmas_lights.md#step-3-more-patterns-to-try):** in the light strip guide, **Step 3** (twinkle, candy cane, fill up) and **Step 4** (switch between your patterns with the buttons, and a sparkle when you shake it). Then try its [stretch ideas](christmas_lights.md#stretch-ideas): lights that come on at dusk, music lights, a countdown...
+- **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Download it to your micro:bit
 Try it in the simulator first. Then plug your micro:bit in with the USB cable and click **Download**.

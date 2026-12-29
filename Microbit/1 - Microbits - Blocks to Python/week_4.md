@@ -1,63 +1,76 @@
 # micro:bits: Blocks to Python
-## Week 4: Why Type? Blocks vs Python
+## Week 4: Secret Codes: Why Spies Type
 Week 4 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-4](https://mtg101.github.io/CCC/mb-btp-4)** ([TV version](https://mtg101.github.io/CCC/mb-btp-4/tv))
 
 How every class works: [the course page](README.md#for-students-how-every-class-works). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
 
-**Asking for help?** Say what you're trying to do and what happens instead, like "my magic 8-ball only ever says the first answer in the list", not just "it's broken".
+**Asking for help?** Say what you're trying to do and what happens instead, like "my partner's micro:bit shows the wrong phrase", not just "it's broken".
 
-Blocks and Python can do the same things in MakeCode. So why do programmers type? Today you find out for yourselves, **in pairs**: first some jobs side by side, **one of you in Blocks, the other in Python**, then both of you in Python together.
+**You're spies this week.** Spies send secret messages by radio, where anyone could be listening, so they send them in **code**. They use a **codebook**: a list of secret phrases, each with a number. Both spies took a copy before they set off on their missions, so now only the number goes over the radio. People who make and break codes always call the sender **Alice**, the receiver **Bob**, and the one listening in **Eve**, the eavesdropper.
 
-**Coming up, at the end:** this week's big project, Copy me: a memory game, built with a list that grows. First, a warm up, to get you there.
+![Animation of how a codebook works. Before their missions, Alice (you) and Bob (your partner) each took a copy of the same codebook, a numbered list of secret phrases. On the mission, Alice picks number 2 and sends only the 2 by radio; Bob's micro:bit looks up number 2 and shows "Meet at the gate". Eve, listening in, hears just a 2, which means nothing without the codebook.](ideas/codebook.gif)
+
+Today is **one story, in five chapters**, and you build it **in pairs**: a spy radio that gets cleverer every time Eve does. You find out something on the way: Blocks and Python can do the same things in MakeCode, so why do programmers type? Spies know. First **one of you in Blocks, the other in Python**, then both of you in Python together.
 
 **Getting to Python:** use the switch at the top of MakeCode. If its second half says **JavaScript**, click the arrow ▾ next to it and pick **Python** (code with `{ }` and `;` is JavaScript).
 
-### Start here: what's a list?
-A variable is a box that holds **one** thing (Week 3's `food = 3`). A **list** holds **lots** of things, in order, under one name, in square brackets:
+### The story, in five parts
+Go in order: it's one story. Each link opens in a new tab. You need both your micro:bits, and your pair's **radio group number** from an assistant.
+
+#### Part 1: Alice and Bob share a codebook
+Eve hears a 2 on the radio. Two what? Two elephants?
+
+**First, on this page: what's a list?** A variable is a box that holds **one** thing (Week 3's `food = 3`). A **list** holds **lots** of things, in order, under one name, in square brackets. A spy's **codebook** is a list:
 
 ```python
-answers = ["Yes", "No", "Maybe"]
-basic.show_string(answers[1])
+codebook = ["Yes", "No", "Run!"]
+basic.show_string(codebook[1])
 ```
 
-Type it in a **New Project** in Python, in MakeCode: https://makecode.microbit.org/ Which word shows? Every thing in a list has a **number** saying where it is (programmers say its **index**), and the numbers **start at 0**, like floors in a UK building: the ground floor is floor 0. So `answers[0]` is `"Yes"`. Change the `1` to `0`, then `2`. What happens with `3`?
+Type it in a **New Project** in Python, in MakeCode: https://makecode.microbit.org/ Which word shows? Every thing in a list has a **number** saying where it is (programmers say its **index**), and the numbers **start at 0**, like floors in a UK building: the ground floor is floor 0. So `codebook[0]` is `"Yes"`. Change the `1` to `0`, then `2`. What happens with `3`?
 
-![The simulator's micro:bit scrolling the word "No": answers[1] is the second thing in the list, because the numbers start at 0.](images/week_4/list.gif)
+**Then, with your partner: [A codebook, two ways](tutorials/w4_codebook.md).** Send a number, and your partner's micro:bit looks it up and scrolls the secret phrase. One of you in Blocks, one in Python. Then add 4 more phrases, and change every "gate" to "library": one of you needs one change, the other lots.
+#### Part 2: Alice has a lot to say
+**[A whole message](tutorials/w4_secret_message.md):** a list of numbers, and a loop that sends them all. Both of you in Python now: one types, one checks, then swap.
+#### Part 3: Eve steals the codebook!
+Now she can look up every number she hears. A new codebook is no good: she'd only steal that too. Alice and Bob need one that still works when Eve has a copy. **[A cipher, with a secret key](tutorials/w4_spy_radio.md):** Julius Caesar's cipher. Add your key to every number before it's sent, and take it away when it arrives. Then be Eve, guessing keys: nonsense (Steps 1 and 2). And if they think Eve has worked the key out? They only have to agree a new key.
 
-### Today
-Each one opens in a new tab. Go in order.
+![Eve has stolen the codebook, so Alice and Bob add a secret key, 3. Alice's message is numbers 2, 8, 9: she adds 3 to each and sends 5, 11, 12. Bob takes 3 away and reads "Meet at the library", "Tonight", "Trust nobody". Eve hears 5, 11, 12. First she looks those numbers up as they are, in her stolen codebook: "Run!", undefined, undefined (there's no number 11 or 12). Then she guesses a key, 5: "Yes", "All clear", "Help!". Nonsense.](ideas/cipher_key.png)
 
-**Warm up:**
-1. **[A magic 8-ball, two ways](tutorials/w4_magic_8ball.md):** one of you in Blocks, one in Python, 6 answers each. Then add 4 more: which one needs fixing?
-2. **[Two races](tutorials/w4_two_races.md):** make everything twice as fast, and the 7 times table. **Swap** who does Blocks and who does Python.
-3. **[Loops and lists](tutorials/w4_loops_and_lists.md):** where Python really wins. Both of you in Python now: one types, one checks, then swap.
-   - Then the official **[Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/)**: random phrases for a poem or a story. Build it from its page's **MakeCode** code, flip it, find its lists.
-4. **[Find the bugs, with the debugger](tutorials/w4_debugger.md):** watch your code run one line at a time, and catch two bugs that get no red squiggle.
+#### Part 4: Alice gets caught!
+Eve makes her hand over the key. So Alice hands over a **fake** one, which turns "Meet at the library, tonight" into "Meet at the park, tomorrow". That's a **double cipher**.
 
-**This week's big project: Copy me, a memory game**
+![A double cipher. The numbers 8, 11, 12 go over the radio. Read with the real key, take away 3, they are 5, 8, 9: "Meet at the library", "Tonight", "Come alone". Read with the fake key, take away 8, they are 0, 3, 4: "Meet at the park", "Tomorrow", "Bring a friend".](ideas/double_cipher.png)
 
-![Copy me in the simulator: it shows a left arrow and a right arrow, then A and B are pressed to copy them, and it shows a tick.](images/week_4/copy_me.gif)
-
-5. **[Copy me: a memory game](tutorials/w4_copy_me.md):** a list that grows, and a loop that shows it: this week's ideas in one real game. Then flip it to Blocks: which would you rather build?
+**[The double cipher](tutorials/w4_spy_radio.md#step-3-the-double-cipher):** one message on the radio, two ways to read it. Your real key gives the real meeting; your fake key gives the wrong place and the wrong time (Step 3).
+#### Part 5: your turn
+**[Spy radio](tutorials/w4_spy_radio.md#step-4-spy-radio):** join up with another pair, who've agreed to it. They send, you listen in. Capture a spy and demand the key... then try every key yourself. Two of them make sense! Then swap (Step 4).
 
 ### Talk about it
-Which was quicker, and which was easier? When would you still use Blocks? (There are good answers! Blocks are great for starting out, and for seeing the shape of a program.) When would you rather type?
+Which was quicker to change, Blocks or Python, and which was easier to start with? When would you still use Blocks? (There are good answers! Blocks are great for starting out, and for seeing the shape of a program.) When would you rather type?
 
 ### Struggling with Python?
 That's fine: you can do this week in Blocks.
-- **The 8-ball and the races:** be the Blocks partner, every time. Your partner does the Python, and you compare.
-- **Loops and lists, the debugger and Copy me:** put the tutorial's Python into MakeCode, flip to **Blocks**, and work on the blocks: what does each one do? Change something, and flip back to see what changed in the Python.
-- A few programs on these pages don't fit in Blocks (part of them turns into a grey block): ask an assistant which.
+- **Part 1, the codebook and the gate:** be the Blocks partner, both times. Your partner does the Python, and you compare.
+- **Parts 2 to 5:** put the tutorial's Python into MakeCode, flip to **Blocks**, and work on the blocks: what does each one do? Change something, and flip back to see what changed in the Python.
+- A few programs on this week's pages don't fit in Blocks (part of them turns into a grey block): ask an assistant which.
 
 ### More
+- **[More for your spy radio](tutorials/w4_spy_radio.md#change-it):** let the micro:bit try every key for you, a key that changes after every message, three messages in one, and a codebook only you two know.
+- **[Caesar's own cipher, with letters](tutorials/w4_caesar.md):** scramble any words you like, a letter at a time. And a puzzle: COLD is hiding a FROG.
+- **[Copy me: a memory game](tutorials/w4_copy_me.md):** a list that grows, and a loop that shows it. Then flip it to Blocks: which would you rather build?
+- **[Find the bugs, with the debugger](tutorials/w4_debugger.md):** watch your code run one line at a time, and catch two bugs that get no red squiggle.
+- **More Blocks against Python:**
+  - **[A magic 8-ball, two ways](tutorials/w4_magic_8ball.md):** ask it a question and shake it. A list of answers, like your codebook.
+  - **[Two races](tutorials/w4_two_races.md):** make everything twice as fast, and the 7 times table.
+  - **[More jobs, two ways](tutorials/w4_more_jobs.md):** a waving stick person, a combo score, renaming a variable (Blocks might win!), and sparkles.
+- **[Loops and lists](tutorials/w4_loops_and_lists.md):** more of where Python really wins: a loop that draws, and a tune from a list.
 - **[Read the code](tutorials/w4_read_the_code.md):** five short programs. What will each one show? Work it out before you type it.
-- The official **[Magic 8-ball](https://microbit.org/projects/make-it-code-it/magic-8ball/)**: how is it different from yours?
-- The official **[Activity picker](https://microbit.org/projects/make-it-code-it/activity-picker/)**: the micro:bit decides what to do.
-- **[More jobs, two ways](tutorials/w4_more_jobs.md):** a waving stick person, a combo score, renaming a variable (Blocks might win!), and sparkles.
-- The official **[Times tables tester](https://microbit.org/projects/make-it-code-it/times-tables-tester/)**: test your times tables.
+- **Official projects:** the **[Poetry generator](https://microbit.org/projects/make-it-code-it/poetry-generator/)** (random phrases from lists: build it from its page's **MakeCode** code, flip it, find its lists), the **[Magic 8-ball](https://microbit.org/projects/make-it-code-it/magic-8ball/)**, the **[Activity picker](https://microbit.org/projects/make-it-code-it/activity-picker/)** and the **[Times tables tester](https://microbit.org/projects/make-it-code-it/times-tables-tester/)**.
 - **[Challenges: lists and loops](tutorials/w4_challenges.md):** an excuse machine, a tune with rhythm, an edge runner, and more.
+- **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Download it to your micro:bit
 Try it in the simulator first. Then plug your micro:bit in with the USB cable and click **Download**.
@@ -70,8 +83,12 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 - **Missed this class, or want to play at home?** [The finished code](tutorials/w4_finished_code.md): every program from this week's tutorials, ready to copy and paste. **Not in class:** you learn by typing it and fixing it, so if you're stuck, ask an assistant.
 
 ### For families
-- **What we did:** Your child raced Blocks against typed Python to see why programmers type, used lists and loops, found bugs with the debugger, and made a copy-me memory game.
+- **What we did:** Your child was a spy: with a partner, they sent secret messages between two micro:bits by radio, using a codebook (a list), a loop to send a whole message, and a cipher with a secret key (and a second, fake key, which turns the same message into a different one that still makes sense), then tried to crack another pair's. On the way they built the same thing in Blocks and in typed Python, to see why programmers type.
 - **At home:** Open their **Share** link, or copy a program from [the finished code](tutorials/w4_finished_code.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen.
+- **Secret words are for families too.** Two worth agreeing at home, and practising once:
+  - **A family password,** to prove someone is who they say: a word only your family knows. If a call or message says "it's me, I've lost my phone, send money", or a stranger says "your mum sent me to pick you up", ask for the word. A crook won't know it, even with a copied voice.
+  - **A "come and get me" word:** a word or phrase your child can text or say on the phone that means "pick me up now, no questions asked". It gets them out of somewhere they don't want to be, without having to explain in front of friends. The questions can wait until they're home.
+  - More, and how to choose one: [Staying safe: scams, tricks and a family password](../2%20-%20Microbits%20-%20Python%20Hackers/staying_safe.md#your-family-password).
 - **Want to buy the kit to try at home?**
   - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 

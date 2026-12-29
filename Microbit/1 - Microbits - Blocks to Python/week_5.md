@@ -35,7 +35,7 @@ Each one opens in a new tab. Go in order.
 
 **Warm up:**
 1. **[What's different from MakeCode](tutorials/w5_whats_different.md):** a quick look round the editor, then no "on button pressed" here: a loop that keeps checking instead.
-2. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** your Week 4 8-ball, but it says the answer out loud.
+2. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** ask it a question and shake it, and it says the answer out loud.
    - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
 3. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
 
@@ -62,6 +62,7 @@ That's fine: **[Week 5 in Blocks](tutorials/w5_blocks.md)** stays in MakeCode, w
 - The official **[Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python)**: how noisy is it? A bar chart from the microphone.
 - **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.
   - Then the official **[Sound logger](https://microbit.org/projects/make-it-code-it/sound-logger/?editor=python)**: log how loud it gets, over time.
+- **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Why real Python?
 MakeCode's Python is made to flip into blocks, so it can only do what the blocks can. **MicroPython** is the Python programmers really use on the micro:bit, and it's the same language that runs on big computers: what you learn here carries on working, all the way to websites, science and games. Some things only it can do:
@@ -70,7 +71,7 @@ MakeCode's Python is made to flip into blocks, so it can only do what the blocks
 - **Python's own tricks:** [ready-made animations, pictures with brightness, enormous numbers, backwards words and a dictionary](tutorials/w5_real_python_tricks.md).
 - **Bigger programs:** your own functions, lists and loops, as long as you like, like the talking adventure. And no blocks to drag about: once you can type, typing is faster.
 
-Next week's treasure hunt is in MicroPython too, and so is the next course, **Python Hackers**: circuits, robots and remote controls.
+Next week's treasure hunt is in MicroPython too, and so are the robots, screens and circuits an assistant can show you.
 
 ### Send it to your micro:bit
 Try your code in the editor's simulator first. Then plug your micro:bit in with the USB cable and click **Send to micro:bit**.

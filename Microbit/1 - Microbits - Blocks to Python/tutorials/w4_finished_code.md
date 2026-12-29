@@ -1,5 +1,5 @@
 # Week 4 · micro:bits: Blocks to Python
-## Finished code: Why Type? Blocks vs Python
+## Finished code: Secret Codes: Why Spies Type
 > **Only for a class you missed, or to play with at home.** In class, don't copy and paste: you learn by typing the code and fixing it. Stuck? Ask an assistant.
 
 Every program from Week 4's tutorials, finished, ready to copy and paste. (Not the challenges: they're yours to work out.)
@@ -10,12 +10,146 @@ Every program from Week 4's tutorials, finished, ready to copy and paste. (Not t
 3. Click in the code, select it all (**Ctrl+A**) and paste over it (**Ctrl+V**).
 4. Try it in the simulator, then [download it](../../connecting.md). Flip back to **Blocks** to see the blocks it makes.
 
-### Start here: a list
+### Part 1: what's a list?
 From: [Week 4's page](../week_4.md)
 
 ```python
-answers = ["Yes", "No", "Maybe"]
-basic.show_string(answers[1])
+codebook = ["Yes", "No", "Run!"]
+basic.show_string(codebook[1])
+```
+
+### A codebook, two ways (the Python one)
+From: [its tutorial](w4_codebook.md)
+
+```python
+codebook = ["Yes", "No", "Meet at the gate", "Watch the gate",
+            "Hide it by the gate", "Run!"]
+code = 0
+radio.set_group(1)
+
+def on_button_pressed_a():
+    global code
+    code += 1
+    if code >= len(codebook):
+        code = 0
+    basic.show_number(code)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    radio.send_number(code)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+
+def on_received_number(receivedNumber):
+    basic.show_string(codebook[receivedNumber])
+radio.on_received_number(on_received_number)
+```
+
+### A whole message
+From: [its tutorial](w4_secret_message.md)
+
+```python
+codebook = ["Yes", "No", "Meet at the library", "Watch the library",
+            "Hide it by the library", "Run!", "All clear", "Help!",
+            "Tonight", "Trust nobody"]
+message = [2, 8, 9]
+code = 0
+radio.set_group(1)
+
+def on_button_pressed_a():
+    global code
+    code += 1
+    if code >= len(codebook):
+        code = 0
+    basic.show_number(code)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    radio.send_number(code)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+
+def on_received_number(receivedNumber):
+    basic.show_string(codebook[receivedNumber])
+radio.on_received_number(on_received_number)
+
+def on_button_pressed_ab():
+    for secret in message:
+        radio.send_number(secret)
+        basic.pause(200)
+input.on_button_pressed(Button.AB, on_button_pressed_ab)
+```
+
+### Spy radio: the double cipher
+From: [its tutorial](w4_spy_radio.md)
+
+```python
+codebook = ["Meet at the park", "Meet at the shops", "At noon",
+            "Tomorrow", "Bring a friend",
+            "Meet at the library", "Meet at the gate", "At midnight",
+            "Tonight", "Come alone"]
+message = [5, 8, 9]
+KEY = 3
+code = 0
+radio.set_group(1)
+
+def on_button_pressed_a():
+    global code
+    code += 1
+    if code >= len(codebook):
+        code = 0
+    basic.show_number(code)
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    radio.send_number(code + KEY)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+
+def on_button_pressed_ab():
+    for secret in message:
+        radio.send_number(secret + KEY)
+        basic.pause(200)
+input.on_button_pressed(Button.AB, on_button_pressed_ab)
+
+def on_received_number(receivedNumber):
+    basic.show_string(codebook[receivedNumber - KEY])
+radio.on_received_number(on_received_number)
+```
+
+### Spy radio: the listeners' micro:bit
+From: [its tutorial](w4_spy_radio.md)
+
+```python
+radio.set_group(1)
+
+def on_received_number(receivedNumber):
+    basic.show_number(receivedNumber)
+radio.on_received_number(on_received_number)
+```
+
+### Caesar's own cipher, with letters
+From: [its tutorial](w4_caesar.md)
+
+```python
+alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+KEY = 3
+radio.set_group(1)
+
+def shift(text: str, key: number):
+    result = ""
+    for letter in text:
+        place = alphabet.index_of(letter)
+        if place < 0:
+            result += letter
+        else:
+            result += alphabet.char_at((place + key) % 26)
+    return result
+
+def on_button_pressed_a():
+    radio.send_string(shift("MEET AT THE RIVER", KEY))
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_received_string(receivedString):
+    basic.show_string(shift(receivedString, 26 - KEY))
+radio.on_received_string(on_received_string)
 ```
 
 ### A magic 8-ball

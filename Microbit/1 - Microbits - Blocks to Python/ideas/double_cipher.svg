@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="560" fill="#fff"/><text x="500.0" y="44" class="title">A double cipher: one message, two ways to read it</text>
+<rect x="380" y="76" width="240" height="64" rx="12" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>
+<text x="500" y="100" class="sub">on the radio</text>
+<text x="500" y="126" class="big" style="fill:#3b6fd8">8, 11, 12</text>
+<path d="M425.0,146 L263.5,192.2" fill="none" stroke="#2f9e44" stroke-width="3" stroke-linecap="round"/>
+<polygon points="250,196 261.9,185.4 265.8,198.7" fill="#2f9e44"/>
+<rect x="50" y="200" width="400" height="200" rx="12" fill="#ebfbee" stroke="#8ce99a" stroke-width="2"/>
+<text x="250" y="228" class="name" style="fill:#2f9e44">the real key: take away 3</text>
+<text x="250" y="258" class="big">5, 8, 9</text>
+<text x="250" y="292" class="name">"Meet at the library"</text>
+<text x="250" y="320" class="name">"Tonight"</text>
+<text x="250" y="348" class="name">"Come alone"</text>
+<text x="250" y="384" class="sub">what Bob reads</text>
+<path d="M575.0,146 L736.5,192.2" fill="none" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="750,196 734.2,198.7 738.1,185.4" fill="#e8590c"/>
+<rect x="550" y="200" width="400" height="200" rx="12" fill="#fff4e6" stroke="#ffc078" stroke-width="2"/>
+<text x="750" y="228" class="name" style="fill:#e8590c">the fake key: take away 8</text>
+<text x="750" y="258" class="big">0, 3, 4</text>
+<text x="750" y="292" class="name">"Meet at the park"</text>
+<text x="750" y="320" class="name">"Tomorrow"</text>
+<text x="750" y="348" class="name">"Bring a friend"</text>
+<text x="750" y="384" class="sub">what Eve reads, with the key Alice gave up</text>
+<text x="500" y="440" class="sub">in the codebook, every real phrase has a fake twin 5 places before it, so the fake key is the real key add 5</text>
+<text x="60" y="486" class="note">The same three numbers on the radio, and two messages that both make sense: only the place, the time and who comes differ.</text>
+<text x="60" y="512" class="note">Caught, Alice gives up the fake key, and Eve turns up at the wrong place on the wrong day.</text></svg>

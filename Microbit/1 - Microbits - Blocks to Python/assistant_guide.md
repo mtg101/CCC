@@ -7,7 +7,7 @@ Back to the [course summary](README.md) (students' and families' page too) · Th
 
 # Helping in class
 **How every class runs:**
-- **As students arrive** (over 10 minutes or more): "Grab a seat and a micro:bit, open this week's page (it's on the TV), do Start here." Late arrivals do the same, whenever they get here.
+- **As students arrive** (over 10 minutes or more): "Grab a seat and a micro:bit, open this week's page (it's on the TV), do Start here." Late arrivals do the same, whenever they get here. (Not every week has a Start here heading: a week told as a story, like Week 4, starts at its Part 1, where the first step is on the page.)
 - **First 10 minutes:** go round and make sure everyone gets Start here working, in the simulator, then on a real micro:bit.
 - **Most of the hour:** the page's **Today** list (a good hour), then **More** for anyone who finishes. Nobody's expected to finish More.
 - **Last 5 minutes:** leave something running to show their family at pickup, and take the code home: **Share** in MakeCode (Weeks 1 to 4), or the [take-your-code-home page](https://mtg101.github.io/CCC/code) (Weeks 5 and 6). Both are in [Keeping your projects](../saving.md). Weeks 2 and 5: clips and strips back in the bags.
@@ -81,14 +81,19 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
 - **The pet project's Step 4:** "replace" means delete the old `show_mood` and `on_forever`, not add a second copy.
 </details>
 
-## Week 4: Why Type? Blocks vs Python (pairs)
-- **Today:** what's a list, a magic 8-ball and two races (one partner in Blocks, one in Python, then swap), loops and lists, the debugger, then **Copy me**, a memory game. Not everyone reaches Copy me: that's fine.
+## Week 4: Secret Codes: Why Spies Type (pairs)
+- **Today:** spies (rewritten 29 December 2026). What's a list, then a **codebook** by radio (one partner in Blocks, one in Python: their two micro:bits talk to each other), changing it (then swap), a whole message from a list and a loop, then **spy radio**: a cipher with a secret key, a **double cipher** (a fake key, real key add 5, that reads the same numbers as a different message that still makes sense, with the wrong place and time: in the codebook, every real phrase has a fake twin 5 places before it), and listening in on another pair to crack theirs. The handout tells it as one story in five parts, with no Start here, Today, warm up or big project (late arrivals start at Part 1, where the list is on the page): Alice and Bob share a codebook, Eve steals it, so they add a key (and only need a new key, not a new codebook, if she works it out), then Alice gets caught, so she needs a fake key to give up. Tell it that way on the TV. Not everyone reaches spy radio: that's fine. The 8-ball, the races, the debugger and Copy me are in More.
+- **Set up:** a radio group number per pair, as in Week 2, and spare numbers for spy radio, when two pairs share one.
 - **Watch for:**
   - Blocks against Python, **never partner against partner**: no timing each other. The point is how much changing things costs: one find and replace (**Ctrl+H**) against 7 blocks.
-  - Before the 8-ball: has the pair tried `answers[3]` on a 3-item list (it says **undefined**: the numbers start at 0)?
-  - The debugger: the bug button under the simulator, click left of a line number for a red dot, then the green restart arrows above the code. Every pair should try it.
-  - Copy me: `check` needs `global position`; it's a memory game, not a speed one.
-  - Missed Week 3's variables? The [hungry pet](tutorials/w3_hungry_pet.md)'s first part before the 8-ball.
+  - Before the codebook: has the pair tried `codebook[3]` on a 3-item list (it says **undefined**: the numbers start at 0)?
+  - The wrong phrase arrives: the two codebooks aren't in the same order, or (in spy radio) the keys don't match. Nothing arrives: the group number.
+  - **Alice, Bob and Eve** are cryptographers' real names for the sender, the receiver and the eavesdropper: use them.
+  - Spy radio: only pairs who've agreed listen in on each other, and the listeners need the senders' codebook (the one on the page). The senders, "caught", give up the fake key. Cracking is trying keys 1, 2, 3... by hand: two keys make sense, and that's the point (which is real?).
+  - **For families** has a family password and a "come and get me" word: worth a mention at pickup, but it's the Club Manager who writes to families.
+  - The debugger (in More): the bug button under the simulator, click left of a line number for a red dot, then the green restart arrows above the code. Every pair should try it.
+  - Copy me (in More): `check` needs `global position`; it's a memory game, not a speed one.
+  - Missed Week 3's variables? The [hungry pet](tutorials/w3_hungry_pet.md)'s first part before the codebook.
 - **End:** "When would you still use Blocks?" No wrong answers.
 
 <details><summary>Week 4 answers (click to expand)</summary>
@@ -170,7 +175,7 @@ At our club the kit's already in the cupboard; somewhere else, start with [BOM.m
 | 1 | Start here | The tour or Invent a machine | Share |
 | 2 | Radio Start here | Touch sensor by 15, door sensor by 25, pressure pad by 35, the alarm's strip and siren by 45, joined by 55 | Unclip and bag up, Share |
 | 3 | Start here | Read by 15, type by 30, bug hunt by 40, variables by 55; functions if there's time | Share |
-| 4 | Start here | 8-ball by 15, races by 25, loops and lists by 35, debugger by 40, Copy me | The Blocks chat at 55, Share |
+| 4 | Part 1's list, on the page | Codebook by 20, the gate by 27, a whole message by 35, the cipher by 42, the double cipher by 50, spy radio | The Blocks chat at 55, Share |
 | 5 | Talking | What's different by 20, 8-ball by 28, bugs by 35, strip by 45, the adventure | Unclip, take code home |
 | 6 | The beacon | Detector by 20, measured and tuned by 35, hunting 35 to 50 | Back, the chat and the demo |
 
@@ -188,7 +193,7 @@ None of it is needed for students' steps.
 | A breadboard with a screen and strips | Week 1 and 6's demos | Leave it out, or show [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md)'s pictures |
 | A speaker on an aux lead | Optional sound (Weeks 2 and 5) | The club's headphones, or nothing |
 | A wire stripper | The strips' leads, once | Ours are done; another club: [KIT](KIT.md#assistant-prep) |
-| A [Keyestudio robot](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md) | Week 6's what's next demo | Say what the next course does, and show its README |
+| A [Keyestudio robot](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md) | Week 6's what's next demo | Show the robot guide's pictures |
 
 ### Our building, and yours
 - **Week 6's rules are our club's** (our floor, not the bridge, our rooms). Somewhere else, agree with your venue where pairs may go, and change the Week 6 handout's rules to match. Only one room? Hide the beacons in it.
@@ -207,7 +212,7 @@ Use **11 to 17**, on sticky notes made once and kept with the kit: one for each 
 2 minutes, by Kuro (no robot? see [Kuro's own kit](#kuros-own-kit-and-what-to-use-without-it)). In a corner before class: Kuro's breadboard, and [the robot](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md) on its track sheet (or black tape on white paper), with two micro:bits labelled **Road** ([line_follower.py](../2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py)) and **Pet** ([stop_before_hand.py](../2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py)). **A** starts each, **B** (or the remote's **OK**) stops it.
 - **Road:** it follows the tape. "Two eyes underneath that only know black or not black: an `if` in a loop, like your code."
 - **Pet:** hold out your hand: it creeps up, stops short, backs off. "It squeaks too high for us to hear, and times the echo, like a bat."
-- **Then:** they code robots like this in [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), Weeks 3 and 4: a show of hands for who'd come. Where to get one: the [course page](README.md#keep-going-at-home).
+- **Then:** students who've finished everything can try it themselves ([the robot guide](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md)). Don't promise a robot course: [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md) is on hold until this course has run at least twice (decided 29 December 2026). Where to get one: the [course page](README.md#keep-going-at-home).
 
 ## Background
 - **Why it's built this way:** on [Scratch 2026-11's learnings](../../Scratch%202026-11/learnings.md), above all [the one-off micro:bit class](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it), where students raced through a page of tutorials in an hour. So: something lights up in the first 5 minutes, short pages with more than anyone can finish, the same shape every week, and Start here on the page for late arrivals.

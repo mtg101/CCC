@@ -45,4 +45,4 @@ Now imagine 100 answers, or 5 lists like this. That's why programmers type: chan
 
 ---
 
-Done? Go back to the tab with [Week 4's page](../week_4.md) for the next one: [two races](w4_two_races.md).
+Done? Go back to the tab with [Week 4's page](../week_4.md) for what's next. More Blocks against Python: [two races](w4_two_races.md).

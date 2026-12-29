@@ -48,6 +48,7 @@ For while the other pair is hiding, after the hunt, or if you finish early. For 
 **Anything micro:bit:** it's the last class, so make whatever you like, as long as it's on a micro:bit.
 - **Go back to a favourite** from any week, and make it bigger: your pet, your 8-ball, your adventure, your song.
 - **Try the kit again:** ask an assistant for a light strip, crocodile clips or the door sensors. Ideas: Week 2's [remote alarm](tutorials/w2_remote_alarm.md), the [light strip in Python](tutorials/w5_light_strip.md), or [Christmas lights](christmas_lights.md).
+- **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Last few minutes: you're a programmer now
 An assistant will talk about [how real programmers work](tutorials/w6_how_programmers_work.md). You've been doing it all course: small steps, working in pairs, debugging, reading the docs.
@@ -70,7 +71,7 @@ Try your code in the editor's simulator first (but the simulator can't show dist
 ### For families
 - **What we did:** Your child worked in a pair on a radio treasure hunt: one micro:bit hidden as a beacon, the other a detector that reads how strong its signal is, tuned by measuring, as engineers do.
 - **At home:** Open the links from the QR codes your child made at pickup (send them from the phone to a computer): each shows a program, and how to put it into [python.microbit.org](https://python.microbit.org/). Or copy the programs from [the finished code](tutorials/w6_finished_code.md). The hunt needs two micro:bits.
-- **Next:** the club's next course, [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), codes robots like the one at the end of class, in real Python. Want one at home? Which one, and how to code it in blocks or Python: [the course page](README.md#keep-going-at-home).
+- **Next:** robots like the one at the end of class are coded in the same real Python. Finished everything? Ask an assistant if you can try it. Want one at home? Which one, and how to code it in blocks or Python: [the course page](README.md#keep-going-at-home).
 - **Want to buy the kit to try at home?**
   - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 

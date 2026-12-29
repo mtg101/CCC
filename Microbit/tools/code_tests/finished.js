@@ -17,7 +17,12 @@ module.exports = {
     ["Week 3 Your turn: shake it", "Your turn: shake it (one answer: yours can be different)", "tutorials/w3_pet_project.md"],
   ] },
   4: { editor: "makecode", entries: [
-    ["Week 4 Start here: answers[1]", "Start here: a list", "week_4.md"],
+    ["Week 4 Start here: codebook[1]", "Part 1: what's a list?", "week_4.md"],
+    ["Week 4 A codebook", "A codebook, two ways (the Python one)", "tutorials/w4_codebook.md"],
+    ["Week 4 A whole message", "A whole message", "tutorials/w4_secret_message.md"],
+    ["Week 4 Spy radio: a cipher with a key", "Spy radio: the double cipher", "tutorials/w4_spy_radio.md"],
+    ["Week 4 Spy radio: the listeners", "Spy radio: the listeners' micro:bit", "tutorials/w4_spy_radio.md"],
+    ["Week 4 Caesar's cipher, with letters", "Caesar's own cipher, with letters", "tutorials/w4_caesar.md"],
     ["Week 4 A magic 8-ball", "A magic 8-ball", "tutorials/w4_magic_8ball.md"],
     ["Week 4 Race 1: everything twice as fast", "Two races: everything twice as fast", "tutorials/w4_two_races.md"],
     ["Week 4 Race 2: the 7 times table", "Two races: the 7 times table", "tutorials/w4_two_races.md"],
