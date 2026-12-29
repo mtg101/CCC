@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">A touch sensor: three ways to join pin 1 to GND</text>
+<rect x="115" y="90" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="115" y="160" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="144" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="144" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="155" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="166" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="177" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="188" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="128" cy="126" r="7" fill="#777"/><circle cx="212" cy="126" r="7" fill="#777"/>
+<text x="94" y="204" class="sub" style="fill:#d93030">pin 1</text>
+<text x="254" y="204" class="sub">GND</text>
+<text x="170" y="372" class="name">1. Clip to clip</text>
+<text x="170" y="394" class="sub">touch the metal together</text>
+<path d="M142,176 C142,230 108,290 108,290" fill="none" stroke="#d93030" stroke-width="5"/>
+<path d="M210,176 C210,230 232,290 232,290" fill="none" stroke="#222" stroke-width="5"/>
+<path d="M168,290 L134,281 L134,299 Z" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="106" y="282" width="28" height="16" rx="5" fill="#d93030"/>
+<path d="M172,290 L206,281 L206,299 Z" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="206" y="282" width="28" height="16" rx="5" fill="#222"/>
+<rect x="445" y="90" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="445" y="160" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="474" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="485" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="496" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="507" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="518" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="474" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="485" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="496" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="507" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="518" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="474" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="485" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="496" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="507" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="518" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="474" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="485" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="496" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="507" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="518" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="474" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="485" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="496" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="507" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="518" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="458" cy="126" r="7" fill="#777"/><circle cx="542" cy="126" r="7" fill="#777"/>
+<text x="424" y="204" class="sub" style="fill:#d93030">pin 1</text>
+<text x="584" y="204" class="sub">GND</text>
+<text x="500" y="372" class="name">2. Through you</text>
+<text x="500" y="394" class="sub">a finger on each clip</text>
+<path d="M472,176 C472,230 402,290 402,290" fill="none" stroke="#d93030" stroke-width="5"/>
+<path d="M540,176 C540,230 598,290 598,290" fill="none" stroke="#222" stroke-width="5"/>
+<path d="M462,290 L428,281 L428,299 Z" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="400" y="282" width="28" height="16" rx="5" fill="#d93030"/>
+<path d="M538,290 L572,281 L572,299 Z" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="572" y="282" width="28" height="16" rx="5" fill="#222"/>
+<path d="M462,290 Q500,330 538,290" fill="none" stroke="#f1c27d" stroke-width="16" stroke-linecap="round"/>
+<text x="500" y="336" class="sub">you!</text>
+<rect x="775" y="90" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="775" y="160" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="804" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="100" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="111" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="122" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="133" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="804" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="815" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="826" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="837" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="848" y="144" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="788" cy="126" r="7" fill="#777"/><circle cx="872" cy="126" r="7" fill="#777"/>
+<text x="754" y="204" class="sub" style="fill:#d93030">pin 1</text>
+<text x="914" y="204" class="sub">GND</text>
+<text x="830" y="372" class="name">At home: through fruit</text>
+<text x="830" y="394" class="sub">hold the GND clip, tap the banana</text>
+<path d="M802,176 C802,230 710,290 710,290" fill="none" stroke="#d93030" stroke-width="5"/>
+<path d="M870,176 C870,230 960,290 960,290" fill="none" stroke="#222" stroke-width="5"/>
+<path d="M770,290 L736,281 L736,299 Z" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="708" y="282" width="28" height="16" rx="5" fill="#d93030"/>
+<path d="M900,290 L934,281 L934,299 Z" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>
+<rect x="934" y="282" width="28" height="16" rx="5" fill="#222"/>
+<path d="M764,276 Q812,338 872,290 Q822,312 782,270 Z" fill="#ffd43b" stroke="#b08900" stroke-width="2"/>
+<text x="60" y="430" class="note">Each one joins pin 1 to GND, so on pin P1 pressed runs. A tiny current, far too small to feel.</text></svg>

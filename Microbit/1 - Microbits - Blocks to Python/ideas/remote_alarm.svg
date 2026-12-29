@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="470" fill="#fff"/><text x="500.0" y="44" class="title">A remote alarm: one micro:bit senses, the other sounds the alarm</text>
+<rect x="40" y="96" width="250" height="214" rx="12" fill="#f8f9fa" stroke="#ced4da" stroke-width="2"/>
+<text x="165" y="122" class="name">a sensor on crocodile clips</text>
+<circle cx="68" cy="155" r="7" fill="#e8590c"/>
+<text x="86" y="160" class="name" style="text-anchor:start">a door sensor</text>
+<text x="86" y="179" class="sub" style="text-anchor:start">goes off when it opens</text>
+<circle cx="68" cy="207" r="7" fill="#e8590c"/>
+<text x="86" y="212" class="name" style="text-anchor:start">a foil pressure pad</text>
+<text x="86" y="231" class="sub" style="text-anchor:start">goes off when it's pressed</text>
+<circle cx="68" cy="259" r="7" fill="#e8590c"/>
+<text x="86" y="264" class="name" style="text-anchor:start">a touch</text>
+<text x="86" y="283" class="sub" style="text-anchor:start">two clips, or your fingers</text>
+<path d="M290,190 C330,190 340,200 372,200" fill="none" stroke="#d93030" stroke-width="4"/>
+<path d="M290,214 C330,214 340,216 372,216" fill="none" stroke="#222" stroke-width="4"/>
+<rect x="375" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="375" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="404" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="415" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="426" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="437" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="448" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="404" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="415" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="426" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="437" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="448" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="404" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="415" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="426" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="437" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="448" y="182" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="404" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="415" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="426" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="437" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="448" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="404" y="204" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="415" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="426" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="437" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="448" y="204" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<circle cx="388" cy="186" r="7" fill="#777"/><circle cx="472" cy="186" r="7" fill="#777"/>
+<text x="430" y="262" class="name">the sensor micro:bit</text>
+<text x="430" y="284" class="sub">guards your things</text>
+<path d="M495.0,190.0 L499.1,196.0 L503.1,190.0 L507.2,184.0 L511.2,190.0 L515.3,196.0 L519.3,190.0 L523.4,184.0 L527.4,190.0 L531.5,196.0 L535.6,190.0 L539.6,184.0 L543.7,190.0 L547.7,196.0 L551.8,190.0 L555.8,184.0 L559.9,190.0 L563.9,196.0 L568.0,190.0 L572.1,184.0 L576.1,190.0 L580.2,196.0 L584.2,190.0 L588.3,184.0 L592.3,190.0 L596.4,196.0 L600.4,190.0 L604.5,184.0 L608.6,190.0 L612.6,196.0 L616.7,190.0 L620.7,184.0 L624.8,190.0 L628.8,196.0 L632.9,190.0 L636.9,184.0 L641.0,190.0" fill="none" stroke="#3b6fd8" stroke-width="4" stroke-linecap="round"/>
+<polygon points="655,190 640.6,197.0 640.6,183.0" fill="#3b6fd8"/>
+<text x="575" y="160" class="name" style="fill:#3b6fd8">"ALARM"</text>
+<text x="575" y="222" class="sub">by radio</text>
+<rect x="665" y="150" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="665" y="220" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="694" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="716" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="727" y="160" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="738" y="160" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="694" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="705" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="716" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="727" y="171" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="738" y="171" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="694" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="705" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="716" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="727" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="738" y="182" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="694" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="716" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="727" y="193" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="738" y="193" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="694" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="705" y="204" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="716" y="204" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="727" y="204" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="738" y="204" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="678" cy="186" r="7" fill="#777"/><circle cx="762" cy="186" r="7" fill="#777"/>
+<text x="720" y="262" class="name">the alarm micro:bit</text>
+<text x="720" y="284" class="sub">with your partner</text>
+<text x="800" y="172" class="big" style="text-anchor:start">♪ ♫ ♪</text>
+<path d="M775,228 C850,228 890,262 890,318" fill="none" stroke="#333" stroke-width="3"/>
+<rect x="590" y="318" width="330" height="26" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/>
+<circle cx="606" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="606" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="633" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="633" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="660" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="660" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="687" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="687" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="714" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="714" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="741" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="741" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="768" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="768" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="795" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="795" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="822" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="822" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="849" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="849" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="876" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="876" cy="331" r="6" fill="#ff3b3b"/>
+<circle cx="903" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="903" cy="331" r="6" fill="#ff3b3b"/>
+<text x="950" y="336" class="name" style="fill:#d93030;text-anchor:start">red!</text>
+<text x="60" y="400" class="note">The sensor micro:bit sends a radio message when its sensor goes off.</text>
+<text x="60" y="426" class="note">The alarm micro:bit, across the room, shows a skull, plays a siren and flashes its light strip.</text></svg>

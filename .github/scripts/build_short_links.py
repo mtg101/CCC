@@ -13,7 +13,7 @@ The handout's page has the QR code too, small in its top corner: click it and
 it fills the screen, for a phone to scan from a laptop.
 
 Pages a handout links to that have no short link of their own (a course's
-student page, a guide) are built too, at <out>/p/<their path>.html, along with
+course README, a guide) are built too, at <out>/p/<their path>.html, along with
 any pictures. Links from those go on to GitHub. Links between handouts go to
 each other's pages here.
 

@@ -21,7 +21,8 @@ Things the course could add if there's a little extra budget, or none at all (co
 | Idea | Week | About | Notes |
 |---|---|---|---|
 | **A clicky dial for the safe:** a rotary encoder module. Left to 3, right to 7, like a real safe, in place of pressing buttons | [6](week_6.md) | £1 each | The best fit: the course already has a safe to crack. Needs 3 pins and a little code to count the clicks |
-| **A pressure mat:** two pieces of foil kept apart by a card frame with a hole in the middle, so they touch when it's pressed. Lift the treasure and the alarm sounds | [6](week_6.md) | Free: foil and card | On or off, like the door sensor. A sheet of Velostat between the foil would give a number that changes with the pressure (`read_analog`, like the knob), but £30 for 5 sheets was all Amazon had: too dear, so our sensors stick to kitchen foil (decided 28 December 2026) |
+| **A pressure mat:** two pieces of foil kept apart by a card frame with a hole in the middle, so they touch when it's pressed. Lift the treasure and the alarm sounds | [6](week_6.md) | Free: foil and card | On or off, like the door sensor. A sheet of Velostat between the foil would give a number that changes with the pressure (`read_analog`, like the knob), but £30 for 5 sheets was all Amazon had: too dear, so the sensors that go in first are kitchen foil (decided 28 December 2026) |
+| **A squeeze sensor, from Velostat:** a square of the pressure-sensitive sheet between the mat's two pieces of foil. Press harder and the number climbs: a strength meter on the screen, an alarm that knows a cat from a burglar, a robot's bumper | [6](week_6.md) | £4.90 for one sheet, enough for every kit: [The Pi Hut's Velostat sheet](https://thepihut.com/products/pressure-sensitive-conductive-sheet-velostat-linqstat) (Adafruit 1361, 28 cm × 28 cm), **sold out on 28 December 2026** (Kuro asked to be told when it's back) | Back on the list at this price (28 December 2026), not bought or tested. One sheet cuts into about 25 squares of 5 cm. Needs a 10 kΩ resistor beside it (the club's resistor box has them) and `read_analog`, like the knob: new to the micro:bit, so it fits the breadboard rule. Nothing sharp, no glass. To try first: does a small square give a steady number? |
 | **Paper cipher wheels:** a Caesar wheel each, two card discs on a split pin, to take home | [6](week_6.md) | £2 for 100 split pins, plus printing | Nothing electronic: goes home with the student |
 | **Invisible ink pens** with a UV light in the cap: secret messages | [6](week_6.md) | £6 for a pack of 12 to 14 | Check the light is a safe, low-power one before buying |
 | **A four-digit number display** (TM1637 module): a countdown for the alarm | [6](week_6.md) | £1.50 each | The weakest of these: the screen can already do it, and it needs a small driver written |
@@ -30,11 +31,11 @@ Things the course could add if there's a little extra budget, or none at all (co
 | Idea | Week | About | Notes |
 |---|---|---|---|
 | **More gadgets with infrared remotes**, on a shared gadget table: a wall-climbing car, a night light, a sunset lamp, a 3D illusion lamp, a disco ball light, fairy lights | [5](week_5.md) | £57 for 5 | Costed already, as the [BOM's best option](BOM.md#9-more-gadgets-to-hack-the-best-option-only). Real things, not bare remotes, so students see their builds changing them. Infrared, not radio or an app; a disco light must work without strobing; the car may not speak NEC |
-| **A multimeter or two:** measure a battery, read a resistor, find the broken wire | Any | £8 to £10 each | A club tool, with the resistor box in the [cupboard](../../CUPBOARD.md) |
+| **A multimeter or two:** measure a battery, read a resistor, find the broken wire | Any | Free for the first: Kuro's giving the club his old one (28 December 2026). £8 to £10 for another | A club tool, with the resistor box in the [cupboard](../../CUPBOARD.md) |
 | **A USB logic analyser** on the teacher's laptop, shown on the TV: a remote's flashes drawn as a picture, live | [5](week_5.md) | £8 to £10 | Needs free software installed, so the teacher's own laptop, not the school's |
 
 ## More with the robots
-Nearly all free: the robots, paper, tape and felt tips are already on the BOM.
+Nearly all free: the robots, paper and tape are already on the BOM, and the classrooms have felt tips.
 
 | Idea | Week | What it needs |
 |---|---|---|
@@ -61,10 +62,11 @@ All free: code only, on the screen every kit has from Week 2.
 
 | Idea | Where it could go | Why it fits |
 |---|---|---|
-| **Homemade foil sensors:** a foil door contact or a foil-and-card pressure pad, a crocodile clip on each piece of foil | Week 2, beside the fruit piano and the door alarm | The same clips and the same blocks as the door sensor: a pin that's joined to GND or not |
-| **A pressure mat** (foil, with a card frame keeping the two pieces apart) | Week 2, with the door alarm | Clips on, and works like the door sensor: stepped on or not. Free |
+| **Homemade foil sensors:** a foil door contact or a foil-and-card pressure pad, a crocodile clip on each piece of foil | **In, 29 December 2026:** a Today step in Week 2's remote alarm, the pressure pad, [make your own from foil](../1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w2_door_alarm.md#step-3-make-your-own-from-foil) | The same clips and the same blocks as the door sensor: a pin that's joined to GND or not |
+| **A pressure mat** (foil, with a card frame keeping the two pieces apart) | Week 2, with the door alarm | Clips on, and works like the door sensor: stepped on or not. Free. Already there as a More: Week 2's [More with clips](../1%20-%20Microbits%20-%20Blocks%20to%20Python/tutorials/w2_more_with_clips.md) has a card-and-foil pressure pad (found 28 December 2026), and since 29 December 2026 it can set off Week 2's remote alarm |
+| **A squeeze sensor, from Velostat**, if the club has some | Week 2's More with clips | The pad with a square of Velostat between its foils, on **analog read pin**. Borrowed from this course's kit, not bought for that one. To try: the 10 kΩ resistor it needs, held between two clips |
 | **Paper cipher wheels** | Week 6, with the radio messages, or as a take-home | No kit at all |
-| **A multimeter** | Any week, at an assistant's table | A club tool, not part of a kit |
+| **A multimeter** | Any week, at an assistant's table | A club tool, not part of a kit. Kuro's giving the club his old one (28 December 2026) |
 | **The robot drawing with a pen** | Week 6's robot demos, on Kuro's robot | A demo only: Blocks to Python's students don't code the robots |
 
 **Not for Blocks to Python:** anything that needs a breadboard. The dial for the safe, the number display, the screens and the infrared parts have thin legs or pins set close together, which crocodile clips short out. They stay in Python Hackers, with the robots the students code themselves.
@@ -78,4 +80,4 @@ All free: code only, on the screen every kit has from Week 2.
 - **Anything mains powered, made of glass, or with loose small magnets.**
 
 ## First picks
-If there's about £25 to spend: the 7 dials for the safe, split pins and the invisible ink pens (about £15 in all), and one multimeter (about £10). And the free ones with the most to see: the tripwire, the robot drawing with a pen, and the remote's code on the screen.
+If there's about £15 to spend: the 7 dials for the safe, split pins and the invisible ink pens (about £15 in all). A multimeter was on this list at about £10: Kuro's giving the club his old one. And the free ones with the most to see: the tripwire, the robot drawing with a pen, and the remote's code on the screen.

@@ -1,43 +1,52 @@
 # Week 2 · micro:bits: Blocks to Python
-## A fruit piano
-Fruit conducts electricity (lets it flow through), so it can be a button! Make a piano that plays a note when you tap a piece of fruit. You need a micro:bit, a banana, two oranges (easy peelers) and three crocodile leads. Start a **New Project** in MakeCode: https://makecode.microbit.org/
+## A touch sensor: clips and fingers
+Treasure that knows when it's touched: your first sensor for the alarm, a switch with no moving parts. Join **pin 1** to **GND** and the micro:bit knows, whether it's two crocodile clips touching or your own fingers. (At home, it can be a banana.) MakeCode: https://makecode.microbit.org/
 
-![The fruit piano: crocodile clips from the micro:bit's pin 1 to a banana, pin 2 to an orange, and GND to an orange you hold in one hand](../diagrams/fruit_piano.png)
+![A touch sensor, three ways. One: the metal of the pin 1 clip touching the metal of the GND clip. Two: a finger on each clip, so the current goes through you. Three, to try at home: the pin 1 clip on a banana, which you tap while holding the GND clip.](../ideas/touch_sensor.png)
 
-### Clip it on
-**Clipping onto fruit:** clip one end of the lead onto one of the micro:bit's big pins: the gold strips along its bottom edge, labelled **0**, **1**, **2**, **3V** and **GND**. At the other end, squeeze the clip open and let it bite the fruit's **skin**: a fold of orange peel you've pinched up, or the banana's peel near its stalk. The teeth only need to dig into the skin. Don't push anything into the fruit. If a clip keeps slipping off, try a different spot.
+**You need:** one micro:bit and 2 crocodile leads.
 
-1. Clip a crocodile lead from **GND** to an **orange**, and hold the orange in one hand.
-2. Clip a lead from **pin 1** to the **banana**, and one from **pin 2** to the other orange.
+### Step 1: clip to clip
+1. Clip one lead onto **pin 1** and the other onto **GND**: the big gold strips along the micro:bit's bottom edge, labelled **0**, **1**, **2**, **3V** and **GND**. Clip onto the gold, not the gaps between. Leave the other two ends loose.
+2. Start a **[New Project](https://makecode.microbit.org/)**. From **Input**, drag in **on pin P0 pressed** and change it to **P1**. Put **play tone Middle C** (in **Music**) inside it.
+3. Try it in the simulator: click the simulator's **P1** pin. A note?
+4. [Download it](../../connecting.md), then touch the metal of the two loose clips together. A note: your first sensor!
 
-### Code it
-**on pin P1 pressed** and **on logo pressed** are in **Input**, and **play tone** is in **Music**.
-- **on pin P1 pressed** → **play tone Middle C**
-- **on pin P2 pressed** → **play tone Middle E**
-- And for a third note: **on logo pressed** → **play tone Middle G**
+#### Nothing plays?
+Did you download your latest code? Is one lead on **pin 1** and the other on **GND**, on the gold? Then try a different lead: one might be broken.
 
-Try it in the simulator first: click the simulator's **P1** and **P2** pins, and its logo, to hear each note. A pin lights up orange while it's touched.
+### Step 2: you're the wire
+1. **Predict first:** hold the metal of the GND clip in one hand, and touch the metal of the pin 1 clip with the other. Will it play?
+2. Try it. Then let go of the GND clip and touch pin 1 again. What's different?
 
-![The fruit piano in the simulator: pin 1 lights up orange while it's clicked, then pin 2, then the logo.](../images/week_2/fruit_piano_sim.gif)
+**Why does it work? You're part of the circuit!** A tiny electric current goes from pin 1 into your finger, up your arm, across your body, down your other arm, into the GND clip and back to the micro:bit. It's far too small to feel. Let go of GND and the circuit is broken, so nothing plays.
 
-Then [download it](../../connecting.md), hold the GND orange and tap the banana or the other orange. Music!
+### Step 3: who's touching my things?
+1. Make it an alarm: in **on pin P1 pressed**, add **show icon** (the angry face, in **Basic**) above the note.
+2. [Download it](../../connecting.md). Clip the pin 1 lead onto something metal: a spoon, a key, a pencil tin. Your partner holds the GND clip and tries to "steal" it.
+3. **Talk about it:** this alarm only works if the burglar is holding the GND clip. Not much use! The next two sensors fix that.
 
-**Nothing plays?** Are you holding the GND orange? Did you download your latest code? Then find the broken bit, one step at a time, starting with no fruit at all:
-1. **Clip to clip:** touch the metal of the GND clip onto the metal of the pin 1 clip. A note should play. Nothing? Check that lead is on **GND** and the other is on **pin 1** (the gold strips, not the gaps between them), then try a different lead: one might be broken.
-2. **Orange on GND:** clip the GND lead back onto the orange and hold the orange in one hand. With your other hand, touch the metal of the pin 1 clip. A note? The orange works. Nothing? Move the GND clip to a different bit of peel, so its teeth bite in.
-3. **Banana on pin 1:** clip the pin 1 lead back onto the banana, keep holding the orange, and tap the banana. Nothing? Move that clip to a different bit of peel.
-4. Do the same for pin 2 and the other orange.
-
-Whichever step stops working is the broken bit.
-
-### Why does it work? You're part of the circuit!
-A tiny electric current goes from the pin into the banana, through your finger, up your arm, across your body, down your other arm, into the GND orange and back to the micro:bit. It's far too small to feel. Let go of the GND orange and the circuit is broken, so nothing plays. (The gold logo is different: it feels your finger without needing GND.)
+**That's the touch sensor.** Go back to the tab with [Week 2's page](../week_2.md) for the next one: a real door sensor.
 
 ### Change it
-- **Fruit or fingers?** Take the fruit out: hold the metal of the GND clip in one hand, and touch the metal of the pin 1 clip with the other. Does it still play? Which works better, fruit or fingers? Why might that be?
+- **A human chain:** your partner holds the GND clip, you touch the pin 1 clip, and you hold hands. Does it still play? More like this (what else conducts, a pressure pad, a speaker): [More with clips](w2_more_with_clips.md).
 - Play a short tune instead of one note.
-- Make each fruit show a picture too.
-- More things to try with the clips (a human chain, what else conducts, a speaker): [More with clips](w2_more_with_clips.md).
+
+### Try at home: fruit
+Fruit conducts electricity too (lets it flow through), so a banana can be the button. You need a micro:bit, crocodile leads, a banana and two easy peelers (little oranges). Don't eat the fruit afterwards.
+
+1. **A banana button:** squeeze the pin 1 clip open and let it bite the banana's **skin**, near its stalk. The teeth only need to dig into the peel: don't push anything into the fruit. Hold the GND clip in one hand and tap the banana with the other. A note!
+2. **A fruit piano:** move the **GND** clip onto an **orange** (pinch up a fold of peel for it to bite), and hold the orange in one hand. Clip a third lead from **pin 2** to the other orange. Add two more notes: **on pin P2 pressed** → **play tone Middle E**, and **on logo pressed** → **play tone Middle G** (the gold logo feels your finger without needing GND).
+
+   ![The fruit piano: crocodile clips from the micro:bit's pin 1 to a banana, pin 2 to an orange, and GND to an orange you hold in one hand](../diagrams/fruit_piano.png)
+
+3. No micro:bit at home? Try it in the simulator: click **P1**, **P2** and the logo. A pin lights up orange while it's touched.
+
+   ![The fruit piano in the simulator: pin 1 lights up orange while it's clicked, then pin 2, then the logo.](../images/week_2/fruit_piano_sim.gif)
+
+4. **A fruit thief alarm:** lay a sheet of kitchen foil on the table, clipped to **GND**, and sit the banana on it, clipped to **pin 1**. The banana joins pin 1 to GND while it sits there. Use **on pin P1 released** to sound the alarm when someone lifts it. Does it work? Try a different fruit, or a damp one.
+
+**Nothing plays?** Go back a step at a time: clip to clip first (Step 1), then your fingers (Step 2), then the fruit. Whichever step stops working is the broken bit. For the fruit, move the clip to a different bit of peel, so its teeth bite in.
 
 ---
 

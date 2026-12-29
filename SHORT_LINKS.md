@@ -8,7 +8,7 @@ Each one shows the page as a web page on GitHub Pages, built from its Markdown h
 - **Leaving the page asks "are you sure?"** (the back button, closing the tab). Browsers only ask once the page has been clicked, and write their own message.
 - **Made for the school's small laptop screens:** soft colours rather than bright white (and dark, if the laptop is set to dark mode), compact headings, and pictures as wide as the text. Click a picture (a wiring diagram, say) to open it full size in a new tab.
 - **A QR code in the top corner**, for getting the page onto a phone (families at pickup, or carrying on at home). Click it and it fills the screen, to scan from a laptop; click again to put it back.
-- Pages a handout links to (the course's student page, a guide like the [connecting guide](Microbit/connecting.md)) are built too, so students stay off GitHub. Each page has a "This page on GitHub" link at the bottom.
+- Pages a handout links to (the course's README, a guide like the [connecting guide](Microbit/connecting.md)) are built too, so students stay off GitHub. Each page has a "This page on GitHub" link at the bottom.
 
 Keep editing the Markdown here as usual: the web pages rebuild by themselves a couple of minutes after a push.
 
@@ -42,7 +42,7 @@ Never change or reuse a short name once it's been used in class: someone might h
 | mb-btp | Microbit/1 - Microbits - Blocks to Python/README.md | micro:bits: Blocks to Python | The course summary | A 6-week course: two weeks of MakeCode Blocks, then four of Python. For assistants. |
 | mb-btp-bom | Microbit/1 - Microbits - Blocks to Python/BOM.md | micro:bits: Blocks to Python | Shopping list | What to buy to run the course, and what it costs. |
 | mb-btp-1 | Microbit/1 - Microbits - Blocks to Python/week_1.md | micro:bits: Blocks to Python | Week 1: Hello micro:bit | A tiny real computer: lights, buttons, a dice, sensors that hear and feel, and messages to a friend by radio. Then invent your own machine. |
-| mb-btp-2 | Microbit/1 - Microbits - Blocks to Python/week_2.md | micro:bits: Blocks to Python | Week 2: Radio and Clips | In pairs: send messages by radio, clip on a fruit piano, a strip of colour-changing lights and a door sensor, then join them together: a door alarm! |
+| mb-btp-2 | Microbit/1 - Microbits - Blocks to Python/week_2.md | micro:bits: Blocks to Python | Week 2: Alarming! | Someone keeps getting into your things! In pairs, build a remote alarm: a treasure box that knows when it's opened, and a pressure pad you make from card and kitchen foil, set off a siren and flashing lights across the room by radio. |
 | mb-btp-3 | Microbit/1 - Microbits - Blocks to Python/week_3.md | micro:bits: Blocks to Python | Week 3: Blocks Are Python Too | Every block has a Python version, and MakeCode can show it. Flip a dice to Python, read it, type your first program and fix its bugs, variables with a hungry pet, and make your own blocks (functions). |
 | mb-btp-4 | Microbit/1 - Microbits - Blocks to Python/week_4.md | micro:bits: Blocks to Python | Week 4: Why Type? Blocks vs Python | In pairs: do the same jobs in Blocks and in Python, side by side, find out why programmers type, then build a memory game. |
 | mb-btp-5 | Microbit/1 - Microbits - Blocks to Python/week_5.md | micro:bits: Blocks to Python | Week 5: Real Python | Real Python can do things blocks can't: make your micro:bit talk, give your magic 8-ball a voice, light up the strip with your own function, and build a talking adventure. |

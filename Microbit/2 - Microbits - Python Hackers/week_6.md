@@ -4,7 +4,7 @@ Week 6 of 6. The micro:bit Python editor (where we write the code): https://pyth
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-6](https://mtg101.github.io/CCC/mb-hack-6)** ([TV version](https://mtg101.github.io/CCC/mb-hack-6/tv))
 
-How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
+How every class works, and Python and breadboard tips: [the course page](README.md#for-students-how-every-class-works).
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the code turns the alarm on, but taking the magnet away doesn't set it off", not just "it's broken".
 
@@ -103,8 +103,10 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 ### For families
 - **What we did:** Your child built a safe and a burglar alarm, fooled its sensors, sent secret codes, and learned to spot a phishing message. Please choose a **family password** together, and read [Staying safe](staying_safe.md): more scams to watch for, and where to get help.
 - **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
-- **Buying:** Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). The alarm's sensors: [section 5](BOM.md#5-sensors) of our shopping list.
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+  - **The alarm's sensors:** [section 5](BOM.md#5-sensors) of our shopping list.
 
 ---
 
-[← Week 5](week_5.md) · [All weeks](students.md)
+[← Week 5](week_5.md) · [All weeks](README.md#the-six-weeks)

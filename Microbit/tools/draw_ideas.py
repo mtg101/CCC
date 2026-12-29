@@ -8,10 +8,13 @@ Each picture goes in its course's ideas/ folder. Change a picture here and rerun
 The wiring diagrams are drawn by draw_wiring.py, in the same style.
 
     micro:bits: Blocks to Python, ideas/:
-        radio_groups     Week 2: micro:bits only hear their own radio group
+        radio_groups     Week 2: micro:bits only hear their own radio group (and radio_groups.gif: "hi" scrolling across)
         what_conducts    Week 2: testing what conducts with two crocodile clips
         pressure_pad     Week 2: a pressure pad: two foils that touch when you press
         door_alarm       Week 2: a door sensor on a box: open it, and the partner's siren goes off
+        touch_sensor     Week 2: three ways to join pin 1 to GND: clip to clip, your fingers, and fruit (at home)
+        foil_sensor      Week 2: a door sensor made of two tabs of foil, shut and open
+        remote_alarm     Week 2: the sensor micro:bit sends ALARM, the alarm micro:bit flashes its strip and plays a siren
         headphone_plug   Week 2: where the crocodile clips go on a speaker's or headphones' plug
         blocks_to_python Week 3: one block, two jobs: on shake's when and what to do, in the dice's blocks and its Python
         python_keys      Week 3: the keys for typing Python: indents, and the symbols that need Shift
@@ -265,18 +268,44 @@ HEART = [".#.#.", "#####", "#####", ".###.", "..#.."]
 OPEN_FACE = ["....#", "...#.", "#.#..", ".#...", "....."]
 
 
-def radio_groups():
+# The micro:bit's letters, as columns would scroll them: each a list of 5 rows.
+LETTERS = {"h": ["#...", "#...", "###.", "#..#", "#..#"], "i": ["#", ".", "#", "#", "#"],
+           "y": ["#..#", "#..#", ".###", "...#", "###."], "o": ["....", ".##.", "#..#", "#..#", ".##."]}
+
+
+def scrolled(word, step):
+    """The micro:bit's 5 by 5 lights with a word scrolling across, step columns in (0: nothing showing yet)."""
+    rows = ["....." for _ in range(5)]
+    for n, ch in enumerate(word):
+        rows = [row + ("." if n else "") + LETTERS[ch][r] for r, row in enumerate(rows)]
+    rows = [row + "....." for row in rows]
+    return [row[step:step + 5] for row in rows]
+
+
+RADIO_STEPS = 5 + len(LETTERS["y"][0]) + 1 + len(LETTERS["o"][0]) + 1      # steps to scroll "yo", the longer word, right across and off
+
+
+def radio_groups(frame=None):
+    """frame: None for the still picture (the first letters showing), or the animation's frame: 0 nothing sent yet,
+    1 the button pressed and the message on its way, 2 onwards the words scrolling across."""
     p = Pic("Radio groups: you only hear your own group", 470)
     p.add('<rect x="40" y="80" width="440" height="270" rx="16" fill="#e7f5ff" stroke="#74c0fc" stroke-width="2"/>')
     p.add('<rect x="520" y="80" width="440" height="270" rx="16" fill="#fff4e6" stroke="#ffa94d" stroke-width="2"/>')
-    p.text(260, 112, "Group 1", "big")
-    p.text(740, 112, "Group 2", "big")
-    p.microbit(150, 150, "you", face=HEART)
-    p.microbit(370, 150, "your partner", face=HEART)
-    p.microbit(630, 150, "another pair")
-    p.microbit(850, 150, "another pair")
-    p.arrow(215, 190, 305, 190, BLUE, wave=True)
-    p.arrow(695, 190, 785, 190, ORANGE, wave=True)
+    p.text(260, 112, "Your pair: your group number", "big")
+    p.text(740, 112, "Another pair: a different number", "big")
+    step = 5 if frame is None else max(frame - 1, 0)
+    sent = frame is None or frame >= 1
+    p.microbit(150, 150, "you", "press A: it sends \"hi\"")
+    p.microbit(370, 150, "your partner", "\"hi\" scrolls across", face=scrolled("hi", step))
+    p.microbit(630, 150, "another pair", "they send \"yo\"")
+    p.microbit(850, 150, "another pair", "only they see it", face=scrolled("yo", step))
+    if sent:
+        p.add(f'<circle cx="108" cy="186" r="10" fill="none" stroke="{BLUE}" stroke-width="3"/>')      # button A, pressed
+        p.add(f'<circle cx="588" cy="186" r="10" fill="none" stroke="{ORANGE}" stroke-width="3"/>')
+        p.arrow(215, 190, 305, 190, BLUE, wave=True)
+        p.text(260, 166, '"hi"', "name", fill=BLUE)
+        p.arrow(695, 190, 785, 190, ORANGE, wave=True)
+        p.text(740, 166, '"yo"', "name", fill=ORANGE)
     p.notes(400, ["Radio goes everywhere in the room, but a micro:bit only listens to messages in its own group.",
                   "So every pair needs its own group number, or you'll fill other people's screens."])
     return p
@@ -501,6 +530,103 @@ def door_alarm():
     p.text(820, 160, "\u266a \u266b \u266a", "big", text_anchor="start")
     p.notes(380, ["Lid shut: the magnet's next to the sensor, so its switch joins pin 2 to GND (on pin P2 pressed).",
                   "Lid open: the magnet moves away, the switch opens (on pin P2 released), and the alarm goes off."])
+    return p
+
+
+def clip(p, x, y, colour, flip=False):
+    """A crocodile clip's metal jaws, their tip at (x, y), pointing right (or left, flipped)."""
+    d = -1 if flip else 1
+    p.add(f'<path d="M{x},{y} L{x - 34 * d},{y - 9} L{x - 34 * d},{y + 9} Z" fill="#adb5bd" stroke="#495057" stroke-width="1.5"/>')
+    p.add(f'<rect x="{min(x - 34 * d, x - 62 * d)}" y="{y - 8}" width="28" height="16" rx="5" fill="{colour}"/>')
+
+
+def touch_sensor():
+    p = Pic("A touch sensor: three ways to join pin 1 to GND", 470)
+    def panel(x, title, sub):
+        p.microbit(x, 90)
+        p.text(x - 76, 204, "pin 1", "sub", fill=RED)
+        p.text(x + 84, 204, "GND", "sub")
+        p.text(x, 372, title, "name")
+        p.text(x, 394, sub)
+    def leads(x, x1, y1, x2, y2):
+        p.add(f'<path d="M{x - 28},176 C{x - 28},230 {x1 - 60},{y1} {x1 - 60},{y1}" fill="none" stroke="{RED}" stroke-width="5"/>')
+        p.add(f'<path d="M{x + 40},176 C{x + 40},230 {x2 + 60},{y2} {x2 + 60},{y2}" fill="none" stroke="#222" stroke-width="5"/>')
+        clip(p, x1, y1, RED)
+        clip(p, x2, y2, "#222", flip=True)
+    # 1: the two clips' metal touching
+    panel(170, "1. Clip to clip", "touch the metal together")
+    leads(170, 168, 290, 172, 290)
+    # 2: a finger on each clip: the current goes through you
+    panel(500, "2. Through you", "a finger on each clip")
+    leads(500, 462, 290, 538, 290)
+    p.add('<path d="M462,290 Q500,330 538,290" fill="none" stroke="#f1c27d" stroke-width="16" stroke-linecap="round"/>')
+    p.text(500, 336, "you!", "sub")
+    # 3: fruit on pin 1, and you holding GND
+    panel(830, "At home: through fruit", "hold the GND clip, tap the banana")
+    leads(830, 770, 290, 900, 290)
+    p.add('<path d="M764,276 Q812,338 872,290 Q822,312 782,270 Z" fill="#ffd43b" stroke="#b08900" stroke-width="2"/>')
+    p.notes(430, ["Each one joins pin 1 to GND, so on pin P1 pressed runs. A tiny current, far too small to feel."])
+    return p
+
+
+def foil_sensor():
+    p = Pic("A pressure pad made of foil: pressed, the foils touch", 500)
+    card, foil = "#c8a26b", "#ced4da"
+    def pad(x, pressed):
+        # from the side: card folded in half, the fold on the left, foil inside each half
+        p.add(f'<rect x="{x}" y="290" width="210" height="12" rx="3" fill="{card}" stroke="#7a5c2e" stroke-width="2"/>')
+        p.add(f'<rect x="{x + 40}" y="284" width="170" height="6" fill="{foil}" stroke="#868e96" stroke-width="1.5"/>')
+        top = (f'<rect x="{x}" y="266" width="210" height="12" rx="3" fill="{card}" stroke="#7a5c2e" stroke-width="2"/>'
+               f'<rect x="{x + 40}" y="278" width="170" height="6" fill="{foil}" stroke="#868e96" stroke-width="1.5"/>')
+        p.add(top if pressed else f'<g transform="rotate(-20 {x} 290)">{top}</g>')
+        # the leads: pin 2 to the top foil, GND to the bottom one
+        lx, ly = (x + 210, 281) if pressed else (x + 201, 210)
+        p.add(f'<path d="M{lx},{ly} C{lx + 60},{ly} {lx + 40},326 {x + 300},326 S{x + 356},326 {x + 356},246" fill="none" stroke="{RED}" stroke-width="4"/>')
+        p.add(f'<path d="M{x + 210},287 C{x + 250},370 {x + 390},380 {x + 390},246" fill="none" stroke="#222" stroke-width="4"/>')
+        if pressed:
+            p.arrow(x + 120, 190, x + 120, 258)
+            p.text(x + 140, 214, "press", "name", text_anchor="start")
+    pad(40, False)
+    p.microbit(390, 160, face=CROSS)
+    p.text(200, 388, "Not pressed: the fold holds the foils apart", "name")
+    p.text(200, 410, "pin 2 (red) and GND (black) aren't joined: a cross")
+    pad(540, True)
+    p.microbit(890, 160, face=TICK)
+    p.text(700, 388, "Pressed: the two foils touch", "name")
+    p.text(700, 410, "on pin P2 pressed: a tick")
+    p.notes(452, ["Card folded in half, foil taped inside each half, and a crocodile clip on each foil.",
+                  "The door sensor goes off when its circuit breaks. Your pad goes off when its circuit joins."])
+    return p
+
+
+def remote_alarm():
+    p = Pic("A remote alarm: one micro:bit senses, the other sounds the alarm", 470)
+    # The sensors, on the left: any one of them sets it off.
+    p.add('<rect x="40" y="96" width="250" height="214" rx="12" fill="#f8f9fa" stroke="#ced4da" stroke-width="2"/>')
+    p.text(165, 122, "a sensor on crocodile clips", "name")
+    for i, (t, s) in enumerate((("a door sensor", "goes off when it opens"), ("a foil pressure pad", "goes off when it's pressed"),
+                                 ("a touch", "two clips, or your fingers"))):
+        y = 160 + i * 52
+        p.add(f'<circle cx="68" cy="{y - 5}" r="7" fill="{ORANGE}"/>')
+        p.text(86, y, t, "name", text_anchor="start")
+        p.text(86, y + 19, s, "sub", text_anchor="start")
+    p.add(f'<path d="M290,190 C330,190 340,200 372,200" fill="none" stroke="{RED}" stroke-width="4"/>')
+    p.add('<path d="M290,214 C330,214 340,216 372,216" fill="none" stroke="#222" stroke-width="4"/>')
+    p.microbit(430, 150, "the sensor micro:bit", "guards your things", face=CROSS)
+    p.arrow(495, 190, 655, 190, BLUE, wave=True)
+    p.text(575, 160, '"ALARM"', "name", fill=BLUE)
+    p.text(575, 222, "by radio", "sub")
+    p.microbit(720, 150, "the alarm micro:bit", "with your partner", face=SKULL)
+    p.text(800, 172, "\u266a \u266b \u266a", "big", text_anchor="start")
+    # its light strip, flashing red
+    p.add('<path d="M775,228 C850,228 890,262 890,318" fill="none" stroke="#333" stroke-width="3"/>')
+    p.add('<rect x="590" y="318" width="330" height="26" rx="6" fill="#f1f3f5" stroke="#adb5bd" stroke-width="2"/>')
+    for i in range(12):
+        cx = 606 + i * 27
+        p.add(f'<circle cx="{cx}" cy="331" r="11" fill="#ff3b3b" opacity="0.35"/><circle cx="{cx}" cy="331" r="6" fill="#ff3b3b"/>')
+    p.text(950, 336, "red!", "name", fill=RED, text_anchor="start")
+    p.notes(400, ["The sensor micro:bit sends a radio message when its sensor goes off.",
+                  "The alarm micro:bit, across the room, shows a skull, plays a siren and flashes its light strip."])
     return p
 
 
@@ -1049,6 +1175,9 @@ PICTURES = {
     "radio_groups": (BLOCKS, radio_groups),
     "pressure_pad": (BLOCKS, pressure_pad),
     "door_alarm": (BLOCKS, door_alarm),
+    "touch_sensor": (BLOCKS, touch_sensor),
+    "foil_sensor": (BLOCKS, foil_sensor),
+    "remote_alarm": (BLOCKS, remote_alarm),
     "what_conducts": (BLOCKS, what_conducts),
     "headphone_plug": (BLOCKS, headphone_plug),
     "blocks_to_python": (BLOCKS, blocks_to_python),
@@ -1119,6 +1248,31 @@ def make_png(svg_path, png_path, height, width=WIDTH):
     print(f"wrote {png_path}")
 
 
+# Pictures that also get an animated GIF beside the PNG: each frame is (the draw function's frame, tenths of a second).
+ANIMATED = {"radio_groups": [(0, 12), (1, 6)] + [(2 + i, 2) for i in range(RADIO_STEPS)]}
+
+
+def make_gif(draw, frames, gif_path):
+    """Draw each frame, turn it into a PNG, and join them into a GIF that loops (needs ffmpeg)."""
+    if not shutil.which("ffmpeg"):
+        print("no ffmpeg found, so no GIF")
+        return
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        tmp, n = Path(tmp), 0
+        for frame, tenths in frames:
+            pic = draw(frame)
+            svg = tmp / f"frame_{frame}.svg"
+            svg.write_text(pic.svg(), encoding="utf-8", newline="\n")
+            make_png(svg, tmp / f"frame_{frame}.png", pic.height, pic.width)
+            for _ in range(tenths):                      # ten pictures a second: repeat each for as long as it shows
+                shutil.copyfile(tmp / f"frame_{frame}.png", tmp / f"f{n:04d}.png")
+                n += 1
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "10", "-i", str(tmp / "f%04d.png"), "-vf",
+                        f"scale={WIDTH}:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse", str(gif_path)],
+                       check=True)
+    print(f"wrote {gif_path}")
+
+
 def main():
     only = set(sys.argv[1:])
     for name, (course, draw) in PICTURES.items():
@@ -1131,6 +1285,8 @@ def main():
         svg_path.write_text(pic.svg(), encoding="utf-8", newline="\n")
         print(f"wrote {svg_path}")
         make_png(svg_path, out_dir / f"{name}.png", pic.height, pic.width)
+        if name in ANIMATED:
+            make_gif(draw, ANIMATED[name], out_dir / f"{name}.gif")
 
 
 if __name__ == "__main__":

@@ -4,13 +4,13 @@ Week 1 of 6. The micro:bit Python editor (where we write the code): https://pyth
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-1](https://mtg101.github.io/CCC/mb-hack-1)** ([TV version](https://mtg101.github.io/CCC/mb-hack-1/tv))
 
-How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
+How every class works, and Python and breadboard tips: [the course page](README.md#for-students-how-every-class-works).
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the red light comes on, but the green one never does", not just "it's broken".
 
 You work in pairs: one of you builds the circuit, the other types the Python, then you swap for the next step.
 
-In Blocks to Python you clipped a fruit piano and a light strip onto the micro:bit's **pins**. Now you build your own circuits for them, on a **breadboard**: for **prototyping**, trying an idea out quickly. Nothing is glued or soldered, so you can pull it apart and try again. Your code switches a pin **on** (1) or **off** (0), and whatever is wired to it switches with it. Lights, buzzers, motors, robots: they all work like this.
+In Blocks to Python you clipped sensors and a light strip onto the micro:bit's **pins**. Now you build your own circuits for them, on a **breadboard**: for **prototyping**, trying an idea out quickly. Nothing is glued or soldered, so you can pull it apart and try again. Your code switches a pin **on** (1) or **off** (0), and whatever is wired to it switches with it. Lights, buzzers, motors, robots: they all work like this.
 
 **Coming up, at the end:** this week's big project, a pedestrian crossing: traffic lights that stop for you when you press a button. First, a warm up, to get you there.
 
@@ -85,8 +85,10 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 ### For families
 - **What we did:** Your child built real circuits on a breadboard, the way engineers try out an idea: lights, buttons and a knob, each switched or read by a pin of the micro:bit, in Python.
 - **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
-- **Buying:** Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). The breadboard and parts: [the board and wires](BOM.md#1-the-board-and-wires), [lights](BOM.md#2-lights-and-resistors) and [buttons and a knob](BOM.md#3-buttons-and-a-knob) on our shopping list.
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+  - **The breadboard and parts:** [the board and wires](BOM.md#1-the-board-and-wires), [lights](BOM.md#2-lights-and-resistors) and [buttons and a knob](BOM.md#3-buttons-and-a-knob) on our shopping list.
 
 ---
 
-[All weeks](students.md) · [Week 2 →](week_2.md)
+[All weeks](README.md#the-six-weeks) · [Week 2 →](week_2.md)

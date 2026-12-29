@@ -58,4 +58,11 @@ Bought in the same Amazon order, but not part of the test kit or any course's ki
 |---|---|---|---|
 | [AUKENIEN resistor selection, 1,250: 25 values, 50 of each](https://www.amazon.co.uk/dp/B0967TG6XR) | Testing and repairs: trying another value on a dim light, or a pull-up for a new part | 1 box | £12.99 |
 
-## In all, 28 December 2026: £70.99
+## Black tape for the robots' roads, 28 December 2026: £6.99
+A separate Amazon order. Kuro needed some himself, so it's his: he'll try it under his own robot, and what's left goes to the club as a gift, like the test kit.
+
+| What | For | How many | Cost |
+|---|---|---|---|
+| [Black PVC electrical tape, 20 mm, 6 rolls of 20 m](https://www.amazon.co.uk/dp/B0DZ1YNDNT) | [Week 4: follow the road](week_4.md). To check: do the line sensors read it as black, or is it too shiny? Bought in place of Rapid's pack of 10 | 1 pack (6 rolls) | £6.99 |
+
+## In all, 28 December 2026: £77.98

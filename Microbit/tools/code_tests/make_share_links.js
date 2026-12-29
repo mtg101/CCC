@@ -6,6 +6,9 @@
 //
 //   node make_share_links.js --check    check every program in MakeCode, publish nothing
 //   node make_share_links.js            check, and publish any program that's new or changed since its link was made
+//   node make_share_links.js --pages    only write the two pages again from share_links.json (after changing a
+//                                       program's line or where it's from): opens nothing, publishes nothing, and
+//                                       leaves a program with no link yet off the page
 //
 // A published project can't be taken back: a changed program gets a new link, and the old one still works.
 const fs = require("fs");
@@ -160,7 +163,7 @@ def on_received_number(receivedNumber):
 radio.on_received_number(on_received_number)
 
 ${GROUP}` },
-  { week: 2, name: "Fruit piano", what: "the banana on pin 1, an orange on pin 2, and the logo, each play a note (hold the GND orange).", from: "Today, step 1", code:
+  { week: 2, name: "Fruit piano", what: "to try at home, with fruit: a banana on pin 1, an orange on pin 2, and the logo, each play a note (hold the GND orange). Its first note is Step 1's touch sensor.", from: "Today, step 1", code:
 `def on_pin_pressed_p1():
     music.play_tone(262, music.beat(BeatFraction.WHOLE))
 input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)
@@ -173,10 +176,10 @@ def on_logo_pressed():
     music.play_tone(392, music.beat(BeatFraction.WHOLE))
 input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
 ` },
-  { week: 2, name: "Light strip: red", what: "the whole strip red: the light strip guide's Step 1.", from: "Today, step 2", extension: "neopixel", code:
+  { week: 2, name: "Light strip: red", what: "the whole strip red: the light strip guide's Step 1.", from: "Today, step 4", extension: "neopixel", code:
 `${STRIP}strip.show_color(neopixel.colors(NeoPixelColors.RED))
 ` },
-  { week: 2, name: "Light strip: rainbow chase", what: "a rainbow that moves along the strip: Step 2.", from: "Today, step 2", extension: "neopixel", code:
+  { week: 2, name: "Light strip: rainbow chase", what: "a rainbow that moves along the strip: the light strip guide's Step 2.", from: "More", extension: "neopixel", code:
 `${STRIP}strip.show_rainbow(1, 360)
 
 def on_forever():
@@ -280,7 +283,28 @@ strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_brightness(bright)
 start_pattern()
 ` },
-  { week: 2, name: "A door alarm", what: "the door sensor on pin 2 and GND: a tick when the magnet's close, a cross when it opens, and OPEN by radio sets off a skull and a siren on your partner's micro:bit. Put it on both.", from: "Today, step 4", code:
+  { week: 2, name: "A remote alarm", what: "the door sensor on pin 2 and GND: a tick when it's shut, a cross when it opens, and ALARM by radio sets off a skull, a siren and red flashes on the micro:bit with the light strip. Put it on both.", from: "Today, step 5", extension: "neopixel", code:
+`def on_pin_pressed_p2():
+    basic.show_icon(IconNames.YES)
+input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
+
+def on_pin_released_p2():
+    basic.show_icon(IconNames.NO)
+    radio.send_string("ALARM")
+input.on_pin_released(TouchPin.P2, on_pin_released_p2)
+
+def on_received_string(receivedString):
+    basic.show_icon(IconNames.SKULL)
+    for index in range(4):
+        strip.show_color(neopixel.colors(NeoPixelColors.RED))
+        music.play_tone(880, music.beat(BeatFraction.HALF))
+        strip.clear()
+        strip.show()
+        music.play_tone(440, music.beat(BeatFraction.HALF))
+radio.on_received_string(on_received_string)
+
+${GROUP}${STRIP}` },
+  { week: 2, name: "A door alarm", what: "the remote alarm without the light strip: the door sensor on pin 2 and GND, and OPEN by radio sets off a skull and a siren on your partner's micro:bit. Put it on both.", from: "Today, step 5", code:
 `def on_pin_pressed_p2():
     basic.show_icon(IconNames.YES)
 input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
@@ -310,7 +334,7 @@ def on_received_string(receivedString):
 radio.on_received_string(on_received_string)
 
 ${GROUP}` },
-  { week: 2, name: "Remote control", what: "A sends 1 and B sends 2, and the micro:bit with the strip turns it red or green. Put it on both.", from: "Today, step 4", extension: "neopixel", code:
+  { week: 2, name: "Remote control", what: "A sends 1 and B sends 2, and the micro:bit with the strip turns it red or green. Put it on both.", from: "More", extension: "neopixel", code:
 `def on_button_pressed_a():
     radio.send_number(1)
 input.on_button_pressed(Button.A, on_button_pressed_a)
@@ -327,7 +351,7 @@ def on_received_number(receivedNumber):
 radio.on_received_number(on_received_number)
 
 ${GROUP}${STRIP}` },
-  { week: 2, name: "Lights that hear a message", what: "A sends a message, and the strip flashes when one arrives. Put it on both.", from: "Today, step 4", extension: "neopixel", code:
+  { week: 2, name: "Lights that hear a message", what: "A sends a message, and the strip flashes when one arrives. Put it on both.", from: "More", extension: "neopixel", code:
 `def on_button_pressed_a():
     radio.send_string("hi")
 input.on_button_pressed(Button.A, on_button_pressed_a)
@@ -342,7 +366,7 @@ def on_received_string(receivedString):
 radio.on_received_string(on_received_string)
 
 ${GROUP}${STRIP}` },
-  { week: 2, name: "Long-distance piano", what: "tap a fruit, and your partner's micro:bit plays the note (Middle C is 262, E 330, G 392). Put it on both.", from: "Today, step 4", code:
+  { week: 2, name: "Long-distance piano", what: "touch pin 1 or pin 2 (or tap a fruit clipped to it), and your partner's micro:bit plays the note (Middle C is 262, E 330, G 392). Put it on both.", from: "More", code:
 `def on_pin_pressed_p1():
     radio.send_number(262)
 input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)
@@ -404,11 +428,11 @@ async function share(mc, code) {
   return p.locator("input[aria-label='Your shareable project link']").inputValue();
 }
 
-function writePages(links) {
+function writePages(links, linkedOnly = false) {
   for (const week of [1, 2]) {
     // Grouped in the order of the week's page: Start here, then Today's steps in order, then More, then the rest.
     const rank = (f) => f === "Start here" ? 0 : /^Today, step (\d+)/.test(f) ? Number(f.match(/^Today, step (\d+)/)[1]) : f === "More" ? 100 : 50;
-    const items = PROJECTS.map((x, i) => [x, i]).filter(([x]) => x.week === week)
+    const items = PROJECTS.map((x, i) => [x, i]).filter(([x]) => x.week === week && (!linkedOnly || links[x.name]))
       .sort(([a, i], [b, j]) => rank(a.from) - rank(b.from) || i - j).map(([x]) => x);
     const lines = [
       `# Week ${week} · micro:bits: Blocks to Python`,
@@ -435,6 +459,7 @@ function writePages(links) {
 (async () => {
   const checkOnly = process.argv.includes("--check");
   const links = fs.existsSync(LINKS) ? JSON.parse(fs.readFileSync(LINKS, "utf8")) : {};
+  if (process.argv.includes("--pages")) { writePages(links, true); return; }
   const browser = await launch();
   const problems = [];
   try {

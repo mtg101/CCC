@@ -4,7 +4,7 @@ Week 5 of 6. The micro:bit Python editor (where we write the code): https://pyth
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-5](https://mtg101.github.io/CCC/mb-hack-5)** ([TV version](https://mtg101.github.io/CCC/mb-hack-5/tv))
 
-How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
+How every class works, and Python and breadboard tips: [the course page](README.md#for-students-how-every-class-works).
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the screen shows a code when I press ON on the remote, but nothing when I press OFF", not just "it's broken".
 
@@ -94,8 +94,10 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 ### For families
 - **What we did:** Your child learned how remote controls work by reading, recording and replaying one (a replay attack), then hijacked a robot by radio and stopped the hijackers with a rolling code, the way car keys do. Always with permission: only our own kit.
 - **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
-- **Buying:** Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack). The infrared parts: [section 6](BOM.md#6-infrared) of our shopping list.
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+  - **The infrared parts:** [section 6](BOM.md#6-infrared) of our shopping list.
 
 ---
 
-[← Week 4](week_4.md) · [All weeks](students.md) · [Week 6 →](week_6.md)
+[← Week 4](week_4.md) · [All weeks](README.md#the-six-weeks) · [Week 6 →](week_6.md)

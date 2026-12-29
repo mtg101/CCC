@@ -1,5 +1,5 @@
 # micro:bit Cheat Sheet
-Back to the [course page](students.md).
+Back to the [course page](README.md).
 
 The same instructions as blocks and as MakeCode Python (Weeks 3 and 4), then MakeCode Python and MicroPython side by side (Weeks 5 and 6), then [When it goes wrong](#when-it-goes-wrong): the common error messages and what to do. If something here looks different from your editor, trust the editor!
 
@@ -60,7 +60,7 @@ Changing a variable inside a Python `def`? Put `global score` as the first line 
 |---|---|
 | play tone 262 Hz for 300 ms | `music.play_tone(262, 300)` |
 | digital write pin P0 to 1 | `pins.digital_write_pin(DigitalPin.P0, 1)` |
-| on pin P1 pressed (the fruit piano) | `def on_pin_pressed_p1():`<br>`    ...`<br>`input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)` |
+| on pin P1 pressed (the touch sensor) | `def on_pin_pressed_p1():`<br>`    ...`<br>`input.on_pin_pressed(TouchPin.P1, on_pin_pressed_p1)` |
 | on logo pressed | `def on_logo_pressed():`<br>`    ...`<br>`input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)` |
 
 ## Radio

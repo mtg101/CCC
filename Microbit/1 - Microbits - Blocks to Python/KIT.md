@@ -12,7 +12,7 @@ Used in: every week's handout, [Week 1](week_1.md) to [Week 6](week_6.md).
 
 | Item | How many | Notes |
 |---|---|---|
-| BBC micro:bit **V2** | 1 per student + 2 spare | **Ours** (another club: [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack), £18 with its cable and battery pack, Kitronik, 13 December 2026). Week 1's tour, Week 5's speech and the fruit piano's logo note need a V2's speaker, microphone and touch logo. All ours are V2. |
+| BBC micro:bit **V2** | 1 per student + 2 spare | **Ours** (another club: [micro:bit V2 Go pack](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack), £18 with its cable and battery pack, Kitronik, 13 December 2026). Week 1's tour and Week 5's speech need a V2's speaker, microphone and touch logo. All ours are V2. |
 | Micro-USB **data** cable | 1 per micro:bit + spares | **Ours** (one comes with each micro:bit; another club: in the Go pack above). Charge-only cables look identical and won't download. Our 14 are all data cables (the first 11 checked 13 December 2026, the other 3 from Go packs): test any new or borrowed one before it's used. |
 | Battery pack (2 × AAA, JST plug) | 1 per micro:bit | **Ours** (one comes with each micro:bit; another club: in the Go pack above). For shaking, step counting, Hot Potato and radio. |
 | AAA batteries | 2 per pack + a spare set | **Ours** (they came with the micro:bits; any shop's). Rechargeables are fine. Replace them as they run flat: Week 6 runs two micro:bits per pair on batteries, so check them before then. There are no spares in the cupboard yet: who buys them is a question for the Club Manager. Switch packs off at the end of class! |
@@ -30,19 +30,21 @@ Used in: [Week 1](week_1.md), at the start.
 | [Techno:bit](https://github.com/mtg101/Techno-bit) band | 1 set | **Ours** (Kuro's). Several micro:bits playing together. Kuro's own, or run before the class micro:bits are handed out. Without it: a strip running a rainbow and a tracker song (see the guide's [Kuro's own kit](assistant_guide.md#kuros-own-kit-and-what-to-use-without-it)). |
 | Breadboard with OLED screen and light strips | 1 | **Ours** (Kuro's), from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). Without it: leave it out. |
 
-## Week 2: Radio and Clips (per pair, so 6 sets for 12 students, plus a spare set)
-Used in: [Week 2](week_2.md): [the fruit piano](tutorials/w2_fruit_piano.md), the light strip ([the guide](christmas_lights.md)), [the door alarm](tutorials/w2_door_alarm.md), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, speaker and headphones).
+## Week 2: Alarming! (per pair, so 6 sets for 12 students, plus a spare set)
+Used in: [Week 2](week_2.md): [the touch sensor](tutorials/w2_fruit_piano.md), [the door sensors](tutorials/w2_door_alarm.md) (a real one, and a pressure pad made of card and foil), [the remote alarm](tutorials/w2_remote_alarm.md) with the light strip ([the guide](christmas_lights.md)), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, pressure pad, speaker and headphones).
 
 | Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
 | Light strip (NeoPixel-style, SK6812), a whole 50 cm strip of 30 lights, with a 3-pin JST lead plugged onto its input plug, the lead's wires' ends stripped for the crocodile clips to grip | 1 | 7 | **Buy** (strip and lead). Kept whole: one 30-light strip per pair (decided 22 December 2026). Powered by the micro:bit's 3V: brightness 40 or less. Clip on firmly: a loose clip shows only red. |
-| Crocodile clip leads | 8 | 56 | **Buy**. 3 for the strip's JST lead (pin 1 to the green wire in the middle, 3V to red, GND to white), 3 for the fruit piano (GND, pin 1, pin 2), and 2 for the second door sensor (the fruit's micro:bit reuses its pin 2 and GND leads for its own). |
-| Door sensor (MC-38, normally open): a reed switch sealed in a white plastic block, with two wires, and its magnet in a second block | 2 (one each) | 14 | **Buy**. For [the door alarm](tutorials/w2_door_alarm.md): pin 2 and GND, so the strip stays on pin 1. The magnet must be close, lined up side by side. Python Hackers reuses them. |
+| Crocodile clip leads | 8 | 56 | **Buy**. 3 for the strip's JST lead (pin 1 to the green wire in the middle, 3V to red, GND to white), 2 for the sensor micro:bit (pin 1 or pin 2, and GND: the touch sensor, then the door sensors), and 3 for More (a second sensor at once, the pressure pad, the speaker). |
+| Door sensor (MC-38, normally open): a reed switch sealed in a white plastic block, with two wires, and its magnet in a second block | 2 (one each) | 14 | **Buy**. For [the door sensor](tutorials/w2_door_alarm.md) that sets off [the remote alarm](tutorials/w2_remote_alarm.md): pin 2 and GND, so the strip stays on pin 1. The magnet must be close, lined up side by side. Python Hackers reuses them. |
 | Optional: a speaker with an aux lead | | 1 | **Ours** (Kuro's): plug the aux lead into the speaker, and students clip onto its other plug (pin 0 and GND). |
 | Optional: wired headphones | | a few | **Ours** (the club's: see [CUPBOARD.md](../../CUPBOARD.md#headphones-and-microphones)). For students who'd like to try sound on crocodile clips. Wipes, to clean them after. |
 | Soft pencil (2B or darker) and paper | | a few | **Ours**. For "What conducts?": a thick pencil line conducts. Bits of foil, spoons and coins are good to test too. |
-| Card (a cereal box is fine), kitchen foil and sticky tape | | enough for a few pads | **Ours** (stationery and kitchen foil). For the pressure pad in More with clips: two hand-sized pieces of card covered in foil, kept apart by folded card. |
-| Fruit | 1 banana and 2 easy peelers | 7 bananas and 14 easy peelers (one set per pair, plus a spare set) | **Buy**, each time: the day before (see [BOM.md](BOM.md)). Not for eating afterwards. Spoons or bits of foil work too, if the fruit runs out. |
+| Kitchen foil (plain: non-stick foil's coating doesn't conduct) | 2 pieces the size of a hand | a roll | **Ours** (Kuro's, bought 28 December 2026). For [the foil pressure pad](tutorials/w2_door_alarm.md#step-3-make-your-own-from-foil), a Today step: a folded piece inside each half of the card. Also the doormat pad in More. |
+| A small box with a lid (a delivery box is fine) | 1 | 7 | **Ours** (from the recycling: Kuro brings them). What the door sensors guard. A book or a pencil case does too. |
+| Masking tape and scissors; Blu Tack | | a roll and a pair or two between the class; a pack | **Ours** (given by Kuro, 28 December 2026). Tape for the pressure pad's foil; tape or Blu Tack to fix the real door sensor and its magnet. |
+| Card (a cereal box or a delivery box is fine) | 1 piece, about the size of two hands | 7, and more for doormats | **Ours** (from the recycling: Kuro brings it). Folded in half for the foil pressure pad, a Today step. Also the doormat pad in More with clips: two hand-sized pieces covered in foil, kept apart by folded card. |
 
 ## Week 5: Real Python (one strip between two)
 Used in: [Week 5: the light strip in Python](tutorials/w5_light_strip.md), and [four sounds at once](tutorials/w5_techno.md) (the optional headphones and speaker).

@@ -4,7 +4,7 @@ Week 4 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-4](https://mtg101.github.io/CCC/mb-btp-4)** ([TV version](https://mtg101.github.io/CCC/mb-btp-4/tv))
 
-How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
+How every class works: [the course page](README.md#for-students-how-every-class-works). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "my magic 8-ball only ever says the first answer in the list", not just "it's broken".
 
@@ -72,8 +72,9 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 ### For families
 - **What we did:** Your child raced Blocks against typed Python to see why programmers type, used lists and loops, found bugs with the debugger, and made a copy-me memory game.
 - **At home:** Open their **Share** link, or copy a program from [the finished code](tutorials/w4_finished_code.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen.
-- **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 
-[← Week 3](week_3.md) · [All weeks](students.md) · [Week 5 →](week_5.md)
+[← Week 3](week_3.md) · [All weeks](README.md#the-six-weeks) · [Week 5 →](week_5.md)

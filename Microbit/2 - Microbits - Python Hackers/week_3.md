@@ -4,7 +4,7 @@ Week 3 of 6. The micro:bit Python editor (where we write the code): https://pyth
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-3](https://mtg101.github.io/CCC/mb-hack-3)** ([TV version](https://mtg101.github.io/CCC/mb-hack-3/tv))
 
-How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
+How every class works, and Python and breadboard tips: [the course page](README.md#for-students-how-every-class-works).
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "it drives forward, but it doesn't stop at my hand", not just "it's broken".
 
@@ -84,8 +84,10 @@ Try your code in the simulator first (on the right of the editor): it runs your 
 ### For families
 - **What we did:** Your child worked in a pair to make a robot move: a square, a dance, and a robot pet that follows a hand. Sense, think, act: how every robot works.
 - **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed. In the simulator, our robot driver says what the wheels would do.
-- **Buying:** Not needed, but the robot we use, the [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F), about £28 (December 2026), plus 3 AAA batteries and a micro:bit. It can be coded in MakeCode blocks too: [our robot guide](robot/keyestudio_robot.md).
+- **Want to buy the kit to try at home?**
+  - **The robot:** the [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F), about £28 (December 2026), plus 3 AAA batteries. It can be coded in MakeCode blocks too: [our robot guide](robot/keyestudio_robot.md).
+  - **A micro:bit** to plug into it: the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 
-[← Week 2](week_2.md) · [All weeks](students.md) · [Week 4 →](week_4.md)
+[← Week 2](week_2.md) · [All weeks](README.md#the-six-weeks) · [Week 4 →](week_4.md)

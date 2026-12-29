@@ -70,4 +70,4 @@ A family password is a secret word or phrase that only your family knows. If any
 
 ---
 
-[All weeks](students.md) · [Week 6: spot the phish](tutorials/w6_phishing.md)
+[All weeks](README.md#the-six-weeks) · [Week 6: spot the phish](tutorials/w6_phishing.md)

@@ -4,7 +4,7 @@ Week 4 of 6. The micro:bit Python editor (where we write the code): https://pyth
 
 **Short link to this page: [mtg101.github.io/CCC/mb-hack-4](https://mtg101.github.io/CCC/mb-hack-4)** ([TV version](https://mtg101.github.io/CCC/mb-hack-4/tv))
 
-How every class works, Python and breadboard tips, and how to ask for help: [the course page](students.md).
+How every class works, and Python and breadboard tips: [the course page](README.md#for-students-how-every-class-works).
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "it follows the straight bit, but drives off at the bend", not just "it's broken".
 
@@ -16,7 +16,7 @@ Warehouse robots follow lines on the floor, and self-driving cars keep to their 
 
 ### Start here: a road, and what the robot sees
 
-**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit and its USB cable, a piece of [lining paper](BOM.md#8-the-maps) about a metre long, [black tape](BOM.md#8-the-maps), [felt tips](BOM.md#8-the-maps), and your robot's tiny flat screwdriver. Each part links to where to buy one, to build it at home.
+**You need:** a [robot](BOM.md#7-the-robots), your pair's spare micro:bit and its USB cable, a piece of [lining paper](BOM.md#8-the-maps) about a metre long, [black tape](BOM.md#8-the-maps), felt tips, and your robot's tiny flat screwdriver. Each part links to where to buy one, to build it at home.
 
 1. **The road and its town:** tape your paper to the floor at the corners with masking tape. One of you makes a loop of black tape on it: an oval, or a rounded shape with gentle bends (no sharp corners yet), pressed down flat. The other draws a town round it with the felt tips: houses, a school, a park, a zebra crossing. Give your town a name. **No black felt tip near the road:** the robot would think it's road too.
 2. **Code:** open [the starter](drivers/hackers.hex), then:
@@ -71,8 +71,10 @@ Your robot drives your road by itself, stops when something's in the way and goe
 ### For families
 - **What we did:** Your child coded a robot to follow a road made of black tape, then a self-driving car that stops for things in its way, tested with a test table, the way real engineers check their work.
 - **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows the program, and how to put it into [python.microbit.org](https://python.microbit.org/), where it runs in the simulator, no micro:bit needed.
-- **Buying:** Not needed, but the robot we use, the [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F), about £28 (December 2026), plus 3 AAA batteries and a micro:bit. It can be coded in MakeCode blocks too: [our robot guide](robot/keyestudio_robot.md).
+- **Want to buy the kit to try at home?**
+  - **The robot:** the [Keyestudio Smart Robot Car (KS4036F)](https://www.amazon.co.uk/dp/B0BY43BB3F), about £28 (December 2026), plus 3 AAA batteries. It can be coded in MakeCode blocks too: [our robot guide](robot/keyestudio_robot.md).
+  - **A micro:bit** to plug into it: the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 
-[← Week 3](week_3.md) · [All weeks](students.md) · [Week 5 →](week_5.md)
+[← Week 3](week_3.md) · [All weeks](README.md#the-six-weeks) · [Week 5 →](week_5.md)

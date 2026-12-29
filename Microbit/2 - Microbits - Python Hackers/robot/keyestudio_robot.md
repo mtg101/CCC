@@ -16,7 +16,7 @@ Arrived and built 22 December 2026. The demos are [below](#the-demos).
 ## What you need
 - **In the box:** the robot's base board (with the motors), an acrylic top plate, an ultrasonic sensor, 2 wheels, a ball wheel (it goes at the back), a holder for 3 AAA batteries, screws and nuts, **two screwdrivers**, a **Pozidriv** (Phillips) one for building it and a tiny **flat** one for the [line sensors' dials](#setting-the-line-sensors) (keep both with the robot), and an **infrared remote control**.
 - **Not in the box:** a **micro:bit V2** (one of the club's) and **3 AAA batteries**.
-- **To play with it:** the micro:bit's USB lead; **black tape and white paper** for a road (no map comes with it: 19 mm black PVC tape on lining paper is ideal); a **torch** (your phone's will do) for light following; a box to stand it on with its wheels in the air.
+- **To play with it:** the micro:bit's USB lead; **black tape and white paper** for a road (no map comes with it: black PVC electrical tape, about 20 mm wide, on lining paper is ideal); a **torch** (your phone's will do) for light following; a box to stand it on with its wheels in the air.
 
 ## Build it (about half an hour)
 Keyestudio's [assembly page](https://docs.keyestudio.com/projects/KS4036/en/latest/docs/3.Assemble%20the%20Robot%20Car.html) has a picture for each step. No soldering.

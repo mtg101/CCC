@@ -28,6 +28,20 @@ Bought 21 December 2026 (4 packs of 5, Hailege MC-38): tested 22 December 2026.
 - [x] **Not every sensor, decided 22 December 2026:** one tried, and that's enough: they're simple switches, and 20 gives 6 spares over Week 2's 14. One that doesn't work in class: swap it for a spare, and put it in a bag marked "broken".
 - [x] **The door alarm** ([Step 3](tutorials/w2_door_alarm.md#step-3-the-alarm)), with both micro:bits: the magnet taped to a box's lid, the sensor beside it. Open the lid: does the other micro:bit play the siren?
 
+### Week 2's remote alarm (the new layout: still to do)
+Week 2 was rewritten on 29 December 2026 as one project, [a remote alarm](tutorials/w2_remote_alarm.md), with a foil pressure pad in Today and no fruit in class. The ticks above are from the old layout: the parts are the same (clips, door sensors, the strip, radio), but these are new. **You need:** 2 micro:bits, a light strip with its JST lead, 6 crocodile leads, a door sensor, masking tape, Blu Tack and a small box with a lid.
+- [ ] **The touch sensor** ([tutorial](tutorials/w2_fruit_piano.md)): clip to clip, then a finger on each clip: a note each time? Then pin 1 clipped to a spoon, with someone else holding GND.
+- **Not the foil pressure pad, decided 29 December 2026:** it isn't tried before class, and neither are the doormat pad or the other ways to make an alarm. The door sensor is tested, so every pair has a sensor that works; if a pad doesn't, finding out why (with the club's multimeter) is part of the class.
+- [ ] **Hack it:** does a second magnet held against the door sensor keep the tick while the lid opens?
+- [ ] **The alarm** ([Steps 1 and 2](tutorials/w2_remote_alarm.md)): the skull, 4 red flashes with the siren's two notes. Is the strip steady while the notes play, and is 2 flashes a second comfortable to look at?
+- [ ] **Joined** ([Step 3](tutorials/w2_remote_alarm.md#step-3-join-them-by-radio)): open the box, and the alarm goes off, with the door sensor (the message in **on pin P2 released**). Across the room?
+- [ ] **The alarm on its battery pack:** does the strip still flash properly at brightness 40 without the USB cable? (The page says to carry it as far as its cable reaches.)
+- [ ] **The tilt alarm** (Change it): the sensor micro:bit on its battery pack, on the box. Does picking it up set off **on shake**, and does a gentle lift get past it? Try **tilt left** and the others.
+- [ ] **Two sensors at once** (Change it): two clips sharing GND, one from each side. Do both hold?
+- [ ] **Blu Tack:** does it hold the door sensor and its magnet on a box and on a door, lined up?
+- [ ] **At home, with fruit** ([the touch sensor's last section](tutorials/w2_fruit_piano.md#try-at-home-fruit)): the fruit thief alarm, a banana on foil. Does lifting it set off **on pin P1 released**? If not, it comes off the page.
+- [ ] **Time it:** can a pair get from Start here to the joined alarm in 55 minutes?
+
 ### Week 2's light strip, in Blocks
 Tried in Blocks on 22 December 2026: it works. One lesson, now on every page that uses the strip blocks: **set strip** must be the first block in **on start**, or the other strip blocks show errors (and a real micro:bit shows 989).
 

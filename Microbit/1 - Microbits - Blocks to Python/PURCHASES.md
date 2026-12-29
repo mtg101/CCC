@@ -3,7 +3,7 @@
 The kit Kuro bought for the club for this course, December 2026: what it was, where from, and what it cost. All of it has arrived, except the strip clips (ordered 17 December 2026). Two later orders for the light strips are at the end (see [the end](#extras-for-the-light-strips)): the JST leads (now used in Weeks 2 and 5) and USB to crocodile clip cables (not needed yet). For what a club needs to buy to run the course, see the [shopping list (BOM)](BOM.md).
 
 ## In total: £184.37
-Five orders, prices inc VAT and postage. The fruit for Week 2 (about £4) is bought the day before.
+Five orders, prices inc VAT and postage.
 
 | Shop | Ordered | Arrived | Cost |
 |---|---|---|---|
@@ -62,4 +62,4 @@ Bought in December 2026, after the strips arrived, so not in the total above. Th
 **In all: £25.49**
 
 ## What the club keeps afterwards
-Everything except the fruit is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables, strip clips, door sensors and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.
+Everything is reusable: the 3 micro:bits join the club's 11 (14 in all), and the leads, jumper wires, Grove cables, strip clips, door sensors and the strips go in the cupboard (see [CUPBOARD.md](../../CUPBOARD.md)). The strips and leads also work with the club's Raspberry Pi Picos.

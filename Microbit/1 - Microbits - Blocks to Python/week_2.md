@@ -1,19 +1,19 @@
 # micro:bits: Blocks to Python
-## Week 2: Radio and Clips
+## Week 2: Alarming!
 Week 2 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-2](https://mtg101.github.io/CCC/mb-btp-2)** ([TV version](https://mtg101.github.io/CCC/mb-btp-2/tv))
 
-How every class works, and how to ask for help: [the course page](students.md).
+How every class works: [the course page](README.md#for-students-how-every-class-works).
 
-**Asking for help?** Say what you're trying to do and what happens instead, like "I touch the banana but my partner's micro:bit doesn't play a note", not just "it's broken".
+**Alarming** means scary enough to make you jump. It's also what you're doing today: making alarms. You work **in pairs**, with two micro:bits talking by radio and sensors clipped onto them with **crocodile clips**.
 
-Today you work **in pairs**: two micro:bits talking by radio, and things clipped onto them with **crocodile clips**: a fruit piano, a strip of colour-changing lights and a door sensor. Then you join them together: a door alarm, a remote control...
+**Coming up, at the end: a remote alarm.** A treasure box that knows when someone opens it, and tells you from across the room, with flashing lights and a siren.
 
 ### How to work in pairs
 1. **Agree the plan and the test.** "We'll make button A send a 1, and we'll test it by pressing A and seeing a 1 on the other micro:bit."
 2. **One of you builds it, the other tests it.** Then swap for the next thing.
-3. **Stuck?** Talk to each other first. Still stuck? Work out together what to ask an assistant: "A sends, but nothing shows on the other one" gets a much better answer than "it's broken".
+3. **Stuck?** Talk to each other first. Still stuck? Work out together what to ask an assistant: say what you're trying to do and what happens instead. "I open the box, but my partner's micro:bit doesn't go off" gets a much better answer than "it's broken".
 
 ### Start here: send a message
 Ask an assistant for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
@@ -23,32 +23,34 @@ Ask an assistant for your pair's **radio group number**. Only use your number, o
 
 The radio blocks are in **Radio**; **on button A pressed** is in **Input**, and **show string** in **Basic**.
 
-![Two simulated micro:bits: pressing A on the top one sends "hi", and it scrolls across the other one's lights.](images/week_1/chat.gif)
-
-![Two boxes. Group 1: you and your partner, whose micro:bits send each other messages. Group 2: another pair, who only hear each other.](ideas/radio_groups.png)
+![Animation of two boxes. Your pair, on your group number: you press A, your micro:bit sends "hi" by radio, and it scrolls across your partner's lights. Another pair, on a different number: they send "yo", and only they see it.](ideas/radio_groups.gif)
 
 [Download](#download-it-to-your-microbit) the same code to both micro:bits, and press A. Then send numbers instead (**radio send number**), and show a different picture for each number.
 
-### Today
-Each one opens in a new tab. Take turns: one builds, one tests. **One of your micro:bits gets the fruit, the other the light strip:** they both use pin 1, so they can't share.
-1. **[A fruit piano](tutorials/w2_fruit_piano.md):** fruit on crocodile clips becomes a piano, and you're part of the circuit.
-2. **A light strip:** clip on a strip of 30 colour-changing lights. In the [light strip guide](christmas_lights.md#wiring-it-up), do **Wiring it up**, then **Step 1** (the whole strip red) and **Step 2** (a rainbow chase). An assistant will show you the three clips. Keep the **brightness at 40 or less**.
+### Today: a remote alarm
+**Someone keeps getting into your things.** Today you catch them. You'll build what real burglar alarms are made of: a treasure that knows when it's touched, a box that knows when it's opened, a pad that knows when it's stepped on, and a siren that goes off somewhere else, so the burglar doesn't even know they've been spotted.
 
-   ![The light strip wired to a micro:bit: a JST lead plugged onto the strip, and crocodile clips from pin 1 to its middle wire (green), 3V to the red wire and GND to the white wire. The strip's lights are lit in a rainbow of colours.](diagrams/xmas_microbit_power.png)
+One micro:bit is the **sensor**: it stays with your treasure box. The other is the **alarm**: it stays with you, and when the sensor's radio message arrives, it flashes a strip of lights and plays a siren. First the sensors, one at a time, then the alarm, then join them.
 
-3. **[A door sensor](tutorials/w2_door_alarm.md):** a real alarm's door sensor on pin 2 (Steps 1 and 2): a tick when the magnet's close, a cross when it opens.
-4. **Join them together:** use the radio to connect one partner's micro:bit to the other's lights, fruit or door sensor.
-   - **[A door alarm](tutorials/w2_door_alarm.md#step-3-the-alarm):** open the box your sensor guards, and your partner's micro:bit sounds the siren.
+![A remote alarm. On the left, a sensor on crocodile clips: a door sensor (it goes off when it opens), a foil pressure pad (when it's pressed) or a touch. It's clipped to the sensor micro:bit, which sends "ALARM" by radio to the alarm micro:bit: that one shows a skull, plays a siren and flashes its light strip red.](ideas/remote_alarm.png)
 
-     ![The door alarm in MakeCode's simulator: the top micro:bit shows a tick while its door sensor's shut, then a cross when the door opens, and the bottom one, its partner, shows a skull (a real one plays the siren too).](images/week_2/door_alarm.gif)
-
-   - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...). The micro:bit with the strip needs **set strip** at the top of its **on start** (the [light strip guide](christmas_lights.md#step-1-light-it-up)'s Step 1), or its strip blocks show errors.
-   - **Lights that hear a message:** the strip flashes when a message arrives (no faster than 3 flashes a second).
-   - **A long-distance piano:** tapping your fruit sends the note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
-   - Your own idea!
+Each one opens in a new tab. Do every step together: one builds, one tests, then swap. **Steps 1 to 3 are on one micro:bit (the sensor), step 4 on the other (the alarm):** the sensors and the light strip both use pin 1, so they can't share.
+1. **[Treasure that knows it's touched](tutorials/w2_fruit_piano.md):** a touch sensor. Two crocodile clips play a note when they touch, then your fingers do it: you're part of the circuit!
+2. **[A box that knows it's been opened](tutorials/w2_door_alarm.md):** a real burglar alarm's door sensor, on the lid (Steps 1 and 2): a tick while it's shut, a cross when it opens.
+3. **[A pad that knows it's been stepped on](tutorials/w2_door_alarm.md#step-3-make-your-own-from-foil):** make your own sensor, a pressure pad from folded card and kitchen foil. It works the other way round: the door sensor goes off when it opens, your pad when its foils touch.
+4. **[The siren and lights](tutorials/w2_remote_alarm.md):** the alarm, on your other micro:bit. Clip on a strip of 30 colour-changing lights, and make it flash red with a siren (Steps 1 and 2). Keep the **brightness at 40 or less**.
+5. **[Catch the burglar](tutorials/w2_remote_alarm.md#step-3-join-them-by-radio):** join them by radio. Your partner opens the box, or steps on the pad, and the alarm goes off across the room (Steps 3 and 4). Then swap: can you get into theirs?
 
 ### More
-- **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), a pressure pad of card and foil (a doormat alarm), and a speaker or headphones on crocodile clips.
+- **[More for your alarm](tutorials/w2_remote_alarm.md#change-it):** a tilt alarm, for a burglar who picks up the micro:bit itself; both sensors at once, so the alarm tells you whether it was the pad or the box; an all clear when the lid shuts again; your own siren; a secret off switch only you know.
+- **[Other ways to make an alarm](tutorials/w2_door_alarm.md#change-it):** your sensors work the other way round too: an alarm when a magnet arrives, or when foils come apart. And a tripwire! How many can you think of?
+- **[A doormat alarm](tutorials/w2_more_with_clips.md#a-pressure-pad-a-doormat-alarm):** a bigger, flatter pressure pad. Hide it under a mat or a cushion, and nobody reaches your box without setting off the alarm.
+- **For home: [sound and light alarms](tutorials/w2_remote_alarm.md#try-at-home-sound-and-light-alarms):** the micro:bit can hear a noise and see a drawer open. Too noisy and bright to test in class, but a good project at home.
+- **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), and a speaker or headphones on crocodile clips.
+- **More with the strip and the radio:**
+  - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
+  - **Lights that hear a message:** the strip flashes when any message arrives (no faster than 3 flashes a second).
+  - **A long-distance piano:** each button or pin you touch sends a note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
 - **[More with radio](tutorials/w2_more_with_radio.md):** secret Morse code, a guard for your pencil case, a spy sensor, steering a light by tilting, and a double pair.
 - **[More with the light strip](christmas_lights.md#step-3-more-patterns-to-try):** in the light strip guide, **Step 3** (twinkle, candy cane, fill up) and **Step 4** (switch between your patterns with the buttons, and a sparkle when you shake it). Then try its [stretch ideas](christmas_lights.md#stretch-ideas): lights that come on at dusk, music lights, a countdown...
 
@@ -61,13 +63,20 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 - **Show your family** what you made at pickup: leave it running on your micro:bit.
 - **Missed this class, or want to play at home?** [The finished projects](tutorials/w2_finished_projects.md): every project from this week, finished, to open in MakeCode. **Not in class:** you learn by building it, so if you're stuck, ask an assistant.
 - **Carry on at home:** click **Share**, then **Share Project**. Scan the **QR code** with a phone, take a photo of the **link**, or copy it onto paper. It opens in MakeCode at home, no account needed. Anyone with the link can see it, so don't put your full name, school or photo in it. More: [Keeping your projects](../saving.md).
-- Unclip everything and put the strip, crocodile clips, door sensors, headphones and fruit back where an assistant says. Don't eat the fruit: lots of hands and clips have been on it!
+- Unclip everything and put the strip, crocodile clips, door sensors and headphones back where an assistant says. Your pressure pad is yours to take home.
 
 ### For families
-- **What we did:** Your child sent radio messages between two micro:bits, made a fruit piano (fruit conducts a tiny, safe current from the micro:bit's own battery) and lit a colour light strip, all wired with crocodile clips.
-- **At home:** Open their **Share** link, or [the finished projects](tutorials/w2_finished_projects.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen. The [Christmas lights guide](christmas_lights.md) is a project to build at home with a grown-up.
-- **Buying:** Want the bits? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack); for the lights, the [light strip](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) (about £6 plus postage, The Pi Hut), [JST leads](https://www.amazon.co.uk/dp/B01DC0KIT2) to plug onto it (£11.99 for 10, Amazon; the wire ends need stripping) and [crocodile leads](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads) (£3.60 for 10, Kitronik). Prices checked December 2026.
+- **What we did:** Your child built a remote alarm with a partner: sensors on crocodile clips (their own fingers, a real door sensor, and a pressure pad they made from card and kitchen foil) on one micro:bit, which sets off a siren and a strip of lights on the other by radio. The current is tiny and safe, from the micro:bit's own battery.
+- **At home:** Open their **Share** link, or [the finished projects](tutorials/w2_finished_projects.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen. **Try at home:** [sound and light alarms](tutorials/w2_remote_alarm.md#try-at-home-sound-and-light-alarms) (a noise alarm, and one for a drawer that goes off when it opens), and [a fruit piano](tutorials/w2_fruit_piano.md#try-at-home-fruit), with a banana and two easy peelers (we don't use fruit in class). The pressure pad they made needs only card, kitchen foil, tape and two crocodile leads. The [Christmas lights guide](christmas_lights.md) is a project to build at home with a grown-up.
+- **Want to buy the kit to try at home?**
+  - **Two micro:bits** (the alarm needs a pair): the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+  - **A light strip:** the [M5Stack SK6812 strip](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812), about £6 plus postage, from The Pi Hut.
+  - **Leads to plug onto the strip:** [JST leads](https://www.amazon.co.uk/dp/B01DC0KIT2), £11.99 for 10, from Amazon. The wire ends need stripping.
+  - **Crocodile leads:** [a pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), £3.60, from Kitronik.
+  - **Door sensors:** [MC-38 magnetic door switches, a pack of 5](https://www.amazon.co.uk/dp/B07Z63MFYC), £5.99, from Amazon.
+  - **Card, kitchen foil and tape:** a cereal box and the kitchen drawer.
+  - Prices checked December 2026.
 
 ---
 
-[← Week 1](week_1.md) · [All weeks](students.md) · [Week 3 →](week_3.md)
+[← Week 1](week_1.md) · [All weeks](README.md#the-six-weeks) · [Week 3 →](week_3.md)

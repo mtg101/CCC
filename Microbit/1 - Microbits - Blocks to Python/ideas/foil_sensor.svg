@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500"><style>
+text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; fill: #222; }
+.title { font-size: 26px; font-weight: 600; }
+.name { font-size: 17px; font-weight: 600; }
+.sub { font-size: 14px; fill: #555; }
+.msg { font-family: Consolas, Menlo, monospace; font-size: 16px; font-weight: 700; }
+.note { font-size: 16px; fill: #333; text-anchor: start; }
+.big { font-size: 22px; font-weight: 700; }
+.ok { fill: #1a7f37; font-weight: 700; }
+.no { fill: #b00; font-weight: 700; }
+</style><rect width="1000" height="500" fill="#fff"/><text x="500.0" y="44" class="title">A pressure pad made of foil: pressed, the foils touch</text>
+<rect x="40" y="290" width="210" height="12" rx="3" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/>
+<rect x="80" y="284" width="170" height="6" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<g transform="rotate(-20 40 290)"><rect x="40" y="266" width="210" height="12" rx="3" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/><rect x="80" y="278" width="170" height="6" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/></g>
+<path d="M241,210 C301,210 281,326 340,326 S396,326 396,246" fill="none" stroke="#d93030" stroke-width="4"/>
+<path d="M250,287 C290,370 430,380 430,246" fill="none" stroke="#222" stroke-width="4"/>
+<rect x="335" y="160" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="335" y="230" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="364" y="170" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="375" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="386" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="397" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="408" y="170" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="364" y="181" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="375" y="181" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="386" y="181" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="397" y="181" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="408" y="181" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="364" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="375" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="386" y="192" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="397" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="408" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="364" y="203" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="375" y="203" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="386" y="203" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="397" y="203" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="408" y="203" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="364" y="214" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="375" y="214" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="386" y="214" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="397" y="214" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="408" y="214" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<circle cx="348" cy="196" r="7" fill="#777"/><circle cx="432" cy="196" r="7" fill="#777"/>
+<text x="200" y="388" class="name">Not pressed: the fold holds the foils apart</text>
+<text x="200" y="410" class="sub">pin 2 (red) and GND (black) aren't joined: a cross</text>
+<rect x="540" y="290" width="210" height="12" rx="3" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/>
+<rect x="580" y="284" width="170" height="6" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<rect x="540" y="266" width="210" height="12" rx="3" fill="#c8a26b" stroke="#7a5c2e" stroke-width="2"/><rect x="580" y="278" width="170" height="6" fill="#ced4da" stroke="#868e96" stroke-width="1.5"/>
+<path d="M750,281 C810,281 790,326 840,326 S896,326 896,246" fill="none" stroke="#d93030" stroke-width="4"/>
+<path d="M750,287 C790,370 930,380 930,246" fill="none" stroke="#222" stroke-width="4"/>
+<path d="M660,190 L660.0,244.0" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+<polygon points="660,258 653.0,243.6 667.0,243.6" fill="#333"/>
+<text x="680" y="214" class="name" style="text-anchor:start">press</text>
+<rect x="835" y="160" width="110" height="86" rx="10" fill="#1f1f1f"/>
+<rect x="835" y="230" width="110" height="16" rx="3" fill="#c9a227"/>
+<rect x="864" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="875" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="886" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="897" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="908" y="170" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="864" y="181" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="875" y="181" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="886" y="181" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="897" y="181" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="908" y="181" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="864" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="875" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="886" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="897" y="192" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="908" y="192" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="864" y="203" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="875" y="203" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="886" y="203" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="897" y="203" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="908" y="203" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="864" y="214" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="875" y="214" width="5" height="8" rx="1" fill="#ff3b3b"/>
+<rect x="886" y="214" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="897" y="214" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<rect x="908" y="214" width="5" height="8" rx="1" fill="#3a3a3a"/>
+<circle cx="848" cy="196" r="7" fill="#777"/><circle cx="932" cy="196" r="7" fill="#777"/>
+<text x="700" y="388" class="name">Pressed: the two foils touch</text>
+<text x="700" y="410" class="sub">on pin P2 pressed: a tick</text>
+<text x="60" y="452" class="note">Card folded in half, foil taped inside each half, and a crocodile clip on each foil.</text>
+<text x="60" y="478" class="note">The door sensor goes off when its circuit breaks. Your pad goes off when its circuit joins.</text></svg>

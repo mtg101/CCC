@@ -21,7 +21,7 @@ Tilt one micro:bit left and right, and a single light moves along your partner's
 ### Stretch: a double pair
 Join up with another pair on one radio group, so there are 4 micro:bits:
 - **A voting machine:** with another pair or two, all on one radio group (ask an assistant for one). Every voter's micro:bit sends "A" or "B" (**radio send string**) when you press that button. One micro:bit is the counter: make two variables, `votesA` and `votesB`, and in **on radio received** receivedString, **if** receivedString **=** "A", **change** `votesA` **by** 1, **else** **change** `votesB` **by** 1. Its own button A shows `votesA`, and B shows `votesB`. Which question will you vote on?
-- **A band:** tap your fruit and every micro:bit in the band plays your note (send the note's number, as in the long-distance piano).
+- **A band:** touch your sensor and every micro:bit in the band plays your note (send the note's number, as in the long-distance piano).
 
 ---
 

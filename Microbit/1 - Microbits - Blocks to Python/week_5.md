@@ -4,7 +4,7 @@ Week 5 of 6. Real Python today (blocks only once, to find what they can't do). T
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-5](https://mtg101.github.io/CCC/mb-btp-5)** ([TV version](https://mtg101.github.io/CCC/mb-btp-5/tv))
 
-How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
+How every class works: [the course page](README.md#for-students-how-every-class-works). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "the micro:bit scrolls an error about line 7, but line 7 looks right to me", not just "it's broken".
 
@@ -89,8 +89,13 @@ Try your code in the editor's simulator first. Then plug your micro:bit in with 
 - **What we did:** Your child moved to real Python (MicroPython, at [python.microbit.org](https://python.microbit.org/)): a micro:bit that talks, a light strip, and a talking choose-your-own-adventure story.
 - **At home:** Open the link from the QR code your child made at pickup (send it from the phone to a computer): it shows their code, and how to put it into [python.microbit.org](https://python.microbit.org/). Or start from [the finished code](tutorials/w5_finished_code.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen. The [Christmas lights guide](christmas_lights.md) works in Python too.
 - **Remember the 1980s?** The micro:bit's voice is **SAM** (Software Automatic Mouth), a speech program from 1982 for the Commodore 64, Atari and Apple II, now built into MicroPython. If it sounds like a home computer from the days of the BBC Micro, that's why. Ask your child to make it say something.
-- **Buying:** Want the bits? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack); for the lights, the [light strip](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812) (about £6 plus postage, The Pi Hut), [JST leads](https://www.amazon.co.uk/dp/B01DC0KIT2) to plug onto it (£11.99 for 10, Amazon; the wire ends need stripping) and [crocodile leads](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads) (£3.60 for 10, Kitronik). Prices checked December 2026.
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+  - **A light strip:** the [M5Stack SK6812 strip](https://thepihut.com/products/m5stack-digital-rgb-led-weatherproof-strip-sk6812), about £6 plus postage, from The Pi Hut.
+  - **Leads to plug onto the strip:** [JST leads](https://www.amazon.co.uk/dp/B01DC0KIT2), £11.99 for 10, from Amazon. The wire ends need stripping.
+  - **Crocodile leads:** [a pack of 10](https://kitronik.co.uk/products/2485-crocodile-leads-10pk-alligator-clips-with-150mm-leads), £3.60, from Kitronik.
+  - Prices checked December 2026.
 
 ---
 
-[← Week 4](week_4.md) · [All weeks](students.md) · [Week 6 →](week_6.md)
+[← Week 4](week_4.md) · [All weeks](README.md#the-six-weeks) · [Week 6 →](week_6.md)

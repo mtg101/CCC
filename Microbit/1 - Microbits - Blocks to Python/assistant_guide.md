@@ -1,5 +1,5 @@
 # micro:bits: Blocks to Python: Assistant's Guide
-Back to the [course summary](README.md) · The [student page](students.md) · The [cheat sheet](cheatsheet.md) (blocks, MakeCode Python and MicroPython side by side, and the common error messages)
+Back to the [course summary](README.md) (students' and families' page too) · The [cheat sheet](cheatsheet.md) (blocks, MakeCode Python and MicroPython side by side, and the common error messages)
 
 **Assistants:** read [Helping in class](#helping-in-class) once, and this week's card before each class: a few minutes each. **The teacher:** the planning is in [For the teacher](#for-the-teacher). It's written for our club (Catford Coding Club, with Kuro teaching): running it yourself, or at another club? See [Running it yourself](#running-it-yourself).
 
@@ -37,7 +37,7 @@ Back to the [course summary](README.md) · The [student page](students.md) · Th
 - **On batteries?** Pack switched on, batteries not flat.
 - **Radio:** both on the **same group number**, and nobody else on it.
 - **Light strip:** **pin 1** on the middle (**green**) wire, **3V** on **red**, **GND** on **white**, each clip gripping bare wire firmly (a loose clip shows only red). Errors, or a sad face and **989**: **set strip** must be the first block in **on start**. Flickers with sound: it's on pin 0, so move it to pin 1. Keeps restarting: lower the brightness.
-- **Fruit piano silent:** they must hold the GND fruit while tapping the others. Still silent? The tutorial's [Nothing plays?](tutorials/w2_fruit_piano.md#code-it) steps.
+- **Touch sensor silent:** they must hold the GND clip's metal while touching pin 1's. Still silent? The tutorial's [Nothing plays?](tutorials/w2_fruit_piano.md#nothing-plays).
 - **Python error:** read the red squiggle (Weeks 3 and 4) or open **Show serial** under the simulator (Weeks 5 and 6). Usually an indent, a missing `:` or bracket, or a capital letter. The cheat sheet's [When it goes wrong](cheatsheet.md#when-it-goes-wrong) explains the common messages.
 - **Screen too small?** **Ctrl** and **-** zooms out (**Ctrl** and **0** puts it back). Laptop running low: one of the club's USB-C chargers.
 
@@ -50,12 +50,15 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
 - **Watch for:** everyone downloads *something* today. Hot Potato and Step Counter need battery packs: "pass it gently". Smiley Buttons has no sounds (the page says so).
 - **Ask:** for Invent a machine, "when ___ happens, and ___, then ___?"
 
-## Week 2: Radio and Clips (pairs)
-- **Today:** a radio message, the fruit piano, the light strip, a door sensor, then joining them by radio (a door alarm, a remote for the strip...).
-- **Set up:** a group number per pair; a bag per pair (a light strip, 2 door sensors with magnets, 8 crocodile leads); a banana and two easy peelers per pair; a soft pencil and paper.
+## Week 2: Alarming! (pairs)
+- **Today:** one project, a **remote alarm** (rewritten 29 December 2026). A radio message first, then three sensors on one micro:bit (a touch sensor, a real door sensor, and a pressure pad they make from folded card and foil), the alarm on the other (the light strip and a siren), then joining them by radio. Pairs do every step together. Getting half way is fine: they've still built sensors that work. No fruit in class any more: the fruit piano is a try-at-home idea on the touch sensor's page.
+- **Set up:** a group number per pair; a bag per pair (a light strip, 2 door sensors with magnets, 8 crocodile leads); a small box with a lid and a piece of card per pair; kitchen foil, masking tape, scissors and Blu Tack to share; a soft pencil and paper.
 - **Watch for:**
   - Missing or strangers' messages: always the group number.
-  - The clips bite the peel (nothing goes into the fruit), and the GND fruit must be held.
+  - The foil pressure pad: foil folded three or four times (thin foil tears in a clip), no tape where the foils touch, and the clips on opposite sides so they can't touch each other. A tick all the time means the foils already touch: open the fold wider. Plain foil only: non-stick doesn't conduct.
+  - **The pad isn't tried before class** (decided 29 December 2026), so some won't work first time, and that's fine: finding out why is the lesson. Bring the club's multimeter: on its beep (continuity) setting, touch a probe to each foil and press the pad. A beep means the pad's fine, so look at the clips and the code; no beep means the foils aren't meeting, or there's tape between them. Let the student hold the probes. A pair that's stuck carries on with the door sensor, which is tested.
+  - **The two sensors work opposite ways round**, on purpose: the door sensor's alarm is **on pin P2 released** (it opens), the pad's is **on pin P2 pressed** (the foils touch). A pair whose alarm goes off when the box shuts has the message in the wrong one.
+  - Two micro:bits, two projects: the commonest slip is downloading the alarm's code to the sensor micro:bit. And on the alarm, **set strip** must stay the first block in **on start**.
   - The door sensor's magnet must be close and side by side: the commonest "it doesn't work".
   - The strip: brightness 40 or less, and no flashing faster than about 3 a second.
   - Headphones or speaker on clips are optional: pin 0 to the tip, GND nearest the cable, away from ears for the first try, and wiped after.
@@ -146,14 +149,14 @@ At our club the kit's already in the cupboard; somewhere else, start with [BOM.m
 - **At most 12 students** (safeguarding rules): the kit is for 12, plus 2 spare micro:bits ([KIT.md](KIT.md)).
 - **Check the kit**, and prepare the strips ([KIT.md](KIT.md#assistant-prep)).
 - **Ask the Club Manager** (only the Club Manager contacts families: don't email them yourself):
-  - to send families the [student page](students.md): no micro:bit needed at home (the simulator), no logins, and code goes home as a QR code, so a family's phone at pickup helps ([Keeping your projects](../saving.md));
+  - to send families the [course page](README.md), by its short link, mtg101.github.io/CCC/mb-btp: no micro:bit needed at home (the simulator), no logins, and code goes home as a QR code, so a family's phone at pickup helps ([Keeping your projects](../saving.md));
   - about students' needs: epilepsy and flashing lights (the strips), hearing, colour vision, a quieter seat;
   - who buys replacement **AAA batteries**.
 - **Assistants new to Python:** an hour in the simulator: Week 3's [type one yourself and bug hunt](week_3.md), Week 5's [What's different](tutorials/w5_whats_different.md) and [When it goes wrong](tutorials/w5_when_it_goes_wrong.md).
 
 **The week before Week 1:** click through every week's links on the club laptops (MakeCode moves tutorials), send the assistants this guide, make the radio group sticky notes ([which numbers](#radio-group-numbers)), and check the batteries.
 
-**Before Weeks 2 and 5:** the strip bags packed and a strip checked. **The day before Week 2:** buy the fruit ([BOM.md](BOM.md)). **Before Week 6:** batteries again, and the 2 spares loaded with [the finished beacon and detector](tutorials/w6_finished_code.md).
+**Before Weeks 2 and 5:** the strip bags packed and a strip checked. **Before Week 2:** foil, masking tape, scissors, Blu Tack, card for 7 pressure pads and 7 small boxes with lids ([KIT.md](KIT.md)): nothing to buy. **Before Week 6:** batteries again, and the 2 spares loaded with [the finished beacon and detector](tutorials/w6_finished_code.md).
 
 ## Before each class
 1. Take laptops with a full battery from the school's trolley (it can't come to the tables), log in, and open this week's page in Chrome or Edge.
@@ -165,7 +168,7 @@ At our club the kit's already in the cupboard; somewhere else, start with [BOM.m
 | Week | By about 10 minutes in | Then | Last 5 to 10 minutes |
 |---|---|---|---|
 | 1 | Start here | The tour or Invent a machine | Share |
-| 2 | Radio Start here | Fruit piano by 25, strip by 35, door sensor and joining by 50 | Unclip and bag up, Share |
+| 2 | Radio Start here | Touch sensor by 15, door sensor by 25, pressure pad by 35, the alarm's strip and siren by 45, joined by 55 | Unclip and bag up, Share |
 | 3 | Start here | Read by 15, type by 30, bug hunt by 40, variables by 55; functions if there's time | Share |
 | 4 | Start here | 8-ball by 15, races by 25, loops and lists by 35, debugger by 40, Copy me | The Blocks chat at 55, Share |
 | 5 | Talking | What's different by 20, 8-ball by 28, bugs by 35, strip by 45, the adventure | Unclip, take code home |
@@ -204,10 +207,10 @@ Use **11 to 17**, on sticky notes made once and kept with the kit: one for each 
 2 minutes, by Kuro (no robot? see [Kuro's own kit](#kuros-own-kit-and-what-to-use-without-it)). In a corner before class: Kuro's breadboard, and [the robot](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md) on its track sheet (or black tape on white paper), with two micro:bits labelled **Road** ([line_follower.py](../2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py)) and **Pet** ([stop_before_hand.py](../2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py)). **A** starts each, **B** (or the remote's **OK**) stops it.
 - **Road:** it follows the tape. "Two eyes underneath that only know black or not black: an `if` in a loop, like your code."
 - **Pet:** hold out your hand: it creeps up, stops short, backs off. "It squeaks too high for us to hear, and times the echo, like a bat."
-- **Then:** they code robots like this in [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), Weeks 3 and 4: a show of hands for who'd come. Where to get one: the [students page](students.md#want-to-keep-going-at-home).
+- **Then:** they code robots like this in [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), Weeks 3 and 4: a show of hands for who'd come. Where to get one: the [course page](README.md#keep-going-at-home).
 
 ## Background
 - **Why it's built this way:** on [Scratch 2026-11's learnings](../../Scratch%202026-11/learnings.md), above all [the one-off micro:bit class](../../Scratch%202026-11/learnings.md#microbits-class-5-12-december-they-loved-it-and-raced-through-it), where students raced through a page of tutorials in an hour. So: something lights up in the first 5 minutes, short pages with more than anyone can finish, the same shape every week, and Start here on the page for late arrivals.
 - **Two kinds of Python:** MakeCode's Python (Weeks 3 and 4) maps exactly onto blocks (`basic.show_string("Hi")`). MicroPython (Weeks 5 and 6) is the Python used everywhere (`display.scroll("Hi")`): no events (a `while True:` loop that keeps checking), imports at the top, and different names. Different libraries name things differently, and you can look them up. We end in MicroPython because it carries on into the club's Python course on Raspberry Pis.
 - **No logins** (decided 13 December 2026): nobody signs in on the club's laptops. Code goes home by MakeCode's **Share** (a QR code or a link on paper) or our [take-your-code-home page](https://mtg101.github.io/CCC/code) (the code is packed in the link: nothing's uploaded), and tracker songs by their own **Share…**. All in [Keeping your projects](../saving.md).
-- **At the end of the course:** their own micro:bit, on the [student page](students.md#want-to-keep-going-at-home); the simulator is free without one.
+- **At the end of the course:** their own micro:bit, on the [course page](README.md#keep-going-at-home); the simulator is free without one.

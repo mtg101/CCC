@@ -4,7 +4,7 @@ Week 6 of 6. Python again: https://python.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-6](https://mtg101.github.io/CCC/mb-btp-6)** ([TV version](https://mtg101.github.io/CCC/mb-btp-6/tv))
 
-How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
+How every class works: [the course page](README.md#for-students-how-every-class-works). Stuck on a name? The [cheat sheet](cheatsheet.md#micropython-weeks-5-and-6-pythonmicrobitorg) has MakeCode and MicroPython side by side.
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "my detector shows the beacon's signal, but the number doesn't change when I walk closer", not just "it's broken".
 
@@ -47,7 +47,7 @@ For while the other pair is hiding, after the hunt, or if you finish early. For 
 
 **Anything micro:bit:** it's the last class, so make whatever you like, as long as it's on a micro:bit.
 - **Go back to a favourite** from any week, and make it bigger: your pet, your 8-ball, your adventure, your song.
-- **Try the kit again:** ask an assistant for a light strip, crocodile clips or the door sensors. Ideas: a [door alarm](tutorials/w2_door_alarm.md) by radio, the [light strip in Python](tutorials/w5_light_strip.md), or [Christmas lights](christmas_lights.md).
+- **Try the kit again:** ask an assistant for a light strip, crocodile clips or the door sensors. Ideas: Week 2's [remote alarm](tutorials/w2_remote_alarm.md), the [light strip in Python](tutorials/w5_light_strip.md), or [Christmas lights](christmas_lights.md).
 
 ### Last few minutes: you're a programmer now
 An assistant will talk about [how real programmers work](tutorials/w6_how_programmers_work.md). You've been doing it all course: small steps, working in pairs, debugging, reading the docs.
@@ -70,9 +70,10 @@ Try your code in the editor's simulator first (but the simulator can't show dist
 ### For families
 - **What we did:** Your child worked in a pair on a radio treasure hunt: one micro:bit hidden as a beacon, the other a detector that reads how strong its signal is, tuned by measuring, as engineers do.
 - **At home:** Open the links from the QR codes your child made at pickup (send them from the phone to a computer): each shows a program, and how to put it into [python.microbit.org](https://python.microbit.org/). Or copy the programs from [the finished code](tutorials/w6_finished_code.md). The hunt needs two micro:bits.
-- **Next:** the club's next course, [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), codes robots like the one at the end of class, in real Python. Want one at home? Which one, and how to code it in blocks or Python: [the students page](students.md#want-to-keep-going-at-home).
-- **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+- **Next:** the club's next course, [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md), codes robots like the one at the end of class, in real Python. Want one at home? Which one, and how to code it in blocks or Python: [the course page](README.md#keep-going-at-home).
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 
-[← Week 5](week_5.md) · [All weeks](students.md)
+[← Week 5](week_5.md) · [All weeks](README.md#the-six-weeks)

@@ -4,7 +4,7 @@ Week 1 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-1](https://mtg101.github.io/CCC/mb-btp-1)** ([TV version](https://mtg101.github.io/CCC/mb-btp-1/tv))
 
-How every class works, and how to ask for help: [the course page](students.md).
+How every class works: [the course page](README.md#for-students-how-every-class-works).
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I shake the micro:bit but no number comes up", not just "it's broken".
 
@@ -57,8 +57,9 @@ Quick games: pick any, and **change it** once it works.
 ### For families
 - **What we did:** Your child toured the micro:bit's sensors (buttons, light, sound, temperature, tilt and touch) and made quick games with them in MakeCode Blocks, where code is built from blocks like a jigsaw.
 - **At home:** Open their **Share** link (the QR code they scanned) at [makecode.microbit.org](https://makecode.microbit.org/), or start from [the finished projects](tutorials/w1_finished_projects.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen.
-- **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 
-[All weeks](students.md) · [Week 2 →](week_2.md)
+[All weeks](README.md#the-six-weeks) · [Week 2 →](week_2.md)

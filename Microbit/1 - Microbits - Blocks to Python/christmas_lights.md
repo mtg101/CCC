@@ -1,5 +1,5 @@
 # Weeks 2 and 5, and at home: micro:bit tree lights
-Back to [Week 2](week_2.md) · [Week 5](week_5.md) · [the student page](students.md) · MakeCode: https://makecode.microbit.org/
+Back to [Week 2](week_2.md) · [Week 5](week_5.md) · [the course page](README.md) · MakeCode: https://makecode.microbit.org/
 
 In Weeks 2 and 5 you try this at club, on a light strip connected with crocodile clips. Got a micro:bit as a present? Use it at home to run your own Christmas tree lights (or lights for Hanukkah, Diwali, Kwanzaa, Lunar New Year, the winter solstice, or just your bedroom). You write the patterns, so your lights can do things no shop-bought set can: rainbows, twinkles, chases, and a new mode every time you press a button or shake the micro:bit.
 

@@ -4,7 +4,7 @@ Week 3 of 6. MakeCode (where we write the code): https://makecode.microbit.org/
 
 **Short link to this page: [mtg101.github.io/CCC/mb-btp-3](https://mtg101.github.io/CCC/mb-btp-3)** ([TV version](https://mtg101.github.io/CCC/mb-btp-3/tv))
 
-How every class works, and how to ask for help: [the course page](students.md). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
+How every class works: [the course page](README.md#for-students-how-every-class-works). Stuck on a name? The [cheat sheet](cheatsheet.md) has blocks and Python side by side.
 
 **Asking for help?** Say what you're trying to do and what happens instead, like "I typed the dice code, but there's a red line under `randint`", not just "it's broken".
 
@@ -195,8 +195,9 @@ Try it in the simulator first. Then plug your micro:bit in with the USB cable an
 ### For families
 - **What we did:** Your child found that every MakeCode block has a Python version, which MakeCode can show, and started reading and typing Python: functions, fixing bugs, and variables, with a hungry virtual pet.
 - **At home:** Open their **Share** link at [makecode.microbit.org](https://makecode.microbit.org/), or copy a program from [the finished code](tutorials/w3_finished_code.md). No micro:bit needed: every project runs in the editor's **simulator**, the picture of a micro:bit on screen.
-- **Buying:** Want one of your own? Not needed, but a **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
+- **Want to buy the kit to try at home?**
+  - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 
 ---
 
-[← Week 2](week_2.md) · [All weeks](students.md) · [Week 4 →](week_4.md)
+[← Week 2](week_2.md) · [All weeks](README.md#the-six-weeks) · [Week 4 →](week_4.md)
