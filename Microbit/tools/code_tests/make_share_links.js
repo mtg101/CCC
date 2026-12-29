@@ -176,7 +176,7 @@ def on_logo_pressed():
     music.play_tone(392, music.beat(BeatFraction.WHOLE))
 input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
 ` },
-  { week: 2, name: "Light strip: red", what: "the whole strip red: the light strip guide's Step 1.", from: "Today, step 4", extension: "neopixel", code:
+  { week: 2, name: "Light strip: red", what: "the whole strip red: the light strip guide's Step 1.", from: "Today, step 3", extension: "neopixel", code:
 `${STRIP}strip.show_color(neopixel.colors(NeoPixelColors.RED))
 ` },
   { week: 2, name: "Light strip: rainbow chase", what: "a rainbow that moves along the strip: the light strip guide's Step 2.", from: "More", extension: "neopixel", code:
@@ -283,7 +283,7 @@ strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
 strip.set_brightness(bright)
 start_pattern()
 ` },
-  { week: 2, name: "A remote alarm", what: "the door sensor on pin 2 and GND: a tick when it's shut, a cross when it opens, and ALARM by radio sets off a skull, a siren and red flashes on the micro:bit with the light strip. Put it on both.", from: "Today, step 5", extension: "neopixel", code:
+  { week: 2, name: "A remote alarm", what: "the door sensor on pin 2 and GND: a tick when it's shut, a cross when it opens, and ALARM by radio sets off a skull, a siren and red flashes on the micro:bit with the light strip. Put it on both.", from: "Today, step 4", extension: "neopixel", code:
 `def on_pin_pressed_p2():
     basic.show_icon(IconNames.YES)
 input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
@@ -304,7 +304,7 @@ def on_received_string(receivedString):
 radio.on_received_string(on_received_string)
 
 ${GROUP}${STRIP}` },
-  { week: 2, name: "A door alarm", what: "the remote alarm without the light strip: the door sensor on pin 2 and GND, and OPEN by radio sets off a skull and a siren on your partner's micro:bit. Put it on both.", from: "Today, step 5", code:
+  { week: 2, name: "A door alarm", what: "the remote alarm without the light strip: the door sensor on pin 2 and GND, and OPEN by radio sets off a skull and a siren on your partner's micro:bit. Put it on both.", from: "Today, step 4", code:
 `def on_pin_pressed_p2():
     basic.show_icon(IconNames.YES)
 input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)

@@ -37,7 +37,6 @@ Each one opens in a new tab. Go in order.
 1. **[What's different from MakeCode](tutorials/w5_whats_different.md):** a quick look round the editor, then no "on button pressed" here: a loop that keeps checking instead.
 2. **[A talking magic 8-ball](tutorials/w5_talking_8ball.md):** ask it a question and shake it, and it says the answer out loud.
    - Then **[when it goes wrong](tutorials/w5_when_it_goes_wrong.md):** read the error's line number, and make your program tell you what it's doing with `print`.
-3. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
 
 **This week's big project: a talking adventure**
 
@@ -45,23 +44,29 @@ Everything from the warm up, in one program: your micro:bit tells a story out lo
 
 ![Today's big project, a talking adventure: from a dark cave, A walks outside to a forest and B lights a torch in a tunnel full of gold; the forest's A climbs a tree to home, and you win; the tunnel's A goes deeper, to a dragon, which lets you past to the forest if you give it your gold.](ideas/choose_story.png)
 
-4. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
+3. **[A talking adventure](tutorials/w5_story.md):** places to go, gold to find, and a dragon. Then make it your own: new places, pictures, sounds.
+
+**Then, lights:**
+
+4. **[The light strip, in Python](tutorials/w5_light_strip.md):** one strip between two. Write your own function to light it up.
 
 ### Struggling with Python?
-That's fine: **[Week 5 in Blocks](tutorials/w5_blocks.md)** stays in MakeCode, where you can build everything in Blocks and flip to see the Python: four sounds at once, the light strip with your own block, and a story you choose with A and B. Ask an assistant if you'd like to switch.
+That's fine. **Make it talk first:** do [Start here](#start-here-make-it-talk) with your partner or an assistant. It's four lines, and your micro:bit talks. Then **[Week 5 in Blocks](tutorials/w5_blocks.md)** stays in MakeCode, where you can build everything in Blocks and flip to see the Python: four sounds at once, the light strip with your own block, and a story you choose with A and B. Ask an assistant if you'd like to switch.
 
 ### More
-- **[Four sounds at once](tutorials/w5_techno.md):** blocks can only play one tune at a time. Send a song from the Techno:bit tracker to your micro:bit and hear MicroPython play four. Then [make your own music](tutorials/w5_techno.md#more-make-your-own-music).
+**Finished fast?** The hard ones are at the bottom: the **Sound meter**, **Log data like a scientist** and the **Challenges**.
+
 - **[Find your way round the editor](tutorials/w5_editor.md):** the full tour: where the help is, the hidden extras in **API**, the sensors and the popup list.
-- The official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop as the adventure. Press **Open in Python** on its page to open it in the editor.
-- **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
+- **[Four sounds at once](tutorials/w5_techno.md):** blocks can only play one tune at a time. Send a song from the Techno:bit tracker to your micro:bit and hear MicroPython play four. Then [make your own music](tutorials/w5_techno.md#more-make-your-own-music).
 - **[Things only real Python can do](tutorials/w5_real_python_tricks.md):** ready-made animations, pictures with brightness, enormous numbers, backwards words and a dictionary.
 - **[Make it sing](tutorials/w5_sing.md):** tunes as lists of notes, and the micro:bit singing words.
   - Then the official **[Frère Jacques loops](https://microbit.org/projects/make-it-code-it/frere-jacques-tune/?editor=python)**: a tune, with loops.
+- The official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/?editor=python)**: a different tune on each button, with the same kind of loop as the adventure. Press **Open in Python** on its page to open it in the editor.
 - The official **[Clap lights](https://microbit.org/projects/make-it-code-it/clap-lights/?editor=python)**: clap to turn the lights on and off.
 - The official **[Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/?editor=python)**: how noisy is it? A bar chart from the microphone.
 - **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.
   - Then the official **[Sound logger](https://microbit.org/projects/make-it-code-it/sound-logger/?editor=python)**: log how loud it gets, over time.
+- **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Why real Python?

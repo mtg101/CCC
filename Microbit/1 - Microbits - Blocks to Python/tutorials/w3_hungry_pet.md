@@ -29,10 +29,30 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 - **`global food`** means "use the `food` box from the top, not a new one": the `food` inside this `def` is the same box as the one at the top. Delete it and see what happens.
 - **Names** can't have spaces. Use `_` instead: `pet_name`, `high_score`.
 
+### Button B: the pet eats
+Every time the pet eats, `food` goes down by 1. When there's none left, it's sad. Add this at the bottom:
+
+```python
+def on_button_pressed_b():
+    global food
+    food = food - 1
+    basic.show_number(food)
+    if food == 0:
+        basic.show_icon(IconNames.SAD)
+input.on_button_pressed(Button.B, on_button_pressed_b)
+```
+
+**Predict first:** `food` starts at 3. How many clicks of **B** until the sad face?
+
+You know **if** from Scratch. This is how Python spells it:
+- **`if`, then the question, then `:`.** The colon says "what's inside comes next", just as it does after `def`.
+- **The lines pushed in under it are inside the `if`:** they only run when the answer is yes. This `if` is inside a `def`, so what's inside it is pushed in twice.
+- **`==` (two equals) asks a question:** "are these the same?" One `=` puts something in a box; two `==` compares. So `food == 0` asks "is `food` 0?"
+
 ### Change it
-Flip to Blocks: where did your variables go? Then flip back and change the Python:
+Flip to Blocks: where did your variables go? And find your **if**: it's the block you know. Then flip back and change the Python:
 - Give your pet your own name for it.
-- Button B: the pet eats, so `food` goes down by 1. When `food` gets to 0, show a sad face (hint: `if food == 0:`: two equals asks a question, more on that in the next project). (Stuck on a line? Flip to **Blocks**, add the block you need, and flip back: MakeCode writes the Python for you.)
+- Keep clicking **B** after the sad face. What does `food` do? Stop it going below 0: an `if` round the `food = food - 1` line (`if food > 0:`). (Stuck on a line? Flip to **Blocks**, add the block you need, and flip back: MakeCode writes the Python for you.)
 - A shortcut: `food += 1` does the same as `food = food + 1`. Try it.
 - Try `food = "3"` (with quotes) at the top. What goes wrong, and why?
 

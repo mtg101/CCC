@@ -25,7 +25,7 @@ Seven programs to make on your own, in https://python.microbit.org/. They get ha
 
 3. **A counting robot:** a variable `count` that goes up each time you press A. Press B, and it says "You pressed it 7 times" (with the real number). Then: it gets bored, and says "Stop it!" after 10.
 
-4. **A maths quiz that talks:** pick two random numbers from 2 to 12 (`random.randint(2, 12)`, with `import random`), and say the question: "What is 7 times 8?". Then show the answer on the screen after 5 seconds. Keep score?
+4. **A maths quiz that talks:** pick two random numbers from 2 to 12 (`random.randint(2, 12)`, with `import random`), and say the question: "What is 7 times 8?". Then show the answer on the screen after 5 seconds. **Keep score:** press **A** if you got it right and **B** if you didn't; shake, and it says your score, and out of how many.
 
 5. **A sound meter on the strip:** `microphone.sound_level()` is a number from 0 (silent) to 255 (very loud). Write a function that turns it into how many lights to light:
 
@@ -51,7 +51,7 @@ Seven programs to make on your own, in https://python.microbit.org/. They get ha
 
    ![Challenge 6's bag of things: at the start, items = [] and the bag is empty; you find a torch, and items.append("torch") puts it in; you find a sword, and items.append("sword") puts that in too; at the dragon, if "sword" in items: is true, so you fight it and win.](../ideas/story_bag.png)
 
-7. **A talking door alarm:** Week 2's [door sensor](w2_door_alarm.md) on pin 2 and GND, in Python this time, and it speaks: "Who opened my box?". Start with `pin2.set_pull(pin2.PULL_UP)`, before the loop: then `pin2.read_digital()` is `0` when the magnet's close (shut) and `1` when it moves away (open). In your loop, `if pin2.read_digital() == 1:` say it. Then wait until it's shut again (`while pin2.read_digital() == 1:` with a `sleep(100)` inside), or it says it again and again. Then: a different thing to say each time, from a list.
+7. **A talking door alarm:** ask an assistant for a door sensor and two crocodile leads. Week 2's [door sensor](w2_door_alarm.md) on pin 2 and GND, in Python this time, and it speaks: "Who opened my box?". Start with `pin2.set_pull(pin2.PULL_UP)`, before the loop: then `pin2.read_digital()` is `0` when the magnet's close (shut) and `1` when it moves away (open). In your loop, `if pin2.read_digital() == 1:` say it. Then wait until it's shut again (`while pin2.read_digital() == 1:` with a `sleep(100)` inside), or it says it again and again. Then: a different thing to say each time, from a list.
 
 ---
 

@@ -26,21 +26,21 @@ Bought 21 December 2026 (4 packs of 5, Hailege MC-38): tested 22 December 2026.
 - [x] **How close?** Slide the magnet slowly towards the sensor: about how many centimetres apart does the tick come? Does it work if they're lined up end to end, or only side by side? (The tutorial says side by side.)
 - [x] **Every time?** Open and shut it 10 times: one tick and one cross each time, or does it flicker between them?
 - [x] **Not every sensor, decided 22 December 2026:** one tried, and that's enough: they're simple switches, and 20 gives 6 spares over Week 2's 14. One that doesn't work in class: swap it for a spare, and put it in a bag marked "broken".
-- [x] **The door alarm** ([Step 3](tutorials/w2_door_alarm.md#step-3-the-alarm)), with both micro:bits: the magnet taped to a box's lid, the sensor beside it. Open the lid: does the other micro:bit play the siren?
+- [x] **The door alarm** (now [the remote alarm](tutorials/w2_remote_alarm.md)), with both micro:bits: the magnet taped to a box's lid, the sensor beside it. Open the lid: does the other micro:bit play the siren?
 
 ### Week 2's remote alarm (the new layout: still to do)
 Week 2 was rewritten on 29 December 2026 as one project, [a remote alarm](tutorials/w2_remote_alarm.md), with a foil pressure pad in Today and no fruit in class. The ticks above are from the old layout: the parts are the same (clips, door sensors, the strip, radio), but these are new. **You need:** 2 micro:bits, a light strip with its JST lead, 6 crocodile leads, a door sensor, masking tape, Blu Tack and a small box with a lid.
 - [ ] **The touch sensor** ([tutorial](tutorials/w2_fruit_piano.md)): clip to clip, then a finger on each clip: a note each time? Then pin 1 clipped to a spoon, with someone else holding GND.
-- **Not the foil pressure pad, decided 29 December 2026:** it isn't tried before class, and neither are the doormat pad or the other ways to make an alarm. The door sensor is tested, so every pair has a sensor that works; if a pad doesn't, finding out why (with the club's multimeter) is part of the class.
 - [ ] **Hack it:** does a second magnet held against the door sensor keep the tick while the lid opens?
 - [ ] **The alarm** ([Steps 1 and 2](tutorials/w2_remote_alarm.md)): the skull, 4 red flashes with the siren's two notes. Is the strip steady while the notes play, and is 2 flashes a second comfortable to look at?
 - [ ] **Joined** ([Step 3](tutorials/w2_remote_alarm.md#step-3-join-them-by-radio)): open the box, and the alarm goes off, with the door sensor (the message in **on pin P2 released**). Across the room?
+- **Not the foil pressure pad** (Today's last step, after the alarm is joined), **decided 29 December 2026:** it isn't tried before class, and neither are the doormat pad or the other ways to make an alarm. The door sensor is tested, so every pair has a sensor that works; if a pad doesn't, finding out why (with the club's multimeter) is part of the class.
 - [ ] **The alarm on its battery pack:** does the strip still flash properly at brightness 40 without the USB cable? (The page says to carry it as far as its cable reaches.)
 - [ ] **The tilt alarm** (Change it): the sensor micro:bit on its battery pack, on the box. Does picking it up set off **on shake**, and does a gentle lift get past it? Try **tilt left** and the others.
 - [ ] **Two sensors at once** (Change it): two clips sharing GND, one from each side. Do both hold?
 - [ ] **Blu Tack:** does it hold the door sensor and its magnet on a box and on a door, lined up?
 - [ ] **At home, with fruit** ([the touch sensor's last section](tutorials/w2_fruit_piano.md#try-at-home-fruit)): the fruit thief alarm, a banana on foil. Does lifting it set off **on pin P1 released**? If not, it comes off the page.
-- [ ] **Time it:** can a pair get from Start here to the joined alarm in 55 minutes?
+- [ ] **Time it:** can a pair get from Start here to the joined alarm in 40 minutes? (The pressure pad comes after it, to minute 55.)
 
 ### Week 4's spy radio (written 29 December 2026: optional)
 Every program runs in MakeCode's simulator (the code tests), two micro:bits and all. One thing only real micro:bits can say:
@@ -53,8 +53,8 @@ Tried in Blocks on 22 December 2026: it works. One lesson, now on every page tha
 - [x] **The [light strip guide](christmas_lights.md)'s Blocks** (done 22 December 2026): Wiring it up, then Step 1 (the whole strip red), Step 2 (a rainbow), Step 3 (twinkle, candy cane, fill up) and Step 4 (switch patterns with the buttons). Do they all work as the guide says, at brightness 40?
 
 ### Radio and the strip, with both micro:bits
-- [x] **A remote control** ([Week 2's Today](week_2.md#today), step 4): A on one micro:bit sends 1, the other's strip goes red.
-- [x] **Lights that hear a message** ([Week 2's Today](week_2.md#today), step 4): the strip flashes when a message arrives.
+- [x] **A remote control** (now in [Week 2's More](week_2.md#more)): A on one micro:bit sends 1, the other's strip goes red.
+- [x] **Lights that hear a message** (now in [Week 2's More](week_2.md#more)): the strip flashes when a message arrives.
 - [x] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
 
 ## Session 2: at home: Week 5 on a real micro:bit

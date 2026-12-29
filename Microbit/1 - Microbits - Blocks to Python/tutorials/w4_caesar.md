@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Blocks to Python
 ## Caesar's own cipher, with letters
-Your codebook can only say the phrases that are in it. Julius Caesar's cipher scrambles **any** words, one letter at a time: with the key 3, every A becomes D, every B becomes E, and so on along the alphabet. Both of you in **Python**, in MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
+Your codebook can only say the phrases that are in it. Julius Caesar's cipher (he led the armies of ancient Rome, over 2,000 years ago, and sent his secret orders this way) scrambles **any** words, one letter at a time: with the key 3, every A becomes D, every B becomes E, and so on along the alphabet. Both of you in **Python**, in MakeCode: https://makecode.microbit.org/ · Stuck on a name? The [cheat sheet](../cheatsheet.md).
 
 ![Caesar's cipher with the key 3: the alphabet written out twice, the second one moved 3 along, so A becomes D, B becomes E, and at the end X, Y and Z wrap round to A, B and C. RIVER becomes ULYHU.](../ideas/caesar_shift.png)
 
@@ -62,7 +62,7 @@ Your double cipher gave two messages from the same numbers. With letters that's 
 
 So send just the word `"RIVER"`. With your real key, your partner reads RIVER. The **fake key** is your key take away the word's number (if that's below 0, add 26): for RIVER with key 3, 3 take away 9 is -6, add 26 is **20**. Put `KEY = 20` on the receiving micro:bit, and it reads ARENA. "We're meeting at the arena. Honest."
 
-Can you find a magic word of your own? Change the **A** button to show `shift("CAT", 1)`, then 2, then 3...
+Can you find a magic word of your own? Change the **A** button to show `shift("CAT", 1)`, then 2, then 3... Tired of that? You know a better way: a loop. `for key in range(1, 26):` with the show line pushed in under it, using `key` where the number was. Then try a list of words.
 
 ---
 

@@ -14,7 +14,7 @@ When a running program hits an error, the micro:bit **scrolls a message across i
 **Try it:** in your 8-ball, misspell `answers` as `anwsers` on the `random.choice` line. **Predict first:** will it go wrong as soon as you press **▶**, or only when you shake it? Press **▶** and shake it in the simulator (then on your micro:bit, if you like: [send it](../week_5.md#send-it-to-your-microbit)), and watch. Which line does it say? (The editor may spot it first, with a red squiggle: run it anyway, and read the line number.) (`NameError` means "I don't know that name".) Fix it.
 
 ### Wrong answers: make it tell you, with `print`
-In Week 4, MakeCode's **debugger** let you run your code one line at a time and watch the variables. This editor doesn't have one. So programmers use the oldest trick there is, and it works on every computer: make the program **tell you what it's doing**.
+MakeCode has a **debugger**, which runs your code one line at a time (it's in Week 4's More). This editor doesn't have one. So programmers use the oldest trick there is, and it works on every computer: make the program **tell you what it's doing**.
 
 `print` sends a line of text from the micro:bit back to the laptop (not to the lights). The text arrives in a panel called **serial**: think of it as a message channel along the USB cable.
 
@@ -35,4 +35,4 @@ Pick the variable you're unsure about, `print` it just before the line that goes
 
 ---
 
-Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: [the light strip, in Python](w5_light_strip.md).
+Done? Go back to the tab with [Week 5's page](../week_5.md) for this week's big project: [a talking adventure](w5_story.md).

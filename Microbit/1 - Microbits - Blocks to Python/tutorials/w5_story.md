@@ -152,4 +152,4 @@ It's your story now. Some ideas:
 
 ---
 
-Done? Go back to the tab with [Week 5's page](../week_5.md), and try **More**.
+Done? Go back to the tab with [Week 5's page](../week_5.md) for the next one: [the light strip, in Python](w5_light_strip.md).

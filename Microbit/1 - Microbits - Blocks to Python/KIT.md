@@ -31,7 +31,7 @@ Used in: [Week 1](week_1.md), at the start.
 | Breadboard with OLED screen and light strips | 1 | **Ours** (Kuro's), from [Python Hackers](../2%20-%20Microbits%20-%20Python%20Hackers/README.md). Without it: leave it out. |
 
 ## Week 2: Alarming! (per pair, so 6 sets for 12 students, plus a spare set)
-Used in: [Week 2](week_2.md): [the touch sensor](tutorials/w2_fruit_piano.md), [the door sensors](tutorials/w2_door_alarm.md) (a real one, and a pressure pad made of card and foil), [the remote alarm](tutorials/w2_remote_alarm.md) with the light strip ([the guide](christmas_lights.md)), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, pressure pad, speaker and headphones).
+Used in: [Week 2](week_2.md): [the touch sensor](tutorials/w2_fruit_piano.md), [the door sensor](tutorials/w2_door_alarm.md), [the remote alarm](tutorials/w2_remote_alarm.md) with the light strip, then [a pressure pad made of card and foil](tutorials/w2_door_alarm.md#step-3-make-your-own-from-foil) ([the guide](christmas_lights.md)), and [more with clips](tutorials/w2_more_with_clips.md) (the pencil, pressure pad, speaker and headphones).
 
 | Item | Per pair | For 7 sets (6 pairs and a spare) | Notes |
 |---|---|---|---|
@@ -44,6 +44,7 @@ Used in: [Week 2](week_2.md): [the touch sensor](tutorials/w2_fruit_piano.md), [
 | Kitchen foil (plain: non-stick foil's coating doesn't conduct) | 2 pieces the size of a hand | a roll | **Ours** (Kuro's, bought 28 December 2026). For [the foil pressure pad](tutorials/w2_door_alarm.md#step-3-make-your-own-from-foil), a Today step: a folded piece inside each half of the card. Also the doormat pad in More. |
 | A small box with a lid (a delivery box is fine) | 1 | 7 | **Ours** (from the recycling: Kuro brings them). What the door sensors guard. A book or a pencil case does too. |
 | Masking tape and scissors; Blu Tack | | a roll and a pair or two between the class; a pack | **Ours** (given by Kuro, 28 December 2026). Tape for the pressure pad's foil; tape or Blu Tack to fix the real door sensor and its magnet. |
+| A multimeter with a beep (continuity) setting | | 1 | **Ours**. For a foil pressure pad that won't work: the guide's [Week 2 card](assistant_guide.md) says how. Touch the two probes together first: a beep means it's working. |
 | Card (a cereal box or a delivery box is fine) | 1 piece, about the size of two hands | 7, and more for doormats | **Ours** (from the recycling: Kuro brings it). Folded in half for the foil pressure pad, a Today step. Also the doormat pad in More with clips: two hand-sized pieces covered in foil, kept apart by folded card. |
 
 ## Week 5: Real Python (one strip between two)
@@ -54,7 +55,7 @@ The same strips and crocodile leads as Week 2, shared between neighbours: 4 croc
 ## Week 6: Radio Treasure Hunt (per pair)
 Used in: [Week 6](week_6.md): [the beacon](tutorials/w6_beacon.md) and [the detector](tutorials/w6_detector.md).
 
-Two micro:bits per pair (one beacon, one detector), **both with battery packs**, and a sticky note with the pair's group number. No strips for the hunt, but bring the bags from Week 2 (strips, crocodile leads and door sensors) for **Anything micro:bit** in More: it's the last class, so anyone can try them again. The whiteboard and a marker (**Ours**: the classroom's), for the class board of signal strengths.
+Two micro:bits per pair (one beacon, one detector), **both with battery packs**, and a sticky note with the pair's group number. Squared paper and pencils (**Ours**), for designing the beacon's animation and writing down the detector's numbers. No strips for the hunt, but bring the bags from Week 2 (strips, crocodile leads and door sensors) for **Anything micro:bit** in More: it's the last class, so anyone can try them again. The whiteboard and a marker (**Ours**: the classroom's), for the class board of signal strengths.
 
 ### Assistant prep
 - Plug a 3-pin JST lead onto each strip's **input** plug (the arrows on the strip point away from it). Kuro strips the last 1 cm of each lead's three wires beforehand. On ours, across the plug: **white** GND, **green** data in the middle, **red** power. **Don't cut the strips:** they stay whole, one 30-light strip per pair (decided 22 December 2026).

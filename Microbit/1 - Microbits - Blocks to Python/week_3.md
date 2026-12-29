@@ -35,7 +35,7 @@ Here's how your dice's blocks became Python:
 ![One block, two jobs. On the left, the blocks: on shake, with show number pick random 1 to 6 inside it. On the right, the Python: def on_gesture_shake(): and basic.show_number(randint(1, 6)) in green, then input.on_gesture(Gesture.SHAKE, on_gesture_shake) in orange. Between them, two labels with arrows both ways: when points to shake in the block and to the orange line, and what to do points to show number and to the green lines. The two arrows into the Python cross. Underneath: what to do, show a random number; Python puts this first, and def gives these steps a name, on_gesture_shake. When: when it's shaken, do the on_gesture_shake steps; Python puts this last.](ideas/blocks_to_python.png)
 
 **on shake** does two jobs: **when** (when it's shaken) and **what to do** (show a random number). Python writes them as two parts, the other way round: first the **what** (green, starting with `def`), then the **when** (orange). Three more things to spot:
-- **The word before the dot is the drawer the block came from:** `basic.` is **Basic**, `input.` is **Input**. (`randint` is **pick random**: "rand" for random, "int" for integer, a whole number.)
+- **The lower-case word before the dot is the drawer the block came from:** `basic.` is **Basic**, `input.` is **Input**. **Names with capitals are choices from a block's menu:** `Gesture.SHAKE` is **shake**, picked from **on shake**'s list. (`randint` is **pick random**: "rand" for random, "int" for integer, a whole number.)
 - **Pushed in means inside.** `basic.show_number` is pushed in because it's inside **on shake**. In Python, the indent is the block.
 - **Brackets `( )` hold what goes in the block's gap:** `randint(1, 6)` sits in **show number**'s brackets, as **pick random** sits in its gap.
 
@@ -84,7 +84,7 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 
 Same shape as the dice: each `def` is the inside of a block, the pushed-in lines are what's inside it, and the line after says when to do it. The first line isn't in a `def`, so it's **on start**.
 
-**Stuck on a line?** Flip to **Blocks**, drag in the block you need, and flip back: MakeCode writes the Python for you. Type **A** yourself, though: that's how you learn the shape. Use the trick for **B** if you're slow.
+**Stuck on a line?** Flip to **Blocks**, drag in the block you need, and flip back: MakeCode writes the Python for you. Type **A** yourself, though: that's how you learn the shape. The trick is fine for **B**.
 
 **More blocks, and their Python.** It's always the same pattern: the block's name with `_` for spaces, after its drawer's name.
 
@@ -168,19 +168,31 @@ input.on_button_pressed(Button.A, on_button_pressed_a)
 **Change it:** make **roll** play a sound as well (in **Music**). It works on shake *and* on A, and you only changed one place: that's why coders love functions.
 
 ### Struggling with Python?
-Typing code is new, and it's fine if it's slow. Some ways in:
-- **Build it in Blocks first, then flip.** Every program on this page can be made in Blocks: build it, flip to **Python**, and find each block's line. Then change one thing in the Python (a number or a word) and flip back.
-- **Type just the inside:** drag in the **on button** block in Blocks, flip, and type only the line that goes inside it.
-- **Reading counts:** step 1 and the bug hunt are about reading Python, not typing it.
-- Ask an assistant: there's always something to do in Blocks, and the Python can wait.
+Typing code is new, and it's fine if it's slow. **Blocks is always allowed.** Every program on this page can be made in Blocks, so here's the whole hour with almost no typing. Go in order:
+1. **Start here, the dice:** it's all Blocks. Build it, and flip it to Python.
+2. **Step 1:** read the Python. For **Change it**, don't type: flip to **Blocks**, click **shake** on the **on shake** block, and pick **logo up**. Then flip to **Python**: what changed?
+3. **Step 2, Hello:** build it in **Blocks** (the picture under the code shows the blocks). Flip to **Python**, and find each block's line. Your lines may be in a different order from the page: that's fine. Then change one word in the Python, like the name, and flip back.
+4. **Step 3, the bug hunt:** bugs 1, 2 and 5 are only deleting. Predict, delete, read the squiggle, then **Ctrl+Z** puts it back.
+5. **Step 4, variables:** the Counter is built in Blocks. The hungry pet can be built in Blocks too:
+   - Make two variables, **pet** and **food** (**Variables** → **Make a Variable...**).
+   - In **on start**: **set pet to** "Biscuit" (a text block, from **Text**, under **Advanced**), **set food to** 3, then **show string** with **pet** in it.
+   - In **on button A pressed**: **change food by 1**, then **show number** with **food** in it.
+   - Flip to **Python**, and find your two variables. Then do the pet's **Change it** in Blocks.
+6. **Step 5, functions:** **Make your own** is made in Blocks: the `roll` function, and its **Change it**.
+
+**Want to type a little?** Drag in the **on button** block in Blocks, flip, and type only the line that goes inside it.
+
+Stuck, or finished? Ask an assistant. The Python can wait.
 
 ### More
-- **[A pet to look after](tutorials/w3_pet_project.md):** grow your hungry pet into a big program, with food, fun, moods, sleep and sounds.
+**Finished fast?** The hard ones are at the bottom: **A pet to look after** (about 40 lines of Python) and the **Challenges**.
+
 - **[Guess the Python](tutorials/w3_guess_the_python.md):** build some blocks, guess what the Python looks like, then flip and check.
 - The official **[micro:bit pet](https://microbit.org/projects/make-it-code-it/microbit-pet/)**: another pet that needs looking after. How is it different from your hungry pet? Borrow an idea.
-- **[Challenges: Python first](tutorials/w3_challenges.md):** seven to try, getting harder. Type them in Python, and only flip to Blocks at the end: a thermometer with opinions, a rocket launch, your own `def`, a stopwatch, higher or lower...
 - The official **[Graphical dice](https://microbit.org/projects/make-it-code-it/graphical-dice/)**: Week 1's dice, with dots instead of numbers.
 - The official **[Rock, paper, scissors](https://microbit.org/projects/make-it-code-it/rock-paper-scissors/)**: the classic game, for two players with two micro:bits.
+- **[A pet to look after](tutorials/w3_pet_project.md):** grow your hungry pet into a big program, with food, fun, moods, sleep and sounds.
+- **[Challenges: Python first](tutorials/w3_challenges.md):** seven to try, getting harder. Type them in Python, and only flip to Blocks at the end: a thermometer with opinions, a rocket launch, your own `def`, a stopwatch, higher or lower...
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Download it to your micro:bit

@@ -2,6 +2,8 @@
 ## The treasure hunt in Blocks
 **Struggling with Python?** That's fine: make your beacon and detector in **MakeCode**, in **Blocks**, and flip to Python whenever you want to see what you made. The hunt, the measuring and the rules are the same as on [Week 6's page](../week_6.md).
 
+**Decide together, as a pair:** make both your micro:bits in Blocks, or both in Python. A partner who wants Python can flip to **Python** at any time, to read it and change it there.
+
 Open MakeCode: https://makecode.microbit.org/ and start a **New Project** on each laptop. [Download it](../../connecting.md) to your micro:bits the same way as in Weeks 1 to 4. Ask an assistant for your pair's **radio group number** first.
 
 ![The beacon's blocks: on start sets the radio group; forever sends a number by radio, shows a radio tower and its waves, then pauses.](../images/week_6/blocks_beacon.png)
@@ -64,6 +66,8 @@ radio.set_group(7)
 The same as everyone's: follow [Step 3 on the detector page](w6_detector.md#step-3-measure-it), and write down the strength in five places. Then choose your **NEAR** (right next to it) and **FAR** (as far as you're allowed) from your numbers, or the class's.
 
 ### Step 4: warmer, colder
+**This step is "make it better".** The hunt works with Step 2's number alone: the closer it is to 0, the closer you are. Short of time, or is this step too much? Skip it, and hunt with Step 2's detector.
+
 Turn the strength into a level from 0 (far) to 9 (right here), with a beep that gets higher as you get closer.
 1. **Three variables:** **NEAR**, **FAR** and **level**. In **on start**: **set NEAR to** -46 and **set FAR to** -100 (or your own numbers from Step 3).
 2. In **on radio received**, in place of the **show number**:
@@ -102,7 +106,9 @@ The `= 0` lines are MakeCode setting up each variable first, before **on start**
 </details>
 
 ### The hunt
-Back to [Week 6's page](../week_6.md) for teaming up and the hunt: change your detector's group number to the other pair's beacon's. **Team up with another pair who made theirs in Blocks if you can:** a detector made in Blocks may not hear a beacon made in Python, as they send their messages differently. No Blocks pair to team up with? The other pair can make this page's beacon in MakeCode for the hunt: it's quick.
+Back to [Week 6's page](../week_6.md) for teaming up and the hunt: change your detector's group number to the other pair's beacon's. **Team up with another pair who made theirs in Blocks if you can:** a detector made in Blocks may not hear a beacon made in Python, as they send their messages differently. 
+
+**No Blocks pair to team up with?** Nobody has to make anything again. Swap beacons to hide: each pair hides the **other** pair's beacon, and hunts for its **own**. Keep your detector's group number as it is. Something still not working? Ask an assistant: they have a Blocks beacon ready to lend.
 
 ### More
 - **Signal bars:** swap the **show number** for **plot bar graph of** level **up to** 9 (in **Led**).

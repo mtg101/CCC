@@ -12,6 +12,10 @@ Back to the [course summary](README.md) (students' and families' page too) · Th
 - **Most of the hour:** the page's **Today** list (a good hour), then **More** for anyone who finishes. Nobody's expected to finish More.
 - **Last 5 minutes:** leave something running to show their family at pickup, and take the code home: **Share** in MakeCode (Weeks 1 to 4), or the [take-your-code-home page](https://mtg101.github.io/CCC/code) (Weeks 5 and 6). Both are in [Keeping your projects](../saving.md). Weeks 2 and 5: clips and strips back in the bags.
 
+**Before your first class** (an hour or so, once):
+- **New to Python?** In MakeCode's simulator, do Week 3's [type one yourself and bug hunt](week_3.md). Then, in python.microbit.org, Week 5's [What's different](tutorials/w5_whats_different.md) and [When it goes wrong](tutorials/w5_when_it_goes_wrong.md). And the night before each of Weeks 4 to 6, type that week's main programs yourself: it's the quickest way to know where students get stuck.
+- **New to micro:bits?** Pair one and download to it ([Connecting your micro:bit](../connecting.md)). Flip Week 3's dice from Blocks to Python and back. Clip a light strip on ([the light strip guide](christmas_lights.md)). Send a program from python.microbit.org once, and open its **Show serial**.
+
 **How to help:**
 - **Let them drive.** Hands off their mouse and keyboard: point and ask questions. "What are you trying to do? What happens instead?"
 - **"I'm done!"** Ask a change it question first: "What if you change *that number*? Guess first." "Can it happen on a different button?" "What would make it a game?" "What does that line do? What if you delete it?"
@@ -21,6 +25,7 @@ Back to the [course summary](README.md) (students' and families' page too) · Th
 - **Watch for the quiet ones**, who never ask: go over and ask what they're making.
 - **Done everything?** Ask (never tell) them to help someone stuck, by the same rule: the other student drives.
 - **Make it work for everyone:** name things by place as well as colour (the strip's middle wire, for colour-blind students); offer "you aim, I squeeze" with crocodile clips.
+- **A student with their own idea** (every week's More ends "Your own idea?"): get them to say it as "when ___, then ___", and to type the first small step themselves. The kit they can use is this week's bags, the door sensors and the battery packs. The robot, the screens and the breadboard are Kuro's own: ask him first. If the idea's beyond you, pass them to an assistant who codes: this, and More, are where a coder is most use.
 - **Can't fix it?** Ask another assistant, then the teacher.
 
 **Our ways:**
@@ -42,7 +47,7 @@ Back to the [course summary](README.md) (students' and families' page too) · Th
 - **Screen too small?** **Ctrl** and **-** zooms out (**Ctrl** and **0** puts it back). Laptop running low: one of the club's USB-C chargers.
 
 # Week by week
-Today is the core; More is for anyone who finishes. The answers are in a fold-out at the end of each card.
+Today is the core; More is for anyone who finishes. The answers are in a fold-out at the end of each card for Weeks 3 to 6.
 
 ## Week 1: Hello micro:bit
 - **Today:** Start here (a flashing heart), then the tour of MakeCode's own tutorials, or, for students who came to December's one-off micro:bit class, straight to **Invent a machine**. Games in More.
@@ -51,13 +56,13 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
 - **Ask:** for Invent a machine, "when ___ happens, and ___, then ___?"
 
 ## Week 2: Alarming! (pairs)
-- **Today:** one project, a **remote alarm** (rewritten 29 December 2026). A radio message first, then three sensors on one micro:bit (a touch sensor, a real door sensor, and a pressure pad they make from folded card and foil), the alarm on the other (the light strip and a siren), then joining them by radio. Pairs do every step together. Getting half way is fine: they've still built sensors that work. No fruit in class any more: the fruit piano is a try-at-home idea on the touch sensor's page.
+- **Today:** one project, a **remote alarm** (rewritten 29 December 2026). A radio message first, then two sensors on one micro:bit (a touch sensor, then a real door sensor), the alarm on the other (the light strip and a siren), then joining them by radio: **every pair should have a remote alarm by about minute 40**. Last, a second sensor for it: a pressure pad they make from folded card and foil (reordered 29 December 2026, so the alarm works before the craft step; the pad is Step 3 of the door sensor's page, and pairs come back to it). Pairs do every step together. A pair that never reaches the pad has still made a remote alarm, and a pair that gets half way has still built sensors that work. No fruit in class any more: the fruit piano is a try-at-home idea on the touch sensor's page.
 - **Set up:** a group number per pair; a bag per pair (a light strip, 2 door sensors with magnets, 8 crocodile leads); a small box with a lid and a piece of card per pair; kitchen foil, masking tape, scissors and Blu Tack to share; a soft pencil and paper.
 - **Watch for:**
   - Missing or strangers' messages: always the group number.
   - The foil pressure pad: foil folded three or four times (thin foil tears in a clip), no tape where the foils touch, and the clips on opposite sides so they can't touch each other. A tick all the time means the foils already touch: open the fold wider. Plain foil only: non-stick doesn't conduct.
   - **The pad isn't tried before class** (decided 29 December 2026), so some won't work first time, and that's fine: finding out why is the lesson. Bring the club's multimeter: on its beep (continuity) setting, touch a probe to each foil and press the pad. A beep means the pad's fine, so look at the clips and the code; no beep means the foils aren't meeting, or there's tape between them. Let the student hold the probes. A pair that's stuck carries on with the door sensor, which is tested.
-  - **The two sensors work opposite ways round**, on purpose: the door sensor's alarm is **on pin P2 released** (it opens), the pad's is **on pin P2 pressed** (the foils touch). A pair whose alarm goes off when the box shuts has the message in the wrong one.
+  - **The two sensors work opposite ways round**, on purpose: the door sensor's alarm is **on pin P2 released** (it opens), the pad's is **on pin P2 pressed** (the foils touch). A pair whose alarm goes off when the box shuts, or when they let go of the pad, has the message in the wrong one (the pad's page has them find this out, then move it).
   - Two micro:bits, two projects: the commonest slip is downloading the alarm's code to the sensor micro:bit. And on the alarm, **set strip** must stay the first block in **on start**.
   - The door sensor's magnet must be close and side by side: the commonest "it doesn't work".
   - The strip: brightness 40 or less, and no flashing faster than about 3 a second.
@@ -98,6 +103,17 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
 
 <details><summary>Week 4 answers (click to expand)</summary>
 
+**The mission:**
+- **Part 1, the list:** `codebook[1]` shows "No" (the numbers start at 0); `[0]` is "Yes", `[2]` is "Run!", and `[3]` shows `undefined`: there's nothing there, and nothing's broken.
+- **Part 1, add 4 phrases:** the Blocks partner who hasn't changed **if code > 5** to 9 can only send phrases 0 to 5: the new ones can't be reached.
+- **Part 2:** with the 10 phrases, `message = [2, 8, 9]` says "Meet at the library", "Tonight", "Trust nobody". New phrases go on **both** micro:bits because the one receiving looks the number up in its own copy.
+- **Part 3, be Eve** (message 2, 8, 9 and key 3, so 5, 11, 12 on the radio): key 5 reads "Yes", "All clear", "Help!"; key 0 reads "Run!", `undefined`, `undefined`. A pair's own message gives other nonsense.
+- **Part 3, flip to Blocks:** the key is one block, **set KEY to 3**, and one line in Python. Changing it is as quick in either: that's what a variable is for.
+- **Part 4:** the fake key is the real key add 5. With key 3, `message = [5, 8, 9]` is 8, 11, 12 on the radio; key 8 reads it as "Meet at the park", "Tomorrow", "Bring a friend".
+- **Part 5, "which one is real?":** you can't tell from the message: that's the point of a double cipher. A good answer: go to both places, or wait and see which key they use next time.
+- **"Ask an assistant which" (programs that go partly grey in Blocks):** Caesar's cipher with letters; the 7 times table in Two races; the list of pictures in Loops and lists; Read the code 4; Challenges 3 and 6. Nothing in the mission. A grey block still runs: it just can't be shown as blocks.
+
+**More:**
 - **Read the code:** 10; 0, 1, 2; fish; 10; 25.
 - **The debugger's two bugs:** `randint(0, 5)` (should be 1 to 6), and button **B** where it should be **A**.
 - **Challenge 3:** without `if speed > 100`, pressing A again and again takes the pause to 0 and below.
@@ -105,7 +121,7 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
 </details>
 
 ## Week 5: Real Python
-- **Today:** python.microbit.org: make it talk, what's different from MakeCode (a `while True:` loop that keeps checking, instead of "on button pressed"), a talking 8-ball, finding bugs with `print`, the light strip with their own function, then **a talking adventure**.
+- **Today:** python.microbit.org: make it talk, what's different from MakeCode (a `while True:` loop that keeps checking, instead of "on button pressed"), a talking 8-ball, finding bugs with `print`, then **a talking adventure**, the week's big project (before the strip since 29 December 2026, so it gets a good 15 minutes and not the last 10), then the light strip with their own function, for whoever gets there.
 - **Set up:** the strips and clips, one strip between two neighbours.
 - **Watch for:**
   - **No events in MicroPython:** make sure everyone's typed the button program before the 8-ball, or its loop is a mystery.
@@ -133,7 +149,7 @@ Today is the core; More is for anyone who finishes. The answers are in a fold-ou
   - The simulator can't show distance: test on real micro:bits.
   - The first steps scroll the strength, slowly and behind: Step 4 fixes it.
   - `NEAR` closer to 0 than `FAR` (-46 and -100), or the levels count backwards.
-  - A Blocks detector may not hear a Python beacon: Blocks pairs team up together.
+  - A Blocks detector may not hear a Python beacon: Blocks pairs team up together. Only one Blocks pair? No pair rebuilds its beacon: each pair hides the other pair's beacon and hunts for its own. Have a Blocks beacon ready to lend as well, made before class on a spare micro:bit from [the Blocks page](tutorials/w6_blocks.md#step-1-your-beacon).
 - **Call time** 10 minutes before the end: everyone back with both micro:bits, nothing left hidden.
 
 <details><summary>Week 6 answers (click to expand)</summary>
@@ -157,7 +173,7 @@ At our club the kit's already in the cupboard; somewhere else, start with [BOM.m
   - to send families the [course page](README.md), by its short link, mtg101.github.io/CCC/mb-btp: no micro:bit needed at home (the simulator), no logins, and code goes home as a QR code, so a family's phone at pickup helps ([Keeping your projects](../saving.md));
   - about students' needs: epilepsy and flashing lights (the strips), hearing, colour vision, a quieter seat;
   - who buys replacement **AAA batteries**.
-- **Assistants new to Python:** an hour in the simulator: Week 3's [type one yourself and bug hunt](week_3.md), Week 5's [What's different](tutorials/w5_whats_different.md) and [When it goes wrong](tutorials/w5_when_it_goes_wrong.md).
+- **Assistants:** point them at [Before your first class](#helping-in-class): one list for those new to Python, one for those new to micro:bits.
 
 **The week before Week 1:** click through every week's links on the club laptops (MakeCode moves tutorials), send the assistants this guide, make the radio group sticky notes ([which numbers](#radio-group-numbers)), and check the batteries.
 
@@ -173,10 +189,10 @@ At our club the kit's already in the cupboard; somewhere else, start with [BOM.m
 | Week | By about 10 minutes in | Then | Last 5 to 10 minutes |
 |---|---|---|---|
 | 1 | Start here | The tour or Invent a machine | Share |
-| 2 | Radio Start here | Touch sensor by 15, door sensor by 25, pressure pad by 35, the alarm's strip and siren by 45, joined by 55 | Unclip and bag up, Share |
+| 2 | Radio Start here | Touch sensor by 15, door sensor by 22, the alarm's strip and siren by 33, joined by radio by 40, the pressure pad 40 to 55 | Unclip and bag up, Share |
 | 3 | Start here | Read by 15, type by 30, bug hunt by 40, variables by 55; functions if there's time | Share |
-| 4 | Part 1's list, on the page | Codebook by 20, the gate by 27, a whole message by 35, the cipher by 42, the double cipher by 50, spy radio | The Blocks chat at 55, Share |
-| 5 | Talking | What's different by 20, 8-ball by 28, bugs by 35, strip by 45, the adventure | Unclip, take code home |
+| 4 | Part 1's list, on the page | Codebook by 20, the gate by 27, a whole message by 35, the cipher by 42 (Parts 1 to 3: a good hour, and the handout says so); then the double cipher and spy radio, for whoever gets there | The Blocks chat at 55, Share |
+| 5 | Talking | What's different by 20, 8-ball by 28, bugs by 35, the adventure to 50, then the strip for whoever gets there | Unclip, take code home |
 | 6 | The beacon | Detector by 20, measured and tuned by 35, hunting 35 to 50 | Back, the chat and the demo |
 
 ## Running it yourself

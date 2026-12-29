@@ -1,10 +1,10 @@
 # Week 2 · micro:bits: Blocks to Python
 ## A door sensor, and a pressure pad you make
-A box that knows when it's been opened, with a real burglar alarm's door sensor on crocodile clips. Then a sensor you make yourself, from card and kitchen foil: a pressure pad, which knows when it's been pressed or stepped on. Later, either one sets off your [remote alarm](w2_remote_alarm.md). MakeCode: https://makecode.microbit.org/
+A box that knows when it's been opened, with a real burglar alarm's door sensor on crocodile clips (Steps 1 and 2). It's the sensor for your [remote alarm](w2_remote_alarm.md). Once that works, come back here for Step 3: a sensor you make yourself, from card and kitchen foil. It's a pressure pad, which knows when it's been pressed or stepped on. MakeCode: https://makecode.microbit.org/
 
 ![A door alarm: a door sensor on a box, its magnet on the lid, clipped to pin 2 and GND of one micro:bit. When the lid opens, the magnet moves away, the micro:bit sends a message by radio, and the partner's micro:bit plays a siren.](../ideas/door_alarm.png)
 
-**You need:** the micro:bit with your touch sensor on it and its 2 crocodile leads, a **door sensor** (two white plastic blocks: the **sensor**, with two wires, and its **magnet**), a small box with a lid, and for Step 3 a piece of card (about the size of two hands), kitchen foil and masking tape.
+**You need:** the micro:bit with your touch sensor on it and its 2 crocodile leads, a **door sensor** (two white plastic blocks: the **sensor**, with two wires, and its **magnet**), and a small box with a lid. For Step 3, later: a piece of card (about the size of two hands), kitchen foil and masking tape.
 
 **How it works:** inside the sensor is a tiny switch. When the magnet's close, it pulls the switch shut, and that joins its two wires, just like touching your two clips together joined pin 1 to GND. Move the magnet away (open the door) and the switch springs open. Real burglar alarms use exactly these, on doors and windows.
 
@@ -20,26 +20,33 @@ A box that knows when it's been opened, with a real burglar alarm's door sensor 
 3. **Predict first:** bring the magnet right up to the sensor, lined up side by side. Which picture will show? Then pull the magnet away. Which one now?
 4. [Download it](#download-it-to-your-microbit) and try it. **Did it work?** A tick when the magnet's close, a cross when it moves away. Nothing happens? Touch the two clips together, then pull them apart: a tick and a cross means the code's fine, so look at the magnet (close enough? lined up with the sensor?) and the clips.
 
-**That's the real one.** Now make your own.
+**That's the door sensor.** Stop here, and go back to the tab with [Week 2's page](../week_2.md) for the next one: the alarm. Come back for Step 3 when your remote alarm works.
 
 ### Step 3: make your own from foil
-What's inside that white block? A switch: two bits of metal that touch. You can make one. Yours is a **pressure pad**: press it, or step on it, and its two foils touch.
+**Do this when your [remote alarm](w2_remote_alarm.md) works.** It's a second sensor for it.
+
+What's inside the door sensor's white block? A switch: two bits of metal that touch. You can make one. Yours is a **pressure pad**: press it, or step on it, and its two foils touch.
 
 ![A pressure pad made of foil, from the side: card folded in half, with foil inside each half, one foil clipped to pin 2 and the other to GND. Not pressed, the fold holds the foils apart, and the micro:bit shows a cross. Pressed, the two foils touch, and it shows a tick.](../ideas/foil_sensor.png)
 
 1. **Fold it:** fold a piece of card in half, like a birthday card (a cereal box or a delivery box is fine). Let go: it springs open a little.
-2. **Foil inside:** tear off two pieces of kitchen foil and fold each one over three or four times: thin foil tears in a crocodile clip, and folded foil doesn't. Tape one inside each half of the card, so they face each other, with an end of each sticking out of the side for a clip: one out of the left, one out of the right, so the clips can't touch each other. Keep the tape to the edges: tape doesn't conduct.
-3. **Swap the sensor:** unclip the real door sensor. Clip the **pin 2** lead onto one foil's end and the **GND** lead onto the other's.
-4. **Predict first:** it's the same code. Press the pad shut. Which picture will show? Then let go.
-5. Try it. **Did it work?** A tick while it's pressed, a cross when you let go.
+2. **Fold the foil:** tear off two pieces of kitchen foil. Fold each one over three or four times: thin foil tears in a crocodile clip, and folded foil doesn't.
+3. **Tape it in:** tape one foil inside each half of the card, so they face each other. Keep the tape to the edges: tape doesn't conduct.
+4. **Leave an end out:** an end of each foil sticks out of the side of the card, for a clip. One out of the left, one out of the right, so the clips can't touch each other.
+5. **Swap the sensor:** unclip the door sensor from the sensor micro:bit. Clip the **pin 2** lead onto one foil's end and the **GND** lead onto the other's.
+6. **Predict first:** it's the same code. Press the pad shut. Which picture will show? Then let go. And when will the alarm go off?
+7. Try it. **Did it work?** A tick while it's pressed, a cross when you let go.
    - **A tick all the time?** The foils are touching already: bend the fold open wider, or tape a little roll of card inside, next to the fold, as a spring.
    - **Never a tick?** Pinch the two foils together with your fingers. A tick now means they don't meet when you press: move one, or make it bigger. Still nothing: is there tape where they touch?
 
 **It's the other way round!** The door sensor's circuit is joined while all's well, and **breaks** when someone opens the box. Your pad's circuit is broken while all's well, and **joins** when someone steps on it. So the door sensor's alarm goes in **on pin P2 released**, and the pad's in **on pin P2 pressed**. Real alarms use both kinds.
 
+8. **Fix the alarm:** did it go off when you let go? That's too late! Move **radio send string** "ALARM" out of **on pin P2 released** and into **on pin P2 pressed**, under the tick. [Download it](#download-it-to-your-microbit) to the sensor micro:bit, and press the pad. A tick but no alarm? Check **radio send string** is inside **on pin P2 pressed**.
+9. **Guard something:** put your pad on the floor in front of the box, under a sheet of paper, a mat or a cushion. One of you guards, one of you is the burglar. Then swap. Which makes the better alarm, the pad or the door sensor?
+
 **Talk about it:** where would you hide your pad? Why do real alarms hide the door sensor's switch inside a plastic block, and use a magnet to work it?
 
-**That's both sensors.** Go back to the tab with [Week 2's page](../week_2.md) for the next one: the alarm.
+**That's everything in Today:** a remote alarm, and a sensor you made yourself. Go back to the tab with [Week 2's page](../week_2.md), and pick something from **More**.
 
 ### Change it
 - **Other ways to make an alarm:** both sensors work the other way round too. How many alarms can you think of? Some to start you off:

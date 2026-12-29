@@ -29,17 +29,22 @@ Agree the plan and the test, one of you builds while the other tests, then swap.
 - Come back to the classroom when an assistant calls time.
 
 ### Struggling with Python?
-That's fine: **[the treasure hunt in Blocks](tutorials/w6_blocks.md)** makes the beacon and detector in MakeCode, in Blocks, with the same measuring, rules and hunt. A detector made in Blocks may not hear a beacon made in Python, so team up with another pair who used Blocks if you can (that page says what to do if not).
+That's fine: **[the treasure hunt in Blocks](tutorials/w6_blocks.md)** makes the beacon and detector in MakeCode, in Blocks, with the same measuring, rules and hunt.
+- **Decide together, as a pair.** Make both your micro:bits the same way, Blocks or Python: a detector made in Blocks may not hear a beacon made in Python. A partner who wants Python can flip to **Python** in MakeCode at any time, to read it and change it there.
+- **Step 4 on that page is "make it better":** the hunt works with Step 2's number alone.
+- **For the hunt,** team up with another pair who used Blocks if you can. If not, nobody makes their beacon again: that page says how.
 
 ### More
+**Finished fast?** The hard ones are at the bottom of each list: the **Challenges**, **Tests that check your code for you**, and the robot.
+
 For while the other pair is hiding, after the hunt, or if you finish early. For the official projects, press **Open in Python** on the project's page. In class, give them your pair's group number (`radio.config(group=7)`, after `radio.on()`), so they don't pick up everyone else's.
 
 **Your hunt, better:**
 - **A quieter beacon:** add `power=1` to the beacon's `radio.config` (it goes from 0 to 7, normally 6). Now the signal's weaker, so you have to get closer.
-- **Two beacons** on the same group: which one are you getting closer to?
 - **Found it!** When the level gets to 9, the detector plays a tune and shows a happy face.
-- **[Challenges: more radio](tutorials/w6_challenges.md):** which way is it? Signal bars, a secret word, warmer and colder out loud, a beacon that knows it's been found...
+- **Two beacons** on the same group: which one are you getting closer to?
 - The official **[Hot and cold game](https://microbit.org/projects/make-it-code-it/hot-and-cold-game/?editor=python)**, **[Proximity beacon](https://microbit.org/projects/make-it-code-it/proximity-beacon/?editor=python)** and **[Treasure hunt](https://microbit.org/projects/make-it-code-it/treasure-hunt/?editor=python)** (with several beacons): other ways to do what you just did. Borrow an idea.
+- **[Challenges: more radio](tutorials/w6_challenges.md):** which way is it? Signal bars, a secret word, warmer and colder out loud, a beacon that knows it's been found...
 
 **More radio, and more Python:**
 - The official **[Send a smile](https://microbit.org/projects/make-it-code-it/send-a-smile/?editor=python)** (the simplest radio message), **[Tell me a secret](https://microbit.org/projects/make-it-code-it/tell-me-a-secret/?editor=python)** (answer questions in secret) and **[Teleporting duck](https://microbit.org/projects/make-it-code-it/teleporting-duck/?editor=python)** (a duck that flies from one micro:bit to the other).
@@ -48,6 +53,8 @@ For while the other pair is hiding, after the hunt, or if you finish early. For 
 **Anything micro:bit:** it's the last class, so make whatever you like, as long as it's on a micro:bit.
 - **Go back to a favourite** from any week, and make it bigger: your pet, your 8-ball, your adventure, your song.
 - **Try the kit again:** ask an assistant for a light strip, crocodile clips or the door sensors. Ideas: Week 2's [remote alarm](tutorials/w2_remote_alarm.md), the [light strip in Python](tutorials/w5_light_strip.md), or [Christmas lights](christmas_lights.md).
+- **[A tiny screen](../techno_bit_extras.md#a-tiny-screen):** made a song in the Techno:bit tracker? A little screen can show its notes as it plays. Ask an assistant first: there's only one, and it needs wiring up.
+- **[Try the robot](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#your-first-10-minutes-makecode):** finished everything? Ask an assistant first: there's only one. Start with its first 10 minutes, in MakeCode: it drives for a second and stops. Keep its power switch **off** while you download. Then pick from [what you can do with it](../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md#what-you-can-do-with-it-easy-first).
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Last few minutes: you're a programmer now
@@ -71,7 +78,7 @@ Try your code in the editor's simulator first (but the simulator can't show dist
 ### For families
 - **What we did:** Your child worked in a pair on a radio treasure hunt: one micro:bit hidden as a beacon, the other a detector that reads how strong its signal is, tuned by measuring, as engineers do.
 - **At home:** Open the links from the QR codes your child made at pickup (send them from the phone to a computer): each shows a program, and how to put it into [python.microbit.org](https://python.microbit.org/). Or copy the programs from [the finished code](tutorials/w6_finished_code.md). The hunt needs two micro:bits.
-- **Next:** robots like the one at the end of class are coded in the same real Python. Finished everything? Ask an assistant if you can try it. Want one at home? Which one, and how to code it in blocks or Python: [the course page](README.md#keep-going-at-home).
+- **Next:** robots like the one at the end of class are coded in the same real Python. Your child may have tried it, if they finished everything early. Want one at home? Which one, and how to code it in blocks or Python: [the course page](README.md#keep-going-at-home).
 - **Want to buy the kit to try at home?**
   - **A micro:bit:** the **micro:bit V2 Go** kit (the micro:bit, a USB cable and a battery pack), about £18 plus postage, from [The Pi Hut](https://thepihut.com/products/micro-bit-v2-go-starter-kit) or [Kitronik](https://kitronik.co.uk/products/56117-bbc-micro-bit-v2-go-pack).
 

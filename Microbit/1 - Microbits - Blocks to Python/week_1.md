@@ -35,18 +35,22 @@ Each link opens a MakeCode tutorial in a new tab. Try everything in the simulato
    - **Radio:** [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat), messages to a friend's micro:bit. You both need the same **radio group** number (like a walkie-talkie channel): ask an assistant which one. Then work out how to make a sound when a message arrives.
 2. **Invent a machine:** join **three** things together with an **if** (in **Logic**: it only runs what's inside when something is true). One class made this: cover the lights, shout at it, and it rolls a dice; a 6 plays a tune! Start a **New Project**.
    - **Plan it first:** "when ___ happens, and ___, then ___".
-   - **Blocks to try:** **light level**, **sound level**, **temperature**, **on shake**, **on logo pressed** (in **Input**), **pick random** (in **Math**), **play melody** (in **Music**). Checking a sensor? Put the **if** inside a **forever**, so it keeps checking.
+   - **Blocks to try:** **light level**, **sound level**, **temperature**, **on shake**, **on logo pressed** (in **Input**), **pick random** (in **Math**), **play melody** (in **Music**). Checking a sensor? Use the **0 < 0** block (in **Logic**, under Comparison): drop **light level** into one side, type a number in the other, and put it in the **if**. Put the **if** inside a **forever**, so it keeps checking.
    - **Stuck for an idea?** A **night light** (dark: light up; light: clear). A **grumpy thermometer** (press A for the temperature; too hot, a sad face). A **clap counter** (each clap adds 1 to a **variable**, a named box for a number, from **Variables**; A shows it). A **mood dice** (shake for a random face and sound).
 3. **Change it:** whatever you made, what happens if you change *that number*? Can you make it happen on a *different* button? Only *sometimes*?
 
 ### More
-Quick games: pick any, and **change it** once it works.
+**Finished fast, or done a micro:bit class with us before?** The hard ones are at the bottom: **A machine across two micro:bits**, **Make it a game**, and Rock Paper Scissors with a score.
+
+Quick games, easier ones first: pick any, and **change it** once it works.
 - [Coin Flipper](https://makecode.microbit.org/#tutorial:/projects/coin-flipper): heads or tails, picked at random. Make the coin spin longer before it lands, and add a sound for each side.
-- [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess): hold it on your forehead and guess the word your friends act out. Tilt forward if you got it, back to pass.
-- [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds): press the button when you think exactly 7 seconds have passed.
-- [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato): pass it round (gently!) before it goes off. Needs the battery pack.
 - [Step Counter](https://makecode.microbit.org/#tutorial:/projects/step-counter): put it in your sock and walk round the room. Needs the battery pack.
+- [Hot Potato](https://makecode.microbit.org/#tutorial:/projects/hot-potato): pass it round (gently!) before it goes off. Needs the battery pack.
+- [7 Seconds](https://makecode.microbit.org/#tutorial:/projects/7-seconds): press the button when you think exactly 7 seconds have passed.
+- [Heads Guess!](https://makecode.microbit.org/#tutorial:/projects/heads-guess): hold it on your forehead and guess the word your friends act out. Tilt forward if you got it, back to pass.
 - [Rock Paper Scissors](https://makecode.microbit.org/#tutorial:/projects/rock-paper-scissors): long, but every step is easy. Then add lizard and Spock, or keep score: how many wins for you, how many for your friend?
+- **A machine across two micro:bits:** with a partner, your sensor sets off **their** micro:bit by radio. Yours does **radio send number** (in **Radio**) when it's shaken, goes dark or hears a clap. Theirs has **on radio received**, with a picture and a sound inside. Both need **radio set group** in **on start**, with the same number, as in [Micro Chat](https://makecode.microbit.org/#tutorial:/projects/micro-chat): ask an assistant which one. Then make it work both ways.
+- **Make it a game:** give your machine a score, and a way to lose. A **variable** called `score` (in **Variables**) goes up by 1 each time you get it right. Get it wrong, and it shows your score and starts again from 0. One idea: guess whether the next dice roll will be higher (A) or lower (B). Make it a game of guessing or remembering, not of speed.
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Before you go

@@ -1,10 +1,10 @@
 # Week 2 · micro:bits: Blocks to Python
 ## A remote alarm
-Today's big project. One micro:bit stays with your treasure box, its door sensor on the lid, or your pressure pad on the floor in front of it. The moment someone opens the box or steps on the pad, it tells your other micro:bit by radio, and that one, across the room with you, flashes its light strip and plays a siren. Caught! MakeCode: https://makecode.microbit.org/
+Today's big project. One micro:bit stays with your treasure box, its door sensor on the lid. The moment someone opens the box, it tells your other micro:bit by radio, and that one, across the room with you, flashes its light strip and plays a siren. Caught! Afterwards, you make a second sensor for it: a pressure pad, for the floor in front of the box. MakeCode: https://makecode.microbit.org/
 
 ![A remote alarm. On the left, a sensor on crocodile clips: a door sensor (it goes off when it opens), a foil pressure pad (when it's pressed) or a touch. It's clipped to the sensor micro:bit, which sends "ALARM" by radio to the alarm micro:bit: that one shows a skull, plays a siren and flashes its light strip red.](../ideas/remote_alarm.png)
 
-**You need:** both your micro:bits, your pair's radio group number, the **sensor micro:bit** with a sensor on it (the door sensor or your foil pressure pad: [how to make them](w2_door_alarm.md)), and for the **alarm micro:bit** a light strip and 3 more crocodile leads.
+**You need:** both your micro:bits, your pair's radio group number, the **sensor micro:bit** with [the door sensor](w2_door_alarm.md) on it, and for the **alarm micro:bit** a light strip and 3 more crocodile leads.
 
 Do every step together: one builds, one tests, then swap.
 
@@ -34,21 +34,21 @@ Still on the alarm micro:bit.
 ### Step 3: join them by radio
 Now the sensor micro:bit, in its own project (the one with **on pin P2 released** in it).
 1. Add **radio set group** (the same number) to **on start**.
-2. **The door sensor on?** Its alarm is the circuit breaking: in **on pin P2 released**, under the cross, add **radio send string** "ALARM".
-   **Your pressure pad on?** Its alarm is the circuit joining: put it in **on pin P2 pressed**, under the tick, instead.
-3. [Download it](#download-it-to-your-microbit) to the sensor micro:bit. Shut the box, then open it (or press the pad)...
+2. The door sensor's alarm is the circuit breaking, when the magnet moves away. So in **on pin P2 released**, under the cross, add **radio send string** "ALARM".
+3. [Download it](#download-it-to-your-microbit) to the sensor micro:bit. Bring the magnet up to the sensor, then pull it away...
 
 ![The alarm in MakeCode's simulator: the top micro:bit shows a tick while its door sensor's shut, then a cross when the door opens, and the bottom one, its partner, shows a skull (a real one plays the siren, and yours flashes its strip too).](../images/week_2/door_alarm.gif)
 
 **Did it work?** A skull, a siren and red flashes on the alarm micro:bit. If not:
 - **Nothing at all:** are both micro:bits on the same group number? In the simulator, does pressing **A** on one micro:bit still set off the other (Step 2's test)?
 - **A skull but no lights:** is **set strip** still the first block in **on start**? Are the strip's three clips on firmly?
-- **A cross on the sensor micro:bit, but no alarm:** is **radio send string** inside **on pin P2 released**? (For the pad, a tick but no alarm: is it inside **on pin P2 pressed**?)
+- **A cross on the sensor micro:bit, but no alarm:** is **radio send string** inside **on pin P2 released**?
 
 ### Step 4: guard something
-1. Fix your sensor where it can guard something: the door sensor's magnet on a lid, a door or a pencil case, and the sensor next to it, lined up when it's shut (masking tape or Blu Tack holds them). Or your pressure pad: on the floor in front of the box, under a sheet of paper, a mat or a cushion.
+1. Fix your sensor where it can guard something: the door sensor's magnet on a lid, a door or a pencil case, and the sensor next to it, lined up when it's shut (masking tape or Blu Tack holds them).
 2. Carry the alarm micro:bit as far away as its cable lets you. One of you guards, one of you is the burglar. Then swap.
-3. **Try the other sensor:** swap the door sensor for your pressure pad, or back, and move **radio send string** "ALARM" to the other block (**released** for the door sensor, **pressed** for the pad). Which makes the better alarm?
+
+**That's your remote alarm!** Go back to the tab with [Week 2's page](../week_2.md) for the last step: a second sensor, a [pressure pad you make yourself](w2_door_alarm.md#step-3-make-your-own-from-foil) from card and kitchen foil.
 
 ### Change it
 - **Both sensors at once:** the door sensor stays on pin 2, and the pad goes on **pin 1** with two more leads (two clips can share GND: one from each side). Make **on pin P1 pressed** send "PAD" and **on pin P2 released** send "DOOR". On the alarm, use **if** receivedString **=** "DOOR" (in **Logic**) to flash red for the door and blue for the pad: now you know how far the burglar got.

@@ -110,3 +110,4 @@ Our assistants aren't one kind of person, and not all of them are adults. One re
 
 ## Reviews so far
 - **micro:bits: Blocks to Python, 20 December 2026:** [the review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_2026-12-20.md) and [its eight personas' meta-review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_personas_2026-12-20.md), from before this set: it didn't record who the personas were.
+- **micro:bits: Blocks to Python, 29 December 2026:** [the review](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/review_personas_2026-12-29.md), the first with this set: all six personas, 59 findings, and the course's [terms page](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/terms.md).

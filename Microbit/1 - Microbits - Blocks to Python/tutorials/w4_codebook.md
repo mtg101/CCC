@@ -50,7 +50,7 @@ def on_received_number(receivedNumber):
 radio.on_received_number(on_received_number)
 ```
 
-**Reading it:** `code += 1` means "add 1 to `code`". `if code >= len(codebook):` means "if `code` has gone past the end of the codebook", and then it goes back to 0. `codebook[receivedNumber]` gets the phrase with the number that arrived. `global code` is from Week 3: it lets the function change the `code` box.
+**Reading it:** `code += 1` means "add 1 to `code`". `if code >= len(codebook):` means "if `code` has gone past the end of the codebook", and then it goes back to 0. `receivedNumber`, in the brackets of the `def`, is a box the radio fills for you with the number that arrived: the orange `receivedNumber` you dragged out of the block in Week 2. So `codebook[receivedNumber]` gets the phrase with that number. `global code` is from Week 3: it lets the function change the `code` box.
 
 ### Try it
 In the simulator, a second micro:bit appears as soon as you send: press **A** twice, then **B**, and the other one scrolls "Meet at the gate". Then [download it](../week_4.md#download-it-to-your-microbit), each to your own micro:bit, and send each other secrets. Does the Blocks one understand the Python one?
@@ -65,7 +65,7 @@ Your codebook's too small. Both of you **add 4 more phrases**, the same four, in
 **Predict first:** Blocks partner, before you change the 5 to 9: which phrases can you send? Press **A** lots of times and see, then change it.
 
 ### The gate's being watched!
-Your spymaster says: never meet at the gate again. Every "gate" in the codebook must become "library". **Swap first:** whoever did Blocks does Python now, on the other laptop.
+Your spymaster says: never meet at the gate again. Every "gate" in the codebook must become "library". **Swap first:** whoever did Blocks does Python now, on the other laptop. (Staying in Blocks? Stay where you are: your partner does the Python again.)
 - **Blocks:** find every box with "gate" in it, and retype it.
 - **Python:** press **Ctrl+H** (find and replace). Find `gate`, replace with `library`, and click **Replace all** (the last button on the replace line).
 

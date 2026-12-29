@@ -7,7 +7,7 @@ Alice and Bob shared a **codebook** (the numbered list of secret phrases) before
 **You need:** your Python program from [a whole message](w4_secret_message.md), on both micro:bits. Do every step together: one types, one checks, then swap.
 
 ### Step 1: a secret key
-The key is a number only you two know. Before a number's sent, **add** the key. When it arrives, **take it away** again. It's called a **Caesar cipher**: Julius Caesar, 2,000 years ago, wrote to his generals with every letter moved 3 along the alphabet. You're moving every number 3 along the codebook.
+The key is a number only you two know. Before a number's sent, **add** the key. When it arrives, **take it away** again. It's called a **Caesar cipher**, after Julius Caesar, who led the armies of ancient Rome and then ruled it, over 2,000 years ago. He wrote his secret orders to his generals with every letter moved 3 along the alphabet, so anyone who caught the messenger couldn't read them. You're moving every number 3 along the codebook.
 
 1. Under your `message`, add the key:
 
@@ -43,7 +43,7 @@ Eve has your stolen codebook, and hears **5, 11, 12** on the radio. First she ju
 
 Nonsense, both times: nothing about a library, and nothing about tonight.
 
-**What's `undefined`?** The codebook stops at number 9, so there's nothing at 11 or 12. `undefined` is the micro:bit saying "there's nothing there". Programmers have invented a lot of ways to say that something's missing or has gone wrong: `undefined`, `None`, `null`, a blank, -1, a red error message... You'll meet more of them, and learn to catch them, in the club's Python course.
+**What's `undefined`?** The codebook stops at number 9, so there's nothing at 11 or 12. (Added two phrases of your own? Then yours stops at 11.) `undefined` is the micro:bit saying "there's nothing there". Programmers have invented a lot of ways to say that something's missing or has gone wrong: `undefined`, `None`, `null`, a blank, -1, a red error message... You'll meet more of them, and learn to catch them, in the club's Python course.
 
 1. **Be Eve:** on **one** micro:bit only, change `KEY` to 5 and download it. **Predict first:** what will it make of your message? (Yours might not match the table: it depends on your message.)
 2. Send the message, and see. Then try key 0: that's Eve with no key at all.

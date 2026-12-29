@@ -34,7 +34,7 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
-### A hungry pet
+### A hungry pet (with button B)
 From: [its tutorial](w3_hungry_pet.md)
 
 ```python
@@ -47,6 +47,14 @@ def on_button_pressed_a():
     food = food + 1
     basic.show_number(food)
 input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    global food
+    food = food - 1
+    basic.show_number(food)
+    if food == 0:
+        basic.show_icon(IconNames.SAD)
+input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
 ### A pet to look after (all five steps)

@@ -2,6 +2,8 @@
 ## Week 5 in Blocks
 **Struggling with Python?** That's fine: this page is Week 5 in **MakeCode**, where you can build everything in **Blocks**, and flip to Python whenever you want to see what you made. (Want to go back to real Python later? [Week 5's page](../week_5.md) is still there.)
 
+**First, make it talk.** Do [Week 5's Start here](../week_5.md#start-here-make-it-talk) with your partner or an assistant: four lines, and your micro:bit talks. MakeCode can't do that. Then come back here.
+
 Open MakeCode: https://makecode.microbit.org/ and start a **New Project** for each step. [Download it](../../connecting.md) to your micro:bit the same way as in Weeks 1 to 4.
 
 ![This page's story in Blocks: on button A pressed and on button B pressed change the place, and a look block shows where you are and plays a sound.](../images/week_5/blocks_story.png)
@@ -51,9 +53,18 @@ strip.set_brightness(40)
 ### 3. A story you choose
 A story on the micro:bit's lights: you start in a cave, and **A** and **B** choose where to go. In the cave, **A** goes outside to a forest, and **B** down a tunnel, where there's gold. From the forest, **A** climbs a tree and gets you home: you win, with all the gold you found. **B** goes back to the cave.
 
-1. **Two variables** (**Variables** → **Make a Variable...**): **place** and **gold**. In **on start**: **set place to** "cave" (a text block from **Text**). **gold** starts at 0 on its own.
-2. **A function, look:** **Advanced** → **Functions** → **Make a Function...**, called **look**. Inside: **show string** with **place** in it, then **if place = "cave"** ... (the **=** that compares, from **Logic**, with text blocks). Click the **+** on the **if** for **else if** parts: in the **tunnel**, **change gold by 1** and play the **giggle** sound (**Music** → **play sound giggle until done**); at **home**, play **happy**, then **show number gold**.
-3. **The buttons:** **on button A pressed**: **if place = "cave"**, set place to "forest"; **else if place = "forest"**, set place to "home". Then **call look**. **On button B pressed**: in the cave, set place to "tunnel"; else if it's the forest **or** the tunnel, set place to "cave". Then **call look**.
+1. **Two variables** (**Variables** → **Make a Variable...**): **place** and **gold**. In **on start**: **set place to** "cave" (a text block from **Text**, under **Advanced**). **gold** starts at 0 on its own.
+2. **A function, look:** **Advanced** → **Functions** → **Make a Function...**, called **look**. Inside it, from the top:
+   - **show string**, with **place** in it.
+   - An **if** (in **Logic**): **if place = "tunnel"**. The **=** that compares is in **Logic** too. Put **place** in its first gap. In its second, a text block (in **Text**, under **Advanced**), with tunnel typed in.
+   - Inside the **if**: **change gold by 1**.
+   - Under that: **play sound giggle until done** (in **Music**).
+   - Click the **+** on the **if** to get an **else if**: **else if place = "home"**.
+   - Inside the **else if**: **play sound happy until done**.
+   - Under that: **show number**, with **gold** in it.
+
+   Nothing for the cave or the forest: **look** only shows their names.
+3. **The buttons:** **on button A pressed**: **if place = "cave"**, set place to "forest"; **else if place = "forest"**, set place to "home". Then **call look**. **On button B pressed**: in the cave, set place to "tunnel"; else if it's the forest **or** the tunnel, set place to "cave" (**or** is in **Logic**). Then **call look**.
 4. At the end of **on start**: **call look**, so it shows the cave at the beginning.
 
 ![The story's blocks: on start sets place and gold, then calls look; look shows the place and plays sounds; A and B change the place, then call look.](../images/week_5/blocks_story.png)
@@ -107,6 +118,6 @@ look()
 ### More
 - **[The light strip guide](../christmas_lights.md)**'s Steps 3 and 4: more patterns (twinkle, candy cane, fill up), then buttons to switch between them, in Blocks.
 - The official **[Jukebox](https://microbit.org/projects/make-it-code-it/jukebox/)**, **[Clap lights](https://microbit.org/projects/make-it-code-it/clap-lights/)** and **[Sound meter](https://microbit.org/projects/make-it-code-it/sound-meter/)**: each has a MakeCode version on its page.
-- **Ready for a bit of real Python?** Try [Week 5's Start here](../week_5.md#start-here-make-it-talk): four lines, and the micro:bit talks (MakeCode can't).
+- **Ready for a bit more real Python?** Go back to your talking program from [Week 5's Start here](../week_5.md#start-here-make-it-talk), and make it say something new.
 
 Done? Go back to the tab with [Week 5's page](../week_5.md).

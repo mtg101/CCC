@@ -12,7 +12,7 @@ module.exports = {
   3: { editor: "makecode", entries: [
     ["Week 3 Start here: the dice", "Start here: the dice", "week_3.md"],
     ["Week 3 Type one yourself", "Type one yourself", "week_3.md"],
-    ["Week 3 A hungry pet", "A hungry pet", "tutorials/w3_hungry_pet.md"],
+    ["Week 3 A hungry pet: button B, and if", "A hungry pet (with button B)", "tutorials/w3_hungry_pet.md"],
     ["Week 3 Pet project: step 5", "A pet to look after (all five steps)", "tutorials/w3_pet_project.md"],
     ["Week 3 Your turn: shake it", "Your turn: shake it (one answer: yours can be different)", "tutorials/w3_pet_project.md"],
   ] },

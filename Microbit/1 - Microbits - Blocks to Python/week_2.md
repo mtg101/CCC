@@ -28,31 +28,35 @@ The radio blocks are in **Radio**; **on button A pressed** is in **Input**, and 
 [Download](#download-it-to-your-microbit) the same code to both micro:bits, and press A. Then send numbers instead (**radio send number**), and show a different picture for each number.
 
 ### Today: a remote alarm
-**Someone keeps getting into your things.** Today you catch them. You'll build what real burglar alarms are made of: a treasure that knows when it's touched, a box that knows when it's opened, a pad that knows when it's stepped on, and a siren that goes off somewhere else, so the burglar doesn't even know they've been spotted.
+**Someone keeps getting into your things.** Today you catch them. You'll build what real burglar alarms are made of: a treasure that knows when it's touched, a box that knows when it's opened, and a siren that goes off somewhere else, so the burglar doesn't even know they've been spotted. Then you make a sensor of your own: a pad that knows when it's stepped on.
 
-One micro:bit is the **sensor**: it stays with your treasure box. The other is the **alarm**: it stays with you, and when the sensor's radio message arrives, it flashes a strip of lights and plays a siren. First the sensors, one at a time, then the alarm, then join them.
+One micro:bit is the **sensor**: it stays with your treasure box. The other is the **alarm**: it stays with you, and when the sensor's radio message arrives, it flashes a strip of lights and plays a siren. First two sensors, one at a time, then the alarm, then join them by radio. Last, a sensor you make yourself.
 
 ![A remote alarm. On the left, a sensor on crocodile clips: a door sensor (it goes off when it opens), a foil pressure pad (when it's pressed) or a touch. It's clipped to the sensor micro:bit, which sends "ALARM" by radio to the alarm micro:bit: that one shows a skull, plays a siren and flashes its light strip red.](ideas/remote_alarm.png)
 
-Each one opens in a new tab. Do every step together: one builds, one tests, then swap. **Steps 1 to 3 are on one micro:bit (the sensor), step 4 on the other (the alarm):** the sensors and the light strip both use pin 1, so they can't share.
+Each one opens in a new tab. Do every step together: one builds, one tests, then swap. **Steps 1 and 2 are on one micro:bit (the sensor), step 3 on the other (the alarm):** the sensors and the light strip both use pin 1, so they can't share. **Get through steps 1 to 4:** that's your remote alarm. Step 5 is for when it works.
 1. **[Treasure that knows it's touched](tutorials/w2_fruit_piano.md):** a touch sensor. Two crocodile clips play a note when they touch, then your fingers do it: you're part of the circuit!
 2. **[A box that knows it's been opened](tutorials/w2_door_alarm.md):** a real burglar alarm's door sensor, on the lid (Steps 1 and 2): a tick while it's shut, a cross when it opens.
-3. **[A pad that knows it's been stepped on](tutorials/w2_door_alarm.md#step-3-make-your-own-from-foil):** make your own sensor, a pressure pad from folded card and kitchen foil. It works the other way round: the door sensor goes off when it opens, your pad when its foils touch.
-4. **[The siren and lights](tutorials/w2_remote_alarm.md):** the alarm, on your other micro:bit. Clip on a strip of 30 colour-changing lights, and make it flash red with a siren (Steps 1 and 2). Keep the **brightness at 40 or less**.
-5. **[Catch the burglar](tutorials/w2_remote_alarm.md#step-3-join-them-by-radio):** join them by radio. Your partner opens the box, or steps on the pad, and the alarm goes off across the room (Steps 3 and 4). Then swap: can you get into theirs?
+3. **[The siren and lights](tutorials/w2_remote_alarm.md):** the alarm, on your other micro:bit. Clip on a strip of 30 colour-changing lights, and make it flash red with a siren (Steps 1 and 2). Keep the **brightness at 40 or less**.
+4. **[Catch the burglar](tutorials/w2_remote_alarm.md#step-3-join-them-by-radio):** join them by radio. Your partner opens the box, and the alarm goes off across the room (Steps 3 and 4). Then swap: can you get into theirs?
+5. **[A pad that knows it's been stepped on](tutorials/w2_door_alarm.md#step-3-make-your-own-from-foil):** make your own sensor for your alarm, a pressure pad from folded card and kitchen foil (Step 3). It works the other way round: the door sensor goes off when it opens, your pad when its foils touch.
 
 ### More
-- **[More for your alarm](tutorials/w2_remote_alarm.md#change-it):** a tilt alarm, for a burglar who picks up the micro:bit itself; both sensors at once, so the alarm tells you whether it was the pad or the box; an all clear when the lid shuts again; your own siren; a secret off switch only you know.
+**Finished fast?** The hard ones are at the bottom: both sensors at once, a secret off switch, and a voting machine.
+
+- **[More for your alarm](tutorials/w2_remote_alarm.md#change-it):** a tilt alarm, for a burglar who picks up the micro:bit itself; an all clear when the lid shuts again; your own siren.
+- **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), and a speaker or headphones on crocodile clips.
 - **[Other ways to make an alarm](tutorials/w2_door_alarm.md#change-it):** your sensors work the other way round too: an alarm when a magnet arrives, or when foils come apart. And a tripwire! How many can you think of?
 - **[A doormat alarm](tutorials/w2_more_with_clips.md#a-pressure-pad-a-doormat-alarm):** a bigger, flatter pressure pad. Hide it under a mat or a cushion, and nobody reaches your box without setting off the alarm.
 - **For home: [sound and light alarms](tutorials/w2_remote_alarm.md#try-at-home-sound-and-light-alarms):** the micro:bit can hear a noise and see a drawer open. Too noisy and bright to test in class, but a good project at home.
-- **[More with clips](tutorials/w2_more_with_clips.md):** a human chain, what else conducts (a pencil line?), and a speaker or headphones on crocodile clips.
 - **More with the strip and the radio:**
   - **A remote control:** button A on one micro:bit sends a number, and the other one's strip changes colour (1 for red, 2 for green...).
   - **Lights that hear a message:** the strip flashes when any message arrives (no faster than 3 flashes a second).
   - **A long-distance piano:** each button or pin you touch sends a note's number (Middle C is 262, E is 330, G is 392), and your partner's micro:bit plays it (**on radio received** receivedNumber → **play tone** receivedNumber).
-- **[More with radio](tutorials/w2_more_with_radio.md):** secret Morse code, a guard for your pencil case, a spy sensor, steering a light by tilting, and a double pair.
 - **[More with the light strip](christmas_lights.md#step-3-more-patterns-to-try):** in the light strip guide, **Step 3** (twinkle, candy cane, fill up) and **Step 4** (switch between your patterns with the buttons, and a sparkle when you shake it). Then try its [stretch ideas](christmas_lights.md#stretch-ideas): lights that come on at dusk, music lights, a countdown...
+- **[More with radio](tutorials/w2_more_with_radio.md):** secret Morse code, a guard for your pencil case, a spy sensor, and steering a light by tilting.
+- **[Harder, for your alarm](tutorials/w2_remote_alarm.md#change-it):** both sensors at once, so the alarm tells you whether it was the pad or the box; and a secret off switch only you know (it needs a variable).
+- **[A voting machine](tutorials/w2_more_with_radio.md#stretch-a-double-pair):** join up with another pair or two, and count everyone's votes by radio, with two variables. Or a band.
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Download it to your micro:bit
