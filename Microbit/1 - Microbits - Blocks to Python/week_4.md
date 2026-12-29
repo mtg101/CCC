@@ -12,39 +12,42 @@ How every class works: [the course page](README.md#for-students-how-every-class-
 
 ![Animation of how a codebook works. Before their missions, Alice (you) and Bob (your partner) each took a copy of the same codebook, a numbered list of secret phrases. On the mission, Alice picks number 2 and sends only the 2 by radio; Bob's micro:bit looks up number 2 and shows "Meet at the gate". Eve, listening in, hears just a 2, which means nothing without the codebook.](ideas/codebook.gif)
 
-Today is **one story, in five chapters**, and you build it **in pairs**: a spy radio that gets cleverer every time Eve does. You find out something on the way: Blocks and Python can do the same things in MakeCode, so why do programmers type? Spies know. First **one of you in Blocks, the other in Python**, then both of you in Python together.
+Today you build a spy radio **in pairs**, and make it cleverer every time Eve does. You find out something on the way: Blocks and Python can do the same things in MakeCode, so why do programmers type? Spies know. First **one of you in Blocks, the other in Python**, then both of you in Python together.
 
-**Getting to Python:** use the switch at the top of MakeCode. If its second half says **JavaScript**, click the arrow ▾ next to it and pick **Python** (code with `{ }` and `;` is JavaScript).
-
-### The story, in five parts
-Go in order: it's one story. Each link opens in a new tab. You need both your micro:bits, and your pair's **radio group number** from an assistant.
+### Your mission
+You need both your micro:bits, and your pair's **radio group number** from an assistant.
 
 #### Part 1: Alice and Bob share a codebook
 Eve hears a 2 on the radio. Two what? Two elephants?
 
-**First, on this page: what's a list?** A variable is a box that holds **one** thing (Week 3's `food = 3`). A **list** holds **lots** of things, in order, under one name, in square brackets. A spy's **codebook** is a list:
+A codebook is a **list** of phrases. In Python a list goes in square brackets, with a comma between each phrase:
 
 ```python
 codebook = ["Yes", "No", "Run!"]
 basic.show_string(codebook[1])
 ```
 
-Type it in a **New Project** in Python, in MakeCode: https://makecode.microbit.org/ Which word shows? Every thing in a list has a **number** saying where it is (programmers say its **index**), and the numbers **start at 0**, like floors in a UK building: the ground floor is floor 0. So `codebook[0]` is `"Yes"`. Change the `1` to `0`, then `2`. What happens with `3`?
+Type it in a **New Project** in MakeCode (https://makecode.microbit.org/), in **Python**: use the switch at the top, and if its second half says **JavaScript**, click the arrow ▾ next to it and pick **Python**. Which word shows? Every phrase in a list has a **number** saying where it is (programmers say its **index**), and the numbers **start at 0**, like floors in a UK building: the ground floor is floor 0. So `codebook[0]` is `"Yes"`. Change the `1` to `0`, then `2`. What happens with `3`?
 
 **Then, with your partner: [A codebook, two ways](tutorials/w4_codebook.md).** Send a number, and your partner's micro:bit looks it up and scrolls the secret phrase. One of you in Blocks, one in Python. Then add 4 more phrases, and change every "gate" to "library": one of you needs one change, the other lots.
+
 #### Part 2: Alice has a lot to say
 **[A whole message](tutorials/w4_secret_message.md):** a list of numbers, and a loop that sends them all. Both of you in Python now: one types, one checks, then swap.
+
 #### Part 3: Eve steals the codebook!
-Now she can look up every number she hears. A new codebook is no good: she'd only steal that too. Alice and Bob need one that still works when Eve has a copy. **[A cipher, with a secret key](tutorials/w4_spy_radio.md):** Julius Caesar's cipher. Add your key to every number before it's sent, and take it away when it arrives. Then be Eve, guessing keys: nonsense (Steps 1 and 2). And if they think Eve has worked the key out? They only have to agree a new key.
+Now she can look up every number she hears. A new codebook is no good: she'd only steal that too. Alice and Bob need one that still works when Eve has a copy. And if they think Eve has worked their key out? They only have to agree a new key.
+
+**[A cipher, with a secret key](tutorials/w4_spy_radio.md):** Julius Caesar's cipher. Add your key to every number before it's sent, and take it away when it arrives. Then be Eve, guessing keys: nonsense (Steps 1 and 2).
 
 ![Eve has stolen the codebook, so Alice and Bob add a secret key, 3. Alice's message is numbers 2, 8, 9: she adds 3 to each and sends 5, 11, 12. Bob takes 3 away and reads "Meet at the library", "Tonight", "Trust nobody". Eve hears 5, 11, 12. First she looks those numbers up as they are, in her stolen codebook: "Run!", undefined, undefined (there's no number 11 or 12). Then she guesses a key, 5: "Yes", "All clear", "Help!". Nonsense.](ideas/cipher_key.png)
 
 #### Part 4: Alice gets caught!
 Eve makes her hand over the key. So Alice hands over a **fake** one, which turns "Meet at the library, tonight" into "Meet at the park, tomorrow". That's a **double cipher**.
 
+**[The double cipher](tutorials/w4_spy_radio.md#step-3-the-double-cipher):** one message on the radio, two ways to read it. Your real key gives the real meeting; your fake key gives the wrong place and the wrong time (Step 3).
+
 ![A double cipher. The numbers 8, 11, 12 go over the radio. Read with the real key, take away 3, they are 5, 8, 9: "Meet at the library", "Tonight", "Come alone". Read with the fake key, take away 8, they are 0, 3, 4: "Meet at the park", "Tomorrow", "Bring a friend".](ideas/double_cipher.png)
 
-**[The double cipher](tutorials/w4_spy_radio.md#step-3-the-double-cipher):** one message on the radio, two ways to read it. Your real key gives the real meeting; your fake key gives the wrong place and the wrong time (Step 3).
 #### Part 5: your turn
 **[Spy radio](tutorials/w4_spy_radio.md#step-4-spy-radio):** join up with another pair, who've agreed to it. They send, you listen in. Capture a spy and demand the key... then try every key yourself. Two of them make sense! Then swap (Step 4).
 

@@ -1,6 +1,6 @@
 # Week 4 · micro:bits: Blocks to Python
 ## A double cipher, and spy radio
-The story so far: Alice and Bob shared a **codebook** (the numbered list of secret phrases) before their missions, and Eve couldn't make sense of the numbers she heard. Now the codebook has been **stolen**: Eve has a copy, so she can look up every number Alice sends to Bob. A new codebook is no good: she'd only steal that too. Real spies plan for that. They scramble the numbers with a secret **key** before sending them: that's a **cipher**. Then the clever part, a **double cipher**: a second, fake key that turns the same message into a different one, with the wrong place and the wrong time. If you're caught, that's the key you give up. MakeCode: https://makecode.microbit.org/
+Alice and Bob shared a **codebook** (the numbered list of secret phrases) before their missions, and Eve couldn't make sense of the numbers she heard. Now the codebook has been **stolen**: Eve has a copy, so she can look up every number Alice sends to Bob. A new codebook is no good: she'd only steal that too. Real spies plan for that. They scramble the numbers with a secret **key** before sending them: that's a **cipher**. Then the clever part, a **double cipher**: a second, fake key that turns the same message into a different one, with the wrong place and the wrong time. If you're caught, that's the key you give up. MakeCode: https://makecode.microbit.org/
 
 ![Eve has stolen the codebook, so Alice and Bob add a secret key, 3. Alice's message is numbers 2, 8, 9: she adds 3 to each and sends 5, 11, 12. Bob takes 3 away and reads "Meet at the library", "Tonight", "Trust nobody". Eve hears 5, 11, 12. First she looks those numbers up as they are, in her stolen codebook: "Run!", undefined, undefined (there's no number 11 or 12). Then she guesses a key, 5: "Yes", "All clear", "Help!". Nonsense.](../ideas/cipher_key.png)
 
@@ -58,7 +58,7 @@ Nonsense, both times: nothing about a library, and nothing about tonight.
 - **Nonsense looks like a secret.** A spy caught sending nonsense gets asked: what's the key?
 
 ### Step 3: the double cipher
-Next in the story: **Alice gets caught**, and Eve demands the key. Spies have an answer to that, and to Eve's guessing. They keep a second, **fake** key, which turns the very same numbers into a **different message that makes just as much sense**: the wrong place, the wrong time. Now when Eve tries every key she finds **two** real-looking messages, and can't tell which is true. And if she catches Alice, Alice has a key she can give up: Eve turns up at the park tomorrow, while Alice and Bob meet at the library tonight.
+Then **Alice gets caught**, and Eve demands the key. Spies have an answer to that, and to Eve's guessing. They keep a second, **fake** key, which turns the very same numbers into a **different message that makes just as much sense**: the wrong place, the wrong time. Now when Eve tries every key she finds **two** real-looking messages, and can't tell which is true. And if she catches Alice, Alice has a key she can give up: Eve turns up at the park tomorrow, while Alice and Bob meet at the library tonight.
 
 The trick is the **order** of the codebook. The real phrases are numbers 5 to 9. Each one has a fake twin, exactly 5 places before it:
 
@@ -119,7 +119,7 @@ radio.on_received_number(on_received_number)
 
 The same three numbers on the radio, and two messages that both make sense. Anyone who makes you hand over a key gets the fake one.
 
-5. Put the receiving micro:bit's key back to 3. Then pick your **own** real key (1 to 9), work out its fake key, and write your own message from the real phrases (numbers 5 to 9). Don't let anyone else see.
+5. Put the receiving micro:bit's key back to 3. Then pick your **own** real key (1 to 9), work out its fake key, and write your own message from the real phrases (numbers 5 to 9): **a place, then a time, then who comes**. Don't let anyone else see.
 
 ### Step 4: spy radio
 Now the real thing. Join up with **another pair**, and ask an assistant for a radio group number for the four of you. **Only listen in on a pair who've agreed to it:** spies with permission.
@@ -138,7 +138,7 @@ Now the real thing. Join up with **another pair**, and ask an assistant for a ra
 
 4. The senders send their message (**A+B**). The listeners write down the numbers they hear.
 5. **Caught!** The listeners capture a sender, and demand the key. The sender gives up the **fake** one, looking as sorry as they can. The listeners take it away from each number, and look the answers up in the codebook. A message that makes sense! Do they believe it?
-6. **Crack it properly:** try key 1 on every number, then key 2, then 3... Most keys give nonsense. But **two** keys give a message that makes sense. Which one is real? How could you ever tell?
+6. **Crack it properly:** try key 1 on every number, then key 2, then 3... Most keys give a muddle: two times and no place, or `undefined`. But **two** keys give a proper message: a place, then a time, then who comes. Which one is real? How could you ever tell?
 7. **Swap:** the listeners become the senders.
 
 **No other pair free?** One of you is the spy and one the listener: the listener mustn't see the `KEY` line.
