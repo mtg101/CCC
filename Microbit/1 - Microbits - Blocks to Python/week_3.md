@@ -193,6 +193,7 @@ Stuck, or finished? Ask an assistant. The Python can wait.
 - The official **[Rock, paper, scissors](https://microbit.org/projects/make-it-code-it/rock-paper-scissors/)**: the classic game, for two players with two micro:bits.
 - **[A pet to look after](tutorials/w3_pet_project.md):** grow your hungry pet into a big program, with food, fun, moods, sleep and sounds.
 - **[Challenges: Python first](tutorials/w3_challenges.md):** seven to try, getting harder. Type them in Python, and only flip to Blocks at the end: a thermometer with opinions, a rocket launch, your own `def`, a stopwatch, higher or lower...
+- **[A knob that mixes colours](tutorials/w3_colour_knob.md):** a real circuit, on a breadboard. Ask an assistant or the teacher if the club's kit has a **knob** and a **colour-changing LED** today. If it does, you can try building it: turn the knob, and the light changes colour.
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Download it to your micro:bit

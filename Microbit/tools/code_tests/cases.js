@@ -813,4 +813,11 @@ while True:
         print("shake")
     sleep(100)
 `, run: { wait: 3000 } },
+  // ---- The breadboard stretches (More in Weeks 2, 3 and 5): only where the club's kit has the parts ----
+  // The simulator has no knob or screen: pin 1 reads 0, and the screen's driver prints what it would show.
+  { name: "Week 3 A knob that mixes colours: the bar graph", editor: "makecode", roundtrip: true, block: "tutorials/w3_colour_knob.md#1" },
+  { name: "Week 3 A knob that mixes colours: red to blue", editor: "makecode", roundtrip: true, block: "tutorials/w3_colour_knob.md#2" },
+  { name: "Week 5 A tiny screen: your name", editor: "micropython", block: "tutorials/w5_tiny_screen.md#1",
+    run: { wait: 1500, expect: (l) => l.includes("Screen: Sam") || `got ${JSON.stringify(l)}` } },
+  { name: "Week 5 A tiny screen: a graph of the knob", editor: "micropython", block: "tutorials/w5_tiny_screen.md#2", run: { wait: 2500 } },
 ] };

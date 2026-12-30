@@ -747,6 +747,66 @@ ALARM_STEPS = steps(ALARM_OLED, [0, 1, 2, 3, 4, 5], [     # the screen and its p
 ALARM_STEPS[1]["reed"] = dict(ALARM_OLED["reed"], glow=True)     # its jumpers and crocodile leads are new too
 
 
+# ---- Blocks to Python's breadboard stretches (More in Weeks 2, 3 and 5), on Kuro's two breadboards ----
+
+# Week 2: a motion sensor for the remote alarm. Just the PIR: no screen, and its power straight from the breakout.
+MOTION_SENSOR = {
+    "title": "A motion sensor (PIR) for your alarm",
+    "breadboard": True,
+    "breakout": True,
+    "module": {"pins": ["f10", "f11", "f12"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
+               "label": "motion sensor (PIR), standing up, facing out"},
+    "wires": [
+        {"from": "3V", "to": "j10", "colour": "red", "clip": "none"},
+        {"from": "P8", "to": "j11", "colour": "green", "clip": "none"},
+        {"from": "0V", "to": "j12", "colour": "black", "clip": "none"},
+    ],
+    "notes": [
+        ("red", "3V to j10, the sensor's VCC (power)."),
+        ("green", "Pin 8 to j11, the sensor's OUT: it goes to 1 when something warm moves."),
+        ("black", "0V (the breakout's name for GND) to j12, the sensor's GND."),
+        SENSOR_WARN,
+    ],
+    "shaded_note": True,
+}
+
+# Week 3: the colour knob is Python Hackers' circuit (RGB_KNOB), built in two steps: the knob, then the LED.
+COLOUR_KNOB_STEPS = steps(RGB_KNOB, [], [
+    ("the knob", [5, 6, 7, 8], [
+        ("black", "0V (the breakout's name for GND) to the blue − line at the top."),
+        RGB_KNOB["notes"][5], RGB_KNOB["notes"][6], RGB_KNOB["notes"][7],
+    ], ["rgb", "resistors"]),
+    ("the colour-changing LED", [0, 1, 2, 3, 4], RGB_KNOB["notes"][0:5] + [RGB_KNOB["notes"][8]], []),
+])
+
+# Week 5: the tiny screen, with a knob to draw a graph of. The knob sits at the left, clear of the screen.
+SCREEN_KNOB = {
+    "screen": ["Hello!"],
+    "title": "The tiny screen, and a knob",
+    "breadboard": True,
+    "breakout": True,
+    "headers_19_20": True,
+    "oled": OLED_PART,
+    "knob": {"legs": ["f5", "f7", "f9"]},
+    "wires": OLED_ON_RAILS + [
+        {"from": "top+5", "to": "j5", "colour": "orange", "clip": "none"},
+        {"from": "P1", "to": "j7", "colour": "green", "clip": "none"},
+        {"from": "j9", "to": "top-9", "colour": "black", "clip": "none"},
+    ],
+    "notes": OLED_ON_RAILS_NOTES + [
+        ("orange", "The knob's three legs in f5, f7 and f9. A short wire from the top + line to j5, one outside leg."),
+        ("green", "Pin 1 to j7, the knob's middle leg: the one that changes as you turn it."),
+        ("black", "A short wire from j9, the knob's other outside leg, to the top − line."),
+        ("warn", "Read the labels on your screen: the pin order varies. GND and VCC swapped can break it."),
+    ],
+    "shaded_note": True,
+}
+SCREEN_KNOB_STEPS = steps(SCREEN_KNOB, [], [
+    ("the screen", [0, 1, 2, 3, 4, 5], OLED_ON_RAILS_NOTES + [SCREEN_KNOB["notes"][6]], ["knob"]),
+    ("the knob", [6, 7, 8], SCREEN_KNOB["notes"][3:6], []),
+])
+
+
 DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
     "xmas_rainbow": (BLOCKS, XMAS_RAINBOW),
@@ -770,11 +830,17 @@ DIAGRAMS = {
     "reed_oled": (HACKERS, REED_OLED),
     "alarm_oled": (HACKERS, ALARM_OLED),
     "ir_oled": (HACKERS, IR_OLED),
+    "motion_sensor": (BLOCKS, MOTION_SENSOR),
+    "colour_knob": (BLOCKS, RGB_KNOB),
+    "screen_knob": (BLOCKS, SCREEN_KNOB),
 }
 for _name, _steps in (("controller", CONTROLLER_STEPS), ("ir_oled", IR_STEPS), 
                       ("alarm_oled", ALARM_STEPS)):
     for _n, _c in enumerate(_steps, 1):
         DIAGRAMS[f"{_name}_step{_n}"] = (HACKERS, _c)
+for _name, _steps in (("colour_knob", COLOUR_KNOB_STEPS), ("screen_knob", SCREEN_KNOB_STEPS)):
+    for _n, _c in enumerate(_steps, 1):
+        DIAGRAMS[f"{_name}_step{_n}"] = (BLOCKS, _c)
 
 MICROBIT_DIR = Path(__file__).resolve().parent.parent
 

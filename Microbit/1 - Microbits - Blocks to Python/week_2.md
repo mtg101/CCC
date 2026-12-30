@@ -57,6 +57,7 @@ Each one opens in a new tab. Do every step together: one builds, one tests, then
 - **[More with radio](tutorials/w2_more_with_radio.md):** secret Morse code, a guard for your pencil case, a spy sensor, and steering a light by tilting.
 - **[Harder, for your alarm](tutorials/w2_remote_alarm.md#change-it):** both sensors at once, so the alarm tells you whether it was the pad or the box; and a secret off switch only you know (it needs a variable).
 - **[A voting machine](tutorials/w2_more_with_radio.md#stretch-a-double-pair):** join up with another pair or two, and count everyone's votes by radio, with two variables. Or a band.
+- **[A motion sensor for your alarm](tutorials/w2_motion_sensor.md):** it spots anyone who moves nearby, without them touching a thing. Ask an assistant or the teacher if the club's kit has a **motion sensor** today. If it does, you can try wiring one to your alarm, on a breadboard.
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Download it to your micro:bit

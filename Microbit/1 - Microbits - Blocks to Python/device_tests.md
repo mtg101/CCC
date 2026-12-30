@@ -57,6 +57,12 @@ Tried in Blocks on 22 December 2026: it works. One lesson, now on every page tha
 - [x] **Lights that hear a message** (now in [Week 2's More](week_2.md#more)): the strip flashes when a message arrives.
 - [x] **A long-distance piano:** tap the fruit, the note plays on the other micro:bit.
 
+### The breadboard stretches (written 30 December 2026)
+More in Weeks 2, 3 and 5: only if the parts are out. On Kuro's breadboards (Kitronik 5609), with Python Hackers' test kit. The code passes in the editors; none of this is tried on real parts.
+- [ ] **[The colour knob](tutorials/w3_colour_knob.md)** (Week 3; the knobs are here, the LEDs and resistors come from Kitronik): do the knob's legs fit f19, f21 and f23, and is the middle leg the one that changes? The bar graph in Blocks, then red to blue on pins 13 and 15. Are the Blocks steps' block names right (**analog read pin**, **analog write pin**, **plot bar graph**)?
+- [ ] **[The motion sensor](tutorials/w2_motion_sensor.md)** (Week 2): the pin order on ours (the page says VCC, OUT, GND), does it work on 3V, how long it takes to settle, and how long it stays on after someone moves. **digital read pin P8** in a **forever**: does the alarm go off once for each movement, with the 2-second pause?
+- [ ] **[The tiny screen](tutorials/w5_tiny_screen.md)** (Week 5): the pin order on ours (the page says GND, VCC, SCL, SDA), a name in big letters, and the knob's graph: is it fast enough to watch, one `oled.show()` for every dot?
+
 ## Session 2: at home: Week 5 on a real micro:bit
 **You need:** a micro:bit V2, a USB data cable, a laptop with Chrome or Edge, one light strip with its JST lead and 4 crocodile leads, and your speaker or a headset if you have one. Kuro learnt the editor on Python Hackers' robot (22 December 2026), so this is just the gadgets.
 - [x] **Send to micro:bit, the first time** (done on Python Hackers' robot, 22 December 2026) ([Week 5's Send it](week_5.md#send-it-to-your-microbit)): it puts MicroPython on, so it's slow. Does pairing work as the page says? Then send again: quicker?

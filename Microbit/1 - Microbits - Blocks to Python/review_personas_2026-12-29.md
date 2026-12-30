@@ -8,7 +8,7 @@ The course's second persona review, and the first with the club's [standard revi
 - **D1 (wrong on the page):** yes, fix all of it.
 - **D2 (Week 2):** reorder. Touch sensor, door sensor, siren and lights, join by radio, and the foil pad last, as a second sensor.
 - **D3 (Weeks 4 and 5):** Week 5: the adventure before the strip. Week 4: the handout says Parts 1 to 3 are the mission, 4 and 5 if there's time.
-- **D4 (assistants under 18):** wait for the Club Manager. Nothing changes until they've answered; the questions are in PLAN.
+- **D4 (assistants under 18):** wait for the Club Manager. Nothing changes until they've answered; the questions are in PLAN. **Changed 30 December 2026:** no questions needed. The club's existing safeguarding rules already cover it, and the public pages needn't spell it out: anyone else running the course has their own rules, and the pages already say safeguarding is needed.
 - **D5 (Week 4's For families):** the course gets its own page about codewords and phrases, in place of the link to Python Hackers' staying safe page. It's all just good advice.
 - **D6 ("capture a spy", and mentioning the password at pickup):** no change.
 - **D7 (pairs: whose laptop, when to swap, who takes the pad home):** no change.

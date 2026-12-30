@@ -325,6 +325,8 @@ Ciphers, codes and code breaking. Starts on paper, ends with code. Links nicely 
 ## Raspberry Pi Pico Electronics
 For after the micro:bit courses: real electronics with a real microcontroller, coded in MicroPython. We already have **10 Pico kits** in the cupboard (Pico, breadboard, wires, LEDs, resistors: see [CUPBOARD.md](../CUPBOARD.md)).
 
+**30 December 2026: this may become the follow-on to Blocks to Python, as "micro:bit to Pico".** [Python Hackers](../Microbit/2%20-%20Microbits%20-%20Python%20Hackers/README.md) is on hold and due a rethink (its robots and breakout breadboards cost hundreds of pounds for a class), and the leading idea is to move its breadboard lessons here, onto kits we already own. Not decided: see [PLAN](../PLAN.md#microbit-2-python-hackers).
+
 **Ages:** 11+
 
 **Kit:** Raspberry Pi Picos (ours aren't the W, so no WiFi: we'd buy Pico Ws for that), breadboards, LEDs, resistors, buttons, buzzers, a few sensors. Laptops with [Thonny](https://thonny.org/). Raspberry Pi have [Pico projects](https://projects.raspberrypi.org/en/pathways/pico-intro) to follow.

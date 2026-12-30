@@ -12,7 +12,7 @@ Prices are inc VAT and postage, taken from each shop's basket on the day.
 
 | Shop | Ordered | Arrived | Cost |
 |---|---|---|---|
-| Amazon | 28 December 2026 | not yet (due 29 December 2026) | £12.48 |
+| Amazon | 28 December 2026 | arrived (by 30 December 2026): still to test | £12.48 |
 | Kitronik | 28 December 2026 | not yet (its office is closed until 4 January 2027) | £16.62 |
 | The Pi Hut | 28 December 2026 | not yet (dispatched from 29 December 2026) | £28.90 |
 | **Total** | | | **£58.00** |

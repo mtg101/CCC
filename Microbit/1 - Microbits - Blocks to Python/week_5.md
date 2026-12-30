@@ -67,6 +67,7 @@ That's fine. **Make it talk first:** do [Start here](#start-here-make-it-talk) w
 - **[Log data like a scientist](tutorials/w5_data_log.md):** the micro:bit writes down the temperature and light on its own, on battery.
   - Then the official **[Sound logger](https://microbit.org/projects/make-it-code-it/sound-logger/?editor=python)**: log how loud it gets, over time.
 - **[Challenges: more Python](tutorials/w5_challenges.md):** a talking thermometer, a tilt theremin, a talking maths quiz, a bag of things for your adventure...
+- **[A tiny screen](tutorials/w5_tiny_screen.md):** `print`, but on a real screen the size of a stamp. Ask an assistant or the teacher if the club's kit has a **tiny screen** today. If it does, you can try making it show your name, then draw a graph as you turn a knob.
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Why real Python?

@@ -19,6 +19,11 @@ For [micro:bits: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%
 - **Grove to male jumper cables: 15** (3 packs of 5). They don't fit the strips (two plugs); kept for anything with a Grove socket.
 - **Batteries: a box, not counted yet** (ordinary ones, not rechargeable; Kuro to count them, and check they're AAA): for Python Hackers' robots (3 AAA each: 21 for 7 robots, plus spares). Rechargeable ones get bought once these run out (decided 28 December 2026).
 
+## Tape and scissors (given by Kuro, December 2026)
+Packed on 30 December 2026, ready for Kuro to bring in. Still to count.
+- **Masking tape** and **scissors**: for [Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md)'s Week 2 (the pressure pad's foil, and fixing the door sensor and its magnet).
+- **Black PVC tape** (20 mm): for robots' roads, if the line sensors read it as black (see Python Hackers' [PURCHASES.md](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/PURCHASES.md)). Handy for repairs too.
+
 ## Raspberry Pi Pico kits: 10 (counted 12 December 2026)
 **Keep these kits whole.** Don't take parts out of them for the micro:bit courses: they're kept as complete kits in case we run a Pico course (see the [Pico Electronics idea](Other%20Courses/IDEAS.md#raspberry-pi-pico-electronics)). So the micro:bit BOMs don't count any of their parts.
 
