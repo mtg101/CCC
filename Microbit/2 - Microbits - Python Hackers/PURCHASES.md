@@ -52,7 +52,7 @@ The test kit's list on the BOM also has these, which Kuro already had. They stay
 - **The box of breadboard wires:** Kuro's own box, the same one.
 
 ## For the club's cupboard, 28 December 2026: £12.99
-Bought in the same Amazon order, but not part of the test kit or any course's kit: see [CUPBOARD.md](../../CUPBOARD.md).
+Bought in the same Amazon order, but not part of the test kit or any course's kit: see [CUPBOARD.md](../../CUPBOARD.md). Arrived 30 December 2026.
 
 | What | For | How many | Cost |
 |---|---|---|---|
