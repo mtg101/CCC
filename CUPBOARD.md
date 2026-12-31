@@ -25,6 +25,9 @@ Packed on 30 December 2026, ready for Kuro to bring in. Still to count.
 - **Masking tape** and **scissors**: for [Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md)'s Week 2 (the pressure pad's foil, and fixing the door sensor and its magnet).
 - **Black PVC tape** (20 mm): for robots' roads, if the line sensors read it as black (see Python Hackers' [PURCHASES.md](Microbit/2%20-%20Microbits%20-%20Python%20Hackers/PURCHASES.md)). Handy for repairs too.
 
+## Breadboards and breakouts: 2 of each (given by Kuro, 31 December 2026)
+Kuro's spares: **2 breadboards** and **2 breakouts** (the board a micro:bit plugs into, so its pins reach the breadboard). Two kinds: one is Kitronik's 5609 (breadboard and breakout fixed on one base); on the other, the breakout plugs straight into an ordinary breadboard, and you wire from the breadboard's holes beside it (which breakout: still to check). For [Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/KIT.md)'s breadboard stretches in More (Weeks 2, 3 and 5), with what's left of Python Hackers' test kit. So nothing is borrowed from the Pico kits below.
+
 ## Raspberry Pi Pico kits: 10 (counted 12 December 2026)
 **Keep these kits whole.** Don't take parts out of them for the micro:bit courses: they're kept as complete kits in case we run a Pico course (see the [Pico Electronics idea](Other%20Courses/IDEAS.md#raspberry-pi-pico-electronics)). So the micro:bit BOMs don't count any of their parts.
 
