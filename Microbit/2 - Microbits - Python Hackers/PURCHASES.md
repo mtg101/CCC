@@ -22,7 +22,7 @@ Prices are inc VAT and postage, taken from each shop's basket on the day.
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [KPUPE USB RGB LED strip with a remote control](https://www.amazon.co.uk/dp/B0B7HJT9GT) | [Week 5](week_5.md): the gadget to hack. To check: is its remote infrared, and does it speak NEC? Bought in place of B&Q's strip, which was out of stock | 1 | £5.49 |
+| [KPUPE USB RGB LED strip with a remote control](https://www.amazon.co.uk/dp/B0B7HJT9GT) | [Week 5](week_5.md): the gadget to hack. Its remote is infrared and speaks NEC, with the codes Week 5 expects (checked 31 December 2026). Bought in place of B&Q's strip, which was out of stock | 1 | £5.49 |
 | [10K breadboard knobs (trim potentiometers with a knob), pack of 10](https://www.amazon.co.uk/dp/B0G4TBVXH4) | [Week 1's colour knob](tutorials/w1_knob.md). Bought in place of The Pi Hut's knob, which was sold out. Enough for every kit, if they work | 1 pack (10 knobs) | £6.99 |
 
 **[Kitronik](https://kitronik.co.uk/): £16.62** (£10.98 of parts, and £5.64 postage: £4.70 + VAT)

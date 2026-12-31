@@ -45,6 +45,15 @@ basic.forever(on_forever)
 Read it from the inside out: read pin 1, then plot it.
 
 ### Step 2: the colour-changing LED
+**How it works:** inside the clear dome are **three tiny lights**: one red, one green, one blue. Each has two ends, like any light: electricity goes in one and out the other. So why four legs, not six?
+
+- **Three legs are the ways in**, one for each colour: **red**, **green** and **blue**. Each goes to its own pin, so your code can turn each colour up and down by itself.
+- **The longest leg is the way out**, shared by all three. It goes to **−** (GND). Without it nothing lights: the electricity has nowhere to go.
+- **Mixing:** the three lights are so close together that your eyes can't tell them apart, so you see one colour. Red and blue both on looks purple. All three looks white.
+- **Why a resistor on each colour's leg?** A pin can push more electricity through a tiny light than it can take. The resistor holds it back. One each, because each light needs its own.
+
+Look closely at the LED when it's off: you can see the three tiny lights, and the metal inside joining them to the legs.
+
 <details>
 <summary><b>On the small green breakout? Build the LED this way instead</b> (click to expand)</summary>
 
