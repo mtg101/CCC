@@ -806,6 +806,131 @@ SCREEN_KNOB_STEPS = steps(SCREEN_KNOB, [], [
     ("the knob", [6, 7, 8], SCREEN_KNOB["notes"][3:6], []),
 ])
 
+# ---- The same three builds on the club's other breadboard: Kitronik's breadboard breakout (5664), which plugs
+# across the middle gap of an ordinary half-size breadboard like a chip, in columns 2 to 12. Its 3V side (3V, P0
+# to P8, GND) is in row f, and its other side (P20, P19, P16 down to P9, GND) in row e, so a wire to a pin goes
+# in that pin's line of holes: g to j above the breakout, a to d below it. No micro:bit is drawn: it stands in
+# the breakout's slot. ----
+PLUG_TOP = ["3V", "P0", "P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "GND"]          # row f, columns 2 to 12
+PLUG_BOTTOM = ["P20", "P19", "P16", "P15", "P14", "P13", "P12", "P11", "P10", "P9", "GND"]   # row e
+PLUG_COL = 2
+PLUG_NOTE = (None, "The green breakout sits across the middle gap, in columns 2 to 12. The micro:bit stands in it.")
+PLUG_WARN = ("warn", "Read the names on your breakout: each wire starts in the line of holes beside its pin's name.")
+
+MOTION_SENSOR_PLUG = {
+    "title": "A motion sensor (PIR) for your alarm",
+    "breadboard": True,
+    "microbit": False,
+    "plug": True,
+    "module": {"pins": ["f16", "f17", "f18"], "names": ["VCC", "OUT", "GND"], "look": "pir", "name": "PIR",
+               "label": "motion sensor (PIR), standing up, facing out"},
+    "wires": [
+        {"from": "j2", "to": "j16", "colour": "red", "clip": "none", "arch": 60},
+        {"from": "i11", "to": "i17", "colour": "green", "clip": "none", "arch": 20},
+        {"from": "h12", "to": "h18", "colour": "black", "clip": "none", "arch": 20},
+    ],
+    "notes": [
+        PLUG_NOTE,
+        ("red", "From j2 (3V's line of holes) to j16, the sensor's VCC (power)."),
+        ("green", "From i11 (pin 8's line: P8) to i17, the sensor's OUT: it goes to 1 when something warm moves."),
+        ("black", "From h12 (GND's line) to h18, the sensor's GND."),
+        SENSOR_WARN,
+        PLUG_WARN,
+    ],
+    "shaded_note": True,
+}
+
+# The colour knob: the LED's legs are in the top half (row g, its dome above them), and each colour's resistor
+# jumps the gap down to the bottom half, where pins 13, 14 and 15 are. The knob is at the right, on the top half.
+PLUG_POWER = [
+    {"from": "j2", "to": "top+2", "colour": "red", "clip": "none"},
+    {"from": "j12", "to": "top-11", "colour": "black", "clip": "none"},
+]
+PLUG_KNOB = [
+    {"from": "top+22", "to": "j22", "colour": "orange", "clip": "none"},
+    {"from": "i4", "to": "i24", "colour": "purple", "clip": "none", "arch": 60},
+    {"from": "j26", "to": "top-26", "colour": "black", "clip": "none"},
+]
+PLUG_POWER_NOTES = [
+    ("red", "From j2 (3V's line of holes) to the red + line at the top."),
+    ("black", "From j12 (GND's line) to the blue − line at the top."),
+]
+PLUG_KNOB_NOTES = [
+    ("orange", "The knob's three legs in f22, f24 and f26. A short wire from the top + line to j22, one outside leg."),
+    ("purple", "From i4 (pin 1's line: P1) to i24, the knob's middle leg: the one that changes as you turn it."),
+    ("black", "A short wire from j26, the knob's other outside leg, to the top − line."),
+]
+COLOUR_KNOB_PLUG = {
+    "title": "Mix any colour: an RGB LED and the knob",
+    "breadboard": True,
+    "microbit": False,
+    "plug": True,
+    "rgb": {"legs": ["g15", "g16", "g17", "g18"], "up": True},
+    "resistors": [
+        {"from": "d15", "to": "f15"},
+        {"from": "d17", "to": "f17"},
+        {"from": "d18", "to": "f18"},
+    ],
+    "knob": {"legs": ["f22", "f24", "f26"]},
+    "wires": [
+        {"from": "c7", "to": "c15", "colour": "red", "clip": "none", "arch": -16},
+        {"from": "b6", "to": "b17", "colour": "green", "clip": "none", "arch": -16},
+        {"from": "a5", "to": "a18", "colour": "blue", "clip": "none", "arch": -16},
+        {"from": "f16", "to": "bot-16", "colour": "black", "clip": "none"},
+        {"from": "a12", "to": "bot-11", "colour": "black", "clip": "none"},
+    ] + PLUG_POWER + PLUG_KNOB,
+    "notes": [
+        ("red", "From c7 (pin 13's line: P13) to c15. A resistor jumps the gap from d15 to f15, for the red leg (g15)."),
+        ("green", "From b6 (pin 14's line: P14) to b17, and a resistor from d17 to f17, for the green leg (g17)."),
+        ("blue", "From a5 (pin 15's line: P15) to a18, and a resistor from d18 to f18, for the blue leg (g18)."),
+        ("black", "The LED's longest leg (g16) is −: a wire from f16, over the gap, to the bottom − line. A short"),
+        (None, "one from a12 (GND's line, below the breakout) feeds that − line."),
+    ] + PLUG_POWER_NOTES + PLUG_KNOB_NOTES + [
+        ("warn", "Check your LED's legs: the longest is −. Ours go red, −, green, blue. Is yours different?"),
+        PLUG_WARN,
+    ],
+    "shaded_note": True,
+}
+COLOUR_KNOB_PLUG_STEPS = steps(COLOUR_KNOB_PLUG, [], [
+    ("the knob", [5, 6, 7, 8, 9], [PLUG_NOTE] + PLUG_POWER_NOTES + PLUG_KNOB_NOTES + [PLUG_WARN],
+     ["rgb", "resistors"]),
+    ("the colour-changing LED", [0, 1, 2, 3, 4], COLOUR_KNOB_PLUG["notes"][0:5] + [COLOUR_KNOB_PLUG["notes"][10]], []),
+])
+
+# The tiny screen: its pins are in row a, below the breakout's pins 19 and 20, and the knob is on the top half.
+SCREEN_KNOB_PLUG = {
+    "screen": ["Hello!"],
+    "title": "The tiny screen, and a knob",
+    "breadboard": True,
+    "microbit": False,
+    "plug": True,
+    "oled": {"pins": ["a14", "a15", "a16", "a17"], "names": ["GND", "VCC", "SCL", "SDA"]},
+    "knob": {"legs": ["f22", "f24", "f26"]},
+    "wires": PLUG_POWER + [
+        {"from": "top+15", "to": "e15", "colour": "red", "clip": "none"},
+        {"from": "b12", "to": "b14", "colour": "black", "clip": "none", "arch": 10},
+        {"from": "d3", "to": "d16", "colour": "yellow", "clip": "none", "arch": -16},
+        {"from": "c2", "to": "c17", "colour": "blue", "clip": "none", "arch": -16},
+    ] + [dict(PLUG_KNOB[0]), dict(PLUG_KNOB[1], colour="green"), dict(PLUG_KNOB[2])],
+    "notes": PLUG_POWER_NOTES + [
+        ("red", "The screen's four pins in a14 to a17. A long wire from the top + line, over the gap, to e15: VCC (power)."),
+        ("black", "A short wire from b12 (GND's line, below the breakout) to b14, the screen's GND."),
+        ("yellow", "From d3 (pin 19's line: P19) to d16, the screen's SCL (the clock)."),
+        ("blue", "From c2 (pin 20's line: P20) to c17, the screen's SDA (the data)."),
+        PLUG_KNOB_NOTES[0],
+        ("green", PLUG_KNOB_NOTES[1][1]),
+        PLUG_KNOB_NOTES[2],
+        ("warn", "Read the labels on your screen: the pin order varies. GND and VCC swapped can break it."),
+        PLUG_WARN,
+    ],
+    "shaded_note": True,
+}
+SCREEN_KNOB_PLUG_STEPS = steps(SCREEN_KNOB_PLUG, [], [
+    ("the screen", [0, 1, 2, 3, 4, 5], [PLUG_NOTE] + SCREEN_KNOB_PLUG["notes"][0:6]
+     + [SCREEN_KNOB_PLUG["notes"][9], PLUG_WARN], ["knob"]),
+    ("the knob", [6, 7, 8], SCREEN_KNOB_PLUG["notes"][6:9], []),
+])
+
 
 DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
@@ -833,12 +958,16 @@ DIAGRAMS = {
     "motion_sensor": (BLOCKS, MOTION_SENSOR),
     "colour_knob": (BLOCKS, RGB_KNOB),
     "screen_knob": (BLOCKS, SCREEN_KNOB),
+    "motion_sensor_plug": (BLOCKS, MOTION_SENSOR_PLUG),
+    "colour_knob_plug": (BLOCKS, COLOUR_KNOB_PLUG),
+    "screen_knob_plug": (BLOCKS, SCREEN_KNOB_PLUG),
 }
 for _name, _steps in (("controller", CONTROLLER_STEPS), ("ir_oled", IR_STEPS), 
                       ("alarm_oled", ALARM_STEPS)):
     for _n, _c in enumerate(_steps, 1):
         DIAGRAMS[f"{_name}_step{_n}"] = (HACKERS, _c)
-for _name, _steps in (("colour_knob", COLOUR_KNOB_STEPS), ("screen_knob", SCREEN_KNOB_STEPS)):
+for _name, _steps in (("colour_knob", COLOUR_KNOB_STEPS), ("screen_knob", SCREEN_KNOB_STEPS),
+                      ("colour_knob_plug", COLOUR_KNOB_PLUG_STEPS), ("screen_knob_plug", SCREEN_KNOB_PLUG_STEPS)):
     for _n, _c in enumerate(_steps, 1):
         DIAGRAMS[f"{_name}_step{_n}"] = (BLOCKS, _c)
 
@@ -1053,6 +1182,37 @@ def svg_pin_labels(out, circuit):
         hx = HDR_X0 + i * P
         out.append(f'<rect x="{hx - 11}" y="{HDR_Y + 18}" width="22" height="16" rx="3" fill="#151515"/>')
         out.append(f'<text x="{hx}" y="{HDR_Y + 30}" class="pin2{" on" if hx in used else ""}">{name}</text>')
+
+
+def svg_plug(out, circuit):
+    """Kitronik's breadboard breakout (5664), from above: a green board across the middle gap, a pin in rows f
+    and e of each of its columns, and the slot the micro:bit stands in."""
+    x0, x1 = col_x(PLUG_COL) - 14, col_x(PLUG_COL + len(PLUG_TOP) - 1) + 14
+    y0, y1 = ROW_Y["f"] - 11, ROW_Y["e"] + 11
+    out.append(f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{y1 - y0}" rx="4" fill="#1e8a44" '
+               f'stroke="#12602d" stroke-width="2"/>')
+    mid = (ROW_Y["f"] + ROW_Y["e"]) / 2
+    out.append(f'<rect x="{x0 + 8}" y="{mid - 3}" width="{x1 - x0 - 16}" height="6" rx="2" fill="#111"/>')
+    for i in range(len(PLUG_TOP)):
+        for row in "fe":
+            x, y = col_x(PLUG_COL + i), ROW_Y[row]
+            out.append(f'<rect x="{x - 5}" y="{y - 5}" width="10" height="10" fill="#c9a227"/>')
+    out.append(label(x0, ROW_Y["top-"] - 30, "breakout (Kitronik 5664): the micro:bit stands in its slot", anchor="start"))
+
+
+def svg_plug_labels(out, circuit):
+    """The breakout's pin names, drawn over the wires. A pin is picked out when a wire is in its line of holes."""
+    cols = {"top": set(), "bottom": set()}
+    for w in circuit["wires"]:
+        for k in ("from", "to"):
+            s = w[k]
+            if isinstance(s, str) and s[0] in "abcdefghij" and s[1:].isdigit():
+                cols["top" if s[0] in "fghij" else "bottom"].add(int(s[1:]))
+    mid = (ROW_Y["f"] + ROW_Y["e"]) / 2
+    for names, half, y in ((PLUG_TOP, "top", mid - 7), (PLUG_BOTTOM, "bottom", mid + 15)):
+        for i, name in enumerate(names):
+            on = " on" if PLUG_COL + i in cols[half] else ""
+            out.append(f'<text x="{col_x(PLUG_COL + i)}" y="{y}" class="plug{on}">{name}</text>')
 
 
 def svg_breadboard(out, circuit):
@@ -1272,17 +1432,21 @@ def svg_rgb(out, circuit):
     pts = [where(l, circuit) for l in rg["legs"]]
     xs = [x for x, _ in pts]
     py = pts[0][1]
-    cx, cy, r = (xs[0] + xs[-1]) / 2, py + 44, 26
+    up = -1 if rg.get("up") else 1          # up: the dome is drawn above its legs, not below
+    cx, cy, r = (xs[0] + xs[-1]) / 2, py + up * 44, 26
     for x, _ in pts:
-        out.append(f'<line x1="{x}" y1="{py}" x2="{cx + (x - cx) * 0.5}" y2="{cy - r + 6}" stroke="#9a9a9a" '
+        out.append(f'<line x1="{x}" y1="{py}" x2="{cx + (x - cx) * 0.5}" y2="{cy - up * (r - 6)}" stroke="#9a9a9a" '
                    f'stroke-width="3"/>')
         out.append(f'<rect x="{x - 4}" y="{py - 4}" width="8" height="8" fill="#9a9a9a"/>')
     out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#f7f7f7" stroke="#999" stroke-width="2"/>')
     for colour, (dx, dy) in (("red", (-7, -5)), ("green", (7, -5)), ("blue", (0, 7))):
         out.append(f'<circle cx="{cx + dx}" cy="{cy + dy}" r="10" fill="{COLOURS[colour]}" opacity="0.45"/>')
     for x, name in zip(xs, ("R", "−", "G", "B")):
-        out.append(f'<text x="{x}" y="{py - 10}" class="tiny2">{name}</text>')
-    out.append(label(xs[0] - 22, cy + 5, "RGB LED", anchor="end"))
+        out.append(f'<text x="{x}" y="{py - 10 if up > 0 else py + 17}" class="tiny2">{name}</text>')
+    if up > 0:
+        out.append(label(xs[0] - 22, cy + 5, "RGB LED", anchor="end"))
+    else:
+        out.append(label(xs[-1] + 22, cy + 5, "RGB LED", anchor="start"))
 
 
 # Sensor modules that stand up in a row of holes, seen from the front. "sonar" is the ultrasonic distance sensor.
@@ -1699,6 +1863,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .small { font-size: 13px; fill: #aaa; font-weight: 400; }
 .pin { font-size: 14px; fill: #ddd; font-weight: 600; }
 .pin2 { font-size: 11px; fill: #ddd; }
+.plug { font-size: 8.5px; fill: #fff; font-weight: 700; }
 .small2 { font-size: 13px; fill: #aaa; font-weight: 400; }
 .on { fill: #ffd43b; font-weight: 700; }
 .num { font-size: 10px; fill: #999; }
@@ -1734,6 +1899,8 @@ def build_svg(circuit):
     if circuit.get("breadboard"):
         svg_breadboard(out, circuit)
         bottom = BB_Y + BB_H
+    if circuit.get("plug"):
+        svg_plug(out, circuit)
     svg_resistors(out, circuit)
     svg_leds(out, circuit)
     svg_rgb(out, circuit)
@@ -1768,6 +1935,8 @@ def build_svg(circuit):
     svg_wires(out, circuit)
     if circuit.get("breakout"):
         svg_pin_labels(out, circuit)
+    if circuit.get("plug"):
+        svg_plug_labels(out, circuit)
     height = round(svg_notes(out, circuit, bottom + 50) + 40) - shift
     if shift:
         out.append('</g>')

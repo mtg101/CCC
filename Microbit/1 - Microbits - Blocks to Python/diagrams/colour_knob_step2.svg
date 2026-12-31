@@ -6,6 +6,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .small { font-size: 13px; fill: #aaa; font-weight: 400; }
 .pin { font-size: 14px; fill: #ddd; font-weight: 600; }
 .pin2 { font-size: 11px; fill: #ddd; }
+.plug { font-size: 8.5px; fill: #fff; font-weight: 700; }
 .small2 { font-size: 13px; fill: #aaa; font-weight: 400; }
 .on { fill: #ffd43b; font-weight: 700; }
 .num { font-size: 10px; fill: #999; }

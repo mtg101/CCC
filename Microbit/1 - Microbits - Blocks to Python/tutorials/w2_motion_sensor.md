@@ -9,6 +9,21 @@
 **How it works:** it's called a **PIR** sensor, and it sees the warmth of a moving body. It's the thing in the corner of a room that turns the lights on, or sets off a burglar alarm. When it sees someone move, its **OUT** pin switches on.
 
 ### Step 1: build it
+<details>
+<summary><b>Is your breakout a small green board, plugged into the breadboard itself? Build it this way instead</b> (click to expand)</summary>
+
+The club has two kinds of breadboard. On this one, the micro:bit stands in a small green **breakout** that sits across the gap in the middle of the breadboard. Each of its pins is joined to the line of holes beside its name (**P8** is pin 8): above the breakout, holes **g** to **j**; below it, holes **a** to **d**.
+
+1. Unclip the crocodile leads from your **sensor micro:bit**. Push the breakout into the breadboard across the middle gap, in columns **2** to **12**, with **3V** in column 2 on the **f** side. Push the micro:bit into its slot, lights facing the 3V side.
+2. Push the sensor's three pins into **f16**, **f17** and **f18**, standing up, its dome facing away from the micro:bit. **Read the labels on its pins:** ours go VCC, OUT, GND. If yours are in a different order, follow the labels, not the picture.
+3. Three wires: **j2** (3V's line) → **j16** (VCC, its power), **i11** (pin 8's line) → **i17** (OUT), **h12** (GND's line) → **h18** (GND).
+4. **Read the names on your breakout:** every wire below starts in the line of holes beside its pin's name. If a name isn't where the picture has it, follow the name, not the hole number.
+
+![Wiring diagram: a green breakout across the middle gap of a breadboard, in columns 2 to 12, with 3V, P0 to P8 and GND along its top side. A motion sensor (PIR) stands with its three pins in f16, f17 and f18, labelled VCC, OUT and GND. A red wire from j2 (3V's line) to j16, a green wire from i11 (pin 8's line) to i17, and a black wire from h12 (GND's line) to h18.](../diagrams/motion_sensor_plug.png)
+
+Then carry on from Step 2.
+</details>
+
 1. Unclip the crocodile leads from your **sensor micro:bit**. Push the micro:bit into the slot on the breadboard's **breakout board**, lights facing you. Now every pin has its own metal pin, with its number under it. (GND is called **0V** on this board.)
 2. **Find the holes:** every hole has a name, a letter and a number, like **f10**. Each numbered line of five holes (f to j) is joined inside, so a wire in **j10** is joined to a pin in **f10**.
 3. Push the sensor's three pins into **f10**, **f11** and **f12**, standing up, its dome facing away from the micro:bit. **Read the labels on its pins:** ours go VCC, OUT, GND. If yours are in a different order, follow the labels, not the picture.

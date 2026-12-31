@@ -9,6 +9,21 @@
 **So far** your micro:bit's pins have been on or off: touched or not, door open or shut. A knob is in between. The micro:bit reads it as a number from **0** (turned all the way down) to **1023** (all the way up).
 
 ### Step 1: the knob
+<details>
+<summary><b>Is your breakout a small green board, plugged into the breadboard itself? Build it this way instead</b> (click to expand)</summary>
+
+The club has two kinds of breadboard. On this one, the micro:bit stands in a small green **breakout** that sits across the gap in the middle of the breadboard. Each of its pins is joined to the line of holes beside its name (**P8** is pin 8): above the breakout, holes **g** to **j**; below it, holes **a** to **d**.
+
+1. Push the breakout into the breadboard across the middle gap, in columns **2** to **12**, with **3V** in column 2 on the **f** side. Push the micro:bit into its slot, lights facing the 3V side.
+2. The knob's three legs go in **f22**, **f24** and **f26**.
+3. Five wires: **j2** (3V's line) → the **+ line** at the top. **j12** (GND's line) → the **− line** at the top. A short wire from the **+ line** to **j22**. **i4** (pin 1's line) → **i24** (the knob's middle leg). A short wire from **j26** to the **− line**.
+4. **Read the names on your breakout:** every wire below starts in the line of holes beside its pin's name. If a name isn't where the picture has it, follow the name, not the hole number.
+
+![Step 1 of 2: a green breakout across the middle gap of a breadboard, in columns 2 to 12. The knob's three legs in f22, f24 and f26. A wire from j2 (3V's line) to the top plus line, one from j12 (GND's line) to the top minus line, a short wire from the plus line to j22, one from i4 (pin 1's line) to i24 (the middle leg), and a short wire from j26 to the minus line.](../diagrams/colour_knob_plug_step1.png)
+
+Then carry on from number 5 below: the code is the same.
+</details>
+
 1. Push your micro:bit into the slot on the breadboard's **breakout board**, lights facing you. Every pin has its own metal pin, with its number under it. (GND is called **0V** on this board.)
 2. **Find the holes:** every hole has a name, a letter and a number, like **f19**. Each numbered line of five holes (f to j) is joined inside. The long **− line** along the top edge is joined all the way along.
 3. The knob's three legs go in **f19**, **f21** and **f23**.
@@ -30,6 +45,19 @@ basic.forever(on_forever)
 Read it from the inside out: read pin 1, then plot it.
 
 ### Step 2: the colour-changing LED
+<details>
+<summary><b>On the small green breakout? Build the LED this way instead</b> (click to expand)</summary>
+
+1. The LED's four legs go in **g15** to **g18**: red, then **−** (the **longest** leg), then green, then blue. So the longest leg is in **g16**.
+2. **A resistor for each colour**, jumping the gap in the middle of the breadboard: **d15** to **f15**, **d17** to **f17**, **d18** to **f18**. (A resistor stops too much electricity going through the light. Either way round works.)
+3. Three wires, below the breakout: **c7** (pin 13's line) → **c15**, **b6** (pin 14's line) → **b17**, **a5** (pin 15's line) → **a18**.
+4. A wire from **f16**, over the gap, to the bottom **− line**, and a short one from **a12** (GND's line, below the breakout) to the bottom − line.
+
+![Step 2 of 2: the knob and its wires as before, faded. New: the LED's four legs in g15 to g18 (red, minus, green, blue), a resistor from d15 to f15, d17 to f17 and d18 to f18, a wire from c7 (pin 13's line) to c15, one from b6 (pin 14's line) to b17, one from a5 (pin 15's line) to a18, a wire from f16 over the gap to the bottom minus line, and a short wire from a12 (GND's line) to the bottom minus line.](../diagrams/colour_knob_plug_step2.png)
+
+Then carry on from number 5 below: the code is the same.
+</details>
+
 1. The LED's four legs go in **d8** to **d11**: red, then **−** (the **longest** leg), then green, then blue. So the longest leg is in **d9**.
 2. **A resistor for each colour**, jumping the gap in the middle of the breadboard: **h8** to **e8**, **h10** to **e10**, **h11** to **e11**. (A resistor stops too much electricity going through the light. Either way round works.)
 3. Pins **13**, **14** and **15** → **j8**, **j10** and **j11**.
