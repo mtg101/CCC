@@ -26,7 +26,7 @@ def on_button_pressed_ab():
 input.on_button_pressed(Button.AB, on_button_pressed_ab)
 ```
 
-`for secret in message:` takes each thing in the list, in order, and calls it `secret` while the pushed-in lines run. So it sends 2, then 8, then 9, with a little pause between them. Three numbers or thirty: the loop's the same two lines.
+`for secret in message:` takes each thing in the list, in order, and calls it `secret` while the pushed-in lines run. So it sends 2, then 8, then 9, with a little pause between them. Three numbers or thirty: the loop's the same two lines. **A phrase goes missing on the real micro:bits?** The other one was still scrolling the last phrase when the next number arrived. Make the pause longer: try `basic.pause(2000)`.
 
 **Try it:** press **A+B** together (in the simulator, the **A+B** button under the micro:bit). Your partner's micro:bit scrolls the whole message, one phrase after another. Then [download it](../week_4.md#download-it-to-your-microbit) to both micro:bits.
 

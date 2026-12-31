@@ -4,28 +4,10 @@
 
 ![Wiring diagram: a micro:bit plugged into a breakout board above a breadboard. A small screen with its four pins in f24 to f27, labelled GND, VCC, SCL and SDA, showing "Hello!". 3V to the top plus line and 0V to the top minus line; a short wire from the plus line to j25 and one from j24 to the minus line; pin 19 to j26 and pin 20 to j27. A knob with its three legs in f5, f7 and f9: a short wire from the plus line to j5, pin 1 to j7 (the middle leg), and a short wire from j9 to the minus line.](../diagrams/screen_knob.png)
 
-**You need:** one of the club's breadboards, with its box of wires; a **tiny screen** (a small board with four pins); and, for Step 3, a **knob**.
+**You need:** one of the club's breadboards, with its breakout board and wires; a **tiny screen** (a small board with four pins); and, for Step 3, a **knob**.
 
 ### Step 1: build it
-<details>
-<summary><b>Is your breakout a small green board, plugged into the breadboard itself? Build it this way instead</b> (click to expand)</summary>
-
-The club has two kinds of breadboard. On this one, the micro:bit stands in a small green **breakout** that sits across the gap in the middle of the breadboard. Each of its pins is joined to the line of holes beside its name (**P8** is pin 8): above the breakout, holes **g** to **j**; below it, holes **a** to **d**.
-
-1. Push the breakout into the breadboard across the middle gap, in columns **2** to **12**, with **3V** in column 2 on the **f** side. Push the micro:bit into its slot, lights facing the 3V side.
-2. The screen's four pins go in **a14** to **a17**, at the bottom edge. **Read the labels on its pins:** ours go GND, VCC, SCL, SDA. If yours are in a different order, **stop and ask**: GND and VCC swapped can break it.
-3. Six wires:
-   - **j2** (3V's line) → the **+ line** at the top, and **j12** (GND's line) → the **− line** at the top.
-   - A long wire from the **+ line**, over the gap, to **e15** (VCC, the screen's power), and a short one from **b12** (GND's line, below the breakout) to **b14** (GND).
-   - **d3** (pin 19's line) → **d16** (SCL) and **c2** (pin 20's line) → **c17** (SDA): the two wires the micro:bit talks to the screen along.
-4. **Read the names on your breakout:** every wire below starts in the line of holes beside its pin's name. If a name isn't where the picture has it, follow the name, not the hole number.
-
-![Step 1 of 2: a green breakout across the middle gap of a breadboard, in columns 2 to 12. The screen's four pins in a14 to a17, labelled GND, VCC, SCL and SDA. A wire from j2 (3V's line) to the top plus line, one from j12 (GND's line) to the top minus line, a long wire from the plus line over the gap to e15, a short wire from b12 (GND's line) to b14, one from d3 (pin 19's line) to d16 and one from c2 (pin 20's line) to c17.](../diagrams/screen_knob_plug_step1.png)
-
-Then carry on from Step 2.
-</details>
-
-1. Push your micro:bit into the slot on the breadboard's **breakout board**, lights facing you. Every pin has its own metal pin, with its number under it. (GND is called **0V** on this board.)
+1. Push your micro:bit into the slot on the **breakout board** (the black board with a row of metal pins, beside the breadboard), lights facing you. Every pin has its own metal pin, with its number under it. (GND is called **0V** on this board.) **Two kinds of wire:** from one of these pins to a hole, use a wire with a **socket** on one end (it pushes onto the pin) and a **pin** on the other. From hole to hole, a wire with a pin on both ends.
 2. **Find the holes:** every hole has a name, a letter and a number, like **f24**. Each numbered line of five holes (f to j) is joined inside. The long **+ line** and **− line** along the top edge are each joined all the way along.
 3. The screen's four pins go in **f24** to **f27**, the screen lying over the bottom half. **Read the labels on its pins:** ours go GND, VCC, SCL, SDA. If yours are in a different order, **stop and ask**: GND and VCC swapped can break it.
 4. Six wires:
@@ -59,17 +41,6 @@ oled.show()
 - `size=2` is big letters. Take it out for small ones.
 
 ### Step 3: a graph that draws itself
-<details>
-<summary><b>On the small green breakout? Wire the knob this way instead</b> (click to expand)</summary>
-
-1. The knob's three legs go in **f22**, **f24** and **f26**.
-2. Three wires: a short one from the **+ line** to **j22**. **i4** (pin 1's line) → **i24** (the knob's middle leg). A short one from **j26** to the **− line**.
-
-![Step 2 of 2: the screen and its wires as before, faded. New: the knob's three legs in f22, f24 and f26, a short wire from the top plus line to j22, a wire from i4 (pin 1's line) to i24 (the middle leg), and a short wire from j26 to the top minus line.](../diagrams/screen_knob_plug_step2.png)
-
-Then carry on from number 3 below: the code is the same.
-</details>
-
 1. The knob's three legs go in **f5**, **f7** and **f9**.
 2. Three wires: a short one from the **+ line** to **j5**. Pin **1** → **j7** (the knob's middle leg). A short one from **j9** to the **− line**.
 

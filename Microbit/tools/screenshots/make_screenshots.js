@@ -1273,28 +1273,36 @@ input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
       await sleep(600);
     }
   }, { gif: true, noParts: true, hold: 0.5 }),
-  // Week 2's door alarm: the magnet comes close to the top board's door sensor (pin 2 held: a tick), then the
-  // door opens (let go: a cross), and the other board shows the skull. No siren here: a GIF is silent, and
-  // music makes MakeCode draw headphones on pins 0 and GND, which look like wiring.
-  simShot("btp2-door", "images/week_2/door_alarm.gif", `radio.set_group(1)
+  // Week 2's remote alarm: the magnet comes close to the top board's door sensor (pin 2 held: a tick), then the
+  // door opens (let go: a cross), and the other board shows the skull and flashes its light strip red. Both boards
+  // run the one program, so both have a strip: the top one is the sensor, the bottom one the alarm.
+  // No siren: a GIF is silent, and music makes MakeCode draw headphones, which look like wiring.
+  simShot("btp2-alarm", "images/week_2/remote_alarm.gif", `radio.set_group(1)
+strip = neopixel.create(DigitalPin.P1, 30, NeoPixelMode.RGB)
+strip.set_brightness(40)
 def on_pin_pressed_p2():
     basic.show_icon(IconNames.YES)
 input.on_pin_pressed(TouchPin.P2, on_pin_pressed_p2)
 def on_pin_released_p2():
     basic.show_icon(IconNames.NO)
-    radio.send_string("OPEN")
+    radio.send_string("ALARM")
 input.on_pin_released(TouchPin.P2, on_pin_released_p2)
 def on_received_string(receivedString):
     basic.show_icon(IconNames.SKULL)
-    basic.pause(2000)
+    for index in range(4):
+        strip.show_color(neopixel.colors(NeoPixelColors.RED))
+        basic.pause(250)
+        strip.clear()
+        strip.show()
+        basic.pause(250)
     basic.clear_screen()
 radio.on_received_string(on_received_string)
 `, async (mc) => {
     const t = mc.simFrames()[0].locator(".sim-pin-touch").nth(2);
-    await sleep(500); await t.dispatchEvent("pointerdown"); await sleep(1800); await t.dispatchEvent("pointerup"); await sleep(3500);
-  }, { gif: true, view: { width: 1280, height: 1000 }, warmup: async (mc) => {
+    await sleep(500); await t.dispatchEvent("pointerdown"); await sleep(1800); await t.dispatchEvent("pointerup"); await sleep(4000);
+  }, { gif: true, title: "A remote alarm", extension: "neopixel", withParts: true, view: { width: 1280, height: 1400 }, warmup: async (mc) => {
     const t = mc.simFrames()[0].locator(".sim-pin-touch").nth(2);
-    await t.dispatchEvent("pointerdown"); await sleep(300); await t.dispatchEvent("pointerup"); await sleep(5000);
+    await t.dispatchEvent("pointerdown"); await sleep(300); await t.dispatchEvent("pointerup"); await sleep(6000);
   } }),
   // Week 3's Guess the Python 3: the light-level dial appears on the simulator once the code uses light level.
   simShot("btp3-light", "images/week_3/light_level.png", `def on_button_pressed_a():

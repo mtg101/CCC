@@ -58,7 +58,7 @@ All free: code only, on the screen every kit has from Week 2.
 | **Pong with the knob:** a game that isn't about pressing fast | [2](week_2.md) |
 
 ## Also work in Blocks to Python
-[Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) has no breadboards in its main steps: everything joins on with crocodile clips. (Since 30 December 2026, More in Weeks 2, 3 and 5 has a breadboard stretch each, on two breadboards Kuro gave the club, when the parts are out.) So the ideas that fit it are the ones a crocodile clip can grip, or that need no wiring at all (noted 28 December 2026). That course is planned and ready to run, so each of these is new work there, with its own test. **The first two are going in** (decided 28 December 2026: the foil sensors, basically free, and the pressure mat, to go with the door sensors): it's the next thing to do, in [PLAN](../../PLAN.md#microbit-1-blocks-to-python). The others: we'll see.
+[Blocks to Python](../1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) has no breadboards in its main steps: everything joins on with crocodile clips. (Since 30 December 2026, More in Weeks 2 to 5 has a breadboard stretch each, on two breadboards Kuro gave the club, when the parts are out.) So the ideas that fit it are the ones a crocodile clip can grip, or that need no wiring at all (noted 28 December 2026). That course is planned and ready to run, so each of these is new work there, with its own test. **The first two are going in** (decided 28 December 2026: the foil sensors, basically free, and the pressure mat, to go with the door sensors): it's the next thing to do, in [PLAN](../../PLAN.md#microbit-1-blocks-to-python). The others: we'll see.
 
 | Idea | Where it could go | Why it fits |
 |---|---|---|
@@ -67,7 +67,6 @@ All free: code only, on the screen every kit has from Week 2.
 | **A squeeze sensor, from Velostat**, if the club has some | Week 2's More with clips | The pad with a square of Velostat between its foils, on **analog read pin**. Borrowed from this course's kit, not bought for that one. To try: the 10 kΩ resistor it needs, held between two clips |
 | **Paper cipher wheels** | Week 6, with the radio messages, or as a take-home | No kit at all |
 | **A multimeter** | Any week, at an assistant's table | A club tool, not part of a kit. Kuro's giving the club his old one (28 December 2026) |
-| **The robot drawing with a pen** | Week 6's robot demos, on Kuro's robot | A demo only: Blocks to Python's students don't code the robots |
 
 **Not for Blocks to Python:** anything that needs a breadboard. The dial for the safe, the number display, the screens and the infrared parts have thin legs or pins set close together, which crocodile clips short out. They stay in Python Hackers, with the robots the students code themselves.
 

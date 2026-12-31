@@ -134,7 +134,7 @@ The micro:bit V2 has a speaker. Add a giggle when it's fed, and a happy sound wh
         music.play(music.builtin_playable_sound_effect(soundExpression.happy), music.PlaybackMode.IN_BACKGROUND)
 ```
 
-That's a long line to type: flip to **Blocks**, find **play sound giggle** in **Music**, drop it inside the **if** in **on button A pressed** (under **change food by 1**), change **until done** to **in background**, and flip back to see where MakeCode puts it. **Then [download your code to the micro:bit](../../connecting.md)** and look after your pet on a real micro:bit, on battery.
+That's a long line to type: flip to **Blocks**, find **play giggle until done** in **Music** (near the bottom, under **micro:bit (V2)**), drop it inside the **if** in **on button A pressed** (under **change food by 1**), change **until done** to **in background**, and flip back to see where MakeCode puts it. **Then [download your code to the micro:bit](../../connecting.md)** and look after your pet on a real micro:bit, on battery.
 
 ### Your turn: shake it
 No code to copy this time: write it yourself. When you **shake** your pet, it gets dizzy: it shows a surprised face, and loses 1 fun (but never goes below 0).

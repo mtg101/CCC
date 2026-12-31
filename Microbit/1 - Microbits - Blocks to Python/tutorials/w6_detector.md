@@ -26,12 +26,18 @@ while True:
     sleep(50)
 ```
 
-**How it works:**
+**How it works, in one line:** each time a beep arrives, `strength` is how loud it was, and that's the number you see. That's all you need for the hunt.
+
+<details>
+<summary><b>How every line works</b> (click to expand)</summary>
+
 - **`details = radio.receive_full()`** asks the radio: "has a message arrived?" Messages wait in a queue until you ask. If one has, `details` holds **three things together**: the message, its strength and its time. (Three things in round brackets, like the light strip's colours: a **tuple**.) If not, it holds **`None`**: Python's word for "nothing".
 - **`if details:`** means "if there's something in `details`". `None` counts as false, so the indented lines are skipped and the loop goes round again. A message counts as true. So this `if` asks: something, or nothing? Without the `if`, the next line would break every time no message had arrived (most of the time: the beacon only beeps once a second).
 - **`message, strength, time = details`** unpacks the three things into three variables, in order. You only need `strength`.
 - **Why not check the message?** On your group number, the only micro:bit sending is your beacon, so every message is a beep: you don't need to read it. (And `receive_full()` gives you the message as raw radio bytes, not the word `"beep"`: [challenge 4](w6_challenges.md) shows how to turn it back into words.)
 - **`sleep(50)`** waits a moment, then the loop asks again: 20 times a second, so a beep never waits long.
+
+</details>
 
 [Send your code](../week_6.md#send-it-to-your-microbit) to the micro:bit, battery pack on. **Predict first:** when you walk away from your beacon, will the number go up or down? Test it: walk the detector away from your beacon, then back. Watch the number change. Nothing shows? Check the beacon's animation is playing, and both have the same group number. It's slow to read, and a bit behind (the beacon's messages pile up while the number scrolls): Step 4 fixes that.
 

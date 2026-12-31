@@ -15,9 +15,9 @@ Open MakeCode: https://makecode.microbit.org/ and start a **New Project** for ea
 One strip between two, clipped on as in Week 2: **pin 1** to the middle (**green**) wire, **3V** to **red**, **GND** to **white** ([how](../christmas_lights.md#wiring-it-up)).
 
 1. Add the strip's blocks: **Extensions**, search **neopixel**, and add it.
-2. In **on start**: **set strip to NeoPixel at pin P1 with 30 leds as RGB** (from **Neopixel**), then **strip set brightness 40**.
+2. In **on start**: **set strip to NeoPixel at pin P1 with 30 leds as RGB** (from **Neopixel**), then **strip set brightness 40** (in **Neopixel** → **... more**).
 3. **Make your own block:** **Advanced** → **Functions** → **Make a Function...**. Call it **flash**, and add a **Number** for it to take: call it **colour**. Inside it: **strip show color**, with **colour** dragged in from the function's top, then **pause 200**, **strip clear** and **strip show**.
-4. Use it: **on button A pressed** → **call flash** with **red** (from **Neopixel**), and **on button B pressed** → **call flash** with **blue**.
+4. Use it: **on button A pressed** → **call flash** with **red** (the little colour block, in **Neopixel** → **... more**), and **on button B pressed** → **call flash** with **blue**.
 
 ![The blocks: on start sets up the strip; function flash with colour shows the colour, pauses, clears; button A calls flash red, button B calls flash blue.](../images/week_5/blocks_flash.png)
 
@@ -58,9 +58,9 @@ A story on the micro:bit's lights: you start in a cave, and **A** and **B** choo
    - **show string**, with **place** in it.
    - An **if** (in **Logic**): **if place = "tunnel"**. The **=** that compares is in **Logic** too. Put **place** in its first gap. In its second, a text block (in **Text**, under **Advanced**), with tunnel typed in.
    - Inside the **if**: **change gold by 1**.
-   - Under that: **play sound giggle until done** (in **Music**).
+   - Under that: **play giggle until done** (in **Music**, near the bottom, under **micro:bit (V2)**).
    - Click the **+** on the **if** to get an **else if**: **else if place = "home"**.
-   - Inside the **else if**: **play sound happy until done**.
+   - Inside the **else if**: **play happy until done** (the same block: click **giggle** to choose).
    - Under that: **show number**, with **gold** in it.
 
    Nothing for the cave or the forest: **look** only shows their names.

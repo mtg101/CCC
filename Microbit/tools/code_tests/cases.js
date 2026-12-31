@@ -817,6 +817,15 @@ while True:
   // The simulator has no knob or screen: pin 1 reads 0, and the screen's driver prints what it would show.
   { name: "Week 3 A knob that mixes colours: the bar graph", editor: "makecode", roundtrip: true, block: "tutorials/w3_colour_knob.md#1" },
   { name: "Week 3 A knob that mixes colours: red to blue", editor: "makecode", roundtrip: true, block: "tutorials/w3_colour_knob.md#2" },
+  // Week 4's breadboard stretch: MakeCode with Keyestudio's Mini Car extension (it brings IrRemote with it). Checked it
+  // has no errors and flips to blocks and back; not run, as the simulator has no infrared receiver.
+  { name: "Week 4 Spy on a remote control: listen in", editor: "makecode", roundtrip: true, block: "tutorials/w4_spy_on_a_remote.md#1",
+    extension: { search: "https://github.com/keyestudio2019/MiniCar", title: "Mini Car" } },
+  { name: "Week 4 Spy on a remote control: a lock for one button", editor: "makecode", roundtrip: true, block: "tutorials/w4_spy_on_a_remote.md#2",
+    extension: { search: "https://github.com/keyestudio2019/MiniCar", title: "Mini Car" } },
+  // Week 6's robot page: the two demos cut down. No robot in the simulator: the driver prints what the wheels would do.
+  { name: "Week 6 The robot: follow the road", editor: "micropython", block: "tutorials/w6_the_robot.md#1", run: { wait: 1500 } },
+  { name: "Week 6 The robot: stop before your hand", editor: "micropython", block: "tutorials/w6_the_robot.md#2", run: { wait: 1500 } },
   { name: "Week 5 A tiny screen: your name", editor: "micropython", block: "tutorials/w5_tiny_screen.md#1",
     run: { wait: 1500, expect: (l) => l.includes("Screen: Sam") || `got ${JSON.stringify(l)}` } },
   { name: "Week 5 A tiny screen: a graph of the knob", editor: "micropython", block: "tutorials/w5_tiny_screen.md#2", run: { wait: 2500 } },

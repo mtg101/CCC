@@ -102,5 +102,9 @@
   "A door alarm": {
     "hash": "41c181a32098aad4",
     "url": "https://makecode.microbit.org/_ARoX8t7m0c1W"
+  },
+  "A remote alarm": {
+    "hash": "443c3456685cb0d4",
+    "url": "https://makecode.microbit.org/_aDmKA76tMdWi"
   }
 }

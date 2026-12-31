@@ -18,7 +18,7 @@ How every class works: [the course page](README.md#for-students-how-every-class-
 ### Start here: send a message
 Ask an assistant for your pair's **radio group number**. Only use your number, or you'll fill other people's screens!
 - **on start** → **radio set group** (your number)
-- **on button A pressed** → **radio send string** "hi"
+- **on button A pressed** → **radio send string** "hi" (a **string** is the programmers' word for text: letters on a string, like beads)
 - **on radio received** receivedString → **show string** receivedString (drag the orange `receivedString` out of the **on radio received** block)
 
 The radio blocks are in **Radio**; **on button A pressed** is in **Input**, and **show string** in **Basic**.
@@ -34,7 +34,7 @@ One micro:bit is the **sensor**: it stays with your treasure box. The other is t
 
 ![A remote alarm. On the left, a sensor on crocodile clips: a door sensor (it goes off when it opens), a foil pressure pad (when it's pressed) or a touch. It's clipped to the sensor micro:bit, which sends "ALARM" by radio to the alarm micro:bit: that one shows a skull, plays a siren and flashes its light strip red.](ideas/remote_alarm.png)
 
-Each one opens in a new tab. Do every step together: one builds, one tests, then swap. **Steps 1 and 2 are on one micro:bit (the sensor), step 3 on the other (the alarm):** the sensors and the light strip both use pin 1, so they can't share. **Get through steps 1 to 4:** that's your remote alarm. Step 5 is for when it works.
+Each one opens in a new tab. Do every step together: one builds, one tests, then swap. **Steps 1 and 2 are on one micro:bit (the sensor), step 3 on the other (the alarm):** the sensors and the light strip both clip onto the same gold strip, pin 1, so they can't share. **Get through steps 1 to 4:** that's your remote alarm. Step 5 is for when it works.
 1. **[Treasure that knows it's touched](tutorials/w2_fruit_piano.md):** a touch sensor. Two crocodile clips play a note when they touch, then your fingers do it: you're part of the circuit!
 2. **[A box that knows it's been opened](tutorials/w2_door_alarm.md):** a real burglar alarm's door sensor, on the lid (Steps 1 and 2): a tick while it's shut, a cross when it opens.
 3. **[The siren and lights](tutorials/w2_remote_alarm.md):** the alarm, on your other micro:bit. Clip on a strip of 30 colour-changing lights, and make it flash red with a siren (Steps 1 and 2). Keep the **brightness at 40 or less**.

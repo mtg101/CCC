@@ -46,25 +46,8 @@ Here's how your dice's blocks became Python:
 ### 2. Type one yourself
 Your first typed program: it says hello, shows a picture on button A, and a message on B.
 
-**Before you type,** the keys you'll need:
-- **Indents: the pushed-in lines.** An **indent** is the space at the start of a line, and in Python it means **inside**, like the blocks inside **on shake**. Python is fussy about them:
-  - **Enter** after a line ending in `:` pushes the next line in for you. **Backspace** brings the line after back out.
-  - **Tab**, the key on the left above **Caps Lock**, pushes a line in (4 spaces), and **Shift + Tab** brings it back out. Select lots of lines first, and they all move.
-  - **Line them up exactly:** every line inside the same `def` needs the same indent. If one's out by a space, Python gets confused.
-
-  ![Typing in MakeCode's Python editor, with each key shown as it's pressed: after the def line, Enter starts the next line pushed in. After that line, Enter then Backspace comes back out. Then Tab pushes the last line in, inside the def, and Shift and Tab brings it back out.](images/week_3/indent.gif)
-
-- `_` is **Shift** and **minus**, `"` is **Shift** and **2**, `:` is **Shift** and **;**, and `( )` are **Shift** and **9** and **0**.
-- A list pops up as you type, with suggestions. **Enter** picks from it, so if it's in the way at the end of a line, press **Esc** first, then **Enter**.
-
-  ![Typing basic and a dot: a list pops up with show_number, show_leds, show_icon and more. Typing show_i narrows it to show_icon, and Enter picks it.](images/week_3/autocomplete.gif)
-
-- **A red squiggly line** under something means a mistake: hover over it to read what's wrong, and check that line against the code. (Step 3, the bug hunt, is all about these, with a better way to read them.)
-
-![The keys for typing Python, on a UK keyboard: Tab, above Caps Lock, pushes a line in, and Shift and Tab together bring it back out. Shift with minus is an underscore, Shift with 2 is a double quote, Shift with semicolon is a colon, and Shift with 9 and 0 are brackets. Backspace, at the start of a line, backs out. Enter, after a line ending in a colon, pushes the next line in for you.](ideas/python_keys.png)
-
 1. Start a **[New Project](https://makecode.microbit.org/)**, and switch to **Python**. It already has **on start** and **forever** in it, so the Python has a few lines, like `basic.forever(on_forever)`. Click in the code, press **Ctrl+A** to select it all, and **Delete**.
-2. Type this (no copy and paste!), **in three goes**, clicking ▶ on the simulator to test after each: the first line (it scrolls Hello!), then the four lines for **A**, then the four for **B**. Make it yours: your own picture on A (type `IconNames.` and pick from the list), and your own words on B (a joke?).
+2. Type this (no copy and paste!), **in three goes**, clicking ▶ on the simulator to test after each: the first line (it scrolls Hello!), then the four lines for **A**, then the four for **B**. Make it yours: your own picture on A (type `IconNames.` and pick from the list), and your own words on B (a joke?). Python is fussy about the pushed-in lines: press **Enter** after a line ending in `:` and the next line is pushed in for you. A key you can't find, or a red squiggly line? See **Typing trouble?**, below the code.
 
 ```python
 basic.show_string("Hello!")
@@ -85,6 +68,23 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 Same shape as the dice: each `def` is the inside of a block, the pushed-in lines are what's inside it, and the line after says when to do it. The first line isn't in a `def`, so it's **on start**.
 
 **Stuck on a line?** Flip to **Blocks**, drag in the block you need, and flip back: MakeCode writes the Python for you. Type **A** yourself, though: that's how you learn the shape. The trick is fine for **B**.
+
+**Typing trouble?** The keys you need, and Python's rules:
+- **Indents: the pushed-in lines.** An **indent** is the space at the start of a line, and in Python it means **inside**, like the blocks inside **on shake**. Python is fussy about them:
+  - **Enter** after a line ending in `:` pushes the next line in for you. **Backspace** brings the line after back out.
+  - **Tab**, the key on the left above **Caps Lock**, pushes a line in (4 spaces), and **Shift + Tab** brings it back out. Select lots of lines first, and they all move.
+  - **Line them up exactly:** every line inside the same `def` needs the same indent. If one's out by a space, Python gets confused.
+
+  ![Typing in MakeCode's Python editor, with each key shown as it's pressed: after the def line, Enter starts the next line pushed in. After that line, Enter then Backspace comes back out. Then Tab pushes the last line in, inside the def, and Shift and Tab brings it back out.](images/week_3/indent.gif)
+
+- `_` is **Shift** and **minus**, `"` is **Shift** and **2**, `:` is **Shift** and **;**, and `( )` are **Shift** and **9** and **0**.
+- A list pops up as you type, with suggestions. **Enter** picks from it, so if it's in the way at the end of a line, press **Esc** first, then **Enter**.
+
+  ![Typing basic and a dot: a list pops up with show_number, show_leds, show_icon and more. Typing show_i narrows it to show_icon, and Enter picks it.](images/week_3/autocomplete.gif)
+
+- **A red squiggly line** under something means a mistake: hover over it to read what's wrong, and check that line against the code. (Step 3, the bug hunt, is all about these, with a better way to read them.)
+
+![The keys for typing Python, on a UK keyboard: Tab, above Caps Lock, pushes a line in, and Shift and Tab together bring it back out. Shift with minus is an underscore, Shift with 2 is a double quote, Shift with semicolon is a colon, and Shift with 9 and 0 are brackets. Backspace, at the start of a line, backs out. Enter, after a line ending in a colon, pushes the next line in for you.](ideas/python_keys.png)
 
 **More blocks, and their Python.** It's always the same pattern: the block's name with `_` for spaces, after its drawer's name.
 

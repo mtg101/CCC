@@ -47,7 +47,7 @@ radio.set_group(7)
 ### Step 2: your detector
 On your other micro:bit, a detector that shows how strong your beacon's signal is.
 1. **on start** → **radio set group**, with your beacon's number.
-2. **on radio received receivedNumber** (in **Radio**) → **show number**, with **received packet signal strength** in it (**Radio** → **... more**).
+2. **on radio received receivedNumber** (in **Radio**) → **show number**, with **received packet signal strength** in it (at the bottom of **Radio**).
 
 **Did it work?** Battery packs on both. The number is a minus number: closer to 0 means stronger (about -40 right next to it), and further below means weaker (about -100 far away). Walk away from your beacon and back: does it change?
 
@@ -111,7 +111,7 @@ Back to [Week 6's page](../week_6.md) for teaming up and the hunt: change your d
 **No Blocks pair to team up with?** Nobody has to make anything again. Swap beacons to hide: each pair hides the **other** pair's beacon, and hunts for its **own**. Keep your detector's group number as it is. Something still not working? Ask an assistant: they have a Blocks beacon ready to lend.
 
 ### More
-- **Signal bars:** swap the **show number** for **plot bar graph of** level **up to** 9 (in **Led**).
+- **Signal bars:** swap the **show number** for **plot bar graph of** level **up to** 9 (in **LED**).
 - **Found it!** When the level gets to 9, play a tune and show a happy face.
 - **A quieter beacon:** **radio set transmit power** 1 (in **Radio** → **... more**) in the beacon's **on start**. The signal's weaker, so you have to get closer.
 - The official **[Hot and cold game](https://microbit.org/projects/make-it-code-it/hot-and-cold-game/)** and **[Treasure hunt](https://microbit.org/projects/make-it-code-it/treasure-hunt/)**: other ways to do what you just did, with MakeCode versions on their pages.

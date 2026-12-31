@@ -52,6 +52,8 @@ An `Image` is the 25 lights, a row at a time from the top, with a `:` after each
 Try it in the simulator, then [send it to your micro:bit](../week_6.md#send-it-to-your-microbit) and put the battery pack on.
 
 ### Step 2: make it your own
+**Two minutes only, for now:** swap in the two built-in pictures below, then go on to your detector. The detector, the measuring and the hunt come first. Come back and design your own while the other pair is hiding, or after the hunt.
+
 **Your turn:** design your own animation for when it beeps. No code to copy this time: you write the pictures yourself. Draw it first on squared paper: 5 squares by 5, a number from 0 to 9 in each. Some ideas:
 - a ripple that starts as one light in the middle and grows out to the edges
 - a lighthouse beam that sweeps round

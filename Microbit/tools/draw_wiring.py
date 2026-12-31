@@ -811,6 +811,9 @@ SCREEN_KNOB_STEPS = steps(SCREEN_KNOB, [], [
 # to P8, GND) is in row f, and its other side (P20, P19, P16 down to P9, GND) in row e, so a wire to a pin goes
 # in that pin's line of holes: g to j above the breakout, a to d below it. No micro:bit is drawn: it stands in
 # the breakout's slot. ----
+# NOT DRAWN (31 December 2026): the club's two breadboards both have Kitronik's ordinary breakout, so no page uses
+# these. To draw them again, add them to DIAGRAMS (motion_sensor_plug, colour_knob_plug, screen_knob_plug,
+# ir_receiver_plug, and the two step sets).
 PLUG_TOP = ["3V", "P0", "P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "GND"]          # row f, columns 2 to 12
 PLUG_BOTTOM = ["P20", "P19", "P16", "P15", "P14", "P13", "P12", "P11", "P10", "P9", "GND"]   # row e
 PLUG_COL = 2
@@ -931,6 +934,50 @@ SCREEN_KNOB_PLUG_STEPS = steps(SCREEN_KNOB_PLUG, [], [
     ("the knob", [6, 7, 8], SCREEN_KNOB_PLUG["notes"][6:9], []),
 ])
 
+# Week 4's breadboard stretch: spy on a remote control. Just the infrared receiver, on each of the two breadboards.
+IR_WARN = ("warn", "Check the legs before the micro:bit has power: dome facing you, they go OUT, GND, VCC.")
+IR_RECEIVER = {
+    "title": "An infrared receiver, to spy on a remote control",
+    "breadboard": True,
+    "breakout": True,
+    "module": {"pins": ["f10", "f11", "f12"], "names": ["OUT", "GND", "VCC"], "look": "ir",
+               "label": "infrared receiver, its dome facing out"},
+    "wires": [
+        {"from": "P8", "to": "j10", "colour": "green", "clip": "none"},
+        {"from": "0V", "to": "j11", "colour": "black", "clip": "none"},
+        {"from": "3V", "to": "j12", "colour": "red", "clip": "none"},
+    ],
+    "notes": [
+        ("green", "Pin 8 to j10, the receiver's OUT: it flickers as the remote's flashes arrive."),
+        ("black", "0V (the breakout's name for GND) to j11, the receiver's GND."),
+        ("red", "3V to j12, the receiver's VCC (power)."),
+        IR_WARN,
+    ],
+    "shaded_note": True,
+}
+IR_RECEIVER_PLUG = {
+    "title": "An infrared receiver, to spy on a remote control",
+    "breadboard": True,
+    "microbit": False,
+    "plug": True,
+    "module": {"pins": ["f16", "f17", "f18"], "names": ["OUT", "GND", "VCC"], "look": "ir",
+               "label": "infrared receiver, its dome facing out"},
+    "wires": [
+        {"from": "i11", "to": "i16", "colour": "green", "clip": "none", "arch": 20},
+        {"from": "h12", "to": "h17", "colour": "black", "clip": "none", "arch": 20},
+        {"from": "j2", "to": "j18", "colour": "red", "clip": "none", "arch": 60},
+    ],
+    "notes": [
+        PLUG_NOTE,
+        ("green", "From i11 (pin 8's line: P8) to i16, the receiver's OUT: it flickers as the remote's flashes arrive."),
+        ("black", "From h12 (GND's line) to h17, the receiver's GND."),
+        ("red", "From j2 (3V's line of holes) to j18, the receiver's VCC (power)."),
+        IR_WARN,
+        PLUG_WARN,
+    ],
+    "shaded_note": True,
+}
+
 
 DIAGRAMS = {
     "xmas_microbit_power": (BLOCKS, XMAS_3V),
@@ -958,16 +1005,13 @@ DIAGRAMS = {
     "motion_sensor": (BLOCKS, MOTION_SENSOR),
     "colour_knob": (BLOCKS, RGB_KNOB),
     "screen_knob": (BLOCKS, SCREEN_KNOB),
-    "motion_sensor_plug": (BLOCKS, MOTION_SENSOR_PLUG),
-    "colour_knob_plug": (BLOCKS, COLOUR_KNOB_PLUG),
-    "screen_knob_plug": (BLOCKS, SCREEN_KNOB_PLUG),
+    "ir_receiver": (BLOCKS, IR_RECEIVER),
 }
 for _name, _steps in (("controller", CONTROLLER_STEPS), ("ir_oled", IR_STEPS), 
                       ("alarm_oled", ALARM_STEPS)):
     for _n, _c in enumerate(_steps, 1):
         DIAGRAMS[f"{_name}_step{_n}"] = (HACKERS, _c)
-for _name, _steps in (("colour_knob", COLOUR_KNOB_STEPS), ("screen_knob", SCREEN_KNOB_STEPS),
-                      ("colour_knob_plug", COLOUR_KNOB_PLUG_STEPS), ("screen_knob_plug", SCREEN_KNOB_PLUG_STEPS)):
+for _name, _steps in (("colour_knob", COLOUR_KNOB_STEPS), ("screen_knob", SCREEN_KNOB_STEPS)):
     for _n, _c in enumerate(_steps, 1):
         DIAGRAMS[f"{_name}_step{_n}"] = (BLOCKS, _c)
 

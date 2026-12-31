@@ -23,13 +23,13 @@ Line numbers are from the files as read on 29 December 2026. "More" means the on
 | pick random | Week 1, `week_1.md` line 38 (and the Dice tutorial) | Not explained | OK (Scratch) |
 | comparing numbers in Blocks (`<`, `>`, `=`) | Week 1, `week_1.md` (Invent a machine) | Week 1, `week_1.md`, Blocks to try: the **0 < 0** block, in Logic | OK (fixed 29 December 2026) |
 | radio group | Week 1, `week_1.md` line 35 | Same line ("like a walkie-talkie channel"); again Week 2, `week_2.md` line 19 and its animation | OK |
-| string (as a block's word) | Week 2, `week_2.md` line 21 (**radio send string**) | Week 3, `w3_hungry_pet.md` line 28 | Used before explained |
+| string (as a block's word) | Week 2, `week_2.md` line 21 (**radio send string**) | Same line ("the programmers' word for text"), and Week 3, `w3_hungry_pet.md` line 28 | OK |
 | **repeat** loop (Blocks) | Week 2, `w2_remote_alarm.md` line 24 | Not explained | OK (Scratch) |
 | crocodile clips, leads | Week 2, `week_2.md` line 9 | Shown, not defined | OK |
 | pin | Week 2, `week_2.md` line 37 | Week 2, `w2_fruit_piano.md` line 10 | Used before explained (one click early) |
-| GND, 3V | Week 2, `w2_fruit_piano.md` lines 3 and 10 | Never (only where to clip) | Used before explained |
+| GND, 3V | Week 2, `w2_fruit_piano.md` lines 3 and 10 | Line 10 (the way back in; its power) | OK |
 | circuit | Week 2, `w2_fruit_piano.md` line 22 | Same line, by example | OK |
-| conducts | Week 2, `w2_door_alarm.md` line 31 | Only in `w2_fruit_piano.md` line 36 (try at home) | Used before explained |
+| conducts | Week 2, `w2_door_alarm.md` line 34 | Same line ("electricity can't get through it"), and `w2_fruit_piano.md` line 22 | OK |
 | door sensor, switch, magnet | Week 2, `week_2.md` line 39 | `w2_door_alarm.md` line 9 | OK |
 | pressure pad | Week 2, `week_2.md` line 40 | `w2_door_alarm.md` line 26 | OK |
 | pressed and released (joined and broken) | Week 2, `w2_door_alarm.md` lines 18 to 19 | `w2_door_alarm.md` line 38 | OK |
@@ -53,15 +53,15 @@ Line numbers are from the files as read on 29 December 2026. "More" means the on
 | the "when" line (`input.on_gesture(...)`) | Week 3, `week_3.md` line 37 | Same line; more at lines 142 and 166 | OK |
 | the lower-case word before the dot (`basic.`, `input.`) | Week 3, `week_3.md` | Same line | OK |
 | `Gesture.SHAKE`, `Button.A`, `IconNames.HEART` (names with capitals) | Week 3, `week_3.md` | Week 3, `week_3.md`: choices from a block's menu | OK (fixed 29 December 2026) |
-| indent | Week 3, `week_3.md` line 39 | Line 39; again line 50 | Explained twice (close together, harmless) |
+| indent | Week 3, `week_3.md` line 39 | Line 39; again lines 50 and 73 | Explained twice (close together, harmless) |
 | brackets hold what goes in the gap | Week 3, `week_3.md` line 40 | Same line | OK |
 | `randint`, integer | Week 3, `week_3.md` line 38 | Line 38; "integer" again in `w3_hungry_pet.md` line 28 | Explained twice |
-| popup list of suggestions | Week 3, `week_3.md` line 58 | Same line | OK |
-| red squiggle | Week 3, `week_3.md` line 62 | Lines 62 and 105 | OK |
+| popup list of suggestions | Week 3, `week_3.md` line 81 | Same line | OK |
+| red squiggle | Week 3, `week_3.md` line 50 | Lines 85 and 105 | OK |
 | bug, debugging | Week 3, `week_3.md` line 17 | `week_3.md` line 105; again `w5_when_it_goes_wrong.md` line 7 | Explained twice |
 | "no squiggle doesn't mean it's right" | Week 3, `week_3.md` line 132 | Same line; again as "two kinds of bug", `w5_when_it_goes_wrong.md` lines 8 to 9 | OK (worth saying twice) |
 | `=` (put in the box) | Week 3, `w3_hungry_pet.md` line 12 | `w3_hungry_pet.md` line 27 | OK |
-| string (the Python word) | Week 3, `week_3.md` line 70 (`show_string`) | `w3_hungry_pet.md` line 28 | OK (close) |
+| string (the Python word) | Week 3, `week_3.md` line 53 (`show_string`) | `w3_hungry_pet.md` line 28 | OK (close) |
 | `global` | Week 3, `w3_hungry_pet.md` line 17 | Line 29; reminded in `w4_codebook.md` line 53 | OK |
 | `+=` | Week 3, `w3_hungry_pet.md` line 36 | Same line; again `w4_codebook.md` line 53 | OK |
 | Python `if`, with `:` and lines pushed in under it | Week 3, `w3_hungry_pet.md`, Button B | Same step | OK (fixed 29 December 2026: it was only in More) |

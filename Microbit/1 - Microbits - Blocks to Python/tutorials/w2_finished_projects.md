@@ -13,6 +13,7 @@ The radio ones need the same program on both micro:bits, with your pair's radio 
 ### Today, step 3
 - **[Light strip: red](https://makecode.microbit.org/_L6cYvp1r03WR):** the whole strip red: the light strip guide's Step 1.
 ### Today, step 4
+- **[A remote alarm](https://makecode.microbit.org/_aDmKA76tMdWi):** the door sensor on pin 2 and GND: a tick when it's shut, a cross when it opens, and ALARM by radio sets off a skull, a siren and red flashes on the micro:bit with the light strip. Put it on both.
 - **[A door alarm](https://makecode.microbit.org/_ARoX8t7m0c1W):** the remote alarm without the light strip: the door sensor on pin 2 and GND, and OPEN by radio sets off a skull and a siren on your partner's micro:bit. Put it on both.
 ### More
 - **[Light strip: rainbow chase](https://makecode.microbit.org/_PuFit5L3UAfh):** a rainbow that moves along the strip: the light strip guide's Step 2.

@@ -37,7 +37,7 @@ Now the sensor micro:bit, in its own project (the one with **on pin P2 released*
 2. The door sensor's alarm is the circuit breaking, when the magnet moves away. So in **on pin P2 released**, under the cross, add **radio send string** "ALARM".
 3. [Download it](#download-it-to-your-microbit) to the sensor micro:bit. Bring the magnet up to the sensor, then pull it away...
 
-![The alarm in MakeCode's simulator: the top micro:bit shows a tick while its door sensor's shut, then a cross when the door opens, and the bottom one, its partner, shows a skull (a real one plays the siren, and yours flashes its strip too).](../images/week_2/door_alarm.gif)
+![The alarm in MakeCode's simulator, two micro:bits, each with a light strip: the top one shows a tick while its door sensor's shut, then a cross when the door opens, and the bottom one, its partner, shows a skull and flashes its strip red (a real one plays the siren too).](../images/week_2/remote_alarm.gif)
 
 **Did it work?** A skull, a siren and red flashes on the alarm micro:bit. If not:
 - **Nothing at all:** are both micro:bits on the same group number? In the simulator, does pressing **A** on one micro:bit still set off the other (Step 2's test)?

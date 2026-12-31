@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="778" viewBox="0 0 900 778">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1192" viewBox="0 0 900 1192">
 <style>
 text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle; }
 .title { font-size: 24px; font-weight: 600; fill: #222; }
@@ -22,9 +22,87 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 .left { text-anchor: start; }
 .end { text-anchor: end; }
 </style>
-<rect width="900" height="778" fill="#fff"/>
-<text x="450.0" y="40" class="title">A motion sensor (PIR) for your alarm</text>
-<g transform="translate(0 -460)">
+<rect width="900" height="1192" fill="#fff"/>
+<text x="450.0" y="40" class="title">An infrared receiver, to spy on a remote control</text>
+<rect x="134.0" y="350" width="632.0" height="140" rx="6" fill="#151515"/>
+<rect x="164.0" y="352" width="572.0" height="30" fill="#000"/>
+<rect x="167.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="174.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="191.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="198.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="215.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="222.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="239.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="246.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="263.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="270.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="287.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="294.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="311.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="318.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="335.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="342.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="359.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="366.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="383.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="390.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="407.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="414.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="431.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="438.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="455.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="462.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="479.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="486.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="503.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="510.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="527.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="534.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="551.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="558.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="575.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="582.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="599.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="606.0" cy="420" r="3.5" fill="#bbb"/>
+<rect x="623.0" y="413" width="14" height="14" fill="#555"/>
+<circle cx="630.0" cy="420" r="3.5" fill="#bbb"/>
+<text x="754.0" y="478" class="pin2 end">Kitronik breakout (5609)</text>
+<rect x="240.0" y="100" width="420" height="270" rx="14" fill="#1b1b1b"/>
+<polygon points="240.0,114 254.0,100 310.0,100 240.0,170" fill="#2bb5a0"/>
+<polygon points="320.0,100 360.0,100 320.0,140" fill="#2bb5a0"/>
+<rect x="424.0" y="122" width="52" height="26" rx="13" fill="none" stroke="#c8a24a" stroke-width="4"/>
+<rect x="383.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="164" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="194" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="224" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="254" width="6" height="12" fill="#3a3a3a"/>
+<rect x="383.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="415.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="447.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="479.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="511.0" y="284" width="6" height="12" fill="#3a3a3a"/>
+<rect x="272.0" y="215" width="36" height="36" fill="#999"/>
+<circle cx="290.0" cy="233" r="11" fill="#222"/>
+<text x="290.0" y="280" class="mb">A</text>
+<rect x="592.0" y="215" width="36" height="36" fill="#999"/>
+<circle cx="610.0" cy="233" r="11" fill="#222"/>
+<text x="610.0" y="280" class="mb">B</text>
+<text x="450.0" y="352" class="mb small2">micro:bit, plugged in</text>
 <rect x="72" y="540" width="756" height="424" rx="8" fill="#f2f2ef" stroke="#cfcfcf"/>
 <rect x="72" y="740.0" width="756" height="24" fill="#dcdcd8"/>
 <line x1="92" x2="808" y1="548" y2="548" stroke="#3b6fd6" stroke-width="2"/>
@@ -39,12 +117,9 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="84" y="948" class="rail" fill="#d63b3b">+</text>
 <text x="816" y="923" class="rail" fill="#3b6fd6">−</text>
 <text x="816" y="948" class="rail" fill="#d63b3b">+</text>
-<rect x="117" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
+<rect x="309" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
 <rect x="333" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
 <rect x="357" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
-<rect x="453" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
-<rect x="477" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
-<rect x="501" y="623" width="18" height="114" rx="9" fill="#cdeccf"/>
 <rect x="98.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="98.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="98.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
@@ -61,7 +136,7 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="98.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
 <text x="102" y="616" class="num">1</text>
 <text x="102" y="896" class="num">1</text>
-<rect x="122" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="122.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="122.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="122.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="122.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
@@ -171,11 +246,11 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="290.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="290.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="290.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="314.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="314" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="314.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="314.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="314.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="314.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="314" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="314.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="314.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="314.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
@@ -187,11 +262,11 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="314.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
 <text x="318" y="616" class="num">10</text>
 <text x="318" y="896" class="num">10</text>
-<rect x="338.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="338" y="652" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="338" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="338.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="338.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="338" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="338.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
@@ -201,11 +276,11 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="338.5" y="582.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="338.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="362.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="362" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="362.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="362" y="676" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="362.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="362.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="362.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
+<rect x="362" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
 <rect x="362.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="362.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="362.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
@@ -255,11 +330,11 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="434.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
 <text x="438" y="616" class="num">15</text>
 <text x="438" y="896" class="num">15</text>
-<rect x="458" y="628" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="458.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="458" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="458.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
@@ -270,10 +345,10 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="458.5" y="914.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="458.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="482" y="652" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="482.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="482" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="482.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="482.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
@@ -285,9 +360,9 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <rect x="482.5" y="938.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="506.5" y="628.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="506.5" y="652.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="506" y="676" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="506.5" y="676.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="506.5" y="700.5" width="7" height="7" fill="#6a6a6a"/>
-<rect x="506" y="724" width="8" height="8" fill="#333" stroke="#2f9e44" stroke-width="2"/>
+<rect x="506.5" y="724.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="506.5" y="772.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="506.5" y="796.5" width="7" height="7" fill="#6a6a6a"/>
 <rect x="506.5" y="820.5" width="7" height="7" fill="#6a6a6a"/>
@@ -479,98 +554,83 @@ text { font-family: Segoe UI, Helvetica, Arial, sans-serif; text-anchor: middle;
 <text x="814" y="852" class="num">b</text>
 <text x="86" y="876" class="num">a</text>
 <text x="814" y="876" class="num">a</text>
-<rect x="112" y="717" width="268" height="70" rx="4" fill="#1e8a44" stroke="#12602d" stroke-width="2"/>
-<rect x="120" y="749.0" width="252" height="6" rx="2" fill="#111"/>
-<rect x="121" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="121" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="145" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="145" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="169" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="169" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="193" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="193" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="217" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="217" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="241" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="241" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="265" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="265" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="289" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="289" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="313" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="313" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="337" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="337" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="361" y="723" width="10" height="10" fill="#c9a227"/>
-<rect x="361" y="771" width="10" height="10" fill="#c9a227"/>
-<rect x="108" y="518" width="433.4" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="112" y="532" class="label left">breakout (Kitronik 5664): the micro:bit stands in its slot</text>
-<line x1="462" y1="728" x2="462" y2="746" stroke="#9a9a9a" stroke-width="3"/>
-<rect x="458" y="724" width="8" height="8" fill="#c9a227"/>
-<line x1="486" y1="728" x2="486" y2="746" stroke="#9a9a9a" stroke-width="3"/>
-<rect x="482" y="724" width="8" height="8" fill="#c9a227"/>
-<line x1="510" y1="728" x2="510" y2="746" stroke="#9a9a9a" stroke-width="3"/>
-<rect x="506" y="724" width="8" height="8" fill="#c9a227"/>
-<rect x="426.0" y="742" width="120" height="130" rx="6" fill="#2f7d3a" stroke="#1d5426" stroke-width="2"/>
-<circle cx="486.0" cy="806" r="36" fill="#f7f7f7" stroke="#bbb" stroke-width="2"/>
-<circle cx="486.0" cy="806" r="24" fill="none" stroke="#d6d6d6" stroke-width="2"/>
-<circle cx="486.0" cy="806" r="12" fill="none" stroke="#d6d6d6" stroke-width="2"/>
-<circle cx="474.0" cy="792" r="6" fill="#fff"/>
-<text x="462" y="758" class="oledpin">VCC</text>
-<text x="486" y="758" class="oledpin">OUT</text>
-<text x="510" y="758" class="oledpin">GND</text>
-<text x="486.0" y="862" class="mb">PIR</text>
-<rect x="320.4" y="880" width="331.2" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="486.0" y="894" class="label">motion sensor (PIR), standing up, facing out</text>
-<path d="M126,632 C159.6,572 428.4,572 462,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
-<path d="M126,632 C159.6,572 428.4,572 462,632" fill="none" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
-<rect x="120" y="626" width="12" height="12" rx="2" fill="#222"/>
-<rect x="456" y="626" width="12" height="12" rx="2" fill="#222"/>
-<path d="M342,656 C356.4,636 471.6,636 486,656" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
-<path d="M342,656 C356.4,636 471.6,636 486,656" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<rect x="336" y="650" width="12" height="12" rx="2" fill="#222"/>
-<rect x="480" y="650" width="12" height="12" rx="2" fill="#222"/>
-<path d="M366,680 C380.4,660 495.6,660 510,680" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
-<path d="M366,680 C380.4,660 495.6,660 510,680" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
-<rect x="360" y="674" width="12" height="12" rx="2" fill="#222"/>
-<rect x="504" y="674" width="12" height="12" rx="2" fill="#222"/>
-<text x="126" y="745.0" class="plug on">3V</text>
-<text x="150" y="745.0" class="plug">P0</text>
-<text x="174" y="745.0" class="plug">P1</text>
-<text x="198" y="745.0" class="plug">P2</text>
-<text x="222" y="745.0" class="plug">P3</text>
-<text x="246" y="745.0" class="plug">P4</text>
-<text x="270" y="745.0" class="plug">P5</text>
-<text x="294" y="745.0" class="plug">P6</text>
-<text x="318" y="745.0" class="plug">P7</text>
-<text x="342" y="745.0" class="plug on">P8</text>
-<text x="366" y="745.0" class="plug on">GND</text>
-<text x="126" y="767.0" class="plug">P20</text>
-<text x="150" y="767.0" class="plug">P19</text>
-<text x="174" y="767.0" class="plug">P16</text>
-<text x="198" y="767.0" class="plug">P15</text>
-<text x="222" y="767.0" class="plug">P14</text>
-<text x="246" y="767.0" class="plug">P13</text>
-<text x="270" y="767.0" class="plug">P12</text>
-<text x="294" y="767.0" class="plug">P11</text>
-<text x="318" y="767.0" class="plug">P10</text>
-<text x="342" y="767.0" class="plug">P9</text>
-<text x="366" y="767.0" class="plug">GND</text>
+<line x1="318" y1="728" x2="318" y2="746" stroke="#9a9a9a" stroke-width="3"/>
+<rect x="314" y="724" width="8" height="8" fill="#c9a227"/>
+<line x1="342" y1="728" x2="342" y2="746" stroke="#9a9a9a" stroke-width="3"/>
+<rect x="338" y="724" width="8" height="8" fill="#c9a227"/>
+<line x1="366" y1="728" x2="366" y2="746" stroke="#9a9a9a" stroke-width="3"/>
+<rect x="362" y="724" width="8" height="8" fill="#c9a227"/>
+<rect x="304.0" y="742" width="76" height="84" rx="6" fill="#1e1e1e" stroke="#000" stroke-width="2"/>
+<circle cx="342.0" cy="792" r="20" fill="#3a3a3a" stroke="#555" stroke-width="2"/>
+<circle cx="335.0" cy="785" r="5" fill="#777" opacity="0.7"/>
+<text x="318" y="758" class="oledpin">OUT</text>
+<text x="342" y="758" class="oledpin">GND</text>
+<text x="366" y="758" class="oledpin">VCC</text>
+<rect x="198.3" y="834" width="287.4" height="19" rx="4" fill="#fff" opacity="0.9"/><text x="342.0" y="848" class="label">infrared receiver, its dome facing out</text>
+<path d="M342.0,420 C342.0,526.0 318,526.0 318,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M342.0,420 C342.0,526.0 318,526.0 318,632" fill="none" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<rect x="336.0" y="414" width="12" height="12" rx="2" fill="#222"/>
+<rect x="312" y="626" width="12" height="12" rx="2" fill="#222"/>
+<path d="M606.0,420 C606.0,526.0 342,526.0 342,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M606.0,420 C606.0,526.0 342,526.0 342,632" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<rect x="600.0" y="414" width="12" height="12" rx="2" fill="#222"/>
+<rect x="336" y="626" width="12" height="12" rx="2" fill="#222"/>
+<path d="M582.0,420 C582.0,526.0 366,526.0 366,632" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M582.0,420 C582.0,526.0 366,526.0 366,632" fill="none" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
+<rect x="576.0" y="414" width="12" height="12" rx="2" fill="#222"/>
+<rect x="360" y="626" width="12" height="12" rx="2" fill="#222"/>
+<rect x="163.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="174.0" y="450" class="pin2">3</text>
+<rect x="187.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="198.0" y="450" class="pin2">0</text>
+<rect x="211.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="222.0" y="450" class="pin2">4</text>
+<rect x="235.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="246.0" y="450" class="pin2">5</text>
+<rect x="259.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="270.0" y="450" class="pin2">6</text>
+<rect x="283.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="294.0" y="450" class="pin2">7</text>
+<rect x="307.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="318.0" y="450" class="pin2">1</text>
+<rect x="331.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="342.0" y="450" class="pin2 on">8</text>
+<rect x="355.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="366.0" y="450" class="pin2">9</text>
+<rect x="379.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="390.0" y="450" class="pin2">10</text>
+<rect x="403.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="414.0" y="450" class="pin2">11</text>
+<rect x="427.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="438.0" y="450" class="pin2">12</text>
+<rect x="451.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="462.0" y="450" class="pin2">2</text>
+<rect x="475.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="486.0" y="450" class="pin2">13</text>
+<rect x="499.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="510.0" y="450" class="pin2">14</text>
+<rect x="523.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="534.0" y="450" class="pin2">15</text>
+<rect x="547.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="558.0" y="450" class="pin2">16</text>
+<rect x="571.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="582.0" y="450" class="pin2 on">3V</text>
+<rect x="595.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="606.0" y="450" class="pin2 on">0V</text>
+<rect x="619.0" y="438" width="22" height="16" rx="3" fill="#151515"/>
+<text x="630.0" y="450" class="pin2">0V</text>
 <text x="72" y="1014" class="head left">The wires</text>
-<text x="122" y="1034" class="note left">The green breakout sits across the middle gap, in columns 2 to 12. The micro:bit stands in it.</text>
-<line x1="72" y1="1055" x2="106" y2="1055" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1055" x2="106" y2="1055" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1060" class="note left">From j2 (3V's line of holes) to j16, the sensor's VCC (power).</text>
-<line x1="72" y1="1081" x2="106" y2="1081" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1081" x2="106" y2="1081" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1086" class="note left">From i11 (pin 8's line: P8) to i17, the sensor's OUT: it goes to 1 when something warm moves.</text>
-<line x1="72" y1="1107" x2="106" y2="1107" stroke="#333" stroke-width="9" stroke-linecap="round"/>
-<line x1="72" y1="1107" x2="106" y2="1107" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
-<text x="122" y="1112" class="note left">From h12 (GND's line) to h18, the sensor's GND.</text>
-<polygon points="89,1118 106,1142 72,1142" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
-<text x="89" y="1139" class="tiny">!</text>
-<text x="122" y="1138" class="note left warn">Read the labels on your sensor's pins: if the order's different, follow the labels.</text>
-<polygon points="89,1144 106,1168 72,1168" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
-<text x="89" y="1165" class="tiny">!</text>
-<text x="122" y="1164" class="note left warn">Read the names on your breakout: each wire starts in the line of holes beside its pin's name.</text>
-<text x="72" y="1198" class="note left">Shaded: each numbered line of five holes (a–e, or f–j) is joined inside the breadboard.</text>
-</g>
+<line x1="72" y1="1035" x2="106" y2="1035" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1035" x2="106" y2="1035" stroke="#2f9e44" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1040" class="note left">Pin 8 to j10, the receiver's OUT: it flickers as the remote's flashes arrive.</text>
+<line x1="72" y1="1061" x2="106" y2="1061" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1061" x2="106" y2="1061" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1066" class="note left">0V (the breakout's name for GND) to j11, the receiver's GND.</text>
+<line x1="72" y1="1087" x2="106" y2="1087" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<line x1="72" y1="1087" x2="106" y2="1087" stroke="#d93030" stroke-width="6" stroke-linecap="round"/>
+<text x="122" y="1092" class="note left">3V to j12, the receiver's VCC (power).</text>
+<polygon points="89,1098 106,1122 72,1122" fill="#f2c600" stroke="#222" stroke-width="1.5"/>
+<text x="89" y="1119" class="tiny">!</text>
+<text x="122" y="1118" class="note left warn">Check the legs before the micro:bit has power: dome facing you, they go OUT, GND, VCC.</text>
+<text x="72" y="1152" class="note left">Shaded: each numbered line of five holes (a–e, or f–j) is joined inside the breadboard.</text>
 </svg>

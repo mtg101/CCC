@@ -7,7 +7,7 @@ Treasure that knows when it's touched: your first sensor for the alarm, a switch
 **You need:** one micro:bit and 2 crocodile leads.
 
 ### Step 1: clip to clip
-1. Clip one lead onto **pin 1** and the other onto **GND**: the big gold strips along the micro:bit's bottom edge, labelled **0**, **1**, **2**, **3V** and **GND**. Clip onto the gold, not the gaps between. Leave the other two ends loose.
+1. Clip one lead onto **pin 1** and the other onto **GND**: the big gold strips along the micro:bit's bottom edge, labelled **0**, **1**, **2**, **3V** and **GND**. Clip onto the gold, not the gaps between. (**GND**, short for ground, is the way back into the micro:bit: every circuit needs a way out and a way back. **3V** is its power, for things like the light strip.) Leave the other two ends loose.
 2. Start a **[New Project](https://makecode.microbit.org/)**. From **Input**, drag in **on pin P0 pressed** and change it to **P1**. Put **play tone Middle C** (in **Music**) inside it.
 3. Try it in the simulator: click the simulator's **P1** pin. A note?
 4. [Download it](../../connecting.md), then touch the metal of the two loose clips together. A note: your first sensor!
@@ -19,7 +19,7 @@ Did you download your latest code? Is one lead on **pin 1** and the other on **G
 1. **Predict first:** hold the metal of the GND clip in one hand, and touch the metal of the pin 1 clip with the other. Will it play?
 2. Try it. Then let go of the GND clip and touch pin 1 again. What's different?
 
-**Why does it work? You're part of the circuit!** A tiny electric current goes from pin 1 into your finger, up your arm, across your body, down your other arm, into the GND clip and back to the micro:bit. It's far too small to feel. Let go of GND and the circuit is broken, so nothing plays.
+**Why does it work? You're part of the circuit!** Your body **conducts** electricity: it lets it flow through. A tiny electric current goes from pin 1 into your finger, up your arm, across your body, down your other arm, into the GND clip and back to the micro:bit. It's far too small to feel. Let go of GND and the circuit is broken, so nothing plays.
 
 ### Step 3: who's touching my things?
 1. Make it an alarm: in **on pin P1 pressed**, add **show icon** (the angry face, in **Basic**) above the note.
@@ -33,7 +33,7 @@ Did you download your latest code? Is one lead on **pin 1** and the other on **G
 - Play a short tune instead of one note.
 
 ### Try at home: fruit
-Fruit conducts electricity too (lets it flow through), so a banana can be the button. You need a micro:bit, crocodile leads, a banana and two easy peelers (little oranges). Don't eat the fruit afterwards.
+Fruit conducts electricity too, so a banana can be the button. You need a micro:bit, crocodile leads, a banana and two easy peelers (little oranges). Don't eat the fruit afterwards.
 
 1. **A banana button:** squeeze the pin 1 clip open and let it bite the banana's **skin**, near its stalk. The teeth only need to dig into the peel: don't push anything into the fruit. Hold the GND clip in one hand and tap the banana with the other. A note!
 2. **A fruit piano:** move the **GND** clip onto an **orange** (pinch up a fold of peel for it to bite), and hold the orange in one hand. Clip a third lead from **pin 2** to the other orange. Add two more notes: **on pin P2 pressed** → **play tone Middle E**, and **on logo pressed** → **play tone Middle G** (the gold logo feels your finger without needing GND).

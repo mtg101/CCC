@@ -82,6 +82,7 @@ That's fine: you can do this week without typing any Python. **You don't have to
 - **[Caesar's own cipher, with letters](tutorials/w4_caesar.md):** scramble any words you like, a letter at a time. And a puzzle: COLD is hiding a FROG.
 - **[More for your spy radio](tutorials/w4_spy_radio.md#change-it):** let the micro:bit try every key for you, a key that changes after every message, three messages in one, and a codebook only you two know.
 - **[Challenges: lists and loops](tutorials/w4_challenges.md):** an excuse machine, a tune with rhythm, an edge runner, and more.
+- **[Spy on a remote control](tutorials/w4_spy_on_a_remote.md):** a remote talks in a secret code too, in light you can't see. Ask an assistant or the teacher if the club's kit has an **infrared receiver** today. If it does, you can try building a spy's ear for it, on a breadboard: read each button's secret number, then make a lock only one button opens.
 - **Your own idea?** Want to try something an assistant showed the class, or have an idea of your own about this week? Ask an assistant: tell them what you'd like to make.
 
 ### Download it to your micro:bit

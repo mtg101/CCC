@@ -31,7 +31,7 @@ What's inside the door sensor's white block? A switch: two bits of metal that to
 
 1. **Fold it:** fold a piece of card in half, like a birthday card (a cereal box or a delivery box is fine). Let go: it springs open a little.
 2. **Fold the foil:** tear off two pieces of kitchen foil. Fold each one over three or four times: thin foil tears in a crocodile clip, and folded foil doesn't.
-3. **Tape it in:** tape one foil inside each half of the card, so they face each other. Keep the tape to the edges: tape doesn't conduct.
+3. **Tape it in:** tape one foil inside each half of the card, so they face each other. Keep the tape to the edges: tape doesn't conduct (electricity can't get through it).
 4. **Leave an end out:** an end of each foil sticks out of the side of the card, for a clip. One out of the left, one out of the right, so the clips can't touch each other.
 5. **Swap the sensor:** unclip the door sensor from the sensor micro:bit. Clip the **pin 2** lead onto one foil's end and the **GND** lead onto the other's.
 6. **Predict first:** it's the same code. Press the pad shut. Which picture will show? Then let go. And when will the alarm go off?
