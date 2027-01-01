@@ -1,4 +1,5 @@
-// The tests for micro:bits: Python Hackers' code: every ```python block on its pages, run in python.microbit.org
+// The tests for micro:bits: micro:bit to Pico's micro:bit code, and the parked Python Hackers weeks it grew from
+// (python_hackers/): every ```python block on those pages, run in python.microbit.org
 // with the course's drivers (oled, ir, robot) added to the project, the way students get them from the starter.
 // Same case format as cases.js (see the notes at its top). The simulator has none of the course's parts, so:
 // - the screen driver prints what would be on the screen ("Screen: Hello!"), which the tests read;
@@ -11,7 +12,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const HACK = "2 - Microbits - Python Hackers";
+const HACK = "2 - Microbits - Microbit to Pico";
 const demo = (file) => () => fs.readFileSync(path.resolve(__dirname, "..", "..", HACK, "robot", file), "utf8");
 
 // Swaps one piece of a program for another; the piece must be there exactly once.
@@ -23,7 +24,9 @@ function swap(code, from, to) {
 const has = (...wanted) => (lines) => wanted.every((w) => lines.some((l) => (w instanceof RegExp ? w.test(l) : l === w)))
   || `expected ${wanted.map(String).join(", ")} in ${JSON.stringify(lines.slice(0, 12))}`;
 
-const P = (id) => `tutorials/${id}`;
+// Weeks 3 to 6 are parked in python_hackers/ (1 January 2027): Weeks 1 and 2 carried on into micro:bit to Pico.
+const PARKED = "python_hackers/";
+const P = (id) => (/^w[12]_/.test(id) ? "" : PARKED) + `tutorials/${id}`;
 const crossing = P("w1_crossing.md#1");
 
 // Week 3's moves, put together the way the page says: TURN under SPEED, the square in A, the dance, then B.
@@ -108,7 +111,7 @@ module.exports = { course: HACK, file: "hackers_cases.js",
     run: { wait: 4000, expect: has(/^Screen:/) } },
 
   // ---- Week 3 ----
-  { name: "Hackers Week 3 Start here: make it move", editor: "micropython", block: "week_3.md#1",
+  { name: "Hackers Week 3 Start here: make it move", editor: "micropython", block: PARKED + "week_3.md#1",
     run: { actions: ["A"], wait: 2000, expect: has("Wheels: 50 50", "Wheels: 0 0") } },
   { name: "Hackers Week 3 Moves as functions", editor: "micropython", block: moves,
     run: { actions: ["A"], wait: 4000, expect: has("Wheels: 50 50", "Wheels: 50 -50", "Wheels: -50 -50", "Wheels: -50 50") } },
@@ -124,7 +127,7 @@ module.exports = { course: HACK, file: "hackers_cases.js",
     run: { actions: ["A", 500, "B"], wait: 1500, expect: has("Wheels: 35 35", "Lights: (0, 0, 255) (0, 0, 255)", "Image.ASLEEP", "Wheels: 0 0") } },
 
   // ---- Week 4 ----
-  { name: "Hackers Week 4 Start here: what the robot sees", editor: "micropython", block: "week_4.md#1", run: { wait: 1500 } },
+  { name: "Hackers Week 4 Start here: what the robot sees", editor: "micropython", block: PARKED + "week_4.md#1", run: { wait: 1500 } },
   { name: "Hackers Week 4 Follow the road (no road: it stops)", editor: "micropython", block: road,
     run: { actions: ["A"], wait: 1500, expect: has("Wheels: 0 0") } },
   { name: "Hackers Week 4 Remember the last turn (no road: it turns left to look)", editor: "micropython",
@@ -134,7 +137,7 @@ module.exports = { course: HACK, file: "hackers_cases.js",
     run: { actions: ["A", 500, "B"], wait: 1500, expect: has("Image.ARROW_N", "Wheels: -30 35", "Wheels: 0 0", "Lights: (0, 0, 0) (0, 0, 0)") } },
 
   // ---- Week 5 ----
-  { name: "Hackers Week 5 Start here: read the remote", editor: "micropython", block: "week_5.md#1", run: { wait: 1500 } },
+  { name: "Hackers Week 5 Start here: read the remote", editor: "micropython", block: PARKED + "week_5.md#1", run: { wait: 1500 } },
   { name: "Hackers Week 5 The remote controls your micro:bit", editor: "micropython", block: P("w5_remote_controls.md#1"), run: { wait: 1500 } },
   { name: "Hackers Week 5 Be the remote", editor: "micropython", uses: [P("w5_remote_controls.md#1"), P("w5_be_the_remote.md#1")],
     code: (b) => b[P("w5_remote_controls.md#1")] + b[P("w5_be_the_remote.md#1")],
@@ -187,9 +190,9 @@ for code in ["0x00FF30CF", "SAMSUNG 0xE0E0F00F", "SONY 0xA90", "SONY 0x1A90", "S
     "SONY 0xA90 -> SONY 0xA90 21", "SONY 0x1A90 -> SONY 0x1A90 44", "SONY 0x12345 -> SONY 0x12345 72"] } },
 
   // ---- Week 6 ----
-  { name: "Hackers Week 6 Start here: the safe (ABBA opens it)", editor: "micropython", block: "week_6.md#1",
+  { name: "Hackers Week 6 Start here: the safe (ABBA opens it)", editor: "micropython", block: PARKED + "week_6.md#1",
     run: { actions: ["A", "B", "B", "A"], wait: 1500, expect: ["A", "B", "B", "A", "Image.YES"] } },
-  { name: "Hackers Week 6 The safe: a wrong code", editor: "micropython", uses: ["week_6.md#1"], code: (b) => b["week_6.md#1"],
+  { name: "Hackers Week 6 The safe: a wrong code", editor: "micropython", uses: [PARKED + "week_6.md#1"], code: (b) => b[PARKED + "week_6.md#1"],
     run: { actions: ["B", "B", "B", "B"], wait: 1500, expect: ["B", "B", "B", "B", "Image.NO"] } },
   { name: "Hackers Week 6 The burglar alarm: ABBA arms it, nothing moves, ABBA turns it off", editor: "micropython",
     block: P("w6_burglar_alarm.md#1"),

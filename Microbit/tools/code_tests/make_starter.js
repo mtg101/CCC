@@ -1,4 +1,4 @@
-// Builds Python Hackers' starter project, drivers/hackers.hex, in the real python.microbit.org (in a hidden
+// Builds micro:bit to Pico's starter project, drivers/hackers.hex, in the real python.microbit.org (in a hidden
 // browser): the three drivers in drivers/ (oled.py, ir.py and robot.py) added as modules, and a short main.py.
 // Students open it in the editor at the start of every class from Week 2. Rerun after changing a driver:
 //
@@ -9,9 +9,9 @@ const fs = require("fs");
 const path = require("path");
 const { launch, newPage, PythonEditor, sleep } = require("./editors.js");
 
-const DRIVERS = path.resolve(__dirname, "..", "..", "2 - Microbits - Python Hackers", "drivers");
+const DRIVERS = path.resolve(__dirname, "..", "..", "2 - Microbits - Microbit to Pico", "drivers");
 const MODULES = ["oled.py", "ir.py", "robot.py"];
-const MAIN = `# Python Hackers: type your program here.
+const MAIN = `# micro:bit to Pico: type your program here.
 # Its drivers: oled (the screen), ir (infrared)
 # and robot (the robot).
 from microbit import *

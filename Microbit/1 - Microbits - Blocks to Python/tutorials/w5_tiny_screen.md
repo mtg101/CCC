@@ -80,7 +80,7 @@ while True:
 - **Faster, slower:** change `sleep(50)`. What's the fastest it can go?
 - **Graph something else:** swap the knob for one of the micro:bit's own sensors. `display.read_light_level()` goes from 0 to 255, so divide by 4, not 16. Or `microphone.sound_level()`.
 - **A label:** put `oled.text("Knob", 0, 0)` after each `oled.clear()`.
-- **A dashboard:** show three sensors at once, with labels. Python Hackers' [Words and numbers](../../2%20-%20Microbits%20-%20Python%20Hackers/tutorials/w2_words_and_numbers.md) page shows how.
+- **A dashboard:** show three sensors at once, with labels. micro:bit to Pico's [Words and numbers](../../2%20-%20Microbits%20-%20Microbit%20to%20Pico/tutorials/w2_words_and_numbers.md) page shows how.
 
 **Before you go:** take the parts and wires out, and give them and the breadboard back to an assistant.
 

@@ -1,6 +1,6 @@
-// Tests every piece of Python on micro:bits: Blocks to Python's and Python Hackers' pages, in the real
+// Tests every piece of Python on micro:bits: Blocks to Python's and micro:bit to Pico's pages, in the real
 // editors (MakeCode and python.microbit.org), in a hidden browser. The cases are in cases.js (Blocks to
-// Python) and hackers_cases.js (Python Hackers, run with its drivers added to the project).
+// Python) and hackers_cases.js (micro:bit to Pico, run with its drivers added to the project).
 //
 //   node test_code.js              every case that changed since it last passed here (see below)
 //   node test_code.js "Week 4"     the same, only for cases whose name contains "Week 4"
@@ -24,7 +24,7 @@ const crypto = require("crypto");
 const PASSED = path.join(__dirname, "_passed.json");
 const hash = (text) => crypto.createHash("sha256").update(text).digest("hex").slice(0, 16);
 // The test tools themselves: change any of them and everything runs again.
-// Python Hackers' drivers too: they're part of every Hackers program.
+// micro:bit to Pico's drivers too: they're part of every Hackers program.
 const TOOLS = hash([...["test_code.js", "editors.js"].map((f) => path.join(__dirname, f)), ...DRIVERS]
   .map((f) => fs.readFileSync(f, "utf8")).join("\n"));
 // One case: its code and everything it checks (functions included, as their text).

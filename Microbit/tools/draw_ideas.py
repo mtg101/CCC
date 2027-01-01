@@ -30,7 +30,7 @@ The wiring diagrams are drawn by draw_wiring.py, in the same style.
         tune_as_text     Week 5: a tune is text: "C4:4" is the note, which C, and how long (in ticks)
         choose_story     Week 5: the talking adventure: its places, and where A and B go
         story_bag        Week 5: a bag of things for the adventure, a list (Challenge 6)
-    micro:bits: Python Hackers, ideas/:
+    micro:bits: micro:bit to Pico, ideas/:
         circuit_or_code  Week 1: find out whether the bug's in the circuit or the code
         binary_count     Week 1: three LEDs count in binary
         echo             Week 3: how the robot's distance sensor measures, with an echo
@@ -63,7 +63,7 @@ from xml.sax.saxutils import escape
 
 MICROBIT_DIR = Path(__file__).resolve().parent.parent
 BLOCKS = "1 - Microbits - Blocks to Python"
-HACKERS = "2 - Microbits - Python Hackers"
+HACKERS = "2 - Microbits - Microbit to Pico"
 WIDTH = 1000
 
 STYLE = """

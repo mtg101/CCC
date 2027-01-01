@@ -1,5 +1,5 @@
 // Tests the take-home page's packing (pack.js), with no browser: every piece of Python on Blocks to Python's
-// Weeks 5 and 6 (their finished code pages too: the whole programs) and on Python Hackers' pages goes into links and comes back out, letter for letter, at every size;
+// Weeks 5 and 6 (their finished code pages too: the whole programs) and on micro:bit to Pico's pages goes into links and comes back out, letter for letter, at every size;
 // a long program is split, and the pieces join back up. Then it says how many QR codes each program needs.
 //
 // From the top folder:  node Microbit/tools/take_home/test_take_home.js         (Node 18 or newer)
@@ -14,7 +14,7 @@ const TakeHome = require("./pack.js");
 const MICROBIT = path.resolve(__dirname, "..", "..");
 const PAGES = [
     ["1 - Microbits - Blocks to Python", /^(week_[56]\.md|w[56]_.*\.md)$/],
-    ["2 - Microbits - Python Hackers", /\.md$/],
+    ["2 - Microbits - Microbit to Pico", /\.md$/],
 ];
 
 function programs() {

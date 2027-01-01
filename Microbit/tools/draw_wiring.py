@@ -13,7 +13,7 @@ micro:bits: Blocks to Python, 1 - Microbits - Blocks to Python/diagrams/:
     techno_bit_strip        The Techno:bit tracker's light strip: the same strip, data on pin 1 (techno_bit_extras.md)
     techno_bit_speaker      The Techno:bit tracker's louder speaker: pin 0 and GND onto an aux plug (techno_bit_extras.md)
 
-micro:bits: Python Hackers, 2 - Microbits - Python Hackers/diagrams/:
+micro:bits: micro:bit to Pico, 2 - Microbits - Microbit to Pico/diagrams/:
     breadboard_inside       Week 1: which holes are joined inside a breadboard
     one_led                 Week 1: one LED on the breakout's breadboard
     traffic_lights          Week 1: red, amber and green LEDs
@@ -64,7 +64,7 @@ from pathlib import Path
 # The circuits. Change these to change the pictures.
 # ---------------------------------------------------------------------------------------------------------------
 
-# Python Hackers Week 1: just the red LED, in the same holes it keeps in the traffic lights, which only add amber and green.
+# micro:bit to Pico Week 1: just the red LED, in the same holes it keeps in the traffic lights, which only add amber and green.
 ONE_LED = {
     "title": "Blink one LED",
     "breadboard": True,
@@ -90,7 +90,7 @@ ONE_LED = {
     "shaded_note": True,
 }
 
-# Python Hackers Week 1, traffic lights. The Kitronik 5609 prototyping system: the micro:bit plugs into its edge connector breakout,
+# micro:bit to Pico Week 1, traffic lights. The Kitronik 5609 prototyping system: the micro:bit plugs into its edge connector breakout,
 # with a half-size breadboard beside it. Jumper wires from the breakout's pins to the breadboard.
 TRAFFIC_LIGHTS = {
     "title": "Traffic lights: three LEDs on the breadboard",
@@ -181,7 +181,7 @@ KNOB = {
     "shaded_note": True,
 }
 
-# Python Hackers Week 1, colour mixing: the single red LED comes out, and an RGB LED goes in. It's common cathode:
+# micro:bit to Pico Week 1, colour mixing: the single red LED comes out, and an RGB LED goes in. It's common cathode:
 # four legs, in the order red, − (the longest), green, blue. Its legs sit in the bottom half (d8 to d11), and each
 # colour's resistor jumps the middle gap from that colour's pin wire, so all three have their own resistor. The
 # common leg goes to the bottom − line, joined to the top one at the left-hand end. The knob stays from earlier.
@@ -434,7 +434,7 @@ BREADBOARD_INSIDE = {
     ],
 }
 
-# Python Hackers Week 2 (and 5): a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen lies over the
+# micro:bit to Pico Week 2 (and 5): a 0.96" I2C OLED screen on the breadboard. Its pins sit in row f, and the screen lies over the
 # bottom half. Pins 19 (SCL) and 20 (SDA) need hammer headers tapped into the breakout first: no soldering, ever.
 OLED = {
     "screen": ["Hello!"],     # what the screen shows in the picture: what this circuit's program puts on it
@@ -476,7 +476,7 @@ OLED_ON_RAILS_NOTES = [
     ("yellow", "The screen as before: pin 19 to j26 (SCL, the clock), pin 20 to j27 (SDA, the data)."),
 ]
 
-# Python Hackers Week 2: a game controller: the screen, plus four buttons across the middle gap (each like the
+# micro:bit to Pico Week 2: a game controller: the screen, plus four buttons across the middle gap (each like the
 # crossing button). Each button's other side goes to the top − line, fed by the second 0V pin (the first 0V stays on j24, as in the quick win).
 def _button(col, name):
     return {"legs": [f"f{col}", f"f{col + 2}", f"e{col}", f"e{col + 2}"], "label": name}
@@ -547,7 +547,7 @@ DISTANCE_OLED = {
 }
 
 
-# Not on a page now (Python Hackers Week 2 until 21 December 2026): the screen as in the quick win (no rails yet), plus the distance sensor standing up in
+# Not on a page now (micro:bit to Pico Week 2 until 21 December 2026): the screen as in the quick win (no rails yet), plus the distance sensor standing up in
 # row f from column 10. Its power comes from the screen's VCC line (a short wire from i25), and its GND from the
 # breakout's second 0V pin.
 DISTANCE_SCREEN = {
@@ -685,7 +685,7 @@ IR_OLED = {
 }
 
 BLOCKS = "1 - Microbits - Blocks to Python"
-HACKERS = "2 - Microbits - Python Hackers"
+HACKERS = "2 - Microbits - Microbit to Pico"
 
 # name: (course folder, circuit)
 def steps(circuit, already, step_list):
@@ -770,7 +770,7 @@ MOTION_SENSOR = {
     "shaded_note": True,
 }
 
-# Week 3: the colour knob is Python Hackers' circuit (RGB_KNOB), built in two steps: the knob, then the LED.
+# Week 3: the colour knob is micro:bit to Pico's circuit (RGB_KNOB), built in two steps: the knob, then the LED.
 COLOUR_KNOB_STEPS = steps(RGB_KNOB, [], [
     ("the knob", [5, 6, 7, 8], [
         ("black", "0V (the breakout's name for GND) to the blue − line at the top."),

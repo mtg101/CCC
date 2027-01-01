@@ -52,7 +52,7 @@ EXTRA = "p"  # folder for pages without a short link, so never a short name
 # in the folder, or (its name on the site, its path in the repo) for one from elsewhere.
 STATIC = {"code": ("Microbit/tools/take_home", [  # take your code home
     "index.html", "pack.js", "lib/qrcode.js",
-    ("hackers.hex", "Microbit/2 - Microbits - Python Hackers/drivers/hackers.hex"),  # for Python Hackers code at home
+    ("hackers.hex", "Microbit/2 - Microbits - Microbit to Pico/drivers/hackers.hex"),  # for micro:bit to Pico code at home
 ])}
 SERVED = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".hex"}  # copied onto the site (.hex: starter projects to download)
 

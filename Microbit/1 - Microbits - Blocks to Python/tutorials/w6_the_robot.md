@@ -2,7 +2,7 @@
 ## The robot: how it works
 The robot in the corner follows a road by itself, and stops before it bumps into your hand. Its brain is a **micro:bit**, the same as yours, and its programs are Python you can read: a loop, some `if`s, and a few new names. This page shows you what's going on inside. Back to [Week 6](../week_6.md).
 
-![Three boxes in a loop: Sense (what's around me? a wall, 8 cm ahead), Think (what should I do? closer than 10 cm?), Act (do it: back off), then a dashed arrow back to Sense: sense again, many times a second, which is your while True loop.](../../2%20-%20Microbits%20-%20Python%20Hackers/ideas/sense_think_act.png)
+![Three boxes in a loop: Sense (what's around me? a wall, 8 cm ahead), Think (what should I do? closer than 10 cm?), Act (do it: back off), then a dashed arrow back to Sense: sense again, many times a second, which is your while True loop.](../../2%20-%20Microbits%20-%20Microbit%20to%20Pico/ideas/sense_think_act.png)
 
 **Every robot does three things, over and over: sense, think, act.** Look, decide, move. Then look again. That's a `while True:` loop with an `if` inside, which is exactly what your treasure detector is: it senses the radio signal, decides how strong it is, and shows it.
 
@@ -18,7 +18,7 @@ The micro:bit doesn't know how to talk to any of these. So the robot's programs 
 ### Demo 1: follow the road
 The road is black tape on white paper.
 
-![Following a line: when both sensors see black, it goes straight on; when only the left one does, it turns left; when only the right one does, it turns right.](../../2%20-%20Microbits%20-%20Python%20Hackers/ideas/line_follow.png)
+![Following a line: when both sensors see black, it goes straight on; when only the left one does, it turns left; when only the right one does, it turns right.](../../2%20-%20Microbits%20-%20Microbit%20to%20Pico/ideas/line_follow.png)
 
 Each line sensor shines a light at the floor and looks at what bounces back. White paper bounces a lot back. Black tape soaks it up. So each one answers a single question: **am I over the black?**
 
@@ -54,7 +54,7 @@ Watch it on a bend: it wiggles. Each wiggle is one trip round the loop that foun
 ### Demo 2: stop before your hand
 Hold your hand out in front of it. It creeps towards you, stops short, and backs away if you come closer.
 
-![The distance sensor clicks out a ping of ultrasound towards your hand, and times how long the echo takes to come back. Twice as long means twice as far.](../../2%20-%20Microbits%20-%20Python%20Hackers/ideas/echo.png)
+![The distance sensor clicks out a ping of ultrasound towards your hand, and times how long the echo takes to come back. Twice as long means twice as far.](../../2%20-%20Microbits%20-%20Microbit%20to%20Pico/ideas/echo.png)
 
 The distance sensor works like a bat. One "eye" sends out a click of sound, too high for you to hear. The other listens for the echo. The longer the echo takes, the further away the thing is. Parking sensors on cars work the same way.
 
@@ -87,7 +87,7 @@ while True:
 - The three parts of the `if` are three zones: too close (back off), just right (stop), far away (come closer).
 - It's the same shape as the line follower. Only the sense and the act are different.
 
-**The real demos have a few more lines**, so that button **A** starts them and **B** stops them, and they change the headlights' colour. The whole programs: [line_follower.py](../../2%20-%20Microbits%20-%20Python%20Hackers/robot/line_follower.py) and [stop_before_hand.py](../../2%20-%20Microbits%20-%20Python%20Hackers/robot/stop_before_hand.py).
+**The real demos have a few more lines**, so that button **A** starts them and **B** stops them, and they change the headlights' colour. The whole programs: [line_follower.py](../../2%20-%20Microbits%20-%20Microbit%20to%20Pico/robot/line_follower.py) and [stop_before_hand.py](../../2%20-%20Microbits%20-%20Microbit%20to%20Pico/robot/stop_before_hand.py).
 
 ### Try it
 Ask an assistant first: there's only one robot, so you'll take turns. **Keep its power switch off while you send a program**, and hold it or put it on the floor before you switch it on: it can drive off a table.
@@ -104,7 +104,7 @@ Ask an assistant first: there's only one robot, so you'll take turns. **Keep its
 - **Follow me:** change the second program so it keeps exactly 15 cm from your hand, forwards or backwards.
 - **Your treasure detector, on wheels:** a robot that drives faster as the beacon's signal gets stronger. What would it need to sense? What would it do?
 
-**Going further:** everything the robot can do, and how to build and set one up, is in [the robot guide](../../2%20-%20Microbits%20-%20Python%20Hackers/robot/keyestudio_robot.md). Want one at home? See [Keep going at home](../README.md#keep-going-at-home).
+**Going further:** everything the robot can do, and how to build and set one up, is in [the robot guide](../../2%20-%20Microbits%20-%20Microbit%20to%20Pico/robot/keyestudio_robot.md). Want one at home? See [Keep going at home](../README.md#keep-going-at-home).
 
 ---
 

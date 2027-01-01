@@ -1,5 +1,5 @@
 // Drives the two real editors in a hidden browser: MakeCode (Weeks 3 and 4's Python)
-// and python.microbit.org (Weeks 5 and 6's MicroPython, and all of Python Hackers).
+// and python.microbit.org (Weeks 5 and 6's MicroPython, and all of micro:bit to Pico).
 const { chromium } = require("playwright-core");
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -243,7 +243,7 @@ class MakeCode {
 // ---------- python.microbit.org ----------
 
 class PythonEditor {
-  // modules: files to add to the project as it opens (Python Hackers' drivers), each starting with
+  // modules: files to add to the project as it opens (micro:bit to Pico's drivers), each starting with
   // "# microbit-module:", so the editor adds them beside main.py.
   constructor(page, modules = []) { this.page = page; this.opened = false; this.modules = modules; }
 

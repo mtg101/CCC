@@ -18,7 +18,7 @@ const { chromium } = require("playwright-core");
 
 const MICROBIT = path.resolve(__dirname, "..", "..");
 const BTP = "1 - Microbits - Blocks to Python";
-const HACK = "2 - Microbits - Python Hackers";
+const HACK = "2 - Microbits - Microbit to Pico";
 const MAKECODE = "https://makecode.microbit.org/";
 const VIEW = { width: 1280, height: 800 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -827,7 +827,7 @@ const SHOTS = [
       return mc.blocksRect(); // last: switching redraws the blocks somewhere else
     },
   })),
-  // The Home page: Week 5's Start here (a new project) and Python Hackers' Week 2 (importing the starter).
+  // The Home page: Week 5's Start here (a new project) and micro:bit to Pico's Week 2 (importing the starter).
   {
     name: "btp5-new-project", out: [BTP, "images/week_5/new_project.png"], editor: "python",
     async run(ed) {

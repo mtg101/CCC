@@ -34,13 +34,13 @@ Five orders, prices inc VAT and postage.
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [Jumper wires, 10 cm, mixed pack](https://www.amazon.co.uk/dp/B0BRMHXMPX) (male/male, male/female, female/female) | Weeks 2 and 5: 3 pushed into each strip's plug, for the crocodile clips to grip (replaced by the JST leads, 18 December 2026: now spares, and for Python Hackers' breadboards) | 1 pack | £9.99 |
+| [Jumper wires, 10 cm, mixed pack](https://www.amazon.co.uk/dp/B0BRMHXMPX) (male/male, male/female, female/female) | Weeks 2 and 5: 3 pushed into each strip's plug, for the crocodile clips to grip (replaced by the JST leads, 18 December 2026: now spares, and for micro:bit to Pico's breadboards) | 1 pack | £9.99 |
 
 **[DFRobot](https://www.dfrobot.com/): £24.93 for the club** (£26.94 paid in all, with £14.88 postage)
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [Strip clips: DFRobot FIT0865 3-pin LED strip connector cables, pack of 5](https://www.dfrobot.com/product-2470.html) | Meant for cutting the strips into 10-light pieces, one per student, but the strips stay whole (decided 22 December 2026). In the cupboard, maybe for Python Hackers later | 5 packs (25 clips) for the club | £10.05 (£2.01 a pack) |
+| [Strip clips: DFRobot FIT0865 3-pin LED strip connector cables, pack of 5](https://www.dfrobot.com/product-2470.html) | Meant for cutting the strips into 10-light pieces, one per student, but the strips stay whole (decided 22 December 2026). In the cupboard, maybe for micro:bit to Pico later | 5 packs (25 clips) for the club | £10.05 (£2.01 a pack) |
 | Postage | | | £14.88 |
 
 Kuro bought a sixth pack for himself in the same order (£2.01): it isn't counted here, and the club's share carries all the postage. They were out of stock at The Pi Hut, so ordering from DFRobot directly cost more in postage than the clips.
@@ -49,7 +49,7 @@ Kuro bought a sixth pack for himself in the same order (£2.01): it isn't counte
 
 | What | For | How many | Cost |
 |---|---|---|---|
-| [Door sensors: Hailege MC-38 magnetic door switch, normally open, 5 pairs](https://www.amazon.co.uk/dp/B07Z63MFYC) | Week 2: the door alarm, one per student (Python Hackers reuses them). Tested 22 December 2026 | 4 packs (20 sensors) | £23.96 (£5.99 a pack) |
+| [Door sensors: Hailege MC-38 magnetic door switch, normally open, 5 pairs](https://www.amazon.co.uk/dp/B07Z63MFYC) | Week 2: the door alarm, one per student. Tested 22 December 2026 | 4 packs (20 sensors) | £23.96 (£5.99 a pack) |
 
 ## Extras for the light strips
 Bought in December 2026, after the strips arrived, so not in the total above. The JST leads were tried with a strip on 18 December 2026 and work (their wires stripped first): they're now on the BOM, in place of the jumper wires in the converters. The USB cables aren't needed for the strips: the micro:bit's 3V shows every colour when the crocodile clips are on firmly.

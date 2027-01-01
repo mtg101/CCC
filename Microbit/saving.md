@@ -3,7 +3,7 @@ For students and families, in every micro:bit course. Back to the [micro:bit cou
 
 **No logins:** we don't use accounts at club. You don't need one, and nobody signs in on the club's laptops. Every week starts a new project, so you never need last week's.
 
-**Which way, in short:** in **MakeCode** (Blocks to Python's Weeks 1 to 4), its [Share link](#carry-on-at-home-share-it). In **python.microbit.org** (Blocks to Python's Weeks 5 and 6, and all of Python Hackers), our [take-your-code-home page](#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home), [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code). A song in the **Techno:bit tracker**, its own [Share…](#songs-from-the-technobit-tracker).
+**Which way, in short:** in **MakeCode** (Blocks to Python's Weeks 1 to 4), its [Share link](#carry-on-at-home-share-it). In **python.microbit.org** (Blocks to Python's Weeks 5 and 6, and all of micro:bit to Pico), our [take-your-code-home page](#the-microbit-python-editor-pythonmicrobitorg-take-your-code-home), [mtg101.github.io/CCC/code](https://mtg101.github.io/CCC/code). A song in the **Techno:bit tracker**, its own [Share…](#songs-from-the-technobit-tracker).
 
 ## Where your project goes
 MakeCode (https://makecode.microbit.org/) saves your project in **that laptop's browser**. The club's laptops are the school's and are shared, so don't expect to find it there next week.
@@ -46,6 +46,6 @@ It has no share links. Your projects stay in that laptop's browser, under **My p
    ![The page on a phone after scanning: your code, Copy the code and Download main.py buttons, and the steps for carrying on at home](images/saving/take_home_3.png)
 5. At home, open the link on a computer. Copy the code, open [python.microbit.org](https://python.microbit.org/), click **New project**, then **Create** (and, the first time, **Start coding**), click in its code, press **Ctrl+A** and paste (**Ctrl+V**). It runs in the simulator, so you don't need a micro:bit.
 
-**Python Hackers:** your code needs the course's drivers (`oled`, `robot` and `ir`), so at home start from the course's starter instead of a new project: the page spots this, and gives you the starter to download and the steps.
+**micro:bit to Pico:** your code needs the course's drivers (`oled`, `robot` and `ir`), so at home start from the course's starter instead of a new project: the page spots this, and gives you the starter to download and the steps.
 
 Forgot to make a QR code? Each week's page, and the tutorial pages it links to, have all the code on them, so you can type it in again at home. Only your own changes would be missing.

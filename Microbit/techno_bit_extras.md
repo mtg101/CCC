@@ -37,9 +37,9 @@ The tracker keeps the lights dim, so the micro:bit can power them on its own.
 ## A tiny screen
 A little OLED screen can show the song as it plays: the notes scrolling past, a bar for each track, or the sound's waves.
 
-You need: a 0.96" **SSD1306 OLED** screen (128x64, I2C, 4 pins), and a breakout board for the micro:bit, because the screen uses pins 19 and 20, which are too small for crocodile clips. At the club, that's the breadboard kit from [micro:bits: Python Hackers](2%20-%20Microbits%20-%20Python%20Hackers/KIT.md), with its pins 19 and 20 ready to use.
+You need: a 0.96" **SSD1306 OLED** screen (128x64, I2C, 4 pins), and a breakout board for the micro:bit, because the screen uses pins 19 and 20, which are too small for crocodile clips. At the club, that's the breadboard kit from [micro:bits: micro:bit to Pico](2%20-%20Microbits%20-%20Microbit%20to%20Pico/KIT.md), with its pins 19 and 20 ready to use.
 
-![Wiring diagram: the micro:bit in a breakout board, with jumper wires from 0V to the screen's GND, 3V to VCC, pin 19 to SCL and pin 20 to SDA, the screen on a breadboard.](2%20-%20Microbits%20-%20Python%20Hackers/diagrams/oled.png)
+![Wiring diagram: the micro:bit in a breakout board, with jumper wires from 0V to the screen's GND, 3V to VCC, pin 19 to SCL and pin 20 to SDA, the screen on a breadboard.](2%20-%20Microbits%20-%20Microbit%20to%20Pico/diagrams/oled.png)
 
 | Screen | micro:bit |
 |---|---|
