@@ -9,6 +9,7 @@ Only future work goes here. Take things off once they're done (git history keeps
 | Course | Next step |
 |---|---|
 | [micro:bit 1: Blocks to Python](Microbit/1%20-%20Microbits%20-%20Blocks%20to%20Python/README.md) | Ready to run. **Next:** Kuro tries the newer parts on real kit (the four breadboard builds) and reads Week 4 through |
+| [The club's website](#the-clubs-website) | **Next, after Blocks to Python's review:** Kuro reviews it. Some of it is out of date |
 | [micro:bit 2: micro:bit to Pico](Microbit/2%20-%20Microbits%20-%20Microbit%20to%20Pico/README.md) | **A plan, on hold** until Blocks to Python has run at least twice. Weeks 1 and 2 (the micro:bit on a breadboard) are drafted; Weeks 3 to 6 (the Pico, then C) are a sketch. **Next:** Kuro looks through a Pico kit and tries a web editor on a school laptop. Its kit is about £196 so far, with Week 5's part not chosen |
 | [Other Courses](Other%20Courses/IDEAS.md) | Pick one or two to plan properly |
 
@@ -22,6 +23,15 @@ Only future work goes here. Take things off once they're done (git history keeps
 
 **Waiting on stock** (Kuro's asked The Pi Hut to tell him):
 - **Velostat** (one £4.90 sheet): a stretch for Week 2, a square between the pressure pad's foils, read with **analog read pin**, so the alarm knows how hard it's pressed. Not written. To try when it comes: its 10 kΩ resistor held between two crocodile clips, and without.
+
+## The club's website
+New, 2 January 2027: Kuro's noticed some of the club's website is out of date, and other problems. After Blocks to Python's review above.
+It isn't ours to change, so the findings are kept in [Club/website](Club/website/README.md) and passed on.
+- [ ] **Write down Kuro's [observations](Club/website/observations.md):** what he's noticed so far, as rough notes.
+- [ ] **Agree [the reviewers](Club/website/README.md#the-reviewers-a-draft-to-agree):** a draft set of eight, some new for a website (security and privacy, accessibility, a fact checker).
+- [ ] **Fill in [the website's page](Club/website/README.md):** who looks after it, and how changes get made.
+- [ ] **Claude reviews the website** as each reviewer, and checks Kuro's observations: what's out of date, wrong, broken or missing (the courses as they are now). Findings go in the [January 2027 review](Club/website/review_2027-01.md); safeguarding's and security's go straight to the Club Manager.
+- [ ] **Pass the findings on** to whoever looks after the website.
 
 ## micro:bit 2: micro:bit to Pico
 [Course README](Microbit/2%20-%20Microbits%20-%20Microbit%20to%20Pico/README.md) (short links mb-pico, mb-pico-1 and mb-pico-2). **A plan, not a course yet, and on hold** (decided 29 December 2026: Blocks to Python runs at least twice first, and nothing more is bought for this one until then).

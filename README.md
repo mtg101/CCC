@@ -40,5 +40,8 @@ Plus two concepts that aren't courses yet:
 - [Science Ninja Team Gatchaman](Other%20Courses/Science%20Ninja%20Team%20Gatchaman/CONCEPT.md): the basic lessons don't work for all the students. A group project assisted by us (and AI) might be a better way to engage them.
 - [Butlerian Jihad](Other%20Courses/Butlerian%20Jihad/CONCEPT.md): what if AIs take down the internet, and the power grid is unstable? Don't worry - we can still have class. And lunch. Two [drop-in classes](Other%20Courses/Butlerian%20Jihad/classes.md) for when it really happens.
 
+# The club
+Notes about the club itself, not any one course: [Club](Club/README.md). For now, our review of [the club's website](Club/website/README.md).
+
 # Licence
 Free to use, share and change, as long as what you make from it stays just as free. The details, and how to credit us: [LICENSING.md](LICENSING.md).
